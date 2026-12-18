@@ -1,0 +1,95 @@
+{
+  "checked_utc": "2026-12-18",
+  "identifiers": [
+    "10.4251/wjgo.v16.i4.1514",
+    "10.1186/1471-2164-14-736",
+    "38660664",
+    "PMC11037068",
+    "GSM1100451",
+    "GSM1104163"
+  ],
+  "sources": [
+    {
+      "name": "Evidence Guide, approved public checks",
+      "url": "https://api.evidence.guide/checks/v1/public/identifier-counts?id=doi%3A10.4251%2Fwjgo.v16.i4.1514&id=pmid%3A38660664&id=doi%3A10.1186%2F1471-2164-14-736",
+      "results": {
+        "schema_version": "approved-public-identifier-counts/1",
+        "results": [
+          {
+            "status": "ok",
+            "approved_count": 0
+          },
+          {
+            "status": "ok",
+            "approved_count": 0
+          },
+          {
+            "status": "ok",
+            "approved_count": 0
+          }
+        ],
+        "identifier_association": "source_reported",
+        "identifier_mapping_verification": "not_asserted"
+      },
+      "scope": "Queries in URL order: Pan DOI, Pan PubMed ID, Wang DOI."
+    },
+    {
+      "name": "Blacklight public seeded-data list",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "observed_character_count": 457812,
+      "exact_case_insensitive_DOI_occurrences": [
+        0,
+        0
+      ],
+      "scope": "Full CSV fetched via hosted source reader; list covers published seeded-data findings, not exhaustive review of all research."
+    },
+    {
+      "name": "Crossref",
+      "url": "https://api.crossref.org/works/10.4251/wjgo.v16.i4.1514",
+      "reported_DOI": "10.4251/wjgo.v16.i4.1514",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null
+    },
+    {
+      "name": "PubMed and publisher",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38660664/",
+        "https://www.wjgnet.com/1948-5204/full/v16/i4/1514.htm"
+      ],
+      "observation": "Current bibliographic record and article match DOI; surveyed article and indexed records for corrigenda and comments. No relevant linked correction observed in sources checked."
+    },
+    {
+      "name": "PubPeer index",
+      "url": "https://pubpeer.com/search?q=10.4251%2Fwjgo.v16.i4.1514",
+      "scope": "Site-restricted indexed DOI and PMID searches; complete live comments database not verified."
+    },
+    {
+      "name": "Metascience Observatory",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "observation": "No exact Pan DOI in public Findings page or indexed DOI/GSM query; not exhaustive."
+    },
+    {
+      "name": "Publicly documented prior provenance",
+      "urls": [
+        "https://doi.org/10.1186/1471-2164-14-736",
+        "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC3826595.1/1471-2164-14-736-S1.pptx",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45436",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7137641/"
+      ],
+      "observation": "Parent-child relationship and the two comparative training cohorts were already described; this report does not claim database nesting as a novel observation."
+    },
+    {
+      "name": "Indexed targeted searches",
+      "queries": [
+        "\"10.4251/wjgo.v16.i4.1514\" correction PubPeer blacklight GSE45436 overlapping GAS5",
+        "site:pubpeer.com \"10.4251/wjgo.v16.i4.1514\" OR \"38660664\"",
+        "site:blacklight.science \"10.4251/wjgo.v16.i4.1514\" OR \"GSM1104163\"",
+        "site:metascienceobservatory.org \"10.4251/wjgo.v16.i4.1514\" OR \"GSM1104163\"",
+        "\"GSE45434\" \"GSE45267\" exact duplicates microarray CEL identical SHA sample overlap young hepatocellular",
+        "\"GSM1100451\" \"GSM1104163\" duplicate OR identical"
+      ],
+      "observation": "The materials surfaced source design and other downstream uses. The exact CEL-pair fingerprint audit and the case-specific figures/aggregation in this report were not found in the inspected results."
+    }
+  ]
+}

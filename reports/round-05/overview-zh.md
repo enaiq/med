@@ -11,6 +11,7 @@
 | SCTP 肝癌空间识别公开基准 | CopyKAT 有预测的 15,884 个点位中，公开代码按行号与原标签比较时仅 5,698 个编号对应。按键连接使三张切片的 AUC 改变。原刊图 1I 与仓库缓存数值是不同版本；缓存另有 F1 阳性类别与 Brier 标签、AUCPR 超出上界。 | [作者固定脚本](https://github.com/valerychu/SCTP_iMETA/blob/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/Fig1.Rmd) · [分案](sctp-benchmark/report-zh.md) · [复算](sctp-benchmark/results.json) |
 | CD143⁺ 结直肠癌研究数据与生存图 | 2023 论文列 CRA008214 为公开，GSA 在核查日显示拟于 2027-12-01 开放；低组两个不同终点的红线 15 处下降重合，公布 P 值均可由与图相容的风险集重现。 | [GSA 官方查询](https://ngdc.cncb.ac.cn/gsa/search?searchTerm=CRA008214) · [分案](cd143-survival-archive/report-zh.md) · [汇总](cd143-survival-archive/results.json) |
 | STRATEGIC-1 结直肠癌试验 | 再引入两组的四个 ORR 区间端点与精确泊松同值，普通治疗线六组与二项精确区间同值；二线左侧肿瘤表 n=61 而 16.7% 与区间和 OR 对应 10/60。正文随访中位 68.4 月在所列区间 76.45–97.97 月之外。 | [原刊](https://doi.org/10.1038/s41392-026-02639-y) · [分案](strategic-1/report-zh.md) · [复核](strategic-1/evidence.json) |
+| 肝癌 GAS5 汇总 | 134 条母系列记录中确认 16 对跨编号的相同 CEL，包含子系列的两条汇总行占固定效应 46.2%。正文写随机效应，森林图的固定效应模型可复得 0.5440；GSE55092 的 140 份标本来自 11 名受试者，按人聚合的 9 对估计为 0.2741。 | [原刊](https://doi.org/10.4251/wjgo.v16.i4.1514) · [分案](hcc-gas5/report-zh.md) · [复算](hcc-gas5/results.json) |
 
 核查日期：2026-12-18（UTC）。原版出处、校验值与复算入口见各分案。
 
@@ -21,3 +22,6 @@
 PREACT 的比较对象与分层模型需从真实交叉表或程序核实；公开分层的反例只是可行性界限。
 
 SCTP 错配可在仓库脚本与缓存复算，正式刊图为另一个数值版本；GSA 的日期只表示核查日所见状态；STRATEGIC-1 的实际区间方法与分母需作者分析材料确认。
+
+
+GAS5 的 118 是不同芯片数上界；按人聚合的对照分析仍有正向差异，不能由单项复算断定完整分析过程。
