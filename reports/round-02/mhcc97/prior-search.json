@@ -1,0 +1,88 @@
+{
+  "retrieval_utc": "2026-12-18",
+  "doi": "10.3748/wjg.v7.i5.630",
+  "lookups": [
+    {
+      "source": "blacklight",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "handmer",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "metascience-rng",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "crossref",
+      "url": "https://api.crossref.org/works/10.3748/wjg.v7.i5.630",
+      "status": 200,
+      "sha256": "cfaa28c7394e3099902d8a3dbf41a31c06bad221f4bf8f50ed25f04ee836f012",
+      "update_to": null,
+      "updated_by": null,
+      "relation": {}
+    },
+    {
+      "source": "EPMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A11819844+AND+SRC%3AMED&resultType=core&format=json",
+      "status": 200,
+      "sha256": "5b96acc71e002de3457832409488fabf5a14b05260bab842b811cb6f438c7f8e",
+      "cited_by_count": 298,
+      "sameID": "PMC4695564",
+      "correction_field": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "11854899",
+            "reference": "World J Gastroenterol. 2001 Dec;7(6):777-8. doi: 10.3748/wjg.v7.i6.777",
+            "type": "Comment in",
+            "orderIn": 1
+          }
+        ]
+      },
+      "pub_type": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      }
+    },
+    {
+      "source": "pubpeer",
+      "url": "https://pubpeer.com/search?q=10.3748%2Fwjg.v7.i5.630",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "evidence-guide",
+      "url": "https://api.evidence.guide/checks/v1/public/identifier-counts?id=doi%3A10.3389%2Ffpls.2023.932923&id=doi%3A10.3748%2Fwjg.v7.i5.630",
+      "status": 200,
+      "sha256": "831441ed46ecbd17606931cf8466fc60acdde3f4a72c17a3dfea3a80c6277ce2",
+      "returned": {
+        "schema_version": "approved-public-identifier-counts/1",
+        "results": [
+          {
+            "status": "ok",
+            "approved_count": 1
+          },
+          {
+            "status": "ok",
+            "approved_count": 0
+          }
+        ],
+        "identifier_association": "source_reported",
+        "identifier_mapping_verification": "not_asserted"
+      }
+    }
+  ],
+  "specific_index_queries": [
+    "\"10.3748/wjg.v7.i5.630\" PubPeer correction retraction latency 21.3 2.5 cell clones",
+    "\"MHCC97\" \"21.3\" latency clones error correction 21.3 2.5 Li Tang 2001 tumor latency recalculation",
+    "\"10.3748/wjg.v7.i5.630\" concern correction MHCC97 clones pubpeer latency OR bias OR duplicate"
+  ],
+  "search_observation": "Returned source article and downstream model references; no same calculation identified in reviewed results. No global novelty claim."
+}
