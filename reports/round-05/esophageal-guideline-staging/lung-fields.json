@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "nhc-lung.pdf": {
+      "url": "https://www.nhc.gov.cn/yzygj/c100068/202204/0c1f7d3aca0545abbeb02030ce255930/files/1732863054387_68585.pdf",
+      "sha256": "151ee124b37a49ef2603eb0c1c8fe2b4a116cc604eb5b718a03ec61ce77f799c",
+      "locator": "pp. 22–23 (Table 1), p. 33 (MIA), p. 37 (occult clinical stage)"
+    },
+    "LungCancer.pdf": {
+      "url": "http://article.cjcrcn.org/fileZGAZYJ/journal/article/zgazyj/2022/3/PDF/cjcr-34-3-LungCancer.pdf",
+      "doi": "10.21147/j.issn.1000-9604.2022.03.03",
+      "sha256": "da609ce4603063b896af5316056937c635ef2ff73e975cb98d5fe77c2aa2d06c",
+      "locator": "PDF pp. 12, 16, 17 (print 186, 190, 191)"
+    },
+    "lung-cn2018.docx": {
+      "url": "https://www.nhc.gov.cn/yzygj/c100068/201812/a7f5161869164dbb879df3782a144aec/files/1732871422990_49693.docx",
+      "sha256": "93aa099566c7f5bfc2ae7de00c04f91743b59b35119ef1d63bb3f575a9968110",
+      "locator": "word/document.xml; 实体瘤PET疗效评价、微小浸润性腺癌、临床分期"
+    }
+  },
+  "linked_primary_sources": {
+    "english_2018": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6433582/",
+    "chinese_2022_journal": "https://xhyxzz.pumch.cn/cn/article/pdf/preview/10.12290/xhyxzz.2022-0352.pdf",
+    "AJCC_8": "https://doi.org/10.3322/caac.21390",
+    "Travis_MIA": "https://doi.org/10.1200/JCO.2012.46.9270",
+    "Wahl_PERCIST_Table_7": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2755245/table/T7/",
+    "Practical_PERCIST_2016": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4976461/"
+  },
+  "field_versions": {
+    "occult": {
+      "CN2018": "TisN0M0",
+      "EN2018": "TisN0M0",
+      "CN2022": "TisN0M0",
+      "EN2022": "TXN0M0",
+      "AJCC8": "TXN0M0; TisN0M0 belongs to stage 0."
+    },
+    "MIA_mm": {
+      "CN2018": "≤5",
+      "EN2018": "<5",
+      "CN2022": "≤5",
+      "EN2022_pathology": "<5",
+      "EN2022_T1mi": "≤5",
+      "IASLC_comparator": "2013 multidisciplinary classification implementation Table 3 uses ≤5; 2022 TNM section directly retains ≤5."
+    },
+    "PMR_threshold": {
+      "CN2018": "≥30% and ≥0.8",
+      "EN2018": ">30% and >0.8",
+      "CN2022": "≥30% and ≥0.8",
+      "EN2022": ">30% and >0.8",
+      "Wahl2009": "≥30% and ≥0.8"
+    },
+    "PMD_threshold": {
+      "CN2018": "≥30% and ≥0.8, or new lesion",
+      "EN2018": ">30% and >0.8, or new lesion",
+      "CN2022": "≥30% and ≥0.8, or new lesion",
+      "EN2022": ">30% and >0.8, or new lesion",
+      "Wahl2009_table7": ">30% and >0.8 for peak increase pathway; other progression criteria are listed",
+      "Practical2016": "≥30% and ≥0.8 for peak increase pathway"
+    }
+  }
+}

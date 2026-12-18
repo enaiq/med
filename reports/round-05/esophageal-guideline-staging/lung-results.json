@@ -1,0 +1,102 @@
+{
+  "criteria_document_versions": {
+    "occult": {
+      "CN2018": "TisN0M0",
+      "EN2018": "TisN0M0",
+      "CN2022": "TisN0M0",
+      "EN2022": "TXN0M0",
+      "AJCC8": "TXN0M0; TisN0M0 belongs to stage 0."
+    },
+    "MIA_mm": {
+      "CN2018": "≤5",
+      "EN2018": "<5",
+      "CN2022": "≤5",
+      "EN2022_pathology": "<5",
+      "EN2022_T1mi": "≤5",
+      "IASLC_comparator": "2013 multidisciplinary classification implementation Table 3 uses ≤5; 2022 TNM section directly retains ≤5."
+    },
+    "PMR_threshold": {
+      "CN2018": "≥30% and ≥0.8",
+      "EN2018": ">30% and >0.8",
+      "CN2022": "≥30% and ≥0.8",
+      "EN2022": ">30% and >0.8",
+      "Wahl2009": "≥30% and ≥0.8"
+    },
+    "PMD_threshold": {
+      "CN2018": "≥30% and ≥0.8, or new lesion",
+      "EN2018": ">30% and >0.8, or new lesion",
+      "CN2022": "≥30% and ≥0.8, or new lesion",
+      "EN2022": ">30% and >0.8, or new lesion",
+      "Wahl2009_table7": ">30% and >0.8 for peak increase pathway; other progression criteria are listed",
+      "Practical2016": "≥30% and ≥0.8 for peak increase pathway"
+    }
+  },
+  "metabolic_numeric_only_examples": [
+    {
+      "baseline": "4.0",
+      "followup": "2.8",
+      "SUL_abs_change": "1.2",
+      "percent_abs_change": 30,
+      "direction": "decline",
+      "CN_threshold_pass": true,
+      "EN_threshold_pass": false
+    },
+    {
+      "baseline": "2.0",
+      "followup": "1.2",
+      "SUL_abs_change": "0.8",
+      "percent_abs_change": 40,
+      "direction": "decline",
+      "CN_threshold_pass": true,
+      "EN_threshold_pass": false
+    },
+    {
+      "baseline": "4.0",
+      "followup": "5.2",
+      "SUL_abs_change": "1.2",
+      "percent_abs_change": 30,
+      "direction": "increase",
+      "CN_threshold_pass": true,
+      "EN_threshold_pass": false
+    },
+    {
+      "baseline": "2.0",
+      "followup": "2.8",
+      "SUL_abs_change": "0.8",
+      "percent_abs_change": 40,
+      "direction": "increase",
+      "CN_threshold_pass": true,
+      "EN_threshold_pass": false
+    },
+    {
+      "baseline": "4.0",
+      "followup": "2.7",
+      "SUL_abs_change": "1.3",
+      "percent_abs_change": 32,
+      "direction": "decline",
+      "CN_threshold_pass": true,
+      "EN_threshold_pass": true
+    }
+  ],
+  "histology_width_numeric_comparison": [
+    {
+      "mm": "4.9",
+      "CN_max_pass": true,
+      "EN_histology_max_pass": true,
+      "EN_T1mi_max_pass": true
+    },
+    {
+      "mm": "5",
+      "CN_max_pass": true,
+      "EN_histology_max_pass": false,
+      "EN_T1mi_max_pass": true
+    },
+    {
+      "mm": "5.1",
+      "CN_max_pass": false,
+      "EN_histology_max_pass": false,
+      "EN_T1mi_max_pass": false
+    }
+  ],
+  "source_check": "three versions hashed, eight primary page/document field checks passed"
+}

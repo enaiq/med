@@ -1,0 +1,678 @@
+{
+  "doi": "10.1002/imt2.70068",
+  "sources": {
+    "DF_plot_eval.RData": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/DF_plot_eval.RData",
+      "bytes": 1281,
+      "sha256": "c4dd4ae85e030a2cc56028ad1015bf61865b7132ba61338570f46c80212c6e07"
+    },
+    "Eval_all_stat_new.pdf": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/Eval_all_stat_new.pdf",
+      "bytes": 5797,
+      "sha256": "6da7331c59e58fe29e67ca1ddcb21bb5199e83a639f4ee30b747f3c08920217b"
+    },
+    "Eval_func.R": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/Eval_func.R",
+      "bytes": 1836,
+      "sha256": "677f974946d137b1dd7d866f9da022436002ca1808aa220a7fb4bd00c766f467"
+    },
+    "Fig1.Rmd": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/Fig1.Rmd",
+      "bytes": 7852,
+      "sha256": "bf15da836d97529facf54775654f29980d298e8b05fbbe8c74a6cf2bb7390fe1"
+    },
+    "ST_liver1_true_labels.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/ST_liver1_true_labels.csv",
+      "bytes": 101619,
+      "sha256": "1d31dbf512298237ad8b5ea1b3879c07aae0fa7c84e4f2d24c6bf287596af674"
+    },
+    "SCTP_pred_liver1.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/SCTP_pred_liver1.csv",
+      "bytes": 38002,
+      "sha256": "2c70fc8007af31acd009b022c840787d5918f2cb27c1ed7f2dae8d7cba6c0b0f"
+    },
+    "METI_label_liver1.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/METI_label_liver1.csv",
+      "bytes": 97953,
+      "sha256": "ec31d9d0ca4d6ad25a3c2bf89bcc179baf026b1b1a83cb6be18110db546db537"
+    },
+    "ST-liver1_copykat_prediction.txt": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/ST-liver1_copykat_prediction.txt",
+      "bytes": 105954,
+      "sha256": "7a606558ca3f73cd499fc7b30ec7bb3841a70418756336090f629307498e54e4"
+    },
+    "out_HCC_liver1.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/out_HCC_liver1.csv",
+      "bytes": 88013,
+      "sha256": "d76b1dffb6394acf44e1565c810d435e57ec98d98104a60b28b46d7fd020bd94"
+    },
+    "ST_liver2_true_labels.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/ST_liver2_true_labels.csv",
+      "bytes": 123671,
+      "sha256": "d57b49ab7f13cfff1f4f99aaa8f44a3e724de4a20d78416af66e4470f67848f9"
+    },
+    "SCTP_pred_liver2.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/SCTP_pred_liver2.csv",
+      "bytes": 43052,
+      "sha256": "8c4fd04d7342090a93d2088e63afcbb90c5637bfa172724e5163617277356e87"
+    },
+    "METI_label_liver2.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/METI_label_liver2.csv",
+      "bytes": 119252,
+      "sha256": "ccd3f12904b0b8901b1a84fd3ab2f6c01d04c636334c870e295a9d0c7842f81c"
+    },
+    "ST-liver2_copykat_prediction.txt": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/ST-liver2_copykat_prediction.txt",
+      "bytes": 129962,
+      "sha256": "3e159eb6881e1bd906f05802e3f1f9595d0525e0c50287755c2988c0328dfcd0"
+    },
+    "out_HCC_liver2.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/out_HCC_liver2.csv",
+      "bytes": 107149,
+      "sha256": "2de4daaf946d499fae96596dc3aa15aed2aa9d3dc2e980661504e7d409d6cbb3"
+    },
+    "ST_liver3_true_labels.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/ST_liver3_true_labels.csv",
+      "bytes": 99322,
+      "sha256": "ce6ae35cbe86e8521b569d0f176445a869a892322722955c903a0f1b20e0b1d0"
+    },
+    "SCTP_pred_liver3.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/SCTP_pred_liver3.csv",
+      "bytes": 50803,
+      "sha256": "0d4421996ec6cab646fd027044e521b1214cb806427504b17f685dc19f840679"
+    },
+    "METI_label_liver3.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/METI_label_liver3.csv",
+      "bytes": 94599,
+      "sha256": "ad3b0d9a6914dbb9ec8f84f0e0b240fd050baebec1710894490bd9e3d7f321ed"
+    },
+    "ST-liver3_copykat_prediction.txt": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/ST-liver3_copykat_prediction.txt",
+      "bytes": 150586,
+      "sha256": "a20acddeec8584b613a5433f3ce6cf9ef2ccb6eaf4406ecac2a65937cfe271e4"
+    },
+    "out_HCC_liver3.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/out_HCC_liver3.csv",
+      "bytes": 85000,
+      "sha256": "a3207f56421cef2cee742ab70ac71e3c952051f55d1974a50fa23681765f17a0"
+    },
+    "ST_liver4_true_labels.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/ST_liver4_true_labels.csv",
+      "bytes": 99323,
+      "sha256": "8f8c13fbf1d510700792e32f4cabd9dea835ec0853d5519a4e247e21995282af"
+    },
+    "SCTP_pred_liver4.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/SCTP_pred_liver4.csv",
+      "bytes": 38437,
+      "sha256": "27a8436d4b71e38aa8c4fa938eeb66ba297882c4574eaf3324b2769fc99d15bf"
+    },
+    "METI_label_liver4.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/METI_label_liver4.csv",
+      "bytes": 95265,
+      "sha256": "0ffd49f61c4ace64d6ba422e065cc523a6823e39c1fd55df3e7ebf9f1a49884f"
+    },
+    "ST-liver4_copykat_prediction.txt": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/ST-liver4_copykat_prediction.txt",
+      "bytes": 106642,
+      "sha256": "18d42c4b92360d1b8fa5f02463a0ebd26705d1e2674f65c13f1500acf05982fe"
+    },
+    "out_HCC_liver4.csv": {
+      "url": "https://raw.githubusercontent.com/valerychu/SCTP_iMETA/dbd4880a4e558214f99fc90a44a2f619e678e248/Fig1/out_HCC_liver4.csv",
+      "bytes": 85598,
+      "sha256": "205ab96bd34c7f8cec30d691d1428240a6c9936114dd5a37fc84ce123e2f78b2"
+    },
+    "IMT2-4-e70068-g001.webp": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854112.1/IMT2-4-e70068-g001.webp",
+      "bytes": 134746,
+      "sha256": "a7b9fe64b91c84ee159df7146791a707fa03721665312b3dde8c1992a451038f"
+    }
+  },
+  "cached_columns_exactly_reproduced": "AUC, ACC, F1 and 1-Brier for 4 methods times 4 slides",
+  "max_absolute_cache_reproduction_error": 8.881784197001252e-16,
+  "positive_class_in_cached_F1": "0, nonmalignant; matches all 16 bar values in repository PDF to numeric precision in cache.",
+  "raw_Brier_definition": "Mean squared probability error, lower is better. Stored and displayed as 1-error in repository artifact.",
+  "cache_AUCPR_above_one": [
+    {
+      "method": "SCTP",
+      "slice": "HCC2",
+      "cached_AUCPR": 1.1288033047362176
+    },
+    {
+      "method": "METI",
+      "slice": "HCC2",
+      "cached_AUCPR": 1.1096302705121168
+    },
+    {
+      "method": "copykat",
+      "slice": "HCC2",
+      "cached_AUCPR": 1.074388952221967
+    }
+  ],
+  "total_copykat_evaluated": 15884,
+  "total_matched_spot_position_as_script": 5698,
+  "slices": [
+    {
+      "slice": "HCC1",
+      "reference_spots": 3826,
+      "malignant_spots": 1695,
+      "CopyKAT_present": 3822,
+      "CopyKAT_missing": 4,
+      "CopyKAT_exact_spot_ids_by_row_under_script": 462,
+      "CopyKAT_reference_labels_that_change_after_matching_ids": 1648,
+      "SCTP_public_index_ids_matching_reference": 0,
+      "METI_same_position_spot_ids": 3826,
+      "CancerFinder_same_position_spot_ids": 3826,
+      "reconstructed_cache": {
+        "SCTP": {
+          "computed": {
+            "AUC": 0.8986129740908544,
+            "ACC": 0.8622582331416623,
+            "F1": 0.8629388816644994,
+            "F1_malignant_as_positive": 0.8615707906488048,
+            "Brier": 0.8629108918821471,
+            "ordinary_Brier": 0.1370891081178529
+          },
+          "cache": {
+            "AUC": 0.8986129740908543,
+            "ACC": 0.8622582331416622,
+            "F1": 0.8629388816644993,
+            "Brier": 0.8629108918821472,
+            "AUCPR": 0.9397461881602506
+          },
+          "cache_minus_computed": {
+            "AUC": -1.1102230246251565e-16,
+            "ACC": -1.1102230246251565e-16,
+            "F1": -1.1102230246251565e-16,
+            "Brier": 1.1102230246251565e-16
+          }
+        },
+        "METI": {
+          "computed": {
+            "AUC": 0.8512298434820164,
+            "ACC": 0.8580763199163617,
+            "F1": 0.8773435735260899,
+            "F1_malignant_as_positive": 0.8316279069767442,
+            "Brier": 0.858076319916362,
+            "ordinary_Brier": 0.14192368008363795
+          },
+          "cache": {
+            "AUC": 0.8512298434820164,
+            "ACC": 0.8580763199163617,
+            "F1": 0.8773435735260899,
+            "Brier": 0.8580763199163619,
+            "AUCPR": 0.9877925016920841
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": 0.0,
+            "F1": 0.0,
+            "Brier": -1.1102230246251565e-16
+          }
+        },
+        "CancerFinder": {
+          "computed": {
+            "AUC": 0.5048065569504256,
+            "ACC": 0.4485101934134867,
+            "F1": 0.021335807050092765,
+            "F1_malignant_as_positive": 0.61608442503639,
+            "Brier": 0.44851019341348786,
+            "ordinary_Brier": 0.5514898065865121
+          },
+          "cache": {
+            "AUC": 0.5048065569504256,
+            "ACC": 0.44851019341348664,
+            "F1": 0.02133580705009276,
+            "Brier": 0.44851019341348763,
+            "AUCPR": 0.4455712903473243
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": -5.551115123125783e-17,
+            "F1": -3.469446951953614e-18,
+            "Brier": -2.220446049250313e-16
+          }
+        },
+        "copykat": {
+          "computed": {
+            "AUC": 0.548866247128159,
+            "ACC": 0.564625850340136,
+            "F1": 0.6373147340889277,
+            "F1_malignant_as_positive": 0.45549738219895286,
+            "Brier": 0.5646258503401369,
+            "ordinary_Brier": 0.4353741496598631
+          },
+          "cache": {
+            "AUC": 0.548866247128159,
+            "ACC": 0.5646258503401355,
+            "F1": 0.6373147340889276,
+            "Brier": 0.5646258503401365,
+            "AUCPR": 0.49774311337423294
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": -5.551115123125783e-16,
+            "F1": -1.1102230246251565e-16,
+            "Brier": -4.440892098500626e-16
+          }
+        }
+      },
+      "key_aligned_CopyKAT": {
+        "AUC": 0.8448141272602995,
+        "ACC": 0.8566195709052852,
+        "F1": 0.8805058874836459,
+        "F1_malignant_as_positive": 0.8207979071288424,
+        "Brier": 0.8566195709052855,
+        "ordinary_Brier": 0.14338042909471452
+      },
+      "SCTP_on_same_spots_assuming_published_row_order": {
+        "AUC": 0.8987907064739771,
+        "ACC": 0.8623757195185766,
+        "F1": 0.8629494528400209,
+        "F1_malignant_as_positive": 0.8617971623751971,
+        "Brier": 0.8630290613137349,
+        "ordinary_Brier": 0.13697093868626511
+      }
+    },
+    {
+      "slice": "HCC2",
+      "reference_spots": 4658,
+      "malignant_spots": 2107,
+      "CopyKAT_present": 4656,
+      "CopyKAT_missing": 2,
+      "CopyKAT_exact_spot_ids_by_row_under_script": 3950,
+      "CopyKAT_reference_labels_that_change_after_matching_ids": 369,
+      "SCTP_public_index_ids_matching_reference": 0,
+      "METI_same_position_spot_ids": 4658,
+      "CancerFinder_same_position_spot_ids": 4658,
+      "reconstructed_cache": {
+        "SCTP": {
+          "computed": {
+            "AUC": 0.9832546567349283,
+            "ACC": 0.9705882352941176,
+            "F1": 0.9726928443292805,
+            "F1_malignant_as_positive": 0.9681321237497093,
+            "Brier": 0.9712878136360212,
+            "ordinary_Brier": 0.028712186363978754
+          },
+          "cache": {
+            "AUC": 0.9832546567349282,
+            "ACC": 0.9705882352941175,
+            "F1": 0.9726928443292804,
+            "Brier": 0.9712878136360213,
+            "AUCPR": 1.1288033047362176
+          },
+          "cache_minus_computed": {
+            "AUC": -1.1102230246251565e-16,
+            "ACC": -1.1102230246251565e-16,
+            "F1": -1.1102230246251565e-16,
+            "Brier": 1.1102230246251565e-16
+          }
+        },
+        "METI": {
+          "computed": {
+            "AUC": 0.9035335538498261,
+            "ACC": 0.9094031773293259,
+            "F1": 0.9210624766180322,
+            "F1_malignant_as_positive": 0.8937027707808565,
+            "Brier": 0.9094031773293261,
+            "ordinary_Brier": 0.09059682267067391
+          },
+          "cache": {
+            "AUC": 0.9035335538498261,
+            "ACC": 0.9094031773293256,
+            "F1": 0.9210624766180322,
+            "Brier": 0.9094031773293259,
+            "AUCPR": 1.1096302705121168
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": -2.220446049250313e-16,
+            "F1": 0.0,
+            "Brier": -2.220446049250313e-16
+          }
+        },
+        "CancerFinder": {
+          "computed": {
+            "AUC": 0.5536631269794344,
+            "ACC": 0.5111635895234006,
+            "F1": 0.19455252918287938,
+            "F1_malignant_as_positive": 0.6490984743411928,
+            "Brier": 0.5111635895234016,
+            "ordinary_Brier": 0.4888364104765984
+          },
+          "cache": {
+            "AUC": 0.5536631269794344,
+            "ACC": 0.5111635895234008,
+            "F1": 0.19455252918287935,
+            "Brier": 0.5111635895234015,
+            "AUCPR": 0.4807190130691345
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": 2.220446049250313e-16,
+            "F1": -2.7755575615628914e-17,
+            "Brier": -1.1102230246251565e-16
+          }
+        },
+        "copykat": {
+          "computed": {
+            "AUC": 0.9077163286967208,
+            "ACC": 0.9091494845360825,
+            "F1": 0.917527783193605,
+            "F1_malignant_as_positive": 0.898876404494382,
+            "Brier": 0.9091494845360827,
+            "ordinary_Brier": 0.09085051546391733
+          },
+          "cache": {
+            "AUC": 0.9077163286967208,
+            "ACC": 0.9091494845360832,
+            "F1": 0.9175277831936051,
+            "Brier": 0.9091494845360832,
+            "AUCPR": 1.074388952221967
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": 7.771561172376096e-16,
+            "F1": 1.1102230246251565e-16,
+            "Brier": 5.551115123125783e-16
+          }
+        }
+      },
+      "key_aligned_CopyKAT": {
+        "AUC": 0.9837782221193604,
+        "ACC": 0.9845360824742269,
+        "F1": 0.9859594383775351,
+        "F1_malignant_as_positive": 0.982791586998088,
+        "Brier": 0.9845360824742269,
+        "ordinary_Brier": 0.015463917525773165
+      },
+      "SCTP_on_same_spots_assuming_published_row_order": {
+        "AUC": 0.9832426351437781,
+        "ACC": 0.9705756013745704,
+        "F1": 0.9726710552563336,
+        "F1_malignant_as_positive": 0.9681321237497093,
+        "Brier": 0.9712754802226347,
+        "ordinary_Brier": 0.028724519777365343
+      }
+    },
+    {
+      "slice": "HCC3",
+      "reference_spots": 3695,
+      "malignant_spots": 455,
+      "CopyKAT_present": 3692,
+      "CopyKAT_missing": 3,
+      "CopyKAT_exact_spot_ids_by_row_under_script": 447,
+      "CopyKAT_reference_labels_that_change_after_matching_ids": 719,
+      "SCTP_public_index_ids_matching_reference": 0,
+      "METI_same_position_spot_ids": 3695,
+      "CancerFinder_same_position_spot_ids": 3695,
+      "reconstructed_cache": {
+        "SCTP": {
+          "computed": {
+            "AUC": 0.4465981549314883,
+            "ACC": 0.5607577807848444,
+            "F1": 0.7043177263618146,
+            "F1_malignant_as_positive": 0.14623882167280378,
+            "Brier": 0.5640541716052954,
+            "ordinary_Brier": 0.43594582839470464
+          },
+          "cache": {
+            "AUC": 0.446598154931488,
+            "ACC": 0.5607577807848448,
+            "F1": 0.7043177263618147,
+            "Brier": 0.5640541716052953,
+            "AUCPR": 0.10850085635514262
+          },
+          "cache_minus_computed": {
+            "AUC": -2.7755575615628914e-16,
+            "ACC": 4.440892098500626e-16,
+            "F1": 1.1102230246251565e-16,
+            "Brier": -1.1102230246251565e-16
+          }
+        },
+        "METI": {
+          "computed": {
+            "AUC": 0.3646520146520147,
+            "ACC": 0.516914749661705,
+            "F1": 0.6728971962616822,
+            "F1_malignant_as_positive": 0.07656492498706674,
+            "Brier": 0.5169147496617059,
+            "ordinary_Brier": 0.4830852503382941
+          },
+          "cache": {
+            "AUC": 0.3646520146520147,
+            "ACC": 0.516914749661705,
+            "F1": 0.6728971962616823,
+            "Brier": 0.5169147496617061,
+            "AUCPR": 0.08505242135702536
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": 0.0,
+            "F1": 1.1102230246251565e-16,
+            "Brier": 2.220446049250313e-16
+          }
+        },
+        "CancerFinder": {
+          "computed": {
+            "AUC": 0.553535816035816,
+            "ACC": 0.23193504736129905,
+            "F1": 0.22459016393442624,
+            "F1_malignant_as_positive": 0.239142091152815,
+            "Brier": 0.23193504736130055,
+            "ordinary_Brier": 0.7680649526386994
+          },
+          "cache": {
+            "AUC": 0.553535816035816,
+            "ACC": 0.23193504736129888,
+            "F1": 0.22459016393442624,
+            "Brier": 0.23193504736130066,
+            "AUCPR": 0.1425741828614104
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": -1.6653345369377348e-16,
+            "F1": 0.0,
+            "Brier": 1.1102230246251565e-16
+          }
+        },
+        "copykat": {
+          "computed": {
+            "AUC": 0.5,
+            "ACC": 0.8767605633802817,
+            "F1": 0.9343339587242027,
+            "F1_malignant_as_positive": 0.0,
+            "Brier": 0.876760563380282,
+            "ordinary_Brier": 0.12323943661971806
+          },
+          "cache": {
+            "AUC": 0.5,
+            "ACC": 0.8767605633802815,
+            "F1": 0.9343339587242027,
+            "Brier": 0.8767605633802819,
+            "AUCPR": 0.12420290976629093
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": -2.220446049250313e-16,
+            "F1": 0.0,
+            "Brier": -1.1102230246251565e-16
+          }
+        }
+      },
+      "key_aligned_CopyKAT": {
+        "AUC": 0.5,
+        "ACC": 0.8775731310942578,
+        "F1": 0.9347951529140219,
+        "F1_malignant_as_positive": 0.0,
+        "Brier": 0.877573131094258,
+        "ordinary_Brier": 0.12242686890574189
+      },
+      "SCTP_on_same_spots_assuming_published_row_order": {
+        "AUC": 0.4461573391237845,
+        "ACC": 0.5609425785482124,
+        "F1": 0.70457444869692,
+        "F1_malignant_as_positive": 0.14549288350026357,
+        "Brier": 0.5640896682624854,
+        "ordinary_Brier": 0.4359103317375146
+      }
+    },
+    {
+      "slice": "HCC4",
+      "reference_spots": 3721,
+      "malignant_spots": 1156,
+      "CopyKAT_present": 3714,
+      "CopyKAT_missing": 7,
+      "CopyKAT_exact_spot_ids_by_row_under_script": 839,
+      "CopyKAT_reference_labels_that_change_after_matching_ids": 1294,
+      "SCTP_public_index_ids_matching_reference": 0,
+      "METI_same_position_spot_ids": 3721,
+      "CancerFinder_same_position_spot_ids": 3721,
+      "reconstructed_cache": {
+        "SCTP": {
+          "computed": {
+            "AUC": 0.8576276330965824,
+            "ACC": 0.805428648212846,
+            "F1": 0.8439655172413794,
+            "F1_malignant_as_positive": 0.7416131334760885,
+            "Brier": 0.8058614283811913,
+            "ordinary_Brier": 0.19413857161880865
+          },
+          "cache": {
+            "AUC": 0.8576276330965822,
+            "ACC": 0.8054286482128459,
+            "F1": 0.8439655172413792,
+            "Brier": 0.8058614283811915,
+            "AUCPR": 0.7516170233602466
+          },
+          "cache_minus_computed": {
+            "AUC": -2.220446049250313e-16,
+            "ACC": -1.1102230246251565e-16,
+            "F1": -1.1102230246251565e-16,
+            "Brier": 1.1102230246251565e-16
+          }
+        },
+        "METI": {
+          "computed": {
+            "AUC": 0.7608494034008513,
+            "ACC": 0.7613544746036012,
+            "F1": 0.814922884535223,
+            "F1_malignant_as_positive": 0.6641452344931922,
+            "Brier": 0.7613544746036016,
+            "ordinary_Brier": 0.23864552539639836
+          },
+          "cache": {
+            "AUC": 0.7608494034008513,
+            "ACC": 0.7613544746036017,
+            "F1": 0.8149228845352231,
+            "Brier": 0.761354474603602,
+            "AUCPR": 0.6515614639933813
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": 5.551115123125783e-16,
+            "F1": 1.1102230246251565e-16,
+            "Brier": 3.3306690738754696e-16
+          }
+        },
+        "CancerFinder": {
+          "computed": {
+            "AUC": 0.6465519334668852,
+            "ACC": 0.5159903251814029,
+            "F1": 0.46222753060615107,
+            "F1_malignant_as_positive": 0.5599804544344001,
+            "Brier": 0.5159903251814038,
+            "ordinary_Brier": 0.4840096748185962
+          },
+          "cache": {
+            "AUC": 0.6465519334668852,
+            "ACC": 0.5159903251814033,
+            "F1": 0.46222753060615107,
+            "Brier": 0.515990325181404,
+            "AUCPR": 0.4245767626462363
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": 4.440892098500626e-16,
+            "F1": 0.0,
+            "Brier": 2.220446049250313e-16
+          }
+        },
+        "copykat": {
+          "computed": {
+            "AUC": 0.5645248139667906,
+            "ACC": 0.5533117932148627,
+            "F1": 0.6228688338258696,
+            "F1_malignant_as_positive": 0.4522944866292506,
+            "Brier": 0.5533117932148635,
+            "ordinary_Brier": 0.4466882067851365
+          },
+          "cache": {
+            "AUC": 0.5645248139667906,
+            "ACC": 0.5533117932148621,
+            "F1": 0.6228688338258694,
+            "Brier": 0.5533117932148626,
+            "AUCPR": 0.36795636320140196
+          },
+          "cache_minus_computed": {
+            "AUC": 0.0,
+            "ACC": -5.551115123125783e-16,
+            "F1": -1.1102230246251565e-16,
+            "Brier": -8.881784197001252e-16
+          }
+        }
+      },
+      "key_aligned_CopyKAT": {
+        "AUC": 0.7975523109169064,
+        "ACC": 0.7530963920301562,
+        "F1": 0.791448715032977,
+        "F1_malignant_as_positive": 0.6974595842956121,
+        "Brier": 0.7530963920301567,
+        "ordinary_Brier": 0.24690360796984334
+      },
+      "SCTP_on_same_spots_assuming_published_row_order": {
+        "AUC": 0.8579900495492525,
+        "ACC": 0.8056004308023694,
+        "F1": 0.8439930855661193,
+        "F1_malignant_as_positive": 0.7421428571428571,
+        "Brier": 0.8060340266576234,
+        "ordinary_Brier": 0.19396597334237667
+      }
+    }
+  ],
+  "original_figure_vs_repository": {
+    "bar": "Published Figure 1I, AUC, HCC3, SCTP (red)",
+    "pixel_scale_manually_read_ticks": [
+      1007,
+      1102
+    ],
+    "x_yStart_yEnd_runs": [
+      [
+        618,
+        1030,
+        1103
+      ],
+      [
+        619,
+        1030,
+        1103
+      ],
+      [
+        620,
+        1030,
+        1103
+      ],
+      [
+        621,
+        1030,
+        1103
+      ]
+    ],
+    "approx_relative_height_range": [
+      0.7578947368421053,
+      0.7578947368421053
+    ],
+    "approx_published_bar_height_description": "about 0.76, because of raster/small tick labels; does not provide original numerical precision",
+    "cached_bar_height": 0.446598154931488
+  }
+}
