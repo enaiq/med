@@ -4,7 +4,7 @@
 
 | 工作线 | 公开记录与复算 | 原始出处与仓库复核 |
 |---|---|---|
-| EXELOX 胃癌 III 期试验 | “事件数、全组人数”作为 Fisher 表的两列，逐格重建表 2 的 40/40 个刊载 P 值；以实际患者的“有事件、无事件”两列计算，19/40 与刊载显示相符。贫血、食欲减退、呕吐跨越名义 P=0.05；另有缓解率分母差异。 | [原刊表 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC9017757.1/PMC9017757.1.pdf#page=9) · [分案](exelox/report-zh.md) · [逐格复算](exelox/comparisons.csv) |
+| EXELOX 胃癌 III 期试验 | “事件数、全组人数”作为 Fisher 表的两列，逐格重建表 2 的 40/40 个刊载 P 值；以实际患者的“有事件、无事件”两列计算，19/40 与刊载显示相符。贫血、食欲减退、呕吐跨越名义 P=0.05；另有缓解率分母差异。 | [原刊表 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC9017757.1/PMC9017757.1.pdf#page=9) · [分案](exelox/report-zh.md) · [逐格复算](exelox/comparisons.csv) · [下游病例重分析](exelox/fars-downstream/report-zh.md) |
 | HNF4A 胃癌研究图 3C/D | 六对全景与局部照片的相同组织特征实际缩放 1.264–1.319 倍；按两图各自红线像素长度及 200/50 μm 标签，要求 3.750–4.267 倍。两种染色、三组均出现此差异。 | [原刊图](https://pmc-oa-opendata.s3.amazonaws.com/PMC8185874.1/PMC8185874.1.pdf#page=9) · [分案](hnf4a-figure-scale/report-zh.md) · [配准明细](hnf4a-figure-scale/scale-results.json) |
 | 肿瘤体积与相对体重的源表 | Wang 等补图 S30 的源文件把两种指标列为两块各 72 格的数据，数值逐格相同。S30c 的纵轴为 0.9–1.1，源表所列体重基线值为 179.13–215.55；各列除以自身基线后，PBS 和低剂量组第 14 日均值为 5.640 和 2.485。 | [作者工作簿](https://pmc-oa-opendata.s3.amazonaws.com/PMC12992620.1/41392_2026_2607_MOESM2_ESM.xlsx) · [分案](nanozyme-s30/report-zh.md) · [逐格数据](nanozyme-s30/paired-values.csv) |
 | 中国阿尔茨海默病年度报告 | 2025 年两表列同一标准化患病率的区间上限为每 10 万人 1,043.2 与 10,430.2，死亡点估计相差 30 人；2024 和 2025 年均刊出相同的 DALY 粗率与总量区间组合，其点估计和区间下限反推分母为 14.24 亿和 28.97 亿。 | [2024 中文版](https://www.qk.sjtu.edu.cn/jdcp/CN/abstract/abstract48583.shtml) · [2025 版](https://doi.org/10.1136/gpsych-2024-102020) · [分案](china-alzheimer-reports/report-zh.md) · [复算](china-alzheimer-reports/results.json) |

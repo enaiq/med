@@ -42,6 +42,8 @@ Zhu 等，*Cancer Communications* 2022，42:314–326，[DOI 10.1002/cac2.12278]
 
 截至 2026-12-18 UTC，按 DOI、PMCID、试验简称及具体重建方法检索了 [Blacklight 数据表](https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv)、[Handmer](https://science.caseyhandmer.com/alzheimers/)、[Metascience Observatory 索引](https://metascienceobservatory.org/scaling-forensic-metascience/findings)、[Evidence Guide](https://evidence.guide/paper-checks?scheme=doi&value=10.1002%2Fcac2.12278)、[PubMed](https://pubmed.ncbi.nlm.nih.gov/35212487/)、[Crossref 更正关联](https://api.crossref.org/works?filter=updates:10.1002%2Fcac2.12278&rows=5)及相关网页。查得的会议摘要和正式论文均是试验团队报告；检索词、结果与 PubPeer 访问状态见[记录](sources.json)。
 
+[下游病例重分析附录](fars-downstream/report-zh.md)核对同一试验病例后来用于构建 TRIS 和 FARS 指数时的图文分母与计分字段。
+
 ## 证据边界
 
 40/40 是输出格式上的符合；真实输入与程序仍需研究者的代码或日志确认。正确的患者二分类复算以“病例数”按每人是否发生相应事件解释；对中心、时间或重复事件的调整需另给模型及数据。三项 0.05 比较均是名义、未作多重性调整的探索性结果，不构成三项新确证临床效应。这些差异不复算主要无进展生存终点，不说明个体数据有误，也不能据此判断动机。公开检索有覆盖边界，特别是 PubPeer 直接查询受限。
