@@ -1,0 +1,153 @@
+{
+  "source": {
+    "GSE17538-GPL570": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE17nnn/GSE17538/matrix/GSE17538-GPL570_series_matrix.txt.gz",
+      "source_sha256": "3ddb2fc7cc9b918c86a08f568e89a6c43f62c3e16350137516e4de69e4ac80c8",
+      "bytes": 70165903,
+      "probes": 54675,
+      "probe_order_sha256": "aeb2a0ce6abf2c05fe426c87d8fc515aee9716afdddccb504c26adbeea22fe1e",
+      "human_assays": 238
+    },
+    "GSE17536": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE17nnn/GSE17536/matrix/GSE17536_series_matrix.txt.gz",
+      "source_sha256": "803a797b0af96f14cb7d068ad902902f0ce75482afe84fb4839bd8297ad6f39f",
+      "bytes": 52242943,
+      "probes": 54675,
+      "probe_order_sha256": "aeb2a0ce6abf2c05fe426c87d8fc515aee9716afdddccb504c26adbeea22fe1e",
+      "human_assays": 177
+    },
+    "GSE17537": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE17nnn/GSE17537/matrix/GSE17537_series_matrix.txt.gz",
+      "source_sha256": "b78ffa60f99fad04f0b7aa8712885c873d984628e61482f6525bbc39b8027223",
+      "bytes": 16505588,
+      "probes": 54675,
+      "probe_order_sha256": "aeb2a0ce6abf2c05fe426c87d8fc515aee9716afdddccb504c26adbeea22fe1e",
+      "human_assays": 55
+    }
+  },
+  "comparisons": {
+    "17538_vs_17536": {
+      "shared_accessions": 177,
+      "same_accession_equal_clinical_fields": 177,
+      "same_accession_equal_all_values": 177,
+      "all_cross_pairs": 42126,
+      "all_cross_pairs_equal_by_vector": 177
+    },
+    "17538_vs_17537": {
+      "shared_accessions": 55,
+      "same_accession_equal_clinical_fields": 55,
+      "same_accession_equal_all_values": 55,
+      "all_cross_pairs": 13090,
+      "all_cross_pairs_equal_by_vector": 55
+    },
+    "17536_vs_17537": {
+      "shared_accessions": 0,
+      "same_accession_equal_clinical_fields": 0,
+      "same_accession_equal_all_values": 0,
+      "all_cross_pairs": 9735,
+      "all_cross_pairs_equal_by_vector": 0
+    }
+  },
+  "remaining_parent_rows": 6,
+  "remaining_adenoma": 6,
+  "eligible_nonnegative_DFS": {
+    "GSE17538-GPL570": {
+      "n": 200,
+      "by_stage_I_to_IV": [
+        28,
+        70,
+        75,
+        27
+      ],
+      "recurrence_yes": 55,
+      "male": 102,
+      "age_lt65": 94
+    },
+    "GSE17536": {
+      "n": 145,
+      "by_stage_I_to_IV": [
+        24,
+        55,
+        56,
+        10
+      ],
+      "recurrence_yes": 36,
+      "male": 76,
+      "age_lt65": 62
+    },
+    "GSE17537": {
+      "n": 55,
+      "by_stage_I_to_IV": [
+        4,
+        15,
+        19,
+        17
+      ],
+      "recurrence_yes": 19,
+      "male": 26,
+      "age_lt65": 32
+    }
+  },
+  "eligible_positive_DFS": {
+    "GSE17538-GPL570": {
+      "n": 187,
+      "by_stage_I_to_IV": [
+        28,
+        70,
+        75,
+        14
+      ],
+      "recurrence_yes": 42,
+      "male": 99,
+      "age_lt65": 85
+    },
+    "GSE17536": {
+      "n": 145,
+      "by_stage_I_to_IV": [
+        24,
+        55,
+        56,
+        10
+      ],
+      "recurrence_yes": 36,
+      "male": 76,
+      "age_lt65": 62
+    },
+    "GSE17537": {
+      "n": 42,
+      "by_stage_I_to_IV": [
+        4,
+        15,
+        19,
+        4
+      ],
+      "recurrence_yes": 6,
+      "male": 23,
+      "age_lt65": 23
+    }
+  },
+  "positive_DFS_intersection_of_187_and_145": 145,
+  "positive_DFS_union_of_187_and_145": 187,
+  "minimum_training_overlap_within_reconstruction": 51,
+  "complete_DFS_stratified_lower_bound_training": 47,
+  "unfiltered_stage4_events": {
+    "GSE17538-GPL570": {
+      "4": {
+        "no recurrence": 7,
+        "recurrence": 20
+      }
+    },
+    "GSE17536": {
+      "4": {
+        "no recurrence": 6,
+        "recurrence": 4
+      }
+    },
+    "GSE17537": {
+      "4": {
+        "recurrence": 16,
+        "no recurrence": 1
+      }
+    }
+  }
+}
