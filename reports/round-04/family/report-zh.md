@@ -13,7 +13,7 @@ Wu 等，*Signal Transduction and Targeted Therapy* 2026，11:191，[DOI 10.1038
 
 ### 主要 PFS 风险比的印刷范围
 
-原刊[第 5 页图 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/PMC13194736.1.pdf#page=5)与[第 6 页图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/PMC13194736.1.pdf#page=6)分别是主要 PFS 的生存图和亚组森林图；图 4 的比较是总行，而非其中某个亚组。原刊另有从化疗起始计算的总 PFS（tPFS），其[图 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/41392_2026_2720_Fig3_HTML.jpg)显示另一个区间，本文的对照单位是**从随机分组开始的主要 PFS**。原刊方法列分层 Cox 模型用于估计 HR 和区间，列 log-rank 用于组间比较。
+原刊[第 5 页图 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/PMC13194736.1.pdf#page=5)与[第 8 页图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/PMC13194736.1.pdf#page=8)分别是主要 PFS 的生存图和亚组森林图；图 4 的比较是总行，而非其中某个亚组。原刊另有从化疗起始计算的总 PFS（tPFS），其[图 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/41392_2026_2720_Fig3_HTML.jpg)显示另一个区间，本文的对照单位是**从随机分组开始的主要 PFS**。原刊方法列分层 Cox 模型用于估计 HR 和区间，列 log-rank 用于组间比较。
 
 按通常的对数 Wald 区间，HR 应取两端的几何均值。把两位小数的最宽舍入范围纳入后，0.47–0.99 要求几何均值至少为 **0.6768**；打印成 0.63 的值至多为 **0.635**。0.47–0.86 的几何均值范围约为 **0.6305–0.6410**，与打印为 0.63 的取值范围有交集。[R survival 的区间计算](https://github.com/therneau/survival/blob/master/R/summary.coxph.R)｜[舍入范围复算](verify.py)
 
