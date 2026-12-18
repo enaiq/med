@@ -1,0 +1,22 @@
+{
+  "source_doi": "10.3233/ADR-230024",
+  "figure": "Figure 3, MoCA-BC panel",
+  "estimands": ["sensitivity", "specificity"],
+  "figure_pooled": {
+    "sensitivity": {"rate_ci": [0.866, 0.810, 0.908], "tau2": 0.1856},
+    "specificity": {"rate_ci": [0.823, 0.741, 0.884], "tau2": 0.3021}
+  },
+  "figure_rows": [
+    {"study": "Chen 2016", "education": "7–12", "cutoff": 22, "sensitivity_n": 113, "sensitivity_rate_ci": [0.929, 0.865, 0.969], "specificity_n": 112, "specificity_rate_ci": [0.911, 0.842, 0.956]},
+    {"study": "Chen 2016", "education": "≤6", "cutoff": 19, "sensitivity_n": 63, "sensitivity_rate_ci": [0.873, 0.765, 0.944], "specificity_n": 58, "specificity_rate_ci": [0.810, 0.686, 0.901]},
+    {"study": "Chen 2016", "education": ">12", "cutoff": 24, "sensitivity_n": 88, "sensitivity_rate_ci": [0.898, 0.815, 0.952], "specificity_n": 110, "specificity_rate_ci": [0.909, 0.839, 0.956]},
+    {"study": "Huang 2018", "education": ">12", "cutoff": 24, "sensitivity_n": 188, "sensitivity_rate_ci": [0.899, 0.847, 0.938], "specificity_n": 153, "specificity_rate_ci": [0.686, 0.606, 0.759]},
+    {"study": "Huang 2018", "education": "7–12", "cutoff": 22, "sensitivity_n": 379, "sensitivity_rate_ci": [0.776, 0.730, 0.817], "specificity_n": 285, "specificity_rate_ci": [0.832, 0.783, 0.873]},
+    {"study": "Huang 2018", "education": "≤6", "cutoff": 19, "sensitivity_n": 96, "sensitivity_rate_ci": [0.792, 0.697, 0.868], "specificity_n": 82, "specificity_rate_ci": [0.707, 0.596, 0.803]}
+  ],
+  "huang_2018_s3_rate_reconstruction": {
+    ">12": {"sensitivity": [169, 188], "specificity": [105, 153]},
+    "7–12": {"sensitivity": [286, 368], "specificity": [220, 265]},
+    "≤6": {"sensitivity": [85, 107], "specificity": [72, 102]}
+  }
+}
