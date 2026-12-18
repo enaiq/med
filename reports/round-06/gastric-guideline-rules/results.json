@@ -1,0 +1,305 @@
+{
+  "serum_rule_order": [
+    "2022 CN",
+    "2018 CN",
+    "2022 EN",
+    "2018 EN"
+  ],
+  "serum_truth_table": [
+    {
+      "PGI_at_most_70": true,
+      "PGR_interval": "≤3",
+      "positive": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "PGI_at_most_70": true,
+      "PGR_interval": ">3 and ≤7",
+      "positive": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "PGI_at_most_70": true,
+      "PGR_interval": ">7",
+      "positive": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "PGI_at_most_70": false,
+      "PGR_interval": "≤3",
+      "positive": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "PGI_at_most_70": false,
+      "PGR_interval": ">3 and ≤7",
+      "positive": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "PGI_at_most_70": false,
+      "PGR_interval": ">7",
+      "positive": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "2022_translation_changed_strata": 3,
+  "threshold_alone_changes_two_language_specific_strata": 2,
+  "published_aggregate_control": {
+    "rows": [
+      {
+        "region": "华南",
+        "n": 142,
+        "positive_counts": [
+          9,
+          14
+        ],
+        "published_95_pct": [
+          [
+            3.33,
+            11.74
+          ],
+          [
+            5.92,
+            15.96
+          ]
+        ],
+        "positive_only_in_PGR_le4_7": 5
+      },
+      {
+        "region": "华东",
+        "n": 1668,
+        "positive_counts": [
+          19,
+          121
+        ],
+        "published_95_pct": [
+          [
+            0.73,
+            1.78
+          ],
+          [
+            6.1,
+            8.6
+          ]
+        ],
+        "positive_only_in_PGR_le4_7": 102
+      },
+      {
+        "region": "西南",
+        "n": 175,
+        "positive_counts": [
+          1,
+          11
+        ],
+        "published_95_pct": [
+          [
+            0.08,
+            3.95
+          ],
+          [
+            3.51,
+            11.0
+          ]
+        ],
+        "positive_only_in_PGR_le4_7": 10
+      },
+      {
+        "region": "东北",
+        "n": 203,
+        "positive_counts": [
+          3,
+          16
+        ],
+        "published_95_pct": [
+          [
+            0.48,
+            4.48
+          ],
+          [
+            4.88,
+            12.48
+          ]
+        ],
+        "positive_only_in_PGR_le4_7": 13
+      },
+      {
+        "region": "华北",
+        "n": 162,
+        "positive_counts": [
+          6,
+          46
+        ],
+        "published_95_pct": [
+          [
+            1.67,
+            8.0
+          ],
+          [
+            21.98,
+            35.82
+          ]
+        ],
+        "positive_only_in_PGR_le4_7": 40
+      },
+      {
+        "region": "华中",
+        "n": 32,
+        "positive_counts": [
+          0,
+          0
+        ],
+        "published_95_pct": null,
+        "positive_only_in_PGR_le4_7": 0
+      }
+    ],
+    "n": 2382,
+    "condition_order": [
+      "PGI≤70 ∧ PGR≤3",
+      "PGR≤4.7"
+    ],
+    "positive_counts": [
+      38,
+      208
+    ],
+    "pooled_rates_pct": [
+      "1.60",
+      "8.73"
+    ],
+    "positive_only_in_PGR_le4_7": 170,
+    "percentage_point_difference": "7.14"
+  },
+  "single_lesion_synthetic_WHO": [
+    {
+      "follow_up_product": 60,
+      "EN_annex_literal": [
+        "PR",
+        "SD"
+      ],
+      "CN_annex_literal": [
+        "SD"
+      ],
+      "WHO_1979": [
+        "NC"
+      ]
+    },
+    {
+      "follow_up_product": 50,
+      "EN_annex_literal": [
+        "PR"
+      ],
+      "CN_annex_literal": [
+        "PR",
+        "SD"
+      ],
+      "WHO_1979": [
+        "PR"
+      ]
+    },
+    {
+      "follow_up_product": 40,
+      "EN_annex_literal": [],
+      "CN_annex_literal": [
+        "PR"
+      ],
+      "WHO_1979": [
+        "PR"
+      ]
+    },
+    {
+      "follow_up_product": 125,
+      "EN_annex_literal": [],
+      "CN_annex_literal": [
+        "SD"
+      ],
+      "WHO_1979": [
+        "PD"
+      ]
+    },
+    {
+      "follow_up_product": 130,
+      "EN_annex_literal": [
+        "PD"
+      ],
+      "CN_annex_literal": [
+        "PD"
+      ],
+      "WHO_1979": [
+        "PD"
+      ]
+    }
+  ],
+  "synthetic_SM_threshold": [
+    {
+      "depth_um": 499,
+      "CNp23_ENp218": [
+        "SM1"
+      ],
+      "CNp24": [
+        "SM1"
+      ],
+      "ENp219_within_strict": [
+        "SM1"
+      ],
+      "ENp219_within_inclusive": [
+        "SM1"
+      ],
+      "JGCA_2021_eCuraB_depth_component": true
+    },
+    {
+      "depth_um": 500,
+      "CNp23_ENp218": [],
+      "CNp24": [
+        "SM1"
+      ],
+      "ENp219_within_strict": [
+        "SM2"
+      ],
+      "ENp219_within_inclusive": [
+        "SM1",
+        "SM2"
+      ],
+      "JGCA_2021_eCuraB_depth_component": false
+    },
+    {
+      "depth_um": 501,
+      "CNp23_ENp218": [
+        "SM2"
+      ],
+      "CNp24": [
+        "SM2"
+      ],
+      "ENp219_within_strict": [
+        "SM2"
+      ],
+      "ENp219_within_inclusive": [
+        "SM2"
+      ],
+      "JGCA_2021_eCuraB_depth_component": false
+    }
+  ]
+}
