@@ -1,0 +1,127 @@
+{
+  "sources": {
+    "liu.pdf": {
+      "url": "https://zlfzyj.com/cn/article/pdf/preview/10.3971/j.issn.1000-8578.2023.22.1209.pdf",
+      "doi": "10.3971/j.issn.1000-8578.2023.22.1209",
+      "sha256": "908660b816db1f9b595d7ffd71da7a5b073c8d5c276e158d43147b6926a31ea2",
+      "pages": "PDF page 2 (478) §1.1, §1.3; page 3 (479) Table 1; page 4 (480) Tables 2–3."
+    },
+    "wang.pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8503979.1/PMC8503979.1.pdf",
+      "doi": "10.3779/j.issn.1009-3419.2021.102.29",
+      "sha256": "c008d803f889dfbb303616e0546e76b9edc7cc63ec687d2ac23b60f6902c6bb5",
+      "pages": "PDF page 2, print p.661, §2.1 right column."
+    },
+    "mcwilliams.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3951177.1/PMC3951177.1.xml",
+      "doi": "10.1056/NEJMoa1214726",
+      "sha256": "84cbf8116e44a92980ba2514144b7b9539cc405ff85aacbe6d579faf7629e074",
+      "pages": "Table T2 coefficients and math formula M1 in footnote TFN8; predictive model and validation results."
+    },
+    "meta-cdn2.docx": {
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0009926024006755-mmc2.docx",
+      "doi": "10.1016/j.crad.2024.106788",
+      "sha256": "9e4f223ed9da2e09eb5d638c68b4aa3116addea787cae5ffc084616373a03e41",
+      "pages": "Publisher supplement item 2, table 1/2 row 28 (Liu-2023)."
+    }
+  },
+  "liu": {
+    "nodule_diameter_range_mm": [
+      4,
+      30
+    ],
+    "nodule_count_each": 1,
+    "benign": {
+      "n": 397,
+      "age_mean": 56.13,
+      "age_sample_sd": 11.84,
+      "diameter_mean": 7.13,
+      "diameter_sample_sd": 4.34
+    },
+    "malignant": {
+      "n": 82,
+      "age_mean": 62.1,
+      "age_sample_sd": 11.36,
+      "diameter_mean": 13.62,
+      "diameter_sample_sd": 7.01
+    },
+    "table2_Brock_AUC": {
+      "point": 0.833,
+      "lower": 0.782,
+      "upper": 0.883
+    },
+    "table3": {
+      "Mayo": [
+        "81.71",
+        "67.51",
+        "2.51",
+        "0.27",
+        "34.18",
+        "94.70"
+      ],
+      "VA": [
+        "68.29",
+        "67.55",
+        "2.12",
+        "0.47",
+        "30.43",
+        "91.19"
+      ],
+      "PKUPH": [
+        "69.51",
+        "73.55",
+        "2.63",
+        "0.41",
+        "35.19",
+        "92.11"
+      ],
+      "Brock": [
+        "80.49",
+        "74.31",
+        "3.13",
+        "0.26",
+        "39.29",
+        "94.86"
+      ]
+    },
+    "table3_printed_row_order": [
+      "Sensitivity (%)",
+      "Specificity (%)",
+      "PPV",
+      "NPV",
+      "+LR (%)",
+      "−LR (%)"
+    ]
+  },
+  "mcwilliams": {
+    "full_with_spiculation": {
+      "intercept": -6.7892,
+      "age": 0.0287,
+      "female": 0.6011,
+      "family": 0.2961,
+      "emphysema": 0.2953,
+      "diameter": -5.3854,
+      "nonsolid": -0.1276,
+      "partsolid": 0.377,
+      "upper": 0.6581,
+      "count": -0.0824,
+      "spic": 0.7729
+    },
+    "simple_with_spiculation": {
+      "intercept": -6.6144,
+      "female": 0.6467,
+      "diameter": -5.5537,
+      "upper": 0.6009,
+      "spic": 0.9309
+    },
+    "nodule_center": 1.58113883,
+    "nodule_scale": 10,
+    "nodule_exponent": -0.5,
+    "age_center": 62,
+    "count_center": 4,
+    "external_BCCA_validation": {
+      "simple_no_spiculation": 0.96,
+      "full_no_spiculation": 0.97
+    }
+  }
+}

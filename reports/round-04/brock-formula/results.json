@@ -1,0 +1,199 @@
+{
+  "categorical_total_span_logit": 3.1281000000000003,
+  "categorical_total_span_mm_equivalent": 0.5808482192594794,
+  "age_per_mm_equivalent": 0.0053292234560106955,
+  "point_values_bound": {
+    "difference_mean_lower_mm": 6.458184535967615,
+    "difference_variance_upper_mm2": 69.3798076349732,
+    "mm_gap_over_categorical_span": 5.877336316708136,
+    "AUC_high_score_malignant_upper": 0.6676085293499958
+  },
+  "conservative_rounded_means_and_sds": {
+    "difference_mean_lower_mm": 6.448131243733056,
+    "difference_variance_upper_mm2": 69.4952060049641,
+    "mm_gap_over_categorical_span": 5.8672830244735765,
+    "AUC_high_score_malignant_upper": 0.6687361575724831
+  },
+  "printed_high_score_AUC": {
+    "point": 0.833,
+    "lower": 0.782,
+    "upper": 0.883
+  },
+  "synthetic_inputs_example_percent": [
+    {
+      "d_mm": 4,
+      "original_2b": 0.1439527182567487,
+      "as_printed_2023": 2.710738524215107e-10,
+      "original_1b": 0.133912344934446,
+      "as_printed_2021": 3.017432212420979e-11
+    },
+    {
+      "d_mm": 8,
+      "original_2b": 1.71578085939974,
+      "as_printed_2023": 1.1958855451033478e-19,
+      "original_1b": 1.7251491499386924,
+      "as_printed_2021": 6.790042079746119e-21
+    },
+    {
+      "d_mm": 12,
+      "original_2b": 5.006316204556597,
+      "as_printed_2023": 5.275839865069101e-29,
+      "original_1b": 5.20034618950681,
+      "as_printed_2021": 1.5279439006093603e-30
+    }
+  ],
+  "table3_reconstruction": {
+    "Mayo": {
+      "TP": 67,
+      "FN": 15,
+      "TN": 268,
+      "FP": 129,
+      "calc_formatted": {
+        "sensitivity_percent": "81.71",
+        "specificity_percent": "67.51",
+        "LR+": "2.51",
+        "LR-": "0.27",
+        "PPV_percent": "34.18",
+        "NPV_percent": "94.70"
+      },
+      "printed_row_order": [
+        "Sensitivity (%)",
+        "Specificity (%)",
+        "PPV",
+        "NPV",
+        "+LR (%)",
+        "−LR (%)"
+      ],
+      "printed_values": [
+        "81.71",
+        "67.51",
+        "2.51",
+        "0.27",
+        "34.18",
+        "94.70"
+      ],
+      "specificity_matches": true
+    },
+    "VA": {
+      "TP": 56,
+      "FN": 26,
+      "TN": 269,
+      "FP": 128,
+      "calc_formatted": {
+        "sensitivity_percent": "68.29",
+        "specificity_percent": "67.76",
+        "LR+": "2.12",
+        "LR-": "0.47",
+        "PPV_percent": "30.43",
+        "NPV_percent": "91.19"
+      },
+      "printed_row_order": [
+        "Sensitivity (%)",
+        "Specificity (%)",
+        "PPV",
+        "NPV",
+        "+LR (%)",
+        "−LR (%)"
+      ],
+      "printed_values": [
+        "68.29",
+        "67.55",
+        "2.12",
+        "0.47",
+        "30.43",
+        "91.19"
+      ],
+      "specificity_matches": false
+    },
+    "PKUPH": {
+      "TP": 57,
+      "FN": 25,
+      "TN": 292,
+      "FP": 105,
+      "calc_formatted": {
+        "sensitivity_percent": "69.51",
+        "specificity_percent": "73.55",
+        "LR+": "2.63",
+        "LR-": "0.41",
+        "PPV_percent": "35.19",
+        "NPV_percent": "92.11"
+      },
+      "printed_row_order": [
+        "Sensitivity (%)",
+        "Specificity (%)",
+        "PPV",
+        "NPV",
+        "+LR (%)",
+        "−LR (%)"
+      ],
+      "printed_values": [
+        "69.51",
+        "73.55",
+        "2.63",
+        "0.41",
+        "35.19",
+        "92.11"
+      ],
+      "specificity_matches": true
+    },
+    "Brock": {
+      "TP": 66,
+      "FN": 16,
+      "TN": 295,
+      "FP": 102,
+      "calc_formatted": {
+        "sensitivity_percent": "80.49",
+        "specificity_percent": "74.31",
+        "LR+": "3.13",
+        "LR-": "0.26",
+        "PPV_percent": "39.29",
+        "NPV_percent": "94.86"
+      },
+      "printed_row_order": [
+        "Sensitivity (%)",
+        "Specificity (%)",
+        "PPV",
+        "NPV",
+        "+LR (%)",
+        "−LR (%)"
+      ],
+      "printed_values": [
+        "80.49",
+        "74.31",
+        "3.13",
+        "0.26",
+        "39.29",
+        "94.86"
+      ],
+      "specificity_matches": true
+    }
+  },
+  "source_verification": {
+    "liu_pages_formula_diameters_ages_aucs_and_labels": true,
+    "wang_untransformed_mm": true,
+    "mcwilliams_mathml_sha": true,
+    "meta_supplement_rows": [
+      [
+        "28",
+        "Liu-2023",
+        "China",
+        "479",
+        "298",
+        "181",
+        "57.15±11.96",
+        "479",
+        "8.24±5.47",
+        "≥4mm，≤30mm",
+        "solitary",
+        "non/part/solid",
+        "Coincidental "
+      ],
+      [
+        "28",
+        "Liu-2023",
+        "0.833（0.782-0.883）",
+        "full model"
+      ]
+    ]
+  }
+}

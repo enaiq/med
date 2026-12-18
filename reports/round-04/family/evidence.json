@@ -1,0 +1,194 @@
+{
+  "case": "FAMILY",
+  "doi": "10.1038/s41392-026-02720-6",
+  "pmid": "42168151",
+  "pmcid": "PMC13194736",
+  "check_utc": "2026-12-18",
+  "primary_artifacts": {
+    "article_xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/PMC13194736.1.xml",
+      "bytes": 151483,
+      "sha256": "e8271aa49ab24c47e795936f0ad146a1e84a5f4c90a0871089694d1425bb3610"
+    },
+    "article_pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/PMC13194736.1.pdf",
+      "bytes": 2105179,
+      "sha256": "c5a32c0087e065f02810bedb0218812b87aa0a839885c356714644a62491103a"
+    },
+    "protocol_with_sap": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/41392_2026_2720_MOESM3_ESM.pdf",
+      "bytes": 612625,
+      "sha256": "1dfb4d91938b1e8a57ae544b9bfa8e250200b7ff8860e03eb1994f6b1054db68"
+    },
+    "KM_Fig2": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/41392_2026_2720_Fig2_HTML.jpg",
+      "bytes": 48552,
+      "sha256": "f17c1add73a79e41c7a731ce759aece3c8752436df290a02349c6af5fef2bcd4"
+    },
+    "forest_Fig4": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13194736.1/41392_2026_2720_Fig4_HTML.jpg",
+      "bytes": 122636,
+      "sha256": "8bebd546c59d65ebde2f2ee8b853d333a9732c1b976f37220f160f8a187d99f1"
+    }
+  },
+  "sources_other": {
+    "trial": "https://clinicaltrials.gov/study/NCT04263298",
+    "journal": "https://www.nature.com/sigtrans/journal-information",
+    "wald_reference": "https://github.com/therneau/survival/blob/master/R/summary.coxph.R",
+    "binomial_reference": "https://stat.ethz.ch/R-manual/R-patched/library/stats/html/binom.test.html"
+  },
+  "source_fields": {
+    "cohort_n": [
+      105,
+      105
+    ],
+    "cutoff_text": "March 1, 2025",
+    "pfs_events": [
+      80,
+      90
+    ],
+    "pfs_hr_from_abstract_results_discussion_Table2_Fig2": [
+      0.63,
+      0.47,
+      0.99,
+      0.003
+    ],
+    "pfs_hr_from_Fig4_Overall": [
+      0.63,
+      0.47,
+      0.86,
+      0.003
+    ],
+    "pfs_methods": "Stratified Cox proportional hazards model for HR & CI; log-rank between groups; stratification factor ET sensitivity in randomization. R 4.2.2.",
+    "pfs_source_locations": "Abstract; PDF pages 2 (result text), 5 (Fig 2), 6 (Fig 4), 7 (Table 2); Fig 4 transcription manually verified.",
+    "proportion_ci_prespecified": "Clopper–Pearson for ORR and CBR, Supplementary Appendix-Protocol PDF pages 11 and 32 (locate ORR and CBR).",
+    "proportion_fields": [
+      {
+        "outcome": "ORR",
+        "arm": "Fulvestrant",
+        "events": 12,
+        "n": 105,
+        "published_95_pct": [
+          5.2,
+          17.6
+        ]
+      },
+      {
+        "outcome": "ORR",
+        "arm": "Capecitabine",
+        "events": 8,
+        "n": 105,
+        "published_95_pct": [
+          2.5,
+          12.8
+        ]
+      },
+      {
+        "outcome": "CBR",
+        "arm": "Fulvestrant",
+        "events": 101,
+        "n": 105,
+        "published_95_pct": [
+          92.5,
+          99.9
+        ]
+      },
+      {
+        "outcome": "CBR",
+        "arm": "Capecitabine",
+        "events": 92,
+        "n": 105,
+        "published_95_pct": [
+          81.2,
+          94
+        ]
+      }
+    ],
+    "fig4_ki67": {
+      "first_row_n": [
+        79,
+        74
+      ],
+      "first_row_in_Fig4": "≤20%",
+      "first_row_in_Table1": "≥20%",
+      "second_row_n": [
+        26,
+        31
+      ],
+      "second_row_label": "<20%"
+    }
+  },
+  "novelty": {
+    "date_utc": "2026-12-18",
+    "tokens": [
+      "10.1038/s41392-026-02720-6",
+      "s41392-026-02720-6",
+      "PMC13194736",
+      "NCT04263298"
+    ],
+    "sources": [
+      {
+        "source": "Handmer Alzheimer investigation",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "sha256": "ff165e7cd8e96822d208cd2d8ee2608e6bd76288196fdb1f319be042fd31a414",
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "Blacklight RNG paper list",
+        "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+        "sha256": "b885a8e1ece0b5789f99e44347743cffccbcb5ef58812b45375a1f444bd3d0b7",
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "Metascience Observatory findings landing HTML",
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "sha256": "8d563005139c183cd9cc66b05e413cc694cb82d9ff3d39b43d4ec7f40fd08d05",
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "Evidence Guide approved-count endpoint; positive control then target DOI",
+        "url": "https://api.evidence.guide/checks/v1/public/identifier-counts?id=doi%3A10.3389%2Ffpls.2023.932923&id=doi%3A10.1038%2Fs41392-026-02720-6",
+        "counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "source": "Crossref works updated by DOI filter",
+        "url": "https://api.crossref.org/works?filter=updates:10.1038%2Fs41392-026-02720-6&rows=5",
+        "total_results": 0
+      },
+      {
+        "source": "PubMed CommentsCorrections",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42168151&retmode=xml",
+        "n_comments_corrections": 0
+      },
+      {
+        "source": "PubPeer direct page; no negative result inferred",
+        "url": "https://pubpeer.com/search?q=10.1038%2Fs41392-026-02720-6",
+        "status": "Public web shell only; no conclusive API result"
+      }
+    ],
+    "queries": [
+      "FAMILY fulvestrant capecitabine correction 0.99 0.86 trial",
+      "s41392-026-02720-6 correction PubPeer FAMILY",
+      "NCT04263298 0.47 confidence mismatch correction"
+    ],
+    "search_notes": "Original articles, registry, and recaps were returned; no returned account discussed the direct conflict or binomial CI differences."
+  }
+}

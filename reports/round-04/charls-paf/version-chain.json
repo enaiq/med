@@ -1,0 +1,78 @@
+{
+  "checked_utc": "2026-12-18",
+  "sources": {
+    "old_lancet": {
+      "url": "https://www.patientenportal.bayern.de/wp-content/uploads/2024/05/Lancet-2020.pdf",
+      "sha256": "daec5b004b26b3549188afae17288d594897630c575c7e0f032b718556c99b3b",
+      "bytes": 746724,
+      "locator": "Archived publisher-format page 417/PDF page 5; visually verified against raster."
+    },
+    "updated_lancet": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7392084.1/PMC7392084.1.pdf",
+      "sha256": "e0d8c95a4a91e7e4d3da369932d9180aa5e227f62db7c017820774a8ecc4cad3",
+      "bytes": 1846853,
+      "locator": "PMC publisher-format Table 1 PDF page 6, journal page 417; visually checked against extracted XML."
+    },
+    "updated_lancet_xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7392084.1/PMC7392084.1.xml",
+      "sha256": "2a32903043763f52cf1c38befd7ddc8814da7c00ba4bf94123af851bd8389e8a",
+      "bytes": 470020,
+      "locator": "Current PMC Table 1 (tbl1)."
+    },
+    "new_comparison": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12329568.1/PMC12329568.1.pdf",
+      "sha256": "9ca87af81bef4956dccc4a1df85eada33c0b5f2596a7ef02a8dafed0be7b3abb",
+      "bytes": 246681,
+      "locator": "2025 article page 4, Table 2."
+    },
+    "new_comparison_xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12329568.1/PMC12329568.1.xml",
+      "sha256": "085f744bac329bc165871d412285f5c8294d4d7b99a251be276184ec838f6d83",
+      "bytes": 115611,
+      "locator": "Table alz70542-tbl-0002."
+    },
+    "erratum_pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=37777334&retmode=xml",
+      "sha256": "d7870c60ccd8ddb0072cacf54174c158c8cb0a134fe5f0cacf1a536db8870397",
+      "bytes": 2450,
+      "locator": "PubMed erratum for PMID 32738937."
+    }
+  },
+  "erratum_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695677/",
+  "data": {
+    "Social isolation": {
+      "old_lancet_prevalence_communality_unweighted_paf_percent": [
+        "17.7",
+        "55.2",
+        "9.6"
+      ],
+      "corrected_lancet_prevalence_communality_unweighted_paf_percent": [
+        "11.0",
+        "28.1",
+        "4.2"
+      ],
+      "zhou_table2_lancet_prevalence_percent": "17.7",
+      "zhou_table2_charls_prevalence_percent": "6.6",
+      "published_china_minus_world_difference_pp": "-11.1",
+      "using_corrected_china_minus_world_difference_pp": "-4.4"
+    },
+    "Physical inactivity": {
+      "old_lancet_prevalence_communality_unweighted_paf_percent": [
+        "11.0",
+        "28.1",
+        "4.2"
+      ],
+      "corrected_lancet_prevalence_communality_unweighted_paf_percent": [
+        "17.7",
+        "55.2",
+        "9.6"
+      ],
+      "zhou_table2_lancet_prevalence_percent": "11.0",
+      "zhou_table2_charls_prevalence_percent": "66.7",
+      "published_china_minus_world_difference_pp": "55.7",
+      "using_corrected_china_minus_world_difference_pp": "49.0"
+    }
+  },
+  "prior_actual_lancet_audit": "https://academicaudit.site/audits/nutr-pmc7392084/",
+  "scope": "Comparison of later Zhou 2025 table with the old and corrected version of its cited external source. Does not audit Lancet's corrected unweighted PAF calculation."
+}
