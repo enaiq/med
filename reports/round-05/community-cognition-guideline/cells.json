@@ -1,0 +1,61 @@
+{
+  "sources": {
+    "guideline": "g25",
+    "chin": "c13",
+    "pang": "p23"
+  },
+  "guideline": {
+    "printed_page": "1475–1476",
+    "self_AD8_minimum_score_for_staff_MoCA": 2,
+    "figure_1_normal_branch": "AD8 < 2",
+    "recommendation_4_normal_definition": "AD8 < 2 且 MoCA = 30",
+    "recommendation_3_percentages": {
+      "MoCA_test_reduction_range": [50, 70],
+      "per_screen_cost_reduction": 42,
+      "cost_per_confirmed_case_reduction": 37
+    }
+  },
+  "chin": {
+    "location": "Table 3; Study Population",
+    "counts": {
+      "normal": 73,
+      "MCI": 27,
+      "AD": 78
+    },
+    "any_impairment_vs_normal": [
+      {"cutoff": 1, "sensitivity_pct": 85, "specificity_pct": 74, "ppv_pct": 82, "npv_pct": 78},
+      {"cutoff": 2, "sensitivity_pct": 73, "specificity_pct": 80, "ppv_pct": 84, "npv_pct": 67},
+      {"cutoff": 3, "sensitivity_pct": 59, "specificity_pct": 85, "ppv_pct": 85, "npv_pct": 59}
+    ],
+    "MCI_vs_normal": [
+      {"cutoff": 1, "sensitivity_pct": 84, "specificity_pct": 65, "ppv_pct": 78, "npv_pct": 74},
+      {"cutoff": 2, "sensitivity_pct": 67, "specificity_pct": 78, "ppv_pct": 81, "npv_pct": 62},
+      {"cutoff": 3, "sensitivity_pct": 55, "specificity_pct": 83, "ppv_pct": 82, "npv_pct": 56}
+    ]
+  },
+  "pang": {
+    "location": "pp. 5–6; Figure 3A–B",
+    "observed_prevalence_counts": [45, 918],
+    "scenario_n": 1905,
+    "PFQ_first_step": {
+      "duration_seconds": 10,
+      "sensitivity_pct": 48.2,
+      "specificity_pct": 52.4,
+      "pictured_cases": 93,
+      "pictured_non_cases": 1812,
+      "enter_second_step": 907,
+      "enter_second_step_true_positive": 45,
+      "enter_second_step_false_positive": 862
+    },
+    "single_stage": [
+      {"test": "MoCA", "duration_minutes": 10, "cases": 49, "non_cases": 1856, "sensitivity_pct": 91.1, "specificity_pct": 85.8, "printed_tp": 45, "printed_fp": 257, "printed_further_evaluation": 302, "printed_hours": 317.5},
+      {"test": "MMSE", "duration_minutes": 10, "cases": 56, "non_cases": 1849, "sensitivity_pct": 80.0, "specificity_pct": 93.7, "printed_tp": 45, "printed_fp": 114, "printed_further_evaluation": 159, "printed_hours": 317.5},
+      {"test": "AMT", "duration_minutes": 8, "cases": 60, "non_cases": 1845, "sensitivity_pct": 75.6, "specificity_pct": 92.8, "printed_tp": 45, "printed_fp": 130, "printed_further_evaluation": 175, "printed_hours": 254.0}
+    ],
+    "second_stage_after_PFQ": [
+      {"test": "MoCA", "duration_minutes": 10, "sensitivity_pct": 92.7, "specificity_pct": 85.9, "printed_tp": 45, "printed_fp": 122, "printed_further_evaluation": 167, "printed_hours": 156.5},
+      {"test": "MMSE", "duration_minutes": 10, "sensitivity_pct": 82.9, "specificity_pct": 93.8, "printed_tp": 45, "printed_fp": 53, "printed_further_evaluation": 98, "printed_hours": 156.5},
+      {"test": "AMT", "duration_minutes": 8, "sensitivity_pct": 85.7, "specificity_pct": 88.4, "printed_tp": 45, "printed_fp": 100, "printed_further_evaluation": 145, "printed_hours": 126.2}
+    ]
+  }
+}
