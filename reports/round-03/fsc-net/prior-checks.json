@@ -1,0 +1,70 @@
+{
+  "checked_utc": "2026-12-18",
+  "scope": "Published Figure 6 unnormalised counts versus PubMed abstract and official ISIC/HAM label counts; on December 18, 2026.",
+  "identifiers": [
+    "10.7507/1001-5515.202604067",
+    "42656116",
+    "PMC13519823"
+  ],
+  "sources": [
+    {
+      "name": "PubMed bibliographic record and correction links",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42656116&retmode=xml",
+      "observed_http": 200,
+      "observed_bytes": 19804,
+      "sha256": "651c1b98af16deb7af5b5672fbb6ab0eb1717bbb4f02f52db7eb0195f329ffac",
+      "observed_country": "China",
+      "observed_CommentsCorrections_elements": 0
+    },
+    {
+      "name": "Official ISIC data releases",
+      "url": "https://challenge.isic-archive.com/data/",
+      "scope": "Official release class totals for the 2018 task 3 and 2019 training label files; file hashes and class orders are documented in source-data.json."
+    },
+    {
+      "name": "Evidence Guide",
+      "url": "https://api.evidence.guide/checks/v1/public/identifier-counts?id=doi%3A10.7507%2F1001-5515.202604067&id=pmid%3A42656116",
+      "observed_approved_counts_for_target": [
+        0,
+        0
+      ],
+      "scope": "Public, approved checks only; queried DOI and PMID, order as in URL."
+    },
+    {
+      "name": "Blacklight published seeded-data list",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "observed_bytes": 472191,
+      "sha256": "b885a8e1ece0b5789f99e44347743cffccbcb5ef58812b45375a1f444bd3d0b7",
+      "observed_exact_DOI_found": false,
+      "scope": "Specific published list, not all of Blacklight's research."
+    },
+    {
+      "name": "Metascience Observatory public findings",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "observed_http": 200,
+      "observed_exact_DOI_in_landing_HTML": false,
+      "scope": "Landing page and supplemental site-restricted web search; not an exhaustive search of all studies."
+    },
+    {
+      "name": "PubPeer public search and web index",
+      "url": "https://pubpeer.com/search?q=10.7507%2F1001-5515.202604067",
+      "observation": "Search HTML exposed a client-side shell; indexed DOI/title/PMID searches returned no pertinent public comments. The complete live comment database was not independently verified."
+    },
+    {
+      "name": "Crossref DOI query",
+      "url": "https://api.crossref.org/works/10.7507/1001-5515.202604067",
+      "observed_http": 404,
+      "scope": "Not used to establish correction status."
+    },
+    {
+      "name": "Indexed searches",
+      "queries": [
+        "\"10.7507/1001-5515.202604067\" site:pubpeer.com",
+        "(\"10.7507/1001-5515.202604067\" OR \"42656116\") site:blacklight.science OR site:metascienceobservatory.org",
+        "\"可学习频率与多尺度空间协同增强的轻量化皮肤癌分类网络\" (\"更正\" OR \"勘误\" OR \"质疑\" OR \"撤稿\")",
+        "\"Synergistic learnable frequency\" FSC-Net Zhuang correction confusion matrices PubPeer"
+      ],
+      "observation": "No indexed focused correction or prior comment on the reconstructed figure/table quantities was found in these searches."
+    }
+  ]
+}

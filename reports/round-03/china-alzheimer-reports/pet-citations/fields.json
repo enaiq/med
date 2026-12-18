@@ -1,0 +1,135 @@
+{
+  "date_utc": "2026-12-18",
+  "sources": {
+    "ren2021rich.html": {
+      "url": "https://www.qk.sjtu.edu.cn/jdcp/article/2021/1671-2870/1671-2870-20-04-317.shtml",
+      "locators": "Aβ-PET section; ref.20, Chandra 2019",
+      "sha256": "2bd9e066c761b37e7a6e6d92acd710d7fbd2db713d70e8f3d82afa474e210fd7",
+      "bytes": 502258
+    },
+    "wang2024rich.html": {
+      "url": "https://www.qk.sjtu.edu.cn/jdcp/article/2024/1671-2870/1671-2870-23-03-219.shtml",
+      "locators": "§3.1.2.1, ref.33, Chandra 2019",
+      "sha256": "f4fa96b3caa9f69009827e0b82804e9afdb5c215bd0b1fece676deb1304cc2e4",
+      "bytes": 1383015
+    },
+    "chandra.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6864887.1/PMC6864887.1.xml",
+      "locators": "table hbm24782-tbl-0005, body Aβ tracers; locate Bruck/Ong/Wolk in conversion-to-AD paragraphs",
+      "sha256": "69a3174c78eaa39ef415ddd4fac0497e58c74288964238ad4f76d37ea3fa538a",
+      "bytes": 327989
+    },
+    "ma.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4602781.1/PMC4602781.1.xml",
+      "locators": "Abstract; methods; PMID 25501055, correction PMID 25803735",
+      "sha256": "cd1c59eb4b03efd69bc72c1291c2648b40acc77e938c081786f4582938edb746",
+      "bytes": 120700
+    },
+    "key-cohorts.xml": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24970906,29799984,23801168,25501055&retmode=xml",
+      "locators": "PMID 24970906, 29799984, 23801168: enrolment and follow-up. PMID 25501055: index and correction links.",
+      "sha256": "7ee394c075f0e85ff655b5f7b83acfcfa869353a9278f1c1b0f010ad6c74fa44",
+      "bytes": 91297
+    },
+    "applicant2025.pdf": {
+      "url": "https://www.nhsa.gov.cn/attach/Ypsn2025/YPSW202500407/YPSW202500407.pdf",
+      "locators": "PDF p.1 applicant and product; p.2 labelled scope; pp.7–8 cited guideline row. A filing, not an agency conclusion.",
+      "sha256": "fa0bebc89653ac3979d428cb162afe69ff95d47e28a164961d0f50ae707b780b",
+      "bytes": 1978268
+    }
+  },
+  "documents": {
+    "Ren2021": {
+      "doi": "10.16150/j.1671-2870.2021.04.001",
+      "clinical_diagnosis_sensitivity_percent": [
+        80,
+        100
+      ],
+      "clinical_diagnosis_specificity_percent": [
+        66,
+        96
+      ],
+      "cites": "Chandra2019, reference 20"
+    },
+    "Wang2024": {
+      "doi": "10.16150/j.1671-2870.2024.03.001",
+      "target": "progression to AD among nondemented people; discussion extends to preclinical AD",
+      "sensitivity_percent_up_to": 95,
+      "specificity_percent_less_than": 60,
+      "cites": "Chandra2019, reference 33"
+    },
+    "Chandra2019": {
+      "doi": "10.1002/hbm.24782",
+      "table_5": {
+        "AD_vs_healthy_sensitivity_percent": [
+          80,
+          100
+        ],
+        "AD_vs_healthy_specificity_percent": [
+          66,
+          96
+        ],
+        "neuropathology_sensitivity_percent": [
+          91,
+          97.9
+        ],
+        "neuropathology_specificity_percent": [
+          90,
+          100
+        ]
+      },
+      "progression_examples_at_baseline": {
+        "Bruck2013": {
+          "population": "MCI",
+          "n": 29,
+          "pmid": "23801168"
+        },
+        "Ong2015": {
+          "population": "MCI",
+          "n": 45,
+          "pmid": "24970906"
+        },
+        "Wolk2018": {
+          "population": "amnestic MCI",
+          "n": 232,
+          "pmid": "29799984"
+        }
+      }
+    },
+    "Ong2015_two_years": {
+      "population": "MCI",
+      "tracer": "18F-florbetaben",
+      "n": 45,
+      "baseline_positive": 24,
+      "progressed_in_positive": 18,
+      "progressed_in_negative": 2
+    },
+    "Ma2014_comparator": {
+      "doi": "10.1097/MD.0000000000000150",
+      "role": "Separately identified comparator, not Wang2024 ref.33",
+      "tracer": "11C-PIB",
+      "baseline_population": "MCI",
+      "studies": 11,
+      "participants": 352,
+      "sensitivity_percent": 94.7,
+      "specificity_percent": 57.2,
+      "erratum": "https://pubmed.ncbi.nlm.nih.gov/25803735/ (title)"
+    },
+    "NHSA_hosted_applicant_filing": {
+      "submitted": "2025-07-19",
+      "product": "18F-florbetaben",
+      "pages_7_8_guidance_row_sensitivity_percent": 95,
+      "specificity_in_that_row": null,
+      "page_2": "Label limitations reproduced: predictive use for progression and treatment response listed as unestablished."
+    }
+  },
+  "prior_checks": {
+    "targets": "Chinese-language source reports, specific bibliographic and downstream claim",
+    "web_terms": [
+      "10.16150/j.1671-2870.2024.03.001 + Chandra + 95% + 误引 / 错误 / PubPeer",
+      "2021 and 2024 report titles together + 灵敏度 特异度 质疑",
+      "2024 report title + 先通 + 95% + 特异度 + 更正"
+    ],
+    "notes": "No prior critique specifically tracing this two-edition citation change and the applicant field found in returned results. A 2021 release from the team at https://www.shsmu.edu.cn/ygc/info/1072/5963.htm already used 95% and <60%; this report does not claim these numbers first appeared in 2024. The 2021 peer-reviewed publication is different from its accompanying public release. No claim of exhaustive priority."
+  }
+}

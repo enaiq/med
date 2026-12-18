@@ -1,0 +1,157 @@
+{
+  "article": "EXELOX",
+  "doi": "10.1002/cac2.12278",
+  "pmid": "35212487",
+  "pmcid": "PMC9017757",
+  "registration": "NCT02395640",
+  "source_date_utc": "2026-12-18",
+  "primary_artifacts": {
+    "xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9017757.1/PMC9017757.1.xml",
+      "bytes": 119295,
+      "sha256": "20e1ad7aefd151c6f611ddc523deca69b29df06ca13e6ee5504c859a36118f04"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9017757.1/PMC9017757.1.pdf",
+      "bytes": 1129591,
+      "sha256": "22322eeac00336e7ce81c831c4587ddc51a24cfae3d5add5ceff74b887011fbe"
+    },
+    "supplement_s4": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9017757.1/CAC2-42-314-s002.docx",
+      "bytes": 1731024,
+      "sha256": "f5d3f0eed774fb055b71e9914c9efb28cd09dcdc75f9d2c7c231072992b10445"
+    },
+    "protocol": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9017757.1/CAC2-42-314-s001.doc",
+      "bytes": 318976,
+      "sha256": "f9fd57d266e1f17933e183e89aea15a8a6a9c8eade082b9b499f42b3b6add6f6"
+    }
+  },
+  "other_primary_sources": {
+    "registry": "https://clinicaltrials.gov/study/NCT02395640",
+    "conference_2021": "https://ascopubs.org/doi/10.1200/JCO.2021.39.15_suppl.4014",
+    "journal": "https://spj.science.org/doi/10.1002/cac2.12168",
+    "publisher": "https://spj.science.org/doi/10.1002/cac2.12278"
+  },
+  "definitions": {
+    "table2": "published page 322, PDF page 9, XML table cac212278-tbl-0002",
+    "units": "cases (%) within the per-protocol set, XELOX n=213; EOX n=215",
+    "binary_table": "Rows are treatment arms [x,n-x] and [y,m-y].",
+    "alternative_table": "Rows are [x,n] and [y,m]; first column = events, second column = full group size.",
+    "matches": "An equality is assessed at the paper's three decimal places, or by the exact reported inequality (<0.001). A displayed 0.001 is treated as equality. All 40 cells in the table are included. Three all-zero-event rows yield no defined Pearson chi-square; conditional Fisher returns 1 by degeneracy.",
+    "scope": "Candidate alternative discovered while examining several rows; it was not preregistered. Crosschecks also use a second outcome in Suppl. Table S4 and an earlier conference abstract."
+  },
+  "outcomes": {
+    "supplement_s4_pp": {
+      "xe_cr": 3,
+      "xe_pr": 80,
+      "eo_cr": 1,
+      "eo_pr": 101,
+      "n_xe": 213,
+      "n_eo": 215,
+      "two_eo_patients_without_response_evaluation": true
+    },
+    "abstract_arm_sizes": [
+      222,
+      226
+    ],
+    "abstract_response_pct": [
+      37.4,
+      45.1
+    ],
+    "results_label_ITT_response_pct": [
+      39,
+      47.4
+    ],
+    "response_p": 0.291,
+    "asco_dose_reductions": {
+      "xe": [
+        75,
+        213
+      ],
+      "eo": [
+        120,
+        215
+      ],
+      "p": 0.009
+    }
+  },
+  "prior_check": {
+    "date": "2026-12-18",
+    "tokens": [
+      "10.1002/cac2.12278",
+      "cac2.12278",
+      "PMC9017757",
+      "EXELOX"
+    ],
+    "resources": [
+      {
+        "source": "Handmer Alzheimer investigation",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "sha256": "ff165e7cd8e96822d208cd2d8ee2608e6bd76288196fdb1f319be042fd31a414",
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "Blacklight RNG paper list",
+        "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+        "sha256": "b885a8e1ece0b5789f99e44347743cffccbcb5ef58812b45375a1f444bd3d0b7",
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "Metascience Observatory findings landing HTML",
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "sha256": "757d57c22ced5f1f2ac822136a02b7441e1fd8f6675d71bdf89cea33587d8830",
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "Evidence Guide approved-count endpoint; positive control then target DOI",
+        "url": "https://api.evidence.guide/checks/v1/public/identifier-counts?id=doi%3A10.3389%2Ffpls.2023.932923&id=doi%3A10.1002%2Fcac2.12278",
+        "counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "source": "Crossref works updated by DOI filter",
+        "url": "https://api.crossref.org/works?filter=updates:10.1002%2Fcac2.12278&rows=5",
+        "total_results": 0
+      },
+      {
+        "source": "PubMed CommentsCorrections",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35212487&retmode=xml",
+        "n_comments_corrections": 0
+      },
+      {
+        "source": "PubPeer direct page; no negative result inferred",
+        "url": "https://pubpeer.com/search?q=10.1002%2Fcac2.12278",
+        "http": 403
+      }
+    ],
+    "queries": [
+      "EXELOX gastric cancer Fisher erroneous safety Table 2 incorrect P-values letters correction Zhu adverse events recalculation",
+      "10.1002/cac2.12278 correction erratum PubPeer ORR P-value letter wrong statistical analysis",
+      "EXELOX trial statistical safety incorrect p values 119 anemia Fisher denominators gastric cancer"
+    ],
+    "result": "Queries surfaced primary reports with the published values, not a returned public critique of this specific transformation. Direct PubPeer lacked search access (403); this is not evidence of exhaustive novelty."
+  },
+  "verification": {
+    "second_implementation": "scipy.stats.fisher_exact 1.17.0, two-sided, agrees for both table constructions in all 40 cells",
+    "row_count": 40,
+    "crossings_of_nominal_05": 3
+  }
+}
