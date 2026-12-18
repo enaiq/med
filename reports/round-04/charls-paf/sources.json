@@ -1,0 +1,191 @@
+{
+  "retrieval_date_utc": "2026-12-18",
+  "source_snapshots": {
+    "chen.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10410793.1/PMC10410793.1.xml",
+      "locators": "E1–E3 and Table 1; checked against publisher-formatted PDF.",
+      "bytes": 51806,
+      "sha256": "b9c966a1b7acacba02f287e6ecd19bdd39bab69c9aa11ec8e7826c0c99c447fb"
+    },
+    "chen.pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10410793.1/PMC10410793.1.pdf",
+      "locators": "Page 1 key messages, p.2 methods and formulas, p.3 Table 1.",
+      "bytes": 606870,
+      "sha256": "0c170dd0e2ac41f736d8374db9bb36d6b1046b4fd787df97353e2fbf6d00b581"
+    },
+    "chen-supp.pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10410793.1/gpsych-2023-101044supp001.pdf",
+      "locators": "Supplement eTables 1 and 2 cover cognitive tests and HCAP demographics.",
+      "bytes": 71840,
+      "sha256": "7b91729e1f9aa69f3f7112cf03c52113d5fa033b5dd158e66842d829e7b51512"
+    },
+    "contrast.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12329568.1/PMC12329568.1.xml",
+      "locators": "Three tables: relative-risk choices, prevalence and reused 2018 communalities, and reported/reprinted weighted PAFs.",
+      "bytes": 115611,
+      "sha256": "085f744bac329bc165871d412285f5c8294d4d7b99a251be276184ec838f6d83"
+    },
+    "contrast.pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12329568.1/PMC12329568.1.pdf",
+      "locators": "pp.2–3 methods, p.4 Tables 2 and 3 and Discussion.",
+      "bytes": 246681,
+      "sha256": "9ca87af81bef4956dccc4a1df85eada33c0b5f2596a7ef02a8dafed0be7b3abb"
+    },
+    "contrast-supp.docx": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12329568.1/ALZ-21-e70542-s001.docx",
+      "locators": "Meta-analysis summary table and forest plots.",
+      "bytes": 74057,
+      "sha256": "d2c987b5a28581032f2e0d716e8aab0ae47ea0d9088e9b60c618048a606b5108"
+    },
+    "time.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11170192.1/PMC11170192.1.xml",
+      "locators": "Different 2024 analysis of CHARLS; 2018 PAF discussion, methods, differences in age/measurement/imputation.",
+      "bytes": 174517,
+      "sha256": "5d6ecb2b55ac3497de2c061bdc949f031cbe71363ffe20890197af1416e1d781"
+    },
+    "time-supp.docx": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11170192.1/mmc1.docx",
+      "locators": "Appendix 1 describes the tetrachoric correlation matrix and component criterion.",
+      "bytes": 15344985,
+      "sha256": "8dca464ecea181fe36e22f5b6b76f0c58ad70affe6d4bb41c9232c727124eb3e"
+    },
+    "pubmed.xml": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=37565235&retmode=xml",
+      "locators": "2023 PubMed index record.",
+      "bytes": 10960,
+      "sha256": "c47353908289adec3c71840a737b91585544326d76a4b4cdb5f01aaf5b08c0a7"
+    },
+    "zhou-pubmed.xml": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40879658&retmode=xml",
+      "locators": "2025 PubMed index record.",
+      "bytes": 33563,
+      "sha256": "033651f7384864e6a28079023cbc00f002fd780672fc35e709fb8ea9d71f4ca4"
+    },
+    "crossref.json": {
+      "url": "https://api.crossref.org/works/10.1136/gpsych-2023-101044",
+      "locators": "2023 Crossref relations and update fields.",
+      "bytes": 7212,
+      "sha256": "86bfe6b02494e9194f8a3536b7599f84bb0884742e652f6dbd03a8231052e8ad"
+    },
+    "zhou-crossref.json": {
+      "url": "https://api.crossref.org/works/10.1002/alz.70542",
+      "locators": "2025 Crossref relations and update fields.",
+      "bytes": 11468,
+      "sha256": "95708b7147ec0a9506eac4209ea704a48e86b3dd7e0d8c1e903754f35afb9ba2"
+    },
+    "evidence.json": {
+      "url": "https://api.evidence.guide/checks/v1/public/identifier-counts?id=doi%3A10.3389%2Ffpls.2023.932923&id=doi%3A10.1136%2Fgpsych-2023-101044&id=doi%3A10.1002%2Falz.70542",
+      "locators": "Order: one known positive control, paper Chen 2023, follow-up Zhou 2025.",
+      "bytes": 265,
+      "sha256": "0c7f9e22b31e805c7eabe6a55a268454819ba226223929e464558d6701297b1e"
+    }
+  },
+  "version_checks": {
+    "chen": {
+      "crossref_relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1136/gpsych-2023-101044.supp1",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "crossref_update_to": null,
+      "crossref_updated_by": null,
+      "pubmed_comments_corrections": []
+    },
+    "zhou": {
+      "crossref_relation": {},
+      "crossref_update_to": null,
+      "crossref_updated_by": null,
+      "pubmed_comments_corrections": []
+    }
+  },
+  "prior_checks": {
+    "blacklight_and_metascience_snapshots": {
+      "blacklight.csv": {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+        "sha256": "b885a8e1ece0b5789f99e44347743cffccbcb5ef58812b45375a1f444bd3d0b7",
+        "bytes": 472191,
+        "casefolded_literal_counts": {
+          "10.1136/gpsych-2023-101044": 0,
+          "gpsych-2023-101044": 0,
+          "PMC10410793": 0,
+          "37565235": 0,
+          "Prevalence of dementia and the attributable contributions of modifiable risk factors in China": 0,
+          "10.1002/alz.70542": 0,
+          "PMC12329568": 0,
+          "40879658": 0,
+          "Dementia risk reduction in China: Country": 0
+        }
+      },
+      "handmer.html": {
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "sha256": "ff165e7cd8e96822d208cd2d8ee2608e6bd76288196fdb1f319be042fd31a414",
+        "bytes": 849226,
+        "casefolded_literal_counts": {
+          "10.1136/gpsych-2023-101044": 0,
+          "gpsych-2023-101044": 0,
+          "PMC10410793": 0,
+          "37565235": 0,
+          "Prevalence of dementia and the attributable contributions of modifiable risk factors in China": 0,
+          "10.1002/alz.70542": 0,
+          "PMC12329568": 0,
+          "40879658": 0,
+          "Dementia risk reduction in China: Country": 0
+        }
+      },
+      "metascience.html": {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "sha256": "0ba010e7e93a5e4eb4622cd69ace76f13150ef8c24be03c61e62c702cb919fcc",
+        "bytes": 221578,
+        "casefolded_literal_counts": {
+          "10.1136/gpsych-2023-101044": 0,
+          "gpsych-2023-101044": 0,
+          "PMC10410793": 0,
+          "37565235": 0,
+          "Prevalence of dementia and the attributable contributions of modifiable risk factors in China": 0,
+          "10.1002/alz.70542": 0,
+          "PMC12329568": 0,
+          "40879658": 0,
+          "Dementia risk reduction in China: Country": 0
+        }
+      }
+    },
+    "evidence_guide": {
+      "schema_version": "approved-public-identifier-counts/1",
+      "results": [
+        {
+          "status": "ok",
+          "approved_count": 1
+        },
+        {
+          "status": "ok",
+          "approved_count": 0
+        },
+        {
+          "status": "ok",
+          "approved_count": 0
+        }
+      ],
+      "identifier_association": "source_reported",
+      "identifier_mapping_verification": "not_asserted"
+    },
+    "pubpeer": "DOI search routes returned web app shells; query results were not established. Search-engine results were also reviewed for the paired-value discrepancy.",
+    "parallel_search": {
+      "id": "search_295ce929ab75de3563247b4d64f78ea8",
+      "terms": [
+        "gpsych-2023-101044 formula erratum communality",
+        "CHARLS 2018 dementia 60.1% correction",
+        "Chen Huang dementia 60.1% PubPeer"
+      ]
+    },
+    "additional_web_searches": [
+      "paper DOI or title plus original formula, 60.1%, 50.1%, communality, PubPeer or erratum",
+      "paper DOI with 共同度, 勘误 or 更正",
+      "older and newer CHARLS studies; newer source reproducing 60.1 explicitly attributing it to Chen 2023"
+    ],
+    "scope": "Reviewed returned results; prior discussions of this precise table/equation mismatch did not surface. Limited to inspected indexed pages and exact checks. Existing work with different totals is not itself an audit of the target. No statement of world priority."
+  }
+}

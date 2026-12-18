@@ -1,0 +1,422 @@
+{
+  "doi": "10.1038/s41392-024-01988-w",
+  "sources": {
+    "author_workbook": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11496634.1/41392_2024_1988_MOESM2_ESM.xlsx",
+      "bytes": 25001412,
+      "sha256": "fc2e7301435b1c3527d3bcb97141a182f11ff07f231ae47924394fdf411902be"
+    },
+    "published_figure_6": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11496634.1/41392_2024_1988_Fig6_HTML.jpg",
+      "bytes": 135642,
+      "sha256": "7c4c11418daf85898c8f8aa15d7fd11fa01eea132c20f4a83ba4f8452bca449d"
+    },
+    "supplement_pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11496634.1/41392_2024_1988_MOESM1_ESM.pdf",
+      "page": 11,
+      "bytes": 6689344,
+      "sha256": "a32a0d61a6037c6a6fe1a39e818be9a992c14523db0c971d72a0c5acb3e3518e"
+    }
+  },
+  "source_workbook_cells": {
+    "CONTINUUM_marker": "Fig. 5!A3:A251",
+    "CONTINUUM_survival": "Fig. 6!F3:I251",
+    "DIPPER_marker": "Fig. S11!A3:C264",
+    "DIPPER_survival": "Fig. 6!L3:O264"
+  },
+  "published": {
+    "main_figure_6": {
+      "CONTINUUM": {
+        "low": [
+          0.22,
+          0.06,
+          0.79,
+          0.011
+        ],
+        "high": [
+          0.99,
+          0.48,
+          2.02,
+          0.97
+        ],
+        "interaction_p": 0.048
+      },
+      "DIPPER": {
+        "low": [
+          0.31,
+          0.12,
+          0.79,
+          0.009
+        ],
+        "high": [
+          1.24,
+          0.59,
+          2.61,
+          0.57
+        ],
+        "interaction_p": 0.02
+      }
+    },
+    "supplementary_table_10_DIPPER": {
+      "low": [
+        0.35,
+        0.15,
+        0.86,
+        0.016
+      ],
+      "high": [
+        1.19,
+        0.56,
+        2.52,
+        0.657
+      ]
+    },
+    "reported_cutoff_number": 0.0577,
+    "reported_DIPPER_percentile": 49,
+    "low_high_value_order": [
+      "hr",
+      "ci_low",
+      "ci_high",
+      "logrank_p"
+    ]
+  },
+  "CONTINUUM": {
+    "workbook_median": 0.00577,
+    "workbook_range": [
+      0,
+      0.05733
+    ],
+    "low_count_fig6c": 125,
+    "thresholds_on_raw_column": {
+      "0.00577": {
+        "low": 125,
+        "above": 124
+      },
+      "0.0577": {
+        "low": 249,
+        "above": 0
+      }
+    },
+    "compatible_cutoff_left_closed_right_open": [
+      0.00577,
+      0.00578
+    ]
+  },
+  "DIPPER": {
+    "actual_group_counts_from_fig6d": {
+      "aPD1": {
+        "low": 67,
+        "above": 64
+      },
+      "Observation": {
+        "low": 61,
+        "above": 70
+      }
+    },
+    "workbook_median": 0.608095118408511,
+    "thresholds_on_raw_column": {
+      "0.00577": {
+        "aPD1": {
+          "low": 4,
+          "above": 127
+        },
+        "Observation": {
+          "low": 3,
+          "above": 128
+        }
+      },
+      "0.0577": {
+        "aPD1": {
+          "low": 12,
+          "above": 119
+        },
+        "Observation": {
+          "low": 11,
+          "above": 120
+        }
+      },
+      "0.577": {
+        "aPD1": {
+          "low": 67,
+          "above": 64
+        },
+        "Observation": {
+          "low": 61,
+          "above": 70
+        }
+      },
+      "5.77": {
+        "aPD1": {
+          "low": 131,
+          "above": 0
+        },
+        "Observation": {
+          "low": 130,
+          "above": 1
+        }
+      }
+    },
+    "compatible_cutoff_interval_by_arm_left_closed_right_open": {
+      "aPD1": [
+        0.573777511347092,
+        0.625190606892345
+      ],
+      "Observation": [
+        0.562456058120459,
+        0.582201275298031
+      ]
+    },
+    "compatible_cutoff_intersection": [
+      0.573777511347092,
+      0.582201275298031
+    ]
+  },
+  "same_data_positive_control_Fig6_vs_arm_separated_FigS12": {
+    "CRT": {
+      "figure_6": 121,
+      "figure_S12": 121,
+      "identical_with_multiplicity": 121
+    },
+    "aPD1-CRT": {
+      "figure_6": 128,
+      "figure_S12": 128,
+      "identical_with_multiplicity": 128
+    },
+    "Observation": {
+      "figure_6": 131,
+      "figure_S12": 131,
+      "identical_with_multiplicity": 131
+    },
+    "aPD1": {
+      "figure_6": 131,
+      "figure_S12": 131,
+      "identical_with_multiplicity": 131
+    }
+  },
+  "reconstructed_survival": {
+    "CONTINUUM": {
+      "Efron": {
+        "low": {
+          "n_by_arm": {
+            "aPD1-CRT": 60,
+            "CRT": 65
+          },
+          "events_by_arm": {
+            "CRT": 13,
+            "aPD1-CRT": 3
+          },
+          "ties_with_multiple_events": 0,
+          "hr": 0.22463097776362037,
+          "wald95": [
+            0.06399470918449687,
+            0.7884882487014123
+          ],
+          "wald_p": 0.01975894812724599,
+          "logrank_p": 0.010673567173653295
+        },
+        "high": {
+          "n_by_arm": {
+            "CRT": 56,
+            "aPD1-CRT": 68
+          },
+          "events_by_arm": {
+            "CRT": 14,
+            "aPD1-CRT": 16
+          },
+          "ties_with_multiple_events": 1,
+          "hr": 0.9881624784121974,
+          "wald95": [
+            0.4822590862307768,
+            2.024772807026939
+          ],
+          "wald_p": 0.9740453603116384,
+          "logrank_p": 0.9728920900503483
+        },
+        "interaction": {
+          "n_by_arm": {
+            "aPD1-CRT": 128,
+            "CRT": 121
+          },
+          "events_by_arm": {
+            "CRT": 27,
+            "aPD1-CRT": 19
+          },
+          "ties_with_multiple_events": 2,
+          "hr": 4.286973768505795,
+          "wald95": [
+            1.0097064223716883,
+            18.20147290802465
+          ],
+          "wald_p": 0.048488987377822076
+        }
+      },
+      "Breslow": {
+        "low": {
+          "n_by_arm": {
+            "aPD1-CRT": 60,
+            "CRT": 65
+          },
+          "events_by_arm": {
+            "CRT": 13,
+            "aPD1-CRT": 3
+          },
+          "ties_with_multiple_events": 0,
+          "hr": 0.22463097776362037,
+          "wald95": [
+            0.06399470918449687,
+            0.7884882487014123
+          ],
+          "wald_p": 0.01975894812724599,
+          "logrank_p": 0.010673567173653295
+        },
+        "high": {
+          "n_by_arm": {
+            "CRT": 56,
+            "aPD1-CRT": 68
+          },
+          "events_by_arm": {
+            "CRT": 14,
+            "aPD1-CRT": 16
+          },
+          "ties_with_multiple_events": 1,
+          "hr": 0.9876431124437941,
+          "wald95": [
+            0.4820065212232139,
+            2.023704814371061
+          ],
+          "wald_p": 0.9728998643185759,
+          "logrank_p": 0.9728920900503483
+        },
+        "interaction": {
+          "n_by_arm": {
+            "aPD1-CRT": 128,
+            "CRT": 121
+          },
+          "events_by_arm": {
+            "CRT": 27,
+            "aPD1-CRT": 19
+          },
+          "ties_with_multiple_events": 2,
+          "hr": 4.285680386538469,
+          "wald95": [
+            1.0094009213082729,
+            18.195997237406118
+          ],
+          "wald_p": 0.04853573566738378
+        }
+      }
+    },
+    "DIPPER": {
+      "Efron": {
+        "low": {
+          "n_by_arm": {
+            "aPD1": 67,
+            "Observation": 61
+          },
+          "events_by_arm": {
+            "Observation": 16,
+            "aPD1": 6
+          },
+          "ties_with_multiple_events": 1,
+          "hr": 0.30824627538929844,
+          "wald95": [
+            0.1205783510159547,
+            0.7880002130631468
+          ],
+          "wald_p": 0.013991278106822045,
+          "logrank_p": 0.009260703402072282
+        },
+        "high": {
+          "n_by_arm": {
+            "aPD1": 64,
+            "Observation": 70
+          },
+          "events_by_arm": {
+            "aPD1": 15,
+            "Observation": 13
+          },
+          "ties_with_multiple_events": 1,
+          "hr": 1.2406304042071394,
+          "wald95": [
+            0.5899225981519068,
+            2.6090944891160635
+          ],
+          "wald_p": 0.5697017474747641,
+          "logrank_p": 0.5678468749491282
+        },
+        "interaction": {
+          "n_by_arm": {
+            "aPD1": 131,
+            "Observation": 131
+          },
+          "events_by_arm": {
+            "Observation": 29,
+            "aPD1": 21
+          },
+          "ties_with_multiple_events": 3,
+          "hr": 4.154861168678444,
+          "wald95": [
+            1.2553000134839638,
+            13.751988485271003
+          ],
+          "wald_p": 0.019685116443495805
+        }
+      },
+      "Breslow": {
+        "low": {
+          "n_by_arm": {
+            "aPD1": 67,
+            "Observation": 61
+          },
+          "events_by_arm": {
+            "Observation": 16,
+            "aPD1": 6
+          },
+          "ties_with_multiple_events": 1,
+          "hr": 0.3082561596928852,
+          "wald95": [
+            0.12058214473677825,
+            0.7880259568780362
+          ],
+          "wald_p": 0.013993948102080165,
+          "logrank_p": 0.009260703402072282
+        },
+        "high": {
+          "n_by_arm": {
+            "aPD1": 64,
+            "Observation": 70
+          },
+          "events_by_arm": {
+            "aPD1": 15,
+            "Observation": 13
+          },
+          "ties_with_multiple_events": 1,
+          "hr": 1.241320287514513,
+          "wald95": [
+            0.5902486537101596,
+            2.6105541224186477
+          ],
+          "wald_p": 0.5687089423347939,
+          "logrank_p": 0.5678468749491282
+        },
+        "interaction": {
+          "n_by_arm": {
+            "aPD1": 131,
+            "Observation": 131
+          },
+          "events_by_arm": {
+            "Observation": 29,
+            "aPD1": 21
+          },
+          "ties_with_multiple_events": 3,
+          "hr": 4.155990868132796,
+          "wald95": [
+            1.2556412823213263,
+            13.755728120113776
+          ],
+          "wald_p": 0.01966172876386242
+        }
+      }
+    }
+  }
+}
