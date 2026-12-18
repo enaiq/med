@@ -37,3 +37,5 @@
 - [鼻咽放射性坏死的四格表](imaging/chen-2013-table2.md) · [跨论文图像筛查](imaging/cross-paper-figures.md)
 - [奥布替尼注册性试验](cll/report-zh.md) · [复算脚本](cll/verify_cll.py)
 - [既有记录排查脚本](../../reproduce/round-01/prior_report_check.py) · [本轮输出](../../evidence/round-01/prior_report_check_2026-12-18.jsonl)
+
+**下游量化补遗。** [2024 年认知储备荟萃分析复核](moca/meta-analysis-zh.md)确认 Chen 2013 的筛查分组进入总体认知模型。移除这一条输入并重新拟合，合并相关系数由 0.304743 变为 0.308307，总体正关联保持。该敏感性分析仅覆盖总体认知结果。
