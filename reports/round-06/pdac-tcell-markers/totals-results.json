@@ -1,0 +1,1618 @@
+{
+  "sources": {
+    "S12": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8149399.1/41421_2021_271_MOESM25_ESM.xlsx",
+      "sha256": "bf1d3c540fd109720c1d8e3e487d679ce9db513fe193c0e7d1eccb11c484721c"
+    },
+    "S13": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8149399.1/41421_2021_271_MOESM26_ESM.xlsx",
+      "sha256": "7ac4eafe18d3b862e3a7d6444d5b64529486a24515de78a7a68e9818f11386d0"
+    },
+    "scope": "Both tests use all cells summarized in S13 as their common universe, with the target cluster as group 1, its complement as group 2, and the same detection definition for each gene.",
+    "seurat_percentage_definition": "https://github.com/satijalab/seurat/blob/v3.1.0/R/differential_expression.R#L505-L516",
+    "seurat_complement_default": "https://github.com/satijalab/seurat/blob/v3.1.0/R/differential_expression.R#L789-L797",
+    "paper_methods": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8149399/#Sec18"
+  },
+  "counts": {
+    "0": {
+      "row": 3,
+      "categories": {
+        "Normal": 6,
+        "Public": 482,
+        "Moderate": 459,
+        "Loose": 1534,
+        "Dense": 320
+      },
+      "total": 2801
+    },
+    "1": {
+      "row": 4,
+      "categories": {
+        "Normal": 10,
+        "Public": 875,
+        "Moderate": 348,
+        "Loose": 1234,
+        "Dense": 169
+      },
+      "total": 2636
+    },
+    "2": {
+      "row": 5,
+      "categories": {
+        "Normal": 17,
+        "Public": 632,
+        "Moderate": 327,
+        "Loose": 924,
+        "Dense": 199
+      },
+      "total": 2099
+    },
+    "3": {
+      "row": 6,
+      "categories": {
+        "Normal": 2,
+        "Public": 363,
+        "Moderate": 714,
+        "Loose": 313,
+        "Dense": 203
+      },
+      "total": 1595
+    },
+    "4": {
+      "row": 7,
+      "categories": {
+        "Normal": 6,
+        "Public": 390,
+        "Moderate": 109,
+        "Loose": 457,
+        "Dense": 67
+      },
+      "total": 1029
+    },
+    "5": {
+      "row": 8,
+      "categories": {
+        "Normal": 0,
+        "Public": 173,
+        "Moderate": 421,
+        "Loose": 252,
+        "Dense": 134
+      },
+      "total": 980
+    },
+    "6": {
+      "row": 9,
+      "categories": {
+        "Normal": 2,
+        "Public": 225,
+        "Moderate": 280,
+        "Loose": 195,
+        "Dense": 45
+      },
+      "total": 747
+    },
+    "7": {
+      "row": 10,
+      "categories": {
+        "Normal": 2,
+        "Public": 189,
+        "Moderate": 237,
+        "Loose": 208,
+        "Dense": 106
+      },
+      "total": 742
+    },
+    "8": {
+      "row": 11,
+      "categories": {
+        "Normal": 4,
+        "Public": 2,
+        "Moderate": 194,
+        "Loose": 6,
+        "Dense": 151
+      },
+      "total": 357
+    },
+    "9": {
+      "row": 12,
+      "categories": {
+        "Normal": 1,
+        "Public": 60,
+        "Moderate": 85,
+        "Loose": 22,
+        "Dense": 9
+      },
+      "total": 177
+    }
+  },
+  "totals_row": {
+    "Normal": 50,
+    "Public": 3391,
+    "Moderate": 3174,
+    "Loose": 5145,
+    "Dense": 1403
+  },
+  "common_universe_size": 13163,
+  "count_check": {
+    "all": {
+      "pairs": 45,
+      "pairs_with_shared_genes": 32,
+      "shared_gene_pair_tests": 270,
+      "pairs_with_disjoint_genes": 8,
+      "disjoint_gene_pair_tests": 36
+    },
+    "omitting_cluster_2": {
+      "pairs": 36,
+      "pairs_with_shared_genes": 24,
+      "shared_gene_pair_tests": 223,
+      "pairs_with_disjoint_genes": 0,
+      "disjoint_gene_pair_tests": 0
+    },
+    "involving_cluster_2": {
+      "pairs": 9,
+      "pairs_with_shared_genes": 8,
+      "shared_gene_pair_tests": 47,
+      "pairs_with_disjoint_genes": 8,
+      "disjoint_gene_pair_tests": 36
+    }
+  },
+  "cluster_2_vs_3": {
+    "shared": 15,
+    "disjoint": 11,
+    "all_gene_bounds": {
+      "CCL4": {
+        "cluster_2": [
+          6863,
+          6874
+        ],
+        "cluster_3": [
+          6683,
+          6694
+        ]
+      },
+      "CCL4L2": {
+        "cluster_2": [
+          3026,
+          3037
+        ],
+        "cluster_3": [
+          2908,
+          2919
+        ]
+      },
+      "CCL5": {
+        "cluster_2": [
+          10279,
+          10291
+        ],
+        "cluster_3": [
+          10155,
+          10167
+        ]
+      },
+      "DNAJB1": {
+        "cluster_2": [
+          5105,
+          5116
+        ],
+        "cluster_3": [
+          5080,
+          5090
+        ]
+      },
+      "GZMK": {
+        "cluster_2": [
+          4783,
+          4794
+        ],
+        "cluster_3": [
+          4676,
+          4688
+        ]
+      },
+      "MT-ATP6": {
+        "cluster_2": [
+          12587,
+          12598
+        ],
+        "cluster_3": [
+          12563,
+          12574
+        ]
+      },
+      "MT-CO1": {
+        "cluster_2": [
+          13135,
+          13146
+        ],
+        "cluster_3": [
+          13135,
+          13145
+        ]
+      },
+      "MT-CO2": {
+        "cluster_2": [
+          13000,
+          13011
+        ],
+        "cluster_3": [
+          12994,
+          13005
+        ]
+      },
+      "MT-CO3": {
+        "cluster_2": [
+          13080,
+          13091
+        ],
+        "cluster_3": [
+          13077,
+          13087
+        ]
+      },
+      "MT-CYB": {
+        "cluster_2": [
+          12648,
+          12659
+        ],
+        "cluster_3": [
+          12626,
+          12636
+        ]
+      },
+      "MT-ND1": {
+        "cluster_2": [
+          12041,
+          12052
+        ],
+        "cluster_3": [
+          11993,
+          12003
+        ]
+      },
+      "MT-ND2": {
+        "cluster_2": [
+          12723,
+          12735
+        ],
+        "cluster_3": [
+          12705,
+          12716
+        ]
+      },
+      "MT-ND3": {
+        "cluster_2": [
+          12209,
+          12220
+        ],
+        "cluster_3": [
+          12167,
+          12179
+        ]
+      },
+      "MT-ND4": {
+        "cluster_2": [
+          12891,
+          12902
+        ],
+        "cluster_3": [
+          12880,
+          12891
+        ]
+      },
+      "MT-ND5": {
+        "cluster_2": [
+          6955,
+          6966
+        ],
+        "cluster_3": [
+          6892,
+          6903
+        ]
+      }
+    }
+  },
+  "pair_details": [
+    {
+      "left_cluster": 0,
+      "right_cluster": 1,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 0,
+      "right_cluster": 2,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 0,
+      "right_cluster": 3,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 0,
+      "right_cluster": 4,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 0,
+      "right_cluster": 5,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 0,
+      "right_cluster": 6,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 0,
+      "right_cluster": 7,
+      "shared_genes": 2,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 0,
+      "right_cluster": 8,
+      "shared_genes": 2,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 0,
+      "right_cluster": 9,
+      "shared_genes": 1,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 1,
+      "right_cluster": 2,
+      "shared_genes": 4,
+      "disjoint": [
+        {
+          "gene": "CCL4",
+          "left_row": 3,
+          "right_row": 12,
+          "left_total": [
+            6688,
+            6700
+          ],
+          "right_total": [
+            6863,
+            6874
+          ]
+        },
+        {
+          "gene": "CCL4L2",
+          "left_row": 13,
+          "right_row": 14,
+          "left_total": [
+            2912,
+            2923
+          ],
+          "right_total": [
+            3026,
+            3037
+          ]
+        },
+        {
+          "gene": "CCL5",
+          "left_row": 5,
+          "right_row": 13,
+          "left_total": [
+            10155,
+            10166
+          ],
+          "right_total": [
+            10279,
+            10291
+          ]
+        },
+        {
+          "gene": "GZMK",
+          "left_row": 4,
+          "right_row": 16,
+          "left_total": [
+            4679,
+            4690
+          ],
+          "right_total": [
+            4783,
+            4794
+          ]
+        }
+      ]
+    },
+    {
+      "left_cluster": 1,
+      "right_cluster": 3,
+      "shared_genes": 14,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 1,
+      "right_cluster": 4,
+      "shared_genes": 11,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 1,
+      "right_cluster": 5,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 1,
+      "right_cluster": 6,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 1,
+      "right_cluster": 7,
+      "shared_genes": 5,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 1,
+      "right_cluster": 8,
+      "shared_genes": 1,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 1,
+      "right_cluster": 9,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 2,
+      "right_cluster": 3,
+      "shared_genes": 15,
+      "disjoint": [
+        {
+          "gene": "CCL4",
+          "left_row": 12,
+          "right_row": 12,
+          "left_total": [
+            6863,
+            6874
+          ],
+          "right_total": [
+            6683,
+            6694
+          ]
+        },
+        {
+          "gene": "CCL4L2",
+          "left_row": 14,
+          "right_row": 14,
+          "left_total": [
+            3026,
+            3037
+          ],
+          "right_total": [
+            2908,
+            2919
+          ]
+        },
+        {
+          "gene": "CCL5",
+          "left_row": 13,
+          "right_row": 13,
+          "left_total": [
+            10279,
+            10291
+          ],
+          "right_total": [
+            10155,
+            10167
+          ]
+        },
+        {
+          "gene": "DNAJB1",
+          "left_row": 17,
+          "right_row": 36,
+          "left_total": [
+            5105,
+            5116
+          ],
+          "right_total": [
+            5080,
+            5090
+          ]
+        },
+        {
+          "gene": "GZMK",
+          "left_row": 16,
+          "right_row": 16,
+          "left_total": [
+            4783,
+            4794
+          ],
+          "right_total": [
+            4676,
+            4688
+          ]
+        },
+        {
+          "gene": "MT-ATP6",
+          "left_row": 4,
+          "right_row": 4,
+          "left_total": [
+            12587,
+            12598
+          ],
+          "right_total": [
+            12563,
+            12574
+          ]
+        },
+        {
+          "gene": "MT-CYB",
+          "left_row": 5,
+          "right_row": 5,
+          "left_total": [
+            12648,
+            12659
+          ],
+          "right_total": [
+            12626,
+            12636
+          ]
+        },
+        {
+          "gene": "MT-ND1",
+          "left_row": 10,
+          "right_row": 10,
+          "left_total": [
+            12041,
+            12052
+          ],
+          "right_total": [
+            11993,
+            12003
+          ]
+        },
+        {
+          "gene": "MT-ND2",
+          "left_row": 8,
+          "right_row": 8,
+          "left_total": [
+            12723,
+            12735
+          ],
+          "right_total": [
+            12705,
+            12716
+          ]
+        },
+        {
+          "gene": "MT-ND3",
+          "left_row": 9,
+          "right_row": 9,
+          "left_total": [
+            12209,
+            12220
+          ],
+          "right_total": [
+            12167,
+            12179
+          ]
+        },
+        {
+          "gene": "MT-ND5",
+          "left_row": 15,
+          "right_row": 15,
+          "left_total": [
+            6955,
+            6966
+          ],
+          "right_total": [
+            6892,
+            6903
+          ]
+        }
+      ]
+    },
+    {
+      "left_cluster": 2,
+      "right_cluster": 4,
+      "shared_genes": 2,
+      "disjoint": [
+        {
+          "gene": "CCL4",
+          "left_row": 12,
+          "right_row": 24,
+          "left_total": [
+            6863,
+            6874
+          ],
+          "right_total": [
+            6685,
+            6696
+          ]
+        },
+        {
+          "gene": "CCL5",
+          "left_row": 13,
+          "right_row": 25,
+          "left_total": [
+            10279,
+            10291
+          ],
+          "right_total": [
+            10155,
+            10166
+          ]
+        }
+      ]
+    },
+    {
+      "left_cluster": 2,
+      "right_cluster": 5,
+      "shared_genes": 8,
+      "disjoint": [
+        {
+          "gene": "MT-ATP6",
+          "left_row": 4,
+          "right_row": 5,
+          "left_total": [
+            12587,
+            12598
+          ],
+          "right_total": [
+            12571,
+            12582
+          ]
+        },
+        {
+          "gene": "MT-CO2",
+          "left_row": 7,
+          "right_row": 9,
+          "left_total": [
+            13000,
+            13011
+          ],
+          "right_total": [
+            12987,
+            12998
+          ]
+        },
+        {
+          "gene": "MT-CYB",
+          "left_row": 5,
+          "right_row": 6,
+          "left_total": [
+            12648,
+            12659
+          ],
+          "right_total": [
+            12621,
+            12633
+          ]
+        },
+        {
+          "gene": "MT-ND1",
+          "left_row": 10,
+          "right_row": 10,
+          "left_total": [
+            12041,
+            12052
+          ],
+          "right_total": [
+            11983,
+            11994
+          ]
+        },
+        {
+          "gene": "MT-ND2",
+          "left_row": 8,
+          "right_row": 3,
+          "left_total": [
+            12723,
+            12735
+          ],
+          "right_total": [
+            12707,
+            12718
+          ]
+        },
+        {
+          "gene": "MT-ND3",
+          "left_row": 9,
+          "right_row": 4,
+          "left_total": [
+            12209,
+            12220
+          ],
+          "right_total": [
+            12158,
+            12170
+          ]
+        }
+      ]
+    },
+    {
+      "left_cluster": 2,
+      "right_cluster": 6,
+      "shared_genes": 10,
+      "disjoint": [
+        {
+          "gene": "MT-ATP6",
+          "left_row": 4,
+          "right_row": 9,
+          "left_total": [
+            12587,
+            12598
+          ],
+          "right_total": [
+            12560,
+            12572
+          ]
+        },
+        {
+          "gene": "MT-CO2",
+          "left_row": 7,
+          "right_row": 8,
+          "left_total": [
+            13000,
+            13011
+          ],
+          "right_total": [
+            12983,
+            12995
+          ]
+        },
+        {
+          "gene": "MT-CYB",
+          "left_row": 5,
+          "right_row": 5,
+          "left_total": [
+            12648,
+            12659
+          ],
+          "right_total": [
+            12623,
+            12635
+          ]
+        },
+        {
+          "gene": "MT-ND1",
+          "left_row": 10,
+          "right_row": 10,
+          "left_total": [
+            12041,
+            12052
+          ],
+          "right_total": [
+            11987,
+            11999
+          ]
+        },
+        {
+          "gene": "MT-ND2",
+          "left_row": 8,
+          "right_row": 7,
+          "left_total": [
+            12723,
+            12735
+          ],
+          "right_total": [
+            12709,
+            12721
+          ]
+        },
+        {
+          "gene": "MT-ND3",
+          "left_row": 9,
+          "right_row": 11,
+          "left_total": [
+            12209,
+            12220
+          ],
+          "right_total": [
+            12164,
+            12175
+          ]
+        },
+        {
+          "gene": "MT-ND5",
+          "left_row": 15,
+          "right_row": 12,
+          "left_total": [
+            6955,
+            6966
+          ],
+          "right_total": [
+            6898,
+            6909
+          ]
+        }
+      ]
+    },
+    {
+      "left_cluster": 2,
+      "right_cluster": 7,
+      "shared_genes": 1,
+      "disjoint": [
+        {
+          "gene": "DNAJB1",
+          "left_row": 17,
+          "right_row": 82,
+          "left_total": [
+            5105,
+            5116
+          ],
+          "right_total": [
+            5076,
+            5088
+          ]
+        }
+      ]
+    },
+    {
+      "left_cluster": 2,
+      "right_cluster": 8,
+      "shared_genes": 2,
+      "disjoint": [
+        {
+          "gene": "DNAJB1",
+          "left_row": 17,
+          "right_row": 11,
+          "left_total": [
+            5105,
+            5116
+          ],
+          "right_total": [
+            5080,
+            5092
+          ]
+        },
+        {
+          "gene": "MT-ND3",
+          "left_row": 9,
+          "right_row": 30,
+          "left_total": [
+            12209,
+            12220
+          ],
+          "right_total": [
+            12167,
+            12179
+          ]
+        }
+      ]
+    },
+    {
+      "left_cluster": 2,
+      "right_cluster": 9,
+      "shared_genes": 5,
+      "disjoint": [
+        {
+          "gene": "MT-ATP6",
+          "left_row": 4,
+          "right_row": 68,
+          "left_total": [
+            12587,
+            12598
+          ],
+          "right_total": [
+            12569,
+            12581
+          ]
+        },
+        {
+          "gene": "MT-ND2",
+          "left_row": 8,
+          "right_row": 71,
+          "left_total": [
+            12723,
+            12735
+          ],
+          "right_total": [
+            12701,
+            12713
+          ]
+        },
+        {
+          "gene": "MT-ND3",
+          "left_row": 9,
+          "right_row": 67,
+          "left_total": [
+            12209,
+            12220
+          ],
+          "right_total": [
+            12165,
+            12177
+          ]
+        }
+      ]
+    },
+    {
+      "left_cluster": 3,
+      "right_cluster": 4,
+      "shared_genes": 8,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 3,
+      "right_cluster": 5,
+      "shared_genes": 9,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 3,
+      "right_cluster": 6,
+      "shared_genes": 17,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 3,
+      "right_cluster": 7,
+      "shared_genes": 15,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 3,
+      "right_cluster": 8,
+      "shared_genes": 35,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 3,
+      "right_cluster": 9,
+      "shared_genes": 34,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 4,
+      "right_cluster": 5,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 4,
+      "right_cluster": 6,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 4,
+      "right_cluster": 7,
+      "shared_genes": 3,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 4,
+      "right_cluster": 8,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 4,
+      "right_cluster": 9,
+      "shared_genes": 2,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 5,
+      "right_cluster": 6,
+      "shared_genes": 8,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 5,
+      "right_cluster": 7,
+      "shared_genes": 0,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 5,
+      "right_cluster": 8,
+      "shared_genes": 2,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 5,
+      "right_cluster": 9,
+      "shared_genes": 6,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 6,
+      "right_cluster": 7,
+      "shared_genes": 4,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 6,
+      "right_cluster": 8,
+      "shared_genes": 5,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 6,
+      "right_cluster": 9,
+      "shared_genes": 9,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 7,
+      "right_cluster": 8,
+      "shared_genes": 11,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 7,
+      "right_cluster": 9,
+      "shared_genes": 7,
+      "disjoint": []
+    },
+    {
+      "left_cluster": 8,
+      "right_cluster": 9,
+      "shared_genes": 12,
+      "disjoint": []
+    }
+  ],
+  "references_excluding_2_and_3": {
+    "sources_per_gene": {
+      "CCL4": [
+        {
+          "cluster": 1,
+          "sheet": "Table S12-2",
+          "row": 3,
+          "pct": {
+            "pct.1": "0.858",
+            "pct.2": "0.421"
+          },
+          "total": [
+            6688,
+            6700
+          ]
+        },
+        {
+          "cluster": 4,
+          "sheet": "Table S12-5",
+          "row": 24,
+          "pct": {
+            "pct.1": "0.795",
+            "pct.2": "0.484"
+          },
+          "total": [
+            6685,
+            6696
+          ]
+        }
+      ],
+      "CCL4L2": [
+        {
+          "cluster": 1,
+          "sheet": "Table S12-2",
+          "row": 13,
+          "pct": {
+            "pct.1": "0.436",
+            "pct.2": "0.168"
+          },
+          "total": [
+            2912,
+            2923
+          ]
+        }
+      ],
+      "CCL5": [
+        {
+          "cluster": 1,
+          "sheet": "Table S12-2",
+          "row": 5,
+          "pct": {
+            "pct.1": "0.987",
+            "pct.2": "0.718"
+          },
+          "total": [
+            10155,
+            10166
+          ]
+        },
+        {
+          "cluster": 4,
+          "sheet": "Table S12-5",
+          "row": 25,
+          "pct": {
+            "pct.1": "0.959",
+            "pct.2": "0.756"
+          },
+          "total": [
+            10155,
+            10166
+          ]
+        }
+      ],
+      "DNAJB1": [
+        {
+          "cluster": 7,
+          "sheet": "Table S12-8",
+          "row": 82,
+          "pct": {
+            "pct.1": "0.454",
+            "pct.2": "0.382"
+          },
+          "total": [
+            5076,
+            5088
+          ]
+        },
+        {
+          "cluster": 8,
+          "sheet": "Table S12-9",
+          "row": 11,
+          "pct": {
+            "pct.1": "0.686",
+            "pct.2": "0.378"
+          },
+          "total": [
+            5080,
+            5092
+          ]
+        }
+      ],
+      "GZMK": [
+        {
+          "cluster": 1,
+          "sheet": "Table S12-2",
+          "row": 4,
+          "pct": {
+            "pct.1": "0.675",
+            "pct.2": "0.276"
+          },
+          "total": [
+            4679,
+            4690
+          ]
+        }
+      ],
+      "MT-ATP6": [
+        {
+          "cluster": 5,
+          "sheet": "Table S12-6",
+          "row": 5,
+          "pct": {
+            "pct.1": "0.998",
+            "pct.2": "0.952"
+          },
+          "total": [
+            12571,
+            12582
+          ]
+        },
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 9,
+          "pct": {
+            "pct.1": "0.999",
+            "pct.2": "0.952"
+          },
+          "total": [
+            12560,
+            12572
+          ]
+        },
+        {
+          "cluster": 9,
+          "sheet": "Table S12-10",
+          "row": 68,
+          "pct": {
+            "pct.1": "0.977",
+            "pct.2": "0.955"
+          },
+          "total": [
+            12569,
+            12581
+          ]
+        }
+      ],
+      "MT-CO1": [
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 3,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.998"
+          },
+          "total": [
+            13132,
+            13144
+          ]
+        }
+      ],
+      "MT-CO2": [
+        {
+          "cluster": 5,
+          "sheet": "Table S12-6",
+          "row": 9,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.986"
+          },
+          "total": [
+            12987,
+            12998
+          ]
+        },
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 8,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.986"
+          },
+          "total": [
+            12983,
+            12995
+          ]
+        },
+        {
+          "cluster": 9,
+          "sheet": "Table S12-10",
+          "row": 53,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.987"
+          },
+          "total": [
+            12988,
+            13000
+          ]
+        }
+      ],
+      "MT-CO3": [
+        {
+          "cluster": 5,
+          "sheet": "Table S12-6",
+          "row": 8,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.993"
+          },
+          "total": [
+            13072,
+            13083
+          ]
+        },
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 4,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.993"
+          },
+          "total": [
+            13070,
+            13082
+          ]
+        }
+      ],
+      "MT-CYB": [
+        {
+          "cluster": 5,
+          "sheet": "Table S12-6",
+          "row": 6,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.956"
+          },
+          "total": [
+            12621,
+            12633
+          ]
+        },
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 5,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.957"
+          },
+          "total": [
+            12623,
+            12635
+          ]
+        }
+      ],
+      "MT-ND1": [
+        {
+          "cluster": 5,
+          "sheet": "Table S12-6",
+          "row": 10,
+          "pct": {
+            "pct.1": "0.995",
+            "pct.2": "0.904"
+          },
+          "total": [
+            11983,
+            11994
+          ]
+        },
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 10,
+          "pct": {
+            "pct.1": "0.996",
+            "pct.2": "0.906"
+          },
+          "total": [
+            11987,
+            11999
+          ]
+        }
+      ],
+      "MT-ND2": [
+        {
+          "cluster": 5,
+          "sheet": "Table S12-6",
+          "row": 3,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.963"
+          },
+          "total": [
+            12707,
+            12718
+          ]
+        },
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 7,
+          "pct": {
+            "pct.1": "0.999",
+            "pct.2": "0.964"
+          },
+          "total": [
+            12709,
+            12721
+          ]
+        },
+        {
+          "cluster": 9,
+          "sheet": "Table S12-10",
+          "row": 71,
+          "pct": {
+            "pct.1": "0.994",
+            "pct.2": "0.965"
+          },
+          "total": [
+            12701,
+            12713
+          ]
+        }
+      ],
+      "MT-ND3": [
+        {
+          "cluster": 5,
+          "sheet": "Table S12-6",
+          "row": 4,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.918"
+          },
+          "total": [
+            12158,
+            12170
+          ]
+        },
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 11,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.92"
+          },
+          "total": [
+            12164,
+            12175
+          ]
+        },
+        {
+          "cluster": 8,
+          "sheet": "Table S12-9",
+          "row": 30,
+          "pct": {
+            "pct.1": "0.989",
+            "pct.2": "0.923"
+          },
+          "total": [
+            12167,
+            12179
+          ]
+        },
+        {
+          "cluster": 9,
+          "sheet": "Table S12-10",
+          "row": 67,
+          "pct": {
+            "pct.1": "0.972",
+            "pct.2": "0.924"
+          },
+          "total": [
+            12165,
+            12177
+          ]
+        }
+      ],
+      "MT-ND4": [
+        {
+          "cluster": 5,
+          "sheet": "Table S12-6",
+          "row": 7,
+          "pct": {
+            "pct.1": "0.999",
+            "pct.2": "0.978"
+          },
+          "total": [
+            12888,
+            12900
+          ]
+        },
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 6,
+          "pct": {
+            "pct.1": "1",
+            "pct.2": "0.978"
+          },
+          "total": [
+            12884,
+            12896
+          ]
+        },
+        {
+          "cluster": 9,
+          "sheet": "Table S12-10",
+          "row": 41,
+          "pct": {
+            "pct.1": "0.994",
+            "pct.2": "0.979"
+          },
+          "total": [
+            12883,
+            12895
+          ]
+        }
+      ],
+      "MT-ND5": [
+        {
+          "cluster": 6,
+          "sheet": "Table S12-7",
+          "row": 12,
+          "pct": {
+            "pct.1": "0.681",
+            "pct.2": "0.515"
+          },
+          "total": [
+            6898,
+            6909
+          ]
+        }
+      ]
+    },
+    "consensus_total_per_gene": {
+      "CCL4": [
+        6688,
+        6696
+      ],
+      "CCL4L2": [
+        2912,
+        2923
+      ],
+      "CCL5": [
+        10155,
+        10166
+      ],
+      "DNAJB1": [
+        5080,
+        5088
+      ],
+      "GZMK": [
+        4679,
+        4690
+      ],
+      "MT-ATP6": [
+        12571,
+        12572
+      ],
+      "MT-CO1": [
+        13132,
+        13144
+      ],
+      "MT-CO2": [
+        12988,
+        12995
+      ],
+      "MT-CO3": [
+        13072,
+        13082
+      ],
+      "MT-CYB": [
+        12623,
+        12633
+      ],
+      "MT-ND1": [
+        11987,
+        11994
+      ],
+      "MT-ND2": [
+        12709,
+        12713
+      ],
+      "MT-ND3": [
+        12167,
+        12170
+      ],
+      "MT-ND4": [
+        12888,
+        12895
+      ],
+      "MT-ND5": [
+        6898,
+        6909
+      ]
+    },
+    "total_genes": 15,
+    "number_compatible_using_cluster2_n": 3,
+    "number_compatible_using_cluster3_n": 15,
+    "whole_range_search": [
+      1,
+      13162
+    ],
+    "all_feasible_target_denominators": [
+      1577,
+      1578,
+      1579,
+      1580,
+      1581,
+      1582,
+      1583,
+      1584,
+      1585,
+      1586,
+      1587,
+      1588,
+      1589,
+      1590,
+      1591,
+      1592,
+      1593,
+      1594,
+      1595,
+      1596,
+      1597,
+      1598,
+      1599,
+      1600,
+      1601,
+      1602,
+      1603,
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610
+    ]
+  }
+}
