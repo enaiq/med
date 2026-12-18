@@ -6,7 +6,7 @@ from urllib.request import urlopen, Request
 
 P=argparse.ArgumentParser(); P.add_argument('html_file',nargs='?',type=Path,help='Full-text HTML (not the journal abstract/landing page)')
 a=P.parse_args()
-url='https://journal.rjh.com.cn:8443/fileSHRJ/journal/article/zdxllysj/html/article/2024/1671-2870/1671-2870-23-03-219.shtml'
+url='https://www.qk.sjtu.edu.cn/jdcp/article/2024/1671-2870/1671-2870-23-03-219.shtml'
 b=a.html_file.read_bytes() if a.html_file else urlopen(Request(url,headers={'User-Agent':'medical-literature-review/1.0'}),timeout=35).read()
 s=b.decode('utf-8')
 p=re.search(r'<p\b[^>]*\bid="p00400"[^>]*>(.*?)</p>',s,re.S).group(1)
