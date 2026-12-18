@@ -54,6 +54,8 @@ Wang 等发表于境外刊 *Frontiers in Immunology* 的[原始报告](https://w
 - [verify.py](verify.py)：下载 GEO 官方记录与原始 XLSX，校验 SHA-256 并重建配对、筛选、交集和汇总。运行 `python -m pip install openpyxl` 后执行 `python verify.py`；加入 `--verify-publications` 同时校验论文、图版、审稿文件及扩展森林图原件。复算输出为 [results.json](results.json)。
 - 一种复验设计是以 GSE53624 开发新模型、锁定时点与参数后仅在互斥的 GSE53622 中验证，再按预先指定的规则使用 TCGA。若继续使用完整 GSE53625 开发，应换用独立受试者样本，并公开训练与评估 GSM 清单、验证脚本、每个时点的分值与 ROC 输入。
 
+[TCGA 时点附录](tcga-time-grid-addendum-zh.md)另用补图风险集与图 7I 的假阳性率阶跃交叉核对五年标签。
+
 ## 既有记录与证据边界
 
 [ReCAST 方法第 2.2 节](https://pmc.ncbi.nlm.nih.gov/articles/PMC13701590/)已在其自己的研究中说明 GSE53624 包含于 GSE53625，并用剩余 60 人作外部测试。子系列关系属于既有知识；本报告新增的是主案例按临床规则的样本重建、发表图 6/7/S3 的逐项 AUC 对照，以及伴随研究森林图的审计及敏感性分析。[定向检索记录](prior-checks.json)包含 PubMed、Crossref、Evidence Guide、PubPeer 索引、Blacklight 和 Metascience Observatory；本次检索未见针对这些具体结果的前序记录，覆盖以可取得的公开来源为限。

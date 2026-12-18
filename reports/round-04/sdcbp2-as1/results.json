@@ -1,0 +1,145 @@
+{
+  "accessed_utc": "2026-12-18",
+  "figure1_pdf_page_9": {
+    "A_RTqPCR_patients": 198,
+    "B_paired_patients": 132,
+    "C_clinical_survival_patients": 132,
+    "D_GEO_patients": 43
+  },
+  "clinical_methods_patients": 132,
+  "table2_pdf_page_10": {
+    "stage": {
+      "point": 1.172,
+      "reported_p": 0.046,
+      "bounds": [
+        0.416,
+        1.785
+      ],
+      "log_wald_CI_center": 0.8617192118085797,
+      "p_using_interval_width_centered_at_point": 0.6692703954804758,
+      "Wald_CI_from_point_and_p": [
+        1.002821989290531,
+        1.369718668586209
+      ]
+    },
+    "prognostic_target": {
+      "HR": 0.547,
+      "CI": [
+        0.318,
+        0.944
+      ],
+      "P": 0.03
+    }
+  },
+  "GSE22377_accession": {
+    "sample_count": 43,
+    "platform": [
+      "GPL570"
+    ],
+    "minimum_and_maximum_GSM": [
+      "GSM556676",
+      "GSM556718"
+    ]
+  },
+  "public_probe_mapping": {
+    "233530_at": {
+      "annotation_accession": "W26305",
+      "probes": 11,
+      "exact_in_reference": 0,
+      "exact_in_reverse_complement": 0
+    },
+    "236520_at": {
+      "annotation_accession": "AW972380",
+      "probes": 11,
+      "exact_in_reference": 0,
+      "exact_in_reverse_complement": 0
+    },
+    "236669_at": {
+      "annotation_accession": "AI038054",
+      "probes": 11,
+      "exact_in_reference": 0,
+      "exact_in_reverse_complement": 2
+    },
+    "239248_at": {
+      "annotation_accession": "BE742802",
+      "probes": 11,
+      "exact_in_reference": 11,
+      "exact_in_reverse_complement": 0
+    }
+  },
+  "published_qpcr_reference_control": {
+    "forward_start_0_based": 107,
+    "reverse_complement_start_0_based": 425,
+    "product_bp": 338
+  },
+  "kmplot_2026_lookup": {
+    "SDCBP2-AS1": [
+      {
+        "value": "239248_at",
+        "sampleid": "239248_at",
+        "genesymbol": "SDCBP2-AS1",
+        "importance": "3",
+        "category": "hintsByGenesymbol"
+      }
+    ],
+    "positive_UI_control": [
+      {
+        "value": "207828_s_at",
+        "sampleid": "207828_s_at",
+        "genesymbol": "CENPF",
+        "importance": "2",
+        "category": "hintsByGenesymbol"
+      },
+      {
+        "value": "209172_s_at",
+        "sampleid": "209172_s_at",
+        "genesymbol": "CENPF",
+        "importance": "3",
+        "category": "hintsByGenesymbol"
+      }
+    ],
+    "FP": "First Progression"
+  },
+  "inputs": {
+    "article.pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9648392.1/PMC9648392.1.pdf",
+      "sha256": "821dab3dd4fc3bd76f9349490c0a8e82c1bb000028d7b9f5fedae970385c1c62"
+    },
+    "article.xml": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9648392.1/PMC9648392.1.xml",
+      "sha256": "c2f414e8e7061d777e27fcd700855fb79ae28e9621e90a96c097c6a69e9cd22d"
+    },
+    "platform.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+    },
+    "series.txt": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE22377&targ=self&form=text&view=quick",
+      "sha256": "c10af45dba1a6bce50c24287df4544a97dbd2fee95fafa6c3cad13fd398d5dd3"
+    },
+    "array.tar.gz": {
+      "url": "https://bioconductor.org/packages/release/data/annotation/src/contrib/hgu133plus2probe_2.18.0.tar.gz",
+      "sha256": "ac69f81034177b08b14d192ed1bc214968bc7f318c5047db06b1a71d4d37aff5"
+    },
+    "reference.fa": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NR_040047.1&rettype=fasta&retmode=text",
+      "sha256": "6ca7108bc6249946ee40d2407cd8df6da9da320f19ede9f3843b0e8650f39db9"
+    },
+    "primer-table.xlsx": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9648392.1/CAC2-42-1141-s002.xlsx",
+      "sha256": "948ee3948b8d6a2595b204363ca4a04d9db888f28a961305820b00870fdcf3bc"
+    },
+    "kmplot.html": {
+      "url": "https://kmplot.com/analysis/index.php?p=service&cancer=gastric",
+      "sha256": "33b9e07e31a82d3740e3d16c66bd16c136667df5ee72d6558f1a03f8b3efc796"
+    },
+    "kmplot-gene.json": {
+      "url": "https://kmplot.com/kmplot_commons/php/src/service/searchSuggestion/index.php?version=academic&cancer=gastric&dev=0&term=SDCBP2-AS1",
+      "sha256": "ce366a2c955b5dc55ee59a71a788b7866200b2b5451c12e775a559881c95258a"
+    },
+    "kmplot-control.json": {
+      "url": "https://kmplot.com/kmplot_commons/php/src/service/searchSuggestion/index.php?version=academic&cancer=gastric&dev=0&term=CENPF",
+      "sha256": "b9262c6a9aa9981f340d1aed43d31ef89063943b11a73dcd493340b895941d6c"
+    }
+  }
+}
