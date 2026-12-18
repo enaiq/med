@@ -1,0 +1,907 @@
+{
+  "doi": "10.1038/s41422-020-0355-0",
+  "sources": {
+    "S4": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7608385.1/41422_2020_355_MOESM16_ESM.xlsx",
+      "sha256": "3b2acbae684934fdb2e9d91e2090c89e7e88b8388de90f29b389c65acd04e1f0"
+    },
+    "S5": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7608385.1/41422_2020_355_MOESM17_ESM.xlsx",
+      "sha256": "35fe001774fce7c77478a328bba2169b64f67eeb9b50f4eca8d86d361fd4bb15"
+    }
+  },
+  "discovery_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7608385/#Par6",
+  "validation_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7608385/#Sec11",
+  "scope": "Nine S5 sheets with target cluster counts mapped to the S4 cell subtype worksheet. Out of scope: Functional annotation, capillary EC, and mixed Other.",
+  "results": {
+    "discovery": {
+      "shared_gene_pairs": 451,
+      "incompatible": 0,
+      "disjoint": 0,
+      "infeasible_pairs": 0,
+      "infeasible_single_rows": 0
+    },
+    "adding_BC_validation": {
+      "shared_gene_pairs": 451,
+      "incompatible": 340,
+      "disjoint": 318,
+      "infeasible_pairs": 22,
+      "infeasible_single_rows": 195
+    }
+  },
+  "compartments": {
+    "T-NK-cell": {
+      "counts": {
+        "C1_CD8_HAVCR2": {
+          "S4_row": 7,
+          "cell_counts": {
+            "CRC": 1022,
+            "LC": 6837,
+            "OvC": 703,
+            "BC": 1560
+          }
+        },
+        "C2_CD8_GZMK": {
+          "S4_row": 8,
+          "cell_counts": {
+            "CRC": 1149,
+            "LC": 5363,
+            "OvC": 1246,
+            "BC": 2417
+          }
+        },
+        "C3_CD8_ZNF683": {
+          "S4_row": 9,
+          "cell_counts": {
+            "CRC": 435,
+            "LC": 2364,
+            "OvC": 404,
+            "BC": 1526
+          }
+        },
+        "C4_CD8_CX3CR1": {
+          "S4_row": 10,
+          "cell_counts": {
+            "CRC": 87,
+            "LC": 1217,
+            "OvC": 215,
+            "BC": 188
+          }
+        },
+        "C5_CD4_CCR7": {
+          "S4_row": 11,
+          "cell_counts": {
+            "CRC": 1467,
+            "LC": 4061,
+            "OvC": 824,
+            "BC": 1566
+          }
+        },
+        "C6_CD4_GZMA": {
+          "S4_row": 12,
+          "cell_counts": {
+            "CRC": 1852,
+            "LC": 8137,
+            "OvC": 1050,
+            "BC": 4107
+          }
+        },
+        "C7_CD4_CXCL13": {
+          "S4_row": 13,
+          "cell_counts": {
+            "CRC": 509,
+            "LC": 1820,
+            "OvC": 87,
+            "BC": 952
+          }
+        },
+        "C8_CD4_FOXP3": {
+          "S4_row": 14,
+          "cell_counts": {
+            "CRC": 1518,
+            "LC": 3630,
+            "OvC": 368,
+            "BC": 1417
+          }
+        },
+        "C9_NK_FGFBP2": {
+          "S4_row": 15,
+          "cell_counts": {
+            "CRC": 137,
+            "LC": 2065,
+            "OvC": 269,
+            "BC": 228
+          }
+        },
+        "C10_NK_XCL1": {
+          "S4_row": 16,
+          "cell_counts": {
+            "CRC": 340,
+            "LC": 1149,
+            "OvC": 443,
+            "BC": 434
+          }
+        }
+      },
+      "marker_rows": 400,
+      "stats": {
+        "discovery": {
+          "universe": 50768,
+          "shared_gene_pairs": 167,
+          "overlapping": 167,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        },
+        "adding_BC_validation": {
+          "universe": 65163,
+          "shared_gene_pairs": 167,
+          "overlapping": 21,
+          "incompatible": 146,
+          "disjoint": 146,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": [
+            {
+              "gene": "CCL4",
+              "first_cluster": "C1_CD8_HAVCR2",
+              "first_row": 31,
+              "first_total": [
+                33339,
+                33402
+              ],
+              "second_cluster": "C2_CD8_GZMK",
+              "second_row": 50,
+              "second_total": [
+                33736,
+                33799
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "B-cell": {
+      "counts": {
+        "C1_CD27-/IGHD+": {
+          "S4_row": 20,
+          "cell_counts": {
+            "CRC": 364,
+            "LC": 323,
+            "OvC": 61,
+            "BC": 308
+          }
+        },
+        "C2_CD27+/IGHM+": {
+          "S4_row": 21,
+          "cell_counts": {
+            "CRC": 1011,
+            "LC": 1549,
+            "OvC": 94,
+            "BC": 581
+          }
+        },
+        "C3_CD27+/IGHM-": {
+          "S4_row": 22,
+          "cell_counts": {
+            "CRC": 1123,
+            "LC": 2192,
+            "OvC": 170,
+            "BC": 510
+          }
+        },
+        "C4_CD27+/CD38+": {
+          "S4_row": 23,
+          "cell_counts": {
+            "CRC": 319,
+            "LC": 132,
+            "OvC": 11,
+            "BC": 69
+          }
+        },
+        "C5_IGHG1+/PRDM1-high": {
+          "S4_row": 24,
+          "cell_counts": {
+            "CRC": 368,
+            "LC": 354,
+            "OvC": 98,
+            "BC": 289
+          }
+        },
+        "C6_IGHG1+/PRDM1-low": {
+          "S4_row": 25,
+          "cell_counts": {
+            "CRC": 383,
+            "LC": 986,
+            "OvC": 158,
+            "BC": 162
+          }
+        },
+        "C7_IGHA1+/PRDM1-high": {
+          "S4_row": 26,
+          "cell_counts": {
+            "CRC": 2836,
+            "LC": 1052,
+            "OvC": 154,
+            "BC": 498
+          }
+        },
+        "C8_IGHA1+/PRDM1-low": {
+          "S4_row": 27,
+          "cell_counts": {
+            "CRC": 456,
+            "LC": 340,
+            "OvC": 22,
+            "BC": 115
+          }
+        }
+      },
+      "marker_rows": 305,
+      "stats": {
+        "discovery": {
+          "universe": 14556,
+          "shared_gene_pairs": 127,
+          "overlapping": 127,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        },
+        "adding_BC_validation": {
+          "universe": 17088,
+          "shared_gene_pairs": 127,
+          "overlapping": 11,
+          "incompatible": 116,
+          "disjoint": 112,
+          "infeasible_pairs": 4,
+          "infeasible_single_rows": 21,
+          "first_incompatible": [
+            {
+              "gene": "CD37",
+              "first_cluster": "C1_CD27-/IGHD+",
+              "first_row": 14,
+              "first_total": [
+                9688,
+                9703
+              ],
+              "second_cluster": "C2_CD27+/IGHM+",
+              "second_row": 46,
+              "second_total": [
+                9658,
+                9673
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Myeloid cell": {
+      "counts": {
+        "C1_CD14": {
+          "S4_row": 31,
+          "cell_counts": {
+            "CRC": 410,
+            "LC": 1052,
+            "OvC": 634,
+            "BC": 141
+          }
+        },
+        "C2_CD16": {
+          "S4_row": 32,
+          "cell_counts": {
+            "CRC": 45,
+            "LC": 567,
+            "OvC": 117,
+            "BC": 33
+          }
+        },
+        "C3_CCR2": {
+          "S4_row": 33,
+          "cell_counts": {
+            "CRC": 384,
+            "LC": 1772,
+            "OvC": 431,
+            "BC": 316
+          }
+        },
+        "C4_CCL2": {
+          "S4_row": 34,
+          "cell_counts": {
+            "CRC": 175,
+            "LC": 1836,
+            "OvC": 176,
+            "BC": 170
+          }
+        },
+        "C5_CCL18": {
+          "S4_row": 35,
+          "cell_counts": {
+            "CRC": 820,
+            "LC": 4876,
+            "OvC": 1431,
+            "BC": 613
+          }
+        },
+        "C6_MMP9": {
+          "S4_row": 36,
+          "cell_counts": {
+            "CRC": 38,
+            "LC": 749,
+            "OvC": 88,
+            "BC": 142
+          }
+        },
+        "C7_CX3CR1": {
+          "S4_row": 37,
+          "cell_counts": {
+            "CRC": 217,
+            "LC": 498,
+            "OvC": 1154,
+            "BC": 263
+          }
+        },
+        "C8_PPARG": {
+          "S4_row": 38,
+          "cell_counts": {
+            "CRC": 216,
+            "LC": 5676,
+            "OvC": 108,
+            "BC": 0
+          }
+        },
+        "C9_LYVE1": {
+          "S4_row": 39,
+          "cell_counts": {
+            "CRC": 472,
+            "LC": 131,
+            "OvC": 601,
+            "BC": 143
+          }
+        },
+        "C10_FCGR3B": {
+          "S4_row": 40,
+          "cell_counts": {
+            "CRC": 174,
+            "LC": 126,
+            "OvC": 13,
+            "BC": 31
+          }
+        }
+      },
+      "marker_rows": 410,
+      "stats": {
+        "discovery": {
+          "universe": 24987,
+          "shared_gene_pairs": 65,
+          "overlapping": 65,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        },
+        "adding_BC_validation": {
+          "universe": 26839,
+          "shared_gene_pairs": 65,
+          "overlapping": 31,
+          "incompatible": 34,
+          "disjoint": 20,
+          "infeasible_pairs": 14,
+          "infeasible_single_rows": 36,
+          "first_incompatible": [
+            {
+              "gene": "CORO1A",
+              "first_cluster": "C1_CD14",
+              "first_row": 37,
+              "first_total": [
+                10904,
+                10930
+              ],
+              "second_cluster": "C2_CD16",
+              "second_row": 47,
+              "second_total": null
+            }
+          ]
+        }
+      }
+    },
+    "Dentritic cell": {
+      "counts": {
+        "C1_CLEC9A": {
+          "S4_row": 44,
+          "cell_counts": {
+            "CRC": 35,
+            "LC": 137,
+            "OvC": 29,
+            "BC": 17
+          }
+        },
+        "C2_CLEC10A": {
+          "S4_row": 45,
+          "cell_counts": {
+            "CRC": 260,
+            "LC": 834,
+            "OvC": 611,
+            "BC": 149
+          }
+        },
+        "C3_CCR7": {
+          "S4_row": 46,
+          "cell_counts": {
+            "CRC": 52,
+            "LC": 113,
+            "OvC": 8,
+            "BC": 20
+          }
+        },
+        "C4_LILRA4": {
+          "S4_row": 47,
+          "cell_counts": {
+            "CRC": 31,
+            "LC": 176,
+            "OvC": 79,
+            "BC": 149
+          }
+        },
+        "C5_CD207": {
+          "S4_row": 48,
+          "cell_counts": {
+            "CRC": 43,
+            "LC": 233,
+            "OvC": 81,
+            "BC": 27
+          }
+        }
+      },
+      "marker_rows": 200,
+      "stats": {
+        "discovery": {
+          "universe": 2722,
+          "shared_gene_pairs": 3,
+          "overlapping": 3,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        },
+        "adding_BC_validation": {
+          "universe": 3084,
+          "shared_gene_pairs": 3,
+          "overlapping": 0,
+          "incompatible": 3,
+          "disjoint": 0,
+          "infeasible_pairs": 3,
+          "infeasible_single_rows": 112,
+          "first_incompatible": [
+            {
+              "gene": "IRF8",
+              "first_cluster": "C1_CLEC9A",
+              "first_row": 11,
+              "first_total": null,
+              "second_cluster": "C4_LILRA4",
+              "second_row": 149,
+              "second_total": null
+            }
+          ]
+        }
+      }
+    },
+    "Endothelial": {
+      "counts": {
+        "C1_ESM1": {
+          "S4_row": 52,
+          "cell_counts": {
+            "CRC": 470,
+            "LC": 169,
+            "OvC": 111,
+            "BC": 147
+          }
+        },
+        "C2_ACKR1": {
+          "S4_row": 53,
+          "cell_counts": {
+            "CRC": 644,
+            "LC": 424,
+            "OvC": 598,
+            "BC": 554
+          }
+        },
+        "C3_CA4": {
+          "S4_row": 54,
+          "cell_counts": {
+            "CRC": 708,
+            "LC": 2228,
+            "OvC": 538,
+            "BC": 870
+          }
+        },
+        "C4_FBLN5": {
+          "S4_row": 55,
+          "cell_counts": {
+            "CRC": 200,
+            "LC": 254,
+            "OvC": 234,
+            "BC": 166
+          }
+        },
+        "C5_PROX1": {
+          "S4_row": 56,
+          "cell_counts": {
+            "CRC": 155,
+            "LC": 166,
+            "OvC": 151,
+            "BC": 25
+          }
+        }
+      },
+      "marker_rows": 200,
+      "stats": {
+        "discovery": {
+          "universe": 7050,
+          "shared_gene_pairs": 2,
+          "overlapping": 2,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        },
+        "adding_BC_validation": {
+          "universe": 8812,
+          "shared_gene_pairs": 2,
+          "overlapping": 0,
+          "incompatible": 2,
+          "disjoint": 1,
+          "infeasible_pairs": 1,
+          "infeasible_single_rows": 26,
+          "first_incompatible": [
+            {
+              "gene": "RGCC",
+              "first_cluster": "C1_ESM1",
+              "first_row": 23,
+              "first_total": null,
+              "second_cluster": "C3_CA4",
+              "second_row": 88,
+              "second_total": [
+                3542,
+                3549
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Fibroblast": {
+      "counts": {
+        "C1_KCNN3": {
+          "S4_row": 60,
+          "cell_counts": {
+            "CRC": 711,
+            "LC": 0,
+            "OvC": 2,
+            "BC": 0
+          }
+        },
+        "C2_ADAMDEC1": {
+          "S4_row": 61,
+          "cell_counts": {
+            "CRC": 640,
+            "LC": 1,
+            "OvC": 0,
+            "BC": 0
+          }
+        },
+        "C3_SOX6": {
+          "S4_row": 62,
+          "cell_counts": {
+            "CRC": 463,
+            "LC": 0,
+            "OvC": 0,
+            "BC": 0
+          }
+        },
+        "C4_STAR_NF": {
+          "S4_row": 63,
+          "cell_counts": {
+            "CRC": 97,
+            "LC": 49,
+            "OvC": 2225,
+            "BC": 0
+          }
+        },
+        "C5_STAR_CAF": {
+          "S4_row": 64,
+          "cell_counts": {
+            "CRC": 8,
+            "LC": 2,
+            "OvC": 1561,
+            "BC": 0
+          }
+        },
+        "C6_CALB2": {
+          "S4_row": 65,
+          "cell_counts": {
+            "CRC": 28,
+            "LC": 27,
+            "OvC": 1392,
+            "BC": 0
+          }
+        },
+        "C7_MYH11": {
+          "S4_row": 66,
+          "cell_counts": {
+            "CRC": 894,
+            "LC": 359,
+            "OvC": 1815,
+            "BC": 1052
+          }
+        },
+        "C8_RGS5": {
+          "S4_row": 67,
+          "cell_counts": {
+            "CRC": 634,
+            "LC": 335,
+            "OvC": 336,
+            "BC": 612
+          }
+        },
+        "C9_CFD": {
+          "S4_row": 68,
+          "cell_counts": {
+            "CRC": 1948,
+            "LC": 575,
+            "OvC": 2284,
+            "BC": 1733
+          }
+        },
+        "C10_COMP": {
+          "S4_row": 69,
+          "cell_counts": {
+            "CRC": 1191,
+            "LC": 648,
+            "OvC": 1805,
+            "BC": 1666
+          }
+        },
+        "C11_SERPINE1": {
+          "S4_row": 70,
+          "cell_counts": {
+            "CRC": 280,
+            "LC": 78,
+            "OvC": 1138,
+            "BC": 665
+          }
+        }
+      },
+      "marker_rows": 439,
+      "stats": {
+        "discovery": {
+          "universe": 21526,
+          "shared_gene_pairs": 50,
+          "overlapping": 50,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        },
+        "adding_BC_validation": {
+          "universe": 27254,
+          "shared_gene_pairs": 50,
+          "overlapping": 11,
+          "incompatible": 39,
+          "disjoint": 39,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": [
+            {
+              "gene": "CCL11",
+              "first_cluster": "C1_KCNN3",
+              "first_row": 3,
+              "first_total": [
+                2076,
+                2101
+              ],
+              "second_cluster": "C2_ADAMDEC1",
+              "second_row": 56,
+              "second_total": [
+                2122,
+                2148
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Mast cell": {
+      "counts": {
+        "C1_CPA3": {
+          "S4_row": 74,
+          "cell_counts": {
+            "CRC": 370,
+            "LC": 646,
+            "OvC": 37,
+            "BC": 0
+          }
+        },
+        "C2_CMA1": {
+          "S4_row": 75,
+          "cell_counts": {
+            "CRC": 312,
+            "LC": 435,
+            "OvC": 33,
+            "BC": 0
+          }
+        },
+        "C3_ICAM1": {
+          "S4_row": 76,
+          "cell_counts": {
+            "CRC": 18,
+            "LC": 73,
+            "OvC": 1,
+            "BC": 0
+          }
+        }
+      },
+      "marker_rows": 68,
+      "stats": {
+        "discovery": {
+          "universe": 1925,
+          "shared_gene_pairs": 0,
+          "overlapping": 0,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        },
+        "adding_BC_validation": {
+          "universe": 1925,
+          "shared_gene_pairs": 0,
+          "overlapping": 0,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        }
+      }
+    },
+    "Alveolar": {
+      "counts": {
+        "C1_AGER": {
+          "S4_row": 83,
+          "cell_counts": {
+            "CRC": 1019
+          }
+        },
+        "C2_SFTPC": {
+          "S4_row": 84,
+          "cell_counts": {
+            "CRC": 2131
+          }
+        },
+        "C3_CHI3L1": {
+          "S4_row": 85,
+          "cell_counts": {
+            "CRC": 424
+          }
+        },
+        "C4_SCGB1A1": {
+          "S4_row": 86,
+          "cell_counts": {
+            "CRC": 243
+          }
+        },
+        "C5_KRT5": {
+          "S4_row": 87,
+          "cell_counts": {
+            "CRC": 72
+          }
+        }
+      },
+      "marker_rows": 200,
+      "stats": {
+        "discovery": {
+          "universe": 3889,
+          "shared_gene_pairs": 15,
+          "overlapping": 15,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        },
+        "adding_BC_validation": {
+          "universe": 3889,
+          "shared_gene_pairs": 15,
+          "overlapping": 15,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        }
+      }
+    },
+    "CRC_epithelial": {
+      "counts": {
+        "C1_OLFM4": {
+          "S4_row": 92,
+          "cell_counts": {
+            "CRC": 652
+          }
+        },
+        "C2_CA1": {
+          "S4_row": 93,
+          "cell_counts": {
+            "CRC": 763
+          }
+        },
+        "C3_CEACAM7": {
+          "S4_row": 94,
+          "cell_counts": {
+            "CRC": 210
+          }
+        },
+        "C4_SPINK4": {
+          "S4_row": 95,
+          "cell_counts": {
+            "CRC": 212
+          }
+        },
+        "C5_TFF1": {
+          "S4_row": 96,
+          "cell_counts": {
+            "CRC": 90
+          }
+        },
+        "C6_BEST4": {
+          "S4_row": 97,
+          "cell_counts": {
+            "CRC": 100
+          }
+        },
+        "C7_PLCG2": {
+          "S4_row": 98,
+          "cell_counts": {
+            "CRC": 52
+          }
+        },
+        "C8_LY6G6D": {
+          "S4_row": 99,
+          "cell_counts": {
+            "CRC": 32
+          }
+        }
+      },
+      "marker_rows": 281,
+      "stats": {
+        "discovery": {
+          "universe": 2111,
+          "shared_gene_pairs": 22,
+          "overlapping": 22,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        },
+        "adding_BC_validation": {
+          "universe": 2111,
+          "shared_gene_pairs": 22,
+          "overlapping": 22,
+          "incompatible": 0,
+          "disjoint": 0,
+          "infeasible_pairs": 0,
+          "infeasible_single_rows": 0,
+          "first_incompatible": []
+        }
+      }
+    }
+  }
+}
