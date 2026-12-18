@@ -39,3 +39,5 @@
 - [既有记录排查脚本](../../reproduce/round-01/prior_report_check.py) · [本轮输出](../../evidence/round-01/prior_report_check_2026-12-18.jsonl)
 
 **下游量化补遗。** [2024 年认知储备荟萃分析复核](moca/meta-analysis-zh.md)确认 Chen 2013 的筛查分组进入总体认知模型。移除这一条输入并重新拟合，合并相关系数由 0.304743 变为 0.308307，总体正关联保持。该敏感性分析仅覆盖总体认知结果。
+
+**图像补遗。** [同组 EYA4 论文的培养皿局部对照](imaging/colony-plate-followup.md)在主图样本内细查 288 个局部配对，0 个达到预设候选阈值。该分母与 117 个整图配对分列，不相加。
