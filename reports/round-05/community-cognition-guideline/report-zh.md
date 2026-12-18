@@ -3,20 +3,21 @@
 ## 查证结果
 
 1. **一套指南给出了两种“认知正常”入口。**《中国认知功能社区筛查及管理指南（2025版）》图1把 AD8 自评 <2 分者直接分入认知正常／预防期；第1476页推荐意见4写为 AD8 <2 **且** MoCA＝30。推荐意见3在 AD8 ≥2 才安排由人员做 MoCA。[原刊排版，图1及推荐意见3–4](https://medtion-image.medtion.com/uploads/1/file/public/202601/20260105142656_c8mu0wbhe1.pdf#page=4)
-2. **85%/74% 属于 AD8 ≥1，与指南采用的 ≥2 分相差一分。** 指南在推荐意见4引用的 Chin 等性能数字，来自同一张原表中“轻度认知障碍（MCI）或阿尔茨海默病（AD）”相对正常组的 ≥1 阈值。改用指南推荐的 ≥2 时，原表为敏感度 **73%**、特异度 **80%**；在单独 MCI 分析中，敏感度由 **84% 降至 67%**。[指南，第1476页](https://medtion-image.medtion.com/uploads/1/file/public/202601/20260105142656_c8mu0wbhe1.pdf#page=5) · [Chin 等，表3](https://journals.sagepub.com/doi/10.1177/1533317513481090)
+2. **85%/74% 属于 AD8 ≥1，与指南采用的 ≥2 分相差一分。** 指南在推荐意见4引用的 Chin 等性能数字，来自同一张原表中“轻度认知障碍（MCI）或阿尔茨海默病（AD）”相对正常组的 ≥1 阈值。改用指南推荐的 ≥2 时，原表为敏感度 **73%**、特异度 **80%**；在单独 MCI 分析中，敏感度由 **84% 降至 67%**。同一条推荐把 MoCA 的 26 分归入 MCI 筛查层，引用的 Nasreddine 原验证则将 **≤25** 定为筛查阳性，所列 90%/87% 对应后一个规则。[指南，第1476页](https://medtion-image.medtion.com/uploads/1/file/public/202601/20260105142656_c8mu0wbhe1.pdf#page=5) · [Chin 等，表3](https://journals.sagepub.com/doi/10.1177/1533317513481090) · [Nasreddine 等，第698页](https://www.concordia.ca/content/dam/artsci/research/caplab/docs/Nasreddineetal2005.pdf#page=4)
 3. **同一源头研究表3的六个 MCI 预测值按另一队列占比可逐格重现。** 按表列 MCI 与正常组人数，MCI 占 **27/100**。由每个阈值的敏感度、特异度和预测值反推，允许各百分数取整后，六个格共同容许的患病比例为 **58.443%–59.848%**。把两病例组合并后的 **105/178＝58.989%** 代入，六格全部取整到原表；把 **27/100** 代入，得到的阳性预测值是 **47%、53%、54%**，原表分别为 **78%、81%、82%**。[Chin 等，样本与表3](https://journals.sagepub.com/doi/10.1177/1533317513481090) · [复算](results.json)
 4. **指南的三项节约数字对应不同的工具或结局。** 指南列出少做 **50%–70%** 的 MoCA、单位筛查成本降 **42%**、每例确诊边际成本降 **37%**。[23] 是工具综述；[24] 模拟以 **PFQ 单题**起筛，报告的是 **筛查工时**及进入进一步评估的人数；[25] 比较 **111 名帕金森病门诊患者**的量表判别性能。[指南，第1476页及参考文献](https://medtion-image.medtion.com/uploads/1/file/public/202601/20260105142656_c8mu0wbhe1.pdf#page=5) · [[23]](https://annals.edu.sg/optimising-dementia-screening-in-community-dwelling-older-adults-a-rapid-review-of-brief-diagnostic-tools-in-singapore/) · [[24]](https://gpsych.bmj.com/content/36/5/e101049) · [[25]](https://pmc.ncbi.nlm.nih.gov/articles/PMC5524653/)
-5. **[24] 的图3在三个分支复用了同一病例数或人数分母。** 二步筛查各分支图示有 **45** 名真病例进入第二步，三个敏感度 **92.7%、82.9%、85.7%** 对应 **41.715、37.305、38.565** 名期望真阳性，结果框均填 **45**。单步各分支的三个假阳性数 **257、114、130** 则由另一臂的同一对照人数 **1,812** 逐项重现；按同一单步图各自标出的 **1,856、1,849、1,845** 人计算则约为 **264、116、133**。[Pang 等，正文第5–6页及图3](https://gpsych.bmj.com/content/gpsych/36/5/e101049.full.pdf#page=6) · [原图](https://pmc-oa-opendata.s3.amazonaws.com/PMC10618984.1/gpsych-2023-101049f05.jpg)
+5. **[24] 的图3在三个分支均列 45 名真阳性，另三格与同一对照人数吻合。** 二步筛查各分支图示有 **45** 名真病例进入第二步，三个敏感度 **92.7%、82.9%、85.7%** 对应 **41.715、37.305、38.565** 名期望真阳性，结果框均填 **45**。单步各分支的三个假阳性数 **257、114、130** 则由另一臂的同一对照人数 **1,812** 逐项重现；按同一单步图各自标出的 **1,856、1,849、1,845** 人计算则约为 **264、116、133**。[Pang 等，正文第5–6页及图3](https://gpsych.bmj.com/content/gpsych/36/5/e101049.full.pdf#page=6) · [原图](https://pmc-oa-opendata.s3.amazonaws.com/PMC10618984.1/gpsych-2023-101049f05.jpg)
 
 ## 临床推荐与证据链
 
-《中国认知功能社区筛查及管理指南（2025版）》，《中华老年医学杂志》44卷11期，1472–1490页，DOI [10.3760/cma.j.issn.0254-9026.2025.11.002](https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.issn.0254-9026.2025.11.002)。推荐意见3将 **AD8 自评 ≥2 → 由受训人员做 MoCA** 列为强推荐、证据质量高；推荐意见4同样列为强推荐、证据质量高，并按分数区间分层。蚌埠医科大学官网记载该指南在相关会议发布及解读，提供了公开传播节点。[指南，第1475–1476页](https://medtion-image.medtion.com/uploads/1/file/public/202601/20260105142656_c8mu0wbhe1.pdf#page=4) · [大学公告](https://www.bbmu.edu.cn/info/1037/71313.htm)
+《中国认知功能社区筛查及管理指南（2025版）》，《中华老年医学杂志》44卷11期，1472–1490页，DOI [10.3760/cma.j.issn.0254-9026.2025.11.002](https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.issn.0254-9026.2025.11.002)。推荐意见3将 **AD8 自评 ≥2 → 由受训人员做 MoCA** 列为强推荐、证据质量高；推荐意见4同样列为强推荐、证据质量高，并按分数区间分层。蚌埠医科大学官网记载该指南在该校参与承办的 2025 年 11 月学术会议发布，提供了公开传播节点。[指南，第1475–1476页](https://medtion-image.medtion.com/uploads/1/file/public/202601/20260105142656_c8mu0wbhe1.pdf#page=4) · [大学公告](https://www.bbmu.edu.cn/info/1037/71313.htm)
 
 | 指南所引来源 | 原研究人群、工具与对象 |
 | --- | --- |
 | [19] Hendry 等，Cochrane 系统综述 | 以熟悉受试者的知情者回答 AD8，识别临床诊断的痴呆。≥2 分的七项研究合并敏感度为 92%、特异度为 64%。[原综述](https://www.cochrane.org/evidence/CD011121_how-accurate-ad-8-informant-questionnaire-diagnosing-dementia-all-healthcare-settings) |
 | [26] Chin 等，原始诊断研究 | 新加坡 178 人；73 名正常组来自社区活动，27 名 MCI 和 78 名 AD 患者来自记忆门诊；总体 87.1% 为华裔。表3是参与者**本人回答**的 AD8；MCI 和 AD 分别采用 Petersen 和 NINCDS-ADRDA 标准。85%/74% 对应 ≥1、MCI 或 AD 合并对正常。[研究方法及表3](https://journals.sagepub.com/doi/10.1177/1533317513481090) · [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/23493722/) |
-| [23] Lim 等，新加坡快速综述 | 分别列出多个工具及组合，例如知情者 AD8 联合简短认知试验，以及不同样本中 AD8、MoCA 的分别表现；成本部分汇述经验与其他研究。指南引述的 50%–70% 有明确工具、流程及分母，需要与针对该同一方案的估计一一对应。[原综述](https://annals.edu.sg/optimising-dementia-screening-in-community-dwelling-older-adults-a-rapid-review-of-brief-diagnostic-tools-in-singapore/) |
+| [27] Nasreddine 等，MoCA 原始验证 | 加拿大社区门诊及学术中心，94 名 MCI、93 名轻度 AD、90 名正常对照；临床诊断为参照，按教育水平校正量表分。第698页明确规定 ≤25 为筛查阳性、≥26 为阴性；90%/87% 出自该评分规则。[作者所在大学存档，第698页](https://www.concordia.ca/content/dam/artsci/research/caplab/docs/Nasreddineetal2005.pdf#page=4) |
+| [23] Lim 等，新加坡快速综述 | 综述的一项社区研究把**知情者** AD8 与 5 分钟版 MoCA 或 Mini-Cog 联合，以诊断准确率比较；另一项比较知情者 AD8 与 MoCA 各自的 AUC（0.97 与 0.94）。综述把成本效益证据评为未定，并列举一项韩国研究的每质量调整生命年成本。[原综述](https://annals.edu.sg/optimising-dementia-screening-in-community-dwelling-older-adults-a-rapid-review-of-brief-diagnostic-tools-in-singapore/) |
 | [24] Pang 等，新加坡两阶段研究 | 第一阶段 3,780 人、完成第二阶段 918 人；临床痴呆按 DSM-IV 判定。图3模拟 1,905 人：单题 PFQ 阳性后做 MoCA，图示 MoCA 数 1,905→907（计算下降 52.39%），筛查 317.5→156.5 小时（50.71%），进入进一步评估 302→167 人（44.70%）。三项均为模拟中的工作量单位。[正文第3、5–6页](https://gpsych.bmj.com/content/gpsych/36/5/e101049.full.pdf#page=5) |
 | [25] Brown 等，诊断效度研究 | 111 名美国运动障碍门诊帕金森病患者；比较 MoCA 与知情者 AD8 区分认知障碍的表现。论文列出样本、认知分组及诊断表现，是效度研究；指南列出的是货币计价概念。[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5524653/) |
 
@@ -30,11 +31,11 @@
 | ≥2 | 67%／78% | 81%／62% | 52.97%／86.47% | 81.41%／62.17% |
 | ≥3 | 55%／83% | 82%／56% | 54.48%／83.30% | 82.31%／56.19% |
 
-对三个阈值分别反解阳性及阴性预测值所要求的 π。各表列整百分数按 ±0.5 个百分点放宽，求出六个容许区间及其交集。这一取整检验使用表列汇总率；它没有把汇总率强行转换为逐人计数。读者可在 [cells.json](cells.json) 核对抄录，在 [results.json](results.json) 查看六组区间。
+对三个阈值分别反解阳性及阴性预测值所要求的 π。各表列整百分数按 ±0.5 个百分点放宽，求出六个容许区间及其交集。这一取整检验直接使用表列汇总率。读者可在 [cells.json](cells.json) 核对抄录，在 [results.json](results.json) 查看六组区间。
 
 ## Pang 图3：相同筛查人数与相同检出目标
 
-方法段以目标真阳性人数、患病比例和敏感度推算招募数。结果段称两个方案评估**同一组 1,905 人**，并列各方案 **45** 名真阳性。图3A的六个病例／非病例框按不同量表变化，图3B列第一步共有 93 个病例、1,812 个对照，其中 45 个已知病例与 862 个对照进入第二步。[原研究，方法及图3](https://gpsych.bmj.com/content/gpsych/36/5/e101049.full.pdf#page=6)
+方法段以目标真阳性人数、患病比例和敏感度推算招募数。结果段称两个方案评估**同一组 1,905 人**，并列各方案 **45** 名真阳性。图3A的病例数依量表列为 49／56／60，逐项等于 45 除以单步敏感度后取整；图3B列第一步共有 93 个病例、1,812 个对照，其中 45 个病例与 862 个对照进入第二步。[原研究，方法及图3](https://gpsych.bmj.com/content/gpsych/36/5/e101049.full.pdf#page=6)
 
 | 量表 | 图3A假阳性 | 图3A各自对照人数 × 假阳性率 | 统一用1,812名对照 | 图3B第二步真阳性 | 图3B：45 × 第二步敏感度 |
 | --- | ---: | ---: | ---: | ---: | ---: |
