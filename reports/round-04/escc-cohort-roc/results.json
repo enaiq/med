@@ -1,0 +1,131 @@
+{
+  "GEO": {
+    "cohorts": {
+      "GSE53622": {
+        "GSM_list_SHA256": "bbdbf74bbe4d83d45d57b1db355c41cbed1b461b309c4b2dd96013bf6e5700d9",
+        "GSM_records": 120,
+        "paired_patients": 60,
+        "tumour_GSM_records": 60
+      },
+      "GSE53624": {
+        "GSM_list_SHA256": "38c239eee51390a376ce356cfabb4da9dae76c81836f212712064a39972b17dc",
+        "GSM_records": 238,
+        "paired_patients": 119,
+        "tumour_GSM_records": 119
+      },
+      "GSE53625": {
+        "GSM_list_SHA256": "fac42e5ac7c920ef4eb454fc2d1bb66262c613de77a3a6b8043a3059ad8b920c",
+        "GSM_records": 358,
+        "paired_patients": 179,
+        "tumour_GSM_records": 179
+      }
+    },
+    "GSE53625_exact_union_of_disjoint_children_at_GSM_and_patient_level": true,
+    "overlaps": {
+      "GSE53622/GSE53624": {
+        "GSM_records": 0,
+        "patients": 0
+      },
+      "GSE53622/GSE53625": {
+        "GSM_records": 120,
+        "patients": 60
+      },
+      "GSE53624/GSE53625": {
+        "GSM_records": 238,
+        "patients": 119
+      }
+    }
+  },
+  "JTD": {
+    "AUC_values_compared": 9,
+    "clinical_filter": {
+      "GSE53622": {
+        "eligible": 60,
+        "missing_status_or_time": 0,
+        "OS_lt_one_30_day_month": 0,
+        "patients": 60
+      },
+      "GSE53624": {
+        "eligible": 117,
+        "missing_status_or_time": 0,
+        "OS_lt_one_30_day_month": 2,
+        "patients": 119
+      }
+    },
+    "clinical_reconstruction": {
+      "filtered_external_tumour_GSM_list_SHA256": "a722ac9bf652d5296cb3c93b0db577ceff58b98bd39646ae5412a8f97c736d64",
+      "overlap": 117,
+      "reported_external": 117,
+      "train": 177
+    },
+    "different_time_labels": 6,
+    "public_count_bound": {
+      "denominator": 117,
+      "max_training_overlap": 117,
+      "min_fraction": 0.98290598,
+      "min_training_overlap": 115
+    },
+    "same_printed_AUC_values": 9,
+    "scope": "Visual transcription comparisons; reconstruction uses stated clinical filters."
+  },
+  "Wang_2025": {
+    "forest_row_total": 439,
+    "GEO_patients_appearing_twice": 179,
+    "maximum_unique_people": 260,
+    "original_GEO_percentage_weight": 98,
+    "presented_all_rows_approximation": {
+      "cohorts": [
+        "GSE53625",
+        "GSE53624",
+        "GSE53622",
+        "TCGA-ESCC"
+      ],
+      "hk_95ci": [
+        1.519289,
+        1.969998
+      ],
+      "hr": 1.730028,
+      "Q": 0.952716,
+      "tau_squared_dl": 0
+    },
+    "scope": "Sensitivity uses rounded printed row HR/95% CIs and DL/HK; deduplicating rows does not establish external validation.",
+    "sensitivity_parent_and_TCGA": {
+      "cohorts": [
+        "GSE53625",
+        "TCGA-ESCC"
+      ],
+      "hk_95ci": [
+        0.572487,
+        5.229187
+      ],
+      "hr": 1.730215,
+      "Q": 0.745984,
+      "tau_squared_dl": 0
+    },
+    "sensitivity_two_disjoint_children_and_TCGA": {
+      "cohorts": [
+        "GSE53624",
+        "GSE53622",
+        "TCGA-ESCC"
+      ],
+      "hk_95ci": [
+        1.312135,
+        2.361047
+      ],
+      "hr": 1.760117,
+      "Q": 0.895164,
+      "tau_squared_dl": 0
+    },
+    "training_overlap_child_bounds": {
+      "GSE53622": [
+        0,
+        60
+      ],
+      "GSE53624": [
+        30,
+        90
+      ]
+    },
+    "training_overlap_in_child_union": 90
+  }
+}

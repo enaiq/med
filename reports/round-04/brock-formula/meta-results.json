@@ -1,0 +1,150 @@
+{
+  "source": {
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0009926024006755-mmc2.docx",
+    "sha256": "9e4f223ed9da2e09eb5d638c68b4aa3116addea787cae5ffc084616373a03e41",
+    "bytes": 49675
+  },
+  "figure2": {
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0009926024006755-gr2_lrg.jpg",
+    "sha256": "df21dd1621f9d18c8f26c8b563553da9437afa4d60f0b9644dc6bac2bb1f40d6",
+    "dimensions_px": [
+      2421,
+      1745
+    ],
+    "observed_labels": [
+      "Liu-2023",
+      "Kim-2018-1",
+      "Kim-2018-2",
+      "Kim-2018-3",
+      "Kim-2018-4",
+      "Kim-2018-5",
+      "Kim-2018-6"
+    ],
+    "sha_verified_this_run": true
+  },
+  "target_study_rows": {
+    "Kim-2018-1": {
+      "forest_order": 43,
+      "study_id": 23,
+      "label": "Kim-2018-1",
+      "AUC": 0.775,
+      "lower": 0.669,
+      "upper": 0.882,
+      "SE_from_printed_CI": 0.05433673469387754,
+      "model_type": "full model"
+    },
+    "Kim-2018-2": {
+      "forest_order": 44,
+      "study_id": 23,
+      "label": "Kim-2018-2",
+      "AUC": 0.787,
+      "lower": 0.697,
+      "upper": 0.861,
+      "SE_from_printed_CI": 0.04183673469387756,
+      "model_type": "modified model（coefficient）"
+    },
+    "Kim-2018-3": {
+      "forest_order": 45,
+      "study_id": 23,
+      "label": "Kim-2018-3",
+      "AUC": 0.859,
+      "lower": 0.778,
+      "upper": 0.919,
+      "SE_from_printed_CI": 0.03596938775510204,
+      "model_type": "proposed model（nodule size, solid proportion and nodule type）"
+    },
+    "Kim-2018-4": {
+      "forest_order": 46,
+      "study_id": 23,
+      "label": "Kim-2018-4",
+      "AUC": 0.795,
+      "lower": 0.747,
+      "upper": 0.838,
+      "SE_from_printed_CI": 0.023214285714285708,
+      "model_type": "full model"
+    },
+    "Kim-2018-5": {
+      "forest_order": 47,
+      "study_id": 23,
+      "label": "Kim-2018-5",
+      "AUC": 0.844,
+      "lower": 0.8,
+      "upper": 0.882,
+      "SE_from_printed_CI": 0.020918367346938766,
+      "model_type": "modified model（coefficient）"
+    },
+    "Kim-2018-6": {
+      "forest_order": 48,
+      "study_id": 23,
+      "label": "Kim-2018-6",
+      "AUC": 0.843,
+      "lower": 0.798,
+      "upper": 0.881,
+      "SE_from_printed_CI": 0.021173469387755092,
+      "model_type": "proposed model（nodule size, solid proportion and nodule type）"
+    },
+    "Liu-2023": {
+      "forest_order": 56,
+      "study_id": 28,
+      "label": "Liu-2023",
+      "AUC": 0.833,
+      "lower": 0.782,
+      "upper": 0.883,
+      "SE_from_printed_CI": 0.025765306122448976,
+      "model_type": "full model"
+    }
+  },
+  "article_reported_full_AUC_CI": [
+    0.796,
+    0.771,
+    0.82
+  ],
+  "sensitivity_scale": "AUC as reported, not logit; DerSimonian–Laird, SE = 95% CI width / 3.92; all rows are treated as independent for this perturbation only, not an endorsed pooling model.",
+  "analysis": {
+    "full_table": {
+      "k": 86,
+      "AUC": 0.7982141796087804,
+      "LCI": 0.7779651808655772,
+      "UCI": 0.8184631783519836,
+      "I2": 0.9896358220756373,
+      "tau_squared": 0.008037777113238956,
+      "change_from_full": 0.0
+    },
+    "without_Liu_2023": {
+      "k": 85,
+      "AUC": 0.797771255060009,
+      "LCI": 0.7773803007041674,
+      "UCI": 0.8181622094158506,
+      "I2": 0.9897565832518079,
+      "tau_squared": 0.008052522209098231,
+      "change_from_full": -0.0004429245487713729
+    },
+    "without_Kim_two_own_model_rows": {
+      "k": 84,
+      "AUC": 0.7969015391850942,
+      "LCI": 0.7763700063136385,
+      "UCI": 0.8174330720565499,
+      "I2": 0.989879069709567,
+      "tau_squared": 0.008068597493883693,
+      "change_from_full": -0.0013126404236861733
+    },
+    "without_Kim_endpoint_all_six_rows": {
+      "k": 80,
+      "AUC": 0.7966028973883683,
+      "LCI": 0.775526245041847,
+      "UCI": 0.8176795497348897,
+      "I2": 0.990351481543483,
+      "tau_squared": 0.00810942944636876,
+      "change_from_full": -0.0016112822204120691
+    },
+    "without_Kim_endpoint_and_Liu": {
+      "k": 79,
+      "AUC": 0.7961050871487341,
+      "LCI": 0.7748706255777351,
+      "UCI": 0.817339548719733,
+      "I2": 0.990472507373679,
+      "tau_squared": 0.00812447173988174,
+      "change_from_full": -0.0021090924600463135
+    }
+  }
+}

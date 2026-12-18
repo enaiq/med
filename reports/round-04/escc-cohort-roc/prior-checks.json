@@ -1,0 +1,83 @@
+{
+  "checked_utc": "2026-12-18",
+  "identifiers": [
+    "10.21037/jtd-2026-0900",
+    "42724740",
+    "PMC13559392",
+    "10.3389/fimmu.2025.1662599",
+    "PMC12689953"
+  ],
+  "inspected": [
+    {
+      "name": "PubMed XML record for JTD",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42724740&retmode=xml",
+      "sha256": "06dcfeb2d3ddfe625edfb6c05c203a5278379eab50cfd71b3b3c2f1050aa0ac9",
+      "bytes": 22757,
+      "comments_corrections_elements": 0
+    },
+    {
+      "name": "Crossref",
+      "url": "https://api.crossref.org/works/10.21037/jtd-2026-0900",
+      "also": "https://api.crossref.org/works/10.3389/fimmu.2025.1662599",
+      "observation": "Both identifiers returned empty relation and no update-to/updated-by fields in observed JSON (not coverage of all corrections)."
+    },
+    {
+      "name": "Evidence Guide published identifier counts",
+      "url": "https://api.evidence.guide/checks/v1/public/identifier-counts?id=doi%3A10.21037%2Fjtd-2026-0900&id=pmid%3A42724740&id=doi%3A10.3389%2Ffimmu.2025.1662599",
+      "sha256": "fdfd7cd3507aa1f2fde7687cca2a5f35e65e577f4bc6e02ca2b63ab815a6d5bb",
+      "approved_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Blacklight published seeded-data list",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "sha256": "b885a8e1ece0b5789f99e44347743cffccbcb5ef58812b45375a1f444bd3d0b7",
+      "exact_doi_occurrences": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Metascience Observatory public Findings",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "sha256_at_access": "e9464a8dbdb76b739e6ae7c2c2615e0af65efe7c3b54c413ceafea53fc9a9788",
+      "exact_doi_occurrences": [
+        0,
+        0
+      ],
+      "scope": "Checked the landing HTML and indexed web results, not an exhaustive corpus."
+    },
+    {
+      "name": "PubPeer",
+      "url": "https://pubpeer.com/search?q=10.21037%2Fjtd-2026-0900",
+      "observation": "Public client-side shell and indexed searches as available; no indexed specific report about the findings observed. Full comments database not accessible through the tool."
+    },
+    {
+      "name": "Published peer-review file, JTD",
+      "url": "https://jtd.amegroups.org/article/view/121070/prf",
+      "sha256": "5fc1382ea05c49865f51d228299de07557dbdff7cd95d4a66fa2ca111edf14c0",
+      "observation": "Reply 2 documents that comparison of risk score versus TN staging was added as part of the revision. The public file does not document the AUC time-label conflict or the exact sample-set overlap."
+    },
+    {
+      "name": "ReCAST public article",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13701590/",
+      "location": "Methods §§2.1–2.2 and 2.11",
+      "observation": "The authors explicitly reported the GSE53624/GSE53625 nesting in their own protocol and restricted their external set to 60 patients outside GSE53624. Dataset nesting is prior knowledge, not a claim of novelty in this audit."
+    },
+    {
+      "name": "Indexed searches",
+      "queries": [
+        "\"10.21037/jtd-2026-0900\" OR \"42724740\" site:pubpeer.com",
+        "\"10.21037/jtd-2026-0900\" OR \"42724740\" site:blacklight.science",
+        "\"10.21037/jtd-2026-0900\" OR \"42724740\" site:metascienceobservatory.org",
+        "\"10.21037/jtd-2026-0900\" (correction OR erratum OR retraction OR overlap OR leakage OR 重复)",
+        "\"10.3389/fimmu.2025.1662599\" (correction OR PubPeer OR Blacklight OR metascience OR duplicate OR overlap)",
+        "\"GSE53625\" \"GSE53624\" (overlap OR duplication OR overlapping OR leakage OR correction) esophageal prognosis"
+      ],
+      "observation": "Main JTD paper and public review documents were found; ReCAST described the general accession relation. No indexed prior item documenting the nine specific JTD AUC matches or the audit's count reconstruction was observed."
+    }
+  ]
+}
