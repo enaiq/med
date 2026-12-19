@@ -1,0 +1,175 @@
+{
+  "GEO_GSE178341_normal_MMR_status": {
+    "NA": 36
+  },
+  "GEO_units": {
+    "GSE132465": {
+      "MSI-H_tumor_donors": 4,
+      "donors": 23,
+      "donors_with_normal_and_tumor": 10,
+      "normal_MSS_with_same_donor_MSI-H_tumor": 3,
+      "normal_rows": 10,
+      "tumor_rows": 23
+    },
+    "GSE178341": {
+      "MSI-H_tumor_donors": 34,
+      "donors": 62,
+      "donors_with_normal_and_tumor": 36,
+      "normal_MSS_with_same_donor_MSI-H_tumor": 21,
+      "normal_rows": 36,
+      "tumor_rows": 64
+    }
+  },
+  "PreMSIm_reported_proportion_denominator_controls": {
+    "all_cells_column_D": {
+      "integer_numerator_cells": 133,
+      "integer_numerator_nonextreme": 35,
+      "maximum_absolute_integer_residual": 9.094947017729282e-12
+    },
+    "high_quality_column_E": {
+      "integer_numerator_cells": 98,
+      "integer_numerator_nonextreme": 0,
+      "maximum_absolute_integer_residual": 0.4925336597308956
+    }
+  },
+  "PreMSIm_scores_equal_to_1": 98,
+  "S13_cells": 21438,
+  "S13_max_abs_mean_score_delta": 1.9292741709753258e-10,
+  "S13_parent_tissue_count": 100,
+  "TableS12": [
+    {
+      "GEO": "GSE132465",
+      "N": 33,
+      "counts": {
+        "FN": 0,
+        "FP": 0,
+        "TN": 29,
+        "TP": 4
+      },
+      "method": "MSIsensor-RNA",
+      "printed_AUC": 1.0,
+      "recomputed": {
+        "AUC": 1.0,
+        "two_sided_ranksums_normal_p": 0.001377786419379574
+      },
+      "threshold_interval_lower_exclusive": 0.337294038656675,
+      "threshold_interval_upper_inclusive": 0.343053259111049
+    },
+    {
+      "GEO": "GSE132465",
+      "N": 33,
+      "counts": {
+        "FN": 4,
+        "FP": 0,
+        "TN": 29,
+        "TP": 0
+      },
+      "method": "PreMSIm",
+      "printed_AUC": 0.3879,
+      "recomputed": {
+        "AUC": 0.3879310344827586,
+        "two_sided_ranksums_normal_p": 0.47332686233143156
+      },
+      "threshold_interval_lower_exclusive": 1,
+      "threshold_interval_upper_inclusive": null
+    },
+    {
+      "GEO": "GSE178341",
+      "N": 100,
+      "counts": {
+        "FN": 3,
+        "FP": 3,
+        "TN": 62,
+        "TP": 32
+      },
+      "method": "MSIsensor-RNA",
+      "printed_AUC": 0.9591,
+      "recomputed": {
+        "AUC": 0.9591208791208791,
+        "two_sided_ranksums_normal_p": 4.410628743405129e-14
+      },
+      "threshold_interval_lower_exclusive": 0.191617057817265,
+      "threshold_interval_upper_inclusive": 0.252069332732461
+    },
+    {
+      "GEO": "GSE178341",
+      "N": 100,
+      "counts": {
+        "FN": 9,
+        "FP": 42,
+        "TN": 23,
+        "TP": 26
+      },
+      "method": "PreMSIm",
+      "printed_AUC": 0.5473,
+      "recomputed": {
+        "AUC": 0.5472527472527473,
+        "two_sided_ranksums_normal_p": 0.4372361594976633
+      },
+      "threshold_interval_lower_exclusive": 0.999873904545741,
+      "threshold_interval_upper_inclusive": 0.999906620599495
+    },
+    {
+      "GEO": "All",
+      "N": 133,
+      "counts": {
+        "FN": 3,
+        "FP": 6,
+        "TN": 88,
+        "TP": 36
+      },
+      "method": "MSIsensor-RNA",
+      "printed_AUC": 0.9583,
+      "recomputed": {
+        "AUC": 0.9582651391162029,
+        "two_sided_ranksums_normal_p": 1.0124986452171626e-16
+      },
+      "threshold_interval_lower_exclusive": 0.214293676775416,
+      "threshold_interval_upper_inclusive": 0.252069332732461
+    },
+    {
+      "GEO": "All",
+      "N": 133,
+      "counts": {
+        "FN": 0,
+        "FP": 91,
+        "TN": 3,
+        "TP": 39
+      },
+      "method": "PreMSIm",
+      "printed_AUC": 0.4969,
+      "recomputed": {
+        "AUC": 0.4968630660120022,
+        "two_sided_ranksums_normal_p": 0.9546741341588277
+      },
+      "threshold_interval_lower_exclusive": 0.998897464167585,
+      "threshold_interval_upper_inclusive": 0.999020807833537
+    }
+  ],
+  "high_quality_cells_S11": 23902,
+  "matched_public_sources": {
+    "GSE132465": {
+      "GEO_GSM_records": 33,
+      "specimens": 33
+    },
+    "GSE178341": {
+      "GEO_GSM_records": 181,
+      "specimens": 100
+    }
+  },
+  "source_aggregate_AUCs": {
+    "133_tissue_rows": [
+      0.9582651391162029,
+      0.4968630660120022
+    ],
+    "85_donor_mean_tumor_scores": [
+      0.9552071668533034,
+      0.5313549832026876
+    ],
+    "87_tumor_rows": [
+      0.9561965811965812,
+      0.5395299145299145
+    ]
+  },
+  "specimen_total_cells_S11": 433803
+}
