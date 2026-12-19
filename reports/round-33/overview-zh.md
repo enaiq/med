@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [SYSUCC-001 乳腺癌试验](sysucc001-km-precision-chain/report-zh.md) | 原图两个终点的曲线与 22 个风险人数重复；同篇四组置信区间各需多于刊载数据上限的事件数。 |
+| [胰腺癌高危筛查](pancreatic-high-risk-screening/report-zh.md) | 香港原刊主表 24 项 P 值由同一六倍计数复得；另区分筛查人数指标、输入窗口和共识引用的联合暴露。 |
 
 ## 证据边界
 
