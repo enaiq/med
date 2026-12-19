@@ -10,7 +10,7 @@
 | HMGB1 胰腺癌生存图 | 图 3A 两组曲线最后仍在约 80% 或更高，图注各写中位 12 周。按图中风险阶梯，IgG 对 H3 的双侧 log-rank 最小 P=.004165，图标 <.001；图 4A 图内 n=10、图注 n=5。 | [出版社原图](https://www.nature.com/articles/cr201751/figures/3) · [分案](hmgb1-survival-pancreatic/report-zh.md) · [复算](hmgb1-survival-pancreatic/results.json) |
 | 胃癌模型来源及公开表达分母 | 国内刊所用 YC-C055 与 ATCC HeLa 8 个核心 STR 位点相同，产品手册标示 HeLa 污染。公开 Xena 与 GDC 表达分层的亚洲正常分别为 8 与 7；刊出图画 17 列。 | [JBR 原刊](https://doi.org/10.7555/JBR.39.20250238) · [分案](gastric-model-provenance/report-zh.md) · [复算](gastric-model-provenance/results.json) |
 | ENO2 胰腺癌表达 | 图写相对 β-actin，方法写 FPKM，公开原件是 Affymetrix RMA。GSE15471 三个 ACTB 探针下配对 P=.0586–.1448，直接 ENO2 原值 P=4.03×10⁻⁸。 | [出版社原图](https://www.nature.com/articles/s41392-020-0146-6/figures/1) · [分案](eno2-geo-pdac/report-zh.md) · [复算](eno2-geo-pdac/results.json) |
-| scATAnno 基底细胞癌验证口径 | 公开教程以原研究的簇身份做投票，两样本 1,737 个原细胞中评分的 806 个对应 14 个原簇。92.9% 为 13/14 类的等权召回，97.1% 为按细胞权重得到的结果。 | [原刊](https://doi.org/10.1093/gpbjnl/qzaf108) · [分案](scatanno-bcc-clusters/report-zh.md) · [复算](scatanno-bcc-clusters/results.json) · [原簇对应补证](scatanno-bcc-clusters/cluster-mapping-addendum-zh.md) |
+| scATAnno 基底细胞癌验证口径 | 公开教程以原研究的簇身份做投票，两样本 1,737 个原细胞中评分的 806 个对应 14 个原簇。92.9% 为 13/14 类的等权召回，97.1% 为按细胞权重得到的结果。 | [原刊](https://doi.org/10.1093/gpbjnl/qzaf108) · [分案](scatanno-bcc-clusters/report-zh.md) · [复算](scatanno-bcc-clusters/results.json) · [原簇对应补证](scatanno-bcc-clusters/cluster-mapping-addendum-zh.md) · [图 2B 读数](scatanno-bcc-clusters/figure2-addendum-zh.md) |
 
 ## 证据边界
 
