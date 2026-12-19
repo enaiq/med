@@ -6,6 +6,7 @@
 | --- | --- |
 | [白内障与认知证据](cataract-dementia-provenance/report-zh.md) | 复核年龄分母、患病率表述、白内障手术引文和 AREDS2 方向。 |
 | [首次复发多发性骨髓瘤](mm-lepus-castor-provenance/report-zh.md) | 复核 LEPUS 亚组、抗体挂引和联合指南治疗线数。 |
+| [上海肺癌 LDCT 筛查](lung-ldct-endpoints/report-zh.md) | 复核人年单位、分母和病期构成的转述。 |
 
 ## 证据边界
 
