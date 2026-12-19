@@ -62,5 +62,6 @@
 - [第六十轮核查报告与证据索引](reports/round-60/overview-zh.md)
 - [第六十一轮核查报告与证据索引](reports/round-61/overview-zh.md)
 - [第六十二轮核查报告与证据索引](reports/round-62/overview-zh.md)
+- [第六十三轮核查报告与证据索引](reports/round-63/overview-zh.md)
 
 报告以已核实的问题或筛查结果开头；每项附原始出处和仓库内的复核入口。证据边界与说明统一放在各报告末尾。
