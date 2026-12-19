@@ -37,6 +37,8 @@
 
 安装 Python 3、NumPy、SciPy、openpyxl、PyMuPDF，运行 `python verify.py | cmp - results.json`。使用已下载冻结原件时加 `--source-dir 原件目录`。[来源和 SHA-256](sources.json) · [全部复算输出](results.json) · [公开检索及既办案核对](prior-checks.json)。现挂附录 ZIP 含 12 个表、10 个图和 1 份图表说明；说明索引与主文均指向 File S1，但归档共 23 件，File S1 单件需另向期刊核对。
 
+[补核：模拟输出缓存键与两套发布实现](simulator-addendum-zh.md)。
+
 ## 适用边界
 
 本报告区分已发表表格与正文图、当前公开源码与历史运行、统计家族与初始候选。历史程序二进制、每次模拟的原始输出与香港个人基因记录均未用于复算；图像反推依赖绘图位置约定。截断可能解释较小统计家族；即使按 52,892 校正，前三项仍在 0.05 阈值内。此核查不判定故意、生成种子或临床预测能力。

@@ -8,6 +8,7 @@
 | [HPV 疫苗临床证据](hpv-endpoint-lineage/report-zh.md) | 复算随访表、随机分母、预防终点和中英文数字。 |
 | [APL 随机试验与指南](apl16-ni-apl2012-provenance/README.md) | 核对非劣界、区间方向及高危随机分母。 |
 | [恶性周围神经鞘瘤](mpnst-lineage/report-zh.md) | 比对公开生存口径、队列分母及组织供者。 |
+| [糖尿病与认知障碍](diabetes-cognition-endpoint-provenance/report-zh.md) | 核对痴呆进展区间、指南引文和 ACCORD 访视分母。 |
 
 ## 证据边界
 

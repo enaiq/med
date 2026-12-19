@@ -1,0 +1,705 @@
+{
+  "checked_utc_date": "2026-12-19",
+  "sources": [
+    {
+      "id": "xu_primary_bioc",
+      "type": "bioc_json",
+      "filename": "xu.bio",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC2963552/unicode",
+      "publisher_pdf": "https://diabetesjournals.org/diabetes/article-pdf/59/11/2928/394906/zdb01110002928.pdf#page=4",
+      "publisher_html": "https://diabetesjournals.org/diabetes/article/59/11/2928/16057/Accelerated-Progression-From-Mild-Cognitive",
+      "checks": [
+        {
+          "name": "Results medians in paper PDF p2931",
+          "tokens": [
+            "1.83 years (95% CI 2.44–4.24)",
+            "5.01 years (95% CI 5.15–6.19)",
+            "3.18 years (Fig. 2)"
+          ]
+        },
+        {
+          "name": "Table 2 n, three problematic rows, positive controls",
+          "tokens": [
+            "268 18 16",
+            "113 (42.2) 2 (12.5) 5 (27.8)",
+            "155 (57.8) 14 (87.5) 13 (72.2)",
+            "137 (51.2) 11 (68.8) 7 (38.9)",
+            "203 (75.7) 14 (77.8) 14 (87.5)",
+            "118 (44.0) 6 (33.3) 4 (25.0)"
+          ]
+        },
+        {
+          "name": "Table 4 standardized IR and HR controls",
+          "tokens": [
+            "135.0 (114.2–159.6)",
+            "232.6 (146.6–369.2)",
+            "281.3 (155.8–507.9)",
+            "182.9 (87.2–383.7)",
+            "225.7 (137.6–475.2)",
+            "4.96 (2.27–10.84)",
+            "2.87 (1.30–6.34)"
+          ]
+        },
+        {
+          "name": "MCI cohort follow-up outcome and Figure 2",
+          "tokens": [
+            "155 subjects developed dementia",
+            "including 125 AD and 4 VaD",
+            "Cumulative hazard for the progression from MCI to dementia"
+          ]
+        },
+        {
+          "name": "Table 3 inverted bounds for other cohort",
+          "tokens": [
+            "69.6 (41.9–15.4)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xu_official_pdf_from_nlm_archive",
+      "type": "pdf",
+      "filename": "xuoa.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2963552.1/PMC2963552.1.pdf",
+      "checks": [
+        {
+          "page": 4,
+          "name": "same published table 2 and median figures",
+          "tokens": [
+            "1.83 years (95% CI 2.44",
+            "5.01 years (95% CI 5.15",
+            "137 (51.2)",
+            "11 (68.8)",
+            "7 (38.9)",
+            "2 (12.5)",
+            "5 (27.8)"
+          ]
+        },
+        {
+          "page": 5,
+          "name": "Table 4 rates printed in original",
+          "tokens": [
+            "281.3 (155.8",
+            "182.9 (87.2",
+            "225.7 (137.6",
+            "475.2)",
+            "69.6 (41.9–15.4)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_2021_cma_publisher_jats",
+      "type": "jats_html",
+      "filename": "cn21.html",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn115791-20210527-00291",
+      "publisher_landing": "https://rs.yiigle.com/cmaid/1328907",
+      "checks": [
+        {
+          "name": "cited Xu DOI",
+          "scope": "R22",
+          "tokens": [
+            "Caracciolo",
+            "2928",
+            "2935",
+            "10.2337/db10-0539"
+          ]
+        },
+        {
+          "name": "ACCORD baseline citation",
+          "scope": "R20",
+          "tokens": [
+            "Cukierman-Yaffe",
+            "10.2337/dc08-1153"
+          ]
+        },
+        {
+          "name": "stratified intervention paragraph reference",
+          "scope": "R97",
+          "tokens": [
+            "Launer",
+            "10.1016/S1474-4422(11)70188-0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_2021_consensus_full_reprint",
+      "type": "html",
+      "filename": "cn21rep.html",
+      "url": "https://weixin.incongress.cn/zhtnbnotes.do?method=getNotesByIdLMV2&notesId=41426",
+      "checks": [
+        {
+          "name": "domestic reproduction, epidemiology part, reference marker 22",
+          "encoding": "gb18030",
+          "tokens": [
+            "中位时间为5.01年",
+            "5.15~6.19",
+            "1.83年",
+            "2.44~4.24",
+            "平均加快了3.18年",
+            "［22］"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_2022_current_medical_science_en_official_pdf",
+      "type": "pdf",
+      "filename": "en21.pdf",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11596-022-2549-9.pdf",
+      "alternate_publisher": "https://journal.hep.com.cn/currmedsci/EN/10.1007/s11596-022-2549-9",
+      "checks": [
+        {
+          "name": "p286 version note",
+          "page": 1,
+          "tokens": [
+            "initially published",
+            "Chinese Journal of Diabetes Mellitus",
+            "678–694"
+          ]
+        },
+        {
+          "name": "p288 medians and average",
+          "page": 3,
+          "tokens": [
+            "5.01 years (95% CI 5.15–6.19)",
+            "1.83 years (95% CI 2.44–4.24)",
+            "3.18 years",
+            "[22]"
+          ]
+        },
+        {
+          "name": "p300 cited paper and pages",
+          "page": 15,
+          "tokens": [
+            "22 Xu W, Caracciolo B, Wang HX",
+            "Diabetes, 2010",
+            "2928-2935"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acta_physiologica_sinica_2022_z_q_x_sj",
+      "type": "pdf",
+      "filename": "phys22.pdf",
+      "url": "https://www.actaps.com.cn/qikan/manage/wenzhang/2022-5-17.pdf",
+      "checks": [
+        {
+          "name": "p837 original DOI",
+          "page": 1,
+          "tokens": [
+            "10.13294/j.aps.2022.0040"
+          ]
+        },
+        {
+          "name": "p838 reuse of numerical triplet",
+          "page": 2,
+          "tokens": [
+            "5.01年",
+            "1.83年",
+            "3.18年",
+            "[3, 4]"
+          ]
+        },
+        {
+          "name": "p840 ref [3] Xue and [4] Zhang meta-analysis",
+          "page": 4,
+          "tokens": [
+            "144",
+            "100944",
+            "124: 41–47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_2024_pumch_guideline_official_pdf",
+      "type": "pdf",
+      "filename": "cn24off.pdf",
+      "url": "https://xhyxzz.pumch.cn/cn/article/pdf/preview/10.12290/xhyxzz.2024-0347.pdf",
+      "published_references": "https://xhyxzz.pumch.cn/news/2268",
+      "checks": [
+        {
+          "name": "p793 subsection 13.5",
+          "page": 23,
+          "tokens": [
+            "认知障碍的发生率为48%",
+            "258",
+            "风险之间存在双向关系",
+            "259",
+            "260",
+            "MMSE",
+            "262",
+            "MoCA",
+            "263"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_2024_pumch_official_dynamic_references",
+      "type": "news_json_html",
+      "filename": "zhrefs.json",
+      "url": "https://xhyxzz.pumch.cn/news/2268",
+      "public_dynamic_render": {
+        "method": "POST",
+        "url": "https://xhyxzz.pumch.cn/data/news/newsData",
+        "form": {
+          "id": "2268"
+        },
+        "field": "data.news.content"
+      },
+      "checks": [
+        {
+          "name": "[258] exact Chen bibliographic reference",
+          "ref": 258,
+          "tokens": [
+            "Chen",
+            "225 :107557"
+          ]
+        },
+        {
+          "name": "[259] baseline glycaemia",
+          "ref": 259,
+          "tokens": [
+            "Cukierman-Yaffe",
+            "baseline glycemic control"
+          ]
+        },
+        {
+          "name": "[260] proper 2005 Cukierman print metadata",
+          "ref": 260,
+          "tokens": [
+            "Cukierman",
+            "2460-2469"
+          ],
+          "absent_tokens": [
+            "10.2147/PRBM.S36238"
+          ]
+        },
+        {
+          "name": "[261] Tomlin citation",
+          "ref": 261,
+          "tokens": [
+            "Tomlin",
+            "self-management"
+          ]
+        },
+        {
+          "name": "[262] Chinese guide uses the Folstein original",
+          "ref": 262,
+          "tokens": [
+            "Folstein",
+            "Mini-mental state",
+            "1975"
+          ],
+          "absent_tokens": [
+            "Borson"
+          ]
+        },
+        {
+          "name": "[263] MoCA positive control",
+          "ref": 263,
+          "tokens": [
+            "Nasreddine",
+            "Montreal cognitive assessment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_2024_published_pdf_archive",
+      "type": "pdf",
+      "filename": "en24oa.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10985780.1/PMC10985780.1.pdf",
+      "checks": [
+        {
+          "name": "printed p31 prevalence wording",
+          "page": 27,
+          "tokens": [
+            "The prevalence of cognitive dysfunction among older patients",
+            "48%"
+          ]
+        },
+        {
+          "name": "printed p48 linked DOI and alternate title",
+          "page": 44,
+          "tokens": [
+            "PRBM.S36238",
+            "Borson",
+            "90026-6",
+            "Gerstein",
+            "Tomlin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_2024_english_publisher_ref_list",
+      "type": "extracted_text",
+      "filename": "en24w.text",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/agm2.12294",
+      "cached_form": "Wiley 正式在线版的网页文字定位摘录，References 258–263",
+      "checks": [
+        {
+          "name": "official same DOI target [260] [261]; [262] printed target",
+          "tokens": [
+            "260 Cukierman",
+            "261 Tomlin",
+            "10.2147/PRBM.S36238",
+            "262 Borson",
+            "10.1016/0022-3956(75)90026-6",
+            "263 Nasreddine",
+            "10.1111/j.1532-5415.2005.53221.x"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_2024_nlm_published_jats",
+      "type": "jats_xml",
+      "filename": "en24oa.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10985780.1/PMC10985780.1.xml",
+      "checks": [
+        {
+          "name": "same section 14.5 prevalence",
+          "tokens": [
+            "prevalence of cognitive dysfunction",
+            "in China is 48%",
+            "bidirectional relationship",
+            "Mini‐Mental State Examination"
+          ]
+        },
+        {
+          "name": "[258] Chen meta-analysis",
+          "scope": "agm212294-bib-0258",
+          "tokens": [
+            "Chen",
+            "prevalence",
+            "10.1016/j.clineuro.2022.107557"
+          ]
+        },
+        {
+          "name": "[259] baseline report",
+          "scope": "agm212294-bib-0259",
+          "tokens": [
+            "Cukierman",
+            "baseline glycemic control",
+            "10.2337/dc08-1153"
+          ]
+        },
+        {
+          "name": "[260] exact JATS duplicated DOI",
+          "scope": "agm212294-bib-0260",
+          "tokens": [
+            "Cukierman",
+            "Diabetologia",
+            "10.2147/PRBM.S36238",
+            "16283246"
+          ]
+        },
+        {
+          "name": "[261] genuine DOI of other journal item",
+          "scope": "agm212294-bib-0261",
+          "tokens": [
+            "Tomlin",
+            "10.2147/PRBM.S36238",
+            "26855601"
+          ]
+        },
+        {
+          "name": "[262] Mini-Cog metadata and Folstein DOI",
+          "scope": "agm212294-bib-0262",
+          "tokens": [
+            "Borson",
+            "mini‐Cogasa",
+            "10.1016/0022-3956(75)90026-6",
+            "14511167"
+          ]
+        },
+        {
+          "name": "[263] positive control",
+          "scope": "agm212294-bib-0263",
+          "tokens": [
+            "Nasreddine",
+            "10.1111/j.1532-5415.2005.53221.x"
+          ]
+        }
+      ],
+      "public_reading_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10985780/"
+    },
+    {
+      "id": "chen_2023_original_publisher_public_result",
+      "type": "extracted_text",
+      "filename": "chen_elsevier.text",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0303846722004383",
+      "cached_form": "Elsevier 正式出版的公开摘要及纳入研究短节",
+      "checks": [
+        {
+          "name": "title, mixed labels, all cross-sectional",
+          "tokens": [
+            "10.1016/j.clineuro.2022.107557",
+            "17 cross-sectional studies",
+            "4380",
+            "prevalence",
+            "incidence",
+            "48%",
+            "[0.40–0.55]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern_doctor_downstream_48",
+      "type": "extracted_text",
+      "filename": "modern.text",
+      "url": "https://www.zgxdys.ac.cn/zgxdys/article/html/20251631",
+      "cached_form": "《中国现代医生》期刊网页第1节及[9]的搜索文字摘录",
+      "checks": [
+        {
+          "name": "48 percent phrased as incidence",
+          "tokens": [
+            "中国老年人的DCD 发病率为48%",
+            "Clin Neurol Neurosurg, 2023, 225: 107557"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "launer_randomised_published_nlm",
+      "type": "jats_xml",
+      "filename": "launeroa.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3333485.1/PMC3333485.1.xml",
+      "checks": [
+        {
+          "name": "cognitive subgroup n",
+          "tokens": [
+            "2977"
+          ]
+        },
+        {
+          "name": "40-month DSST and brain-volume positive controls in Table 2",
+          "scope": "T2",
+          "node": "table-wrap",
+          "tokens": [
+            "0.32 (−0.28 to 0.91)",
+            "p = 0.2997",
+            "4.6 (2.0 to 7.3)"
+          ]
+        }
+      ],
+      "public_reading_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3333485/#T2"
+    },
+    {
+      "id": "murray_observational_extension_nlm",
+      "type": "jats_xml",
+      "filename": "accordionoa.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5633725.1/PMC5633725.1.xml",
+      "published_abstract": "https://link.springer.com/article/10.1007/s00125-016-4118-x",
+      "checks": [
+        {
+          "name": "cognition follow-up denominators",
+          "tokens": [
+            "n=2977",
+            "2572 (86%",
+            "1962 (76%)",
+            "1328 (68% of eligible; 52% of the baseline sample)"
+          ]
+        },
+        {
+          "name": "MRI follow-up comparators",
+          "tokens": [
+            "544 (89%",
+            "432 (79%)",
+            "292 (68% of eligible and 54%"
+          ]
+        },
+        {
+          "name": "80-month cognitive effect in published Table 3",
+          "scope": "T3",
+          "node": "table-wrap",
+          "tokens": [
+            "1323",
+            "0.32 (−0.52, 1.15)"
+          ]
+        },
+        {
+          "name": "80-month MRI effect in published Table 4",
+          "scope": "T4",
+          "node": "table-wrap",
+          "tokens": [
+            "0.2 (−3.4, 3.8)"
+          ]
+        }
+      ],
+      "public_reading_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5633725/"
+    },
+    {
+      "id": "punthakee_observational_analysis",
+      "type": "jats_xml",
+      "filename": "punthakeeoa.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3308284.1/PMC3308284.1.xml",
+      "checks": [
+        {
+          "name": "direction and primary result",
+          "tokens": [
+            "2,956",
+            "1.13",
+            "1.08–1.18"
+          ],
+          "path": ".//article-meta/abstract"
+        }
+      ],
+      "public_reading_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3308284/"
+    },
+    {
+      "id": "cuki_original_reference_260",
+      "type": "pubmed_xml",
+      "filename": "cuki.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16283246&retmode=xml",
+      "checks": [
+        {
+          "name": "the correct DOI and design of [260]",
+          "pmid": "16283246",
+          "tokens": [
+            "10.1007/s00125-005-0023-4",
+            "prospective observational studies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pubmed_reference_identity_crosscheck",
+      "type": "pubmed_xml",
+      "filename": "primary2.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19171735,26855601,14511167,1202204,15817019,22374637,23753199,21958949,27766347,35290601,20713684&retmode=xml",
+      "checks": [
+        {
+          "name": "[259] ACCORD baseline vs cognitive scores",
+          "pmid": "19171735",
+          "tokens": [
+            "10.2337/dc08-1153",
+            "baseline cognitive measures",
+            "1.75"
+          ]
+        },
+        {
+          "name": "[261] DOI printed twice in guide",
+          "pmid": "26855601",
+          "tokens": [
+            "10.2147/PRBM.S36238",
+            "self-management"
+          ]
+        },
+        {
+          "name": "[262] text metadata points to Mini-Cog",
+          "pmid": "14511167",
+          "tokens": [
+            "10.1046/j.1532-5415.2003.51465.x",
+            "Mini-Cog"
+          ]
+        },
+        {
+          "name": "[262] DOI points to Folstein MMSE",
+          "pmid": "1202204",
+          "tokens": [
+            "10.1016/0022-3956(75)90026-6",
+            "Folstein"
+          ]
+        },
+        {
+          "name": "[263] correct positive control",
+          "pmid": "15817019",
+          "tokens": [
+            "10.1111/j.1532-5415.2005.53221.x",
+            "Montreal Cognitive Assessment"
+          ]
+        },
+        {
+          "name": "ACCORD severe hypoglycaemia paper, reverse endpoint",
+          "pmid": "22374637",
+          "tokens": [
+            "10.2337/dc11-1855",
+            "1.13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yaffe_both_directions_comparator",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4041621.1/PMC4041621.1.xml",
+      "location": "摘要与回归表：全因痴呆及需住院低血糖的时间方向",
+      "filename": "yaffeoa.xml",
+      "public_reading_url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1696172",
+      "checks": [
+        {
+          "name": "hypoglycaemia then dementia, Table 2",
+          "node": "table-wrap",
+          "scope": "T2",
+          "tokens": [
+            "Hypoglycemic event",
+            "2.09 (1.00–4.35)"
+          ]
+        },
+        {
+          "name": "dementia then hypoglycaemia, Table 3",
+          "node": "table-wrap",
+          "scope": "T3",
+          "tokens": [
+            "Dementia",
+            "3.10 (1.46–6.58)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blacklight",
+      "type": "catalogue",
+      "filename": "blackcsv",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv"
+    },
+    {
+      "id": "casey_handmer",
+      "type": "catalogue",
+      "filename": "handmer",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "id": "metascience_observatory",
+      "type": "catalogue",
+      "filename": "metascience",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
+    }
+  ],
+  "catalogue_queries": [
+    "10.2337/db10-0539",
+    "Accelerated Progression From Mild Cognitive Impairment to Dementia in People With Diabetes",
+    "10.3760/cma.j.cn115791-20210527-00291",
+    "糖尿病患者认知功能障碍专家共识",
+    "10.1007/s11596-022-2549-9",
+    "Expert Consensus on Cognitive Dysfunction in Diabetes",
+    "10.13294/j.aps.2022.0040",
+    "成年海马神经发生障碍在糖尿病脑病发生和发展中的作用",
+    "10.1016/j.clineuro.2022.107557",
+    "Systematic evaluation of the prevalence of cognitive impairment in elderly patients with diabetes in China",
+    "10.12290/xhyxzz.2024-0347",
+    "中国老年糖尿病诊疗指南(2024版)",
+    "10.1002/agm2.12294",
+    "Guideline for the Management of Diabetes Mellitus in the Elderly in China (2024 Edition)",
+    "10.1007/s00125-016-4118-x",
+    "ACCORDION MIND: results of the observational extension of the ACCORD MIND randomised trial"
+  ],
+  "targeted_novelty_queries": [
+    "site:pubpeer.com \"db10-0539\" OR \"s00125-016-4118-x\" OR \"107557\" diabetes cognitive",
+    "\"10.2337/db10-0539\" PubPeer correction erratum median 1.83 5.01 2.44 diabetes Xu",
+    "\"10.2337/db10-0539\" \"137 (51.2)\" PubPeer error correction",
+    "\"s00125-016-4118-x\" \"52%\" erratum correction ACCORDION",
+    "\"10.1002/agm2.12294\" \"10.12290/xhyxzz.2024-0347\" erratum PubPeer \"10.1016/j.clineuro.2022.107557\"",
+    "\"Accelerated Progression From Mild Cognitive Impairment\" \"2.44\" PubPeer error discrepancy Xu",
+    "\"糖尿病患者认知功能障碍专家共识\" \"1.83\" \"5.01\" 更正",
+    "Xu diabetes \"69.6 (41.9–15.4)\" db10-0539 correction erratum PubPeer"
+  ]
+}

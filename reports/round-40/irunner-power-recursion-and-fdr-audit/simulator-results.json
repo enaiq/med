@@ -1,0 +1,45 @@
+{
+  "cache_key_fields": [
+    "output_directory",
+    "per_arm_sample_size",
+    "replicate_number"
+  ],
+  "conditional_power_cache_control": {
+    "MAF_changed": {
+      "distinct_output_directory_cached": 0,
+      "same_output_directory_cached": 400
+    },
+    "OR_changed": {
+      "distinct_output_directory_cached": 0,
+      "same_output_directory_cached": 400
+    },
+    "model_changed": {
+      "distinct_output_directory_cached": 0,
+      "same_output_directory_cached": 400
+    }
+  },
+  "embedded_jar": {
+    "class_version": 52,
+    "gene_annotator_sha256": "e74a011c018983f9f615ab3f93c0f0ea8f29c7734cb5cc5953ada4bca915a16e",
+    "grid_task_in_embedded_jar": false,
+    "method_reference_in_diGeneMutationBurdenTest": [
+      [
+        2136,
+        "org/cobi/kggseq/controller/GeneAnnotator.caculateResidueByRIterativeMultiThreadDigene"
+      ]
+    ],
+    "new_final_method_in_embedded_class": false
+  },
+  "listed_power_and_type_I_entrypoints_in_main": "commented in frozen archive",
+  "published_source_zip": {
+    "has_new_grid_task": true,
+    "new_final_method": "caculateResidueRUNERGeneInteractionThread"
+  },
+  "simulator_main_active_dispatch": "runinStratifiedPop",
+  "synthetic_per_arm_inputs": [
+    500,
+    1000,
+    1500,
+    2000
+  ]
+}
