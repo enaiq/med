@@ -1,0 +1,7 @@
+# 查重、版本与边界
+
+核查日期 2026-12-19 UTC。以 DOI `10.13898/j.cnki.issn.2097-5252.0000.00.024`、登记条目号 `2026105292`、文章名、吴逸梅、两个阈值与 ROC 数值组合查公开期刊、作者研究、PubPeer、勘误／撤回。GitHub med 主支按 DOI 尾号、全题和公开表项检索各 0。既有 VCI 诊断、RIC/降压、CIBL、Cog-Free 各案的研究目标及来源与这一上海首发卒中三月风险开发队列分开。
+
+- [期刊正式页面](https://cjournal.hep.com.cn/2097-5252/CN/10.13898/j.cnki.issn.2097-5252.0000.00.024) 和 [SinoMed](https://www.sinomed.ac.cn/article.do?ui=2026105292) 同为 2025 年卷 50 第 10 期、开发 211、验证 145。相同表格数值在正式卷期缓存及预览版均有文本记录；原件取回状态在 [sources.json](sources.json)。
+- [Crossref 精确 DOI](https://api.crossref.org/works/10.13898/j.cnki.issn.2097-5252.0000.00.024) 返回 404；[Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=DOI%3A%2210.13898%2Fj.cnki.issn.2097-5252.0000.00.024%22) 精确 DOI 原文及更正类过滤各 0，属该平台索引边界。[PubPeer DOI 搜索](https://pubpeer.com/search?q=10.13898%2Fj.cnki.issn.2097-5252.0000.00.024) 本次直接访问超时。其他公开精确检索返回原文及书目索引，未定位同一共用分母、指标顺序或 NIHSS 系数方向审计的既有条目。
+- [Blacklight RNG CSV](https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv)、[Metascience Observatory RNG CSV](https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv) 与 [补件扫描 CSV](https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv) 分别为 500、418、26 行，按 DOI 或中文题名各 0；SHA-256 依次 `5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d`、`5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf`、`c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82`。本案的条件性整数校核与其筛选目的有别。

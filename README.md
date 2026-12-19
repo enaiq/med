@@ -79,5 +79,6 @@
 - [第七十七轮核查报告与证据索引](reports/round-77/overview-zh.md)
 - [第七十八轮核查报告与证据索引](reports/round-78/overview-zh.md)
 - [第七十九轮核查报告与证据索引](reports/round-79/overview-zh.md)
+- [第八十轮核查报告与证据索引](reports/round-80/overview-zh.md)
 
 报告以已核实的问题或筛查结果开头；每项附原始出处和仓库内的复核入口。证据边界与说明统一放在各报告末尾。

@@ -1,0 +1,453 @@
+{
+  "article": {
+    "doi": "10.13898/j.cnki.issn.2097-5252.0000.00.024",
+    "title_zh": "脑卒中后认知障碍危险因素分析及列线图预测模型构建与验证",
+    "journal": "蚌埠医科大学学报",
+    "year": 2025,
+    "volume": 50,
+    "issue": 10,
+    "pages": "1479–1483+1488",
+    "final_indexed_article_no": "2097-5252(2025)10-1479-06"
+  },
+  "cohorts": {
+    "dev": {
+      "n": 211,
+      "PSCI": 118,
+      "normal": 93,
+      "admission": "2021-03 to 2021-09"
+    },
+    "val": {
+      "n": 145,
+      "admission": "2022-09 to 2022-10",
+      "sites_described": 3,
+      "sites_breakdown": "2 tertiary hospitals + 1 rehabilitation hospital, Shanghai"
+    },
+    "outcome": {
+      "landmark_months": 3,
+      "PSCI_normal_MoCA_minimum": 26
+    }
+  },
+  "reported_pairs": {
+    "dev": [
+      {
+        "location": "Abstract; §2.4",
+        "AUC": "0.842",
+        "sensitivity_pct": "80.5",
+        "specificity_pct": "73.0"
+      },
+      {
+        "location": "§2.4",
+        "threshold": "0.397",
+        "sensitivity_pct": "80.6",
+        "specificity_pct": "71.2"
+      }
+    ],
+    "val": [
+      {
+        "location": "Abstract; §2.4",
+        "AUC": "0.839",
+        "sensitivity_pct": "86.5",
+        "specificity_pct": "68.4"
+      },
+      {
+        "location": "§2.4",
+        "threshold": "0.629",
+        "sensitivity_pct": "83.9",
+        "specificity_pct": "69.9"
+      }
+    ]
+  },
+  "table1": {
+    "column_order": [
+      "n",
+      "normal_count",
+      "PSCI_count",
+      "normal_printed_pct",
+      "PSCI_printed_pct"
+    ],
+    "lesion_site": {
+      "labels": [
+        "vertebrobasilar",
+        "bilateral_hemispheres",
+        "right_hemisphere",
+        "left_hemisphere",
+        "watershed",
+        "other"
+      ],
+      "values": [
+        [
+          73,
+          39,
+          34,
+          "33.1",
+          "36.6"
+        ],
+        [
+          19,
+          11,
+          8,
+          "9.3",
+          "8.6"
+        ],
+        [
+          35,
+          18,
+          17,
+          "15.3",
+          "18.3"
+        ],
+        [
+          42,
+          24,
+          18,
+          "20.3",
+          "19.4"
+        ],
+        [
+          12,
+          7,
+          5,
+          "5.9",
+          "5.4"
+        ],
+        [
+          30,
+          19,
+          11,
+          "16.1",
+          "11.8"
+        ]
+      ],
+      "printed_chi2": "1.22"
+    },
+    "SSRS": {
+      "labels": [
+        ">40",
+        "30–40",
+        "<30"
+      ],
+      "values": [
+        [
+          79,
+          46,
+          33,
+          "49.5",
+          "28.0"
+        ],
+        [
+          80,
+          46,
+          34,
+          "39.0",
+          "36.6"
+        ],
+        [
+          52,
+          13,
+          39,
+          "14.0",
+          "33.1"
+        ]
+      ],
+      "printed_chi2": "16.94"
+    },
+    "MRS": {
+      "labels": [
+        "<2",
+        "≥2"
+      ],
+      "values": [
+        [
+          79,
+          51,
+          81,
+          "54.8",
+          "68.6"
+        ],
+        [
+          132,
+          42,
+          37,
+          "45.2",
+          "31.4"
+        ]
+      ],
+      "printed_chi2": "4.23"
+    },
+    "hyperhomocysteinaemia": {
+      "labels": [
+        "positive_row"
+      ],
+      "values": [
+        [
+          196,
+          3,
+          12,
+          "3.2",
+          "10.2"
+        ]
+      ],
+      "printed_chi2": "3.80"
+    },
+    "age": {
+      "labels": [
+        "<60",
+        "60–70",
+        ">70"
+      ],
+      "values": [
+        [
+          66,
+          40,
+          26,
+          "43.0",
+          "22.0"
+        ],
+        [
+          97,
+          43,
+          54,
+          "46.2",
+          "45.8"
+        ],
+        [
+          48,
+          10,
+          38,
+          "10.8",
+          "32.2"
+        ]
+      ],
+      "printed_chi2": "17.84"
+    },
+    "education": {
+      "labels": [
+        "primary_or_lower",
+        "middle",
+        "high",
+        "college_or_higher"
+      ],
+      "values": [
+        [
+          23,
+          5,
+          18,
+          "5.4",
+          "15.3"
+        ],
+        [
+          82,
+          34,
+          48,
+          "36.6",
+          "40.7"
+        ],
+        [
+          63,
+          25,
+          38,
+          "26.9",
+          "32.2"
+        ],
+        [
+          43,
+          29,
+          14,
+          "31.2",
+          "11.9"
+        ]
+      ],
+      "printed_chi2": "14.90"
+    },
+    "NIHSS": {
+      "labels": [
+        "severe",
+        "moderate_severe",
+        "moderate",
+        "normal_or_mild"
+      ],
+      "values": [
+        [
+          35,
+          5,
+          30,
+          "5.4",
+          "25.4"
+        ],
+        [
+          33,
+          6,
+          27,
+          "6.5",
+          "22.9"
+        ],
+        [
+          72,
+          42,
+          30,
+          "45.2",
+          "25.4"
+        ],
+        [
+          71,
+          40,
+          31,
+          "43.0",
+          "26.3"
+        ]
+      ],
+      "printed_chi2": "31.85"
+    },
+    "occupation": {
+      "labels": [
+        "employed",
+        "retired"
+      ],
+      "values": [
+        [
+          34,
+          25,
+          9,
+          "26.9",
+          "7.6"
+        ],
+        [
+          177,
+          68,
+          109,
+          "73.1",
+          "92.4"
+        ]
+      ],
+      "printed_chi2": "14.27"
+    }
+  },
+  "table2": {
+    "columns": [
+      "key",
+      "beta",
+      "SE",
+      "Wald_chi2",
+      "OR",
+      "CI_lower",
+      "CI_upper"
+    ],
+    "rows": [
+      [
+        "age_gt70",
+        "1.415",
+        ".599",
+        "5.583",
+        "4.116",
+        "1.273",
+        "13.309"
+      ],
+      [
+        "age_60_70",
+        "1.109",
+        ".521",
+        "4.539",
+        "3.033",
+        "1.093",
+        "8.416"
+      ],
+      [
+        "education_primary",
+        "1.793",
+        ".735",
+        "5.943",
+        "6.008",
+        "1.42",
+        "25.395"
+      ],
+      [
+        "education_middle",
+        "1.705",
+        ".542",
+        "9.887",
+        "5.500",
+        "1.901",
+        "15.915"
+      ],
+      [
+        "education_high",
+        "1.787",
+        ".564",
+        "10.057",
+        "5.972",
+        "1.979",
+        "18.020"
+      ],
+      [
+        "occupation",
+        "1.396",
+        ".632",
+        "4.881",
+        "4.039",
+        "1.171",
+        "13.935"
+      ],
+      [
+        "NIHSS_gt20",
+        "1.793",
+        ".662",
+        "7.341",
+        "6.010",
+        "1.642",
+        "21.993"
+      ],
+      [
+        "NIHSS_15_20",
+        "1.768",
+        ".617",
+        "8.216",
+        "5.860",
+        "1.749",
+        "19.633"
+      ],
+      [
+        "NIHSS_5_15",
+        "-.269",
+        ".398",
+        ".457",
+        "1.309",
+        ".600",
+        "2.856"
+      ],
+      [
+        "stenosis",
+        "1.602",
+        ".466",
+        "11.818",
+        "4.961",
+        "1.991",
+        "12.362"
+      ],
+      [
+        "SSRS_lt30",
+        "-1.391",
+        ".533",
+        "6.821",
+        ".249",
+        ".088",
+        ".707"
+      ],
+      [
+        "SSRS_30_40",
+        "-.763",
+        ".394",
+        "3.759",
+        ".466",
+        ".215",
+        "1.008"
+      ]
+    ]
+  },
+  "notes": {
+    "scope": "Public aggregate numeric transcription only. The Table 1 order is the order in both independently retrieved public text views, not a screenshot inference. See sources.json for edition and transfer conditions.",
+    "table1_locator": "1480 & adjacent continuation of Table 1",
+    "table2_locator": "1481, Table 2",
+    "threshold_locator": "1481 §2.4",
+    "score_equation_label": "§2.3 best threshold 223.03; Figure 1 names the scale Total Points; not treated as a probability."
+  }
+}
