@@ -121,6 +121,34 @@
     "ca_figure2_cdn": {
       "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0140673625017209-gr2.jpg",
       "locator": "Publisher’s Fig. 2 graphic; B perioperative month 24: 37 (61), verified against PDF text."
+    },
+    "cares_appendix": {
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0140673625017209-mmc1.pdf",
+      "locators": [
+        "Fig. S1, p.17 (PDF p.18)",
+        "Protocol Amendment Summary, pp.21–23 (PDF pp.22–24)",
+        "Protocol 4.1 §3 p.68 / §8.1 pp.97–98 / §11.4 pp.108–109",
+        "SAP 2.1 title page; §4.1.2 / §7.3.3 / §8.2.2.4"
+      ]
+    },
+    "cares_2023_asco": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2023.41.16_suppl.4126",
+      "locator": "Author early phase II abstract at 2023 ASCO, Methods"
+    },
+    "cares_lancet_letter": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41936364/",
+      "doi": "10.1016/S0140-6736(26)00142-X",
+      "locator": "Published correspondence on interims, open-label ascertainment, co-interventions, and generalizability"
+    },
+    "cares_lancet_reply": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41936366/",
+      "doi": "10.1016/S0140-6736(26)00294-1",
+      "locator": "Author reply: Lan–DeMets and investigator/EFS independent review comparison"
+    },
+    "cares_jhepr_commentary": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13163090/",
+      "doi": "10.1016/j.jhepr.2026.101820",
+      "locator": "Paragraph beginning “The primary endpoint” assigns HR 0.63 and 37% relative risk reduction to primary EFS"
     }
   },
   "IMbrave050": {
@@ -553,6 +581,40 @@
           ]
         }
       }
+    },
+    "protocol_and_sap": {
+      "Stage_expansion": {
+        "protocol_version": "3.0",
+        "issue_date": "2021-03-03",
+        "before_first_enrollment": true,
+        "eligible_CNLC": [
+          "Ib",
+          "IIa",
+          "IIb",
+          "IIIa"
+        ]
+      },
+      "Primary_EFS_and_IA_change": {
+        "protocol_version": "4.0",
+        "issue_date": "2024-03-04",
+        "after_last_enrollment": true,
+        "summary": "Modified phase III primary objective/endpoint to EFS; added efficacy interim analysis and type-I error control."
+      },
+      "BIRC_EFS_added": {
+        "protocol_version": "4.1",
+        "issue_date": "2025-03-20",
+        "data_cutoff": "2025-03-20",
+        "review": "retrospective BIRC assessment, secondary in trial endpoint list"
+      },
+      "DFS": {
+        "protocol_version": "4.1",
+        "protocol_dated": "2025-03-20",
+        "SAP_version": "2.1",
+        "SAP_dated": "2025-03-21",
+        "origin": "surgery",
+        "eligibility": "disease-free after surgery",
+        "fig_S1_perioperative_zero_risk": 136
+      }
     }
   },
   "novelty": {
@@ -599,7 +661,8 @@
     "known_public_results": [
       "RFS attenuation with longer IMbrave050 follow-up",
       "Early CARES-009 investigator and BIRC EFS results",
-      "CARES-009 survival curves and terminal risk sets published in Fig.2"
+      "CARES-009 survival curves and terminal risk sets published in Fig.2",
+      "Previously discussed use of interim efficacy look and investigator ascertainment versus retrospective BIRC (Lancet Correspondence and authors’ reply)."
     ]
   }
 }

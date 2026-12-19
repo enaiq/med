@@ -1,0 +1,609 @@
+{
+  "cutoff_utc": "2026-12-19",
+  "sources": [
+    {
+      "id": "A1-AD-HIGH-RISK-2026-PRINT",
+      "type": "pdf",
+      "url": "https://www.angen23.com/data/upload/2026-09-21/6ab0967376ce5.pdf",
+      "checks": [
+        {
+          "name": "Recommendation-18-context",
+          "tokens": [
+            "高同型半胱氨酸血症",
+            "已被多项研究确认为全因痴呆及 AD 的独立危险因",
+            "评估及联合干预叶酸与维生素 B12",
+            "推荐意见 18"
+          ],
+          "page": 11
+        },
+        {
+          "name": "Reference-150-Tianjin-case-control",
+          "tokens": [
+            "[150] Ma F, Wu T, Zhao J",
+            "10.3390/nu9070725"
+          ],
+          "page": 17
+        }
+      ],
+      "filename": "cn26complete.pdf",
+      "expected_sha256": "e20068511620eebff1985548a452f7e792c4ccd7d837eb4310d96041f117a51e"
+    },
+    {
+      "id": "A2-MA2017-CASE-CONTROL-ORIGINAL",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5537839.1/PMC5537839.1.xml",
+      "checks": [
+        {
+          "name": "Original-abstract-incompatible-assay",
+          "tokens": [
+            "radioimmunoassay",
+            "high-performance liquid chromatography-fluorescence"
+          ],
+          "path": "./front/article-meta/abstract"
+        },
+        {
+          "name": "Methods-hospital-sampling",
+          "tokens": [
+            "698 consecutive subjects",
+            "younger than 65 years of age",
+            "n = 116",
+            "316 subjects"
+          ],
+          "scope": "sec2dot1-nutrients-09-00725",
+          "node": "sec"
+        },
+        {
+          "name": "Lab-details-and-Hcy-cutoffs",
+          "tokens": [
+            "Architect-i2000SR",
+            "chemiluminescence",
+            "microparticle enzyme immunoassay",
+            "Hitachi 7180",
+            "enzymatic conversion",
+            "<30, 30–100, and >100"
+          ],
+          "scope": "sec2dot4-nutrients-09-00725",
+          "node": "sec"
+        },
+        {
+          "name": "Table-1-Hcy-by-diagnosis",
+          "tokens": [
+            "Control Group (n = 115)",
+            "MCI Group (n = 112)",
+            "AD Group (n = 89)",
+            "13.21 ± 4.05",
+            "15.35 ± 8.44",
+            "16.37 ± 7.46"
+          ],
+          "scope": "nutrients-09-00725-t001",
+          "node": "table-wrap"
+        },
+        {
+          "name": "High-tertile-printed-ORs",
+          "tokens": [
+            "2.13; 95% CI: 1.62, 4.05",
+            "2.71; 95% CI: 1.15, 6.64",
+            "2.81",
+            "1.15, 4.73",
+            "3.64",
+            "1.13, 9.04"
+          ],
+          "scope": "sec3-nutrients-09-00725",
+          "node": "sec"
+        }
+      ],
+      "filename": "case17.nxml",
+      "expected_sha256": "fadb35ce7ec77c25f62c5d7a849920c4cc6b7f7791d02a062f0a31c34d61599b"
+    },
+    {
+      "id": "A2-MA2017-FIGURE-1",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5537839.1/nutrients-09-00725-g001.jpg",
+      "checks": [],
+      "locator": "sample-flow",
+      "filename": "case17flow.jpg",
+      "expected_sha256": "a1a48d0350324e9f6b37ff812089e14e5d98421b99b11942f86872db88768b05"
+    },
+    {
+      "id": "A2-MA2017-FIGURE-3",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5537839.1/nutrients-09-00725-g003.jpg",
+      "checks": [],
+      "locator": "MCI >100 row",
+      "filename": "case17fig3.jpg",
+      "expected_sha256": "6bc93a5161b0dc1c5bb72db2d4b8356f777239ff115013c279b5aa77b7d38204"
+    },
+    {
+      "id": "A2-MA2017-FIGURE-4",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5537839.1/nutrients-09-00725-g004.jpg",
+      "checks": [],
+      "locator": "AD >100 row",
+      "filename": "case17fig4.jpg",
+      "expected_sha256": "9538680f46dda512990b3234f3910a1e58925e32a2faa8e6f94c74a21947257e"
+    },
+    {
+      "id": "B1-XU2024-JEBM-ORIGINAL-FORESTS",
+      "type": "manual",
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jebm.12588#page=8",
+      "checks": [],
+      "locator": {
+        "p137": "§2.7 mean changes and their SDs",
+        "p138": "Table 1 Ma 2016",
+        "p141": "Fig. 5 Ma 2016 line 7.66 / 0.25 / 90, −0.25 / 10.71 / 90; p141 is PDF page 8",
+        "p142": "Figs. 6/7: Hcy Ma −4.16/5.33/90 vs −1.22/3.37/90; VCI low-dose SMD −0.07 [−0.23, +0.08], effect P=.36"
+      },
+      "alternate_url": "https://journal.hep.com.cn/jebm/EN/1160270928485605771"
+    },
+    {
+      "id": "B2-MA6-OUP-TMU-PUBLISHER-COPY",
+      "type": "pdf",
+      "url": "https://www.tmu.edu.cn/_upload/article/files/fe/a2/c5cf3477453896c93288d7c5343c/5a3a29fe-750c-4ad7-8e78-c1531c23d58e.pdf",
+      "checks": [
+        {
+          "name": "Registration-and-assigned-cohort",
+          "tokens": [
+            "ChiCTR-TRC-13003227",
+            "159 participants",
+            "80; control group:79",
+            "0.168"
+          ],
+          "page": 1
+        },
+        {
+          "name": "Baseline-flow",
+          "tokens": [
+            "4,215",
+            "2,816",
+            "2,317",
+            "210",
+            "180"
+          ],
+          "page": 2
+        },
+        {
+          "name": "Hcy-sources-used-as-positive-control",
+          "tokens": [
+            "13.65±4.82",
+            "9.49±5.72",
+            "12.19±3.85",
+            "10.97±2.42"
+          ],
+          "page": 5
+        },
+        {
+          "name": "FSIQ-pre-and-post",
+          "tokens": [
+            "108.11±7.25",
+            "115.77±6.31",
+            "107.53±11.48",
+            "107.28±9.72"
+          ],
+          "page": 6
+        },
+        {
+          "name": "Mixed-model-output-printed",
+          "tokens": [
+            "0.615 0.272 2.174 .031",
+            "−0.113 0.052 −2.873",
+            "−0.001 0.001 −0.452 .673 0.010 0.010"
+          ],
+          "page": 7
+        }
+      ],
+      "filename": "ma6.pdf",
+      "expected_sha256": "a53e98a5a1aec02aea8e7a7c9e225eb0642a9db6887bbce4ef7f4a8a652adc96"
+    },
+    {
+      "id": "B3-MA12-PUBLISHER-PDF",
+      "type": "pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5120319.1/PMC5120319.1.pdf",
+      "checks": [
+        {
+          "name": "Results-sample-and-completion",
+          "tokens": [
+            "2293",
+            "168",
+            "7/84",
+            "9/84",
+            "0.276",
+            "0.834"
+          ],
+          "page": 2
+        },
+        {
+          "name": "Methods-sample-and-registration",
+          "tokens": [
+            "2317",
+            "168",
+            "ChiCTR-TRC-13003227"
+          ],
+          "page": 8
+        },
+        {
+          "name": "Original-model-table-cells",
+          "tokens": [
+            "0.512 0.243 2.503 0.027",
+            "−0.154 0.021 −2.051 0.037",
+            "0.309 0.148 2.571 0.007"
+          ],
+          "page": 7
+        }
+      ],
+      "filename": "ma12.pdf",
+      "expected_sha256": "e3d1f50cd5b21e8310e277049a3f4e9679254dcff5d1a92c7dfea78940439010"
+    },
+    {
+      "id": "B3-MA12-STRUCTURED-MODEL",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5120319.1/PMC5120319.1.xml",
+      "checks": [
+        {
+          "name": "Table-5-independent-text",
+          "tokens": [
+            "0.512",
+            "0.243",
+            "2.503",
+            "0.027",
+            "0.309",
+            "0.148",
+            "2.571",
+            "0.007"
+          ],
+          "scope": "t5",
+          "node": "table-wrap"
+        }
+      ],
+      "filename": "ma12.nxml",
+      "expected_sha256": "7dbb9fa8a770192575235906f63df1b3201990d60a9a7de189ddc84d33698ed0"
+    },
+    {
+      "id": "B4-B1-C5-C3-NLM-PUBLISHED-ABSTRACTS",
+      "type": "pubmed_xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26508298,27876835,29255930,38465839,38964091,20838622,21780182,23690582,24965307,26347876,28052858,27616304,26832184,31078967&retmode=xml",
+      "checks": [
+        {
+          "name": "Ma-24m-history-and-registration",
+          "tokens": [
+            "180 individuals",
+            "ChiCTR-TRC-13003227",
+            "6, 12, 18, and 24"
+          ],
+          "pmid": "29255930"
+        },
+        {
+          "name": "Ma-6m-randomized-trial",
+          "tokens": [
+            "180 individuals",
+            "ChiCTR-TRC-13003227",
+            "159 participants"
+          ],
+          "pmid": "26508298"
+        },
+        {
+          "name": "Xu-2024-abstract-VCI-CI-sign",
+          "tokens": [
+            "-0.23 to -0.08",
+            "0.88 to 1.31"
+          ],
+          "pmid": "38465839"
+        },
+        {
+          "name": "Wang-2024-disjoint-point-and-interval",
+          "tokens": [
+            "SMD] = 8.36",
+            "0.79 - 1.08"
+          ],
+          "pmid": "38964091"
+        },
+        {
+          "name": "VITACOG-original-cognitive-secondary-outcomes",
+          "tokens": [
+            "133 participants",
+            "secondary outcomes",
+            "VITACOG"
+          ],
+          "pmid": "21780182"
+        }
+      ],
+      "filename": "litid.xml",
+      "expected_sha256": "5acfe060ea9bd3c7b2fff77cfc84bb522a722e1e362d152e6ab9788b5e93e9e4"
+    },
+    {
+      "id": "B5-AKHGARJAND-PRIOR-DEDUPE",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9742231.1/PMC9742231.1.xml",
+      "checks": [
+        {
+          "name": "Explicit-Ma-overlap-and-selection",
+          "tokens": [
+            "conducted on the same population",
+            "Ma et al.",
+            "2016a",
+            "Ma et al.",
+            "2019",
+            "641"
+          ]
+        }
+      ],
+      "filename": "akh.nxml",
+      "expected_sha256": "fbc644867b66ccdfe01895a8768779546f2cc2c40d59d6de218a4ff1fcf536f7"
+    },
+    {
+      "id": "C1-CHANG-SUMMARY-AND-MODEL-PMC",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11139751.1/PMC11139751.1.xml",
+      "checks": [
+        {
+          "name": "Cutoffs-and-outcome-names",
+          "tokens": [
+            "duplicate",
+            "Ma",
+            "attention"
+          ]
+        },
+        {
+          "name": "Abstract-reported-MD-as-SMD",
+          "tokens": [
+            "SMD = 2.98",
+            "2.11, 3.84",
+            "SMD = 3.14",
+            "SMD = 2.55"
+          ],
+          "path": "./front/article-meta/abstract"
+        },
+        {
+          "name": "Reference-27-de-Jager",
+          "tokens": [
+            "10.1002/gps.2758"
+          ],
+          "scope": "CR27",
+          "node": "ref"
+        },
+        {
+          "name": "Reference-30-Perla",
+          "tokens": [
+            "10.3233/JAD-210137"
+          ],
+          "scope": "CR30",
+          "node": "ref"
+        }
+      ],
+      "filename": "kuo24.nxml",
+      "expected_sha256": "2b2927bdd0c0ac1dd207d8fb2c68d80ea1ac2e54ee0f4aebbe3fd1dfa6c7debc"
+    },
+    {
+      "id": "C1-CHANG-FOREST-3",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11139751.1/394_2024_3324_Fig3_HTML.jpg",
+      "checks": [],
+      "locator": "Global cognition vitamins: whole MMSE groups",
+      "filename": "changfig3.jpg",
+      "expected_sha256": "7baaafddafbfd5bab3153c3409b12adfeedd7f526c45d28fd55e5f0ff4ff81d5"
+    },
+    {
+      "id": "C1-CHANG-FOREST-6",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11139751.1/394_2024_3324_Fig6_HTML.jpg",
+      "checks": [],
+      "locator": "Memory, weights and same visit outcomes",
+      "filename": "changfig6.jpg",
+      "expected_sha256": "6ddc2be7a00d4d66c8e2bc93f0f730bfaa26c0361e4aae942be792f3be27d436"
+    },
+    {
+      "id": "C1-CHANG-FOREST-8",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11139751.1/394_2024_3324_Fig8_HTML.jpg",
+      "checks": [],
+      "locator": "Attention, same three Digit Span inputs and MD for PUFA",
+      "filename": "changfig8.jpg",
+      "expected_sha256": "0cd32417f888a4cd5aabaee79088c47c4a8f0c253312e600312dc6f98f04da71"
+    },
+    {
+      "id": "C2-VITACOG-PUBLISHED-FLOW",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2935890.1/pone.0012244.g001.jpg",
+      "checks": [],
+      "locator": "Figure 1: randomized 138/133, started 133/133, completers 110/113, MRI 85/83",
+      "filename": "smithflow.jpg",
+      "expected_sha256": "d10b288275cea5d66002661feb961c43601f5beb1651ba616be1e0cd68209dd7"
+    },
+    {
+      "id": "C2-VITACOG-MRI-PRIMARY",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2935890.1/PMC2935890.1.xml",
+      "checks": [
+        {
+          "name": "Original-MRI-and-intention-to-treat-population",
+          "tokens": [
+            "271",
+            "266",
+            "110",
+            "113",
+            "0.76%",
+            "1.08%",
+            "53%"
+          ]
+        }
+      ],
+      "filename": "smith.nxml",
+      "expected_sha256": "dfde3ca9a89d193c62bab6ba0c4d58bc6412f4a7cb663ac4938855736d09073f"
+    },
+    {
+      "id": "C3-DE-JAGER-OXFORD-PUBLISHER-COPY",
+      "type": "pdf",
+      "url": "https://www.mrcbndu.ox.ac.uk/sites/default/files/pdf_files/de%20Jager%20Int%20J%20Geriatr%20Psychiatry%202012.pdf",
+      "checks": [
+        {
+          "name": "Trial-entry-and-primary-endpoint",
+          "tokens": [
+            "271 participants",
+            "266 participants",
+            "primary outcome"
+          ],
+          "page": 2
+        },
+        {
+          "name": "Table-3-overlap-identity",
+          "tokens": [
+            "Placebo group (n=113)",
+            "B-vitamin group (n=110)",
+            "Cognitive test scores",
+            "HVLT DR"
+          ],
+          "page": 5
+        }
+      ],
+      "filename": "dejager.pdf",
+      "expected_sha256": "56fc34247476023205df37094ef65c05ae8b24ebc944867e36fe362629d8e0e2"
+    },
+    {
+      "id": "C4-PERLA-SAME-REGISTRY-SECONDARY",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8293656.1/PMC8293656.1.xml",
+      "checks": [
+        {
+          "name": "Identical-VITACOG-registration",
+          "tokens": [
+            "VITACOG, ISRCTN 94410159",
+            "n = 196",
+            "n = 95",
+            "n = 101"
+          ]
+        },
+        {
+          "name": "Table-9-MMSE-and-HVLT",
+          "tokens": [
+            "27.7±2.3",
+            "27.8±2.2",
+            "6.9±3.6",
+            "7.4±3.5",
+            "56.7±41.6",
+            "52.4±39.8"
+          ],
+          "scope": "jad-81-jad210137-t009",
+          "node": "table-wrap"
+        }
+      ],
+      "filename": "parla.nxml",
+      "expected_sha256": "d8dd2c4de7ab55ed48f6c11f446983a1967bdb4b4353d3c95695870827a621a2"
+    },
+    {
+      "id": "D1-2020-CHINA-FOLIC-CONSENSUS-PRINT",
+      "type": "pdf",
+      "url": "https://studioyszimg.yxj.org.cn/lp15urgir8g.pdf",
+      "checks": [
+        {
+          "name": "Section-6-3-and-Framingham",
+          "tokens": [
+            "叶酸与认知障碍",
+            "1092例",
+            "平均随访8年",
+            "14 μmol/L",
+            "认知障碍患者无叶酸缺乏证据时不提倡长"
+          ],
+          "page": 9
+        }
+      ],
+      "filename": "consensus20.pdf",
+      "expected_sha256": "20c326087f9b371a404535120dc596d4a12620132429eef4b8f9107c18c9dd5f"
+    },
+    {
+      "id": "B4-MA24-PUBLISHER-ABSTRACT",
+      "type": "manual",
+      "url": "https://link.springer.com/article/10.1007/s00394-017-1598-5",
+      "checks": [],
+      "locator": "Abstract: registry, two arms and 24-month endpoint"
+    },
+    {
+      "id": "C2-ISRCTN-TRIAL-RECORD",
+      "type": "manual",
+      "url": "https://www.isrctn.com/ISRCTN94410159",
+      "checks": [],
+      "locator": "Trial objectives, endpoint and study design"
+    },
+    {
+      "id": "C5-WANG-2024-PUBLISHER",
+      "type": "manual",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167494324002164",
+      "checks": [],
+      "locator": "Abstract Results—FSIQ 8.36 [0.79,1.08]"
+    },
+    {
+      "id": "C6-HK-OXFORD-POOLING-REFERENCE",
+      "type": "manual",
+      "url": "https://link.springer.com/article/10.1007/s12603-021-1708-1",
+      "checks": [],
+      "locator": "Materials and Methods—two distinct randomized trials"
+    },
+    {
+      "id": "D2-NEJM-FRAMINGHAM",
+      "type": "manual",
+      "url": "https://www.bu.edu/alzresearch/files/pdf/SeshadriNEJM20023.pdf#page=3",
+      "checks": [],
+      "locator": "Original p.478 and Table 3; 1092, 111 dementia, 83 AD, RR with Hcy >14"
+    },
+    {
+      "id": "D3-VITATOPS-NEUROCOGNITION",
+      "type": "manual",
+      "url": "https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.113.001886?download=true#page=3",
+      "checks": [],
+      "locator": "Original Table 2, 50/908 and 49/895; clinical screening definition and visit caveat"
+    },
+    {
+      "id": "D4-COCHRANE-MCI",
+      "type": "manual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6378925/",
+      "checks": [],
+      "locator": "Main comparison table for secondary prevention, cognition outcomes separate from incident dementia"
+    },
+    {
+      "id": "BLACKLIGHT",
+      "filename": "fresh-black",
+      "type": "catalogue",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "expected_sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    {
+      "id": "HANDMER",
+      "filename": "fresh-handmer",
+      "type": "catalogue",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "expected_sha256": "fd6cef361c0b5ba96abb028384c634f1cdb7e699e9e13ac36a9326de879c9c10"
+    },
+    {
+      "id": "METASCIENCE",
+      "filename": "fresh-metascience",
+      "type": "catalogue",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "expected_sha256": "ea046f3880ad40579abdcff0baa90721a51710f5f936f31b1cf18559f4f5d123"
+    },
+    {
+      "id": "B3-MA12-PUBLISHER-FLOW-FIGURE-1",
+      "type": "manual",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5120319.1/srep37486-f1.jpg",
+      "locator": "PDF p.3 Figure 1 independently rendered at 125 dpi"
+    }
+  ],
+  "catalogue_queries": [
+    "10.3390/nu9070725",
+    "10.3760/cma.j.cn115354-20251113-00724",
+    "10.1111/jebm.12588",
+    "10.1093/gerona/glv183",
+    "10.1038/srep37486",
+    "10.1007/s00394-017-1598-5",
+    "10.1007/s00394-024-03324-y",
+    "10.3233/JAD-210137",
+    "10.1002/gps.2758",
+    "10.1016/j.archger.2024.105540",
+    "ChiCTR-TRC-13003227",
+    "ISRCTN94410159"
+  ],
+  "web_checks": [
+    "10.3390/nu9070725 + radioimmunoassay + Abbott + Hcy + PubPeer + correction; figure 3/4 >100 and source Table 1",
+    "10.1111/jebm.12588 + 7.66 + 0.25 + Ma 2016 + correction PubPeer",
+    "10.1007/s00394-024-03324-y + de Jager + Perła-Kaján + VITACOG + duplicate/correction PubPeer",
+    "10.1038/srep37486 and 10.1093/gerona/glv183; mixed model correction; ChiCTR-TRC-13003227 and existing overlap exclusions",
+    "10.1016/j.archger.2024.105540 + 8.36 + meta-analysis + correction; publisher and indexed abstract"
+  ]
+}
