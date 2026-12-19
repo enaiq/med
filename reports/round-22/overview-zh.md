@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中国乳腺筛查文献的比较口径与临床分母](breast-screening-comparison/report-zh.md) | 可触及肿块良恶标签、三随机臂与配对比较、浸润癌分母 |
+| [上海 iNPH 人口外推与诊断共识引用](inph-prevalence-census/report-zh.md) | 核实六处累计年龄倒挂、56 格舍入指纹及患病率指标更名 |
 
 ## 证据边界
 
