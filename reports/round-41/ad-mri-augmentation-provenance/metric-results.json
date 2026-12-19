@@ -1,0 +1,306 @@
+{
+  "CVTC": {
+    "denominator_sensitivity_integer_counts": {
+      "1279": {
+        "18.03": [],
+        "29.47": [],
+        "3.48": [],
+        "49.16": [],
+        "76.33": [],
+        "9.61": [],
+        "92.48": [],
+        "96.88": [],
+        "98.39": [],
+        "99.03": [],
+        "99.23": [],
+        "99.48": [],
+        "99.61": [
+          1274
+        ]
+      },
+      "1280": {
+        "18.03": [],
+        "29.47": [],
+        "3.48": [],
+        "49.16": [],
+        "76.33": [
+          977
+        ],
+        "9.61": [
+          123
+        ],
+        "92.48": [],
+        "96.88": [
+          1240
+        ],
+        "98.39": [],
+        "99.03": [],
+        "99.23": [],
+        "99.48": [],
+        "99.61": [
+          1275
+        ]
+      },
+      "6400": {
+        "18.03": [
+          1154
+        ],
+        "29.47": [
+          1886
+        ],
+        "3.48": [
+          223
+        ],
+        "49.16": [
+          3146
+        ],
+        "76.33": [
+          4885
+        ],
+        "9.61": [
+          615
+        ],
+        "92.48": [
+          5919
+        ],
+        "96.88": [
+          6200
+        ],
+        "98.39": [
+          6297
+        ],
+        "99.03": [
+          6338
+        ],
+        "99.23": [
+          6351
+        ],
+        "99.48": [
+          6367
+        ],
+        "99.61": [
+          6375
+        ]
+      }
+    },
+    "noise_accuracy_percents_for_0_10_through_0_70_step_0_05": [
+      "99.61",
+      "99.48",
+      "99.23",
+      "99.03",
+      "98.39",
+      "96.88",
+      "92.48",
+      "76.33",
+      "49.16",
+      "29.47",
+      "18.03",
+      "9.61",
+      "3.48"
+    ],
+    "table_1_conditional_same_weight_F1_bounds": {
+      "ADNI subtype": {
+        "f1_percent": 99.7,
+        "f1_print_interval_min": 99.695,
+        "f1_upper_from_recall_and_precision_including_rounding": 99.36277688320837,
+        "precision_percent": 98.89,
+        "recall_percent": 99.83
+      },
+      "ADNI-general": {
+        "f1_percent": 99.88,
+        "f1_print_interval_min": 99.875,
+        "f1_upper_from_recall_and_precision_including_rounding": 99.29217105594441,
+        "precision_percent": 98.76,
+        "recall_percent": 99.82
+      }
+    }
+  },
+  "CVTC_commit": "2e21344b2f0f7937bff89aaa0625d8d8fe93930a",
+  "CVTC_static_code": {
+    "CVTC/CVTC_train.py": {
+      "best_checkpoint_write_line": 475,
+      "local_input_path_line": 426,
+      "native_png_filter_line": 342,
+      "prefix_grouping_line": 344,
+      "test_loader_at_each_epoch_line": 459
+    },
+    "Data_augmentation/add noise.py": {
+      "accuracy_uses_all_loaded_rows_line": 399,
+      "noise_levels_line": 382,
+      "original_folder_line": 372
+    },
+    "Evaluate/cross-validation.py": {
+      "KFold_call_line": 354,
+      "checkpoint_loaded_line": 338,
+      "loaded_checkpoint_count": 1,
+      "loop_lines": [
+        359,
+        389
+      ],
+      "model_train_calls_in_loop": 0,
+      "train_loader_reads_in_loop": 0,
+      "zip_folder_line": 352
+    },
+    "Evaluate/test accuracy and recall.py": {
+      "label_one_recall_line": 373,
+      "original_folder_line": 332,
+      "recall_denominator_line": 375
+    }
+  },
+  "FEPN": {
+    "class_order": [
+      "ND",
+      "VMD",
+      "MD",
+      "MOD"
+    ],
+    "max_possible_min_class_share_if_A_OVR_accuracy_macro_R_macro": 0.10287081339712918,
+    "max_possible_min_class_share_if_A_micro_R_macro": 0.05143540669856459,
+    "min_class_share_reported_all_processed": 0.19243986254295534,
+    "min_possible_R_if_A_micro_and_same_processed_shares": 0.9720691964285715,
+    "printed_rows": {
+      "FEPN": {
+        "pooled_harmonic": 0.9112013165112453,
+        "pooled_harmonic_interval": [
+          0.9107011525795828,
+          0.9117014802631579
+        ],
+        "printed_F_interval": [
+          0.9045,
+          0.9055
+        ],
+        "published_P_R_F_A": [
+          ".928",
+          ".895",
+          ".905",
+          ".979"
+        ]
+      },
+      "FPN": {
+        "pooled_harmonic": 0.9022337950138504,
+        "pooled_harmonic_interval": [
+          0.9017336474501109,
+          0.9027339424141749
+        ],
+        "printed_F_interval": [
+          0.8965,
+          0.8975
+        ],
+        "published_P_R_F_A": [
+          ".918",
+          ".887",
+          ".897",
+          ".948"
+        ]
+      },
+      "FPN+FW": {
+        "pooled_harmonic": 0.8841141242937853,
+        "pooled_harmonic_interval": [
+          0.8836136235161108,
+          0.8846146245059289
+        ],
+        "printed_F_interval": [
+          0.8785,
+          0.8795
+        ],
+        "published_P_R_F_A": [
+          ".913",
+          ".857",
+          ".879",
+          ".962"
+        ]
+      },
+      "FPN+SFE": {
+        "pooled_harmonic": 0.9204388919065725,
+        "pooled_harmonic_interval": [
+          0.9199388586956522,
+          0.9209389250814333
+        ],
+        "printed_F_interval": [
+          0.9095,
+          0.9105
+        ],
+        "published_P_R_F_A": [
+          ".928",
+          ".913",
+          ".910",
+          ".975"
+        ]
+      }
+    },
+    "published_after": [
+      1496,
+      1240,
+      896,
+      1024
+    ],
+    "published_before": [
+      3200,
+      2240,
+      896,
+      64
+    ]
+  },
+  "GPTNeXt": {
+    "published_tables_6_and_7_same_single_test_condition": {
+      "McNemar": {
+        "kNN vs LDA": {
+          "continuity_corrected_chi2": 8.1,
+          "discordant_cells": [
+            10,
+            0
+          ],
+          "ordinary_chi2": 10,
+          "printed_chi2": 10.24,
+          "printed_p": 0.0014,
+          "two_sided_exact_p": 0.001953125
+        },
+        "kNN vs SVM": {
+          "continuity_corrected_chi2": 5.142857142857143,
+          "discordant_cells": [
+            7,
+            0
+          ],
+          "ordinary_chi2": 7,
+          "printed_chi2": 7.11,
+          "printed_p": 0.0077,
+          "two_sided_exact_p": 0.015625
+        }
+      },
+      "integer_correct": {
+        "LDA": [
+          6390
+        ],
+        "SVM": [
+          6393
+        ],
+        "kNN": [
+          6400
+        ]
+      },
+      "n": 6400,
+      "printed_accuracy_percent": {
+        "LDA": "99.84",
+        "SVM": "99.89",
+        "kNN": "100.00"
+      }
+    }
+  },
+  "inputs": {
+    "cvtc-code.zip": {
+      "bytes": 29159341,
+      "sha256": "1c6663c9e1bdfce276c9d8c67e5aea60e7c4513ef97d29750511088569350d97",
+      "url": "https://codeload.github.com/AMTLS-LY/CVTC/zip/2e21344b2f0f7937bff89aaa0625d8d8fe93930a"
+    },
+    "cvtc.pdf": {
+      "bytes": 9171418,
+      "sha256": "5f9c13d747e061f239c7b6ee2031c1138efa4f24cac7e6eb7c155df515548c1e",
+      "url": "https://www.nature.com/articles/s41746-025-02212-x.pdf"
+    }
+  },
+  "papers": {
+    "cvtc": "https://www.nature.com/articles/s41746-025-02212-x",
+    "fepn": "https://sjcj.nuaa.edu.cn/sjcjycl/article/pdf/202204002?special_id=20230109101718001",
+    "gptnext": "https://www.mdpi.com/2075-4418/16/4/581"
+  }
+}

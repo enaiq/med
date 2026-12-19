@@ -1,0 +1,286 @@
+{
+  "archives": {
+    "uran-alt.zip": {
+      "bytes": 398281659,
+      "sha256": "87b0be89d24a55d03da8774129a924588c7841b14cb44cebe9865851028edbf4",
+      "url": "https://api.kaggle.com/v1/datasets/download/uraninjo/augmented-alzheimer-mri-dataset"
+    },
+    "uran2-alt.zip": {
+      "bytes": 397172539,
+      "sha256": "c2ab23d8f44c5c5262c26ea93e25682de24fc84814acf0c141775c44f8f7a26a",
+      "url": "https://api.kaggle.com/v1/datasets/download/uraninjo/augmented-alzheimer-mri-dataset-v2"
+    }
+  },
+  "augmented_byte_duplicate_groups": 195,
+  "augmented_byte_duplicate_groups_across_folds": 107,
+  "augmented_rows_in_byte_duplicate_groups": 657,
+  "augmented_rows_in_byte_duplicate_groups_across_folds": 452,
+  "dimensions_class_count": {
+    "augmented": {
+      "MildDemented": {
+        "180x180-RGB": 896,
+        "200x190-RGB": 8064
+      },
+      "ModerateDemented": {
+        "180x180-RGB": 64,
+        "200x190-RGB": 6400
+      },
+      "NonDemented": {
+        "180x180-RGB": 3200,
+        "200x190-RGB": 6400
+      },
+      "VeryMildDemented": {
+        "180x180-RGB": 2240,
+        "200x190-RGB": 6720
+      }
+    },
+    "original": {
+      "MildDemented": {
+        "176x208-L": 896
+      },
+      "ModerateDemented": {
+        "176x208-L": 64
+      },
+      "NonDemented": {
+        "176x208-L": 3200
+      },
+      "VeryMildDemented": {
+        "176x208-L": 2240
+      }
+    }
+  },
+  "direct_overlap_of_unaltered_JPEG_digests": 0,
+  "original_filename_prefix_multiclass_collision_input_proxy": {
+    "cross_class_prefix_keys": 430,
+    "native_PNG_inputs_matching_CVTC_train_filter": 0,
+    "prefix_count": 5789,
+    "rows_with_multiclass_prefix_key": 1041
+  },
+  "original_to_training_exact_JPEG": {
+    "center_crop_xyxy": [
+      10,
+      5,
+      190,
+      185
+    ],
+    "linear_resize_xy": [
+      200,
+      190
+    ],
+    "negative_control": {
+      "one_pixel_offset_same_label_byte_exact": 0
+    },
+    "non_gray_in_180x180_controls": 0,
+    "output_JPEG_quantization_tables": {
+      "0": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        4,
+        5,
+        6,
+        1,
+        1,
+        1,
+        2,
+        3,
+        6,
+        6,
+        6,
+        1,
+        1,
+        2,
+        2,
+        4,
+        6,
+        7,
+        6,
+        1,
+        2,
+        2,
+        3,
+        5,
+        9,
+        8,
+        6,
+        2,
+        2,
+        4,
+        6,
+        7,
+        11,
+        10,
+        8,
+        2,
+        4,
+        6,
+        6,
+        8,
+        10,
+        11,
+        9,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        12,
+        10,
+        7,
+        9,
+        10,
+        10,
+        11,
+        10,
+        10,
+        10
+      ],
+      "1": [
+        2,
+        2,
+        2,
+        5,
+        10,
+        10,
+        10,
+        10,
+        2,
+        2,
+        3,
+        7,
+        10,
+        10,
+        10,
+        10,
+        2,
+        3,
+        6,
+        10,
+        10,
+        10,
+        10,
+        10,
+        5,
+        7,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    "per_label_pairs": {
+      "MildDemented": 896,
+      "ModerateDemented": 64,
+      "NonDemented": 3200,
+      "VeryMildDemented": 2240
+    },
+    "shared_resized_crop_encodings": 6400,
+    "source_rows": 6400,
+    "subsampling_id": 2,
+    "unique_target_JPEGs": 6400
+  },
+  "shuffled_false_kfold_5_on_augmented_ImageFolder": [
+    {
+      "classes": {
+        "MildDemented": 6797
+      },
+      "corresponding_other_fold_rows_exposed_if_used_as_training": 42,
+      "exact_duplicate_val_rows_with_twin_in_other_fold": 49,
+      "fold": 1,
+      "images": 6797,
+      "reconstructible_original_crops": 668
+    },
+    {
+      "classes": {
+        "MildDemented": 2163,
+        "ModerateDemented": 4634
+      },
+      "corresponding_other_fold_rows_exposed_if_used_as_training": 149,
+      "exact_duplicate_val_rows_with_twin_in_other_fold": 273,
+      "fold": 2,
+      "images": 6797,
+      "reconstructible_original_crops": 278
+    },
+    {
+      "classes": {
+        "ModerateDemented": 1830,
+        "NonDemented": 4967
+      },
+      "corresponding_other_fold_rows_exposed_if_used_as_training": 239,
+      "exact_duplicate_val_rows_with_twin_in_other_fold": 108,
+      "fold": 3,
+      "images": 6797,
+      "reconstructible_original_crops": 1662
+    },
+    {
+      "classes": {
+        "NonDemented": 4633,
+        "VeryMildDemented": 2164
+      },
+      "corresponding_other_fold_rows_exposed_if_used_as_training": 15,
+      "exact_duplicate_val_rows_with_twin_in_other_fold": 15,
+      "fold": 4,
+      "images": 6797,
+      "reconstructible_original_crops": 2123
+    },
+    {
+      "classes": {
+        "VeryMildDemented": 6796
+      },
+      "corresponding_other_fold_rows_exposed_if_used_as_training": 7,
+      "exact_duplicate_val_rows_with_twin_in_other_fold": 7,
+      "fold": 5,
+      "images": 6796,
+      "reconstructible_original_crops": 1669
+    }
+  ],
+  "versions": {
+    "byte_equal_members": 40384,
+    "paired_members": 40384,
+    "published_folder_roles_v1": [
+      "OriginalDataset",
+      "AugmentedAlzheimerDataset"
+    ],
+    "published_folder_roles_v2": [
+      "data/val",
+      "data/train"
+    ]
+  }
+}
