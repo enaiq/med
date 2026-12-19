@@ -1,0 +1,589 @@
+{
+  "data_bytes_and_decoded_sha256": {
+    "bbox": {
+      "bytes": 92416,
+      "sha256": "0bbfea9d4c4e9771481b3023b1bc9f0df9dea924453b12986beb29b0c4d0c95b"
+    },
+    "e_rsna_test": {
+      "bytes": 65711,
+      "sha256": "f36947fb20397231838b5a0ef0e8daf70a3df23765ade6e8f21e417f4ffc0c36"
+    },
+    "e_rsna_train": {
+      "bytes": 156731,
+      "sha256": "d1f0387d1f81aca57e1dd4a61b3ce109934a1f9b8e88e640b6fbb45cfe0546e7"
+    },
+    "e_test": {
+      "bytes": 1151820,
+      "sha256": "7fa6a1865c16b416ed0cd96954fbbb3945f8ea20c39c22521e068859cda4c7cf"
+    },
+    "e_train": {
+      "bytes": 3389040,
+      "sha256": "60cc170f312a2301e5c9a8860fe36437e0ee632b4da8a890b855a669fe3069f4"
+    },
+    "e_val": {
+      "bytes": 504540,
+      "sha256": "4ea551a628d287bbe19f474408975acfbee98437245956531101cbdab5c4c090"
+    },
+    "k_meta": {
+      "bytes": 7861152,
+      "sha256": "88f75094e25ccc0c6f1f9cdfd4b2f94f9379a0ae07d5ff4dcf94242707b07462"
+    },
+    "k_test": {
+      "bytes": 435131,
+      "sha256": "38ca5ef7f756092946f57c1a59faca882ed589a1ab1f72590b45dc06c6d5e1cc"
+    },
+    "k_train": {
+      "bytes": 1470907,
+      "sha256": "61fbe896321c1c1c8b75f3e4f3a08e4fef6486d95ef8a667c31d4d60dca6cb81"
+    },
+    "map": {
+      "bytes": 17587143,
+      "sha256": "803ce79e3bc9c66d3631738e91e62e1175730e98ad1415e8dc4d6292ba10bf27"
+    },
+    "meta": {
+      "bytes": 9003499,
+      "sha256": "dc1d2df67fdc1c5a7601d48699cda2b13dc2c4841488b4183dcf04884dbaca11"
+    },
+    "rsna_config": {
+      "bytes": 2012,
+      "sha256": "d19307c616f6aa9d9dc4bcc5e0b5cbf7bf04a949249b7d74304bfe19832379df"
+    },
+    "rsna_model": {
+      "bytes": 458,
+      "sha256": "3a3c39c45e3f89c19545871b8c19d6f452dc67abcdf9f59e03d745ff02c50570"
+    },
+    "rsna_prepare": {
+      "bytes": 5102,
+      "sha256": "3ee6c0f47e8e8c6fcf8b43a225f90a6062ac6eccf42c287104cb459d3916c093"
+    },
+    "rsna_schedule": {
+      "bytes": 776,
+      "sha256": "a3e1fee036c21d338331eccd7f66dd5e3eeab9216c85eaad82443a3ca48fa0a0"
+    },
+    "t_labels": {
+      "bytes": 1490034,
+      "sha256": "bb40b7e956e9922a6b275ed4a158197568cf9ab618017d53db6159b1b624bb65"
+    }
+  },
+  "nih": {
+    "label_metadata_pairs": {
+      "label_set_diff_image_n": 0,
+      "old_with_finding": 51759,
+      "v2020_with_finding": 51759
+    },
+    "names_match_patient_id": true,
+    "pairs": {
+      "e_test:k_test": {
+        "images_a": 25596,
+        "images_a_from_shared_patients": 25596,
+        "images_b": 25596,
+        "images_b_from_shared_patients": 25596,
+        "patients_a": 2797,
+        "patients_b": 2797,
+        "same_images": 25596,
+        "shared_patients": 2797
+      },
+      "e_train:e_test": {
+        "images_a": 75312,
+        "images_a_from_shared_patients": 0,
+        "images_b": 25596,
+        "images_b_from_shared_patients": 0,
+        "patients_a": 24342,
+        "patients_b": 2797,
+        "same_images": 0,
+        "shared_patients": 0
+      },
+      "e_train:e_val": {
+        "images_a": 75312,
+        "images_a_from_shared_patients": 0,
+        "images_b": 11212,
+        "images_b_from_shared_patients": 0,
+        "patients_a": 24342,
+        "patients_b": 3666,
+        "same_images": 0,
+        "shared_patients": 0
+      },
+      "e_train:k_train": {
+        "images_a": 75312,
+        "images_a_from_shared_patients": 75312,
+        "images_b": 86524,
+        "images_b_from_shared_patients": 75312,
+        "patients_a": 24342,
+        "patients_b": 28008,
+        "same_images": 75312,
+        "shared_patients": 24342
+      },
+      "e_val:e_test": {
+        "images_a": 11212,
+        "images_a_from_shared_patients": 0,
+        "images_b": 25596,
+        "images_b_from_shared_patients": 0,
+        "patients_a": 3666,
+        "patients_b": 2797,
+        "same_images": 0,
+        "shared_patients": 0
+      },
+      "e_val:k_train": {
+        "images_a": 11212,
+        "images_a_from_shared_patients": 11212,
+        "images_b": 86524,
+        "images_b_from_shared_patients": 11212,
+        "patients_a": 3666,
+        "patients_b": 28008,
+        "same_images": 11212,
+        "shared_patients": 3666
+      },
+      "k_train:k_test": {
+        "images_a": 86524,
+        "images_a_from_shared_patients": 0,
+        "images_b": 25596,
+        "images_b_from_shared_patients": 0,
+        "patients_a": 28008,
+        "patients_b": 2797,
+        "same_images": 0,
+        "shared_patients": 0
+      }
+    },
+    "partitions": {
+      "e_test": {
+        "images": 25596,
+        "patients": 2797
+      },
+      "e_train": {
+        "images": 75312,
+        "patients": 24342
+      },
+      "e_val": {
+        "images": 11212,
+        "patients": 3666
+      },
+      "k_test": {
+        "images": 25596,
+        "patients": 2797
+      },
+      "k_train": {
+        "images": 86524,
+        "patients": 28008
+      }
+    },
+    "patients_all": 30805,
+    "train_val_eva_union_eq_nih_official": true,
+    "v2020_selected_source_label_counts": {
+      "e_test": {
+        "Mass": 1748,
+        "Nodule": 1623,
+        "Pneumonia": 555,
+        "Pneumothorax": 2665
+      },
+      "e_train": {
+        "Mass": 3574,
+        "Nodule": 4060,
+        "Pneumonia": 770,
+        "Pneumothorax": 2244
+      },
+      "e_val": {
+        "Mass": 460,
+        "Nodule": 648,
+        "Pneumonia": 106,
+        "Pneumothorax": 393
+      },
+      "k_test": {
+        "Mass": 1748,
+        "Nodule": 1623,
+        "Pneumonia": 555,
+        "Pneumothorax": 2665
+      },
+      "k_train": {
+        "Mass": 4034,
+        "Nodule": 4708,
+        "Pneumonia": 876,
+        "Pneumothorax": 2637
+      }
+    }
+  },
+  "rsna": {
+    "code": {
+      "configured_evaluation_every_epochs": 2,
+      "validation_and_test_annotation_dir": "masks/test",
+      "validation_and_test_image_dir": "images/test"
+    },
+    "eva_public_segmentation_partition_equals_competition_stage2_positive_training_set": true,
+    "eva_rsna_against_competition_training": {
+      "test": 1776,
+      "train": 4236
+    },
+    "eva_rsna_internal": {
+      "images_a": 4236,
+      "images_a_from_shared_patients": 2504,
+      "images_b": 1776,
+      "images_b_from_shared_patients": 1262,
+      "patients_a": 1888,
+      "patients_b": 1094,
+      "same_images": 0,
+      "shared_patients": 628
+    },
+    "eva_rsna_test_unexposed_if_exclude_eva_nih_train_only": 897,
+    "eva_segmentation_test_sensitivity": {
+      "heldout_segmentation_patient": {
+        "images": 514,
+        "nih_pneumonia": 28,
+        "patients": 466
+      },
+      "heldout_segmentation_patient_and_outside_eva_nih_train": {
+        "images": 149,
+        "nih_pneumonia": 16,
+        "patients": 127
+      },
+      "heldout_segmentation_patient_and_outside_nih_train_val": {
+        "images": 106,
+        "nih_pneumonia": 12,
+        "patients": 87
+      },
+      "same_segmentation_patient": {
+        "images": 1262,
+        "nih_pneumonia": 70,
+        "patients": 628
+      }
+    },
+    "mapping_images_and_nih_patients": [
+      30000,
+      12274
+    ],
+    "max_eva_NIH_train_images_if_all_eva_RSNA_test_excluded": 74433,
+    "max_nih_train_plus_eva_val_images_if_all_eva_rsna_test_excluded": 85518,
+    "sources": {
+      "eva_rsna_test": {
+        "label_counts": {
+          "known_stage2_labels": 1776,
+          "no_pneumonia_no-opacity": 0,
+          "no_pneumonia_opacity": 1678,
+          "pneumonia_no-opacity": 0,
+          "pneumonia_opacity": 98
+        },
+        "missing_from_mapping": 0,
+        "nih_partitions": {
+          "e_test": {
+            "images_a": 1776,
+            "images_a_from_shared_patients": 770,
+            "images_b": 25596,
+            "images_b_from_shared_patients": 12982,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 1776,
+            "known_rsna_positives_with_exact_images_in_b": 770,
+            "known_rsna_positives_with_patients_in_b": 770,
+            "patients_a": 1094,
+            "patients_b": 2797,
+            "same_images": 770,
+            "shared_patients": 360
+          },
+          "e_train": {
+            "images_a": 1776,
+            "images_a_from_shared_patients": 879,
+            "images_b": 75312,
+            "images_b_from_shared_patients": 10261,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 1776,
+            "known_rsna_positives_with_exact_images_in_b": 879,
+            "known_rsna_positives_with_patients_in_b": 879,
+            "patients_a": 1094,
+            "patients_b": 24342,
+            "same_images": 879,
+            "shared_patients": 644
+          },
+          "e_val": {
+            "images_a": 1776,
+            "images_a_from_shared_patients": 127,
+            "images_b": 11212,
+            "images_b_from_shared_patients": 1401,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 1776,
+            "known_rsna_positives_with_exact_images_in_b": 127,
+            "known_rsna_positives_with_patients_in_b": 127,
+            "patients_a": 1094,
+            "patients_b": 3666,
+            "same_images": 127,
+            "shared_patients": 90
+          },
+          "k_test": {
+            "images_a": 1776,
+            "images_a_from_shared_patients": 770,
+            "images_b": 25596,
+            "images_b_from_shared_patients": 12982,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 1776,
+            "known_rsna_positives_with_exact_images_in_b": 770,
+            "known_rsna_positives_with_patients_in_b": 770,
+            "patients_a": 1094,
+            "patients_b": 2797,
+            "same_images": 770,
+            "shared_patients": 360
+          },
+          "k_train": {
+            "images_a": 1776,
+            "images_a_from_shared_patients": 1006,
+            "images_b": 86524,
+            "images_b_from_shared_patients": 11662,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 1776,
+            "known_rsna_positives_with_exact_images_in_b": 1006,
+            "known_rsna_positives_with_patients_in_b": 1006,
+            "patients_a": 1094,
+            "patients_b": 28008,
+            "same_images": 1006,
+            "shared_patients": 734
+          }
+        },
+        "rows_unique": 1776
+      },
+      "eva_rsna_train": {
+        "label_counts": {
+          "known_stage2_labels": 4236,
+          "no_pneumonia_no-opacity": 0,
+          "no_pneumonia_opacity": 3967,
+          "pneumonia_no-opacity": 0,
+          "pneumonia_opacity": 269
+        },
+        "missing_from_mapping": 0,
+        "nih_partitions": {
+          "e_test": {
+            "images_a": 4236,
+            "images_a_from_shared_patients": 1819,
+            "images_b": 25596,
+            "images_b_from_shared_patients": 16558,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 4236,
+            "known_rsna_positives_with_exact_images_in_b": 1819,
+            "known_rsna_positives_with_patients_in_b": 1819,
+            "patients_a": 1888,
+            "patients_b": 2797,
+            "same_images": 1819,
+            "shared_patients": 510
+          },
+          "e_train": {
+            "images_a": 4236,
+            "images_a_from_shared_patients": 2112,
+            "images_b": 75312,
+            "images_b_from_shared_patients": 15959,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 4236,
+            "known_rsna_positives_with_exact_images_in_b": 2112,
+            "known_rsna_positives_with_patients_in_b": 2112,
+            "patients_a": 1888,
+            "patients_b": 24342,
+            "same_images": 2112,
+            "shared_patients": 1194
+          },
+          "e_val": {
+            "images_a": 4236,
+            "images_a_from_shared_patients": 305,
+            "images_b": 11212,
+            "images_b_from_shared_patients": 2506,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 4236,
+            "known_rsna_positives_with_exact_images_in_b": 305,
+            "known_rsna_positives_with_patients_in_b": 305,
+            "patients_a": 1888,
+            "patients_b": 3666,
+            "same_images": 305,
+            "shared_patients": 184
+          },
+          "k_test": {
+            "images_a": 4236,
+            "images_a_from_shared_patients": 1819,
+            "images_b": 25596,
+            "images_b_from_shared_patients": 16558,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 4236,
+            "known_rsna_positives_with_exact_images_in_b": 1819,
+            "known_rsna_positives_with_patients_in_b": 1819,
+            "patients_a": 1888,
+            "patients_b": 2797,
+            "same_images": 1819,
+            "shared_patients": 510
+          },
+          "k_train": {
+            "images_a": 4236,
+            "images_a_from_shared_patients": 2417,
+            "images_b": 86524,
+            "images_b_from_shared_patients": 18465,
+            "known_rsna_negatives": 0,
+            "known_rsna_positives": 4236,
+            "known_rsna_positives_with_exact_images_in_b": 2417,
+            "known_rsna_positives_with_patients_in_b": 2417,
+            "patients_a": 1888,
+            "patients_b": 28008,
+            "same_images": 2417,
+            "shared_patients": 1378
+          }
+        },
+        "rows_unique": 4236
+      },
+      "mapping_all": {
+        "label_counts": {
+          "known_stage2_labels": 26684,
+          "no_pneumonia_no-opacity": 20231,
+          "no_pneumonia_opacity": 5645,
+          "pneumonia_no-opacity": 441,
+          "pneumonia_opacity": 367
+        },
+        "missing_from_mapping": 0,
+        "nih_partitions": {
+          "e_test": {
+            "images_a": 30000,
+            "images_a_from_shared_patients": 8196,
+            "images_b": 25596,
+            "images_b_from_shared_patients": 23467,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 2589,
+            "known_rsna_positives_with_patients_in_b": 2589,
+            "patients_a": 12274,
+            "patients_b": 2797,
+            "same_images": 8196,
+            "shared_patients": 1310
+          },
+          "e_train": {
+            "images_a": 30000,
+            "images_a_from_shared_patients": 18996,
+            "images_b": 75312,
+            "images_b_from_shared_patients": 52766,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 2991,
+            "known_rsna_positives_with_patients_in_b": 2991,
+            "patients_a": 12274,
+            "patients_b": 24342,
+            "same_images": 18996,
+            "shared_patients": 9506
+          },
+          "e_val": {
+            "images_a": 30000,
+            "images_a_from_shared_patients": 2808,
+            "images_b": 11212,
+            "images_b_from_shared_patients": 7786,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 432,
+            "known_rsna_positives_with_patients_in_b": 432,
+            "patients_a": 12274,
+            "patients_b": 3666,
+            "same_images": 2808,
+            "shared_patients": 1458
+          },
+          "k_test": {
+            "images_a": 30000,
+            "images_a_from_shared_patients": 8196,
+            "images_b": 25596,
+            "images_b_from_shared_patients": 23467,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 2589,
+            "known_rsna_positives_with_patients_in_b": 2589,
+            "patients_a": 12274,
+            "patients_b": 2797,
+            "same_images": 8196,
+            "shared_patients": 1310
+          },
+          "k_train": {
+            "images_a": 30000,
+            "images_a_from_shared_patients": 21804,
+            "images_b": 86524,
+            "images_b_from_shared_patients": 60552,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 3423,
+            "known_rsna_positives_with_patients_in_b": 3423,
+            "patients_a": 12274,
+            "patients_b": 28008,
+            "same_images": 21804,
+            "shared_patients": 10964
+          }
+        },
+        "rows_unique": 30000
+      },
+      "stage2_training": {
+        "label_counts": {
+          "known_stage2_labels": 26684,
+          "no_pneumonia_no-opacity": 20231,
+          "no_pneumonia_opacity": 5645,
+          "pneumonia_no-opacity": 441,
+          "pneumonia_opacity": 367
+        },
+        "missing_from_mapping": 0,
+        "nih_partitions": {
+          "e_test": {
+            "images_a": 26684,
+            "images_a_from_shared_patients": 7186,
+            "images_b": 25596,
+            "images_b_from_shared_patients": 23277,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 2589,
+            "known_rsna_positives_with_patients_in_b": 2589,
+            "patients_a": 11452,
+            "patients_b": 2797,
+            "same_images": 7186,
+            "shared_patients": 1250
+          },
+          "e_train": {
+            "images_a": 26684,
+            "images_a_from_shared_patients": 17014,
+            "images_b": 75312,
+            "images_b_from_shared_patients": 50910,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 2991,
+            "known_rsna_positives_with_patients_in_b": 2991,
+            "patients_a": 11452,
+            "patients_b": 24342,
+            "same_images": 17014,
+            "shared_patients": 8859
+          },
+          "e_val": {
+            "images_a": 26684,
+            "images_a_from_shared_patients": 2484,
+            "images_b": 11212,
+            "images_b_from_shared_patients": 7475,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 432,
+            "known_rsna_positives_with_patients_in_b": 432,
+            "patients_a": 11452,
+            "patients_b": 3666,
+            "same_images": 2484,
+            "shared_patients": 1343
+          },
+          "k_test": {
+            "images_a": 26684,
+            "images_a_from_shared_patients": 7186,
+            "images_b": 25596,
+            "images_b_from_shared_patients": 23277,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 2589,
+            "known_rsna_positives_with_patients_in_b": 2589,
+            "patients_a": 11452,
+            "patients_b": 2797,
+            "same_images": 7186,
+            "shared_patients": 1250
+          },
+          "k_train": {
+            "images_a": 26684,
+            "images_a_from_shared_patients": 19498,
+            "images_b": 86524,
+            "images_b_from_shared_patients": 58385,
+            "known_rsna_negatives": 20672,
+            "known_rsna_positives": 6012,
+            "known_rsna_positives_with_exact_images_in_b": 3423,
+            "known_rsna_positives_with_patients_in_b": 3423,
+            "patients_a": 11452,
+            "patients_b": 28008,
+            "same_images": 19498,
+            "shared_patients": 10202
+          }
+        },
+        "rows_unique": 26684
+      }
+    }
+  }
+}

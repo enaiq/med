@@ -1,0 +1,193 @@
+{
+  "Table_1_auc_mean": 0.843,
+  "Table_1_auc_transcribed": {
+    "Atelectasis": 0.822,
+    "Cardiomegaly": 0.903,
+    "Consolidation": 0.869,
+    "Edema": 0.902,
+    "Effusion": 0.9,
+    "Emphysema": 0.867,
+    "Fibrosis": 0.921,
+    "Hernia": 0.851,
+    "Infiltration": 0.741,
+    "Mass": 0.862,
+    "Nodule": 0.721,
+    "Pleural_Thickening": 0.788,
+    "Pneumonia": 0.79,
+    "Pneumothorax": 0.865
+  },
+  "decoded_public_csv_sha256": "dc1d2df67fdc1c5a7601d48699cda2b13dc2c4841488b4183dcf04884dbaca11",
+  "image_randomization_counterfactuals": {
+    "Mass": {
+      "balanced_images": 11564,
+      "source_positive_images": 5782,
+      "test_scenarios": [
+        {
+          "2.5_50_97.5_percentiles": {
+            "positive_test_images_from_training_patient": [
+              0.712904,
+              0.738751,
+              0.764923
+            ],
+            "test_images_from_training_patient": [
+              0.553633,
+              0.573962,
+              0.592561
+            ],
+            "unique_test_patients_in_training": [
+              0.473452,
+              0.490751,
+              0.508986
+            ]
+          },
+          "test_images": 2312,
+          "test_percent": 20,
+          "validation_images_as_remainder": 1158
+        },
+        {
+          "2.5_50_97.5_percentiles": {
+            "positive_test_images_from_training_patient": [
+              0.702029,
+              0.737762,
+              0.773845
+            ],
+            "test_images_from_training_patient": [
+              0.542798,
+              0.573529,
+              0.598616
+            ],
+            "unique_test_patients_in_training": [
+              0.496039,
+              0.524372,
+              0.550574
+            ]
+          },
+          "test_images": 1156,
+          "test_percent": 10,
+          "validation_images_as_remainder": 2314
+        }
+      ],
+      "train_images": 8094
+    },
+    "Nodule": {
+      "balanced_images": 12662,
+      "source_positive_images": 6331,
+      "test_scenarios": [
+        {
+          "2.5_50_97.5_percentiles": {
+            "positive_test_images_from_training_patient": [
+              0.62838,
+              0.65451,
+              0.677747
+            ],
+            "test_images_from_training_patient": [
+              0.527834,
+              0.546209,
+              0.564376
+            ],
+            "unique_test_patients_in_training": [
+              0.455158,
+              0.472705,
+              0.490492
+            ]
+          },
+          "test_images": 2532,
+          "test_percent": 20,
+          "validation_images_as_remainder": 1267
+        },
+        {
+          "2.5_50_97.5_percentiles": {
+            "positive_test_images_from_training_patient": [
+              0.61803,
+              0.654985,
+              0.691314
+            ],
+            "test_images_from_training_patient": [
+              0.518957,
+              0.546603,
+              0.575039
+            ],
+            "unique_test_patients_in_training": [
+              0.476042,
+              0.503345,
+              0.531052
+            ]
+          },
+          "test_images": 1266,
+          "test_percent": 10,
+          "validation_images_as_remainder": 2533
+        }
+      ],
+      "train_images": 8863
+    },
+    "Pneumonia": {
+      "balanced_images": 2862,
+      "source_positive_images": 1431,
+      "test_scenarios": [
+        {
+          "2.5_50_97.5_percentiles": {
+            "positive_test_images_from_training_patient": [
+              0.408289,
+              0.460145,
+              0.516776
+            ],
+            "test_images_from_training_patient": [
+              0.302448,
+              0.337413,
+              0.374126
+            ],
+            "unique_test_patients_in_training": [
+              0.269651,
+              0.301344,
+              0.332061
+            ]
+          },
+          "test_images": 572,
+          "test_percent": 20,
+          "validation_images_as_remainder": 287
+        },
+        {
+          "2.5_50_97.5_percentiles": {
+            "positive_test_images_from_training_patient": [
+              0.381423,
+              0.459854,
+              0.540139
+            ],
+            "test_images_from_training_patient": [
+              0.286713,
+              0.335664,
+              0.391608
+            ],
+            "unique_test_patients_in_training": [
+              0.267734,
+              0.317518,
+              0.364985
+            ]
+          },
+          "test_images": 286,
+          "test_percent": 10,
+          "validation_images_as_remainder": 573
+        }
+      ],
+      "train_images": 2003
+    }
+  },
+  "iterations": 500,
+  "numpy": "2.3.5",
+  "pdf_bytes": 1728070,
+  "pdf_sha256": "2fcb945d190fe6d08f0758ed1e78777bca91c733fa59ab568d65362da7a2342e",
+  "pdf_url": "https://jns.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=1223",
+  "pneumonia_gap_to_0_900": 0.11,
+  "public_csv_any_finding": 51759,
+  "seed": 20261219028,
+  "split_section_2_2_train_validation_test_pct": [
+    70,
+    10,
+    20
+  ],
+  "split_table_1_note_train_validation_test_pct": [
+    70,
+    20,
+    10
+  ]
+}
