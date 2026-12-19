@@ -1,0 +1,491 @@
+{
+  "GBmap": {
+    "S1_origin_subsets": [
+      {
+        "assay": "10x 3'/smart-seq2",
+        "cells_after_filtering": 19030,
+        "patients_in_table": 23,
+        "reported_types": "Malignant cells mainly",
+        "study_label": "Neftel2019"
+      },
+      {
+        "assay": "Smart-seq2",
+        "cells_after_filtering": 3533,
+        "patients_in_table": 4,
+        "reported_types": "Malignant and TME",
+        "study_label": "Darmanis2017"
+      },
+      {
+        "assay": "10x 3'",
+        "cells_after_filtering": 207377,
+        "patients_in_table": 16,
+        "reported_types": "Malignant and TME",
+        "study_label": "Abdelfattah2022"
+      }
+    ],
+    "S4_PTPRZ1": [
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 2.47542461512834,
+        "cluster": "Neoplastic",
+        "level": 1,
+        "pct_all_other_cells": 0.09,
+        "pct_cluster": 0.827
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 1.56102535765625,
+        "cluster": "AC-like",
+        "level": 3,
+        "pct_all_other_cells": 0.271,
+        "pct_cluster": 0.914
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 1.55805057827723,
+        "cluster": "AC-like",
+        "level": 4,
+        "pct_all_other_cells": 0.28,
+        "pct_cluster": 0.912
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 1.52074463354579,
+        "cluster": "Differentiated-like",
+        "level": 2,
+        "pct_all_other_cells": 0.218,
+        "pct_cluster": 0.823
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 1.42946458999521,
+        "cluster": "Stem-like",
+        "level": 2,
+        "pct_all_other_cells": 0.299,
+        "pct_cluster": 0.836
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 1.7226048378907,
+        "cluster": "OPC-like",
+        "level": 3,
+        "pct_all_other_cells": 0.332,
+        "pct_cluster": 0.894
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 1.74589684734443,
+        "cluster": "OPC-like",
+        "level": 4,
+        "pct_all_other_cells": 0.338,
+        "pct_cluster": 0.895
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 1.24641238563396,
+        "cluster": "OPC-like Prolif",
+        "level": 4,
+        "pct_all_other_cells": 0.363,
+        "pct_cluster": 0.884
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 2.3821142701529,
+        "cluster": "OPC",
+        "level": 3,
+        "pct_all_other_cells": 0.367,
+        "pct_cluster": 0.994
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 0.980019692103532,
+        "cluster": "NPC-like OPC",
+        "level": 4,
+        "pct_all_other_cells": 0.349,
+        "pct_cluster": 0.92
+      },
+      {
+        "adjusted_p_reported": 0,
+        "avg_log2_FC": 2.3821142701529,
+        "cluster": "OPC",
+        "level": 4,
+        "pct_all_other_cells": 0.367,
+        "pct_cluster": 0.994
+      }
+    ],
+    "S7_Cox": {
+      "max_abs_difference_if_second_exp": 2.6831528288084883e-07,
+      "n_printed_HRs_below_printed_lower_bound": 4,
+      "n_reported_intervals_inconsistent_with_HR_and_p_at_05": 2,
+      "n_rows": 4,
+      "normal_critical_value": 1.9599639845400536,
+      "terms": [
+        {
+          "abs_max_reported_vs_second_exp": 9.486831453742184e-08,
+          "double_exp_CI": [
+            1.4351900263925188,
+            2.5163963048683144
+          ],
+          "recalculated_contains_HR_1": false,
+          "reported_CI": [
+            1.43519001,
+            2.51639621
+          ],
+          "reported_HR": 0.57742112,
+          "reported_beta": -0.5491834,
+          "reported_contains_HR_1": false,
+          "reported_p": 0.02169389,
+          "reported_se": 0.2392242,
+          "reported_z": -2.2956851,
+          "term": "module_expressionLOW",
+          "wald_HR_CI": [
+            0.36129726301767334,
+            0.9228278402928194
+          ],
+          "wald_p_from_printed_beta_se": 0.0216939005333591
+        },
+        {
+          "abs_max_reported_vs_second_exp": 5.4333057164512866e-08,
+          "double_exp_CI": [
+            3.4113330836907707,
+            13.120669245666942
+          ],
+          "recalculated_contains_HR_1": false,
+          "reported_CI": [
+            3.41133306,
+            13.1206693
+          ],
+          "reported_HR": 1.77729996,
+          "reported_beta": 0.57509534,
+          "reported_contains_HR_1": false,
+          "reported_p": 0.00234401,
+          "reported_se": 0.18900302,
+          "reported_z": 3.04278382,
+          "term": "age_scale",
+          "wald_HR_CI": [
+            1.227103148534439,
+            2.5741887917932718
+          ],
+          "wald_p_from_printed_beta_se": 0.0023440062149688
+        },
+        {
+          "abs_max_reported_vs_second_exp": 5.4004686056430273e-08,
+          "double_exp_CI": [
+            1.87019020493712,
+            4.941207444004686
+          ],
+          "recalculated_contains_HR_1": true,
+          "reported_CI": [
+            1.87019018,
+            4.94120739
+          ],
+          "reported_HR": 1.00008389,
+          "reported_beta": 8.39e-05,
+          "reported_contains_HR_1": false,
+          "reported_p": 0.99971994,
+          "reported_se": 0.23899658,
+          "reported_z": 0.000351,
+          "term": "sexmale",
+          "wald_HR_CI": [
+            0.626040139564108,
+            1.5976097231969708
+          ],
+          "wald_p_from_printed_beta_se": 0.999719901794091
+        },
+        {
+          "abs_max_reported_vs_second_exp": 2.6831528288084883e-07,
+          "double_exp_CI": [
+            2.6169331833612226,
+            11.863136231684717
+          ],
+          "recalculated_contains_HR_1": true,
+          "reported_CI": [
+            2.61693318,
+            11.8631365
+          ],
+          "reported_HR": 1.54254753,
+          "reported_beta": 0.43343529,
+          "reported_contains_HR_1": false,
+          "reported_p": 0.07199239,
+          "reported_se": 0.24090897,
+          "reported_z": 1.79916625,
+          "term": "MGMT_statusUnmethylated",
+          "wald_HR_CI": [
+            0.9620030914533335,
+            2.4734357963595275
+          ],
+          "wald_p_from_printed_beta_se": 0.07199238521856555
+        }
+      ]
+    }
+  },
+  "Neftel": {
+    "cells_by_arm_and_age_label": {
+      "10X": {
+        "adult": 16201
+      },
+      "Smartseq2": {
+        "adult": 5742,
+        "pediatric": 2188
+      }
+    },
+    "cross_assay_donor_key_intersection": 6,
+    "donor_keys_by_age_label": {
+      "adult": 23,
+      "pediatric": 8
+    },
+    "donor_keys_by_arm_after_MGH105A_collapse": {
+      "10X": 9,
+      "Smartseq2": 28
+    },
+    "donor_keys_in_union": 31
+  },
+  "age_atlas_Table1": {
+    "aged_cells_percent_in_no_adult_donor_sources": 39.77188364716204,
+    "aged_table_cell_n": 29634,
+    "donor_n_from_shared_source_rows": [
+      9,
+      7
+    ],
+    "figure2_caption_names_9_adult_13_aged": true,
+    "groups": {
+      "1": [
+        1901,
+        1645,
+        256,
+        3,
+        1
+      ],
+      "2": [
+        11786,
+        0,
+        11786,
+        0,
+        6
+      ],
+      "3": [
+        84969,
+        71053,
+        13916,
+        5,
+        2
+      ],
+      "4": [
+        15935,
+        12259,
+        3676,
+        1,
+        4
+      ],
+      "5": [
+        415,
+        415,
+        0,
+        1,
+        0
+      ],
+      "6": [
+        17982,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "row_fields": [
+      "total_cells",
+      "adult_cells",
+      "aged_cells",
+      "adult_donors",
+      "aged_donors"
+    ],
+    "young_table_cell_n": 85372
+  },
+  "archive": {
+    "GSE117891": {
+      "GSM_records": 137,
+      "organism_GSM_records": {
+        "Homo sapiens": 137
+      },
+      "platform_records": {
+        "sole_platform": {
+          "GSM_records": 137,
+          "organisms": {
+            "Homo sapiens": 137
+          }
+        }
+      },
+      "series_title": "Multiregional Glioma Single-Cell Transcriptomic Sequencing",
+      "source_PMIDs": [
+        "34692159"
+      ]
+    },
+    "GSE131928": {
+      "GSM_records": 2,
+      "organism_GSM_records": {
+        "Homo sapiens": 2
+      },
+      "platform_records": {
+        "sole_platform": {
+          "GSM_records": 2,
+          "organisms": {
+            "Homo sapiens": 2
+          }
+        }
+      },
+      "series_title": "single cell RNA-seq analysis of adult and paediatric IDH-wildtype Glioblastomas",
+      "source_PMIDs": [
+        "31327527"
+      ]
+    },
+    "GSE138794": {
+      "GSM_records": 28,
+      "organism_GSM_records": {
+        "Homo sapiens": 28
+      },
+      "platform_records": {
+        "sole_platform": {
+          "GSM_records": 28,
+          "organisms": {
+            "Homo sapiens": 28
+          }
+        }
+      },
+      "series_title": "A single cell atlas of human glioma",
+      "source_PMIDs": [
+        "31554641"
+      ]
+    },
+    "GSE163120": {
+      "GSM_records": 14,
+      "organism_GSM_records": {
+        "Homo sapiens": 3,
+        "Mus musculus": 11
+      },
+      "platform_records": {
+        "-GPL20301": {
+          "GSM_records": 3,
+          "organisms": {
+            "Homo sapiens": 3
+          }
+        },
+        "-GPL21103": {
+          "GSM_records": 7,
+          "organisms": {
+            "Mus musculus": 7
+          }
+        },
+        "-GPL24247": {
+          "GSM_records": 4,
+          "organisms": {
+            "Mus musculus": 4
+          }
+        }
+      },
+      "series_title": "Single-cell profiling of myeloid cells in glioblastoma across species and disease stage reveals macrophage competition and specialization",
+      "source_PMIDs": [
+        "33782623",
+        "34917090"
+      ]
+    },
+    "GSE182109": {
+      "GSM_records": 44,
+      "organism_GSM_records": {
+        "Homo sapiens": 44
+      },
+      "per_tumor_key_group_fragment_records": {
+        "lgg": 4,
+        "ndgbm": 22,
+        "rgbm": 18
+      },
+      "platform_records": {
+        "-GPL20301": {
+          "GSM_records": 36,
+          "organisms": {
+            "Homo sapiens": 36
+          }
+        },
+        "-GPL28038": {
+          "GSM_records": 8,
+          "organisms": {
+            "Homo sapiens": 8
+          }
+        }
+      },
+      "records_from_title_match": 44,
+      "series_title": "A glioma immune cell atlas identifies prognostic macrophage signatures and a novel immunotherapy target, S100A4",
+      "source_PMIDs": [
+        "35140215",
+        "41490939"
+      ],
+      "source_title_groups_by_pathology": {
+        "lgg": 2,
+        "ndgbm": 11,
+        "rgbm": 5
+      }
+    },
+    "GSE84465": {
+      "GSM_records": 3589,
+      "organism_GSM_records": {
+        "Homo sapiens": 3589
+      },
+      "platform_records": {
+        "sole_platform": {
+          "GSM_records": 3589,
+          "organisms": {
+            "Homo sapiens": 3589
+          }
+        }
+      },
+      "series_title": "Single-Cell RNAseq analysis of diffuse neoplastic infiltrating cells at the migrating front of human glioblastoma",
+      "source_PMIDs": [
+        "29091775"
+      ]
+    },
+    "GSE89567": {
+      "GSM_records": 6341,
+      "organism_GSM_records": {
+        "Homo sapiens": 6341
+      },
+      "platform_records": {
+        "sole_platform": {
+          "GSM_records": 6341,
+          "organisms": {
+            "Homo sapiens": 6341
+          }
+        }
+      },
+      "series_title": "Single cell RNA-seq analysis of IDH-mutant astrocytoma",
+      "source_PMIDs": [
+        "28360267"
+      ]
+    }
+  },
+  "input_sha256": {
+    "Abdelfattah.xlsx": "84bd3ac4701e6e49fe202470735a91faad82306d819e3df4faafcf8522cc63e9",
+    "Abdelfattah.xml": "e7a80112254930ff533be65c2e71fe845c2a5e9462aa774ed66e7e59776f95f4",
+    "Age.xml": "ca353c79f5fcd66e3819f76a8e5bece2e5f9e8ef34b4bfe66c1b51c31011a38d",
+    "GBmap.xlsx": "521aa37db55ec9ecdb6ae2a573fbcc2a9d36c16b44b316917b1b8dbc4efda3fa",
+    "GBmap.xml": "8365461ccaf6907cd42f16ab0e37aa297dd87545e3c46e630610640594ae27e7",
+    "GSE117891_series_matrix.txt.gz": "524ff43e59989c7a9440d920bbb470e38699b47e1fc603330609e0c0d199cb0a",
+    "GSE131928_series_matrix.txt.gz": "7efafabee8f80a8e6b483631563edf49b1430897b74340c9fec81af269f209c7",
+    "GSE138794_series_matrix.txt.gz": "de35224c0e665645f3dd7928049a90dff0df3ad24ba737a0af0ea0951ec884df",
+    "GSE163120-GPL20301_series_matrix.txt.gz": "2cce4413ccdc48a582f6466d74af170eac69f035a45c5a1e1715b6cf38e7b4d8",
+    "GSE163120-GPL21103_series_matrix.txt.gz": "4786fe0414769219441c9f8e38f8bbd0a79493b86ca55df435f7e1af47e639ac",
+    "GSE163120-GPL24247_series_matrix.txt.gz": "f19dd6dd2b8adcc02d334961b5c25aee44e3a4114ebf2cc66b1aed3639156171",
+    "GSE182109-GPL20301_series_matrix.txt.gz": "afbcdeb7c9c40ce5b5ddf7200374bc3803670e162ae9236c2a387b0af65f35af",
+    "GSE182109-GPL28038_series_matrix.txt.gz": "4a5629e8a64e69238996645878a5922147c4daa59b63977aea25714ac5a69a5c",
+    "GSE84465_series_matrix.txt.gz": "440b07f02aee47a0947f4d5fcf7cdb9b0af06d37ee5af027c57f6a4c34eb19c0",
+    "GSE89567_series_matrix.txt.gz": "f4aede74b79177e85c99e63b88350151a0edd61383544aeafe5197936e6a3b68",
+    "LDHA.xlsx": "21ab996a7765007503d1bbebc82c57a85d22589b4b326b30d31a9845bf1dea27",
+    "LDHA.xml": "8969c3e08b7c40f28cce12c15edead91a00635872b582065127941ab3721b03d",
+    "Neftel-anno.xlsx": "4bcee2ff8b093c699adaffcf1fc0872b618241be2c3be882ceea3c142dd3e45b"
+  },
+  "publication_roles": {
+    "Abdelfattah_2022_has_44_fragment_18_people_claim": true,
+    "Abdelfattah_2022_has_GSE182109_body_or_data_statement": true,
+    "Lactate_2024_cites_Abdelfattah_2022": true,
+    "Lactate_2024_has_44_fragment_18_people_claim": true,
+    "Lactate_2024_has_GSE131928_in_body": true
+  }
+}

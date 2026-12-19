@@ -8,6 +8,8 @@
 | [中国双价 HPV 疫苗临床证据](hpv-vaccine-evidence/report-zh.md) | 广东共识的 12 月区间下界沿用 6 月值；十年原刊 72 格 P 复得同一二项口径，核对适用人群。 |
 | [肝内胆管癌后续血清 ROC](icca-serum-roc-propagation/ADDENDUM.md) | 536 条分型记录含八组已匹配病例；重建两库 ROC，复核去同源谱系的敏感性。 |
 | [正常压力脑积水 MRI 与蛋白组](inph-provenance/report-zh.md) | 八条影像 r/P 要求超过文载37人；分开复验取材与人数、差异门槛及维恩图计数。 |
+| [胶质瘤图谱的区间与来源](glioma-cell-atlases/README.md) | 四行 Cox 的八个界值与重复指数化吻合；核对公开细胞分类、18 人 44 区的来源及年龄组。 |
+| [痴呆光照疗法的森林图与分母](dementia-light-meta/report-zh.md) | 原图八行效应全部错位；核对两年人数及另一篇 Meta 将交叉试验 SEM 作为 SD 的权重。 |
 
 ## 证据边界
 
