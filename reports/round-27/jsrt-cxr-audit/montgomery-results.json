@@ -1,0 +1,731 @@
+{
+  "case_count": 138,
+  "index_sha256": {
+    "leftMask": "7cfbb0b9eba4ec44c2308b0b1a029f204f04af95bc50491f84b412c5b511c4cb",
+    "rightMask": "fe1e42318256e7e9f7fa843014f99df301d46727155cc6da3a9137401aa79dd4"
+  },
+  "ordered_mask_pair_bytes_sha256": "3cfc52b3c788bd6c34687bf6794ae77ba3e3c226c86c1653385e62ddfa057533",
+  "q": {
+    "0": {
+      "max": 0.39765837614869237,
+      "mean": 0.2554700372224932,
+      "median": 0.25676152150124276,
+      "min": 0.09878703376006313,
+      "p05": 0.15578449229730335,
+      "p95": 0.3580712799453265,
+      "sd": 0.06140861203724992
+    },
+    "128": {
+      "max": 0.39776611328125,
+      "mean": 0.25545866593070654,
+      "median": 0.25634765625,
+      "min": 0.09881591796875,
+      "p05": 0.155926513671875,
+      "p95": 0.3581756591796875,
+      "sd": 0.06139996116480813
+    },
+    "224": {
+      "max": 0.39760044642857145,
+      "mean": 0.255476808590284,
+      "median": 0.2567861128826531,
+      "min": 0.09859295280612244,
+      "p05": 0.15590122767857142,
+      "p95": 0.3581443319515306,
+      "sd": 0.061409684964101194
+    },
+    "256": {
+      "max": 0.397613525390625,
+      "mean": 0.2554677327473958,
+      "median": 0.25685882568359375,
+      "min": 0.0987548828125,
+      "p05": 0.15577468872070313,
+      "p95": 0.3580825805664063,
+      "sd": 0.06139550272769888
+    },
+    "512": {
+      "max": 0.3976631164550781,
+      "mean": 0.25547320600869,
+      "median": 0.2567615509033203,
+      "min": 0.09877777099609375,
+      "p05": 0.15577964782714843,
+      "p95": 0.3580293655395508,
+      "sd": 0.06140721553731941
+    },
+    "512_bilinear_antialias_ge0.25": {
+      "max": 0.4000091552734375,
+      "mean": 0.25732507567474805,
+      "median": 0.258575439453125,
+      "min": 0.09999847412109375,
+      "p05": 0.15729427337646484,
+      "p95": 0.36027507781982426,
+      "sd": 0.06165562221685835
+    },
+    "512_bilinear_antialias_ge0.50": {
+      "max": 0.3976783752441406,
+      "mean": 0.25546654410984204,
+      "median": 0.25673484802246094,
+      "min": 0.09878921508789062,
+      "p05": 0.15576744079589844,
+      "p95": 0.3580244064331055,
+      "sd": 0.061408182293037704
+    },
+    "512_bilinear_antialias_ge0.75": {
+      "max": 0.3953208923339844,
+      "mean": 0.25360439134680707,
+      "median": 0.2549571990966797,
+      "min": 0.09759521484375,
+      "p05": 0.1543720245361328,
+      "p95": 0.35590457916259766,
+      "sd": 0.061170583558154586
+    },
+    "512_bilinear_half_pixel_ge0.25": {
+      "max": 0.3978996276855469,
+      "mean": 0.25567682238592615,
+      "median": 0.2569751739501953,
+      "min": 0.09889602661132812,
+      "p05": 0.15588436126708985,
+      "p95": 0.3583282470703125,
+      "sd": 0.06143667713861514
+    },
+    "512_bilinear_half_pixel_ge0.50": {
+      "max": 0.3976593017578125,
+      "mean": 0.25547320600869,
+      "median": 0.2567634582519531,
+      "min": 0.09879684448242188,
+      "p05": 0.15576934814453125,
+      "p95": 0.35803203582763676,
+      "sd": 0.061408994703963236
+    },
+    "512_bilinear_half_pixel_ge0.75": {
+      "max": 0.39742279052734375,
+      "mean": 0.2552742336107337,
+      "median": 0.2565593719482422,
+      "min": 0.09855270385742188,
+      "p05": 0.15562591552734376,
+      "p95": 0.3578037261962891,
+      "sd": 0.06138937927955077
+    }
+  },
+  "table3": {
+    "Attention U-Net": {
+      "implied_pooled_true_foreground_from_dice": [
+        0.28248191677092493,
+        0.2850328363086588
+      ],
+      "implied_pooled_true_foreground_from_jaccard": [
+        0.2830126588997113,
+        0.2851325508686216
+      ],
+      "jaccard_variance_upper_bound": 0.0004160820571245905,
+      "per_raster_macro": {
+        "0": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9814379581395487,
+            0.9856306255910728
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.2430242527898625,
+            0.3123895072318617
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "128": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9814389003140833,
+            0.9856311444842949
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.24302732176492325,
+            0.31238662152015734
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "224": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9814374914978504,
+            0.9856302334075905
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.24302387215938037,
+            0.3123898651330553
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "256": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9814384119357228,
+            0.9856304991048549
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.2430289034357189,
+            0.3123851342985811
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "512": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9814377837122558,
+            0.9856304033338663
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.24302474821081432,
+            0.312389041394893
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "512_bilinear_antialias_ge0.25": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9813112061960371,
+            0.9855222285254799
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.24293662369972566,
+            0.3124719035648529
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "512_bilinear_antialias_ge0.50": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9814381959995302,
+            0.9856308304289505
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.24302440524549962,
+            0.31238936388008864
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "512_bilinear_antialias_ge0.75": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9815651942816251,
+            0.98573985451014
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.24310869554069506,
+            0.3123101069664312
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "512_bilinear_half_pixel_ge0.25": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9814238165495911,
+            0.9856185531527797
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.24301429644190498,
+            0.3123988690380884
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "512_bilinear_half_pixel_ge0.50": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9814377425303707,
+            0.9856304396254668
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.24302411703539295,
+            0.3123896348797748
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "512_bilinear_half_pixel_ge0.75": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9814511787836219,
+            0.9856422066704181
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.24303107578420496,
+            0.3123830916715385
+          ],
+          "printed_acc_interval_overlaps": true
+        }
+      },
+      "published_dice_jaccard_se_acc": [
+        0.9684,
+        0.9388,
+        0.9612,
+        0.9822
+      ],
+      "rounded_acc_interval": [
+        0.98215,
+        0.98225
+      ]
+    },
+    "DeepLab V3+": {
+      "implied_pooled_true_foreground_from_dice": [
+        0.3561547393287411,
+        0.35851521702686273
+      ],
+      "implied_pooled_true_foreground_from_jaccard": [
+        0.3568564900866162,
+        0.35876291977907676
+      ],
+      "jaccard_variance_upper_bound": 0.00046416362487495497,
+      "per_raster_macro": {
+        "0": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9780284900111137,
+            0.9828908520122293
+          ],
+          "minimum_gap_if_inconsistent": 0.004778490011113745,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3168298172613969,
+            0.3904783811203358
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "128": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.978029592106171,
+            0.9828914860725829
+          ],
+          "minimum_gap_if_inconsistent": 0.004779592106171071,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.31683259778538025,
+            0.3904757979138379
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "224": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.978027935823978,
+            0.9828903865736696
+          ],
+          "minimum_gap_if_inconsistent": 0.004777935823978008,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3168294724061395,
+            0.3904787015032373
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "256": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9780289976114311,
+            0.9828907358471525
+          ],
+          "minimum_gap_if_inconsistent": 0.0047789976114311905,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.31683403079591116,
+            0.39047446659566293
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9780282781922935,
+            0.9828905932974726
+          ],
+          "minimum_gap_if_inconsistent": 0.004778278192293595,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.31683026611803833,
+            0.39047796411641866
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_antialias_ge0.25": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9778778431081978,
+            0.9827623326880777
+          ],
+          "minimum_gap_if_inconsistent": 0.00462784310819786,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.31675042437551637,
+            0.3905521399585689
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_antialias_ge0.50": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9780287727996055,
+            0.9828910947817014
+          ],
+          "minimum_gap_if_inconsistent": 0.004778772799605591,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3168299553878225,
+            0.3904782527959328
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_antialias_ge0.75": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.978179738165345,
+            0.9830203301678415
+          ],
+          "minimum_gap_if_inconsistent": 0.004929738165345032,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3169063232900436,
+            0.39040730427600373
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_half_pixel_ge0.25": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.978011683798991,
+            0.9828765371100555
+          ],
+          "minimum_gap_if_inconsistent": 0.004761683798991001,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3168207967044569,
+            0.39048676154123535
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_half_pixel_ge0.50": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9780282336584424,
+            0.9828906316286518
+          ],
+          "minimum_gap_if_inconsistent": 0.004778233658442432,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.31682969426640634,
+            0.39047849538709295
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_half_pixel_ge0.75": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9780442199374492,
+            0.9829045648834976
+          ],
+          "minimum_gap_if_inconsistent": 0.004794219937449218,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.31683599896669984,
+            0.3904726380944162
+          ],
+          "printed_acc_interval_overlaps": false
+        }
+      },
+      "published_dice_jaccard_se_acc": [
+        0.9625,
+        0.9278,
+        0.9625,
+        0.9732
+      ],
+      "rounded_acc_interval": [
+        0.97315,
+        0.97325
+      ]
+    },
+    "Proposed": {
+      "implied_pooled_true_foreground_from_dice": [
+        0.30003387890917255,
+        0.3033049067323686
+      ],
+      "implied_pooled_true_foreground_from_jaccard": [
+        0.3009128208323483,
+        0.30360032493445477
+      ],
+      "jaccard_variance_upper_bound": 0.00047066019237504,
+      "per_raster_macro": {
+        "0": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9849724425525882,
+            0.9889547183729516
+          ],
+          "minimum_gap_if_inconsistent": 2.244255258820882e-05,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.25590985115987924,
+            0.3401907466745385
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "128": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9849732301200462,
+            0.9889550816339195
+          ],
+          "minimum_gap_if_inconsistent": 2.3230120046235925e-05,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.2559139140814379,
+            0.3401868730291494
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "224": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9849720713144857,
+            0.9889544135770129
+          ],
+          "minimum_gap_if_inconsistent": 2.2071314485727633e-05,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.2559093472549073,
+            0.3401912271044812
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "256": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9849728743116702,
+            0.9889545456221764
+          ],
+          "minimum_gap_if_inconsistent": 2.2874311670251224e-05,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.2559160080066888,
+            0.34018487665196695
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.98497231432519,
+            0.9889545345486074
+          ],
+          "minimum_gap_if_inconsistent": 2.23143251899538e-05,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.2559105070324184,
+            0.34019012135662374
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_antialias_ge0.25": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9848718651435574,
+            0.9888702005727326
+          ],
+          "minimum_gap_if_inconsistent": 0,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.2557938417064203,
+            0.34030135168573905
+          ],
+          "printed_acc_interval_overlaps": true
+        },
+        "512_bilinear_antialias_ge0.50": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9849726310958957,
+            0.988954878291086
+          ],
+          "minimum_gap_if_inconsistent": 2.263109589573098e-05,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.2559100529912017,
+            0.3401905542457752
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_antialias_ge0.75": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9850733459820239,
+            0.9890399449581722
+          ],
+          "minimum_gap_if_inconsistent": 0.00012334598202390357,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.25602164231687247,
+            0.34008416344530445
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_half_pixel_ge0.25": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9849612182607217,
+            0.988945308495857
+          ],
+          "minimum_gap_if_inconsistent": 1.1218260721701512e-05,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.25589667025747354,
+            0.3402033135284867
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_half_pixel_ge0.50": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9849722716870334,
+            0.9889545731471016
+          ],
+          "minimum_gap_if_inconsistent": 2.2271687033392773e-05,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.25590967143871823,
+            0.3401909180231696
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_half_pixel_ge0.75": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9849828948154119,
+            0.9889637878089512
+          ],
+          "minimum_gap_if_inconsistent": 3.2894815411910194e-05,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.25591888391194123,
+            0.34018213472427766
+          ],
+          "printed_acc_interval_overlaps": false
+        }
+      },
+      "published_dice_jaccard_se_acc": [
+        0.9751,
+        0.9515,
+        0.9801,
+        0.9849
+      ],
+      "rounded_acc_interval": [
+        0.98485,
+        0.98495
+      ]
+    },
+    "U-Net": {
+      "implied_pooled_true_foreground_from_dice": [
+        0.42728915086192465,
+        0.42946901390842573
+      ],
+      "implied_pooled_true_foreground_from_jaccard": [
+        0.4272872098139762,
+        0.42901123362528076
+      ],
+      "jaccard_variance_upper_bound": 0.00019929735312487843,
+      "per_raster_macro": {
+        "0": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.974732316039163,
+            0.9789603663535207
+          ],
+          "minimum_gap_if_inconsistent": 0.012482316039162944,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.38838453002623063,
+            0.4515092949894975
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "128": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9747335300864469,
+            0.9789612193150768
+          ],
+          "minimum_gap_if_inconsistent": 0.01248353008644687,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3883860861814391,
+            0.4515078707712524
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "224": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9747316619985829,
+            0.9789598008555322
+          ],
+          "minimum_gap_if_inconsistent": 0.012481661998582805,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3883843370236498,
+            0.4515094716285599
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "256": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9747327539180828,
+            0.9789603788945789
+          ],
+          "minimum_gap_if_inconsistent": 0.012482753918082734,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.38838688818380085,
+            0.4515071367658074
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9747320420424824,
+            0.9789600749153357
+          ],
+          "minimum_gap_if_inconsistent": 0.012482042042482377,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3883847812344937,
+            0.45150906507965965
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_antialias_ge0.25": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9745539321375604,
+            0.9788047839159957
+          ],
+          "minimum_gap_if_inconsistent": 0.012303932137560314,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3883400967993927,
+            0.4515499609924811
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_antialias_ge0.50": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9747326513454978,
+            0.9789606598211148
+          ],
+          "minimum_gap_if_inconsistent": 0.012482651345497753,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3883846073304215,
+            0.4515092242394602
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_antialias_ge0.75": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9749115443780899,
+            0.9791169851747091
+          ],
+          "minimum_gap_if_inconsistent": 0.012661544378089862,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.38842734758711944,
+            0.4514701076699447
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_half_pixel_ge0.25": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.974712422239165,
+            0.9789430307284105
+          ],
+          "minimum_gap_if_inconsistent": 0.012462422239164939,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.38837948155811824,
+            0.45151391542861324
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_half_pixel_ge0.50": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9747320119863936,
+            0.9789601000323142
+          ],
+          "minimum_gap_if_inconsistent": 0.012482011986393537,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3883844611905377,
+            0.45150935798902947
+          ],
+          "printed_acc_interval_overlaps": false
+        },
+        "512_bilinear_half_pixel_ge0.75": {
+          "allowed_acc_from_q_jaccard_dice": [
+            0.9747510293276406,
+            0.9789768849991679
+          ],
+          "minimum_gap_if_inconsistent": 0.012501029327640523,
+          "necessary_mean_q_interval_given_observed_sd": [
+            0.3883879896953298,
+            0.45150612864476136
+          ],
+          "printed_acc_interval_overlaps": false
+        }
+      },
+      "published_dice_jaccard_se_acc": [
+        0.9552,
+        0.9142,
+        0.9407,
+        0.9622
+      ],
+      "rounded_acc_interval": [
+        0.9621500000000001,
+        0.96225
+      ]
+    }
+  }
+}
