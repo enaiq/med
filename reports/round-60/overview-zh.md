@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [PCaseek 前列腺癌诊断验证](pcaseek-d-validation-audit/REPORT.md) | PSAD 柱内数字与色带、敏感度和准确率不一致；复算外验及灰区 ROC。 |
+| [痴呆回忆疗法荟萃分析](dementia-reminiscence-meta/report-zh.md) | 三图复算与摘要效应和异质性口径区分；核实国内同题引用和全国共识两条原证据。 |
 
 ## 证据边界
 
