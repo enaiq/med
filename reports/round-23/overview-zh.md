@@ -8,6 +8,7 @@
 | [胰腺癌单细胞图谱](pdac-reference-provenance/report-zh.md) | 22 份 HD 均按公开图例和方法追溯至外科组织；9 份为同批 PDAC 病人的配对癌旁，另有 2 个本地标签跨组重复。 |
 | [中国烟草归因肺癌负担](tobacco-cancer-burden/report-zh.md) | 绝对数量的摘要与表格相差 10–100 倍；24 个区间端点有 3 个固定人口复算差异，另一同源研究印 2019 年死亡下限 424,000（本刊 414,000）。 |
 | [路易体痴呆诊断指南](dlb-guideline-source-chain/report-zh.md) | 两份国内文献把同一组合列入两个诊断级别；一组 SPECT 性能数字被并用于 PET，另有优势比与准确率的转述差异。 |
+| [NOTABLE 胰腺癌试验](notable-pancreas-chain/report-zh.md) | 原刊将限制平均生存时间之比解读为死亡风险降幅；两批医保企业材料并列不同分析的 HR 和 P，同刊 TTP 的两个 P 值亦不同。 |
 
 ## 证据边界
 
