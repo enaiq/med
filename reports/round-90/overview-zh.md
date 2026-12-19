@@ -6,6 +6,7 @@
 | --- | --- |
 | [路易体痴呆行为结局指南](dlb-guideline-behavior/report-zh.md) | 比较方向、间接证据、跨期结局和基线变化。 |
 | [保乳术中放疗证据](breast-iort/report-zh.md) | 五年 DFS 事件界、设备分母和 TARGIT-A 转引。 |
+| [CT 结肠成像筛查](ct-colonography-provenance/report-zh.md) | 原刊四格、置信限、阈值小样本效应及多体位单位。 |
 
 ## 证据边界
 

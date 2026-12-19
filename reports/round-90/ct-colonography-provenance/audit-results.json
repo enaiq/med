@@ -1,0 +1,641 @@
+{
+  "acrin_published_aggregate": {
+    "archive_images": 941771,
+    "archive_series": 3451,
+    "archive_studies": 836,
+    "archive_subjects": 825,
+    "legacy_three_sheets": {
+      "negative": 243,
+      "polyps_10_or_more": 35,
+      "polyps_6_9": 69
+    },
+    "trial_evaluable": 2531,
+    "trial_recruited": 2600
+  },
+  "hydramamba": {
+    "smallest_gap_below_any_common_micro_union_after_rounding": {
+      "f1": 0.006,
+      "precision": 0.001,
+      "recall": 0.01
+    },
+    "table10_means": {
+      "all_exams": [
+        0.878,
+        0.871,
+        0.874
+      ],
+      "polyps_10_or_more": [
+        0.91,
+        0.896,
+        0.903
+      ],
+      "polyps_6_9": [
+        0.835,
+        0.858,
+        0.846
+      ],
+      "prone_only": [
+        0.88,
+        0.882,
+        0.881
+      ],
+      "supine_only": [
+        0.883,
+        0.894,
+        0.889
+      ]
+    }
+  },
+  "xie": {
+    "conditional_fold_pair_null": {
+      "folds": 10,
+      "log10_probability_of_no_crossed_pair_uniform_independent_assignments": -67.0,
+      "mean_pairs_in_different_folds_fixed_36_of_360_unstratified": 60.467966574,
+      "mean_pairs_in_different_folds_uniform_independent_assignments": 60.3
+    },
+    "image_count_minus_two_pose_full_volume_bound": 46,
+    "max_model_macro_counterexample": {
+      "lower_bound_on_fraction_zero_TP_folds": {
+        "allowing_no_positive_prediction_precision_zero": 0.061723058,
+        "require_at_least_one_positive_prediction_per_fold": 0.070768678
+      },
+      "witness_100_balanced_folds_TP_FP_frequency": [
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          12,
+          4,
+          1
+        ],
+        [
+          18,
+          0,
+          1
+        ],
+        [
+          18,
+          1,
+          12
+        ],
+        [
+          18,
+          2,
+          68
+        ],
+        [
+          18,
+          4,
+          10
+        ]
+      ],
+      "witness_accuracy_recall_precision": [
+        0.902777778,
+        0.916666667,
+        0.825002392
+      ]
+    },
+    "maximum_two_pose_full_volume_scans": 134,
+    "models": {
+      "ResNet": {
+        "one_pooled_micro_confusion_candidates": [
+          {
+            "cells": [
+              155,
+              35,
+              25,
+              145
+            ],
+            "precision": 0.815789474,
+            "printed_precision_compatible": false
+          }
+        ],
+        "relaxed_mean_fold_precision_range_balanced_18_18_zero_defined_as_zero": [
+          0.702442885,
+          0.902825
+        ],
+        "reported": [
+          0.8333,
+          0.8611,
+          0.775,
+          0.8333
+        ],
+        "reported_precision_within_relaxed_range": true
+      },
+      "VGG": {
+        "one_pooled_micro_confusion_candidates": [
+          {
+            "cells": [
+              145,
+              45,
+              35,
+              135
+            ],
+            "precision": 0.763157895,
+            "printed_precision_compatible": false
+          }
+        ],
+        "relaxed_mean_fold_precision_range_balanced_18_18_zero_defined_as_zero": [
+          0.61500163,
+          0.875075
+        ],
+        "reported": [
+          0.7778,
+          0.8056,
+          0.7838,
+          0.7778
+        ],
+        "reported_precision_within_relaxed_range": true
+      },
+      "log-MILIL": {
+        "one_pooled_micro_confusion_candidates": [
+          {
+            "cells": [
+              160,
+              25,
+              20,
+              155
+            ],
+            "precision": 0.864864865,
+            "printed_precision_compatible": false
+          }
+        ],
+        "relaxed_mean_fold_precision_range_balanced_18_18_zero_defined_as_zero": [
+          0.768962143,
+          0.930625
+        ],
+        "reported": [
+          0.875,
+          0.8889,
+          0.8049,
+          0.8858
+        ],
+        "reported_precision_within_relaxed_range": true
+      },
+      "max-MILTL": {
+        "one_pooled_micro_confusion_candidates": [
+          {
+            "cells": [
+              165,
+              20,
+              15,
+              160
+            ],
+            "precision": 0.891891892,
+            "printed_precision_compatible": false
+          }
+        ],
+        "relaxed_mean_fold_precision_range_balanced_18_18_zero_defined_as_zero": [
+          0.817810714,
+          0.944525
+        ],
+        "reported": [
+          0.9028,
+          0.9167,
+          0.825,
+          0.9167
+        ],
+        "reported_precision_within_relaxed_range": true
+      },
+      "mean-MILIL": {
+        "one_pooled_micro_confusion_candidates": [
+          {
+            "cells": [
+              165,
+              40,
+              15,
+              140
+            ],
+            "precision": 0.804878049,
+            "printed_precision_compatible": true
+          }
+        ],
+        "relaxed_mean_fold_precision_range_balanced_18_18_zero_defined_as_zero": [
+          0.738044466,
+          0.888925
+        ],
+        "reported": [
+          0.8472,
+          0.9167,
+          0.8049,
+          0.8333
+        ],
+        "reported_precision_within_relaxed_range": true
+      }
+    },
+    "positive_people": 67,
+    "stated_positive_images": 180
+  },
+  "yu": {
+    "Iannaccone_table7_reader2_matches_both": true,
+    "Pineau_table3_patient_counts_match_both": true,
+    "auc_points_and_intervals": {
+      "six_mm_abstract_cn_and_en": [
+        0.92,
+        0.92,
+        0.94
+      ],
+      "six_mm_figure2": [
+        0.92,
+        0.9,
+        0.94
+      ],
+      "ten_mm_figure2": [
+        0.98,
+        0.96,
+        0.99
+      ]
+    },
+    "six_mm": {
+      "deeks_log_DOR": {
+        "all_studies": {
+          "p_two_sided": 0.251740201,
+          "slope": 14.731213153,
+          "slope_CI": [
+            -11.463465487,
+            40.925891792
+          ]
+        },
+        "only_zero_studies": {
+          "p_two_sided": 0.216925386,
+          "slope": 16.204806385,
+          "slope_CI": [
+            -10.45617529,
+            42.86578806
+          ]
+        }
+      },
+      "n": 11523,
+      "participant_weighted_sensitivity": 0.772776573,
+      "participant_weighted_specificity": 0.881702655,
+      "pineau_iodinated_fluid_reclassified": {
+        "tagged": {
+          "count": [
+            1178,
+            952,
+            238,
+            7220
+          ],
+          "logit_DL_sensitivity": {
+            "between_study_variance_logit": 0.323934283,
+            "summary_and_normal_CI": [
+              0.832498641,
+              0.777234504,
+              0.876235873
+            ]
+          },
+          "logit_DL_specificity": {
+            "between_study_variance_logit": 0.230779486,
+            "summary_and_normal_CI": [
+              0.896935631,
+              0.868786633,
+              0.91960468
+            ]
+          },
+          "participant_weighted_sensitivity": 0.831920904,
+          "participant_weighted_specificity": 0.88350465,
+          "studies": 14,
+          "study_equal_sensitivity": 0.830086405,
+          "study_equal_specificity": 0.885112891
+        },
+        "tagged_minus_untagged": {
+          "logit_DL_sensitivity": 0.211724,
+          "participant_weighted_sensitivity": 0.2548181,
+          "study_equal_sensitivity": 0.207382938
+        },
+        "untagged": {
+          "count": [
+            247,
+            193,
+            181,
+            1314
+          ],
+          "logit_DL_sensitivity": {
+            "between_study_variance_logit": 0.339882615,
+            "summary_and_normal_CI": [
+              0.620774641,
+              0.483291807,
+              0.741260933
+            ]
+          },
+          "logit_DL_specificity": {
+            "between_study_variance_logit": 0.398756861,
+            "summary_and_normal_CI": [
+              0.870520565,
+              0.790184623,
+              0.923090651
+            ]
+          },
+          "participant_weighted_sensitivity": 0.577102804,
+          "participant_weighted_specificity": 0.871930989,
+          "studies": 5,
+          "study_equal_sensitivity": 0.622703467,
+          "study_equal_specificity": 0.859344932
+        }
+      },
+      "printed_footnote_partial_as_yes": {
+        "tagged": {
+          "count": [
+            1140,
+            925,
+            231,
+            7087
+          ],
+          "logit_DL_sensitivity": {
+            "between_study_variance_logit": 0.341348522,
+            "summary_and_normal_CI": [
+              0.832029078,
+              0.773180049,
+              0.87801843
+            ]
+          },
+          "logit_DL_specificity": {
+            "between_study_variance_logit": 0.237198439,
+            "summary_and_normal_CI": [
+              0.900998768,
+              0.872294573,
+              0.92381465
+            ]
+          },
+          "participant_weighted_sensitivity": 0.831509847,
+          "participant_weighted_specificity": 0.884548178,
+          "studies": 13,
+          "study_equal_sensitivity": 0.82898194,
+          "study_equal_specificity": 0.889256191
+        },
+        "tagged_minus_untagged": {
+          "logit_DL_sensitivity": 0.170077939,
+          "participant_weighted_sensitivity": 0.228972849,
+          "study_equal_sensitivity": 0.169321643
+        },
+        "untagged": {
+          "count": [
+            285,
+            220,
+            188,
+            1447
+          ],
+          "logit_DL_sensitivity": {
+            "between_study_variance_logit": 0.437366513,
+            "summary_and_normal_CI": [
+              0.661951139,
+              0.523694816,
+              0.777153085
+            ]
+          },
+          "logit_DL_specificity": {
+            "between_study_variance_logit": 0.334050439,
+            "summary_and_normal_CI": [
+              0.864488146,
+              0.796439265,
+              0.912293879
+            ]
+          },
+          "participant_weighted_sensitivity": 0.602536998,
+          "participant_weighted_specificity": 0.868026395,
+          "studies": 6,
+          "study_equal_sensitivity": 0.659660297,
+          "study_equal_specificity": 0.854662443
+        }
+      },
+      "printed_spearman_r": -0.17,
+      "printed_total": [
+        1425,
+        1145,
+        419,
+        8534
+      ],
+      "printed_total_sensitivity": 0.772776573,
+      "printed_total_specificity": 0.881702655,
+      "recomputed_spearman": {
+        "p_two_sided": 0.481547758,
+        "r": -0.171929825
+      },
+      "sum_minus_printed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sum_of_study_rows": [
+        1425,
+        1145,
+        419,
+        8534
+      ]
+    },
+    "table1_study_sample_n": 11540,
+    "table1_tag_label_counts": {
+      "no": 6,
+      "partial": 2,
+      "yes": 11
+    },
+    "ten_mm": {
+      "deeks_log_DOR": {
+        "all_studies": {
+          "p_two_sided": 0.016017872,
+          "slope": 35.45023362,
+          "slope_CI": [
+            7.604503957,
+            63.295963284
+          ]
+        },
+        "only_zero_studies": {
+          "p_two_sided": 0.014232545,
+          "slope": 37.45356553,
+          "slope_CI": [
+            8.657912487,
+            66.249218572
+          ]
+        }
+      },
+      "deeks_only_zero_leave_one_study_out": {
+        "p_below_0_05_count": 17,
+        "p_by_excluded_study": {
+          "Arnesen 2007": 0.018433374,
+          "Cotton 2004": 0.014162984,
+          "Fini 2014": 0.027451562,
+          "Fletcher 2013": 0.014719459,
+          "Graser 2009": 0.021312228,
+          "Heresbach 2011": 0.018611941,
+          "Iannaccone 2004": 0.034682565,
+          "Johnson 2012": 0.031262917,
+          "Kim 2008": 0.014914603,
+          "Lefere 2013": 0.021413144,
+          "Liedenbaum 2009": 0.034235331,
+          "Mang 2012": 0.004456139,
+          "Pickhardt 2003": 0.013167865,
+          "Pineau 2003": 0.014749648,
+          "Rockey 2005": 0.022153996,
+          "Zalis 2012": 0.010942817,
+          "van Gelder 2004": 0.013477991
+        },
+        "p_range": [
+          0.004456139,
+          0.034682565
+        ]
+      },
+      "n": 9985,
+      "participant_weighted_sensitivity": 0.828368794,
+      "participant_weighted_specificity": 0.930387931,
+      "pineau_iodinated_fluid_reclassified": {
+        "tagged": {
+          "count": [
+            456,
+            574,
+            62,
+            6958
+          ],
+          "logit_DL_sensitivity": {
+            "between_study_variance_logit": 0.170634562,
+            "summary_and_normal_CI": [
+              0.885484746,
+              0.83491444,
+              0.922010974
+            ]
+          },
+          "logit_DL_specificity": {
+            "between_study_variance_logit": 0.766300874,
+            "summary_and_normal_CI": [
+              0.960304592,
+              0.93298122,
+              0.976765714
+            ]
+          },
+          "participant_weighted_sensitivity": 0.88030888,
+          "participant_weighted_specificity": 0.923791822,
+          "studies": 12,
+          "study_equal_sensitivity": 0.909386695,
+          "study_equal_specificity": 0.946531624
+        },
+        "tagged_minus_untagged": {
+          "logit_DL_sensitivity": 0.165194539,
+          "participant_weighted_sensitivity": 0.195816902,
+          "study_equal_sensitivity": 0.180216188
+        },
+        "untagged": {
+          "count": [
+            128,
+            72,
+            59,
+            1676
+          ],
+          "logit_DL_sensitivity": {
+            "between_study_variance_logit": 0.360650163,
+            "summary_and_normal_CI": [
+              0.720290207,
+              0.573773833,
+              0.831253608
+            ]
+          },
+          "logit_DL_specificity": {
+            "between_study_variance_logit": 0.121282505,
+            "summary_and_normal_CI": [
+              0.958792599,
+              0.939457976,
+              0.972135683
+            ]
+          },
+          "participant_weighted_sensitivity": 0.684491979,
+          "participant_weighted_specificity": 0.958810069,
+          "studies": 5,
+          "study_equal_sensitivity": 0.729170507,
+          "study_equal_specificity": 0.958762163
+        }
+      },
+      "printed_footnote_partial_as_yes": {
+        "tagged": {
+          "count": [
+            438,
+            564,
+            60,
+            6783
+          ],
+          "logit_DL_sensitivity": {
+            "between_study_variance_logit": 0.199205099,
+            "summary_and_normal_CI": [
+              0.886610271,
+              0.832026847,
+              0.925054318
+            ]
+          },
+          "logit_DL_specificity": {
+            "between_study_variance_logit": 0.786301879,
+            "summary_and_normal_CI": [
+              0.961694002,
+              0.933195021,
+              0.978317803
+            ]
+          },
+          "participant_weighted_sensitivity": 0.879518072,
+          "participant_weighted_specificity": 0.923233973,
+          "studies": 11,
+          "study_equal_sensitivity": 0.910240031,
+          "study_equal_specificity": 0.946584867
+        },
+        "tagged_minus_untagged": {
+          "logit_DL_sensitivity": 0.136266762,
+          "participant_weighted_sensitivity": 0.174204063,
+          "study_equal_sensitivity": 0.152597942
+        },
+        "untagged": {
+          "count": [
+            146,
+            82,
+            61,
+            1851
+          ],
+          "logit_DL_sensitivity": {
+            "between_study_variance_logit": 0.434289921,
+            "summary_and_normal_CI": [
+              0.750343509,
+              0.610014178,
+              0.852396043
+            ]
+          },
+          "logit_DL_specificity": {
+            "between_study_variance_logit": 0.09074351,
+            "summary_and_normal_CI": [
+              0.956598075,
+              0.93996751,
+              0.968774587
+            ]
+          },
+          "participant_weighted_sensitivity": 0.70531401,
+          "participant_weighted_specificity": 0.957578893,
+          "studies": 6,
+          "study_equal_sensitivity": 0.757642089,
+          "study_equal_specificity": 0.956626126
+        }
+      },
+      "printed_spearman_r": 0.33,
+      "printed_total": [
+        584,
+        642,
+        125,
+        8634
+      ],
+      "printed_total_sensitivity": 0.823695346,
+      "printed_total_specificity": 0.930789133,
+      "recomputed_spearman": {
+        "p_two_sided": 0.106326531,
+        "r": 0.405521472
+      },
+      "single_row_four_FP_to_FN_spearman_to_0_33": [],
+      "sum_minus_printed": [
+        0,
+        4,
+        -4,
+        0
+      ],
+      "sum_of_study_rows": [
+        584,
+        646,
+        121,
+        8634
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "format_note": "All counts are study or archive aggregates; four-cell rows are TP, FP, FN, TN.",
+  "yu_table1_table2": {
+    "columns": ["study", "study_sample_size", "tag_as_printed", "six_mm", "ten_mm"],
+    "rows": [
+      ["Fini 2014",304,"yes",[17,4,5,278],[8,0,1,295]],
+      ["Fletcher 2013",564,"yes",[28,46,9,481],[11,19,1,533]],
+      ["Lefere 2013",496,"yes",[32,60,0,404],[26,9,0,461]],
+      ["Regge 2013",618,"partial",[130,38,24,426],null],
+      ["Mang 2012",616,"yes",[75,23,14,504],[37,4,1,574]],
+      ["Johnson 2012",2531,"yes",[165,278,45,2043],[97,347,12,2075]],
+      ["Zalis 2012",605,"yes",[44,62,30,469],[20,86,2,497]],
+      ["Heresbach 2011",684,"yes",[70,50,33,531],[38,24,12,610]],
+      ["Liedenbaum 2009",302,"yes",[192,28,19,63],[116,22,26,138]],
+      ["Regge 2009",937,"partial",[151,93,26,667],null],
+      ["Graser 2009",307,"yes",[42,18,4,243],[23,6,2,276]],
+      ["Kim 2008",241,"no",[37,21,17,166],[13,6,2,220]],
+      ["Arnesen 2007",231,"no",[48,15,22,146],[29,4,7,191]],
+      ["Rockey 2005",614,"no",[85,50,70,409],[37,22,26,529]],
+      ["Cotton 2004",600,"no",[41,47,63,449],[23,23,19,535]],
+      ["van Gelder 2004",249,"no",[36,60,9,144],[26,17,5,201]],
+      ["Iannaccone 2004",203,"yes",[45,8,3,130],[17,0,0,186]],
+      ["Pickhardt 2003",1233,"yes",[149,217,19,848],[45,47,3,1138]],
+      ["Pineau 2003",205,"no",[38,27,7,133],[18,10,2,175]]
+    ],
+    "printed_totals": {"six_mm":[1425,1145,419,8534],"ten_mm":[584,642,125,8634]},
+    "printed_spearman": {"six_mm":-0.17,"ten_mm":0.33}
+  },
+  "yu_table3_tagged": {
+    "columns": ["study_count","sensitivity","specificity","auc"],
+    "six_mm": {"tagged":[13,0.84,0.91,0.94],"untagged":[6,0.67,0.86,0.86]},
+    "ten_mm": {"tagged":[11,0.92,0.97,0.98],"untagged":[6,0.76,0.96,0.96]}
+  },
+  "yu_auc_intervals": {
+    "six_mm_abstract_cn_and_en":[0.92,0.92,0.94],
+    "six_mm_figure2":[0.92,0.90,0.94],
+    "ten_mm_figure2":[0.98,0.96,0.99]
+  },
+  "pineau_source_table3":{"six_mm":[38,27,7,133],"ten_mm":[18,10,2,175]},
+  "iannaccone_source_table7_reader2":{"six_mm":[45,8,3,130],"ten_mm":[17,0,0,186]},
+  "acrin": {
+    "trial_recruited": 2600,
+    "trial_evaluable": 2531,
+    "archive_subjects": 825,
+    "archive_studies": 836,
+    "archive_series": 3451,
+    "archive_images": 941771,
+    "legacy_three_sheets": {"negative":243,"polyps_6_9":69,"polyps_10_or_more":35}
+  },
+  "xie": {
+    "positive_people_by_max_size":[39,28],
+    "stated_scans_per_positive_case":2,
+    "positive_images":180,
+    "negative_images":180,
+    "folds":10,
+    "repetitions_reported":10,
+    "columns":["model","accuracy","recall","precision","auc"],
+    "table1":[
+      ["VGG","0.7778","0.8056","0.7838","0.7778"],
+      ["ResNet","0.8333","0.8611","0.7750","0.8333"],
+      ["max-MILTL","0.9028","0.9167","0.8250","0.9167"],
+      ["mean-MILIL","0.8472","0.9167","0.8049","0.8333"],
+      ["log-MILIL","0.8750","0.8889","0.8049","0.8858"]
+    ]
+  },
+  "hydramamba_table10": {
+    "columns":["subset","precision","recall","f1"],
+    "all_exams":["0.878","0.871","0.874"],
+    "prone_only":["0.880","0.882","0.881"],
+    "supine_only":["0.883","0.894","0.889"],
+    "polyps_6_9":["0.835","0.858","0.846"],
+    "polyps_10_or_more":["0.910","0.896","0.903"]
+  }
+}
