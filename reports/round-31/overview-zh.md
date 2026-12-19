@@ -7,6 +7,7 @@
 | [SRPS 预后切点与折外评估](srps-ppic-survival-audit/report-zh.md) | 原图四个 P 值均来自各自的最小切点搜索；按相同的搜索流程复算后分别为 .0574、.1809、.3006、.4530。 |
 | [CADASIL 诊断依据](cadasil-diagnostic-evidence/report-zh.md) | 国内共识的特异度下限 20.69% 来自阳性者确诊比例；两份指南流程图与正文的病理阴性解释有别。 |
 | [NCC 肺癌筛查风险模型](ncc-lung-screening/report-zh.md) | 广州附表 59 个比例均复得正文分母；指南转引四个 AUC，两套验证的校准证据不同；鄞州事件 3,217 可交叉闭合。 |
+| [视网膜母细胞瘤标本](rb-lineage/report-zh.md) | 8 个图示对照为 3 胎儿、3 配对正常、2 成人来源；另一原刊以两名患儿的取样年龄标为病程。 |
 
 ## 证据边界
 
