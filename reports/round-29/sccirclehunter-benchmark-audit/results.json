@@ -1,0 +1,370 @@
+{
+  "fig_s11c_donor_two_sided_fisher": {
+    "donor_positive_totals": [
+      [
+        3,
+        6
+      ],
+      [
+        2,
+        13
+      ]
+    ],
+    "p": 0.26212590299277605
+  },
+  "figure_2c_design_bounds": {
+    "available_SW480_DLD1": [
+      1297,
+      1076
+    ],
+    "conditional_min_shared_two_10_percent_pools_DLD1": 724,
+    "conditional_min_shared_two_90_percent_pools_SW480": 503,
+    "draw_slots": 90000,
+    "minimum_reused_placements": 87627,
+    "mixtures": 90
+  },
+  "methods": {
+    "applying_different_score_definitions_to_synthetic_counts": [
+      {
+        "all_mapped": 1000,
+        "autosomal_mapped": 800,
+        "published_log2": 11.965784284662,
+        "region_reads": 4,
+        "release_ln1p": 8.517393171419
+      },
+      {
+        "all_mapped": 1100,
+        "autosomal_mapped": 1100,
+        "published_log2": 12.1502088558,
+        "region_reads": 5,
+        "release_ln1p": 8.422102987415
+      }
+    ],
+    "max_distinct_from_published_pool": 1296,
+    "min_repeat_slots_if_filled": 104,
+    "reference_cells": {
+      "AC": 3431,
+      "MES": 556,
+      "Macrophage": 978,
+      "NPC": 893,
+      "OPC": 1753,
+      "Oligodendrocyte": 223,
+      "T cell": 96
+    },
+    "slots_if_filled": 1400,
+    "tcga_profiles": 47
+  },
+  "published_figure_s6_controls": {
+    "EGFR_PDGFRA_overlap_from_upset": 23,
+    "Fig_S6a_label_counts_order_MDM4_EGFR_PDGFRA": {
+      "001": 7,
+      "010": 1,
+      "100": 3,
+      "101": 86,
+      "110": 336,
+      "111": 23
+    },
+    "Fig_S6a_label_margins_in_order": [
+      448,
+      360,
+      116
+    ],
+    "Fig_S6e_f_cell_counts_OPC_NPC_AC_MES": [
+      93,
+      261,
+      60,
+      63
+    ],
+    "Fig_S6e_f_chi_square_df3": {
+      "ecEGFR": {
+        "fig_s6e_or_f_chi2": 43.779231833702084,
+        "full_p": 1.6812617148959985e-09,
+        "negative": [
+          43,
+          46,
+          5,
+          23
+        ],
+        "positive": [
+          50,
+          215,
+          55,
+          40
+        ],
+        "rounded_percentages": [
+          54,
+          82,
+          92,
+          63
+        ]
+      },
+      "ecPDGFRA": {
+        "fig_s6e_or_f_chi2": 20.343799141987184,
+        "full_p": 0.00014405053742897337,
+        "negative": [
+          61,
+          201,
+          57,
+          42
+        ],
+        "positive": [
+          32,
+          60,
+          3,
+          21
+        ],
+        "rounded_percentages": [
+          34,
+          23,
+          5,
+          33
+        ]
+      }
+    },
+    "counts_outside_displayed_nonempty_intersections": 21,
+    "their_expected_overlap_under_cell_label_independence": 87.54716981132076
+  },
+  "released_gbm_demo": {
+    "ecEGFR": {
+      "GMM": {
+        "cells": 477,
+        "discordant_positive": 167,
+        "model_positive": 360,
+        "p_logged_rounded": 0.0,
+        "table_rows_model_positive_negative_cols_discordant_positive_negative": [
+          [
+            166,
+            194
+          ],
+          [
+            1,
+            116
+          ]
+        ],
+        "two_sided_exact_p": 1.2275797200656252e-24
+      },
+      "k_means": {
+        "cells": 477,
+        "discordant_positive": 167,
+        "model_positive": 356,
+        "p_logged_rounded": 0.0,
+        "table_rows_model_positive_negative_cols_discordant_positive_negative": [
+          [
+            165,
+            191
+          ],
+          [
+            2,
+            119
+          ]
+        ],
+        "two_sided_exact_p": 3.773695600207069e-24
+      }
+    },
+    "ecMDM4_malignant": {
+      "GMM": {
+        "cells": 477,
+        "discordant_positive": 5,
+        "model_positive": 447,
+        "p_logged_rounded": 1.0,
+        "table_rows_model_positive_negative_cols_discordant_positive_negative": [
+          [
+            5,
+            442
+          ],
+          [
+            0,
+            30
+          ]
+        ],
+        "two_sided_exact_p": 1.0
+      },
+      "k_means": {
+        "cells": 477,
+        "discordant_positive": 5,
+        "model_positive": 335,
+        "p_logged_rounded": 0.33,
+        "table_rows_model_positive_negative_cols_discordant_positive_negative": [
+          [
+            5,
+            330
+          ],
+          [
+            0,
+            142
+          ]
+        ],
+        "two_sided_exact_p": 0.3282559885507721
+      }
+    },
+    "ecMDM4_with_normal": {
+      "GMM": {
+        "cells": 969,
+        "discordant_positive": 10,
+        "model_positive": 637,
+        "p_logged_rounded": 0.02,
+        "table_rows_model_positive_negative_cols_discordant_positive_negative": [
+          [
+            10,
+            627
+          ],
+          [
+            0,
+            332
+          ]
+        ],
+        "two_sided_exact_p": 0.018678347698772253
+      },
+      "k_means": {
+        "cells": 761,
+        "discordant_positive": 5,
+        "model_positive": 489,
+        "p_logged_rounded": 0.17,
+        "table_rows_model_positive_negative_cols_discordant_positive_negative": [
+          [
+            5,
+            484
+          ],
+          [
+            0,
+            272
+          ]
+        ],
+        "two_sided_exact_p": 0.1664135434413892
+      }
+    },
+    "ecPDGFRA": {
+      "GMM": {
+        "cells": 477,
+        "discordant_positive": 6,
+        "model_positive": 119,
+        "p_logged_rounded": 0.0,
+        "table_rows_model_positive_negative_cols_discordant_positive_negative": [
+          [
+            6,
+            113
+          ],
+          [
+            0,
+            358
+          ]
+        ],
+        "two_sided_exact_p": 0.00021891478254195635
+      },
+      "k_means": {
+        "cells": 477,
+        "discordant_positive": 6,
+        "model_positive": 85,
+        "p_logged_rounded": 0.0,
+        "table_rows_model_positive_negative_cols_discordant_positive_negative": [
+          [
+            6,
+            79
+          ],
+          [
+            0,
+            392
+          ]
+        ],
+        "two_sided_exact_p": 2.759082838974048e-05
+      }
+    }
+  },
+  "table_lineage": {
+    "count_control_exact_coordinates": {
+      "repeated_multisegment_signatures": 0,
+      "repeated_signatures": 8
+    },
+    "count_control_exact_coordinates_plus_measures": {
+      "repeated_multisegment_signatures": 0,
+      "repeated_signatures": 0
+    },
+    "qualifying_min_depth_mean": 5.083123,
+    "qualifying_min_high_coverage": 0.107382,
+    "qualifying_width_min_max": [
+      54381,
+      15122394
+    ],
+    "s2_negative_present_in_s3": 0,
+    "s2_positive_present_in_s3": 54,
+    "s3_inside_and_total_structures": [
+      269,
+      273
+    ],
+    "s3_outside_s2": {
+      "Medulloblastoma": {
+        "ecDNA_segments": 1,
+        "ecDNA_structures": 1,
+        "geo_series": [
+          "GSE240984",
+          "GSE240985"
+        ],
+        "samples": 1,
+        "xlsx_rows": [
+          1782
+        ]
+      },
+      "Retinoblastoma": {
+        "ecDNA_segments": 3,
+        "ecDNA_structures": 3,
+        "geo_series": [
+          "GSE166174",
+          "GSE166175"
+        ],
+        "samples": 2,
+        "xlsx_rows": [
+          492,
+          493,
+          494
+        ]
+      }
+    },
+    "table_s2_fig_s3a_exact_counts_pos_neg": {
+      "Clear Cell Renal Cell Carcinoma": [
+        6,
+        16
+      ],
+      "Colorectal Cancer": [
+        22,
+        37
+      ],
+      "Cutaneous Squamous Cell Carcinoma": [
+        0,
+        1
+      ],
+      "Glioblastoma": [
+        15,
+        5
+      ],
+      "Glioma": [
+        7,
+        3
+      ],
+      "Liver Cancer": [
+        1,
+        15
+      ],
+      "Pancreatic Cancer": [
+        1,
+        6
+      ],
+      "Peripheral Nerve Tumor": [
+        1,
+        1
+      ],
+      "Prostate Cancer": [
+        1,
+        4
+      ],
+      "Vestibular Schwannomas": [
+        0,
+        6
+      ]
+    },
+    "table_s2_total_neg": 94,
+    "table_s2_total_pos": 54,
+    "table_s2_total_sources": 148,
+    "table_s3_segments": 1782,
+    "table_s3_sources": 57
+  }
+}
