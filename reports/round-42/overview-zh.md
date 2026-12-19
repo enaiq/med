@@ -6,6 +6,7 @@
 | --- | --- |
 | [空气污染与认知引文](pm25-cognition-guidelines/report-zh.md) | 两份国内文件沿用同一剂量与终点引文；复算上游发病率和国内队列信息准则。 |
 | [ADReSSo 语音基准](ad-speech-benchmark-audit/REPORT.md) | 官方表证实两名对照说话人的不同访次跨训练与测试；复算国内论文指标分母。 |
+| [壶腹腺癌生存分析](ampullary-adenocarcinoma-survival-calibration-audit/report-zh.md) | 公开补表复算四组总生存 P=.168，原图为 .017；另复核终点记录与阈值选择。 |
 
 ## 证据边界
 
