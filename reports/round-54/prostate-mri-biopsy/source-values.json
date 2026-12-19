@@ -1,0 +1,25 @@
+{
+  "li_614": {
+    "full_n": 614, "full_malignant_upper": 388, "full_gleason_any": 379,
+    "table_2_order": ["targeted", "systematic"],
+    "rows": [
+      {"PSA": "all", "n":452,"hits":[342,358],"display_percent":[75.7,79.2],"chi2":1.621,"p":0.203},
+      {"PSA": "less than 10", "n":136,"hits":[86,94],"display_percent":[63.2,69.1],"chi2":1.051,"p":0.305},
+      {"PSA": "10 through 20", "n":165,"hits":[79,86],"display_percent":[47.9,52.1],"chi2":0.887,"p":0.346}
+    ],
+    "body_psa_le_20":{"display_percent":[63.5,69.2],"chi2":1.938,"p":0.164},
+    "all_cores_targeted_systematic":[994,5167]
+  },
+  "goteborg_2": {
+    "order":["experimental","reference"],
+    "screened":[11986,5994],"psa_high":[796,405],"biopsy_indicated":[335,405],
+    "all_biopsied":[301,348],"mri_negative":[488,240],"mri_negative_biopsied":[21,203],
+    "low_grade":[66,72],"significant":[110,68],"reference_systematic_only_significant":10
+  },
+  "precision":{"n":[252,248],"significant":[95,64],"insignificant":[23,55],"mri_positive_first_arm":175,"mri_negative_first_arm":71},
+  "mri_first":{"recruited":275,"analyzed":251,"negative_mri":53,"systematic_only":13,"targeted_only":19,"both":62},
+  "trio":{"all":2103,"joint_any_positive":1312,"surgery":404,"upgrade_to_gg3":[3.5,8.7,16.8],"upgrade_order":["combined","targeted","systematic"]},
+  "promis":{"enrolled":740,"three_tests":576,"primary_cs":230,"mri_negative":158,"mri_false_negatives":17,"alt_gg2":308,"alt_gg2_mri_npv_reported":76},
+  "zhao_103":{"paired_n":103,"patients_positive_syst_target":[50,59],"pathology_pos":66,"systematic_cores_total_positive":[1181,379],"targeted_cores_total_positive":[218,136],"targeted_fraction_display_denom":219,"adc_confusion_tp_fp_fn_tn":[55,12,11,25]},
+  "yao_255":{"all":[197,204],"significant":[182,187],"additional_third_core_all_cs":[6,4],"paired_n":255}
+}

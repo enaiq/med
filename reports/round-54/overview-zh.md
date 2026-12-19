@@ -7,6 +7,8 @@
 | [CitAD 激越试验与心电安全](citad-registry-qt-audit/report-zh.md) | 两项登记九周结果与基线八个数字逐项一致；从发表散点复算回归区间的上界符号。 |
 | [甲状腺结节分类器预测值](thyroid-nodule-predictive-values-audit/report-zh.md) | 六组预测值的行名互换，12 个 Wilson 区间逐项由全组伪分母复现。 |
 | [视网膜母细胞瘤源病例](rb-benchmark/README.md) | 眼科原刊两基因箱线方向与正文相反；技术重复、供者来源和细胞层分母分列。 |
+| [前列腺 MRI 初次活检](prostate-mri-biopsy/report-zh.md) | 两篇国内原刊的百分比分母与检验分母各有不同指纹；全国共识的活检比较对照筛查分母。 |
+| [结外 NK/T 细胞淋巴瘤](enktl-provenance/report-zh.md) | 生存中位与五年率的同窗条件不合，原图与正文阳性方向逆转；复算综述效应方向。 |
 
 ## 证据边界
 
