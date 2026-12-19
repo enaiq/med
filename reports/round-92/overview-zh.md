@@ -11,6 +11,7 @@
 | [乳腺原位与微浸润癌队列](dcis-lineage/report-zh.md) | 原刊路径图与表分母、条件分层和事件标签。 |
 | [牙周炎阵列来源补证](pd-periodontal-array-addendum/addendum-zh.md) | 区分既有供者重叠与新增的双向标签、原测量及下游外验。 |
 | [胃切除软件示意图补证](yang-gastric-lnm-metaanalysis-audit/FIGURE5A-ADDENDUM.md) | 同一已发表照片的示意复用和标框差异，未用于推断样本交集。 |
+| [丁苯酞退组区间补证](nbp-vascular-cognition/COCHRANE-ADDENDUM.md) | 同一四格复算：综述点值吻合 OR，端点吻合 RR。 |
 
 ## 证据边界
 
