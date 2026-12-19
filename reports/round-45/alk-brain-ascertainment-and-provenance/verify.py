@@ -8,8 +8,10 @@ import argparse
 from fractions import Fraction
 import hashlib
 import json
-from math import comb, isclose
+from itertools import product
+from math import comb, erfc, exp, isclose, log, sqrt
 from pathlib import Path
+from statistics import NormalDist
 
 
 def root(f, target, increasing):
@@ -55,6 +57,56 @@ def rounded_pcts(row):
     return [round(100*v) for v in (x / n, *cp95(x, n))]
 
 
+def cmh_splits(active, control):
+    """All exchange-distinct splits of published margins; no patient inputs."""
+    x, n = active
+    y, m = control
+    total = (x, n - x, y, m - y)
+    for u in product(*(range(z + 1) for z in total)):
+        v = tuple(z - a for z, a in zip(total, u))
+        if u > v:
+            continue
+        R = S = score = var = sum_pr = sum_ps_qr = sum_qs = 0.0
+        for a, b, c, d in (u, v):
+            k = a + b + c + d
+            if k < 2:
+                continue
+            r, s = a * d / k, b * c / k
+            p, q = (a + d) / k, (b + c) / k
+            R += r
+            S += s
+            sum_pr += p * r
+            sum_ps_qr += p * s + q * r
+            sum_qs += q * s
+            score += a - (a + b) * (a + c) / k
+            var += (a + b) * (c + d) * (a + c) * (b + d) / (k*k*(k - 1))
+        if min(R, S, var) <= 0:
+            continue
+        odds = R / S
+        p = erfc(abs(score) / sqrt(2 * var))
+        pcc = erfc(max(0, abs(score) - .5) / sqrt(2 * var))
+        rbg = sum_pr/(2*R*R) + sum_ps_qr/(2*R*S) + sum_qs/(2*S*S)
+        z = NormalDist().inv_cdf(.975) * sqrt(rbg)
+        yield odds, p, pcc, (exp(log(odds)-z), exp(log(odds)+z))
+
+
+def compare_cmh(mh, run, key):
+    sims = list(cmh_splits(run["active"], run["control"]))
+    odds_match = [item for item in sims if round(item[0], 2) == 11.67]
+    joint = [item for item in odds_match if round(item[1], 4) == .0014]
+    joint_cc = [item for item in odds_match if round(item[2], 4) == .0014]
+    n = tuple(map(len, (sims, odds_match, joint, joint_cc)))
+    assert n == tuple(mh[q] for q in ("n_eligible", "n_round_or_11_67",
+                                       "n_joint_uncorrected", "n_joint_corrected"))
+    print(f"ALTA-1L {key} CMH eligible/OR/OR+P/OR+corrected P: {n}")
+    if joint:
+        (odds, p, _, ci), = joint
+        assert isclose(odds, mh["point_or"]) and isclose(p, mh["p"])
+        assert all(isclose(x, y) for x, y in zip(ci, mh["ci"]))
+        print(f"Compatible table only (not actual strata): OR={odds:.9f}, "
+              f"p={p:.9f}, 95% RBG CI {ci[0]:.9f}–{ci[1]:.9f}.")
+
+
 def audit(j):
     g, a, c, s = (j[k] for k in ("guide", "alta", "crown", "alesia"))
     gf = g["alta_single_cell"]
@@ -65,6 +117,7 @@ def audit(j):
         print(f"ALTA-1L {k}, {q['cutoff']}: {fmt_binom(q['active'])}; "
               f"{fmt_binom(q['control'])}; unstratified Fisher "
               f"p={float(fisher2(q['active'], q['control'])):.9f}")
+        compare_cmh(a["cmh_public_margin_compatible"][k], q, k)
     f, n = a["first"], a["second"]
     assert gf["control"] == f["control"] and gf["control"] != n["control"]
     assert [gf["control_percent"], *gf["control_ci_pct"]] == f["control_rounded"]

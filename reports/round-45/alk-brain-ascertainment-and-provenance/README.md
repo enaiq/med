@@ -10,7 +10,7 @@
 
 ### 1. ALTA-1L：把比例、区间和检验放回各自中期版本
 
-以下均按布格替尼／克唑替尼排序。原始随机总数275（137/138）。注册 NCT02737501 的主要结局是独立评估的 PFS；这里比较的是颅内可测量人群的确认客观缓解。[试验登记][alta-reg]
+以下均按布格替尼／克唑替尼排序。原始随机总数275（137/138）。指南参考文献[140]是2018年首报，[141]是2021年最终报告；下表也纳入实际给出 OR 11.67 的2020年第二次中期报告。[指南参考文献第74页][guide-refs] · [2021年最终原刊][alta-final]。注册 NCT02737501 的主要结局是独立评估的 PFS；这里比较的是颅内可测量人群的确认客观缓解。[试验登记][alta-reg]
 
 | 定位 | 可测量人数 | 确认缓解 | 克唑替尼组95% CI | 同版本检验 |
 | --- | --- | --- | --- | --- |
@@ -19,6 +19,15 @@
 | 《中华肿瘤杂志》2026，表3 ALTA-1L 行 | 18／21，合计39 | 14／6；78%／29% | 11%–52% | OR 11.67；P=.0014 |
 
 直接用整数汇总复算，6/21=28.57%（Clopper–Pearson 95% CI 11.28%–52.18%），6/23=26.09%（10.23%–48.41%）。无分层 Fisher 双侧 P 分别约 .003641、.001581；这是独立比对的基线而非原刊分层检验。第二次中期报告表1按既往化疗分层给出 OR 和 P；原刊同一格完整数字束为 26%、10%–48%、11.67、.0014。指南续列的 iDoR 27.9／9.2个月、iPFS 24.0／5.5个月及 HR 0.29，另与印尼药监记录内的产品说明书表5逐项对应；该表的可测量组也为18／23（14／6例确认缓解）。第二次 JCO 中期报告图3E的 iPFS 则为24.0／5.6个月，HR 0.31（0.17–0.56）。这些是各自版本、各自分析集的独立列。[JCO 第二次中期原稿][alta2] · [药监公开说明书表5][alta-label]
+
+**分层统计指纹。** 按 JCO 表1注释，将两臂的缓解／未缓解整数穷举分到“既往化疗是、否”两个层。层标签可交换，互换的分配只记一次；保留共同 OR 及检验方差可计算者。用常规双侧 CMH 和 SAS PROC FREQ 所载 Robins–Breslow–Greenland 共同 OR 区间：
+ 
+| 边际表 | 可计算分层数 | OR 舍入为 11.67 | 同时给出 OR 11.67 且 P=.0014 |
+| --- | ---: | ---: | ---: |
+| 14/18 对 6/21 | 3,927 | 9 | 0 |
+| 14/18 对 6/23 | 4,422 | 9 | 1 |
+
+后一组的唯一数学候选给出 OR 11.672619、双侧 P=.001437509、95% CI 2.153472–63.269941，完整复得 JCO 同格的印刷精度。加入连续性修正的两个集合均为0。以上只检验给定边际的数值兼容性；真实分层记录由试验数据持有人保管。[JCO 表1注a][alta2] · [SAS 方法原文][sas-cmh]
 
 ### 2. CROWN：标出谁读片、哪些人纳入、何时评估
 
@@ -48,7 +57,7 @@ ALESIA 2018-05-31 首报把任一基线 CNS 转移患者按独立审评报告为
 
 ## 复核文件和检索
 
-- `evidence.json` 固定统计数字、页码、截点、读片者、原件链接与已冻结原件的 SHA-256。运行 `python3 verify.py` 仅使用标准库，复算分数、二项区间、无分层对照检验、图3风险人数和量值差。正式论文可由各 DOI 直接定位。
+- `evidence.json` 固定统计数字、页码、截点、读片者、原件链接与已冻结原件的 SHA-256。运行 `python3 verify.py` 仅使用标准库，复算分数、二项区间、无分层对照检验、两层 CMH/共同 OR 的穷举、图3风险人数和量值差。正式论文可由各 DOI 直接定位。
 - 先前披露核查截止 2026-12-19 UTC。以指南、CROWN、ALTA-1L、ALESIA 各篇 DOI 搜索 Blacklight、Metascience Observatory、PubPeer、期刊更正及 `6/21 11.67`、`CROWN 11/12 78 30`；对 Blacklight 可下载表及 Metascience Observatory 公开清单按小写 DOI 精确对照。命中为原始论文和指南转载，当前检索范围内本报告的两条跨版本拼接及 CROWN 正文亚组错配是独立定位，站外、未收录或 DOI 变体记录可能仍存在。
 
 ## 边界
@@ -58,6 +67,8 @@ ALESIA 2018-05-31 首报把任一基线 CNS 转移患者按独立审评报告为
 [guide]: https://rs.yiigle.com/cmaid/1659784
 [guide-tab]: https://io.ctdm.org.cn/upload/ueditor/file/20260227/1772159602805038441.pdf#page=17
 [guide-text]: https://io.ctdm.org.cn/upload/ueditor/file/20260227/1772159602805038441.pdf#page=15
+[guide-refs]: https://io.ctdm.org.cn/upload/ueditor/file/20260227/1772159602805038441.pdf#page=31
+[alta-final]: https://pubmed.ncbi.nlm.nih.gov/34537440/
 [alta1]: https://www.nejm.org/doi/full/10.1056/NEJMoa1810171
 [alta1cong]: https://www.annalsofoncology.org/article/S0923-7534%2819%2930055-9/fulltext
 [alta2]: https://pmc-oa-opendata.s3.amazonaws.com/PMC7605398.1/PMC7605398.1.pdf#page=5
@@ -71,3 +82,4 @@ ALESIA 2018-05-31 首报把任一基线 CNS 转移患者按独立审评报告为
 [alesia1]: https://pubmed.ncbi.nlm.nih.gov/30981696/
 [alesia5]: https://pmc-oa-opendata.s3.amazonaws.com/PMC11399573.1/PMC11399573.1.pdf
 [alesia-reg]: https://clinicaltrials.gov/study/NCT02838420
+[sas-cmh]: https://support.sas.com/documentation/cdl/en/procstat/66703/HTML/default/procstat_freq_details80.htm

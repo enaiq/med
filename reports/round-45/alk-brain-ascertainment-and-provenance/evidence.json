@@ -5,7 +5,8 @@
     "issue_posted": "2026-01-23",
     "physical_page_to_printed_page": {
       "15": 58,
-      "17": 60
+      "17": 60,
+      "31": 74
     },
     "alta_single_cell": {
       "active": [
@@ -49,6 +50,15 @@
         0.03,
         0.12
       ]
+    },
+    "alta_refs": {
+      "140": "10.1056/NEJMoa1810171",
+      "141": "10.1016/j.jtho.2021.07.035"
+    },
+    "crown_refs": {
+      "143": "10.1056/NEJMoa2027187",
+      "144": "10.1016/S2213-2600(22)00437-4",
+      "145": "10.1200/JCO.24.00581"
     }
   },
   "alta": {
@@ -148,6 +158,28 @@
         0.17,
         0.51
       ]
+    },
+    "cmh_public_margin_compatible": {
+      "model": "Two strata; exchange-equivalent tables deduplicated; retain positive cross-product sums and positive hypergeometric variance; common OR and usual df=1 uncorrected CMH; sensitivity with continuity correction; RBG log OR CI.",
+      "first": {
+        "n_eligible": 3927,
+        "n_round_or_11_67": 9,
+        "n_joint_uncorrected": 0,
+        "n_joint_corrected": 0
+      },
+      "second": {
+        "n_eligible": 4422,
+        "n_round_or_11_67": 9,
+        "n_joint_uncorrected": 1,
+        "n_joint_corrected": 0,
+        "point_or": 11.672619047619047,
+        "p": 0.0014375091891494023,
+        "ci": [
+          2.15347183639137,
+          63.26994072007777
+        ]
+      },
+      "notice": "Numerical feasibility given public aggregates, not a patient-data reconstruction or identification of actual strata."
     }
   },
   "crown": {
@@ -627,6 +659,10 @@
     },
     "alta_indonesia_label": {
       "url": "https://registrasiobat.pom.go.id/files/assesment-reports/01776127322.pdf#page=18"
+    },
+    "sas_cmh": {
+      "url": "https://support.sas.com/documentation/cdl/en/procstat/66703/HTML/default/procstat_freq_details80.htm",
+      "location": "Common Odds Ratio; Mantel-Haenszel Chi-Square"
     }
   },
   "public_prior_screen": {
