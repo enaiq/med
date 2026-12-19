@@ -16,6 +16,7 @@ FILES={
  "source_zip":(GITHUB,"etu-code.zip","002753b2cf613f6361fd1474d3e6a83a935a3ee8b00c932950e165e0df15f490"),
  "S6":(PMC+"mmc7.docx","etu-7.docx","537439933150f882a5bfe5dd9ea7d6dfcc1df9d3a4e62243b438a164ea138726"),
  "S10":(PMC+"mmc11.xlsx","etu-11.xlsx","78df918e8a7c5453399a21e4972046bed526d3bab65481fd13c827775802e676"),
+ "S10_publisher":("https://ars.els-cdn.com/content/image/1-s2.0-S1672022921000085-mmc11.xlsx","els-etu-s10.xlsx","78df918e8a7c5453399a21e4972046bed526d3bab65481fd13c827775802e676"),
  "S11":(PMC+"mmc12.docx","etu-12.docx","f134b6759e09751cb6ef15ffb1aff0ec7ee6d243d10a092a310eb7690efa65ad")}
 def source(k,local):
     u,path,h=FILES[k]
@@ -60,6 +61,7 @@ def main():
     s3=doc(data["S11"]).tables[0]
     source_s11=[j for j,row in enumerate(s3.rows,1) if row.cells[2].text.strip()=="Cell Proliferation 3"]
     assert len(source_s11)==3
+    assert data["S10"]==data["S10_publisher"]
     z=ZipFile(io.BytesIO(data["S10"]))
     sheet=ET.fromstring(z.read("xl/worksheets/sheet1.xml"))
     ns={"m":"http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
@@ -85,6 +87,7 @@ def main():
        "doi":"10.1016/j.gpb.2020.06.009",
        "verification_sources":{k:{"url":v[0],"sha256":v[2]} for k,v in FILES.items()},
        "figure3_explicit_vote_parameters":{"num_signatures":18,"relapse_free_votes_for_low":9,"recurrence_votes_for_high":15},
+       "PMC_and_original_publisher_S10_byte_identical":True,
        "S10_xlsx_worksheet_dimension":dim,"S10_gene_signature_columns":17,
        "S11_cell_proliferation3_rows_1_based_including_two_header_rows":source_s11,
        "article_methods_resample_screen":{"test":"time-to-event log-rank","threshold":0.05,"fraction_comparison":"more than 80%"},

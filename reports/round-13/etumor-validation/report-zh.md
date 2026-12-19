@@ -1,7 +1,7 @@
 # eTumorMetastasis：验证病例标签参与类中心重拟合
 
 1. **两组验证的单签名指标，均由合并 495 名验证病例、利用其余 494 人的真实复发标签拟合类中心的留一法逐项复现。** 对公开基因列表完整的 17 个签名，各验证组的 34 个类别命中整数全部吻合 S11 百分比所对应的最近整数。分别检查训练、阈值、Nature、CPTAC 四组所形成的 15 种非空中心来源，只有合并两验证组的方案达到这一结果。固定 200 例训练中心时，两组各为 0/17 个签名同时吻合两类命中数。训练组 17/17 则由本组 200 例留一复现。[原文图 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/gr3.jpg)；[表 S5 传播分数](https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc6.xlsx)；[表 S11 单签名指标](https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc12.docx)。
-2. **图 3 和 S11 记载 18 个签名，S10 公布 17 个基因列表。** S10 到 Q 列 `Prolif2` 为止，每列 30 个基因；S11 的训练、Nature 和 CPTAC 三组均另外列出 Cell Proliferation 3 的指标。按复现的 17 张票和图 3 的低风险≥9、高风险≥15规则，令第 18 张票对每位病例自由取值，训练、Nature、CPTAC 中分别仍至少有 38、39、46 个 S7 组合标签与票数相异。[S10 基因清单](https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc11.xlsx)；[S7 组合预测原表](https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc8.xlsx)。
+2. **图 3 和 S11 记载 18 个签名，S10 公布 17 个基因列表。** S10 到 Q 列 `Prolif2` 为止，每列 30 个基因；PMC 与[原出版社附件](https://ars.els-cdn.com/content/image/1-s2.0-S1672022921000085-mmc11.xlsx)逐字节相同。S11 的训练、Nature 和 CPTAC 三组均另外列出 Cell Proliferation 3 的指标。按复现的 17 张票和图 3 的低风险≥9、高风险≥15规则，令第 18 张票对每位病例自由取值，训练、Nature、CPTAC 中分别仍至少有 38、39、46 个 S7 组合标签与票数相异。[S10 基因清单](https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc11.xlsx)；[S7 组合预测原表](https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc8.xlsx)。
 3. **原文签名筛选描述采用 log-rank、门槛 0.05；作者发布的示例脚本采用 Fisher、初始门槛 0.005。** `MSS_modify.r` 第 20 行定义门槛，第 58–68 行建立类别计数表并运行 Fisher，第 69 行计入满足门槛的重抽样。归档指南将此脚本列作使用传播分数辨识基因签名的程序。[正文筛选方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC9402585/)；[固定 GitHub 软件归档](https://github.com/WangEdwinLab/eTumorMetastasis/blob/258b10b5254bcbbe125ec4a91e73283201878a8d/Software_code.zip)。
 
 论文：Milanese 等，*eTumorMetastasis: A Network-based Algorithm Predicts Clinical Outcomes Using Whole-exome Sequencing Data of Cancer Patients*，*Genomics, Proteomics & Bioinformatics*，DOI [10.1016/j.gpb.2020.06.009](https://doi.org/10.1016/j.gpb.2020.06.009)。
@@ -24,7 +24,7 @@ S7 的训练组、TCGA-Nature、TCGA-CPTAC 分别有 200、200、295 个不同�
 
 S11 三处的 Cell Proliferation 3 都有预测指标；两份公开表之间的差在于这一整组基因列表。S7 患者级分类可直接复算 S12 各风险组的精准率和召回率，最大舍入差约 0.0463 个百分点；因此 S7 供核对的已公布组合输出具有独立的表间读回。
 
-票数核查采用上述吻合 S11 的组件重建。对每病例设 17 个公开组件中的复发票数为 $h$，缺失票为 0 或 1；低风险要求总复发票数≤9，高风险要求≥15。训练、Nature、CPTAC 最少差异分别 38/200、39/200、46/295；同时约束缺签的 S11 两类命中总数时，下界保持不变。在 171 对互斥整数阈值中允许各队列分别择优，以上下界仍分别为 22、23、35。以上是已复现组件下的组合规则一致性检查。
+票数核查采用上述吻合 S11 的组件重建。对每病例设 17 个公开组件中的复发票数为 $h$，缺失票为 0 或 1；低风险要求总复发票数≤9，高风险要求≥15。训练、Nature、CPTAC 最少差异分别 38/200、39/200、46/295；同时约束缺签的 S11 两类命中总数时，下界保持不变。在 171 对互斥整数阈值中允许各队列分别择优，以上下界仍分别为 22、23、35。以上是已复现组件下的组合规则一致性检查。以 Nature 为例，S7 有 42 个低风险、54 个高风险；若冻结训练中心并允许第 18 票自由取值，公开组件可形成 108–136 个低风险、2–5 个高风险。
 
 ## 可复核文件与公开来源
 
