@@ -7,6 +7,7 @@
 | [后部皮质萎缩诊断证据](pca-diagnostic-cohorts/report-zh.md) | 华山原文两处 AUC 数值分离，两项汇总 F 超出舍入复算范围；浙大印刷症状检验与常用复算跨越 .05。 |
 | [肢端黑色素瘤图谱](acral-melanoma-provenance/report-zh.md) | 39 个肢端标本最多来自 37 名供者，18 个皮肤标本最多 17 名；同一 EGA 登录号的 12 条记录在两张补表署名不同。 |
 | [CAMELYON 乳腺数字病理](camelyon-wsi-provenance/README.md) | 一文主结果 Dice 下界 .8305 高于同口径 IoU 所容许的 .818316；同刊另有训练块差 1,000、切片差 100，另核人工组和标签版次。 |
+| [中国癌症五年相对生存](china-cancer-survival/report-zh.md) | 两代下游将生存估计期写为确诊期；主文 986 条残差可由正式附表解释；逆方差复现 27/27 项斜率的舍入区间。 |
 
 ## 证据边界
 
