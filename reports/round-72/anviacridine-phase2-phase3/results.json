@@ -1,0 +1,362 @@
+{
+  "II_arm_sizes": {
+    "randomized_by_arm": [
+      71,
+      70,
+      71,
+      72
+    ],
+    "total_randomized": 284
+  },
+  "II_adas_16": {
+    "low (A)": {
+      "improvement": 2.1,
+      "placebo_minus_group": 3.5,
+      "appendix1_LSM_CI_midpoints": {
+        "FAS": 3.58,
+        "PPS": 3.405
+      },
+      "appendix1_LSM_CIs": {
+        "FAS": [
+          2.14,
+          5.02
+        ],
+        "PPS": [
+          1.97,
+          4.84
+        ]
+      },
+      "discussion_contrast_in_CI": {
+        "FAS": true,
+        "PPS": true
+      }
+    },
+    "middle (B)": {
+      "improvement": 2.2,
+      "placebo_minus_group": 3.6,
+      "appendix1_LSM_CI_midpoints": {
+        "FAS": 3.645,
+        "PPS": 3.475
+      },
+      "appendix1_LSM_CIs": {
+        "FAS": [
+          2.2,
+          5.09
+        ],
+        "PPS": [
+          2.04,
+          4.91
+        ]
+      },
+      "discussion_contrast_in_CI": {
+        "FAS": true,
+        "PPS": true
+      }
+    },
+    "high (C)": {
+      "improvement": 4.2,
+      "placebo_minus_group": 5.6,
+      "appendix1_LSM_CI_midpoints": {
+        "FAS": 5.505,
+        "PPS": 5.46
+      },
+      "appendix1_LSM_CIs": {
+        "FAS": [
+          4.07,
+          6.94
+        ],
+        "PPS": [
+          4.03,
+          6.89
+        ]
+      },
+      "discussion_contrast_in_CI": {
+        "FAS": false,
+        "PPS": false
+      }
+    }
+  },
+  "II_discussion_fingerprint": {
+    "published_label": "high (C)",
+    "matched_table2_arm": "low (A)",
+    "reported_pair": [
+      2.1,
+      3.5
+    ],
+    "placebo_high_contrast_minus_mislabelled_difference": 2.1
+  },
+  "II_complete_case": {
+    "modified_ITT_baseline_n": 273,
+    "16w_ADAS_change_n": 229,
+    "16w_NPI_change_n": 165,
+    "missing_ADAS_from_mITT": 44,
+    "missing_NPI_from_mITT": 108
+  },
+  "II_ADAS_Table2_ANOVA_conditional": {
+    "baseline": {
+      "printed": "0.69",
+      "ordinary_ANOVA_p": 0.6491576319563166,
+      "rounding_interval_p": [
+        0.616813176681476,
+        0.6806529554196444
+      ]
+    },
+    "week8_observed": {
+      "printed": "0.28",
+      "ordinary_ANOVA_p": 0.38689087737286887,
+      "rounding_interval_p": [
+        0.36309327043048256,
+        0.4108550364562963
+      ]
+    },
+    "week8_change": {
+      "printed": "0.03",
+      "ordinary_ANOVA_p": 0.004991546673279181,
+      "rounding_interval_p": [
+        0.0022427008169329894,
+        0.01026990695528966
+      ]
+    },
+    "week16_observed": {
+      "printed": "<0.01",
+      "ordinary_ANOVA_p": 0.28040728689362915,
+      "rounding_interval_p": [
+        0.2603635170064239,
+        0.3011640065874177
+      ]
+    },
+    "week16_change": {
+      "printed": "<0.01",
+      "ordinary_ANOVA_p": 4.892332951048995e-11,
+      "rounding_interval_p": [
+        1.14250739372661e-11,
+        1.960279687616148e-10
+      ]
+    }
+  },
+  "II_NPI_Table3_week16_positive_control": {
+    "printed": 0.99,
+    "ordinary_ANOVA_p": 0.9867276415696283,
+    "rounding_interval_p": [
+      0.9859260318214214,
+      0.9874953083993478
+    ]
+  },
+  "II_cibic_appendix3": {
+    "week8": {
+      "rounding_matches": 28,
+      "contingency_n_per_arm": [
+        57,
+        58,
+        57,
+        58
+      ],
+      "printed_p": 0.054,
+      "mismatches": [],
+      "percent_sum_as_printed": [
+        "99.99",
+        "100.01",
+        "100.00",
+        "100.00"
+      ],
+      "Pearson_all_nonzero_categories": {
+        "statistic": 13.175711123419834,
+        "df": 12,
+        "p": 0.35639971812623056
+      },
+      "Pearson_any_worsening_vs_other": {
+        "statistic": 3.0300011702246876,
+        "df": 3,
+        "p": 0.38702267596954315
+      }
+    },
+    "week16": {
+      "rounding_matches": 27,
+      "contingency_n_per_arm": [
+        57,
+        56,
+        58,
+        58
+      ],
+      "printed_p": 0.011,
+      "mismatches": [
+        {
+          "arm": "placebo (D)",
+          "category": "minimal worsening",
+          "count": 15,
+          "n": 58,
+          "printed_percent": "28.86",
+          "recalculated_percent": "25.86"
+        }
+      ],
+      "percent_sum_as_printed": [
+        "100.00",
+        "100.02",
+        "100.00",
+        "102.99"
+      ],
+      "Pearson_all_nonzero_categories": {
+        "statistic": 26.657589696629877,
+        "df": 15,
+        "p": 0.03165323693862568
+      },
+      "Pearson_any_worsening_vs_other": {
+        "statistic": 11.05740668766151,
+        "df": 3,
+        "p": 0.01141947162657189
+      }
+    }
+  },
+  "III_week26_continuous": {
+    "raw_test_minus_placebo": 3.14,
+    "raw_test_minus_active": 0.8,
+    "adjusted_test_minus_placebo_published": 3.35,
+    "unadjusted_head_to_head_t_upper_if_N_max_600": 1.7685846518290096,
+    "unadjusted_t_upper_including_rounding_if_N_max_600": 1.7923095678901302,
+    "two_sided_normal_p_lower_including_rounding": 0.07308339150519884,
+    "combined_n_boundary_normal_approx": 736.8782346325985,
+    "combined_n_boundary_normal_approx_rounding_favorable": 717.4991419540912
+  },
+  "III_responder_ordinary_count_sensitivity": {
+    "compatible_triples_total_at_most_600": 1906,
+    "min_n_each_arm_separately": [
+      135,
+      5,
+      46
+    ],
+    "nominal_omnibus_min_pearson_p_and_example_counts": [
+      1.7737883392864546e-07,
+      [
+        [
+          179,
+          281
+        ],
+        [
+          108,
+          270
+        ],
+        [
+          25,
+          46
+        ]
+      ]
+    ],
+    "nominal_omnibus_p_under_0_001_triples": 992,
+    "test_vs_active_best_case_pearson_two_sided_p_and_counts": [
+      0.021334543069556497,
+      [
+        172,
+        270
+      ],
+      [
+        175,
+        322
+      ]
+    ],
+    "test_n_candidates_under_200_per_arm": [
+      [
+        86,
+        135
+      ],
+      [
+        93,
+        146
+      ]
+    ],
+    "active_n_candidates_under_200_per_arm": [
+      [
+        25,
+        46
+      ],
+      [
+        50,
+        92
+      ],
+      [
+        75,
+        138
+      ],
+      [
+        100,
+        184
+      ]
+    ]
+  },
+  "III_domestic_coverage_ADR_conditional": {
+    "test_arm_common_n": [
+      [
+        357,
+        104,
+        1,
+        5
+      ]
+    ],
+    "common_n_pair_valid_combinations": [
+      {
+        "any_ADR_rates_as_count_n": [
+          [
+            104,
+            357
+          ],
+          [
+            19,
+            60
+          ],
+          [
+            43,
+            120
+          ]
+        ],
+        "total_for_comparisons": 537,
+        "three_arm_Pearson": {
+          "statistic": 1.9066994620080349,
+          "df": 2,
+          "p": 0.38544771238911785
+        },
+        "test_vs_active_Pearson": {
+          "statistic": 1.8919254844795077,
+          "df": 1,
+          "p": 0.1689849058820073
+        },
+        "test_vs_placebo_Pearson": {
+          "statistic": 0.15873175053993735,
+          "df": 1,
+          "p": 0.6903268571434491
+        }
+      },
+      {
+        "any_ADR_rates_as_count_n": [
+          [
+            104,
+            357
+          ],
+          [
+            38,
+            120
+          ],
+          [
+            43,
+            120
+          ]
+        ],
+        "total_for_comparisons": 597,
+        "three_arm_Pearson": {
+          "statistic": 1.918479349362418,
+          "df": 2,
+          "p": 0.3831841198329117
+        },
+        "test_vs_active_Pearson": {
+          "statistic": 1.8919254844795077,
+          "df": 1,
+          "p": 0.1689849058820073
+        },
+        "test_vs_placebo_Pearson": {
+          "statistic": 0.276054871812084,
+          "df": 1,
+          "p": 0.5992987300102723
+        }
+      }
+    ],
+    "conditions": "one binary patient count per percentage, common test-arm denominator, two-decimal percentages, positive n for all three arms, at most 600 overall"
+  }
+}

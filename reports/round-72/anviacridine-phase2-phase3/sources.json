@@ -1,0 +1,174 @@
+{
+  "version": "R72 / 2026-12-19 / 临床试验公开汇总",
+  "local_snapshots_note": "脚本可读取依法保存的公开原件；未随仓库分发期刊整篇或附件二进制。直接 PDF 访问若跳转阅读器，请用原刊入口。补件 doc URL 的目录版本可能变化；从原刊 Supplementary data 下载即可。",
+  "sources": [
+    {
+      "id": "II-article",
+      "kind": "primary_journal",
+      "title": "Xiao 等，Age and Ageing 46(5):767–773",
+      "doi": "10.1093/ageing/afx045",
+      "url": "https://academic.oup.com/ageing/article/46/5/767/3737184",
+      "related_url": "https://academic.oup.com/ageing/article-pdf/46/5/767/19650579/afx045.pdf",
+      "anchor": "摘要；Methods / Outcome measures，Results / Efficacy；印刷页 770 Discussion；771 表2、表3；772 结论",
+      "checks": [
+        "高剂量 3.5、2.1 出现在讨论；摘要与表2第16周的臂别另行核对",
+        "Table 3 对 NPI 的定位和 Week 16 change 原行"
+      ],
+      "snapshot": "刊方正文与正式 PDF 版面复核；公开稳定网址，固定成果不复制全文。"
+    },
+    {
+      "id": "II-pubmed",
+      "kind": "primary_abstract_via_NLM",
+      "title": "出版摘要 PMID 28419192",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28419192/",
+      "fetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28419192&retmode=xml",
+      "file": "ii-pm.xml",
+      "sha256": "0f36ba61794d19908faab9852a540997f558d59e9b6e12eb652974088729f869",
+      "anchor": "METHOD / RESULTS"
+    },
+    {
+      "id": "II-supp",
+      "kind": "primary_journal_attachment",
+      "title": "同刊补件，Appendix 1–3（原 .doc）",
+      "url": "https://academic.oup.com/ageing/article/46/5/767/3737184#supplementary-data",
+      "related_url": "https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/ageing/46/5/10.1093_ageing_afx045/3/afx045_aa-15-0854-File001.doc",
+      "file": "ii-supplement.doc",
+      "sha256": "8d619a8e95f4e5b266e7c9199795a532becf116d5cf75f692582a29268cd0419",
+      "anchor": "第1页16周 A/B/C vs D 的 FAS、PPS；第3页安慰剂栏轻度恶化",
+      "checks": [
+        "视觉定位：LibreOffice 转 PDF 第 3 页，pdftoppm -f 3 -l 3 -r 160 -png -singlefile；源 DOC 未编辑。"
+      ]
+    },
+    {
+      "id": "II-conference",
+      "kind": "primary_conference_report",
+      "title": "同Ⅱ期早期会议摘要 P4-308",
+      "doi": "10.1016/j.jalz.2015.08.138",
+      "url": "https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1016/j.jalz.2015.08.138",
+      "anchor": "Abstract / Results 的四随机组计数，Figure 1；各数字按摘要原样核"
+    },
+    {
+      "id": "II-registry",
+      "kind": "primary_registry",
+      "title": "NCT01569516",
+      "url": "https://clinicaltrials.gov/study/NCT01569516",
+      "fetch_url": "https://clinicaltrials.gov/api/v2/studies/NCT01569516",
+      "file": "ii-reg.json",
+      "sha256": "0f8f585861d0fdd43255577fe40af84ef1111be8c1b1fa9ff2d0646a4e75b974",
+      "anchor": "2012-04-09 最新发布的 outcomesModule / 主次及20周"
+    },
+    {
+      "id": "II-index",
+      "kind": "publisher_deposit_index",
+      "title": "Crossref 期刊作品元数据",
+      "url": "https://api.crossref.org/works/10.1093/ageing/afx045",
+      "fetch_url": "https://api.crossref.org/works/10.1093/ageing/afx045",
+      "file": "ii-cr.json",
+      "sha256": "ebc362ebb79fd5546829b935c0164405dafd3a6900ace6e9eca4caab48f82462",
+      "anchor": "当前关系字段与出版社 PDF 定位；这只是已登记关系范围"
+    },
+    {
+      "id": "CN-review",
+      "kind": "primary_for_chinese_dissem",
+      "title": "储超扬等，《生物化学与生物物理进展》",
+      "doi": "10.16476/j.pibb.2024.0007",
+      "url": "https://pibb.alljournals.cn/pibbcn/article/html/20240007",
+      "fetch_url": "https://pibb.alljournals.cn/pibbcn/article/pdf/20240007",
+      "file": "pibb.pdf",
+      "sha256": "175d1593485200120efbcf65cce3db0436f0bd5cce43e553e7802d6b1dcd870f",
+      "anchor": "印刷页1524（PDF第15页）正文；印刷页1527（PDF第18页）文献81"
+    },
+    {
+      "id": "III-registry",
+      "kind": "primary_registry",
+      "title": "OHAAS-III / NCT03283059",
+      "url": "https://clinicaltrials.gov/study/NCT03283059",
+      "fetch_url": "https://clinicaltrials.gov/api/v2/studies/NCT03283059",
+      "file": "iii-reg.json",
+      "sha256": "b585b2f8df6a225b48f1a8f7ffe9a19571aa1f73a2c81cb6bea63585154b3613",
+      "anchor": "2019-10-22 更新版；identificationModule.officialTitle / descriptionModule.briefSummary / designModule.designInfo.maskingInfo / outcomesModule"
+    },
+    {
+      "id": "III-registry-CN",
+      "kind": "registry_mirror_not_official",
+      "title": "中国登记 CTR20160973 的公开镜像",
+      "url": "https://www.pharnexcloud.com/data/lcsy_1b04bab5aeadf3cb61f15ba5d5b98b5e.html",
+      "fetch_url": "https://www.pharnexcloud.com/data/lcsy_1b04bab5aeadf3cb61f15ba5d5b98b5e.html",
+      "file": "ctriii-mirror.html",
+      "sha256": "2e6e02daa7e167938f6f7da789fedcf049ca7210a594e1f63f8e27f1a985079d",
+      "anchor": "实际入组人数 600；试验范围 国内试验；双盲"
+    },
+    {
+      "id": "III-disclosure-2023",
+      "kind": "primary_issuer_disclosure",
+      "title": "2023-48 III期揭盲结果",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-09-21/1217904992.PDF#page=3",
+      "fetch_url": "https://static.cninfo.com.cn/finalpage/2023-09-21/1217904992.PDF",
+      "file": "cn23.pdf",
+      "sha256": "b4c6fbd89b57b73f106f9c6dd4f3805ba58d8dd547504f3a7f3a202503e09a65",
+      "anchor": "PDF 第2–3页，随机 26周、单臂至54周；34家；2021年8月完成入组"
+    },
+    {
+      "id": "III-disclosure-2024",
+      "kind": "primary_issuer_disclosure",
+      "title": "2024-23 上市申请受理",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-08-30/1221045224.PDF#page=2",
+      "fetch_url": "https://static.cninfo.com.cn/finalpage/2024-08-30/1221045224.PDF",
+      "file": "cn24.pdf",
+      "sha256": "3558db35fd7e3e42a1d6e45160014768b55baeead80939c2c21920b25dec7528",
+      "anchor": "PDF 第2页受试者变化、模型比较、次要结局、26周安全、54周开放"
+    },
+    {
+      "id": "III-disclosure-2026",
+      "kind": "primary_issuer_disclosure",
+      "title": "2026-30 获药品注册证书",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-06-26/1225386817.PDF#page=3",
+      "fetch_url": "https://static.cninfo.com.cn/finalpage/2026-06-26/1225386817.PDF",
+      "file": "cn26.pdf",
+      "sha256": "8b414a0d65e6c2500c420e6d636fe63f14ff234738f277a673c86bebc17dcbfb",
+      "anchor": "PDF 第1页正式名称和适应证；第3–4页对照安全性与延长期措辞"
+    },
+    {
+      "id": "NMPA",
+      "kind": "primary_regulator_notice",
+      "title": "国家药监局批准琥珀酸安维吖啶片上市",
+      "url": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20260714102827193.html",
+      "related_url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/cxylqx/cxypxx/20260714102827193.html",
+      "anchor": "2026-07-14，通用名和核准适应证"
+    },
+    {
+      "id": "prior_public",
+      "kind": "novelty_context_only",
+      "title": "中国医药报：吉林省药监局助力创新药和医疗器械转化落地纪实",
+      "url": "https://bk.cnpharm.com/zgyyb/2026/07/25/325559.html",
+      "anchor": "第02版综述 2024 资料补充，仅作公开前史；与逐格冲突分别标记"
+    },
+    {
+      "id": "CN-medical-coverage",
+      "kind": "primary_for_domestic_medical_dissemination_secondary_for_III",
+      "title": "脑医汇 2026-08-24「风向标：琥珀酸安维吖啶片获NMPA批准上市」",
+      "url": "https://www.brainmed.com/info/detail?id=58814",
+      "anchor": "有效性结果第 1、3 项；安全性结果第 1 项：26周ADR 29.13%/31.67%/35.83%，试验药严重ADR 0.28%、因ADR脱落1.40%"
+    }
+  ],
+  "overlap_search": {
+    "date": "2026-12-19",
+    "databases": [
+      "Age and Ageing/Crossref",
+      "PubPeer",
+      "Blacklight",
+      "Metascience Observatory",
+      "通用公开索引"
+    ],
+    "queries": [
+      "10.1093/ageing/afx045 correction erratum retraction",
+      "octohydroaminoacridine 2017 site:pubpeer.com",
+      "octohydroaminoacridine site:blacklight.science",
+      "octohydroaminoacridine site:metascienceobservatory.org",
+      "octohydroaminoacridine CIBIC 28.86 corrigendum",
+      "octohydroaminoacridine high dose 3.5 analysis error",
+      "NCT01569516 NCT03283059 CTR20160973 质疑 统计 更正"
+    ],
+    "scope": "可公开索引材料，精确事项与泛审批或资料评论分别核。"
+  }
+}

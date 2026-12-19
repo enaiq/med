@@ -7,6 +7,8 @@
 | [肾透明细胞癌数字病理 HA-MIL](kirc-ha-mil/report.md) | TCGA 分级归档、图 4 的测试分母和五次配对检验区间。 |
 | [肛门鳞癌前病变证据](anal-hsil-evidence/report-zh.md) | 原部位与任何部位复发、国内共识引文、期刊勘误及筛查年龄来源。 |
 | [食管鳞癌 pCR 外验与特征表](sttt-escc-pcr-threshold/REPORT.md) | 分开验证 AUC 与原训练阈值，核对内部两处错配及补表连续缺号。 |
+| [琥珀酸安维吖啶随机试验证据](anviacridine-phase2-phase3/report-zh.md) | Ⅱ期高低剂量结果、NPI 主次结局、Ⅲ期登记盲法和对照口径。 |
+| [复旦肾肿瘤数字病理区间补证](rcc-fullstack-intervals/report.md) | 三组区间端点与邻项一致；图 2、整数分母及附表 6 反序核查。 |
 
 ## 证据边界
 
