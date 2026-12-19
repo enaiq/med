@@ -1,0 +1,232 @@
+{
+  "AMES": {
+    "author_abstract": {
+      "FP": [
+        20
+      ],
+      "TN": [
+        79
+      ],
+      "TP": [
+        37
+      ]
+    },
+    "domestic_consensus": {
+      "FP": [
+        11
+      ],
+      "TN": [
+        88
+      ],
+      "TP": [
+        37
+      ]
+    }
+  },
+  "BABRI": {
+    "CI_halfwidth_upper_bound": 0.020092414371548198,
+    "if_unweighted_independent_Delong_on_pooled_11466": true,
+    "published_CI_halfwidth_minimum": 0.0585,
+    "variance_SD_upper_bound": 0.010251420194470206
+  },
+  "EOmciSS": {
+    "TM_Acc6_conditional_log_Wald": {
+      "P_from_lower_side": 0.4700272511620861,
+      "P_from_upper_side": 0.0812597764065937,
+      "geometric_CI_center": 1.4399553118065853,
+      "implied_lower_given_upper_and_OR": 0.8016151510271687,
+      "implied_upper_given_lower_and_OR": 730.511719077568,
+      "printed_OR": 5.903
+    },
+    "education_exact_6": {
+      "excluded_by_article_main": true,
+      "excluded_by_author_flow_figure": true,
+      "excluded_by_author_supplement_prose": false,
+      "included_by_domestic_print": true
+    },
+    "flow": [
+      1584,
+      1081,
+      827,
+      248
+    ],
+    "holdout_table": [
+      {
+        "FN": 11,
+        "FP": 26,
+        "TN": 149,
+        "TP": 62,
+        "negative_n": 175,
+        "positive_n": 73
+      }
+    ],
+    "naive_all_827_table": []
+  },
+  "SCS": {
+    "conditional_CI_diagnostic": {
+      "CI_upper_lower_bound": 0.8541962065878548,
+      "DeLong_SD_lower_bound": 0.008518629280717541,
+      "case_negative_score_influence_cap": 0.6714285714285714,
+      "control_positive_score_influence_cap": 0.7927927927927928,
+      "equal_tail_normal_Delong_only": true,
+      "printed_upper_max_before_rounding": 0.845
+    },
+    "enumeration": {
+      "labelled_AD": {
+        "actual_rates": {
+          "LR_unrounded": "1540/93",
+          "LR_using_printed": 16.418181818181818,
+          "NPV": 0.985781990521327,
+          "PPV": 0.7,
+          "Se": 0.9032258064516129,
+          "Sp": 0.9454545454545454
+        },
+        "all_at_most_N": [
+          {
+            "FN": 3,
+            "FP": 12,
+            "TN": 205,
+            "TP": 28,
+            "negative_n": 217,
+            "positive_n": 31
+          },
+          {
+            "FN": 3,
+            "FP": 12,
+            "TN": 206,
+            "TP": 28,
+            "negative_n": 218,
+            "positive_n": 31
+          },
+          {
+            "FN": 3,
+            "FP": 12,
+            "TN": 207,
+            "TP": 28,
+            "negative_n": 219,
+            "positive_n": 31
+          },
+          {
+            "FN": 3,
+            "FP": 12,
+            "TN": 208,
+            "TP": 28,
+            "negative_n": 220,
+            "positive_n": 31
+          }
+        ],
+        "complete_clinical_group_partitions": [
+          {
+            "FN": 3,
+            "FP": 12,
+            "TN": 208,
+            "TP": 28,
+            "negative_complete_groups": [
+              "NC",
+              "SCD",
+              "MCI"
+            ],
+            "negative_n": 220,
+            "positive_complete_groups": [
+              "AD"
+            ],
+            "positive_n": 31
+          }
+        ],
+        "full_N": [
+          {
+            "FN": 3,
+            "FP": 12,
+            "TN": 208,
+            "TP": 28,
+            "negative_n": 220,
+            "positive_n": 31
+          }
+        ]
+      },
+      "labelled_MCI": {
+        "actual_rates": {
+          "LR_unrounded": "6160/2553",
+          "LR_using_printed": 2.4103343465045595,
+          "NPV": 0.8034188034188035,
+          "PPV": 0.6567164179104478,
+          "Se": 0.7927927927927928,
+          "Sp": 0.6714285714285714
+        },
+        "all_at_most_N": [
+          {
+            "FN": 12,
+            "FP": 24,
+            "TN": 49,
+            "TP": 46,
+            "negative_n": 73,
+            "positive_n": 58
+          },
+          {
+            "FN": 23,
+            "FP": 46,
+            "TN": 94,
+            "TP": 88,
+            "negative_n": 140,
+            "positive_n": 111
+          }
+        ],
+        "complete_clinical_group_partitions": [
+          {
+            "FN": 23,
+            "FP": 46,
+            "TN": 94,
+            "TP": 88,
+            "negative_complete_groups": [
+              "NC",
+              "SCD"
+            ],
+            "negative_n": 140,
+            "positive_complete_groups": [
+              "MCI",
+              "AD"
+            ],
+            "positive_n": 111
+          }
+        ],
+        "full_N": [
+          {
+            "FN": 23,
+            "FP": 46,
+            "TN": 94,
+            "TP": 88,
+            "negative_n": 140,
+            "positive_n": 111
+          }
+        ]
+      }
+    },
+    "nested_cutoffs": {
+      "ad_broad_range": [
+        28,
+        31
+      ],
+      "conditional_on_same_score_same_people": true,
+      "mci_only_Se_range": [
+        0.7125,
+        0.75
+      ],
+      "mci_only_TP_range": [
+        57,
+        60
+      ],
+      "nc_only_Sp_outer_range": [
+        0.5306122448979591,
+        0.9591836734693877
+      ],
+      "positive_at_broad": 134,
+      "positive_at_strict": 40
+    },
+    "published_samples": {
+      "AD": 31,
+      "MCI": 80,
+      "NC": 98,
+      "SCD": 42
+    }
+  }
+}

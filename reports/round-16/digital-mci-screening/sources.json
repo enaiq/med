@@ -1,0 +1,26 @@
+{
+  "audit_date_utc":"2026-12-19",
+  "files":[
+    {"filename":"consensus.pdf","url":"https://medtion-image.medtion.com/uploads/1/file/public/202504/20250418154109_54bub3uvdi.pdf","sha256":"09d3ca74b52e5c4ae17f28de40b40e7f80105f928a51bcfde9d35e45be9c54b8","locators":"中华老年医学杂志 44(3):238起；DOI 10.3760/cma.j.issn.0254-9026.2025.03.002。PDF p4–5 印刷241–242（推荐4、6、7），PDF p6 印刷243（表2），PDF p10–12参考文献[41,43,68,69,70]。p6 可用 pdftoppm -f 6 -l 6 -scale-to 1400 -png consensus.pdf consensus-table。"},
+    {"filename":"eo-main.pdf","url":"https://pmc-oa-opendata.s3.amazonaws.com/PMC9926348.1/PMC9926348.1.pdf","alternate_same_bytes":"https://ira.lib.polyu.edu.hk/bitstream/10397/105909/1/Wu_Effective_Test_EOmciSS.pdf","sha256":"edfaf22f6dd48676aa992eb93a69c9649fc3b5eadd2cfb57e89f81e4f2674c31","locator":"Wu et al., 10.2196/40858。p3组别及196例教育边界；p6 70/30拆分；p10表3；p11及图5留出验证"},
+    {"filename":"eo-xml","url":"https://pmc-oa-opendata.s3.amazonaws.com/PMC9926348.1/PMC9926348.1.xml","sha256":"4e28ae9247486614cf111b29f9d0b26f943d4a9e593f5df79813a7a729861da8","locator":"原刊JATS：正文、训练回归表3、辅助附件名"},
+    {"filename":"eo-flow.docx","url":"https://pmc-oa-opendata.s3.amazonaws.com/PMC9926348.1/jmir_v25i1e40858_app1.docx","sha256":"1b9a8ffe0d7be8dc091812c9732118dd7cd17c7af660095766c5610773ce75e9","locator":"Multimedia Appendix 1，正文城市和 less than six years；word/media/image1.png 流图(623×428)写 Fuzhou、Education period <7 years、n=196。可用 unzip -p eo-flow.docx word/media/image1.png > flow.png。","image_sha256":"073abfd91a1732cf31200d2e2fe7942b9c21507b9357b60a6bc440976505c3b8"},
+    {"filename":"upstream-pubmed.xml","url":"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=37482999,36633098,33493465&retmode=xml","sha256_at_capture":"e61293ecac1e42ee21adefe25ab40dddf3a7f17fb126f7e141f475730d55b85c","locator":"NCBI官方综合记录；随书目更新字节可能变。三个公开首发摘要 Methods/Results。"}
+  ],
+  "publications":[
+    {"id":"Domestic2025","doi":"10.3760/cma.j.issn.0254-9026.2025.03.002","url":"https://cs.medjournals.cn/cn/zhlnyxzz/toc/65548","link_role":"中华老年医学杂志原刊期次目录；表2以原版PDF为准"},
+    {"id":"SCS","doi":"10.3233/JAD-230277","PMID":37482999,"url":"https://pubmed.ncbi.nlm.nih.gov/37482999/","publisher":"https://journals.sagepub.com/doi/10.3233/JAD-230277","locator":"共识[43]；Abstract/Methods和Results；MCI与AD总分ROC及公开组数。可复核证据止于作者正式摘要和国内原印表。"},
+    {"id":"AMES","doi":"10.1177/10731911221144774","PMID":36633098,"url":"https://pubmed.ncbi.nlm.nih.gov/36633098/","publisher":"https://journals.sagepub.com/doi/10.1177/10731911221144774","locator":"共识[69]；MCI vs NC三个性能参数（AUC .88、Se 86%、Sp 80%）与另列 obj-SCD；正式摘要可验证"},
+    {"id":"BABRI","doi":"10.1016/j.jamda.2020.12.024","PMID":33493465,"url":"https://pubmed.ncbi.nlm.nih.gov/33493465/","publisher":"https://www.sciencedirect.com/science/article/pii/S1525861020310914","locator":"共识[41]；Abstract Results 分开 SCREEN 0.730 与 ASSESS 0.906两阶段"},
+    {"id":"EOmciSS","doi":"10.2196/40858","PMID":36716081,"url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9926348/","publisher":"https://www.jmir.org/2023/1/e40858/","locator":"共识[70]；p4、p6、p10–12及补充App 1"}
+  ],
+  "novelty":{
+    "queries":"四源 DOI 和国内共识号码；独立检索 DOI、特定 ROC 计数、Table 2/教育、TM-Acc6异常，配 correction/erratum/corrigendum/勘误/PubPeer",
+    "snapshots":[
+      {"url":"https://blacklight.science/posts/papers-report-rng-data/","snapshot_sha256":"881ae7176cd65bd6a35f87903e0f42fa63bbe93cda2d1995ea144f9fd96b154b","identifier_hits":0},
+      {"url":"https://blacklight.science/posts/papers-report-rng-data/","artifact":"public linked CSV","snapshot_sha256":"5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d","identifier_hits":0},
+      {"url":"https://science.caseyhandmer.com/alzheimers/","snapshot_sha256":"ff165e7cd8e96822d208cd2d8ee2608e6bd76288196fdb1f319be042fd31a414","identifier_hits":0},
+      {"url":"https://metascienceobservatory.org/scaling-forensic-metascience/findings","snapshot_sha256":"f29d63549987828a5f0b2e8082d798e3d1b1d2fd11e98e497136a29f41fcc529","identifier_hits":0}
+    ]
+  }
+}

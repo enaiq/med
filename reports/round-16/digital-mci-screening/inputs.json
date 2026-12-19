@@ -1,0 +1,42 @@
+{
+  "audit_date_utc":"2026-12-19",
+  "SCS":{
+    "published_clinical_groups":{"NC":98,"SCD":42,"MCI":80,"AD":31},
+    "rows":{
+      "labelled_MCI":{"Se":"0.793","Sp":"0.671","PPV":"0.657","NPV":"0.803","LR+":"2.41","AUC":"0.838"},
+      "labelled_AD":{"Se":"0.903","Sp":"0.945","PPV":"0.700","NPV":"0.986","LR+":"16.42","AUC":"0.921"}
+    },
+    "consensus_AUC_print":"0.84",
+    "consensus_CI_print":["0.79","0.84"],
+    "consensus_SeSp_print":["0.79","0.67"]
+  },
+  "AMES":{
+    "groups":{"MCI":43,"SCD":29,"obj_SCD":18,"NC":99},
+    "name_printed_in_consensus":"AMSE",
+    "pubmed_MCI_vs_NC":{"AUC":"0.88","Se_pct":"86","Sp_pct":"80"},
+    "pubmed_objSCD_vs_NC":{"AUC":"0.78","Se_pct":"89","Sp_pct":"63"},
+    "consensus_MCI":{"AUC":"0.879","CI":["0.825","0.934"],"Se_pct":"86.05","Sp_pct":"88.89"}
+  },
+  "EOmciSS":{
+    "app_site":"Fuzhou",
+    "app_initial":1584,
+    "app_precomplete_excluded":[151,202,150],
+    "app_precomplete_202_components":[13,29,116,7,37],
+    "completed":1081,
+    "postcomplete_excluded":[196,58],
+    "training_group":{"NCF":402,"MCI":177},
+    "holdout_group":{"NCF":175,"MCI":73},
+    "whole_analysis":{"NCF":577,"MCI":250},
+    "test_7_90":{"Se":"0.849","Sp":"0.851","AUC":"0.912","CI":["0.868","0.955"]},
+    "consensus_schooling":"at least 6",
+    "article_excludes_schooling":"<=6",
+    "supp_figure_excludes_schooling":"<7",
+    "supp_prose_excludes_schooling":"<6",
+    "table3_TM_Acc6":{"Beta":1.776,"OR":5.903,"CI":[0.0477,43.469],"P":0.47}
+  },
+  "BABRI":{
+    "consensus_pooled":{"MCI":2367,"control":9099},
+    "source_SCREEN":{"AUC":"0.730","CI":["0.671","0.789"],"Se":"0.630","Sp":"0.780"},
+    "source_ASSESS":{"AUC":"0.906","CI":["0.894","0.917"],"Se":"0.809","Sp":"0.854"}
+  }
+}
