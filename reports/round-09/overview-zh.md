@@ -8,6 +8,7 @@
 | CLEAR-AD 与国内血液标志物指南 | 公开表 30 个双截断值均有唯一整数解，实测两侧均低于所标 90% 或 95% 目标；指南实际所引有症状组的六项低阈值也可锁定。另有固定阈值三行的低侧计数差。 | [作者原工作簿](https://ars.els-cdn.com/content/image/1-s2.0-S2095927326008844-mmc2.xlsx) · [分案](clear-ad-thresholds/report-zh.md) · [复算](clear-ad-thresholds/results.json) |
 | 结直肠癌公开验证来源 | hLife 的四个相关验证标签合计 519 条行，按公开随访至多 234 个独立病例；以父系列替代该组后原首选模型降至第 5。JUSTC 图示 415，公开癌症随访拼接上限 409。 | [hLife 原刊](https://www.sciopen.com/article/10.1016/j.hlife.2025.02.001) · [分案](crc-validation-lineage/report-zh.md) · [复算](crc-validation-lineage/results.json) |
 | CSOmap 肝癌成像的配对数 | 图 5a 显示 21 个命名类对，直接读图的秩相关约 .405，放宽读图误差后上界 .464，图印 .54。改变一个零点的排序并使每点重复两次，可同时逼近所刊相关和 P 值。 | [出版社原图](https://www.nature.com/articles/s41422-020-0353-2/figures/5) · [分案](csomap-hcc-pairing/report-zh.md) · [复算](csomap-hcc-pairing/results.json) |
+| 食管鳞癌 miR-515-3p 生存图 | 正式图与 PDF 的高低组 50% 交点约 73.1／14.4 月；正文写 57.0／22.4。肿瘤高表达图约 20、表 21、正文 22 例；癌旁高表达比例吻合 32/70。 | [正式图 1](https://www.nature.com/articles/s41392-020-00275-8/figures/1) · [分案](mir515-escc-survival/report-zh.md) · [复算](mir515-escc-survival/results.json) |
 
 ## 证据边界
 
