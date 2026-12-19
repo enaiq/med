@@ -1,0 +1,441 @@
+{
+  "checked_utc_date": "2026-12-19",
+  "sources": [
+    {
+      "id": "cn_vci_official",
+      "type": "html",
+      "filename": "vci_official.html",
+      "url": "https://cmab.yiigle.com/uploads/guide_html/6637.html",
+      "checks": [
+        {
+          "name": "prevention text",
+          "tokens": [
+            "降低MCI及痴呆的发生率",
+            "强化降压治疗",
+            "10.1001/jama.2018.21442"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_vci_cma_jats_reference",
+      "type": "jats",
+      "filename": "vci.html",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn112137-20240501-01024",
+      "checks": [
+        {
+          "name": "reference 55",
+          "scope": "R55",
+          "tokens": [
+            "Williamson",
+            "10.1001/jama.2018.21442"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_vci_pdf",
+      "type": "pdf",
+      "filename": "vci.pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202407/20240703163414_h5t3h33yxv.pdf",
+      "checks": [
+        {
+          "name": "relevant text",
+          "page": 8,
+          "tokens": [
+            "降低 MCI 及痴呆的发生率"
+          ]
+        },
+        {
+          "name": "reference 55",
+          "page": 12,
+          "tokens": [
+            "Williamson",
+            "10.1001/jama.2018.21442"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cma_cardiac_consensus_positive_control",
+      "type": "pdf",
+      "filename": "heart2023.pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202309/20230920101510_23odo72fcn.pdf",
+      "official_bibliography": "https://doi.org/10.3760/cma.j.cn112148-20230220-00096",
+      "checks": [
+        {
+          "name": "separate three endpoints",
+          "page": 7,
+          "tokens": [
+            "SPRINT",
+            "可以降低 MCI 风险或 MCI 与痴呆的复合事件风险",
+            "但不能降低痴呆的风险"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprint_mind_2019_original_abstract",
+      "type": "xml",
+      "filename": "sprint19.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30688979&retmode=xml",
+      "checks": [
+        {
+          "name": "publication and outcomes",
+          "tokens": [
+            "10.1001/jama.2018.21442",
+            "149 participants",
+            "176",
+            "0.83; 95% CI, 0.67-1.04",
+            "0.81; 95% CI, 0.69-0.95",
+            "0.85; 95% CI, 0.74-0.97"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprint_mind_table_2",
+      "type": "manual",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2723256",
+      "locator": "Table 2: cases, person-years, HR and exact printed P per outcome."
+    },
+    {
+      "id": "sprint_mind_extension_original_abstract",
+      "type": "xml",
+      "filename": "sprint25.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39819096&retmode=xml",
+      "checks": [
+        {
+          "name": "original extension final estimates",
+          "tokens": [
+            "10.1212/WNL.0000000000213334",
+            "248 participants",
+            "293 participants",
+            "0.86; 95% CI, 0.72–1.02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprint_mind_extension_table3",
+      "type": "manual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11737843/",
+      "locator": "Table 3 original and longer cognitive follow-up; probable dementia row, follow-up median 6.9 years."
+    },
+    {
+      "id": "sprint_mind_2025_correction",
+      "type": "manual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289380/",
+      "locator": "Publisher correction adjusts the right panel y-axis label in SPRINT extension Figure 3; distinct from CRHCP Figure 3 and the 2024 guideline."
+    },
+    {
+      "id": "crhcp_primary_abstract",
+      "type": "html",
+      "filename": "he.html",
+      "url": "https://www.nature.com/articles/s41591-025-03616-8",
+      "checks": [
+        {
+          "name": "phase 3 abstract",
+          "tokens": [
+            "33,995 individuals",
+            "We randomly assigned 163 villages",
+            "diastolic BP goal of <80",
+            "Over 48 months",
+            "0.76 to 0.95",
+            "0.0035",
+            "NCT03527719"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crhcp_fig1_download",
+      "type": "png",
+      "filename": "hefig1.png",
+      "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41591-025-03616-8/MediaObjects/41591_2025_3616_Fig1_HTML.png",
+      "dimensions_px": [
+        1200,
+        746
+      ],
+      "locator": "Both branches: recruited 17,407 / 16,588, lost 1,435 / 1,516, completed 48 months 15,972 / 15,072."
+    },
+    {
+      "id": "crhcp_fig3_download",
+      "type": "png",
+      "filename": "hefig3.png",
+      "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41591-025-03616-8/MediaObjects/41591_2025_3616_Fig3_HTML.png",
+      "dimensions_px": [
+        1200,
+        1728
+      ],
+      "locator": "Visually review panels a,b headers and first rows. b uses dementia patients in header, caption identifies CIND. Both continuous cutpoints shown."
+    },
+    {
+      "id": "crhcp_fig3_caption",
+      "type": "manual",
+      "url": "https://www.nature.com/articles/s41591-025-03616-8/figures/3",
+      "locator": "Panel a all-cause dementia and panel b CIND; interaction Bonferroni and model."
+    },
+    {
+      "id": "crhcp_fig3_xlsx",
+      "type": "xlsx",
+      "filename": "hefig3.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03616-8/MediaObjects/41591_2025_3616_MOESM4_ESM.xlsx",
+      "cells": {
+        "E3": "668/14541",
+        "G3": "734/13594",
+        "K3": "3.537659247744844E-3",
+        "M3": "2.2933436073673097E-2",
+        "B18": "FakeASCVD>=41.4",
+        "E18": "350/ 3489",
+        "G18": "348/ 3157",
+        "A22": "MCI",
+        "E23": "2506/14541",
+        "G23": "2808/13594",
+        "B38": "FakeASCVD>=23.2"
+      }
+    },
+    {
+      "id": "crhcp_table1_baseline",
+      "type": "html",
+      "filename": "hetable1.html",
+      "url": "https://www.nature.com/articles/s41591-025-03616-8/tables/1",
+      "checks": [
+        {
+          "name": "baseline ASCVD moments and group totals",
+          "tokens": [
+            "17,407",
+            "16,588",
+            "Mean 10-year risk for atherosclerotic CVD",
+            "14.7 (11.9)",
+            "14.5 (11.6)",
+            "cluster effects of villages and stratifying"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crhcp_table2_bp",
+      "type": "html",
+      "filename": "hetable2.html",
+      "url": "https://www.nature.com/articles/s41591-025-03616-8/tables/2",
+      "checks": [
+        {
+          "name": "48 months and pressure-control goals",
+          "tokens": [
+            "48-month follow-up",
+            "127.6",
+            "147.7",
+            "72.6",
+            "81.0",
+            "67.7%",
+            "15.0%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crhcp_table3_primary",
+      "type": "html",
+      "filename": "hetable3.html",
+      "url": "https://www.nature.com/articles/s41591-025-03616-8/tables/3",
+      "checks": [
+        {
+          "name": "primary versus CIND",
+          "tokens": [
+            "All-cause dementia 668 4.59% 734 5.40%",
+            "0.85 (0.76, 0.95) 0.0035 0.88 (0.79, 0.98) 0.023",
+            "CIND 2,506 17.2% 2,808 20.7%",
+            "Composite outcome of dementia and CIND 3,174",
+            "3,542",
+            "Death from all causes 1,269"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crhcp_supp_file",
+      "type": "pdf",
+      "filename": "he_supp1.pdf",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03616-8/MediaObjects/41591_2025_3616_MOESM1_ESM.pdf",
+      "checks": [
+        {
+          "name": "S3 (printed p9), CRHCP interval/P pairs",
+          "page": 10,
+          "tokens": [
+            "All-cause dementia 0.85 (0.77, 0.92) <0.0001 0.88 (0.81, 0.95) <0.0001",
+            "Cognitive impairment no dementia 0.85 (0.81, 0.88) <0.0001",
+            "Death from all causes 0.87 (0.81, 0.94) <0.0001 0.88 (0.82, 0.95) <0.0001"
+          ]
+        },
+        {
+          "name": "S4 (printed p10), pattern-mixture",
+          "page": 11,
+          "tokens": [
+            "All-cause dementia 0.86 (0.78, 0.95) <0.0001 0.89 (0.80, 0.98) <0.0001",
+            "Death from all causes 0.87 (0.80, 0.94) <0.0001 0.88 (0.82, 0.94) <0.0001"
+          ]
+        },
+        {
+          "name": "S5 (printed p11), cognitive denominators",
+          "page": 12,
+          "tokens": [
+            "14,541",
+            "13,594"
+          ]
+        },
+        {
+          "name": "S7 (printed p13), CRHCP meta denominator",
+          "page": 14,
+          "tokens": [
+            "668/15,972",
+            "734/15,072",
+            "0.85 (0.76 to 0.95)",
+            "0.0035"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crhcp_public_registry_json",
+      "type": "registry",
+      "filename": "reg.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03527719",
+      "checks": [
+        {
+          "name": "different stages and 48-month primary dementia",
+          "module": "outcomesModule",
+          "tokens": [
+            "Primary Outcome of Phase 1: Hypertension control rate",
+            "Primary Outcome of Phase 2: Composite cardiovascular disease outcome",
+            "Primary Outcome of Phase 3: All-cause dementia",
+            "48 months after baseline",
+            "Secondary Outcome of Extension Study: All-cause dementia",
+            "Year 7 after baseline"
+          ]
+        },
+        {
+          "name": "2018 dates and later record update",
+          "module": "statusModule",
+          "tokens": [
+            "2018-05-08",
+            "2018-05-17",
+            "2025-12-18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crhcp_2021_original_design",
+      "type": "xml",
+      "filename": "orig21.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33605981&retmode=xml",
+      "checks": [
+        {
+          "name": "two original phase outcomes",
+          "tokens": [
+            "at 18 months in phase 1",
+            "36 months in phase 2",
+            "NCT03527719"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crhcp_previous_report_extension",
+      "type": "manual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11195599/",
+      "locator": "Methods / Study Design: decision before end of phase 2 in October 2021; 48 months and cognition."
+    },
+    {
+      "id": "crhcp_esc_seven_year_congress",
+      "type": "manual",
+      "url": "https://www.escardio.org/news/press/press-releases/long-term-intensive-blood-pressure-control-reduces-dementia-risk",
+      "locator": "Four active years plus three observational years; dementia 8.85% vs 10.55%, adjusted RR 0.85 (0.78–0.91)."
+    },
+    {
+      "id": "china_cdc_reprint",
+      "type": "manual",
+      "url": "https://literature.chinacdc.cn/xuekefuwu/gonggongweishengxueshuredianzhuiz/202505/t20250512_306697.html",
+      "locator": "2025-05-12; recruitment paragraph 48个月; BP text, caption and dementia result use 48周; reference [4] identifies He et al."
+    },
+    {
+      "id": "bproad_cognitive_2026_original_pubmed",
+      "type": "xml",
+      "filename": "bproad.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43020520&retmode=xml",
+      "checks": [
+        {
+          "name": "direct trial comparator",
+          "tokens": [
+            "12 434",
+            "747 participants",
+            "783 participants",
+            "0.96, 95% confidence interval (CI) 0.86 to 1.06; P=0.38",
+            "10.1136/bmj-2026-101209"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bproad_original_tables_and_citations",
+      "type": "manual",
+      "url": "https://www.bmj.com/content/395/bmj-2026-101209?tab=article-alert",
+      "locator": "Introduction refs 3,6 cite CRHCP and SPRINT-MIND; Fig 1, Tables 2,4 separate baseline, dementia/CIND and MRI. BPROAD adjudicates MCI, not CRHCP CIND."
+    },
+    {
+      "id": "crhcp_crossmark",
+      "type": "html",
+      "filename": "he_cross.html",
+      "url": "https://crossmark.crossref.org/dialog/?doi=10.1038%2Fs41591-025-03616-8",
+      "checks": [
+        {
+          "name": "publisher current version",
+          "tokens": [
+            "Document is current",
+            "10.1038/s41591-025-03616-8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "published_limitation_context",
+      "type": "manual",
+      "url": "https://academic.oup.com/eurheartj/article/46/46/5098/8258643",
+      "locator": "The published comment already notes clinical cognition assessments only at end of trial; not represented as novel."
+    },
+    {
+      "id": "blacklight",
+      "type": "catalogue",
+      "filename": "blackcsv",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv"
+    },
+    {
+      "id": "handmer",
+      "type": "catalogue",
+      "filename": "handmer",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "id": "metascience",
+      "type": "catalogue",
+      "filename": "metascience",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
+    }
+  ],
+  "catalogue_queries": [
+    "10.3760/cma.j.cn112137-20240501-01024",
+    "10.1038/s41591-025-03616-8",
+    "NCT03527719",
+    "Blood pressure reduction and all-cause dementia",
+    "中国血管性认知障碍诊治指南（2024版）"
+  ],
+  "manual_search_queries": [
+    "site:pubpeer.com CRHCP 10.1038/s41591-025-03616-8 He",
+    "site:pubpeer.com 10.3760/cma.j.cn112137-20240501-01024 SPRINT-MIND",
+    "10.1038/s41591-025-03616-8 correction supplement pattern-mixture 0.89",
+    "10.1038/s41591-025-03616-8 Figure 3 header patients dementia CIND",
+    "中国血管性认知障碍诊治指南 2024 降低MCI及痴呆的发生率 更正",
+    "中国农村高血压控制项目 48周 痴呆 668 734 更正"
+  ]
+}

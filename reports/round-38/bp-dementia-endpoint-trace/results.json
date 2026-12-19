@@ -1,0 +1,652 @@
+{
+  "ascvd_same_unweighted_scale_conditional": [
+    {
+      "max_number_at_threshold_if_unweighted": 2923,
+      "max_share_at_or_above_threshold_percent_if_unweighted": 16.793132340619447,
+      "min_observed_share_using_all_enrolled_as_denominator_percent": 20.04366059631183,
+      "min_sd_points_if_all_enrolled_and_same_scale": 13.318143968227792
+    },
+    {
+      "max_number_at_threshold_if_unweighted": 2636,
+      "max_share_at_or_above_threshold_percent_if_unweighted": 15.893262291962468,
+      "min_observed_share_using_all_enrolled_as_denominator_percent": 19.03183023872679,
+      "min_sd_points_if_all_enrolled_and_same_scale": 12.99325346264882
+    }
+  ],
+  "crhcp": {
+    "completed_followup_total": 31044,
+    "crude_dementia_with_same_cases_under_three_denominators": {
+      "cognitive_outcome": {
+        "naive_risk_ratio": 0.8508115828456115,
+        "percent": [
+          4.59390688398322,
+          5.3994409298219805
+        ]
+      },
+      "completed_followup": {
+        "naive_risk_ratio": 0.8587999025542656,
+        "percent": [
+          4.182319058352117,
+          4.86995753715499
+        ]
+      },
+      "randomized": {
+        "naive_risk_ratio": 0.8672623638365285,
+        "percent": [
+          3.8375366231975643,
+          4.424885459368218
+        ]
+      }
+    },
+    "crude_missing_outcome_extreme_unconditional_sensitivity_pp": [
+      -18.636541023293873,
+      15.877291825632067
+    ],
+    "dementia_cind_sum_reproduces_composite": true,
+    "enrolled_total": 33995,
+    "figure3_a_and_b_use_distinct_numerators": true,
+    "followup_minus_cognitive_data": [
+      1431,
+      1478
+    ],
+    "followup_share_percent": [
+      91.75619003849026,
+      90.86086327465638
+    ],
+    "main_table3_p_positive_control": [
+      {
+        "exact_p_compatible": true,
+        "log_wald_p_bounds": [
+          0.0026177920148425502,
+          0.006371518502774431
+        ],
+        "printed_p": 0.0035,
+        "row": "table3_unadjusted_dementia",
+        "source_exact_p": 0.003537659247744844
+      },
+      {
+        "exact_p_compatible": true,
+        "log_wald_p_bounds": [
+          0.014436015599664814,
+          0.026350907804014664
+        ],
+        "printed_p": 0.023,
+        "row": "table3_adjusted_dementia",
+        "source_exact_p": 0.022933436073673097
+      }
+    ],
+    "observed_cognitive_outcome_total": 28135,
+    "observed_cognitive_share_percent": [
+      83.53535933819728,
+      81.95080781287677
+    ],
+    "randomized_minus_cognitive_data": [
+      2866,
+      2994
+    ]
+  },
+  "figure3_cutpoint_case_balance": {
+    "age": {
+      "cind": {
+        "case_count_high": 2671,
+        "case_count_low": 2643,
+        "cutpoint": 67,
+        "share_of_cases_high_percent": 50.26345502446368
+      },
+      "dementia": {
+        "case_count_high": 772,
+        "case_count_low": 630,
+        "cutpoint": 69,
+        "share_of_cases_high_percent": 55.0641940085592
+      }
+    },
+    "ascvd_10y_risk": {
+      "cind": {
+        "case_count_high": 2643,
+        "case_count_low": 2638,
+        "cutpoint": 23.2,
+        "share_of_cases_high_percent": 50.04733951903049
+      },
+      "dementia": {
+        "case_count_high": 698,
+        "case_count_low": 700,
+        "cutpoint": 41.4,
+        "share_of_cases_high_percent": 49.92846924177396
+      }
+    },
+    "bmi": {
+      "cind": {
+        "case_count_high": 2649,
+        "case_count_low": 2650,
+        "cutpoint": 25.3,
+        "share_of_cases_high_percent": 49.99056425740706
+      },
+      "dementia": {
+        "case_count_high": 695,
+        "case_count_low": 705,
+        "cutpoint": 24.6,
+        "share_of_cases_high_percent": 49.642857142857146
+      }
+    },
+    "fasting_glucose": {
+      "cind": {
+        "case_count_high": 2670,
+        "case_count_low": 2643,
+        "cutpoint": 101.6,
+        "share_of_cases_high_percent": 50.254093732354605
+      },
+      "dementia": {
+        "case_count_high": 705,
+        "case_count_low": 697,
+        "cutpoint": 101.3,
+        "share_of_cases_high_percent": 50.28530670470756
+      }
+    },
+    "systolic_bp": {
+      "cind": {
+        "case_count_high": 2651,
+        "case_count_low": 2663,
+        "cutpoint": 154.7,
+        "share_of_cases_high_percent": 49.88709070380128
+      },
+      "dementia": {
+        "case_count_high": 695,
+        "case_count_low": 707,
+        "cutpoint": 157.2,
+        "share_of_cases_high_percent": 49.57203994293866
+      }
+    }
+  },
+  "sprint_mind": {
+    "dementia_2025": {
+      "cases": [
+        248,
+        293
+      ],
+      "ci_contains_1": true,
+      "confidence_interval": [
+        0.72,
+        1.02
+      ],
+      "hazard_ratio": 0.86,
+      "p": 0.08,
+      "rate_per_1000_person_years": [
+        8.514144465806098,
+        10.15034989260722
+      ]
+    },
+    "mci": {
+      "cases": [
+        287,
+        353
+      ],
+      "ci_contains_1": false,
+      "confidence_interval": [
+        0.69,
+        0.95
+      ],
+      "hazard_ratio": 0.81,
+      "p": 0.007,
+      "rate_per_1000_person_years": [
+        14.57592686642966,
+        18.308179036357036
+      ]
+    },
+    "mci_or_probable_dementia": {
+      "cases": [
+        402,
+        469
+      ],
+      "ci_contains_1": false,
+      "confidence_interval": [
+        0.74,
+        0.97
+      ],
+      "hazard_ratio": 0.85,
+      "p": 0.01,
+      "rate_per_1000_person_years": [
+        20.228450661701807,
+        24.066091954022987
+      ]
+    },
+    "probable_dementia": {
+      "cases": [
+        149,
+        176
+      ],
+      "ci_contains_1": true,
+      "confidence_interval": [
+        0.67,
+        1.04
+      ],
+      "hazard_ratio": 0.83,
+      "p": 0.1,
+      "rate_per_1000_person_years": [
+        7.243910739462297,
+        8.636765138875258
+      ]
+    }
+  },
+  "supplement_cind_positive_control": {
+    "below_printed_bound_possible_identity": true,
+    "below_printed_bound_possible_log": true,
+    "case": "S3 MCMC, CIND cluster/strata",
+    "identity_wald_p_bounds": [
+      4.215498228254614e-24,
+      3.081243328938391e-14
+    ],
+    "log_wald_p_bounds": [
+      6.748186500530763e-20,
+      9.537517011503086e-13
+    ],
+    "printed_ci": [
+      0.81,
+      0.88
+    ],
+    "printed_effect": 0.85,
+    "printed_upper_bound": 0.0001
+  },
+  "supplement_imputed_dementia": [
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": false,
+      "case": "S3 MCMC, cluster/strata",
+      "identity_wald_p_bounds": [
+        1.4253443373812347e-05,
+        0.00014620391501726494
+      ],
+      "log_wald_p_bounds": [
+        0.00013492750062556733,
+        0.00026307629976888463
+      ],
+      "printed_ci": [
+        0.77,
+        0.92
+      ],
+      "printed_effect": 0.85,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": false,
+      "below_printed_bound_possible_log": false,
+      "case": "S3 MCMC, additionally adjusted",
+      "identity_wald_p_bounds": [
+        0.0002964356666768106,
+        0.0017130285906543914
+      ],
+      "log_wald_p_bounds": [
+        0.0005435582679526462,
+        0.002559106961841699
+      ],
+      "printed_ci": [
+        0.81,
+        0.95
+      ],
+      "printed_effect": 0.88,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": false,
+      "below_printed_bound_possible_log": false,
+      "case": "S4 pattern-mixture, cluster/strata",
+      "identity_wald_p_bounds": [
+        0.0009415313968025526,
+        0.0032826947645418986
+      ],
+      "log_wald_p_bounds": [
+        0.0016028745228713667,
+        0.004740255800815632
+      ],
+      "printed_ci": [
+        0.78,
+        0.95
+      ],
+      "printed_effect": 0.86,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": false,
+      "below_printed_bound_possible_log": false,
+      "case": "S4 pattern-mixture, additionally adjusted",
+      "identity_wald_p_bounds": [
+        0.011199105474510218,
+        0.02324206914218289
+      ],
+      "log_wald_p_bounds": [
+        0.013213897948164958,
+        0.025308098771841935
+      ],
+      "printed_ci": [
+        0.8,
+        0.98
+      ],
+      "printed_effect": 0.89,
+      "printed_upper_bound": 0.0001
+    }
+  ],
+  "supplement_other_outcome_audit": [
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S3 cluster/strata: CIND",
+      "identity_wald_p_bounds": [
+        4.215498228254614e-24,
+        3.081243328938391e-14
+      ],
+      "log_wald_p_bounds": [
+        6.748186500530763e-20,
+        9.537517011503086e-13
+      ],
+      "printed_ci": [
+        0.81,
+        0.88
+      ],
+      "printed_effect": 0.85,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S3 cluster/strata: dementia_or_CIND",
+      "identity_wald_p_bounds": [
+        6.289505921046249e-32,
+        4.470658914413032e-17
+      ],
+      "log_wald_p_bounds": [
+        1.8723026981417363e-27,
+        7.741001403436357e-15
+      ],
+      "printed_ci": [
+        0.82,
+        0.88
+      ],
+      "printed_effect": 0.85,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": false,
+      "case": "S3 cluster/strata: death",
+      "identity_wald_p_bounds": [
+        4.4408614707404925e-05,
+        0.00046537042095067004
+      ],
+      "log_wald_p_bounds": [
+        0.00010533425646267555,
+        0.0008289272186259057
+      ],
+      "printed_ci": [
+        0.81,
+        0.94
+      ],
+      "printed_effect": 0.87,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S3 cluster/strata: dementia_or_death",
+      "identity_wald_p_bounds": [
+        1.0762851202301396e-09,
+        6.069288786892614e-07
+      ],
+      "log_wald_p_bounds": [
+        1.2299046699144654e-08,
+        2.887941366594363e-06
+      ],
+      "printed_ci": [
+        0.81,
+        0.91
+      ],
+      "printed_effect": 0.86,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S3 additionally_adjusted: CIND",
+      "identity_wald_p_bounds": [
+        1.146255069208867e-18,
+        3.7185716678813425e-11
+      ],
+      "log_wald_p_bounds": [
+        1.9284883545374442e-16,
+        6.102757350242575e-10
+      ],
+      "printed_ci": [
+        0.83,
+        0.9
+      ],
+      "printed_effect": 0.86,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S3 additionally_adjusted: dementia_or_CIND",
+      "identity_wald_p_bounds": [
+        2.1570405368718575e-24,
+        3.3415135283637704e-13
+      ],
+      "log_wald_p_bounds": [
+        1.6637914531946084e-21,
+        9.07263093852442e-12
+      ],
+      "printed_ci": [
+        0.84,
+        0.9
+      ],
+      "printed_effect": 0.87,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": false,
+      "below_printed_bound_possible_log": false,
+      "case": "S3 additionally_adjusted: death",
+      "identity_wald_p_bounds": [
+        0.00017223909040066856,
+        0.0012821705739648466
+      ],
+      "log_wald_p_bounds": [
+        0.0003270506957050356,
+        0.0019448425948654746
+      ],
+      "printed_ci": [
+        0.82,
+        0.95
+      ],
+      "printed_effect": 0.88,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S3 additionally_adjusted: dementia_or_death",
+      "identity_wald_p_bounds": [
+        1.7268287739463534e-07,
+        1.900378625000579e-05
+      ],
+      "log_wald_p_bounds": [
+        7.595571189375649e-07,
+        4.806450169311107e-05
+      ],
+      "printed_ci": [
+        0.83,
+        0.93
+      ],
+      "printed_effect": 0.88,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S4 cluster/strata: CIND",
+      "identity_wald_p_bounds": [
+        4.470658914412554e-17,
+        6.437336810536302e-11
+      ],
+      "log_wald_p_bounds": [
+        7.741001403435743e-15,
+        1.3362088857642568e-09
+      ],
+      "printed_ci": [
+        0.81,
+        0.89
+      ],
+      "printed_effect": 0.85,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S4 cluster/strata: dementia_or_CIND",
+      "identity_wald_p_bounds": [
+        2.715052690552325e-21,
+        1.2043633462422607e-12
+      ],
+      "log_wald_p_bounds": [
+        1.6156544967401897e-18,
+        4.003074600369772e-11
+      ],
+      "printed_ci": [
+        0.82,
+        0.89
+      ],
+      "printed_effect": 0.85,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": false,
+      "case": "S4 cluster/strata: death",
+      "identity_wald_p_bounds": [
+        8.85754383214034e-05,
+        0.0006806155057679222
+      ],
+      "log_wald_p_bounds": [
+        0.0001993883829745802,
+        0.0011830667800718025
+      ],
+      "printed_ci": [
+        0.8,
+        0.94
+      ],
+      "printed_effect": 0.87,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S4 cluster/strata: dementia_or_death",
+      "identity_wald_p_bounds": [
+        1.2105025580691542e-07,
+        1.0340930817887033e-05
+      ],
+      "log_wald_p_bounds": [
+        1.8068262003303456e-06,
+        2.251146009802816e-05
+      ],
+      "printed_ci": [
+        0.81,
+        0.92
+      ],
+      "printed_effect": 0.87,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S4 additionally_adjusted: CIND",
+      "identity_wald_p_bounds": [
+        1.146255069208867e-18,
+        3.7185716678813425e-11
+      ],
+      "log_wald_p_bounds": [
+        1.9284883545374442e-16,
+        6.102757350242575e-10
+      ],
+      "printed_ci": [
+        0.83,
+        0.9
+      ],
+      "printed_effect": 0.86,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S4 additionally_adjusted: dementia_or_CIND",
+      "identity_wald_p_bounds": [
+        3.1742173429264003e-16,
+        9.074772960102601e-10
+      ],
+      "log_wald_p_bounds": [
+        1.80204164402434e-14,
+        8.123392310643176e-09
+      ],
+      "printed_ci": [
+        0.84,
+        0.91
+      ],
+      "printed_effect": 0.87,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S4 additionally_adjusted: death",
+      "identity_wald_p_bounds": [
+        1.9003786250005306e-05,
+        0.0002964356666768142
+      ],
+      "log_wald_p_bounds": [
+        4.806450169310965e-05,
+        0.0005435582679526498
+      ],
+      "printed_ci": [
+        0.82,
+        0.94
+      ],
+      "printed_effect": 0.88,
+      "printed_upper_bound": 0.0001
+    },
+    {
+      "below_printed_bound_possible_identity": true,
+      "below_printed_bound_possible_log": true,
+      "case": "S4 additionally_adjusted: dementia_or_death",
+      "identity_wald_p_bounds": [
+        1.659330413761964e-06,
+        8.85754383214034e-05
+      ],
+      "log_wald_p_bounds": [
+        5.042677522208451e-06,
+        0.00017553408681737155
+      ],
+      "printed_ci": [
+        0.84,
+        0.94
+      ],
+      "printed_effect": 0.89,
+      "printed_upper_bound": 0.0001
+    }
+  ],
+  "supplement_p_check_summary": {
+    "cells_total": 20,
+    "identity_wald_incompatible": [
+      "S3 MCMC, additionally adjusted",
+      "S4 pattern-mixture, cluster/strata",
+      "S4 pattern-mixture, additionally adjusted",
+      "S3 additionally_adjusted: death"
+    ],
+    "log_wald_incompatible": [
+      "S3 MCMC, cluster/strata",
+      "S3 MCMC, additionally adjusted",
+      "S4 pattern-mixture, cluster/strata",
+      "S4 pattern-mixture, additionally adjusted",
+      "S3 cluster/strata: death",
+      "S3 additionally_adjusted: death",
+      "S4 cluster/strata: death"
+    ],
+    "printed_value_same_upper_bound": true
+  }
+}
