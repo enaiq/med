@@ -1,0 +1,38 @@
+{
+  "find_flow": {
+    "assessed": 795, "randomized": [363, 365], "mITT": [289, 295], "PP": [264, 284],
+    "esmo_randomized": [363, 365], "esmo_reported_protocol_deviations": [74, 70],
+    "registry_planned": 584, "registry_enrollment_type": "ESTIMATED",
+    "registry_study_start": "2023-06-15", "registry_first_posted": "2023-06-15",
+    "registration_last_snapshot_posted": "2025-09-18",
+    "jco_recruitment": ["2023-05", "2024-07"], "esmo_recruitment": ["2023-07", "2024-06"],
+    "jco_cutoff": "2026-02", "esmo_cutoff": "2025-02",
+    "china_institutional_randomized": 584, "china_institutional_enrollment_years": [2023, 2026],
+    "find_original_median_follow_up_mo": 23.3, "esmo_median_follow_up_mo": 12
+  },
+  "find_curative_mdt": {
+    "mITT": {"recurrences": [52,55], "curative_all_sites": [25,13], "sites": [[32,2,18],[33,4,18]], "curative_by_site": [[22,1,2],[10,2,1]], "printed_liver_lung_pct": [42.3,18.2], "printed_liver_lung_p": ".002", "overall_site_mix_p": ".741"},
+    "PP": {"recurrences": [44,49], "curative_all_sites": [22,9], "sites": [[26,2,16],[29,4,16]], "curative_by_site": [[19,1,2],[7,2,0]], "printed_liver_lung_pct": [43.2,14.3], "printed_liver_lung_p": "<.001", "overall_site_mix_p": ".755"},
+    "mITT_hepatic": {"n":[20,21], "lesions_le_3":[15,6], "maximum_diameter_le_3cm":[18,12], "unilobar":[16,6]},
+    "PP_hepatic": {"n":[15,18], "lesions_le_3":[12,3], "maximum_diameter_le_3cm":[14,10], "unilobar":[12,3]}
+  },
+  "figure3": {
+    "month_ticks": [0,6,12,18,24],
+    "mittrisk": [[289,282,259,230,123],[295,295,280,249,141]],
+    "mittcensored": [[0,0,0,13,118],[0,0,0,0,108]],
+    "pprisk": [[264,257,237,212,115],[284,284,273,244,140]],
+    "ppcensored": [[0,0,0,13,109],[0,0,0,0,104]],
+    "mitt_hazard_claim": [1.02,0.70,1.49,0.919], "pp_hazard_claim": [1.02,0.68,1.54,0.906],
+    "ttcr_medians_months": [9.5,13.4], "ttcr_middle_fifty_pct": [[7.0,13.0],[11.6,16.0]],
+    "ttcr_reported_ci": [2.0,5.0],
+    "ctdna_to_imaging_threshold_mo": [2,4,8], "printed_cumulative_pct": [36,56,81],
+    "image_size": [1900,1823], "image_axis_ppm": {"time_pixels_per_6_months":124,"hazard_pixels_per_0p05":71.5},
+    "image_control_windows": {"A":[[680,699],[735,753]],"B":[[1618,1635],[1690,1708]],"A_earlier":[[410,423],[514,526]],"B_earlier":[[1325,1338],[1474,1486]]},
+    "image_d_orange_x": [1191,1767], "image_d_orange_y": [1107,1640], "image_d_orange_y_zero":1637,"image_d_orange_y_100":1112
+  },
+  "figure_s4_printed_pct": {"sensitivity": [84.1,35.7], "specificity": [91.4,94.0]},
+  "dynamic_controls": {
+    "II": {"randomized":[302,153],"year":2,"rfs_pct":[93.5,92.4],"ci_pp":[-4.1,6.2],"NI_margin_pp":-8.5, "cma_printed_values":[93.5,92.4]},
+    "III": {"evaluable":968,"ctdna_negative_randomized_for_report":[353,349],"year":3,"rfs_pct":[85.3,88.1],"ci_pp":[-8.0,2.3],"NI_margin_pp":-7.5}
+  }
+}
