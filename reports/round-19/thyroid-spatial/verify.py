@@ -27,7 +27,8 @@ def run(x):
  with gzip.open(p('barcodes.tsv'),'rt') as f:
   codes=[r[0] for r in csv.reader(f,delimiter='\t')]
  with gzip.open(p('tissue_positions_list.csv'),'rt') as f:
-  spots={r[0]:(int(r[1]),int(r[5]),int(r[4])) for r in csv.reader(f)}
+  position_rows=list(csv.reader(f))
+  spots={r[0]:(int(r[1]),int(r[5]),int(r[4])) for r in position_rows}
  with gzip.open(p('scalefactors_json.json'),'rt') as f:
   scal=json.load(f)
  rows=np.array([spots[c] for c in codes])
@@ -39,10 +40,20 @@ def run(x):
  cords=np.float64(rows[elig,1:]); n=len(elig); w=int(np.ceil(.2*n))
  lib=np.asarray(mat[:,elig].sum(0)).ravel()
  expr=np.stack([mat[geneidx[g],elig].toarray().ravel() for g in genes])
- fac=55/scal['spot_diameter_fullres']
+ # The display spot diameter is not the physical barcode spot diameter.
+ grid={(int(r[2]),int(r[3])):(int(r[5]),int(r[4])) for r in position_rows}
+ assert len(grid)==len(spots)==4992
+ pitch_directions=[]
+ for dr,dc in ((0,2),(1,-1),(1,1)):
+  ds=[math.dist(xy,grid[r+dr,c+dc]) for (r,c),xy in grid.items() if (r+dr,c+dc) in grid]
+  pitch_directions.append(dict(offset=[dr,dc],n=len(ds),median_px=float(np.median(ds))))
+ pitch=float(np.median([z['median_px'] for z in pitch_directions]))
+ fac=100/pitch
  info={"sample":key,"N_matrix_columns":len(codes),"N_matrix_in_tissue":n,"top20_count":w,
        "N_spatial_in_tissue":sum(v[0]==1 for v in spots.values()),"N_spatial_all":len(spots),
        "fullres_spot_diameter_px":scal['spot_diameter_fullres'],"hires_rescale":scal['tissue_hires_scalef'],
+       "center_pitch_nominal_um":100,"center_pitch_px":pitch,"center_pitch_directions":pitch_directions,
+       "display_diameter_um_under_pitch_calibration":scal['spot_diameter_fullres']*fac,
        "raw_pixel_max_diameter_all_array":extreme(np.array([v[1:] for v in spots.values()])),
        "raw_pixel_max_diameter_in_tissue":extreme(np.array([v[1:] for v in spots.values() if v[0]==1])),
        "gene_positive_spots":{g:int((d>0).sum()) for g,d in zip(genes,expr)},

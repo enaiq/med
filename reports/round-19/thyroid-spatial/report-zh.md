@@ -25,13 +25,13 @@
    
    图 4i 的 PNG 原点在左上；四个癌旁柱中心 x≈922、956、987、1020，色块顶 y≈1550、1563、1528、1573，零线 y≈1794。以印刷刻度的约 80 px/2,000 数值读得 **6,100、5,775、6,650、5,525**（近似量）。N-2 上界直接由全部阵列点凸包计算；组织限定或最近距离平均只会保持在同一上界内。
 2. 原文 §2.7、§3.4 对每张切片作前 20% 表达排序。官方公开计数中，肿瘤 4 张切片 NCF1 检出点为 **98 / 422 / 127 / 327**，前 20% 的固定名额为 **304 / 835 / 927 / 948**；癌旁依次为 **63 / 203 / 127 / 128**，相应名额 **681 / 768 / 910 / 606**。按固定名额截取时，每片均出现零计数并列、需要纳入 **206–800 个零计数点**；按严格大于第 80 百分位取点时则恰为检出点。脚本保留两种口径。
-3. 公开复算使用切片内阳性点的 CP10k 排名，截取每基因各自的前 20% 阳性子集；以切片为单位，分别算全部 APOE × NCF1 点对平均与双向最近点平均。换算使用每张切片自带的 `spot_diameter_fullres`（29 至 140 像素量级），以官方 [55 µm 的 Visium 点直径](https://www.10xgenomics.com/support/software/space-ranger/latest/getting-started/space-ranger-glossary) 锚定；[Space Ranger 坐标与缩放定义](https://www.10xgenomics.com/support/software/space-ranger/3.0/analysis/outputs/spatial-outputs)。
+3. 公开复算使用切片内阳性点的 CP10k 排名，截取每基因各自的前 20% 阳性子集；以切片为单位，分别算全部 APOE × NCF1 点对平均与双向最近点平均。换算使用 [10x Visium V1/V2 标称相邻点中心距 100 µm](https://www.10xgenomics.com/support/software/space-ranger/latest/getting-started/space-ranger-glossary)。在每张切片的完整阵列，分别计算三种方向的相邻点像素距离中位数，再用三者中位数作该片标尺。按这个标尺，`spot_diameter_fullres` 对应的显示直径为 64.84–69.79 µm，与 [Space Ranger 显示字段说明](https://www.10xgenomics.com/support/software/space-ranger/3.0/analysis/outputs/spatial-outputs)一致。
 
    | 复算统计量 | T 4 张中位 | 癌旁 4 张中位 | 双侧精确 Mann–Whitney P |
    |---|---:|---:|---:|
    | 全点对，官方原始 px | 1,579.0 | 5,855.9 | .4857 |
-   | 全点对，统一 µm | 2,797.8 | 2,495.0 | .4857 |
-   | 双向最近点，统一 µm | 154.2 | 150.2 | 1.0000 |
+   | 全点对，统一 µm | 3,303.7 | 3,055.1 | .3429 |
+   | 双向最近点，统一 µm | 185.0 | 177.1 | 1.0000 |
 
 ## 复现与边界
 
@@ -42,7 +42,9 @@ python -m pip install numpy scipy opencv-python-headless PyMuPDF openpyxl thread
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python verify.py --cache ./source-cache --output reproduced.json
 ```
 
-脚本取得原刊、官方补件与 GEO 公布的目标切片表达矩阵和几何文件；约 600 MB 下载及缓存空间。已有同名原件时可加 `--offline`。仅发表切片级距离、GEO 公共索引和哈希。以契合组合、坐标和闭合计数推进核查；[Handmer 的原始项目](https://science.caseyhandmer.com/alzheimers/)是工作流参考。
+**2026-12-19 标尺更正。** 本报告初版以 55 µm 的物理捕获点直径直接换算显示直径；新版改用上述 100 µm 中心距，更新了复算程序和 µm 数值。原始像素以及标尺统一后两组全点对中位数的次序变化保持相同。
+
+脚本取得原刊、补件和 GEO 已公开的表达矩阵与几何文件；本次原件约 262 MB。已有同名原件时可加 `--offline`。仅发表切片级距离、GEO 公共索引和哈希。以契合组合、坐标和闭合计数推进核查；[Handmer 的原始项目](https://science.caseyhandmer.com/alzheimers/)是工作流参考。
 
 截至 2026-12-19 UTC，[先例检索](prior-checks.json)记录三篇目标论文 DOI 的 PubPeer、Crossref、PubMed、Retraction Watch、Blacklight 与 Metascience Observatory 可见覆盖；目标 DOI 在本次公开结果中无同一发现命中，PubPeer 与 Retraction Watch 的已知记录及三个扫描表的已知条目均作命中对照。此前仓库用 GSE60542 核查过另一 DOI 的 CCL21 研究，本案核查的是 Su 论文把同号标为单细胞的独立声明。
 
