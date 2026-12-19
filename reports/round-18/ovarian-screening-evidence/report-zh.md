@@ -44,6 +44,8 @@
 
 [Ramus 等 BRIP1 原刊](https://pmc.ncbi.nlm.nih.gov/articles/PMC4643629/) Methods 与表 1 将八项病例对照研究、一项家族性癌症登记和一套病例系列列为病例、常规对照来源；质控后病例 3,236 人，常规对照 3,431 人。另取 UKFOCSS 2,000 位参加者的可分析测序数据。共识的 11.22〔3.22–34.10〕是原研究非家族型病例对照分析的风险估计；纳入 UKFOCSS 家系资料的分离分析属于另一模型。
 
+另见[胃癌共识的 CCGA3 补件](../../round-29/gastric-screening-score/ccga3-sensitivity-addendum-zh.md)，复核同一试验在另一份共识中的癌种与分期灵敏度口径。
+
 ## 复核与先行记录
 
 - 本目录保留最小公开汇总、版本和 SHA-256。执行 [verify.py](verify.py) 可重建[结果](results.json)；将[来源清单](sources.json)所列文件下载至同一目录，使用 **python verify.py --raw-dir 原件目录** 可增加原件校验。表 2 的 XML、作者 PDF 分别核验，合计再与作者附录比对。

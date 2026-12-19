@@ -41,6 +41,10 @@
 3. [《安徽医科大学学报》2023 年原论文，印页 512–514](https://www.aydxb.cn/upload/2024/07/16/20240716102220_915070.pdf#page=4) 讨论将其五变量病例对照结果 **0.62** 与引用 [12] 的 **0.76** 并列；[12] 是 2019 的七变量推导表现。实际病例对照设计和评分版本各自不同。该稿原版还明确京都内镜评分的灵敏度 **72.6%**（表 5），作为核对分组栏的额外正例。
 4. [《中华消化外科杂志》终刊第 28 页](https://boyuancaibian.oss-cn-beijing.aliyuncs.com/Issue/202012140001/2024/2/2024020216172562424899.pdf#page=6) 的推荐 4(2) 与表 1 是同页对照：五项最高 23，区间印成 17–32，24 至 32 共九个整数超过表内最高分。下界仍为 17。[《南京晨报》2024 年 12 月 5 日 A16 原版](https://doss.xhby.net/zpaper/njcb/pc/att/202412/05/a727578b-c985-4ad9-b192-c173e517af3e.pdf) 重现该区间。另 [Chinese Medical Journal 2024 指南第 2.1 节](https://pmc.ncbi.nlm.nih.gov/articles/PMC11046028/) 把早期上海共识与 Cai 研究并列为参考来源，并明确该项推荐的证据层级；其推荐与这一页的 17–32 属不同文件。
 
+## 同刊筛查补件
+
+[CCGA3 癌种与分期分母](ccga3-sensitivity-addendum-zh.md)核对共识的 67.6% 与原图胃癌 8/17，并以同刊流程图补足 17–23 分对照。
+
 ## 复现、排重与边界
 
 `python verify.py` 从冻结数值重跑；按 [sources.json](sources.json) 取得原件后，`python verify.py --raw-dir 原件目录` 直接读原刊 JATS、原始附件和国内正式版面，再复算为同一个 [results.json](results.json)。直接路径需要 `lxml` 和 Poppler `pdftotext`。[prior.json](prior.json) 记录公开排重范围；Blacklight、Metascience Observatory 和 Evidence Guide 对主 DOI 查询均为零，针对附表数字、配分上限及勘误的公开检索也未见相同核查。已有引用、临床实施和新闻转载分别保留出处。
