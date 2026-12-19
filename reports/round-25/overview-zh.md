@@ -8,6 +8,7 @@
 | [肢端黑色素瘤图谱](acral-melanoma-provenance/report-zh.md) | 39 个肢端标本最多来自 37 名供者，18 个皮肤标本最多 17 名；同一 EGA 登录号的 12 条记录在两张补表署名不同。 |
 | [CAMELYON 乳腺数字病理](camelyon-wsi-provenance/README.md) | 一文主结果 Dice 下界 .8305 高于同口径 IoU 所容许的 .818316；同刊另有训练块差 1,000、切片差 100，另核人工组和标签版次。 |
 | [中国癌症五年相对生存](china-cancer-survival/report-zh.md) | 两代下游将生存估计期写为确诊期；主文 986 条残差可由正式附表解释；逆方差复现 27/27 项斜率的舍入区间。 |
+| [NORA 卵巢癌维持试验](nora-recurrent-ovarian-chain/report-zh.md) | 后续治疗终点在终刊定义中加入死亡；首刊应答表和森林图四格不同；顶线“所有”与同期 OS 补图 P=.267 分列。 |
 
 ## 证据边界
 
