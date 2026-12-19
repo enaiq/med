@@ -1,0 +1,898 @@
+{
+  "GPL_annotation": {
+    "GPL10558": {
+      "sha256": "c914fdbe1130906ce3b9c97f5a75280591c89c617c168fb687c641f683e76b45",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL10nnn/GPL10558/annot/GPL10558.annot.gz"
+    },
+    "GPL6947": {
+      "sha256": "244c4ef6394abd8c87309318f3f27e9e63c45d2d1c3e89303818f1f63a290824",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6947/annot/GPL6947.annot.gz"
+    },
+    "GPL8300": {
+      "sha256": "318e71026be4c7c5abafe8c4d87b694d8c8acfc3c87ce6022d12d697482749fe",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL8nnn/GPL8300/annot/GPL8300.annot.gz"
+    },
+    "GPL92": {
+      "sha256": "b66b18d0bd67581c166b094bcbd57bfcd8ab009be17e90d2284deb4afbd514d3",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL92/annot/GPL92.annot.gz"
+    },
+    "GPL93": {
+      "sha256": "dc196709ed76e34d1d53c94ae9d13ec9674e5973ae86cd24b19147653760ab0e",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL93/annot/GPL93.annot.gz"
+    }
+  },
+  "RNF187": {
+    "benA": {
+      "native_annotated_probe_values_compared": 1197,
+      "native_labels": {
+        "adjacent": 63
+      },
+      "rnF187_probes": {
+        "39722_at": {
+          "normal_n": 63,
+          "tumour_n": 0
+        }
+      },
+      "same_native_annotated_probe_values": 1197,
+      "subset_of_GSE6919_matching_platform_GSM": 63
+    },
+    "benB": {
+      "native_annotated_probe_values_compared": 300,
+      "native_labels": {
+        "adjacent": 60
+      },
+      "rnF187_probes": {
+        "49955_at": {
+          "normal_n": 60,
+          "tumour_n": 0
+        }
+      },
+      "same_native_annotated_probe_values": 300,
+      "subset_of_GSE6919_matching_platform_GSM": 60
+    },
+    "benC": {
+      "native_annotated_probe_values_compared": 290,
+      "native_labels": {
+        "adjacent": 58
+      },
+      "rnF187_probes": {},
+      "same_native_annotated_probe_values": 290,
+      "subset_of_GSE6919_matching_platform_GSM": 58
+    },
+    "kuner": {
+      "native_labels": {
+        "benign": 39,
+        "tumour": 59
+      },
+      "rnF187_probes": {
+        "ILMN_1707372": {
+          "Mann_Whitney_p_two_sided": 0.0005969063567299945,
+          "normal_mean": 6.701124949333334,
+          "normal_n": 39,
+          "tumour_mean": 6.978561781864407,
+          "tumour_n": 59,
+          "welch_p_two_sided": 0.0003454390279298722
+        }
+      }
+    },
+    "parent": {
+      "native_labels": {
+        "benign": 74,
+        "tumour": 219
+      },
+      "rnF187_probes": {
+        "ILMN_1707372": {
+          "Mann_Whitney_p_two_sided": 0.17056789597090705,
+          "normal_mean": 7.111596142081081,
+          "normal_n": 74,
+          "tumour_mean": 7.161218912497717,
+          "tumour_n": 219,
+          "welch_p_two_sided": 0.07029083297916197
+        }
+      }
+    },
+    "pcA": {
+      "native_labels": {
+        "adjacent": 63,
+        "donor": 18,
+        "metastasis": 25,
+        "tumour": 65
+      },
+      "rnF187_probes": {
+        "39722_at": {
+          "Mann_Whitney_p_two_sided": 0.02288568865363306,
+          "normal_mean": 1118.4123456790126,
+          "normal_n": 81,
+          "tumour_mean": 1242.4277777777777,
+          "tumour_n": 90,
+          "welch_p_two_sided": 0.003455935826494919
+        }
+      }
+    },
+    "pcB": {
+      "native_labels": {
+        "adjacent": 60,
+        "donor": 17,
+        "metastasis": 25,
+        "tumour": 66
+      },
+      "rnF187_probes": {
+        "49955_at": {
+          "Mann_Whitney_p_two_sided": 0.7490247704319566,
+          "normal_mean": 82.41818181818182,
+          "normal_n": 77,
+          "tumour_mean": 75.889010989011,
+          "tumour_n": 91,
+          "welch_p_two_sided": 0.5080545742098113
+        }
+      }
+    },
+    "pcC": {
+      "native_labels": {
+        "adjacent": 58,
+        "donor": 17,
+        "metastasis": 25,
+        "tumour": 65
+      },
+      "rnF187_probes": {}
+    }
+  },
+  "cross_series": {
+    "cam": {
+      "exact_expression_values": 2553,
+      "identical_endpoint_time": 111,
+      "max_absolute_expression_difference": 0.0,
+      "same_GSM": 199,
+      "same_bcr_complete_GSM": 111,
+      "tested_annotated_probes": 23,
+      "values_compared": 2553
+    },
+    "st": {
+      "exact_expression_values": 2116,
+      "identical_endpoint_time": 92,
+      "max_absolute_expression_difference": 0.0,
+      "same_GSM": 94,
+      "same_bcr_complete_GSM": 92,
+      "tested_annotated_probes": 23,
+      "values_compared": 2116
+    }
+  },
+  "fixed_CRR_BCR_sensitivity": {
+    "log2p": {
+      "cam": {
+        "IPCW_AUC_1_3_5": [
+          0.7098141978575323,
+          0.7290241438002941,
+          0.6972275075248525
+        ],
+        "cam_median_frozen": {
+          "ev_hi": 13,
+          "ev_lo": 6,
+          "logrank_p": 0.06139140102627794,
+          "n_hi": 55,
+          "n_lo": 56
+        },
+        "cohort_median": {
+          "ev_hi": 13,
+          "ev_lo": 6,
+          "logrank_p": 0.06139140102627794,
+          "n_hi": 55,
+          "n_lo": 56
+        },
+        "events": 19,
+        "median": 1.0927233002077812,
+        "n": 111,
+        "optimized_within_cohort": {
+          "cut": 1.1544460098605478,
+          "ev_hi": 11,
+          "ev_lo": 8,
+          "logrank_p": 6.301319242067506e-05,
+          "n_hi": 27,
+          "n_lo": 84,
+          "number_cutpoints": 88,
+          "permutation_p": 0.003
+        }
+      },
+      "parent": {
+        "IPCW_AUC_1_3_5": [
+          0.6649368413821788,
+          0.6913528676014661,
+          0.6457407267876599
+        ],
+        "cam_median_frozen": {
+          "ev_hi": 39,
+          "ev_lo": 25,
+          "logrank_p": 0.008340815385849878,
+          "n_hi": 101,
+          "n_lo": 102
+        },
+        "cohort_median": {
+          "ev_hi": 39,
+          "ev_lo": 25,
+          "logrank_p": 0.008340815385849878,
+          "n_hi": 101,
+          "n_lo": 102
+        },
+        "events": 64,
+        "incorrectly_stack_children_and_mother_same_endpoint_406_rows": {
+          "ev_hi": 78,
+          "ev_lo": 50,
+          "logrank_p": 0.00018515765293589784,
+          "n_hi": 202,
+          "n_lo": 204
+        },
+        "median": 1.0927233002077812,
+        "n": 203,
+        "optimized_within_cohort": {
+          "cut": 1.1544460098605478,
+          "ev_hi": 30,
+          "ev_lo": 34,
+          "logrank_p": 1.3777165965346324e-06,
+          "n_hi": 55,
+          "n_lo": 148,
+          "number_cutpoints": 162,
+          "permutation_p": 0.001
+        }
+      },
+      "st": {
+        "IPCW_AUC_1_3_5": [
+          0.6518312207506772,
+          0.6916942039618489,
+          0.6346320180695556
+        ],
+        "cam_median_frozen": {
+          "ev_hi": 26,
+          "ev_lo": 19,
+          "logrank_p": 0.063507611170786,
+          "n_hi": 46,
+          "n_lo": 46
+        },
+        "cohort_median": {
+          "ev_hi": 26,
+          "ev_lo": 19,
+          "logrank_p": 0.063507611170786,
+          "n_hi": 46,
+          "n_lo": 46
+        },
+        "events": 45,
+        "median": 1.0930103527721493,
+        "n": 92,
+        "optimized_within_cohort": {
+          "cut": 1.2135770941292194,
+          "ev_hi": 9,
+          "ev_lo": 36,
+          "logrank_p": 3.7006380481155587e-06,
+          "n_hi": 10,
+          "n_lo": 82,
+          "number_cutpoints": 73,
+          "permutation_p": 0.023
+        }
+      }
+    },
+    "native": {
+      "cam": {
+        "IPCW_AUC_1_3_5": [
+          0.6955422720420796,
+          0.7118845709435498,
+          0.6972275075248525
+        ],
+        "cam_median_frozen": {
+          "ev_hi": 13,
+          "ev_lo": 6,
+          "logrank_p": 0.06979586695634046,
+          "n_hi": 55,
+          "n_lo": 56
+        },
+        "cohort_median": {
+          "ev_hi": 13,
+          "ev_lo": 6,
+          "logrank_p": 0.06979586695634046,
+          "n_hi": 55,
+          "n_lo": 56
+        },
+        "events": 19,
+        "median": 2.7941759065509997,
+        "n": 111,
+        "optimized_within_cohort": {
+          "cut": 3.0852194940359503,
+          "ev_hi": 11,
+          "ev_lo": 8,
+          "logrank_p": 0.0009392444773438439,
+          "n_hi": 31,
+          "n_lo": 80,
+          "number_cutpoints": 88,
+          "permutation_p": 0.0235
+        }
+      },
+      "parent": {
+        "IPCW_AUC_1_3_5": [
+          0.6642544613048056,
+          0.6916663250718444,
+          0.6552367384433957
+        ],
+        "cam_median_frozen": {
+          "ev_hi": 38,
+          "ev_lo": 26,
+          "logrank_p": 0.004199280598271694,
+          "n_hi": 96,
+          "n_lo": 107
+        },
+        "cohort_median": {
+          "ev_hi": 39,
+          "ev_lo": 25,
+          "logrank_p": 0.01013638754543297,
+          "n_hi": 101,
+          "n_lo": 102
+        },
+        "events": 64,
+        "incorrectly_stack_children_and_mother_same_endpoint_406_rows": {
+          "ev_hi": 78,
+          "ev_lo": 50,
+          "logrank_p": 0.0002686784504538209,
+          "n_hi": 202,
+          "n_lo": 204
+        },
+        "median": 2.7693402406142,
+        "n": 203,
+        "optimized_within_cohort": {
+          "cut": 2.9996119302775495,
+          "ev_hi": 34,
+          "ev_lo": 30,
+          "logrank_p": 7.199907113260886e-06,
+          "n_hi": 68,
+          "n_lo": 135,
+          "number_cutpoints": 162,
+          "permutation_p": 0.001
+        }
+      },
+      "st": {
+        "IPCW_AUC_1_3_5": [
+          0.6541332727031582,
+          0.6965698214722426,
+          0.6418393800496518
+        ],
+        "cam_median_frozen": {
+          "ev_hi": 25,
+          "ev_lo": 20,
+          "logrank_p": 0.014829472546922549,
+          "n_hi": 41,
+          "n_lo": 51
+        },
+        "cohort_median": {
+          "ev_hi": 27,
+          "ev_lo": 18,
+          "logrank_p": 0.023708242941445412,
+          "n_hi": 46,
+          "n_lo": 46
+        },
+        "events": 45,
+        "median": 2.753001074638025,
+        "n": 92,
+        "optimized_within_cohort": {
+          "cut": 2.902323069414649,
+          "ev_hi": 23,
+          "ev_lo": 22,
+          "logrank_p": 0.0004866909147824995,
+          "n_hi": 33,
+          "n_lo": 59,
+          "number_cutpoints": 73,
+          "permutation_p": 0.022
+        }
+      }
+    },
+    "z_pooled": {
+      "cam": {
+        "IPCW_AUC_1_3_5": [
+          0.7209893377754258,
+          0.7058102235987773,
+          0.6665482882375526
+        ],
+        "cam_median_frozen": {
+          "ev_hi": 12,
+          "ev_lo": 7,
+          "logrank_p": 0.16924367194032525,
+          "n_hi": 55,
+          "n_lo": 56
+        },
+        "cohort_median": {
+          "ev_hi": 12,
+          "ev_lo": 7,
+          "logrank_p": 0.16924367194032525,
+          "n_hi": 55,
+          "n_lo": 56
+        },
+        "events": 19,
+        "median": 0.002704633200891815,
+        "n": 111,
+        "optimized_within_cohort": {
+          "cut": 1.105941675484258,
+          "ev_hi": 6,
+          "ev_lo": 13,
+          "logrank_p": 0.00015836830442364036,
+          "n_hi": 12,
+          "n_lo": 99,
+          "number_cutpoints": 88,
+          "permutation_p": 0.017
+        }
+      },
+      "parent": {
+        "IPCW_AUC_1_3_5": [
+          0.6658014667390426,
+          0.6885917698265157,
+          0.665400120732806
+        ],
+        "cam_median_frozen": {
+          "ev_hi": 37,
+          "ev_lo": 27,
+          "logrank_p": 0.0033886936221253485,
+          "n_hi": 93,
+          "n_lo": 110
+        },
+        "cohort_median": {
+          "ev_hi": 37,
+          "ev_lo": 27,
+          "logrank_p": 0.039767909767676995,
+          "n_hi": 101,
+          "n_lo": 102
+        },
+        "events": 64,
+        "incorrectly_stack_children_and_mother_same_endpoint_406_rows": {
+          "ev_hi": 74,
+          "ev_lo": 54,
+          "logrank_p": 0.0035416588106123165,
+          "n_hi": 202,
+          "n_lo": 204
+        },
+        "median": -0.043136107244485966,
+        "n": 203,
+        "optimized_within_cohort": {
+          "cut": 0.4724887524693315,
+          "ev_hi": 26,
+          "ev_lo": 38,
+          "logrank_p": 6.124001101482583e-07,
+          "n_hi": 48,
+          "n_lo": 155,
+          "number_cutpoints": 162,
+          "permutation_p": 0.001
+        }
+      },
+      "st": {
+        "IPCW_AUC_1_3_5": [
+          0.6663635157922658,
+          0.7083561751039374,
+          0.65012899297886
+        ],
+        "cam_median_frozen": {
+          "ev_hi": 25,
+          "ev_lo": 20,
+          "logrank_p": 0.001976563442405868,
+          "n_hi": 38,
+          "n_lo": 54
+        },
+        "cohort_median": {
+          "ev_hi": 27,
+          "ev_lo": 18,
+          "logrank_p": 0.029501559014717436,
+          "n_hi": 46,
+          "n_lo": 46
+        },
+        "events": 45,
+        "median": -0.17692660887405365,
+        "n": 92,
+        "optimized_within_cohort": {
+          "cut": 0.3489809964751932,
+          "ev_hi": 19,
+          "ev_lo": 26,
+          "logrank_p": 4.491874981067207e-05,
+          "n_hi": 24,
+          "n_lo": 68,
+          "number_cutpoints": 73,
+          "permutation_p": 0.005
+        }
+      }
+    }
+  },
+  "gene_probes": {
+    "ACTC1": [
+      "ILMN_1658660",
+      "ILMN_1829919"
+    ],
+    "B4GALNT4": [
+      "ILMN_1796663"
+    ],
+    "CBX3": [
+      "ILMN_1774086",
+      "ILMN_1782173",
+      "ILMN_1790625"
+    ],
+    "CHRM3": [
+      "ILMN_1720364",
+      "ILMN_1887357",
+      "ILMN_3248627"
+    ],
+    "COL1A1": [
+      "ILMN_1701308"
+    ],
+    "COMP": [
+      "ILMN_1677636"
+    ],
+    "EMD": [
+      "ILMN_1801421"
+    ],
+    "FAM83D": [
+      "ILMN_1781943"
+    ],
+    "ITM2B": [
+      "ILMN_1751708",
+      "ILMN_2207720"
+    ],
+    "MYBPC1": [
+      "ILMN_1708957",
+      "ILMN_1752075",
+      "ILMN_1812615",
+      "ILMN_2330170"
+    ],
+    "MYOCD": [
+      "ILMN_1680273",
+      "ILMN_1894500"
+    ],
+    "RNF187": [
+      "ILMN_1707372"
+    ],
+    "TGFB1": [
+      "ILMN_2129668"
+    ]
+  },
+  "public_endpoint_counts": {
+    "cam": {
+      "bcr_duration_le84m": 111,
+      "bcr_eligible": 111,
+      "bcr_events": 19,
+      "bcr_metadata_keys": [
+        "(derived data) iclusterplus group",
+        "age at diag",
+        "biochemical relapse (bcr)",
+        "clinical stage",
+        "extra-capsular extension (ece)",
+        "pathology stage",
+        "positive surgical margins (psm)",
+        "psa at diag",
+        "sample type",
+        "time to bcr (months)",
+        "tmprss2",
+        "total follow up (months)",
+        "tumour %",
+        "tumour gleason"
+      ],
+      "followup_le84m": 111,
+      "rna_rows": 199,
+      "tissue_groups": {
+        "benign": 74,
+        "tumour": 125
+      }
+    },
+    "parent": {
+      "bcr_duration_le84m": 185,
+      "bcr_eligible": 203,
+      "bcr_events": 64,
+      "bcr_metadata_keys": [
+        "(derived data) iclusterplus group",
+        "age at diag",
+        "biochemical relapse (bcr)",
+        "clinical stage",
+        "derived data (iclusterplus group)",
+        "extra capsular extension (ece)",
+        "extra-capsular extension (ece)",
+        "pathology stage",
+        "positive surgical margins (psm)",
+        "psa at diag",
+        "sample type",
+        "time to bcr (months)",
+        "tmprss2",
+        "total follow up (months)",
+        "tumour %",
+        "tumour gleason"
+      ],
+      "followup_le84m": 165,
+      "rna_rows": 293,
+      "tissue_groups": {
+        "benign": 74,
+        "tumour": 219
+      }
+    },
+    "st": {
+      "bcr_duration_le84m": 74,
+      "bcr_eligible": 92,
+      "bcr_events": 45,
+      "bcr_metadata_keys": [
+        "biochemical relapse (bcr)",
+        "clinical stage",
+        "derived data (iclusterplus group)",
+        "extra capsular extension (ece)",
+        "pathology stage",
+        "positive surgical margins (psm)",
+        "psa at diag",
+        "time to bcr (months)",
+        "total follow up (months)",
+        "tumour %",
+        "tumour gleason"
+      ],
+      "followup_le84m": 54,
+      "rna_rows": 94,
+      "tissue_groups": {
+        "tumour": 94
+      }
+    }
+  },
+  "published_CRR_coefficients": {
+    "B4GALNT4": 0.4339,
+    "CHRM3": -0.4798,
+    "COL1A1": 0.2342,
+    "FAM83D": 0.2942,
+    "MYBPC1": -0.1351
+  },
+  "sources": {
+    "benA": {
+      "columns": 63,
+      "molecules": {
+        "total RNA": 63
+      },
+      "relations": [
+        "SubSeries of: GSE6919",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA104179"
+      ],
+      "series_titles": [
+        "Expression data from Normal Prostate Tissue Adjacent to Tumor"
+      ],
+      "sha256": "f52a0bee73262a2f582e93f671389cd1b59d4dc40949918d9bff8798ab69c2f6",
+      "types": {
+        "RNA": 63
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6608/matrix/GSE6608-GPL8300_series_matrix.txt.gz"
+    },
+    "benB": {
+      "columns": 60,
+      "molecules": {
+        "total RNA": 60
+      },
+      "relations": [
+        "SubSeries of: GSE6919",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA104179"
+      ],
+      "series_titles": [
+        "Expression data from Normal Prostate Tissue Adjacent to Tumor"
+      ],
+      "sha256": "9160f6b8b574010ff8e6c7674181725e52c0296d6b918bfa793b15ed7e18fca7",
+      "types": {
+        "RNA": 60
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6608/matrix/GSE6608-GPL92_series_matrix.txt.gz"
+    },
+    "benC": {
+      "columns": 58,
+      "molecules": {
+        "total RNA": 58
+      },
+      "relations": [
+        "SubSeries of: GSE6919",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA104179"
+      ],
+      "series_titles": [
+        "Expression data from Normal Prostate Tissue Adjacent to Tumor"
+      ],
+      "sha256": "aefbecc21e03043d015beeaa49eec89291eef87c614f866b4edbaacf551c9070",
+      "types": {
+        "RNA": 58
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6608/matrix/GSE6608-GPL93_series_matrix.txt.gz"
+    },
+    "cam": {
+      "columns": 199,
+      "molecules": {
+        "total RNA": 199
+      },
+      "relations": [
+        "SubSeries of: GSE70770",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA289509"
+      ],
+      "series_titles": [
+        "Prostate cancer stratification using molecular profiles [CamCap ExpressionArray]"
+      ],
+      "sha256": "3e8b8796af39d5fa65429e4ca867450cc6fecc0da9ae0ec58e6103d9127c9131",
+      "types": {
+        "RNA": 199
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70768/matrix/GSE70768_series_matrix.txt.gz"
+    },
+    "kuner": {
+      "columns": 98,
+      "molecules": {
+        "total RNA": 98
+      },
+      "relations": [
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA147105"
+      ],
+      "series_titles": [
+        "Gene signatures in prostate cancer linked to the Gleason score"
+      ],
+      "sha256": "2721f828947be39a96eafcaf1727f356eb1b299a89adfc00048c7d6091df639c",
+      "types": {
+        "RNA": 98
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE32nnn/GSE32571/matrix/GSE32571_series_matrix.txt.gz"
+    },
+    "parent": {
+      "columns": 293,
+      "molecules": {
+        "total RNA": 293
+      },
+      "relations": [
+        "SuperSeries of: GSE70768",
+        "SuperSeries of: GSE70769",
+        "SuperSeries of: GSE71965",
+        "SuperSeries of: GSE73076",
+        "SuperSeries of: GSE73011",
+        "SuperSeries of: GSE73012",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA289507"
+      ],
+      "series_titles": [
+        "Prostate cancer stratification using molecular profiles"
+      ],
+      "sha256": "56857eef31ec0735680d70b83f8909408207997c3c1725bc001ebcec19b018f9",
+      "types": {
+        "RNA": 293
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70770/matrix/GSE70770-GPL10558_series_matrix.txt.gz"
+    },
+    "pcA": {
+      "columns": 171,
+      "molecules": {
+        "total RNA": 171
+      },
+      "relations": [
+        "SuperSeries of: GSE6604",
+        "SuperSeries of: GSE6605",
+        "SuperSeries of: GSE6606",
+        "SuperSeries of: GSE6608",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA98135"
+      ],
+      "series_titles": [
+        "Expression Data from Normal and Prostate Tumor Tissues"
+      ],
+      "sha256": "7b89ba6e04d87d3085b8380c8ee16d76b9497bc5d822a97ac6ed994d1ac670ed",
+      "types": {
+        "RNA": 171
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6919/matrix/GSE6919-GPL8300_series_matrix.txt.gz"
+    },
+    "pcB": {
+      "columns": 168,
+      "molecules": {
+        "total RNA": 168
+      },
+      "relations": [
+        "SuperSeries of: GSE6604",
+        "SuperSeries of: GSE6605",
+        "SuperSeries of: GSE6606",
+        "SuperSeries of: GSE6608",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA98135"
+      ],
+      "series_titles": [
+        "Expression Data from Normal and Prostate Tumor Tissues"
+      ],
+      "sha256": "3807edc1558edb740d31308edd9d4e10907319a83b6c2c8ef5eb246e24bae2af",
+      "types": {
+        "RNA": 168
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6919/matrix/GSE6919-GPL92_series_matrix.txt.gz"
+    },
+    "pcC": {
+      "columns": 165,
+      "molecules": {
+        "total RNA": 165
+      },
+      "relations": [
+        "SuperSeries of: GSE6604",
+        "SuperSeries of: GSE6605",
+        "SuperSeries of: GSE6606",
+        "SuperSeries of: GSE6608",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA98135"
+      ],
+      "series_titles": [
+        "Expression Data from Normal and Prostate Tumor Tissues"
+      ],
+      "sha256": "ceda217909bf5d377ffd218ce4f8ed3e4be28610f2c205917138ccfc8699ab17",
+      "types": {
+        "RNA": 165
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6919/matrix/GSE6919-GPL93_series_matrix.txt.gz"
+    },
+    "snp1": {
+      "columns": 307,
+      "molecules": {
+        "genomic DNA": 307
+      },
+      "relations": [
+        "SuperSeries of: GSE70768",
+        "SuperSeries of: GSE70769",
+        "SuperSeries of: GSE71965",
+        "SuperSeries of: GSE73076",
+        "SuperSeries of: GSE73011",
+        "SuperSeries of: GSE73012",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA289507"
+      ],
+      "series_titles": [
+        "Prostate cancer stratification using molecular profiles"
+      ],
+      "sha256": "fd0e11c1dfef37b0e44ebb168e880a1edda019f33ae43a10d07c1c09c4d3d2f8",
+      "types": {
+        "genomic": 307
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70770/matrix/GSE70770-GPL16104_series_matrix.txt.gz"
+    },
+    "snp2": {
+      "columns": 28,
+      "molecules": {
+        "genomic DNA": 28
+      },
+      "relations": [
+        "SuperSeries of: GSE70768",
+        "SuperSeries of: GSE70769",
+        "SuperSeries of: GSE71965",
+        "SuperSeries of: GSE73076",
+        "SuperSeries of: GSE73011",
+        "SuperSeries of: GSE73012",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA289507"
+      ],
+      "series_titles": [
+        "Prostate cancer stratification using molecular profiles"
+      ],
+      "sha256": "72ee36fe72fd13b3e3c00d5e3d9e4d3379677dfcc847e0552d8d825f92bcb13c",
+      "types": {
+        "genomic": 28
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70770/matrix/GSE70770-GPL20641_series_matrix.txt.gz"
+    },
+    "snp3": {
+      "columns": 180,
+      "molecules": {
+        "genomic DNA": 180
+      },
+      "relations": [
+        "SuperSeries of: GSE70768",
+        "SuperSeries of: GSE70769",
+        "SuperSeries of: GSE71965",
+        "SuperSeries of: GSE73076",
+        "SuperSeries of: GSE73011",
+        "SuperSeries of: GSE73012",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA289507"
+      ],
+      "series_titles": [
+        "Prostate cancer stratification using molecular profiles"
+      ],
+      "sha256": "47b6fba0fcf526b80003686ab31c3f3fcd6e64a9828a17cedbae30cff36e02d9",
+      "types": {
+        "genomic": 180
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70770/matrix/GSE70770-GPL6801_series_matrix.txt.gz"
+    },
+    "st": {
+      "columns": 94,
+      "molecules": {
+        "total RNA": 94
+      },
+      "relations": [
+        "SubSeries of: GSE70770",
+        "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA289512"
+      ],
+      "series_titles": [
+        "Prostate cancer stratification using molecular profiles [Stockholm ExpressionArray]"
+      ],
+      "sha256": "af36625dc15124ee0b529654bf50f1b29fe9e2d4e78306ebc99b7c4f0a3a902d",
+      "types": {
+        "RNA": 94
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70769/matrix/GSE70769_series_matrix.txt.gz"
+    }
+  }
+}
