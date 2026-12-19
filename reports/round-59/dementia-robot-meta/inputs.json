@@ -1,0 +1,48 @@
+{
+  "petersen_2017": {
+    "arms": ["PARO", "routine care"],
+    "n_at_baseline": [35, 26],
+    "Table_1_baseline": {
+      "RAID": {"mean": [12.0, 9.2], "sd": [6.3, 5.5]},
+      "CSDD": {"mean": [12.5, 9.4], "sd": [6.7, 4.8]}
+    },
+    "Table_2_change_post_minus_pre": {
+      "RAID": {"mean": [2.5, 0.55], "se": [0.6, 0.2], "reported_p": 0.003},
+      "CSDD": {"mean": [2.81, 0.78], "se": [0.4, 0.4], "reported_p": 0.001}
+    }
+  },
+  "hsieh_2023": {
+    "figure_5_RAID": {
+      "rows": [
+        {"trial": "Moyle 2013", "week": 5, "mean": [12.8, 17.1], "sd": [11.2, 15.1], "n": [18, 18], "figure_weight_pct": 0.0},
+        {"trial": "Petersen 2017", "week": 12, "mean": [12.55, 9.75], "sd": [0.2, 0.2], "n": [35, 26], "figure_weight_pct": 100.0}
+      ],
+      "pooled_md": 2.80, "pooled_ci": [2.70, 2.90], "I2_rounded": 61
+    },
+    "figure_3_CSDD": {
+      "rows": [
+        {"trial": "Joranson 2015", "week": 12, "mean": [7.9, 8.1], "sd": [6.7, 5.6], "n": [27, 26], "figure_weight_pct": 0.2},
+        {"trial": "Liang 2017", "week": 6, "mean": [4.77, 4.91], "sd": [4.29, 2.74], "n": [13, 11], "figure_weight_pct": 0.2},
+        {"trial": "Petersen 2017", "week": 12, "mean": [15.31, 10.18], "sd": [0.4, 0.4], "n": [35, 26], "figure_weight_pct": 46.0}
+      ],
+      "pooled_md": 5.08, "pooled_ci": [4.88, 5.29]
+    }
+  },
+  "du_2023": {
+    "printed_figure_2A_PRT_rows": [
+      {"trial": "Joranson 2015", "SMD": -0.55, "ci": [-1.10, -0.00], "paper_overall_weight_pct": 11.36},
+      {"trial": "Liang 2017", "SMD": 0.19, "ci": [-0.62, 0.99], "paper_overall_weight_pct": 7.65},
+      {"trial": "Moyle 2013", "SMD": -0.05, "ci": [-0.70, 0.61], "paper_overall_weight_pct": 9.67},
+      {"trial": "Moyle 2017", "SMD": -0.87, "ci": [-1.12, -0.62], "paper_overall_weight_pct": 17.12},
+      {"trial": "Moyle 2019", "SMD": 0.02, "ci": [-0.66, 0.71], "paper_overall_weight_pct": 9.20, "Table_1": "Lifelike doll"},
+      {"trial": "Pu 2020", "SMD": -0.36, "ci": [-0.96, 0.25], "paper_overall_weight_pct": 10.46}
+    ],
+    "printed_figure_2A_PRT_subtotal": {"SMD": -0.35, "ci": [-0.73, 0.04], "I2_rounded": 66.1},
+    "printed_figure_3A_PRT_vs_control": {"SMD": -0.37, "ci": [-0.72, -0.01]},
+    "moyle_2019_Table_1": {"allocated": [18, 17], "complete": [18, 15]},
+    "olsen_rows": [
+      {"reference_doi": "10.1016/j.gerinurse.2016.04.002", "meta_arm_n": [42, 38], "trial_arm_n": [42, 38], "meta_setting": "Nursing home", "trial_setting": "Day-care centers for home-dwelling people"},
+      {"reference_doi": "10.1002/gps.4436", "meta_arm_n": [30, 28], "trial_arm_n": [28, 30], "meta_setting": "Day care center", "trial_setting": "Nursing homes"}
+    ]
+  }
+}

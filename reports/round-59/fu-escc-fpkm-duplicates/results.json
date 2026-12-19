@@ -1,0 +1,247 @@
+{
+  "article": {
+    "stated_cohort_1_patients": 203,
+    "stated_cohort_2_patients": 160,
+    "case_level_sequences_audited": false
+  },
+  "published_expression": {
+    "gene_rows": 20,
+    "tumor_columns": 201,
+    "unique_case_keys": 201,
+    "numeric_cells": 4020,
+    "all_column_pairs": 20100,
+    "pairwise_identical_cell_count_histogram": {
+      "0": 18346,
+      "1": 1460,
+      "2": 186,
+      "3": 76,
+      "4": 26,
+      "5": 3,
+      "6": 1,
+      "20": 2
+    },
+    "distinct_expression_vectors": 199,
+    "nearest_nonduplicate_pair_equal_cells": 6,
+    "exact_duplicate_pairs": [
+      {
+        "table_S3_ranges": [
+          "V2:V21",
+          "AI2:AI21"
+        ],
+        "equal_exact_decimals": 20,
+        "identical_stored_numeric_strings": 20,
+        "nonzero_values_per_vector": 18,
+        "distinct_values_per_vector": 19,
+        "stored_with_at_least_9_digits_after_decimal": 15,
+        "distinct_case_keys": 2
+      },
+      {
+        "table_S3_ranges": [
+          "AO2:AO21",
+          "AV2:AV21"
+        ],
+        "equal_exact_decimals": 20,
+        "identical_stored_numeric_strings": 20,
+        "nonzero_values_per_vector": 20,
+        "distinct_values_per_vector": 20,
+        "stored_with_at_least_9_digits_after_decimal": 17,
+        "distinct_case_keys": 2
+      }
+    ],
+    "published_mean_rows_reproduced": 20,
+    "published_mean_max_abs_error": 1.4210854715202004e-14,
+    "selected_at_mean_FPKM_gt_1": 15,
+    "delete_duplicate_sensitivity": {
+      "one_per_pair": {
+        "expression_columns_remaining": 199,
+        "same_15_genes": true,
+        "max_abs_change_in_row_mean_fpkm": 0.29552841821045384,
+        "nearest_included_mean_above_1": 1.337096984924623
+      },
+      "both_columns_of_both_pairs": {
+        "expression_columns_remaining": 197,
+        "same_15_genes": true,
+        "max_abs_change_in_row_mean_fpkm": 0.5970574134404103,
+        "nearest_included_mean_above_1": 1.3349969543147207
+      }
+    }
+  },
+  "public_case_key_denominators": {
+    "FigS1a_cohort_1": 203,
+    "FigS1a_WGS_tumor": 199,
+    "FigS1a_RNA_tumor": 201,
+    "observed_E_key_intersection": 196,
+    "observed_E_key_union": 204,
+    "minimum_overlap_on_same_203_stable_keys": 197,
+    "observed_S2_only_keys": 3,
+    "observed_S3_only_keys": 5
+  },
+  "published_mutation_table_and_figure_controls": {
+    "table_S2": {
+      "gene_rows": 3000,
+      "observed_columns_including_gene": 200,
+      "case_header_positions": "A1:GQ1",
+      "gene_data_positions": "A2:A3001",
+      "case_data_positions": "B2:GR3001",
+      "unheaded_data_column": "GR",
+      "unheaded_data_column_numeric_zeros": 3000,
+      "case_keys": 199,
+      "distinct_case_keys_shared_S2_S3": 196,
+      "TP53_mutation_count_offset_reader": 174,
+      "TP53_mutation_count_literal_reader": 175,
+      "figure2f_offset_reader": {
+        "tests": 105,
+        "nominal_p_lt_0_05": 5,
+        "matches_printed_pair_and_direction": 5,
+        "nominal_pairs": [
+          {
+            "pair": [
+              "TTN",
+              "RYR2"
+            ],
+            "p_2sided": 0.006457363737109561,
+            "direction": "co-occurrence"
+          },
+          {
+            "pair": [
+              "NOTCH1",
+              "OBSCN"
+            ],
+            "p_2sided": 0.04664847338872799,
+            "direction": "exclusivity"
+          },
+          {
+            "pair": [
+              "SYNE1",
+              "PCLO"
+            ],
+            "p_2sided": 0.02005090991450962,
+            "direction": "co-occurrence"
+          },
+          {
+            "pair": [
+              "KMT2D",
+              "FAT1"
+            ],
+            "p_2sided": 0.03071656597338284,
+            "direction": "co-occurrence"
+          },
+          {
+            "pair": [
+              "MUC5B",
+              "RYR2"
+            ],
+            "p_2sided": 0.03522971898093014,
+            "direction": "co-occurrence"
+          }
+        ]
+      },
+      "figure2f_literal_reader": {
+        "tests": 105,
+        "nominal_p_lt_0_05": 7,
+        "matches_printed_pair_and_direction": 4,
+        "nominal_pairs": [
+          {
+            "pair": [
+              "TTN",
+              "RYR2"
+            ],
+            "p_2sided": 0.0036343261208586987,
+            "direction": "co-occurrence"
+          },
+          {
+            "pair": [
+              "SYNE1",
+              "PCLO"
+            ],
+            "p_2sided": 0.008429858275394931,
+            "direction": "co-occurrence"
+          },
+          {
+            "pair": [
+              "KMT2D",
+              "FAT1"
+            ],
+            "p_2sided": 0.008175207763493671,
+            "direction": "co-occurrence"
+          },
+          {
+            "pair": [
+              "FAT1",
+              "RB1"
+            ],
+            "p_2sided": 0.02292481429826683,
+            "direction": "co-occurrence"
+          },
+          {
+            "pair": [
+              "MUC5B",
+              "RYR2"
+            ],
+            "p_2sided": 0.012812886323724555,
+            "direction": "co-occurrence"
+          },
+          {
+            "pair": [
+              "PCLO",
+              "DST"
+            ],
+            "p_2sided": 0.03483290202625848,
+            "direction": "co-occurrence"
+          },
+          {
+            "pair": [
+              "RYR2",
+              "DST"
+            ],
+            "p_2sided": 0.03483290202625848,
+            "direction": "co-occurrence"
+          }
+        ]
+      }
+    },
+    "DNA_cell_occupancy_for_S3_pairs_in_same_order": [
+      {
+        "nonempty_mutation_rows_each": [
+          28,
+          44
+        ],
+        "intersection_mutation_rows": 1,
+        "only_one_column_mutation_rows": 70,
+        "same_category_of_shared_mutation_rows": 1
+      },
+      {
+        "nonempty_mutation_rows_each": [
+          60,
+          47
+        ],
+        "intersection_mutation_rows": 2,
+        "only_one_column_mutation_rows": 103,
+        "same_category_of_shared_mutation_rows": 0
+      }
+    ]
+  },
+  "independent_subtype_summary_control": {
+    "gene_rows": 3000,
+    "gene_set_equals_S2": true,
+    "fixed_case_counts_by_subtype": [
+      63,
+      53,
+      80
+    ],
+    "S2_mutation_counts_minus_S4_total_among_196_shared_case_keys": {
+      "offset_reader_delta_histogram": {
+        "0": 3000
+      },
+      "literal_reader_delta_histogram": {
+        "-1": 3,
+        "0": 125,
+        "1": 2757,
+        "2": 115
+      }
+    },
+    "ordinary_fisher_two_sided_cells_reproduced": 9000,
+    "mutation_frequency_cells_reproduced": 9000,
+    "among_first_100_rows_genes_with_one_nominal_p_below_0_05": 7
+  }
+}
