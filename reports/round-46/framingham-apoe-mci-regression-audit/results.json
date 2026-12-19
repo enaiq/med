@@ -1,0 +1,357 @@
+{
+  "dosage_synthetic_contrast": {
+    "chart_only": "counterexample to binary-bound extension to 0/1/2-dose coding",
+    "per_copy_log_OR": 0.8858417445364217,
+    "per_copy_model_SE": 0.17903347504152559,
+    "same_binary_margins": [
+      67,
+      107,
+      24,
+      133
+    ],
+    "scores_zero_residual": 3.552713678800501e-15,
+    "synthetic": true
+  },
+  "fig_1": {
+    "baseline_event_share": 0.27492447129909364,
+    "fn": 32,
+    "fp": 103,
+    "negative_likelihood_ratio": 0.6160263094569663,
+    "npv": 0.8106508875739645,
+    "npv_wilson": [
+      0.7449318612961818,
+      0.8625612755728324
+    ],
+    "positive_likelihood_ratio": 1.5107222874213164,
+    "ppv": 0.36419753086419754,
+    "ppv_wilson": [
+      0.29403855885224917,
+      0.44064780779644097
+    ],
+    "sensitivity": 0.6483516483516484,
+    "specificity": 0.5708333333333333,
+    "tn": 137,
+    "tp": 59,
+    "youden": 0.21918498168498157
+  },
+  "precision_and_calibration": {
+    "APOE_2_by_2": {
+      "pearson_chi2": 22.32111483840975,
+      "pearson_p": 2.3065643970087765e-06,
+      "unadjusted_binary_OR": 3.4700155763239873
+    },
+    "equality_positive_control_SE": 0.27102883829216334,
+    "equality_positive_control_coefficients": [
+      -1.7122952978738082,
+      1.244159082802868
+    ],
+    "narrowest_standard_wald_OR_CI_at_printed_B": [
+      1.430169879380385,
+      4.137975944597735
+    ],
+    "standard_binary_SE_minimum": 0.2710288382921633,
+    "standard_binary_model_max_wald_if_B_as_printed": 10.771120826335963,
+    "standard_binary_reported_SE_rounding_ceiling": 0.1795,
+    "standard_binary_se_ratio_minimum": 1.5099099626304362,
+    "two_predictor_fit_score_mass": {
+      "coefficient_rounding_upper": {
+        "APOE": 0.8895,
+        "FRS": 1.8065,
+        "intercept": -2.0995
+      },
+      "gap": 4.387469921701538,
+      "groups": [
+        {
+          "base_probability": 0.10914542804728704,
+          "coded_group": 0,
+          "group_n": 157,
+          "minimum_sum_FRS": 21.450524364299795,
+          "observed_events": 24,
+          "slope": 0.32,
+          "stationary_and_end_points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.4935440501180475,
+              -0.03700893639133533
+            ],
+            [
+              1.0,
+              -0.0018758515003825527
+            ]
+          ]
+        },
+        {
+          "base_probability": 0.22970105095339813,
+          "coded_group": 1,
+          "group_n": 174,
+          "minimum_sum_FRS": 64.36194555740174,
+          "observed_events": 67,
+          "slope": 0.42,
+          "stationary_and_end_points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.369695917514361,
+              -0.01728443755102274
+            ],
+            [
+              0.9699110572988137,
+              -0.004752593777306746
+            ],
+            [
+              1.0,
+              -0.004845897176530445
+            ]
+          ]
+        }
+      ],
+      "maximum_sum_FRS": 81.425,
+      "minimum_sum_FRS": 85.81246992170153
+    }
+  },
+  "publication_controls": {
+    "categorical": {
+      "antihypertensive": {
+        "expected_display_compatible": true,
+        "pearson": 0.816440361479188,
+        "pearson_p": 0.36622298035263146
+      },
+      "diabetes": {
+        "expected_display_compatible": true,
+        "pearson": 0.23812699747565413,
+        "pearson_p": 0.625562180667232
+      },
+      "hyperlipidemia": {
+        "expected_display_compatible": true,
+        "pearson": 1.2633787630033884,
+        "pearson_p": 0.2610125045271148
+      },
+      "male": {
+        "expected_display_compatible": true,
+        "pearson": 0.6054651077509804,
+        "pearson_p": 0.43650040444795113
+      },
+      "smoking": {
+        "expected_display_compatible": false,
+        "fisher_two_sided_p": 0.12517540835035829,
+        "likelihood_ratio": 3.394685348918081,
+        "likelihood_ratio_p": 0.06540684139298543,
+        "linear_by_linear": 2.9833751684488146,
+        "pearson": 2.992415699262296,
+        "pearson_p": 0.08365528727613984,
+        "published_chi2": 2.693,
+        "yates": 2.2865903698617354,
+        "yates_p": 0.13049631741048154
+      }
+    },
+    "scales_in_opposite_numeric_direction": {
+      "ADAS-Cog": [
+        12,
+        7,
+        8.301
+      ],
+      "TMT-A": [
+        37,
+        31,
+        4.356
+      ],
+      "TMT-B": [
+        98,
+        73,
+        5.555
+      ]
+    },
+    "t_tests": {
+      "AVLT_immediate": {
+        "Welch": {
+          "interval": [
+            -11.068597508430104,
+            -11.036488753436531
+          ],
+          "rounding_ok": true
+        },
+        "pooled": {
+          "interval": [
+            -9.132523424384503,
+            -9.107811120725232
+          ],
+          "rounding_ok": false
+        }
+      },
+      "BMI": {
+        "Welch": {
+          "interval": [
+            -1.2010348121727357,
+            -1.1667093521002643
+          ],
+          "rounding_ok": false
+        },
+        "pooled": {
+          "interval": [
+            -1.2569239500606688,
+            -1.2208897320044199
+          ],
+          "rounding_ok": true
+        }
+      },
+      "BNT": {
+        "Welch": {
+          "interval": [
+            -2.818945121562096,
+            -2.767396879145696
+          ],
+          "rounding_ok": true
+        },
+        "pooled": {
+          "interval": [
+            -2.778139383480102,
+            -2.7274440466957577
+          ],
+          "rounding_ok": false
+        }
+      },
+      "CDT": {
+        "Welch": {
+          "interval": [
+            -3.515077317197408,
+            -3.3230492432786987
+          ],
+          "rounding_ok": true
+        },
+        "pooled": {
+          "interval": [
+            -4.193324978293431,
+            -3.9571591555652423
+          ],
+          "rounding_ok": false
+        }
+      },
+      "FRS": {
+        "Welch": {
+          "interval": [
+            1.5254193647482837,
+            2.7118361560474247
+          ],
+          "rounding_ok": true
+        },
+        "pooled": {
+          "interval": [
+            1.6166625917716684,
+            2.8855078656832
+          ],
+          "rounding_ok": true
+        }
+      },
+      "MMSE": {
+        "Welch": {
+          "interval": [
+            -5.324597111902695,
+            -5.196828655142527
+          ],
+          "rounding_ok": false
+        },
+        "pooled": {
+          "interval": [
+            -5.471776360903021,
+            -5.339602794892256
+          ],
+          "rounding_ok": true
+        }
+      },
+      "VFT": {
+        "Welch": {
+          "interval": [
+            -5.950775541511809,
+            -5.90279297515484
+          ],
+          "rounding_ok": false
+        },
+        "pooled": {
+          "interval": [
+            -5.61093749979015,
+            -5.566379082456682
+          ],
+          "rounding_ok": true
+        }
+      },
+      "age": {
+        "Welch": {
+          "interval": [
+            2.6217939094584044,
+            2.660661899177437
+          ],
+          "rounding_ok": false
+        },
+        "pooled": {
+          "interval": [
+            2.658811594966797,
+            2.698306833610186
+          ],
+          "rounding_ok": true
+        }
+      },
+      "education": {
+        "Welch": {
+          "interval": [
+            -1.4060732654494361,
+            -1.341301198322268
+          ],
+          "rounding_ok": true
+        },
+        "pooled": {
+          "interval": [
+            -1.4322690410519823,
+            -1.366196886948161
+          ],
+          "rounding_ok": true
+        }
+      },
+      "systolic_BP": {
+        "Welch": {
+          "interval": [
+            3.2755097775546766,
+            3.2876786321211102
+          ],
+          "rounding_ok": false
+        },
+        "pooled": {
+          "interval": [
+            3.0519270344956952,
+            3.063135840443677
+          ],
+          "rounding_ok": true
+        }
+      }
+    },
+    "table3_wald_at_printed_centers": {
+      "APOE": {
+        "exp_B": 2.4326957387976567,
+        "nominal_p": 6.817892378808283e-07,
+        "wald": 24.66592802971194,
+        "wald_OR_CI_at_centers": [
+          1.7128633502898944,
+          3.4550383464989665
+        ]
+      },
+      "FRS": {
+        "exp_B": 6.086054460968166,
+        "nominal_p": 0.03530043990382522,
+        "wald": 4.430583402611375,
+        "wald_OR_CI_at_centers": [
+          1.132413151480519,
+          32.70896214287539
+        ]
+      },
+      "intercept": {
+        "exp_B": 0.1224564282529819,
+        "nominal_p": 3.5597331430497e-12,
+        "wald": 48.35314240603483
+      }
+    }
+  }
+}
