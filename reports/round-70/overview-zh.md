@@ -9,6 +9,7 @@
 | [上海记忆队列 PET 与血浆 ROC](shanghai-atn-pet-roc/REPORT.md) | 出版表两项灵敏度与特异度的分母反向；原图两种颜色语义和联合边际另行对照。 |
 | [Barrett 食管消融证据与国内指南](barrett-dysplasia-evidence/report-zh.md) | 国内指南引图的事件分母复算；另核荟萃条目复用、工作簿标签和国内转引端点。 |
 | [脑蛋白水解物试验与综述溯源](dementia-cerebrolysin-meta/report-zh.md) | 国内重度事件合计、荟萃多次计权、两病种试验分母和指南所引试验数。 |
+| [经典型霍奇金淋巴瘤原刊表格](chl-pathology/report-zh.md) | 反向条件的 2×2 CD20 表、EBV 分母及 52 例病理与无事件生存指标逐项复算。 |
 
 ## 证据边界
 
