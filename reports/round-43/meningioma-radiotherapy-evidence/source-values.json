@@ -1,0 +1,88 @@
+{
+  "source_keys": "See sources.json. Arm order in this snapshot is treated then control unless stated. No patient rows are cached in this package.",
+  "bevacizumab": {
+    "histology_order": ["WHO1", "WHO2", "WHO3", "WHO2/3"],
+    "table1_meningioma_n": [10, 21, 11, 32],
+    "table1_meningioma_end_at_or_before_6": [1, 3, 4, 7],
+    "table1_all_same_grade_labels_n": [15, 22, 13, 35],
+    "table1_all_same_grade_labels_end_at_or_before_6": [1, 3, 5, 8],
+    "table1_meningioma_pr": [1, 2, 0, 2],
+    "table1_all_diagnoses_n": {"HPC": 4, "Men": 42, "VS": 4},
+    "table1_all_diagnoses_pr": 4,
+    "trial_registration_grade_n": [10, 21, 11, 32],
+    "trial_registration_pfs6": [93, 85, 51, 73],
+    "trial_registration_total_pr": 2,
+    "article_abstract_grade_n": [10, 20, 12, 32],
+    "article_abstract_pfs6": [87, 77, 46],
+    "article_results_grade_numbers_quoted": [10, 18, 10],
+    "article_results_pfs6": [93, 85, 51, 73],
+    "article_table2_pfs6": [90, 76, 45, 66],
+    "article_table2_meningioma_pr": [0, 1, 0, 1],
+    "article_table2_who2_n": 21,
+    "article_table2_who2_response_counts": [19, 1, 2],
+    "china_p466_pfs6": [93, 85, 51, 73],
+    "figure2B_author_JPG_px": {
+      "x_origin": 420, "x_60_month": 733, "y_100_pc": 38, "y_0_pc": 346,
+      "read_columns_inclusive": [449, 454], "green_stroke_y_extent_at_each_column":[187, 190]
+    }
+  },
+  "registry": {
+    "total_tumors": 25537,
+    "results_unique_people": 25223,
+    "introduction_people_mention": 25239,
+    "table1_status": [7163, 18021, 353],
+    "meningioma": {
+      "Chordoid meningioma": [38, "9538/1"],
+      "Clear cell meningioma": [44, "9538/1"],
+      "Atypical meningioma": [400, "9539/1"],
+      "Papillary meningioma": [4, "9538/3"],
+      "Rhabdoid meningioma": [5, "9538/3"],
+      "Anaplastic (malignant) meningioma": [95, "9530/3"]
+    },
+    "china_p462_printed_high_grade_percent": 0.41
+  },
+  "eortc1320": {
+    "randomized": [61, 29],
+    "per_protocol": [57,22],
+    "per_protocol_pfs_events": [51,20],
+    "per_protocol_response_numerator": [1,0],
+    "pfs_ci_unrounded_registry": [0.997,2.028],
+    "pfs_ci_as_printed": [1.00,2.03],
+    "pfs_ci_level_registry_and_paper": 80,
+    "pfs_ci_level_china_p465": 95,
+    "pfs_hr": 1.42,
+    "pfs_p_primary_registry": 0.204,
+    "pfs_p_primary_original_results": 0.20,
+    "pfs_p_abstract_and_china_p465": 0.294,
+    "china_p465_orr": [0,1.8],
+    "china_p466_table_treatment_orr": 1.6,
+    "pfs6_pp": [21.1,29.1],
+    "china_p465_pfs6": [21.1,29.1],
+    "pfs6_itt": [24.4,30.2]
+  },
+  "swog": {
+    "eligible_randomized": [80, 84],
+    "median_ffs_months": [10, 11],
+    "ffs": {"HR": 1.02, "CI": [0.72,1.48], "p": 0.90},
+    "os": {"HR": 1.05, "CI": [0.69,1.59], "p": 0.84},
+    "china_p465_label": "PFS",
+    "china_p465": {"HR": 1.02, "CI": [0.69,1.59], "p": 0.90},
+    "china_p466_reference_number": 29,
+    "true_SWOG_reference_number": 36
+  },
+  "radiotherapy": {
+    "china_2024_p327_reference_14_ncdb_n": 2515,
+    "ncdb_gtr_hr_p": [1.093,0.737],
+    "ncdb_str_hr_p": [0.590,0.045],
+    "china_p327_and_older_kaur_toxicity_range": [3.4,16.7],
+    "rtog_middle_original": {"treated": 52,"events_by_yr3": 3,"endpoint_n": 48, "case_mix_assigned": [36,16], "past_benchmark": 70, "simpson4_recurrent": 3},
+    "rtog_high_original": {"enrolled": 57,"treated": 53,"events_by_yr3": 21,"endpoint_n": 51,"pfs3_protocol_treated":59.2,"past_benchmark":50},
+    "rtog_2026_pfs10": [85.2,72.2,42.5],
+    "rtog_2026_os10": [94.1,84.7,51.1],
+    "rtog_2026_at_least_grade3": {"IR": 5,"HR":8},
+    "rtog_2026_explicit_new_grade4_in_IR": 1,
+    "beijing_hospital_audit_source_grade": "3级",
+    "eortc22042_survivals": {"all_enrolled": 78,"eligible_grade2_GTR": 56,"pfs3": 88.7,"historical":70,"late_grade3_or_higher":14.3},
+    "roam": {"randomized":[78,79],"recurrences":[11,24],"dfs5":[79.9,64.3],"dfs_hr":0.51,"dfs_ci":[0.27,0.97],"p":0.0396,"treated_radiotherapy_sae":[5,66],"planned_at_2015_protocol":190}
+  }
+}

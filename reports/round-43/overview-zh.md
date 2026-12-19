@@ -9,6 +9,7 @@
 | [MIND 膳食与认知证据](mind-diet-cognition-citations/report-zh.md) | 对照两份国内共识与原随机试验的人群、结局和组间估计，并复算中国队列表格。 |
 | [ALS 标志物验证谱系](als-lineage/report-zh.md) | 两组外部验证合计 1,042 行与发表的训练表逐值相同；复核另一血液模型及双平台供者交集。 |
 | [BreaKHis 图像分折](breakhis-fold-provenance/REPORT.md) | 定位三折各 123 对已知同像素图跨训练与测试，复核下游五折指标及国内论文图表。 |
+| [脑膜瘤治疗证据链](meningioma-radiotherapy-evidence/report-zh.md) | 并列六个月生存率、公开时长下界、随机终点与国内登记的分级口径。 |
 
 ## 证据边界
 
