@@ -8,7 +8,7 @@
 
 ## 1. 图2：项目、登记平台和量纲
 
-[Shan 等，*Signal Transduction and Targeted Therapy* 9:249（2024），DOI 10.1038/s41392-024-01963-5](https://www.nature.com/articles/s41392-024-01963-5) 图2a–b以 HuH-7-LR 对 HuH-7 和 SNU-387-LR 对 SNU-387 两个 RNA-seq 比较共同上调的 156 个基因为通路分析入口。正式 [PDF](https://www.nature.com/articles/s41392-024-01963-5.pdf#page=12) p.12 右栏 RNA-seq 段为 `PRJNA11397`；[p.13 数据可得性段](https://www.nature.com/articles/s41392-024-01963-5.pdf#page=13) 印出 `PRJNA1131297`。NLM JATS 同样分别保留这两个拼法。用 SRA 项目号按运行核对，ENA 表的 `read_count` 在这 14 行与 NCBI RunInfo 的 `spots` 完全一致。
+[Shan 等，*Signal Transduction and Targeted Therapy* 9:249（2024），DOI 10.1038/s41392-024-01963-5](https://www.nature.com/articles/s41392-024-01963-5) 图2a–b以 HuH-7-LR 对 HuH-7 和 SNU-387-LR 对 SNU-387 两个 RNA-seq 比较共同上调的 156 个基因为通路分析入口。正式 [PDF](https://www.nature.com/articles/s41392-024-01963-5.pdf#page=12) p.12 右栏 RNA-seq 段为 `PRJNA11397`；[p.13 数据可得性段](https://www.nature.com/articles/s41392-024-01963-5.pdf#page=13) 印出 `PRJNA1131297`。NLM JATS 同样分别保留这两个拼法；同篇 [PRIDE 蛋白质组归档 PXD054805](https://www.ebi.ac.uk/pride/archive/projects/PXD054805) 的关联组学栏同时列出短号和长号。用 SRA 项目号按运行核对，ENA 表的 `read_count` 在这 14 行与 NCBI RunInfo 的 `spots` 完全一致。
 
 | HuH-7 运行 | 组 | spots | bases | bases/spot | [ENA 运行 XML](https://www.ebi.ac.uk/ena/browser/view/PRJNA1131297) |
 |---|---|---:|---:|---:|---|

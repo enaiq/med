@@ -25,7 +25,7 @@ fields='run_accession,experiment_accession,sample_accession,library_name,experim
 def project(id):
  u=url('https://www.ebi.ac.uk/ena/portal/api/filereport',accession=id,result='read_run',fields=fields,format='tsv')
  b=get(id+'.tsv',u);z=sorted(csv.DictReader(io.StringIO(b.decode()),delimiter='\t'),key=lambda t:t['run_accession'])
- return (id,z,dict(url=u,sha256=S(b)))
+ return (id,z,dict(url=u,sha256_canonical_sorted_rows=S(json.dumps(z,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode())))
 def alias(run):
  u='https://www.ebi.ac.uk/ena/browser/api/xml/'+run
  b=get(run+'.xml',u);e=E.fromstring(b).find('RUN')
