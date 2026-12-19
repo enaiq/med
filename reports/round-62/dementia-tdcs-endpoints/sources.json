@@ -1,0 +1,85 @@
+{
+  "checked_utc_date": "2026-12-19",
+  "captured_sources": [
+    {
+      "file": "gomes-scielo.pdf",
+      "url": "https://www.scielo.br/j/dn/a/PqXsWxbVKk5HqHzDdZQWLMn/?format=pdf&lang=en",
+      "doi": "10.1590/1980-57642018dn13-020007",
+      "locator": "SciELO 正式 PDF。第5、6页（刊页191、192）表2 Executive functioning 和 Total；第7页MMSE，第4页表1性别，第2–3页 Methods。",
+      "bytes": 546844,
+      "sha256": "bf3e12f2ffd91ece04deb610c851a618a8f535022a15fe416a8803517fb18fbb"
+    },
+    {
+      "file": "gomes.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6601303&retmode=xml",
+      "doi": "10.1590/1980-57642018dn13-020007",
+      "locator": "NCBI正式JATS，表2双版本对照。",
+      "bytes": 107588,
+      "sha256": "8883702819ac5b0eefce1c0c170d40bada2e7d73a6a02cd940141a513ec6f525"
+    },
+    {
+      "file": "cn-consensus-2023.pdf",
+      "url": "http://medtion-image.medtion.com/uploads/1/file/public/202403/20240306170326_0nvox3oh7e.pdf",
+      "doi": "10.3969/j.issn.1006-2963.2023.06.001",
+      "locator": "公开镜像的国内刊版，PDF第6页表2（aMCI方案一A）和第7–8页[35]。",
+      "bytes": 1324991,
+      "sha256": "5553ce168695df2b462c064f63c760b8db23382d6bb0fda624f345ad6b2e4fd0"
+    },
+    {
+      "file": "lu.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6801176&retmode=xml",
+      "doi": "10.1002/acn3.50823",
+      "locator": "NCBI正式JATS。Results主结局段、图2、表1及表2、Clinical Significance、三臂脱落。",
+      "bytes": 94150,
+      "sha256": "7bd613629eec1edaced5eab25065a23151e49e509c181400d584f6e0c64882dc"
+    },
+    {
+      "file": "luprotocol.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4619532&retmode=xml",
+      "doi": "10.1186/s13063-015-0999-0",
+      "locator": "NCBI正式JATS。Assessment和Sample size estimation及登记号。",
+      "bytes": 62274,
+      "sha256": "109f692882f8b177290e472496a2c52f358e6755f41baeffc8e778b919b9c9e5"
+    },
+    {
+      "file": "xiao2022.html",
+      "url": "http://www.cjalz.com.cn/qkzz/2022/2022NDSQ/art/2023/art_609c9a129a304f88a3d33d0de10c3b22.html",
+      "doi": "10.3969/j.issn.2096-5516.2022.03.012",
+      "locator": "中国正式协会转载版全文与表1/2。HTTP地址是实际返回该快照的入口。",
+      "bytes": 375095,
+      "sha256": "53abe8e571ed10f7ea6ebc77879bb897e08d5b6e35955d31eba4c25cda591159"
+    },
+    {
+      "file": "heptdcs.html",
+      "url": "https://cjournal.hep.com.cn/2096-0328/CN/1217460191479992461",
+      "doi": "10.3724/SP.J.1329.2025.06003",
+      "locator": "高教出版社网页的文后参考文献及双语条目，核实80号和各编号",
+      "bytes": 455515,
+      "sha256": "b356cf3dd29f6787f40e851d60f88ed4ec9eeb9f5f9a6ab8c60e577914874bbd"
+    }
+  ],
+  "additional_public_edition_checked": [
+    {
+      "url": "https://www.sciengine.com/doi/pdf/DC256C203FC1499F8C27BCB2ACD8283F",
+      "doi": "10.3724/SP.J.1329.2025.06003",
+      "locator": "PDF刊页561和563的表2及表5、后续参考文献中[36]/[41]/[57]。出版版公开索引文字复查，独立于本地SHA核验。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.3724/SP.J.1329.2025.06003",
+      "doi": "10.3724/SP.J.1329.2025.06003",
+      "locator": "科学通网页参考文献亦明确编号Park[36]、Fehring[41]、Cruz Gonzalez[57]。"
+    },
+    {
+      "url": "https://iac.iacademic.info/alzcn/CN/10.3969/j.issn.2096-5516.2022.03.012",
+      "doi": "10.3969/j.issn.2096-5516.2022.03.012",
+      "locator": "期刊原站摘要与[31]；全文及分母以已存的协会刊载版核。"
+    }
+  ],
+  "manual_visual_recheck": "pdftoppm -f 5 -l 6 -r 125 -png gomes-scielo.pdf gomes-table2 ; 查看每页同组左右两对均值/SE及右方三列P。",
+  "limited_prior_flag_queries": [
+    "\"10.1002/acn3.50823\" \"delayed recall\" correction OR retraction OR PubPeer Blacklight Metascience",
+    "\"10.3969/j.issn.2096-5516.2022.03.012\" 更正 勘误 撤稿 PubPeer",
+    "\"10.1590/1980-57642018dn13-020007\" \"113.55\" \"115.31\" correction OR retraction OR PubPeer OR Blacklight",
+    "\"10.3724/SP.J.1329.2025.06003\" 勘误 OR 更正 PARK Fehring"
+  ]
+}
