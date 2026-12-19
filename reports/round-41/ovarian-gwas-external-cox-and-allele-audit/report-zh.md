@@ -43,6 +43,8 @@ rs7631664 在上海的基因型汇总为 962/354/29（G 频率 0.15316）；天�
 
 复现：安装 Python 3、NumPy、SciPy、openpyxl、PyMuPDF、Pillow、Tesseract 及 Poppler，运行 `python verify.py | cmp - results.json`。已下载原件可加 `--source-dir 原件目录`。[原件及 SHA-256](sources.json) · [完整汇总输出](results.json) · [公开查重记录](prior-checks.json)。
 
+[补充复核：图 3a 人数与回归自由度](eqtl-addendum-zh.md)。
+
 ## 适用边界
 
 浙江分类行的界限针对未加权、无惩罚的普通 Cox 部分似然及模型型 Wald／标准轮廓似然解释，具体试验若用其他检验或区间构造需要发表方说明。同一标记的直接分型计数与分批加权频率可能各用不同权重或分析子集；两个互补频率异常针对表 S1 同一效应方向的正权合并解释。eQTL 跨组复算依赖同尺度假定，整表校正也是一种选择范围敏感性分析。记录支持这些口径与表格的核对，不识别行为意图。
