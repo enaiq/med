@@ -1,0 +1,59 @@
+{
+  "main_trial": {
+    "doi": "10.1038/s41591-024-03153-w",
+    "registry": "ChiCTR-TRC-10000979",
+    "village_counts": [493, 487],
+    "group_order": ["assigned_eradication", "assigned_symptom_alleviation", "tested_negative_observation"],
+    "initial_enrolled": 184786,
+    "excluded_before_testing": 3686,
+    "test_missing": 816,
+    "eligible": 180284,
+    "assigned_positive_and_observed_negative": [52026, 50304, 77954],
+    "final_cases": [354, 399, 282],
+    "initial_cases": [349, 390, 279],
+    "final_randomised_deaths": [157, 173],
+    "left_due_adverse_effect": [915, 430],
+    "out_of_town": [3510, 3400],
+    "completed_treatment": [47601, 46474],
+    "no_missed_doses": [44231, 43594],
+    "no_missed_doses_cases": [314, 351],
+    "negative_after_treatment": [32325, 6613],
+    "positive_after_treatment": [12004, 37308],
+    "no_second_test_among_completers": [3272, 2553],
+    "young": {
+      "strict_upper_bound_age": 45,
+      "symptom_ref_n": 26948, "assignment_n": 28479, "posttreatment_success_n": 17280,
+      "incidence_events": [102,79,43],
+      "incidence_person_years": [316684,334755,203336],
+      "incidence_HR_CI": [[0.73,0.55,0.98],[0.65,0.46,0.93]],
+      "mortality_events": [49,37,18],
+      "mortality_person_years": [316958,334978,203471],
+      "mortality_HR_CI": [[0.72,0.47,1.10],[0.57,0.33,0.98]],
+      "age_heterogeneity_P_assignment_incidence_mortality_then_success": [0.20,0.25,0.17,0.14]
+    }
+  },
+  "domestic_hong": {
+    "doi": "10.3971/j.issn.1000-8578.2025.25.0616",
+    "table1_fields": ["trial","events_treat","total_treat","events_control","total_control","printed_RR","printed_NNT"],
+    "table1": [
+      ["Correa/Piazuelo",5,437,7,415,0.68,185],
+      ["Leung/Zhou",2,276,7,276,0.29,56],
+      ["Wong/Yan",21,817,35,813,0.60,58],
+      ["Saito",2,379,3,313,0.55,232],
+      ["You/Ma/Li",41,1130,78,1128,0.52,30],
+      ["Wong 2012",3,255,1,258,3.04,null],
+      ["Choi",10,912,23,914,0.44,71],
+      ["Pan effective",174,25576,197,24729,0.85,837]
+    ],
+    "pan_forest_PDF_Ford": [174,25576,197,24729],
+    "pan_bracket_case_counts": [354,399],
+    "pan_bracket_group_sizes": [47601,46474],
+    "meta_total": [258,29782,351,28846],
+    "pooled_RR_CI": [0.64,0.48,0.84],
+    "primary_NNT_CI": [228,158,514],
+    "pan_ford_death_effective": [77,85]
+  },
+  "wu": {"doi": "10.1186/s12876-025-03886-z", "pan_raw_arm_sizes": [47601,47647], "pan_events": [354,399], "pan_raw_combined": 95248},
+  "caca": {"labels": "25–45", "incidence_and_mortality_pct_reductions": [35,43]},
+  "guide_2022": {"doi":"10.11735/j.issn.1004-0242.2022.07.A002", "model_incidence_per_100000":30, "life_years":77, "infection_pct":50, "relative_reduction_pct":50, "NNT_economic_model_printed":42}
+}
