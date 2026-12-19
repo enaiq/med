@@ -1,0 +1,106 @@
+{
+  "catalogues": {
+    "blacklight.csv": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "rows": 500,
+      "exact_substring_counts": {
+        "10.1056/nejmoa2408154": 0,
+        "10.1056/nejmoa2401726": 0,
+        "10.1158/1078-0432.ccr-25-3609": 0,
+        "10.3760/cma.j.cn112330-20231207-00173": 0,
+        "10.1200/jco.2024.42.4_suppl.lba53": 0,
+        "nct03732677": 0,
+        "nct03244384": 0,
+        "ema/196723/2025": 0,
+        "pmc11698643": 0,
+        "pmc13127607": 0,
+        "jrct2080224149": 0
+      }
+    },
+    "msosupp.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "rows": 26,
+      "exact_substring_counts": {
+        "10.1056/nejmoa2408154": 0,
+        "10.1056/nejmoa2401726": 0,
+        "10.1158/1078-0432.ccr-25-3609": 0,
+        "10.3760/cma.j.cn112330-20231207-00173": 0,
+        "10.1200/jco.2024.42.4_suppl.lba53": 0,
+        "nct03732677": 0,
+        "nct03244384": 0,
+        "ema/196723/2025": 0,
+        "pmc11698643": 0,
+        "pmc13127607": 0,
+        "jrct2080224149": 0
+      }
+    },
+    "msorng.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "rows": 418,
+      "exact_substring_counts": {
+        "10.1056/nejmoa2408154": 0,
+        "10.1056/nejmoa2401726": 0,
+        "10.1158/1078-0432.ccr-25-3609": 0,
+        "10.3760/cma.j.cn112330-20231207-00173": 0,
+        "10.1200/jco.2024.42.4_suppl.lba53": 0,
+        "nct03732677": 0,
+        "nct03244384": 0,
+        "ema/196723/2025": 0,
+        "pmc11698643": 0,
+        "pmc13127607": 0,
+        "jrct2080224149": 0
+      }
+    }
+  },
+  "manual": {
+    "search_date": "2026-12-19 UTC",
+    "queries": [
+      "\"NIAGARA\" \"29.6\" \"14.2\" fact check correction PubPeer \"中国恶性肿瘤学科发展报告\"",
+      "\"NIAGARA\" \"AMBASSADOR\" \"29.6\" \"14.2\" editorial correction \"NIAGARA\" 10.1056",
+      "\"10.1158/1078-0432.CCR-25-3609\" nivolumab \"risk-benefit profile\" correction erratum",
+      "\"EMA/196723/2025\" \"37.3%\" \"HR 1.49\" Imfinzi correction",
+      "\"NCT03732677\" \"0824\" clinicaltrials erratum \"0.554\"",
+      "\"NIAGARA\" \"0.554\" \"0.824\" 95.877 hazard ratio FDA EMA NIAGARA",
+      "site:pubpeer.com \"NEJMoa2408154\" OR \"NEJMoa2401726\" NIAGARA AMBASSADOR"
+    ],
+    "known": [
+      {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2408154",
+        "scope": "The original primary publication discloses the 59 omitted pCR samples and 28 additional responses; priority is not claimed on that reanalysis."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13127607/",
+        "scope": "Primary FDA-authored approval summary independently describes the original pCR not reaching its prespecified alpha and the reanalysis as exploratory."
+      },
+      {
+        "url": "https://www.sohu.com/a/854783411_121124545",
+        "scope": "The 2025-01-31 publicly dated reprint already carries the mixed numerical string; it is evidence of publication history rather than an independent integrity finding or a proven direction of copying."
+      },
+      {
+        "url": "https://www.astrazenecaclinicaltrials.com/study/D933RC00001/",
+        "scope": "The sponsor portal reproduces the same malformed literal as ClinicalTrials.gov; one source field appears in multiple carriers."
+      }
+    ],
+    "coverage": "Exact DOI/registration identifiers in three bounded public catalogues plus targeted lookups for named discrepancy fields and publisher updates.",
+    "med_dedup": "Nontruncated Git tree 704e75d035303fb9c8c79dba1b3c570d201173575e9ac91a8af540519c03a8ed (4307 paths). Searched 290 earlier report files. R22 POUT covers postoperative upper tract, R65 NMIBC resection and R78 BC2001 bladder preservation and UROMOL separately.",
+    "pubpeer_search_urls": [
+      "https://pubpeer.com/search?q=10.1056%2Fnejmoa2408154",
+      "https://pubpeer.com/search?q=10.1056%2Fnejmoa2401726",
+      "https://pubpeer.com/search?q=10.1158%2F1078-0432.ccr-25-3609",
+      "https://pubpeer.com/search?q=10.3760%2Fcma.j.cn112330-20231207-00173",
+      "https://pubpeer.com/search?q=10.1200%2Fjco.2024.42.4_suppl.lba53",
+      "https://pubpeer.com/search?q=nct03732677",
+      "https://pubpeer.com/search?q=nct03244384",
+      "https://pubpeer.com/search?q=ema%2F196723%2F2025",
+      "https://pubpeer.com/search?q=pmc11698643",
+      "https://pubpeer.com/search?q=pmc13127607",
+      "https://pubpeer.com/search?q=jrct2080224149"
+    ]
+  }
+}
