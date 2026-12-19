@@ -9,6 +9,7 @@
 | [直肠癌等待观察与保器官证据](rectal-organ-preservation/report-zh.md) | OPRA 两臂、IWWD 与 Smith、同首作者队列和中国登记分母。 |
 | [肝细胞癌术后超进展复发](cbm-hcc-hpr-operating-points/REPORT.md) | 术前后阈值的混淆矩阵、分流人数和基线分母。 |
 | [C-NMC 白血病细胞挑战补证](c-nmc-release-counts/report.md) | 分期病例、初测与终测及 ACC/WF1S 标签。 |
+| [乳腺小叶癌：国内超声方差与年度分母](ilc-pathology/report-zh.md) | 同一116人三项离散度互斥；七中心母队列年度首尾对调与表4检验对象。 |
 
 ## 证据边界
 
