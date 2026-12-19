@@ -1,0 +1,224 @@
+{
+  "cohort": {
+    "randomized": [
+      302,
+      153
+    ],
+    "analyzed": [
+      294,
+      147
+    ],
+    "guided_assay_success": 291,
+    "guided_either_positive": 45,
+    "overall_ACT": [
+      45,
+      41
+    ],
+    "oxaliplatin_ACT": [
+      28,
+      4
+    ],
+    "death_without_prior_recurrence": [
+      9,
+      3
+    ],
+    "RFS_5y": [
+      88.3,
+      87.2
+    ],
+    "RFI_5y": [
+      91.7,
+      89.8
+    ],
+    "OS_5y": [
+      93.8,
+      93.3
+    ],
+    "recurrence_at_data_lock": [
+      24,
+      14
+    ]
+  },
+  "adjuvant_use": {
+    "relative_risk": 0.548780488,
+    "pct": [
+      15.306122,
+      27.891156
+    ],
+    "difference_pp": -12.585034
+  },
+  "adjuvant_use_relative_reduction_pct": 45.121951,
+  "oxaliplatin_use": {
+    "relative_risk": 3.5,
+    "pct": [
+      9.52381,
+      2.721088
+    ],
+    "difference_pp": 6.802721
+  },
+  "DYNAMIC_figure_crosscheck": {
+    "os_T4_T3": {
+      "reported_hr_CI": [
+        2.45,
+        0.58,
+        9.25
+      ],
+      "wald_center_bounds": [
+        2.305618,
+        2.326838
+      ],
+      "point_rounding_intersects": false
+    },
+    "rfs_T4_T3": {
+      "reported_hr_CI": [
+        2.45,
+        0.97,
+        6.22
+      ],
+      "wald_center_bounds": [
+        2.448974,
+        2.46361
+      ],
+      "point_rounding_intersects": true
+    },
+    "figure3c": {
+      "HR": [
+        2.51,
+        1.19,
+        5.27
+      ],
+      "logrank_p": 0.012
+    },
+    "table1_rfs": {
+      "HR": [
+        2.31,
+        1.08,
+        4.96
+      ],
+      "listed_p": 0.02
+    },
+    "at_risk_matching_cells": 12
+  },
+  "EOT": {
+    "evaluable_main": 40,
+    "primary_clearance_pct": 87.5,
+    "paired_complete": 38,
+    "paired_metrics": {
+      "WES": {
+        "sensitivity": 85.714286,
+        "specificity": 100.0,
+        "PPV": 100.0,
+        "NPV": 96.875
+      },
+      "targeted_panel": {
+        "sensitivity": 57.142857,
+        "specificity": 96.774194,
+        "PPV": 80.0,
+        "NPV": 90.909091
+      }
+    },
+    "WES_targets_mean": 29.763157895,
+    "WES_targets_median": 28.5,
+    "exact_mcnemar_accuracy_p": 0.25,
+    "WES_KM_and_logrank": {
+      "KM_5y": [
+        0.9677419355,
+        0.0
+      ],
+      "logrank_chi2": 57.428917164,
+      "two_sided_p": 3.5041727524866224e-14
+    },
+    "panel_KM_and_logrank": {
+      "KM_5y": [
+        0.9080808081,
+        0.2
+      ],
+      "logrank_chi2": 28.936907525,
+      "two_sided_p": 7.477450652545018e-08
+    },
+    "yearly_risk_WES": {
+      "negative": [
+        32,
+        32,
+        32,
+        32,
+        30,
+        14
+      ],
+      "positive": [
+        6,
+        3,
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "GALAXY_2023": {
+    "fig3a_n": [
+      41,
+      72
+    ],
+    "fig3a_print_DFS_events": [
+      32,
+      28
+    ],
+    "reported_HR_direction_observed_over_ACT": [
+      6.59,
+      3.53,
+      12.3
+    ],
+    "early_path_stage_I": 97,
+    "dyn_excluded_union": 201,
+    "implied_excluded_overlap_if_same_cohort": 1
+  },
+  "GALAXY_2024": {
+    "reported_HR_direction_ACT_over_observed": [
+      0.23,
+      0.15,
+      0.35
+    ],
+    "reverse_HR_bounds": [
+      4.34782609,
+      2.85714286,
+      6.66666667
+    ],
+    "crude_rec_props_ratio_ACT_over_observed": 0.633869732
+  },
+  "CIRCULATE_AIO": {
+    "screened": 2126,
+    "randomized_total": 1396,
+    "randomized_positive": 41,
+    "ITT_HR_DFS_CHEMO_vs_OBS": [
+      0.55,
+      0.21,
+      1.48
+    ],
+    "ITT_p_one_sided": 0.12,
+    "PP_HR_DFS_CHEMO_vs_OBS": [
+      0.31,
+      0.09,
+      1.03
+    ],
+    "PP_p_one_sided": 0.021,
+    "method_DFS_events": 8,
+    "figure2_positive_total_DFS_events": 16,
+    "figure3_ITT_CHEMO_N_DFS_events": [
+      26,
+      8
+    ],
+    "figure3_ITT_OBS_N_DFS_events": [
+      15,
+      8
+    ],
+    "figure3_treated_CHEMO_N_DFS_events": [
+      21,
+      4
+    ],
+    "figure3_untreated_CHEMO_N_DFS_events": [
+      5,
+      4
+    ]
+  }
+}
