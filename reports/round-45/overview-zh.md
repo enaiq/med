@@ -6,6 +6,7 @@
 | --- | --- |
 | [ALK 肺癌颅内疗效](alk-brain-ascertainment-and-provenance/README.md) | 国内指南将不同报告截点的比例和检验放在同格，并混用全体与脑转移亚组。 |
 | [抑郁、日常生活能力与痴呆](depression-adl-dementia/report-zh.md) | 国内原刊正文 18 项交互统计与粗模型相符，与所列调整结果不同；另核国内引文。 |
+| [林奇综合征 CAPP2](lynch-capp2-evidence/report-zh.md) | 原附表给出低于 45 岁的保守下界；复核国内转载的终点、分析集和药物归属。 |
 
 ## 证据边界
 

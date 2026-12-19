@@ -1,0 +1,233 @@
+{
+  "age_by_layer": [
+    {
+      "layer": "all",
+      "n": 861,
+      "ranges_and_rounding": "one decimal, expanded by 0.05",
+      "continuous_lower": 86.07135261,
+      "min_below_45": 87,
+      "pack_endpoint_lower": 87,
+      "ss_limit_if_one_fewer": 95354.175,
+      "ss_required": 95720.15,
+      "max_possible_printed_min_age": 21.55
+    },
+    {
+      "layer": "only_end_intervention",
+      "n": 125,
+      "ranges_and_rounding": "one decimal, expanded by 0.05",
+      "continuous_lower": 15.65683257,
+      "min_below_45": 16,
+      "pack_endpoint_lower": 16,
+      "ss_limit_if_one_fewer": 13537.3,
+      "ss_required": 14597.59,
+      "max_possible_printed_min_age": 21.55
+    },
+    {
+      "layer": "ten_year_layer",
+      "n": 376,
+      "ranges_and_rounding": "one decimal, expanded by 0.05",
+      "continuous_lower": 49.64471213,
+      "min_below_45": 50,
+      "pack_endpoint_lower": 50,
+      "ss_limit_if_one_fewer": 39456.815,
+      "ss_required": 40170.9375,
+      "max_possible_printed_min_age": 24.75
+    },
+    {
+      "layer": "twenty_year_layer",
+      "n": 360,
+      "ranges_and_rounding": "one decimal, expanded by 0.05",
+      "continuous_lower": 39.56994822,
+      "min_below_45": 40,
+      "pack_endpoint_lower": 40,
+      "ss_limit_if_one_fewer": 39891.2,
+      "ss_required": 40718.6775,
+      "max_possible_printed_min_age": 24.65
+    }
+  ],
+  "age_disjoint_conservative_lower": {
+    "count": 106,
+    "denominator": 861,
+    "pct": 12.3112659698
+  },
+  "2011_itt_first_crc_counts_only": {
+    "events": [
+      18,
+      30
+    ],
+    "denominators": [
+      427,
+      434
+    ],
+    "arm_risks_pct": [
+      4.215457,
+      6.912442
+    ],
+    "risk_ratio": 0.609836066,
+    "fisher_two_sided": 0.101962993
+  },
+  "2020_unadjusted_counts_only": {
+    "first_crc": {
+      "events": [
+        40,
+        58
+      ],
+      "denominators": [
+        427,
+        434
+      ],
+      "arm_risks_pct": [
+        9.367681,
+        13.364055
+      ],
+      "risk_ratio": 0.700960995,
+      "fisher_two_sided": 0.068691007
+    },
+    "first_crc_within_2y": {
+      "events": [
+        10,
+        10
+      ],
+      "denominators": [
+        427,
+        434
+      ],
+      "arm_risks_pct": [
+        2.34192,
+        2.304147
+      ],
+      "risk_ratio": 1.016393443,
+      "fisher_two_sided": 1.0
+    },
+    "first_non_crc_ls": {
+      "events": [
+        36,
+        36
+      ],
+      "denominators": [
+        427,
+        434
+      ],
+      "arm_risks_pct": [
+        8.430913,
+        8.294931
+      ],
+      "risk_ratio": 1.016393443,
+      "fisher_two_sided": 1.0
+    },
+    "first_non_crc_ls_within_2y": {
+      "events": [
+        7,
+        9
+      ],
+      "denominators": [
+        427,
+        434
+      ],
+      "arm_risks_pct": [
+        1.639344,
+        2.073733
+      ],
+      "risk_ratio": 0.790528233,
+      "fisher_two_sided": 0.801876499
+    },
+    "first_all_ls_within_2y": {
+      "events": [
+        17,
+        19
+      ],
+      "denominators": [
+        427,
+        434
+      ],
+      "arm_risks_pct": [
+        3.981265,
+        4.37788
+      ],
+      "risk_ratio": 0.909404659,
+      "fisher_two_sided": 0.865257573
+    }
+  },
+  "2020_exact_scope_fingerprint": {
+    "research_in_context_triple": [
+      0.58,
+      0.39,
+      0.87,
+      0.0085
+    ],
+    "table2_crc_itt_irr": [
+      0.58,
+      0.39,
+      0.87,
+      0.0085
+    ],
+    "table2_all_lynch_itt_irr": [
+      0.75,
+      0.56,
+      1.02,
+      0.065
+    ],
+    "table2_other_lynch_itt_irr": [
+      1.05,
+      0.65,
+      1.69,
+      0.84
+    ]
+  },
+  "2022_counts_only": {
+    "first_crc": {
+      "events": [
+        52,
+        53
+      ],
+      "denominators": [
+        463,
+        455
+      ],
+      "arm_risks_pct": [
+        11.231102,
+        11.648352
+      ],
+      "risk_ratio": 0.964179469,
+      "fisher_two_sided": 0.917458092
+    },
+    "first_non_crc_ls": {
+      "events": [
+        27,
+        48
+      ],
+      "denominators": [
+        463,
+        455
+      ],
+      "arm_risks_pct": [
+        5.831533,
+        10.549451
+      ],
+      "risk_ratio": 0.552780778,
+      "fisher_two_sided": 0.011043578
+    }
+  },
+  "CaPP3_noninferiority": {
+    "100mg_ITT": {
+      "upper95_hr": 1.42,
+      "upper95_irr": 1.38,
+      "both_within_margin": true
+    },
+    "100mg_PP": {
+      "upper95_hr": 1.63,
+      "upper95_irr": 1.46,
+      "both_within_margin": false
+    },
+    "300mg_ITT": {
+      "upper95_hr": 1.8,
+      "upper95_irr": 1.61,
+      "both_within_margin": false
+    },
+    "300mg_PP": {
+      "upper95_hr": 2.19,
+      "upper95_irr": 1.98,
+      "both_within_margin": false
+    }
+  }
+}
