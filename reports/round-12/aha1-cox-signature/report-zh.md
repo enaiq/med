@@ -16,14 +16,14 @@
 
 ## 交叉比对与精度
 
-- 以 S3 三个点估计及相邻区间端点作检索。截止 2020 年底的 [Europe PMC AHA1 邻接数值检索](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TABLE%3A%28%221.303+1.805%22+AND+%221.533%22%29+AND+FIRST_PDATE%3A%5B1800-01-01+TO+2020-12-31%5D&format=json&pageSize=20) 返回 Cook 一篇。允许三个数出现在任意位置的 AHA1 检索返回 12 篇（限表格 11 篇）；这是筛查候选数量。Cook 的 JATS 表中有 11 个三位小数的完整比值和上下界三元组，与 S3 三行共配对 33 次，精确重合 1 次。Cook 相邻“非城市最低贫困”行 `1.846 (1.302–2.617)` 为区分对照。两篇原论文的人群、暴露、结局和建模方法分别由各自正文定义；Zheng 的 32 项正文参考文献中 Cook DOI 命中数为 0。
+- 以 S3 三个点估计及相邻区间端点作检索。截止 2020 年底的 [Europe PMC AHA1 邻接数值检索](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TABLE%3A%28%221.303+1.805%22+AND+%221.533%22%29+AND+FIRST_PDATE%3A%5B1800-01-01+TO+2020-12-31%5D&format=json&pageSize=20) 返回 Cook 一篇。允许三个数出现在任意位置的 AHA1 检索返回 12 篇（限表格 11 篇）。AHA1 与 IDH1 的宽松检索合计 18 篇；逐行读取这 18 篇的 4,714 个 JATS 表格行，三个目标三元组在同一行的命中总数为 1，即 Cook 的目标行。Cook 的 JATS 表中有 11 个三位小数的完整比值和上下界三元组，与 S3 三行共配对 33 次，精确重合 1 次。Cook 相邻“非城市最低贫困”行 `1.846 (1.302–2.617)` 为区分对照。两篇原论文的人群、暴露、结局和建模方法分别由各自正文定义；Zheng 的 32 项正文参考文献中 Cook DOI 命中数为 0。
 - [Cox 的部分似然](https://doi.org/10.1111/j.2517-6161.1972.tb00899.x)中，0/1 变量每个死亡风险集给出一个加权比例 (p_j)。在有限极值，得分方程给出 `sum(p_j)=d_high`；信息对角项为 `sum(p_j(1−p_j)) ≤ d_high*d_low/D`，其中 `D=d_high+d_low`。协变量调整后的有效信息至多等于该对角项。边界在逐次死亡、Breslow 或 Efron 并列处理的常规、无权重、模型方差计算下适用。
 - 对数 Wald 标准误为 `[ln(CI_hi)−ln(CI_lo)]/(2×1.959964)`。将刊载上下界向外放宽到三位小数的舍入极限，AHA1、IDH1 反算标准误的上界仍分别是 0.08331、0.08756。即使将 109 例全当死亡，二分变量最宽松的标准误下界为 0.19157。有 52 例死亡的模型中，如果 Enneking [三个主级别](https://pubmed.ncbi.nlm.nih.gov/7449206/)按 1/2/3 等距编码，S3 的 22.682（19.699–26.117）也给出小于理论下界的标准误：0.07194 对 0.13868。
 - 在同一 DOCX 中，用 S1 的高低表达×死亡列联表重算，AHA1 Pearson P=0.020697、IDH1 P=0.013863，分别复现刊值 0.021、0.014；S2 的连续性修正 χ² P=0.009069，复现 0.009。它们支持原补表读取与结局计数。
 
 ## 复核材料
 
-运行 `python3 verify.py --assets .audit-source`。脚本从 NLM 的有版本档案下载原 PDF、DOCX 和 JATS，核对已登记的 SHA-256，逐单元格读取，复算表格对照和精度界；有 Poppler 时同时核对 PDF 原生文本页。预期输出见 [results.json](results.json)。[prior-checks.json](prior-checks.json) 留档截至 2026-12-19 UTC 的 DOI 查询、公开更正和调查清单对照，以及本轮骨肉瘤图版筛查范围。跟随 [Casey Handmer 公开审计](https://science.caseyhandmer.com/alzheimers/) 的流程，以数值指纹产生线索，再核定材料身份和实际模型，最后用单独脚本回读原件。
+运行 `python3 verify.py --assets .audit-source`。脚本从 NLM 的有版本档案下载原 PDF、DOCX 和 JATS，核对已登记的 SHA-256，逐单元格读取，复算表格对照和精度界；有 Poppler 时同时核对 PDF 原生文本页。较早候选表格行用 `python3 verify_older_rows.py --cache .audit-older` 复核。预期主核查输出见 [results.json](results.json)。[prior-checks.json](prior-checks.json) 留档截至 2026-12-19 UTC 的 DOI 查询、公开更正和调查清单对照，以及本轮骨肉瘤图版筛查范围。跟随 [Casey Handmer 公开审计](https://science.caseyhandmer.com/alzheimers/) 的流程，以数值指纹产生线索，再核定材料身份和实际模型，最后用单独脚本回读原件。
 
 ## 解释边界
 

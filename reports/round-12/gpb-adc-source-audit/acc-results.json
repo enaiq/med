@@ -1,0 +1,620 @@
+{
+  "doi": "10.1016/j.gpb.2019.02.003",
+  "Table_S2_sha256": "d631b42e3df7eb967ecdff628881f547b9523996a49de3df8e73a5bc31915de5",
+  "source": {
+    "11969": {
+      "source_matrix_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE11nnn/GSE11969/matrix/GSE11969_series_matrix.txt.gz",
+      "matrix_sha256": "572e5c4d252bb94516822a46771c762ed0fdab821148ba02702e5f49c4b0760e",
+      "GPL_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7015&targ=self&form=text&view=full",
+      "GPL_sha256": "2dfecb44e1d49b1157d5fd3503dfceb1073511a8e7093668f2bc26c28b1dafce",
+      "matrix_processing_header": "LOWESS normalized, background subtracted VALUE data obtained from log10 of processed Red signal/processed Green signal. Agilent software was used.",
+      "matrix_samples": 163,
+      "matched_exact_gene_symbols": 26,
+      "unmatched_exact_gene_symbols": [
+        "FAM54A",
+        "FANCI",
+        "GINS1",
+        "GINS2",
+        "PARPBP",
+        "PBK",
+        "PRR11",
+        "SPC25",
+        "VEPH1"
+      ],
+      "samples_with_any_negative_multiprobe_input": 163,
+      "samples_with_any_mixed_sign_multiprobe_input": 145,
+      "multiprobe_groups": {
+        "CCNB2": {
+          "probe_rows": [
+            "1121",
+            "14044"
+          ],
+          "all_probe_values_finite_samples": 163,
+          "samples_with_negative_probe_input": 163,
+          "samples_with_mixed_signs": 65,
+          "first_mixed_matrix_column_1_based_including_ID_REF": 5,
+          "first_mixed_pair_values": [
+            0.04689903,
+            -0.960668832
+          ]
+        },
+        "NR3C2": {
+          "probe_rows": [
+            "1490",
+            "5631"
+          ],
+          "all_probe_values_finite_samples": 163,
+          "samples_with_negative_probe_input": 82,
+          "samples_with_mixed_signs": 68,
+          "first_mixed_matrix_column_1_based_including_ID_REF": 2,
+          "first_mixed_pair_values": [
+            -0.038579559,
+            0.017969731
+          ]
+        },
+        "PTHLH": {
+          "probe_rows": [
+            "17135",
+            "17906"
+          ],
+          "all_probe_values_finite_samples": 163,
+          "samples_with_negative_probe_input": 107,
+          "samples_with_mixed_signs": 53,
+          "first_mixed_matrix_column_1_based_including_ID_REF": 2,
+          "first_mixed_pair_values": [
+            -0.068229022,
+            0.019981645
+          ]
+        },
+        "SCN7A": {
+          "probe_rows": [
+            "7269",
+            "18125"
+          ],
+          "all_probe_values_finite_samples": 163,
+          "samples_with_negative_probe_input": 112,
+          "samples_with_mixed_signs": 84,
+          "first_mixed_matrix_column_1_based_including_ID_REF": 2,
+          "first_mixed_pair_values": [
+            0.01716521,
+            -0.063024659
+          ]
+        }
+      },
+      "samples_with_mixed_sign_by_histology": {
+        "AD": 85,
+        "AS": 4,
+        "LA": 17,
+        "LCNEC": 2,
+        "SQ": 25,
+        "SCLC": 9,
+        "Normal lung tissue": 3
+      },
+      "full_GEO_histology_counts": {
+        "AD": 90,
+        "AS": 4,
+        "LA": 18,
+        "LCNEC": 2,
+        "SQ": 35,
+        "SCLC": 9,
+        "Normal lung tissue": 5
+      },
+      "arithmetic_log10_average_equals_log10_of_positive_ratio_geometric_mean": {
+        "diagnostic_standardized_n": 148,
+        "Welch_two_sided": [
+          {
+            "group": "Normal lung tissue",
+            "n": 5,
+            "ADC_minus_reference_mean": 31.31577830605411,
+            "p": 0.00258192073109361
+          },
+          {
+            "group": "SQ",
+            "n": 35,
+            "ADC_minus_reference_mean": -21.223645425913226,
+            "p": 5.823410235072989e-16
+          },
+          {
+            "group": "LA",
+            "n": 18,
+            "ADC_minus_reference_mean": -20.740837050728217,
+            "p": 1.3258744518304118e-08
+          }
+        ],
+        "cox_standardized_only_within_AD": {
+          "n": 90,
+          "HR": 1.038827792528804,
+          "CI95": [
+            1.0169219220030126,
+            1.061205545067472
+          ],
+          "Wald_P": 0.00045982794889618716
+        }
+      },
+      "sensitivity_geometric_mean_on_positive_ratios_then_z_without_log": {
+        "diagnostic_standardized_n": 148,
+        "Welch_two_sided": [
+          {
+            "group": "Normal lung tissue",
+            "n": 5,
+            "ADC_minus_reference_mean": 24.58484828511532,
+            "p": 0.0028704304824790938
+          },
+          {
+            "group": "SQ",
+            "n": 35,
+            "ADC_minus_reference_mean": -18.720855823038555,
+            "p": 6.062457986913864e-13
+          },
+          {
+            "group": "LA",
+            "n": 18,
+            "ADC_minus_reference_mean": -19.029447094050294,
+            "p": 6.926722843875772e-07
+          }
+        ],
+        "cox_standardized_only_within_AD": {
+          "n": 90,
+          "HR": 1.0427908064491938,
+          "CI95": [
+            1.0200966928810082,
+            1.0659897964611909
+          ],
+          "Wald_P": 0.00018969754014259402
+        }
+      }
+    },
+    "3141": {
+      "source_matrix_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE3nnn/GSE3141/matrix/GSE3141_series_matrix.txt.gz",
+      "matrix_sha256": "94293e1f1fd2851bf5d0c14e87c25799f654c08bdd2d7c22acd42b1588bd956d",
+      "GPL_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570&targ=self&form=text&view=full",
+      "GPL_sha256": "3c6f49f77d4189540dc457dbad792c82d9677a4b1eb37c9eb33c81ecec8f9191",
+      "matrix_processing_header": "Affymetrix Microarray Suite version 5.0",
+      "matrix_samples": 111,
+      "matched_exact_gene_symbols": 34,
+      "unmatched_exact_gene_symbols": [
+        "FAM54A"
+      ],
+      "samples_with_any_negative_multiprobe_input": 0,
+      "samples_with_any_mixed_sign_multiprobe_input": 0,
+      "multiprobe_groups": {
+        "ADH1B": {
+          "probe_rows": [
+            "209612_s_at",
+            "209613_s_at",
+            "209614_at",
+            "243544_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "BIRC5": {
+          "probe_rows": [
+            "1555826_at",
+            "202094_at",
+            "202095_s_at",
+            "210334_x_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "CCNB2": {
+          "probe_rows": [
+            "202705_at",
+            "232764_at",
+            "232768_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "CDC6": {
+          "probe_rows": [
+            "203967_at",
+            "203968_s_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "CDCA2": {
+          "probe_rows": [
+            "226661_at",
+            "236957_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "CDCA3": {
+          "probe_rows": [
+            "221436_s_at",
+            "223307_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "CYP4B1": {
+          "probe_rows": [
+            "1555497_a_at",
+            "210096_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "DEPDC1": {
+          "probe_rows": [
+            "220295_x_at",
+            "222958_s_at",
+            "232278_s_at",
+            "235545_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "E2F7": {
+          "probe_rows": [
+            "228033_at",
+            "241725_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "FANCI": {
+          "probe_rows": [
+            "213007_at",
+            "213008_at",
+            "223785_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "GINS2": {
+          "probe_rows": [
+            "1557595_at",
+            "221521_s_at",
+            "243136_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "GTSE1": {
+          "probe_rows": [
+            "204315_s_at",
+            "204317_at",
+            "204318_s_at",
+            "211040_x_at",
+            "215942_s_at",
+            "229343_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "KIAA1524": {
+          "probe_rows": [
+            "1553810_a_at",
+            "231855_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "MAD2L1": {
+          "probe_rows": [
+            "1554768_a_at",
+            "203362_s_at",
+            "236312_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "PARPBP": {
+          "probe_rows": [
+            "220060_s_at",
+            "224147_at",
+            "227928_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "PRR11": {
+          "probe_rows": [
+            "219392_x_at",
+            "228273_at",
+            "232215_x_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "PTHLH": {
+          "probe_rows": [
+            "206300_s_at",
+            "210355_at",
+            "211756_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "RRM2": {
+          "probe_rows": [
+            "201890_at",
+            "209773_s_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "SCN7A": {
+          "probe_rows": [
+            "207864_at",
+            "228504_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "SFTPC": {
+          "probe_rows": [
+            "205982_x_at",
+            "211735_x_at",
+            "214387_x_at",
+            "215454_x_at",
+            "38691_s_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "SLC2A1": {
+          "probe_rows": [
+            "201249_at",
+            "201250_s_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "VEPH1": {
+          "probe_rows": [
+            "229759_s_at",
+            "229760_at",
+            "232122_s_at"
+          ],
+          "all_probe_values_finite_samples": 111,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        }
+      }
+    },
+    "72094": {
+      "source_matrix_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE72nnn/GSE72094/matrix/GSE72094_series_matrix.txt.gz",
+      "matrix_sha256": "eef6a9704418b745f006f88131a3c041da3dc57d14709fa76812d8cd42b91591",
+      "GPL_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL15048&targ=self&form=text&view=full",
+      "GPL_sha256": "476285bdf27ae2b35801945e39b9107e9542970bdb3dccfc7b5689a9c8999868",
+      "matrix_processing_header": "IRON normalization was performed on the dataset, batch corrected for RNA quality using PLS",
+      "matrix_samples": 442,
+      "matched_exact_gene_symbols": 34,
+      "unmatched_exact_gene_symbols": [
+        "PARPBP"
+      ],
+      "samples_with_any_negative_multiprobe_input": 0,
+      "samples_with_any_mixed_sign_multiprobe_input": 0,
+      "multiprobe_groups": {
+        "ADH1B": {
+          "probe_rows": [
+            "merck-BX647469_a_at",
+            "merck-CD700286_s_at",
+            "merck2-BX641105_at",
+            "merck2-X03350_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "BIRC5": {
+          "probe_rows": [
+            "merck-AK223428_a_at",
+            "merck2-AL519719_a_at",
+            "merck2-AY927772_at",
+            "merck2-DQ227257_at",
+            "merck2-DQ227257_x_at",
+            "merck2-NM_001168_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "BLM": {
+          "probe_rows": [
+            "merck-BC107423_a_at",
+            "merck-NM_000057_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "CDC6": {
+          "probe_rows": [
+            "merck-AF022109_a_at",
+            "merck2-BC025232_at",
+            "merck2-DQ892840_a_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "CYP4B1": {
+          "probe_rows": [
+            "merck-NM_000779_at",
+            "merck2-AK225578_at",
+            "merck2-BC017758_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "DEPDC1": {
+          "probe_rows": [
+            "merck-BX102313_at",
+            "merck-hCT1776373.2_s_at",
+            "merck2-AK000490_a_at",
+            "merck2-ENST00000370966_a_at",
+            "merck2-NM_017779_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "FANCI": {
+          "probe_rows": [
+            "merck-AK055176_s_at",
+            "merck-NM_018193_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "FOLR1": {
+          "probe_rows": [
+            "merck-DN930392_at",
+            "merck-NM_016725_s_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "GINS1": {
+          "probe_rows": [
+            "merck-NM_021067_s_at",
+            "merck2-AA860312_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "GINS2": {
+          "probe_rows": [
+            "merck-NM_016095_at",
+            "merck2-BC022839_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "GTSE1": {
+          "probe_rows": [
+            "merck-BC075828_a_at",
+            "merck-BX353147_a_at",
+            "merck-NM_016426_at",
+            "merck2-BC006325_at",
+            "merck2-BC006325_x_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "MAD2L1": {
+          "probe_rows": [
+            "merck-ENST00000331888_a_at",
+            "merck-NM_002358_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "NR3C2": {
+          "probe_rows": [
+            "merck-AJ315514_a_at",
+            "merck-AK123047_a_at",
+            "merck-NM_000901_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "PBK": {
+          "probe_rows": [
+            "merck-NM_018492_at",
+            "merck2-AB027249_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "PRR11": {
+          "probe_rows": [
+            "merck-NM_018304_s_at",
+            "merck2-BM740515_at",
+            "merck2-BX349325_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "PTHLH": {
+          "probe_rows": [
+            "merck-NM_002820_at",
+            "merck-NM_198965_s_at",
+            "merck2-NM_002820_a_at",
+            "merck2-NM_198964_a_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "RRM2": {
+          "probe_rows": [
+            "merck-CR596700_a_at",
+            "merck-ENST00000360566_at",
+            "merck2-NM_001034_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "SLC2A1": {
+          "probe_rows": [
+            "merck-NM_006516_at",
+            "merck2-AF070544_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "SPC25": {
+          "probe_rows": [
+            "merck-NM_020675_at",
+            "merck2-AF225416_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        },
+        "VEPH1": {
+          "probe_rows": [
+            "merck-AB051479_at",
+            "merck-BC057999_at",
+            "merck-NM_024621_a_at",
+            "merck2-CA431070_at"
+          ],
+          "all_probe_values_finite_samples": 442,
+          "samples_with_negative_probe_input": 0,
+          "samples_with_mixed_signs": 0
+        }
+      }
+    }
+  }
+}
