@@ -1,0 +1,1379 @@
+{
+  "Lee": {
+    "alive_status_but_death_of_disease_count": 5,
+    "article_abstract": {
+      "implied_integer_denominator_for_percent_to_1dp": [
+        108
+      ],
+      "reported_deaths": 50,
+      "reported_percent": 46.3
+    },
+    "article_body": {
+      "deaths": 57,
+      "hist_local_followup_range_months": [
+        8.9,
+        50.1
+      ],
+      "one_literature_count": 118,
+      "other_literature_count": 120,
+      "pct_died": 44.5
+    },
+    "cohort_KM": {
+      "T4b": {
+        "events": 25,
+        "followup_min_max_median": [
+          0.3,
+          91.0,
+          13.0
+        ],
+        "med_OS_months": 26.0,
+        "n": 50,
+        "surv_and_normal_Greenwood_CI_by_month": {
+          "12": [
+            0.750651,
+            0.621345,
+            0.879957
+          ],
+          "24": [
+            0.527927,
+            0.361138,
+            0.694716
+          ],
+          "36": [
+            0.395945,
+            0.216008,
+            0.575882
+          ]
+        }
+      },
+      "female": {
+        "events": 18,
+        "followup_min_max_median": [
+          1.0,
+          149.0,
+          20.7
+        ],
+        "med_OS_months": 81.4,
+        "n": 48,
+        "surv_and_normal_Greenwood_CI_by_month": {
+          "12": [
+            0.906769,
+            0.819415,
+            0.994122
+          ],
+          "24": [
+            0.703123,
+            0.552711,
+            0.853534
+          ],
+          "36": [
+            0.620402,
+            0.449491,
+            0.791314
+          ]
+        }
+      },
+      "literature": {
+        "events": 55,
+        "followup_min_max_median": [
+          0.3,
+          149.0,
+          17.0
+        ],
+        "med_OS_months": 33.0,
+        "n": 120,
+        "surv_and_normal_Greenwood_CI_by_month": {
+          "12": [
+            0.851155,
+            0.783401,
+            0.918909
+          ],
+          "24": [
+            0.616343,
+            0.512828,
+            0.719858
+          ],
+          "36": [
+            0.495975,
+            0.380133,
+            0.611816
+          ]
+        }
+      },
+      "local": {
+        "events": 2,
+        "followup_min_max_median": [
+          8.9,
+          60.1,
+          30.8
+        ],
+        "med_OS_months": null,
+        "n": 8,
+        "surv_and_normal_Greenwood_CI_by_month": {
+          "12": [
+            0.75,
+            0.449938,
+            1.0
+          ],
+          "24": [
+            0.75,
+            0.449938,
+            1.0
+          ],
+          "36": [
+            0.75,
+            0.449938,
+            1.0
+          ]
+        }
+      },
+      "male": {
+        "events": 39,
+        "followup_min_max_median": [
+          0.3,
+          102.0,
+          17.0
+        ],
+        "med_OS_months": 30.0,
+        "n": 80,
+        "surv_and_normal_Greenwood_CI_by_month": {
+          "12": [
+            0.804817,
+            0.712397,
+            0.897238
+          ],
+          "24": [
+            0.583927,
+            0.456792,
+            0.711062
+          ],
+          "36": [
+            0.455801,
+            0.315067,
+            0.596536
+          ]
+        }
+      },
+      "other_T": {
+        "events": 32,
+        "followup_min_max_median": [
+          1.0,
+          149.0,
+          21.0
+        ],
+        "med_OS_months": 71.0,
+        "n": 78,
+        "surv_and_normal_Greenwood_CI_by_month": {
+          "12": [
+            0.900152,
+            0.829738,
+            0.970566
+          ],
+          "24": [
+            0.689176,
+            0.570258,
+            0.808094
+          ],
+          "36": [
+            0.591307,
+            0.455665,
+            0.726948
+          ]
+        }
+      },
+      "total": {
+        "events": 57,
+        "followup_min_max_median": [
+          0.3,
+          149.0,
+          17.5
+        ],
+        "med_OS_months": 39.0,
+        "n": 128,
+        "surv_and_normal_Greenwood_CI_by_month": {
+          "12": [
+            0.84325,
+            0.776339,
+            0.910161
+          ],
+          "24": [
+            0.628515,
+            0.530427,
+            0.726602
+          ],
+          "36": [
+            0.518219,
+            0.40821,
+            0.628228
+          ]
+        }
+      }
+    },
+    "cox_from_S2": {
+      "breslow": {
+        "T4b_and_sex_only": {
+          "HR": [
+            1.816099562,
+            1.722925224
+          ],
+          "LR_P_vs_no_predictors": 0.009629312276,
+          "Wald_P": [
+            0.03266714352,
+            0.06352009455
+          ],
+          "events": 57,
+          "log_Wald_CI": [
+            [
+              1.050445343,
+              3.139827923
+            ],
+            [
+              0.969845995,
+              3.060765672
+            ]
+          ],
+          "n": 128
+        },
+        "T4b_single": {
+          "HR": [
+            1.951515767
+          ],
+          "LR_P_vs_no_predictors": 0.0173549511,
+          "Wald_P": [
+            0.01577757191
+          ],
+          "events": 57,
+          "log_Wald_CI": [
+            [
+              1.134008988,
+              3.358362967
+            ]
+          ],
+          "n": 128
+        },
+        "age_single_complete": {
+          "HR": [
+            1.011971869
+          ],
+          "LR_P_vs_no_predictors": 0.1809698048,
+          "Wald_P": [
+            0.1797007335
+          ],
+          "events": 53,
+          "log_Wald_CI": [
+            [
+              0.994530761,
+              1.029718842
+            ]
+          ],
+          "n": 122
+        },
+        "sex_single": {
+          "HR": [
+            1.855763155
+          ],
+          "LR_P_vs_no_predictors": 0.02801150004,
+          "Wald_P": [
+            0.03302690915
+          ],
+          "events": 57,
+          "log_Wald_CI": [
+            [
+              1.051088908,
+              3.276465825
+            ]
+          ],
+          "n": 128
+        }
+      },
+      "efron": {
+        "T4b_and_sex_only": {
+          "HR": [
+            1.819305747,
+            1.75379843
+          ],
+          "LR_P_vs_no_predictors": 0.008388599477,
+          "Wald_P": [
+            0.03211426778,
+            0.05611269889
+          ],
+          "events": 57,
+          "log_Wald_CI": [
+            [
+              1.052439692,
+              3.144953031
+            ],
+            [
+              0.985459054,
+              3.121194046
+            ]
+          ],
+          "n": 128
+        },
+        "T4b_single": {
+          "HR": [
+            1.957815395
+          ],
+          "LR_P_vs_no_predictors": 0.01682989659,
+          "Wald_P": [
+            0.01527584914
+          ],
+          "events": 57,
+          "log_Wald_CI": [
+            [
+              1.137699061,
+              3.36911689
+            ]
+          ],
+          "n": 128
+        },
+        "age_single_complete": {
+          "HR": [
+            1.012279828
+          ],
+          "LR_P_vs_no_predictors": 0.1697584846,
+          "Wald_P": [
+            0.1684547513
+          ],
+          "events": 53,
+          "log_Wald_CI": [
+            [
+              0.994848558,
+              1.03001652
+            ]
+          ],
+          "n": 122
+        },
+        "sex_single": {
+          "HR": [
+            1.887999839
+          ],
+          "LR_P_vs_no_predictors": 0.02426902639,
+          "Wald_P": [
+            0.02893367007
+          ],
+          "events": 57,
+          "log_Wald_CI": [
+            [
+              1.067472171,
+              3.33923777
+            ]
+          ],
+          "n": 128
+        }
+      }
+    },
+    "cox_published_rows": {
+      "Age (every 1-year increment)": [
+        "1.012",
+        "0.995–1.030",
+        "0.180",
+        "-",
+        "-",
+        "-"
+      ],
+      "Sex (female as reference)": [
+        "1.856",
+        "1.051–3.276",
+        "0.029",
+        "1.808",
+        "0.981–3.302",
+        "0.061"
+      ],
+      "T category (T1 as reference)": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "T2": [
+        "1.001",
+        "0.008–12.879",
+        "0.968",
+        "-",
+        "-",
+        "-"
+      ],
+      "T3": [
+        "2.012",
+        "0.604–6.711",
+        "0.255",
+        "-",
+        "-",
+        "-"
+      ],
+      "T4a": [
+        "1.706",
+        "0.696–4.184",
+        "0.243",
+        "-",
+        "-",
+        "-"
+      ],
+      "T4b": [
+        "1.869",
+        "1.030–3.390",
+        "0.013",
+        "1.952",
+        "1.134–3.358",
+        "0.017"
+      ]
+    },
+    "fig2_risk_annotations": {
+      "fig2A_minus_S2_censored": [
+        0,
+        0,
+        0,
+        -1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "main_bottom_rows_crop_y_start_fraction": 0.85,
+      "months": [
+        0,
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108,
+        120,
+        132,
+        144,
+        156
+      ],
+      "original_pixel_sizes": [
+        [
+          771,
+          535
+        ],
+        [
+          794,
+          548
+        ]
+      ],
+      "overall_S2_reproduced_censored": [
+        0,
+        28,
+        45,
+        55,
+        60,
+        64,
+        66,
+        67,
+        68,
+        68,
+        69,
+        70,
+        70,
+        71
+      ],
+      "overall_original_at_risk": [
+        128,
+        82,
+        46,
+        29,
+        19,
+        14,
+        11,
+        8,
+        6,
+        3,
+        2,
+        1,
+        1,
+        0
+      ],
+      "overall_original_censored": [
+        0,
+        28,
+        45,
+        54,
+        63,
+        67,
+        69,
+        70,
+        71,
+        71,
+        72,
+        73,
+        73,
+        74
+      ],
+      "overall_reproduced_at_risk": [
+        128,
+        82,
+        46,
+        29,
+        19,
+        14,
+        11,
+        8,
+        6,
+        3,
+        2,
+        1,
+        1,
+        0
+      ],
+      "pdf_objects": [
+        146,
+        187
+      ],
+      "physical_pages": [
+        7,
+        8
+      ],
+      "sex_panel_as_printed_sex_sum": [
+        0,
+        28,
+        45,
+        55,
+        60,
+        64,
+        66,
+        67,
+        68,
+        68,
+        69,
+        70,
+        70,
+        71
+      ]
+    },
+    "internal_status_versus_cause_crosstab": {
+      "0": {
+        "0": 42,
+        "1": 21,
+        "2": 5,
+        "UD": 3
+      },
+      "1": {
+        "0": 6,
+        "2": 42,
+        "3": 1,
+        "UD": 8
+      }
+    },
+    "logrank": {
+      "T4b_binary": {
+        "chi2": 6.146975362,
+        "p": 0.0131637044
+      },
+      "sex": {
+        "chi2": 4.796308894,
+        "p": 0.02852077818
+      },
+      "source_local": {
+        "chi2": 1.333685477,
+        "p": 0.2481506245
+      }
+    },
+    "stage_aggregate": {
+      "1": {
+        "censored": 5,
+        "events": 0
+      },
+      "2": {
+        "censored": 3,
+        "events": 3
+      },
+      "3": {
+        "censored": 8,
+        "events": 6
+      },
+      "4a": {
+        "censored": 30,
+        "events": 23
+      },
+      "4b": {
+        "censored": 25,
+        "events": 25
+      }
+    },
+    "status_sensitivity": {
+      "excluded_T4b_only_cox": {
+        "HR": [
+          1.948439471
+        ],
+        "LR_P_vs_no_predictors": 0.01761956724,
+        "Wald_P": [
+          0.01603074476
+        ],
+        "events": 57,
+        "log_Wald_CI": [
+          [
+            1.13219337,
+            3.353151922
+          ]
+        ],
+        "n": 123
+      },
+      "excluding_just_conflicting_5": {
+        "events": 57,
+        "followup_min_max_median": [
+          0.3,
+          149.0,
+          18.0
+        ],
+        "med_OS_months": 39.0,
+        "n": 123,
+        "surv_and_normal_Greenwood_CI_by_month": {
+          "12": [
+            0.840176,
+            0.772159,
+            0.908193
+          ],
+          "24": [
+            0.626223,
+            0.527977,
+            0.724469
+          ],
+          "36": [
+            0.51633,
+            0.406409,
+            0.626251
+          ]
+        }
+      },
+      "recoded_T4b_only_cox": {
+        "HR": [
+          1.869055986
+        ],
+        "LR_P_vs_no_predictors": 0.01996655667,
+        "Wald_P": [
+          0.0182445369
+        ],
+        "events": 62,
+        "log_Wald_CI": [
+          [
+            1.111989879,
+            3.141548629
+          ]
+        ],
+        "n": 128
+      },
+      "recoding_just_as_reported_disease_deaths": {
+        "events": 62,
+        "followup_min_max_median": [
+          0.3,
+          149.0,
+          17.5
+        ],
+        "med_OS_months": 33.0,
+        "n": 128,
+        "surv_and_normal_Greenwood_CI_by_month": {
+          "12": [
+            0.804317,
+            0.73217,
+            0.876463
+          ],
+          "24": [
+            0.599496,
+            0.502634,
+            0.696357
+          ],
+          "36": [
+            0.494293,
+            0.387345,
+            0.60124
+          ]
+        }
+      }
+    },
+    "supplement_member": "cancers-1783227-supplementary.pdf",
+    "supplement_page_numbers_one_based": "14–34",
+    "supplement_pdf_sha256": "73545d376a15c121288259db39cceaa317332f1bd86fb98cd4399a02c0004dde",
+    "total_events_n_with_a_T1_at_risk": 49
+  },
+  "domestic": {
+    "Agaimy_eligible_followup": 30,
+    "Agaimy_original_outcomes": {
+      "alive_with_disease": 3,
+      "alive_without_disease": 9,
+      "died_of_disease": 17,
+      "died_other_or_unclear": 1,
+      "unknown": 9
+    },
+    "Chinese_citation_reports_survivors": 30,
+    "Tongren_scope_control": {
+      "Pearson_two_sided_P_using_printed_rounded_abs_r_.38": 0.1801788078,
+      "inclusion_overlap_must_be_verified_individually": true,
+      "pathology_cases": 16,
+      "pathology_window": [
+        "2016-01",
+        "2020-09"
+      ],
+      "possible_P_after_r_rounding": [
+        0.1740415304,
+        0.1864538959
+      ],
+      "radiology_cases": 16,
+      "radiology_window": [
+        "2016-01",
+        "2021-11"
+      ],
+      "reported_P": 0.183
+    },
+    "Xuanwu": {
+      "diagnosis_window": [
+        "2019-01",
+        "2024-12"
+      ],
+      "latest_start_if_130_months_at_publication": "2015-02-08",
+      "max_complete_months_if_first_diagnosis_origin": 83,
+      "max_elapsed_days": 2533,
+      "observed_months_print": 130,
+      "publication_date": "2025-12-08",
+      "term_recurrence_explicit": true
+    },
+    "original_distant_metastasis": 11,
+    "original_local_recurrences": 10,
+    "original_recurrence_denominator": 30
+  },
+  "native_image_screen": {
+    "candidate_screen": [
+      [
+        "m20240318-xref7-5c",
+        "sjtu2-G",
+        true,
+        5,
+        2,
+        0.016202,
+        [
+          [
+            0.22271,
+            0.48474,
+            -11.5169
+          ],
+          [
+            -0.48474,
+            0.22271,
+            97.711
+          ]
+        ]
+      ],
+      [
+        "m20240318-xref7-5c",
+        "m20240318-xref7-5e",
+        true,
+        5,
+        2,
+        -0.066395,
+        [
+          [
+            0.1231,
+            0.20036,
+            177.97555
+          ],
+          [
+            -0.20036,
+            0.1231,
+            15.8241
+          ]
+        ]
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20230517-xref4-2B",
+        false,
+        1,
+        0,
+        null,
+        null
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20230517-xref4-2B",
+        true,
+        2,
+        0,
+        null,
+        null
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20230517-xref4-2C",
+        false,
+        1,
+        0,
+        null,
+        null
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20230517-xref4-2C",
+        true,
+        3,
+        0,
+        null,
+        null
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20230517-xref4-2D",
+        false,
+        2,
+        0,
+        null,
+        null
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20230517-xref4-2D",
+        true,
+        2,
+        0,
+        null,
+        null
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20240318-xref7-4a",
+        false,
+        3,
+        0,
+        null,
+        null
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20240318-xref7-4a",
+        true,
+        2,
+        0,
+        null,
+        null
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20240318-xref7-4b",
+        false,
+        0,
+        0,
+        null,
+        null
+      ],
+      [
+        "m20230517-xref4-2A",
+        "m20240318-xref7-4b",
+        true,
+        1,
+        0,
+        null,
+        null
+      ]
+    ],
+    "coordinates_and_source": {
+      "m20230517-xref4-2A": {
+        "box": [
+          6,
+          457,
+          422,
+          776
+        ],
+        "group": "HKU-Shenzhen",
+        "source": "m20230517-xref4",
+        "source_size": [
+          1772,
+          1107
+        ]
+      },
+      "m20230517-xref4-2B": {
+        "box": [
+          453,
+          457,
+          867,
+          776
+        ],
+        "group": "HKU-Shenzhen",
+        "source": "m20230517-xref4",
+        "source_size": [
+          1772,
+          1107
+        ]
+      },
+      "m20230517-xref4-2C": {
+        "box": [
+          899,
+          457,
+          1315,
+          776
+        ],
+        "group": "HKU-Shenzhen",
+        "source": "m20230517-xref4",
+        "source_size": [
+          1772,
+          1107
+        ]
+      },
+      "m20230517-xref4-2D": {
+        "box": [
+          1348,
+          457,
+          1762,
+          776
+        ],
+        "group": "HKU-Shenzhen",
+        "source": "m20230517-xref4",
+        "source_size": [
+          1772,
+          1107
+        ]
+      },
+      "m20240318-xref7-4a": {
+        "box": [
+          421,
+          417,
+          800,
+          706
+        ],
+        "group": "Shenzhen-University",
+        "source": "m20240318-xref7",
+        "source_size": [
+          1653,
+          1544
+        ]
+      },
+      "m20240318-xref7-4b": {
+        "box": [
+          839,
+          417,
+          1217,
+          706
+        ],
+        "group": "Shenzhen-University",
+        "source": "m20240318-xref7",
+        "source_size": [
+          1653,
+          1544
+        ]
+      },
+      "m20240318-xref7-4c": {
+        "box": [
+          1254,
+          417,
+          1635,
+          706
+        ],
+        "group": "Shenzhen-University",
+        "source": "m20240318-xref7",
+        "source_size": [
+          1653,
+          1544
+        ]
+      },
+      "m20240318-xref7-5a": {
+        "box": [
+          8,
+          779,
+          391,
+          1090
+        ],
+        "group": "Shenzhen-University",
+        "source": "m20240318-xref7",
+        "source_size": [
+          1653,
+          1544
+        ]
+      },
+      "m20240318-xref7-5b": {
+        "box": [
+          421,
+          779,
+          800,
+          1090
+        ],
+        "group": "Shenzhen-University",
+        "source": "m20240318-xref7",
+        "source_size": [
+          1653,
+          1544
+        ]
+      },
+      "m20240318-xref7-5c": {
+        "box": [
+          839,
+          779,
+          1217,
+          1090
+        ],
+        "group": "Shenzhen-University",
+        "source": "m20240318-xref7",
+        "source_size": [
+          1653,
+          1544
+        ]
+      },
+      "m20240318-xref7-5d": {
+        "box": [
+          1254,
+          779,
+          1635,
+          1090
+        ],
+        "group": "Shenzhen-University",
+        "source": "m20240318-xref7",
+        "source_size": [
+          1653,
+          1544
+        ]
+      },
+      "m20240318-xref7-5e": {
+        "box": [
+          8,
+          1180,
+          391,
+          1493
+        ],
+        "group": "Shenzhen-University",
+        "source": "m20240318-xref7",
+        "source_size": [
+          1653,
+          1544
+        ]
+      },
+      "sjtu2-A": {
+        "box": [
+          6,
+          6,
+          463,
+          331
+        ],
+        "group": "Guangzhou-case-a",
+        "source": "sjtu2",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu2-B": {
+        "box": [
+          489,
+          6,
+          946,
+          331
+        ],
+        "group": "Guangzhou-case-a",
+        "source": "sjtu2",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu2-C": {
+        "box": [
+          969,
+          6,
+          1427,
+          331
+        ],
+        "group": "Guangzhou-case-a",
+        "source": "sjtu2",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu2-D": {
+        "box": [
+          6,
+          370,
+          463,
+          695
+        ],
+        "group": "Guangzhou-case-a",
+        "source": "sjtu2",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu2-E": {
+        "box": [
+          489,
+          370,
+          946,
+          695
+        ],
+        "group": "Guangzhou-case-a",
+        "source": "sjtu2",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu2-F": {
+        "box": [
+          969,
+          370,
+          1427,
+          695
+        ],
+        "group": "Guangzhou-case-a",
+        "source": "sjtu2",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu2-G": {
+        "box": [
+          6,
+          730,
+          463,
+          1045
+        ],
+        "group": "Guangzhou-case-a",
+        "source": "sjtu2",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu2-H": {
+        "box": [
+          489,
+          730,
+          946,
+          1045
+        ],
+        "group": "Guangzhou-case-a",
+        "source": "sjtu2",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu2-I": {
+        "box": [
+          969,
+          730,
+          1427,
+          1045
+        ],
+        "group": "Guangzhou-case-a",
+        "source": "sjtu2",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu3-A": {
+        "box": [
+          6,
+          6,
+          463,
+          331
+        ],
+        "group": "Guangzhou-case-b",
+        "source": "sjtu3",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu3-B": {
+        "box": [
+          489,
+          6,
+          946,
+          331
+        ],
+        "group": "Guangzhou-case-b",
+        "source": "sjtu3",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu3-C": {
+        "box": [
+          969,
+          6,
+          1427,
+          331
+        ],
+        "group": "Guangzhou-case-b",
+        "source": "sjtu3",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu3-D": {
+        "box": [
+          6,
+          370,
+          463,
+          695
+        ],
+        "group": "Guangzhou-case-b",
+        "source": "sjtu3",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu3-E": {
+        "box": [
+          489,
+          370,
+          946,
+          695
+        ],
+        "group": "Guangzhou-case-b",
+        "source": "sjtu3",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu3-F": {
+        "box": [
+          969,
+          370,
+          1427,
+          695
+        ],
+        "group": "Guangzhou-case-b",
+        "source": "sjtu3",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu3-G": {
+        "box": [
+          6,
+          730,
+          463,
+          1045
+        ],
+        "group": "Guangzhou-case-b",
+        "source": "sjtu3",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu3-H": {
+        "box": [
+          489,
+          730,
+          946,
+          1045
+        ],
+        "group": "Guangzhou-case-b",
+        "source": "sjtu3",
+        "source_size": [
+          1440,
+          1079
+        ]
+      },
+      "sjtu3-I": {
+        "box": [
+          969,
+          730,
+          1427,
+          1045
+        ],
+        "group": "Guangzhou-case-b",
+        "source": "sjtu3",
+        "source_size": [
+          1440,
+          1079
+        ]
+      }
+    },
+    "cross_declared_groups": 658,
+    "known_image_transform_positive_controls": {
+      "m20230517-xref4-2B": [
+        103,
+        99,
+        0.975579,
+        [
+          [
+            1.17602,
+            -5e-05,
+            -25.69236
+          ],
+          [
+            5e-05,
+            1.17602,
+            -18.04609
+          ]
+        ]
+      ],
+      "m20240318-xref7-4b": [
+        76,
+        76,
+        0.956949,
+        [
+          [
+            1.17766,
+            -8e-05,
+            -25.92095
+          ],
+          [
+            8e-05,
+            1.17766,
+            -18.28165
+          ]
+        ]
+      ],
+      "sjtu2-D": [
+        88,
+        87,
+        0.940089,
+        [
+          [
+            1.17768,
+            5e-05,
+            -25.84161
+          ],
+          [
+            -5e-05,
+            1.17768,
+            -16.959
+          ]
+        ]
+      ],
+      "sjtu3-I": [
+        119,
+        118,
+        0.977099,
+        [
+          [
+            1.17748,
+            0.00026,
+            -25.80568
+          ],
+          [
+            -0.00026,
+            1.17748,
+            -16.27357
+          ]
+        ]
+      ]
+    },
+    "max_cross_group_inliers": 2,
+    "number_of_panels": 30,
+    "orientation_comparisons": 870,
+    "panel_pairs": 435,
+    "qualifying_cross_group": []
+  }
+}

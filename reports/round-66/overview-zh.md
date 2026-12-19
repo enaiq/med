@@ -6,6 +6,7 @@
 | --- | --- |
 | [经颅脉冲刺激的中国引文链](dementia-tps-source-trials/report-zh.md) | 国内公开标签与所引超声研究相异；港大原表检验口径、维也纳随机分层人数及 MMSE 标准差分别复算。 |
 | [脉冲刺激随机试验的尾部概率补证](dementia-tps-cro-tails/addendum-zh.md) | 承包分析的 15 项变化之差与双侧相容，正式补件方法称单侧；两项主要分析分别保留。 |
+| [SMARCB1 缺失型鼻腔鼻窦癌](sdsc-provenance/report-zh.md) | 两套事件编码与生存图、T4b 点估计谱系；国内原刊把有随访的 30 例写为存活。 |
 
 ## 证据边界
 
