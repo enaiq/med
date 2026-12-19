@@ -30,7 +30,7 @@
 | --- | ---: | ---: | ---: | ---: |
 | 附件较早快照，PDF第39–40页 | 313/12,011 | 255／58 | 192/6,009＝3.195% | 121/6,002＝2.016% |
 | 终刊及附件S3A，PDF第28页 | 318/12,011 | 257／61 | 197/6,009＝3.278% | 121/6,002＝2.016% |
-| 国内原刊共识 §3.1 [8] 的刊载 | 整体2.6%并以从未吸烟概括 | — | 3.2% | 2.0% |
+| 国内原刊共识 §3.1 [9] 的刊载 | 整体2.6%并以从未吸烟概括 | — | 3.2% | 2.0% |
 
 两版整体同舍入至2.6%，但家族史行变动跨越一个显示位。终刊明列11,201/12,011从未吸烟（93.3%）和剩余810；设计允许既往不足10包年且戒烟逾15年的参与者，另有家庭史、二手烟、肺部既往病、烹饪暴露等风险入选条件。注册常规年龄55–75岁，家族史有较低年龄例外。整体队列检出值与普通从未吸烟人口及单独从未吸烟亚组各为不同统计对象。[7–9,15]
 
@@ -43,7 +43,7 @@
 
 ## 来源及复算
 
-1. Li Y、Cheng X、Li J 等，*JAMA* 2025;333:2108–2110，doi [10.1001/jama.2025.4017](https://doi.org/10.1001/jama.2025.4017)：[出版者轻版全文](https://cdn.jamanetwork.com/article-minimal/2833021)，Methods、Results、Table 2。
+1. Li C、Cheng B、Li J 等，*JAMA* 2025;333:2108–2110，doi [10.1001/jama.2025.4017](https://doi.org/10.1001/jama.2025.4017)：[出版者轻版全文](https://cdn.jamanetwork.com/article-minimal/2833021)，Methods、Results、Table 2。
 2. [国家呼吸医学中心/广州呼吸健康研究院，2025年项目原发布](https://www.gird.cn/show.php?id=972)，研究结果段。
 3. [北京大学肿瘤医院，2025年项目报道](https://www.bjcancer.org/Html/News/Articles/20864.html)，165/200句。
 4. [北京大学肿瘤医院，2026年ELCC项目报道](https://www.bjcancer.org/Html/News/Articles/1000738.html)，研究方法及观察随访结果。
@@ -58,7 +58,7 @@
 13. van Klaveren RJ 等，*NEJM* 2009，doi [10.1056/NEJMoa0906085](https://doi.org/10.1056/NEJMoa0906085)，首轮筛查原试验。
 14. [ELCC LBA5正式摘要 DOI](https://doi.org/10.1016/j.esmoop.2026.106951)及[会议主办方完整报道](https://www.esmo.org/insights-by-esmo/all-news/can-the-benefits-of-lung-cancer-screening-be-extended-to-never-smokers)。
 15. [TALENT NCT02611570](https://clinicaltrials.gov/study/NCT02611570)，人群及入组年龄。
-16. Aberle DR 等，NLST初筛结果，doi [10.1056/NEJMoa1209120](https://doi.org/10.1056/NEJMoa1209120)，Methods、Table 2／初筛结果。
+16. The National Lung Screening Trial Research Team（Church TR 等），NLST初筛结果，doi [10.1056/NEJMoa1209120](https://doi.org/10.1056/NEJMoa1209120)，Methods、Table 2／初筛结果。
 17. Nemesure B 等，doi [10.1177/0969141316689111](https://doi.org/10.1177/0969141316689111)，[原刊NLM摘要](https://pubmed.ncbi.nlm.nih.gov/28201949/)；国家卫健委[2024肺癌筛查与早诊早治方案政府原文转载](https://www.ghx.gov.cn/ghx/zwgk/bmxzxx/bm/ghxwsjkj/fdzdgknr/ylws/art/2024/art_6cf49eef7ace496296a64dec82a051d6.html)。
 
 `python3 verify.py` 对记录分数、舍入枚举、四格率、普通对数Wald区间逐项复算；`--raw-dir <目录>` 检验 [sources.json](sources.json) 机器项的原文锚点和JAMA发布表格；只有文字锚点而没有自动解析的表及网页版见该清单人工项。公开纠错目录检索方法和结果见 [verify_prior.py](verify_prior.py)、[prior.json](prior.json)。
