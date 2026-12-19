@@ -1,0 +1,344 @@
+{
+  "wuhan": {
+    "case_partitions_mean_signature": {
+      "S1": {
+        "phi": 68.76709708273553,
+        "p2PSA_printed_center_exceeds_upper": true
+      },
+      "S2": {
+        "phi": 68.77280248684839,
+        "p2PSA_printed_center_exceeds_upper": true
+      },
+      "S3": {
+        "phi": 75.83880165289257,
+        "p2PSA_printed_center_exceeds_upper": true
+      },
+      "S4": {
+        "phi": 75.8404958677686,
+        "p2PSA_printed_center_exceeds_upper": true
+      }
+    },
+    "median_rank": 1046,
+    "cumulative_through_second_third": [
+      1011,
+      1455
+    ],
+    "PHI_supported_median_band": [
+      35,
+      55
+    ],
+    "table3_selected_reconstructed": {
+      "pca": {
+        "25": {
+          "sensitivity": 90.88397790055248,
+          "specificity": 42.42867593269934
+        },
+        "35": {
+          "sensitivity": 84.11602209944752,
+          "specificity": 65.54498902706656
+        },
+        "55": {
+          "sensitivity": 67.40331491712708,
+          "specificity": 89.17337234820775
+        }
+      },
+      "cs": {
+        "25": {
+          "sensitivity": 93.24546952224053,
+          "specificity": 40.76819407008086
+        },
+        "35": {
+          "sensitivity": 88.30313014827018,
+          "specificity": 63.34231805929919
+        },
+        "55": {
+          "sensitivity": 74.95881383855024,
+          "specificity": 87.8032345013477
+        }
+      }
+    },
+    "S5_psa_case_counts_totals": {
+      "pca": 725,
+      "cs": 607
+    },
+    "validation_cs_nomogram": {
+      "TP_FP_TN_FN": [
+        38,
+        14,
+        85,
+        7
+      ],
+      "predicted_negative": 92,
+      "metrics_percent": [
+        84.44444444444444,
+        85.85858585858585,
+        73.07692307692308,
+        92.3913043478261
+      ]
+    }
+  },
+  "zhou": {
+    "age": {
+      "OR_exp_beta": 1.0597149957102876,
+      "Wald_95_CI": [
+        1.0110211547216887,
+        1.110754079564626
+      ],
+      "two_sided_normal_p": 0.015663353642897605,
+      "published": [
+        "0.970 (0.952–0.988)",
+        "0.014"
+      ]
+    },
+    "volume": {
+      "OR_exp_beta": 0.9704455335485082,
+      "Wald_95_CI": [
+        0.9516103351057936,
+        0.9896535365807578
+      ],
+      "two_sided_normal_p": 0.0026997960632601913,
+      "published": [
+        "0.970 (0.952–0.988)",
+        "0.002"
+      ]
+    },
+    "identical_T2_T3_cells_including_label": 81,
+    "identical_T2_T3_items_excluding_label": 68,
+    "identical_T2_T3_body_rows": 13,
+    "comparisons": {
+      "PHI ≥ 35": {
+        "TP_FP_TN_FN": [
+          68,
+          97,
+          52,
+          3
+        ],
+        "predicted_negative": 55,
+        "true_no_cancer_in_predicted_negative": 52,
+        "any_PCa_missed": 3,
+        "Pca_missed_pct_rebuilt": 1.36,
+        "Pca_missed_pct_printed": 1.36
+      },
+      "PHI ≥ 40": {
+        "TP_FP_TN_FN": [
+          64,
+          81,
+          68,
+          7
+        ],
+        "predicted_negative": 75,
+        "true_no_cancer_in_predicted_negative": 68,
+        "any_PCa_missed": 7,
+        "Pca_missed_pct_rebuilt": 3.18,
+        "Pca_missed_pct_printed": 3.18
+      },
+      "PHI ≥ 45": {
+        "TP_FP_TN_FN": [
+          58,
+          60,
+          89,
+          13
+        ],
+        "predicted_negative": 102,
+        "true_no_cancer_in_predicted_negative": 89,
+        "any_PCa_missed": 13,
+        "Pca_missed_pct_rebuilt": 5.91,
+        "Pca_missed_pct_printed": 5.91
+      },
+      "PHI ≥ 50": {
+        "TP_FP_TN_FN": [
+          54,
+          42,
+          107,
+          17
+        ],
+        "predicted_negative": 124,
+        "true_no_cancer_in_predicted_negative": 107,
+        "any_PCa_missed": 17,
+        "Pca_missed_pct_rebuilt": 7.73,
+        "Pca_missed_pct_printed": 7.73
+      },
+      "PHI ≥ 55": {
+        "TP_FP_TN_FN": [
+          53,
+          30,
+          119,
+          18
+        ],
+        "predicted_negative": 137,
+        "true_no_cancer_in_predicted_negative": 119,
+        "any_PCa_missed": 18,
+        "Pca_missed_pct_rebuilt": 8.18,
+        "Pca_missed_pct_printed": 8.18
+      },
+      "a NP ≥ 27%": {
+        "TP_FP_TN_FN": [
+          63,
+          26,
+          123,
+          8
+        ],
+        "predicted_negative": 131,
+        "true_no_cancer_in_predicted_negative": 123,
+        "any_PCa_missed": 8,
+        "Pca_missed_pct_rebuilt": 3.64,
+        "Pca_missed_pct_printed": 3.67
+      },
+      "b NP ≥ 31%": {
+        "TP_FP_TN_FN": [
+          46,
+          18,
+          147,
+          9
+        ],
+        "predicted_negative": 156,
+        "true_no_cancer_in_predicted_negative": 140,
+        "any_PCa_missed": 16,
+        "Pca_missed_pct_rebuilt": 7.27,
+        "Pca_missed_pct_printed": 7.27
+      }
+    },
+    "full_meta_s8_row": [
+      69,
+      40,
+      161,
+      23
+    ],
+    "difference_meta_full_minus_training": [
+      16,
+      10,
+      42,
+      5
+    ]
+  },
+  "hong_kong": {
+    "wuhan_meta_four_rows_from_HK_supplements": [
+      [
+        110,
+        69,
+        109,
+        51
+      ],
+      [
+        99,
+        80,
+        114,
+        46
+      ],
+      [
+        21,
+        10,
+        37,
+        19
+      ],
+      [
+        17,
+        14,
+        39,
+        17
+      ]
+    ],
+    "initial_count_sum": 133,
+    "initial_printed_total": [
+      136,
+      465
+    ],
+    "initial_grade_totals_rebuilt": [
+      63,
+      38,
+      17,
+      10,
+      5
+    ],
+    "initial_printed_choice_but_no_biopsy": 5,
+    "initial_PCa_proportions_percent": [
+      28.602150537634408,
+      29.247311827956988
+    ],
+    "follow_biopsy_grade_counts": [
+      27,
+      25,
+      15,
+      10,
+      3
+    ],
+    "follow_GG2_sum_biopsy": 53,
+    "follow_GG2_printed": 55,
+    "follow_biopsy_low_high": [
+      23,
+      30
+    ],
+    "follow_plus_TURP_low_high": [
+      24,
+      31
+    ],
+    "fisher_biopsy_only": 7.312053875414051e-05,
+    "fisher_printed": 5.183370373982227e-05,
+    "follow_chosen_percent_low_high": [
+      8.370044052863436,
+      21.80094786729858
+    ],
+    "supplement_three_MRI_totals": [
+      339,
+      339,
+      339
+    ],
+    "flow_MRI_total": 399,
+    "PIRADS3_rates_as_percent": [
+      25.663716814159294,
+      21.804511278195488
+    ]
+  },
+  "wu": {
+    "slope_intervals_include_1": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "model_position": [
+      "PSA+free PSA",
+      "PHI",
+      "PSA+free PSA+PV",
+      "PHI+PV",
+      "PSA+free PSA",
+      "PHI",
+      "PSA+free PSA+PV",
+      "PHI+PV"
+    ],
+    "E_over_O": [
+      0.8318604651162791,
+      0.7411627906976744,
+      0.8681395348837209,
+      0.8113953488372093,
+      0.5705503512880562,
+      0.622072599531616,
+      0.7418032786885247,
+      0.6589578454332554
+    ],
+    "high_grade_cases_matching_observed_34_16": [
+      357
+    ],
+    "PCa_all_449_over_1045_percent": 42.96650717703349,
+    "ROC_printed_case_counts": [
+      268,
+      207,
+      438,
+      347
+    ],
+    "HL_df8_sensitivity_p": [
+      0.0010136926140739723,
+      0.003238202523382851,
+      0.2465845589393615,
+      0.5269542604234859,
+      0.29196095454773474,
+      1.2036210960941165e-14,
+      0.09251425407832867,
+      1.4894903777215217e-12
+    ]
+  }
+}
