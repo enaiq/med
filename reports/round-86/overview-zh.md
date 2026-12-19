@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [布瑞哌唑与阿尔茨海默病激越](brexpiprazole-ad-agitation/report-zh.md) | 登记变化值与基线四格一致；核对国内指南引文与随机端点。 |
+| [子宫内膜癌术后随访 TOTEM](endometrial-totem-surveillance/report-zh.md) | 两版指南的比较对象、三种随机人数标签与下游远处复发计数。 |
 
 ## 证据边界
 
