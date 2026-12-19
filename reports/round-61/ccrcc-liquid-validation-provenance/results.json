@@ -1,0 +1,179 @@
+{
+  "article_and_supplement_methods": {
+    "paper_cases": 134,
+    "paper_controls": 111,
+    "supplement_cases_before_QC": 142,
+    "supplement_controls_before_QC": 121,
+    "one_reported_heldout_fraction": 0.2,
+    "article_figure1a_test": "unpaired Wilcoxon rank sum",
+    "supplement_differential_test_label": "Wilcoxon signed rank",
+    "signed_rank_mentions_in_supplement": 2
+  },
+  "pinned_code": {
+    "tested_literal_anchors": [
+      53,
+      54,
+      61,
+      79,
+      94,
+      95,
+      96,
+      102,
+      103,
+      110,
+      112,
+      113,
+      118,
+      139,
+      182,
+      184,
+      187,
+      189,
+      202,
+      204,
+      211,
+      388,
+      396,
+      427,
+      488,
+      490,
+      491,
+      505,
+      608,
+      613,
+      616,
+      619,
+      624,
+      627,
+      633,
+      634,
+      637,
+      666,
+      673,
+      682,
+      687,
+      694,
+      750,
+      754,
+      763,
+      772,
+      773,
+      1448,
+      1452,
+      1461
+    ],
+    "RF_ranking_and_screen_before_holdout": true,
+    "groupwise_age_slopes_fitted_before_partition": true,
+    "preprocessing_group_switch_before_partition": true,
+    "age_adjustment_rule_for_proteins_significant_in_both_groups": "NPX minus group-specific slope times Age",
+    "age_adjustment_mechanism_synthetic_example_only": {
+      "observed_x": 4,
+      "age": 65,
+      "case_slope_example": 0.03,
+      "control_slope_example": 0.005,
+      "if_case_branch": 2.05,
+      "if_control_branch": 3.675
+    },
+    "age_plot_annotation_names_only_not_verified_runtime_set": {
+      "commented_names_at_L139": [
+        "CCN4",
+        "CD27",
+        "CXL17",
+        "CYR61",
+        "EPHA2",
+        "IGF1R",
+        "ITGB5",
+        "RET",
+        "TGFBR2",
+        "TNFRSF19",
+        "TNFSF13",
+        "WFDC2"
+      ],
+      "model_names_at_L616": [
+        "ESM1",
+        "SDC1",
+        "FGFBP1",
+        "MDK",
+        "ANXA1",
+        "METAP2",
+        "TFPI2"
+      ],
+      "intersection_count": 0
+    },
+    "validation_cv_glmnet_drops_group_column_from_predictor_matrix": true,
+    "Figure1b_matching_combination_same_data_fit_predict_and_ROC_operation_counts": [
+      7,
+      7,
+      7
+    ],
+    "Figure1b_matching_single_same_data_fit_predict_and_ROC_operation_counts": [
+      7,
+      7,
+      7
+    ],
+    "fold_change_published_code_common_offset_sensitivity_example": {
+      "proper_difference_of_log2_means_both_scenarios": 0.5,
+      "code_log2_ratio_of_means_without_offset": 0.19264507794239583,
+      "code_log2_ratio_of_means_with_common_offset_5": 0.08246216019197297,
+      "threshold_in_original_figure": 0.15
+    },
+    "rank_test_actual_call": {
+      "paired": false,
+      "exact": false,
+      "continuity_correction": false,
+      "p_adjust_method": "fdr (Benjamini-Hochberg)"
+    },
+    "plasma_vs_tissue_correlations_public_code_assumes_input_rows_are_already_in_same_order": true
+  },
+  "published_raster_independent_checks": {
+    "ROC_right_red_ANXA1": {
+      "zero_tick_y_rows": [
+        370,
+        371
+      ],
+      "one_tick_y_rows": [
+        78
+      ],
+      "distinct_horizontal_plateau_row_masks": [
+        [
+          84,
+          85,
+          86
+        ],
+        [
+          81,
+          82,
+          83
+        ]
+      ],
+      "minimal_0_to_1_pixel_height": 292,
+      "max_pixel_height_between_plateaus": 5,
+      "ordinary_empirical_unit_weight_minimum_positive_n": 59,
+      "reported_20pct_holdout_expected_total_n": 49,
+      "author_RF_training_script_holdout_preallocated_n": 48
+    },
+    "volcano_ESM1_ordinary_paired_comparison_check": {
+      "y_ticks_for_0_10_20_30": [
+        603,
+        441,
+        279,
+        117
+      ],
+      "red_dot_y_rows": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "conservative_read_minus_log10_adjusted_p": 34.62962962962963,
+      "center_read_minus_log10_q": 34.89660493827161,
+      "two_sided_exact_paired_sign_flip_max_minus_log10_at_111_pairs_BH_case": 33.11329952303793
+    }
+  }
+}
