@@ -1,0 +1,482 @@
+{
+  "anu": {
+    "abstract_numbers_actual_table3_labels": [
+      "KP",
+      "CVHS",
+      "MAP"
+    ],
+    "by_cohort": {
+      "CVHS": {
+        "abstract": [
+          0.733,
+          0.691,
+          0.776
+        ],
+        "minimum_age": 65,
+        "n": 2496,
+        "table3": [
+          0.74,
+          0.712,
+          0.768
+        ]
+      },
+      "KP": {
+        "abstract": [
+          0.74,
+          0.712,
+          0.768
+        ],
+        "minimum_age": 75,
+        "n": 905,
+        "table3": [
+          0.637,
+          0.596,
+          0.678
+        ]
+      },
+      "MAP": {
+        "abstract": [
+          0.637,
+          0.596,
+          0.678
+        ],
+        "minimum_age": 53,
+        "n": 903,
+        "table3": [
+          0.733,
+          0.691,
+          0.776
+        ]
+      }
+    }
+  },
+  "bdsi": [
+    {
+      "bmi": 18.0,
+      "literal_substitution_score": 20,
+      "source_high": true,
+      "source_score": 28,
+      "substitution_high": false,
+      "weight_loss": false
+    },
+    {
+      "bmi": 23.0,
+      "literal_substitution_score": 28,
+      "source_high": false,
+      "source_score": 20,
+      "substitution_high": true,
+      "weight_loss": true
+    }
+  ],
+  "retina": {
+    "cohort_label_check": {
+      "later_236_if_external_pct": 1.1406476558724021,
+      "later_236_if_internal_pct": 1.740541337856774,
+      "positive_shift": 343,
+      "v4_nearest_Se_lower": 0.955,
+      "v4_nearest_Se_upper": 0.96
+    },
+    "medrxiv_v4_internal_ROC_check": {
+      "compatible_TN_Sp_only": [
+        11242,
+        11243,
+        11244,
+        11245,
+        11246,
+        11247,
+        11248,
+        11249,
+        11250,
+        11251,
+        11252,
+        11253,
+        11254
+      ],
+      "compatible_TP_Se_only": [],
+      "integer_ranges": {},
+      "n": 13559,
+      "n_compatible_with_Youden": 0,
+      "target_positive": 200
+    },
+    "published_groups": {
+      "development": {
+        "age_check": {
+          "SD_matches_printed": false,
+          "age": [
+            42.06355858384468,
+            13.697189021425597
+          ],
+          "age_SD_outer": [
+            13.646376838636874,
+            13.748176557215373
+          ],
+          "age_mean_outer": [
+            42.013558583844684,
+            42.11355858384468
+          ],
+          "mean_matches_printed": true
+        },
+        "exact_9": 9726,
+        "final_image_count": 527876,
+        "fraction_9_of_gte9": 0.47930218805440566,
+        "gte10": 10566,
+        "gte9": 20292,
+        "male_pct": 52.71171676893595,
+        "male_pct_matches_printed": true,
+        "n": 258305,
+        "v4_image_count": 579880
+      },
+      "external": {
+        "age_check": {
+          "SD_matches_printed": true,
+          "age": [
+            49.237167713871436,
+            8.050608832728317
+          ],
+          "age_SD_outer": [
+            7.998875037240833,
+            8.102597338566728
+          ],
+          "age_mean_outer": [
+            49.18716771387144,
+            49.28716771387143
+          ],
+          "mean_matches_printed": true
+        },
+        "exact_9": 392,
+        "final_image_count": 41668,
+        "fraction_9_of_gte9": 0.6242038216560509,
+        "gte10": 236,
+        "gte9": 628,
+        "male_pct": 66.11889801836637,
+        "male_pct_matches_printed": false,
+        "n": 20690,
+        "published_ROC": {
+          "compatible_TN_Sp_only": [
+            16128,
+            16129,
+            16130,
+            16131,
+            16132,
+            16133,
+            16134,
+            16135,
+            16136,
+            16137,
+            16138,
+            16139,
+            16140,
+            16141,
+            16142,
+            16143,
+            16144,
+            16145,
+            16146,
+            16147,
+            16148
+          ],
+          "compatible_TP_Se_only": [
+            215
+          ],
+          "integer_ranges": {
+            "FN": [
+              21,
+              21
+            ],
+            "FP": [
+              4306,
+              4326
+            ],
+            "PPV": [
+              0.04734639947148205,
+              0.047555850475558506
+            ],
+            "TN": [
+              16128,
+              16148
+            ],
+            "TP": [
+              215,
+              215
+            ],
+            "Youden": [
+              0.6995179758465876,
+              0.7004957796991347
+            ],
+            "pred_pos": [
+              0.21851135814403094,
+              0.219478008699855
+            ]
+          },
+          "n": 20690,
+          "n_compatible_with_Youden": 21,
+          "target_positive": 236
+        },
+        "v4_image_count": 41784
+      },
+      "internal": {
+        "age_check": {
+          "SD_matches_printed": false,
+          "age": [
+            42.057533741426354,
+            13.743591428352513
+          ],
+          "age_SD_outer": [
+            13.693143927641708,
+            13.794216449737318
+          ],
+          "age_mean_outer": [
+            42.00753374142636,
+            42.10753374142635
+          ],
+          "mean_matches_printed": false
+        },
+        "exact_9": 482,
+        "final_image_count": 27727,
+        "fraction_9_of_gte9": 0.47024390243902436,
+        "gte10": 543,
+        "gte9": 1025,
+        "male_pct": 52.51124714211962,
+        "male_pct_matches_printed": true,
+        "n": 13559,
+        "published_ROC": {
+          "compatible_TN_Sp_only": [
+            10953,
+            10954,
+            10955,
+            10956,
+            10957,
+            10958,
+            10959,
+            10960,
+            10961,
+            10962,
+            10963,
+            10964,
+            10965
+          ],
+          "compatible_TP_Se_only": [
+            521
+          ],
+          "integer_ranges": {
+            "FN": [
+              22,
+              22
+            ],
+            "FP": [
+              2057,
+              2063
+            ],
+            "PPV": [
+              0.20162538699690402,
+              0.20209464701318852
+            ],
+            "TN": [
+              10953,
+              10959
+            ],
+            "TP": [
+              521,
+              521
+            ],
+            "Youden": [
+              0.8009871120513525,
+              0.8014480831638295
+            ],
+            "pred_pos": [
+              0.19013201563537133,
+              0.19057452614499595
+            ]
+          },
+          "n": 13559,
+          "n_compatible_with_Youden": 7,
+          "target_positive": 543
+        },
+        "v4_image_count": 30370
+      }
+    }
+  },
+  "stephan": {
+    "Caide_Appendix_Table5_1": {
+      "corresponding_men_pct": 36.49958128962795,
+      "corresponding_men_sum": 3051,
+      "education_country_sum": 3440,
+      "education_country_sum_pct": 41.15324799617179,
+      "education_total_print": [
+        4468,
+        40.2
+      ],
+      "education_total_using_own_denominator_pct": 53.45136978107429,
+      "n": 8359
+    },
+    "china_comparison": {
+      "ANU-ADRI": [
+        1784,
+        0.69,
+        0.64,
+        0.72
+      ],
+      "BDSI": [
+        1564,
+        0.67,
+        0.62,
+        0.71
+      ],
+      "CAIDE": [
+        1822,
+        0.55,
+        0.51,
+        0.59
+      ],
+      "followup_mean_years": 4.4,
+      "outcome_cases": 207
+    },
+    "pooled_n": 11143,
+    "rows": {
+      "height": [
+        {
+          "count": 8,
+          "country": "China",
+          "denominator": 1832,
+          "matches_pooled": true,
+          "matches_site": false,
+          "pooled_pct": 0.07179395135959796,
+          "printed": 0.1,
+          "site_pct": 0.4366812227074236
+        },
+        {
+          "count": 31,
+          "country": "Cuba",
+          "denominator": 2300,
+          "matches_pooled": true,
+          "matches_site": false,
+          "pooled_pct": 0.27820156151844205,
+          "printed": 0.3,
+          "site_pct": 1.3478260869565217
+        },
+        {
+          "count": 22,
+          "country": "Dominican Republic",
+          "denominator": 1441,
+          "matches_pooled": true,
+          "matches_site": false,
+          "pooled_pct": 0.19743336623889438,
+          "printed": 0.2,
+          "site_pct": 1.5267175572519085
+        },
+        {
+          "count": 46,
+          "country": "Mexico",
+          "denominator": 1521,
+          "matches_pooled": true,
+          "matches_site": false,
+          "pooled_pct": 0.41281522031768825,
+          "printed": 0.4,
+          "site_pct": 3.0243261012491782
+        },
+        {
+          "count": 40,
+          "country": "Peru",
+          "denominator": 1323,
+          "matches_pooled": true,
+          "matches_site": false,
+          "pooled_pct": 0.35896975679798976,
+          "printed": 0.4,
+          "site_pct": 3.0234315948601664
+        },
+        {
+          "count": 196,
+          "country": "Puerto Rico",
+          "denominator": 1373,
+          "matches_pooled": true,
+          "matches_site": false,
+          "pooled_pct": 1.7589518083101499,
+          "printed": 1.8,
+          "site_pct": 14.275309541150765
+        },
+        {
+          "count": 289,
+          "country": "Venezuela",
+          "denominator": 1353,
+          "matches_pooled": true,
+          "matches_site": false,
+          "pooled_pct": 2.593556492865476,
+          "printed": 2.6,
+          "site_pct": 21.359940872135994
+        }
+      ],
+      "tc": [
+        {
+          "count": 1832,
+          "country": "China",
+          "denominator": 1832,
+          "matches_pooled": false,
+          "matches_site": true,
+          "pooled_pct": 16.44081486134793,
+          "printed": 100.0,
+          "site_pct": 100.0
+        },
+        {
+          "count": 462,
+          "country": "Cuba",
+          "denominator": 2300,
+          "matches_pooled": false,
+          "matches_site": true,
+          "pooled_pct": 4.146100691016782,
+          "printed": 20.1,
+          "site_pct": 20.08695652173913
+        },
+        {
+          "count": 355,
+          "country": "Dominican Republic",
+          "denominator": 1441,
+          "matches_pooled": false,
+          "matches_site": true,
+          "pooled_pct": 3.185856591582159,
+          "printed": 24.6,
+          "site_pct": 24.63566967383761
+        },
+        {
+          "count": 192,
+          "country": "Mexico",
+          "denominator": 1521,
+          "matches_pooled": false,
+          "matches_site": true,
+          "pooled_pct": 1.723054832630351,
+          "printed": 12.6,
+          "site_pct": 12.6232741617357
+        },
+        {
+          "count": 765,
+          "country": "Peru",
+          "denominator": 1323,
+          "matches_pooled": false,
+          "matches_site": true,
+          "pooled_pct": 6.865296598761554,
+          "printed": 57.8,
+          "site_pct": 57.82312925170068
+        },
+        {
+          "count": 164,
+          "country": "Puerto Rico",
+          "denominator": 1373,
+          "matches_pooled": false,
+          "matches_site": true,
+          "pooled_pct": 1.4717760028717581,
+          "printed": 11.9,
+          "site_pct": 11.944646758922069
+        },
+        {
+          "count": 411,
+          "country": "Venezuela",
+          "denominator": 1353,
+          "matches_pooled": false,
+          "matches_site": true,
+          "pooled_pct": 3.6884142510993447,
+          "printed": 30.4,
+          "site_pct": 30.376940133037692
+        }
+      ]
+    }
+  }
+}

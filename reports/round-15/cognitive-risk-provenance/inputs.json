@@ -1,0 +1,32 @@
+{
+  "audit_date_utc":"2026-12-19",
+  "retina": {
+    "threshold":10,
+    "groups": {
+      "development":{"n_by_sex":[136157,122148],"mean_age_by_sex":[42.3,41.8],"sd_age_by_sex":[13.6,13.8],"prose_age":[42.1,13.4],"prose_male_percent":52.7,"count_9_by_sex":[12540,7752],"count_10_by_sex":[8453,2113],"v4_images_by_sex":[306795,273085],"published_images_by_sex":[278458,249418]},
+      "internal":{"n_by_sex":[7120,6439],"mean_age_by_sex":[42.2,41.9],"sd_age_by_sex":[13.6,13.9],"prose_age":[41.2,13.3],"prose_male_percent":52.5,"count_9_by_sex":[621,404],"count_10_by_sex":[413,130],"v4_images_by_sex":[16124,14246],"published_images_by_sex":[14588,13139]},
+      "external":{"n_by_sex":[13680,7010],"mean_age_by_sex":[49.0,49.7],"sd_age_by_sex":[7.8,8.5],"prose_age":[49.2,8.0],"prose_male_percent":68.4,"count_9_by_sex":[409,219],"count_10_by_sex":[170,66],"v4_images_by_sex":[27649,14135],"published_images_by_sex":[27626,14042]}
+    },
+    "v4_text":{"internal_positive":200,"external_positive":236,"internal_positive_percent":1.5,"external_positive_percent":1.1},
+    "final_text":{"internal_positive":543,"external_paragraph_positive_wrongly_labelled_internal":236,"first_internal_positive_percent":4.0,"later_internal_positive_percent":1.1},
+    "roc_10_both_versions":{"internal":{"Se":"0.959","Sp":"0.842","J":"0.801","threshold":6.793,"AUC":[0.944,0.939,0.950]},"external":{"Se":"0.911","Sp":"0.789","J":"0.700","threshold":6.714,"AUC":[0.926,0.913,0.939]}},
+    "v4_roc_9":{"internal":[0.947,0.942,0.951],"external":[0.896,0.886,0.906]},
+    "final_auprc_10":{"internal":[0.329,0.291,0.370],"external":[0.155,0.114,0.207]}
+  },
+  "stephan": {
+    "countries":["China","Cuba","Dominican Republic","Mexico","Peru","Puerto Rico","Venezuela"],
+    "analysis": [1832,2300,1441,1521,1323,1373,1353],
+    "height_missing":[8,31,22,46,40,196,289],
+    "height_missing_printed_pct":[0.1,0.3,0.2,0.4,0.4,1.8,2.6],
+    "tc_missing":[1832,462,355,192,765,164,411],
+    "tc_missing_printed_pct":[100.0,20.1,24.6,12.6,57.8,11.9,30.4],
+    "CAIDE_education_no_schooling_count":[947,408,757,876,40,206,206],
+    "CAIDE_men_count":[808,627,332,466,197,352,269],
+    "CAIDE_score_eligible_n":[1822,1798,1064,1281,542,1089,763],
+    "CAIDE_education_no_schooling_total_print":[4468,40.2],
+    "CAIDE_men_total_print":[3051,36.5],
+    "china":{"CAIDE":[1822,0.55,0.51,0.59],"ANU-ADRI":[1784,0.69,0.64,0.72],"BDSI":[1564,0.67,0.62,0.71],"outcome_cases":207,"followup_mean_years":4.4}
+  },
+  "anu":{"cohort_labels":["MAP","KP","CVHS"],"cohort_n":[903,905,2496],"minimum_age":[53,75,65],"AD_AUC_abstract":[[0.637,0.596,0.678],[0.740,0.712,0.768],[0.733,0.691,0.776]],"AD_AUC_body_table3":[[0.733,0.691,0.776],[0.637,0.596,0.678],[0.740,0.712,0.768]]},
+  "bdsi":{"age_range":[65,79],"score_cutoff":22,"example_age":70,"points_for_education_lt12":9,"points_for_prior_stroke":6,"points_for_BMI_lt18_5":8,"candidate_profiles":[[18.0,false],[23.0,true]]}
+}
