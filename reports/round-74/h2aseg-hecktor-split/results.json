@@ -1,0 +1,98 @@
+{
+  "TCIA_autoPET_public_metadata": {
+    "exam_level_uniform_control_not_paper_partition": true,
+    "exams_per_subject_histogram": {
+      "1": 819,
+      "2": 59,
+      "3": 14,
+      "4": 5,
+      "5": 3
+    },
+    "expected_subjects_shared_if_uniform_study_level_no_group_constraint": {
+      "train_vs_test": 25.06621762650457,
+      "train_vs_validation": 25.06621762650457,
+      "validation_vs_test": 10.261310824562297
+    },
+    "negative_control_if_ungrouped_study_60_20_20_sizes": [
+      608,
+      203,
+      203
+    ],
+    "patients": 900,
+    "patients_with_mixed_diagnosis_labels_across_exams": 30,
+    "studies": 1014,
+    "study_diagnosis_counts": {
+      "LUNG_CANCER": 168,
+      "LYMPHOMA": 145,
+      "MELANOMA": 188,
+      "NEGATIVE": 513
+    }
+  },
+  "hecktor2022": {
+    "MIC-DKFZ_matched_organizer_counts": {
+      "CHUM": 56,
+      "CHUP": 72,
+      "CHUS": 72,
+      "CHUV": 53,
+      "HGJ": 55,
+      "HMR": 18,
+      "MDA": 198
+    },
+    "MIC-DKFZ_validation_files_by_fold": {
+      "0": 105,
+      "1": 105,
+      "2": 105,
+      "3": 105,
+      "4": 104
+    },
+    "historical_mask_guided_random_validation_crop": true,
+    "historical_validation_selects_checkpoint": true,
+    "history_prefix_split_indices": [
+      314,
+      419
+    ],
+    "history_sort_and_slice_recipe_roles": {
+      "hypothetical_test_tail": {
+        "MDA": 105
+      },
+      "train": {
+        "CHUM": 56,
+        "CHUP": 72,
+        "CHUS": 72,
+        "CHUV": 53,
+        "HGJ": 55,
+        "HMR": 6
+      },
+      "validation": {
+        "HMR": 12,
+        "MDA": 93
+      }
+    },
+    "hypothetical_tail_not_evaluated_by_historical_training_file": true,
+    "if_uniform_random_105_test_probability_all_MDA": 3.666216680015209e-55,
+    "new_version_has_explicit_group_guards": true,
+    "organizers_blind_test_cases_centres": [
+      359,
+      3
+    ],
+    "organizers_distinct_union_centres": 9,
+    "organizers_training_cases_centres": [
+      524,
+      7
+    ],
+    "paper_description_cases_centres": [
+      524,
+      9
+    ]
+  },
+  "source_sha256": {
+    "h2old-train.py": "70e5c4b2fcbd949ab460d82a1b13c6cfb3bcb6aaf1bae9811c8729bf4aa82d92",
+    "h2tree-utils_data.py": "3c7b944a2b9c25d5a4d44a406376ab351fdae52ba401909d09357cbb504f755d",
+    "tcmeta": "0c25094925c1cc0596b9449cc2fe66968eaf766e548b8e18707b667a2c3b38cc"
+  },
+  "source_versions": {
+    "H2ASeg_history": "8e6caea17ef1824211fcec033bf17b0a951eb55f",
+    "H2ASeg_updated": "8d9ad6b8c1471fabda4242f0ef79c9263dc7496e",
+    "MIC-DKFZ": "dfa82e1d889d95d90f484abd30793895a53c7f15"
+  }
+}
