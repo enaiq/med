@@ -6,6 +6,7 @@
 | --- | --- |
 | [肾透明细胞癌数字病理 HA-MIL](kirc-ha-mil/report.md) | TCGA 分级归档、图 4 的测试分母和五次配对检验区间。 |
 | [肛门鳞癌前病变证据](anal-hsil-evidence/report-zh.md) | 原部位与任何部位复发、国内共识引文、期刊勘误及筛查年龄来源。 |
+| [食管鳞癌 pCR 外验与特征表](sttt-escc-pcr-threshold/REPORT.md) | 分开验证 AUC 与原训练阈值，核对内部两处错配及补表连续缺号。 |
 
 ## 证据边界
 

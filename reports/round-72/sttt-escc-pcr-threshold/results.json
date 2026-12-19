@@ -1,0 +1,1480 @@
+{
+  "DOI": "10.1038/s41392-020-00221-8",
+  "sources_sha256": {
+    "PMC7471268.1.xml": "68f87ff4407205c46e3c14e9c58d069ad753c9c34b13fe7025abac44a0215b3d",
+    "PMC7448795.1.xml": "9c3ccf67561adf7022f107e941142aeca5299fc736d9b2ed0bd35669a4453984",
+    "41392_2020_221_Fig1_HTML.jpg": "db5da1ecb9af9387a8748b7270b24dd00e729a6caa93af922720f9f717836503",
+    "41392_2020_221_Fig2_HTML.jpg": "a15fffcde676b44313e87ac977407f8bc51346339b5aa069833fa4b593c60f0a",
+    "41392_2020_221_Fig4_HTML.jpg": "610b74311f3e277f937fa273050214f86782074aeda4028ba34681eac51de089",
+    "41392_2020_221_MOESM1_ESM.docx": "95aa1ae655a315f469579f8bdac61984737232e60c014fb25fa65107cd3ab4d2",
+    "GSE45670_series_matrix.txt.gz": "2c18d12865956901ec52aa77adcd4efe456b8df0798db2ba3df37cc723acbbab",
+    "GPL570.annot.gz": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+  },
+  "clinical": {
+    "published_internal_pCR_nonpCR_in_results_paragraph": [
+      47,
+      24
+    ],
+    "published_internal_pCR_nonpCR_main_table_methods_Fig4": [
+      24,
+      47
+    ],
+    "internal_figure_2a_point_text": {
+      "cutoff": -0.048,
+      "specificity": 0.872,
+      "sensitivity": 0.883
+    },
+    "internal_figure_2a_printed_point_sensitivity_numerators_over_24_matching": [],
+    "thresholds_and_matrices": {
+      "train": {
+        "cutoff": 0.694,
+        "TP": 20,
+        "P": 23,
+        "TN": 45,
+        "N": 48,
+        "sensitivity": 0.8695652174,
+        "specificity": 0.9375,
+        "accuracy": 0.9154929577
+      },
+      "internal": {
+        "cutoff": -0.048,
+        "TP": 20,
+        "P": 24,
+        "TN": 41,
+        "N": 47,
+        "sensitivity": 0.8333333333,
+        "specificity": 0.8723404255,
+        "accuracy": 0.8591549296
+      },
+      "pooled_beijing": {
+        "cutoff": -2.275,
+        "TP": 53,
+        "P": 58,
+        "TN": 78,
+        "N": 114,
+        "sensitivity": 0.9137931034,
+        "specificity": 0.6842105263,
+        "accuracy": 0.761627907
+      },
+      "external": {
+        "cutoff": -2.709,
+        "TP": 13,
+        "P": 17,
+        "TN": 31,
+        "N": 35,
+        "sensitivity": 0.7647058824,
+        "specificity": 0.8857142857,
+        "accuracy": 0.8461538462
+      }
+    },
+    "companion_article_DOI": "10.1002/ctm2.156",
+    "cross_article_same_reported_intervals": {
+      "March 2007 to August 2018": [
+        true,
+        true
+      ],
+      "January 2008 to June 2017": [
+        true,
+        true
+      ],
+      "February 2014 to April 2018": [
+        true,
+        true
+      ]
+    },
+    "cross_article_baseline_cells_by_cohort": {
+      "Guangzhou discovery": {
+        "matches": 21,
+        "number_of_compared_marginal_cells": 21
+      },
+      "Beijing discovery": {
+        "matches": 21,
+        "number_of_compared_marginal_cells": 21
+      },
+      "Zhengzhou_Anyang_external": {
+        "matches": 21,
+        "number_of_compared_marginal_cells": 21
+      }
+    },
+    "cross_article_external_baseline_P": {
+      "Age": 0.957,
+      "Sex": 0.222,
+      "Tumor location": 0.153,
+      "Tumor differentiation": 0.01,
+      "Clinical TNM stage": 0.043,
+      "Chemotherapy regimenc": 0.629
+    },
+    "cross_article_beijing_well_differentiated_counts": {
+      "STTT_total_172_well": 13,
+      "CTM_total_164_well": 14
+    }
+  },
+  "publication_raster": {
+    "internal_cut_point_ROC_false_positive_true_positive_visual": [
+      0.1284013605,
+      0.8324829932
+    ],
+    "internal_cut_point_color_pixels_mean_x_y": [
+      348.6666667,
+      62.33333333
+    ],
+    "external_fixed_threshold_assuming_same_score_scale": {
+      "training": 0.694,
+      "external": -2.709,
+      "relative_to_external_cut": 3.403,
+      "relative_plot_zero_and_five_pixels": [
+        622,
+        571
+      ],
+      "fixed_cut_y_pixel_value": 587.2894,
+      "fixed_metrics": {
+        "TP": 5,
+        "P": 17,
+        "TN": 34,
+        "N": 35,
+        "sensitivity": 0.2941176471,
+        "specificity": 0.9714285714,
+        "accuracy": 0.75
+      }
+    },
+    "external_rank_color_and_cut_checks": [
+      {
+        "x_axes_jpeg_pixel_candidates": [
+          60.25,
+          274.0
+        ],
+        "visible_green_pink_unclassified": [
+          17,
+          33,
+          2
+        ],
+        "ordered_pairs_pCR_higher_rank_than_other": 511,
+        "rank_AUC_if_no_scores_tied": 0.8588235294,
+        "using_published_external_17_predicted_positive": {
+          "true_positive": 13,
+          "false_positive": 4
+        },
+        "fixed_training_score_threshold_pixel_rows_and_counts_TP_FP": {
+          "584": [
+            5,
+            1
+          ],
+          "585": [
+            5,
+            1
+          ],
+          "586": [
+            5,
+            1
+          ],
+          "587": [
+            5,
+            1
+          ],
+          "588": [
+            5,
+            1
+          ],
+          "589": [
+            5,
+            1
+          ]
+        }
+      },
+      {
+        "x_axes_jpeg_pixel_candidates": [
+          60.7,
+          273.5
+        ],
+        "visible_green_pink_unclassified": [
+          17,
+          33,
+          2
+        ],
+        "ordered_pairs_pCR_higher_rank_than_other": 511,
+        "rank_AUC_if_no_scores_tied": 0.8588235294,
+        "using_published_external_17_predicted_positive": {
+          "true_positive": 13,
+          "false_positive": 4
+        },
+        "fixed_training_score_threshold_pixel_rows_and_counts_TP_FP": {
+          "584": [
+            5,
+            1
+          ],
+          "585": [
+            5,
+            1
+          ],
+          "586": [
+            5,
+            1
+          ],
+          "587": [
+            5,
+            1
+          ],
+          "588": [
+            5,
+            1
+          ],
+          "589": [
+            5,
+            1
+          ]
+        }
+      },
+      {
+        "x_axes_jpeg_pixel_candidates": [
+          61.0,
+          274.0
+        ],
+        "visible_green_pink_unclassified": [
+          17,
+          33,
+          2
+        ],
+        "ordered_pairs_pCR_higher_rank_than_other": 511,
+        "rank_AUC_if_no_scores_tied": 0.8588235294,
+        "using_published_external_17_predicted_positive": {
+          "true_positive": 13,
+          "false_positive": 4
+        },
+        "fixed_training_score_threshold_pixel_rows_and_counts_TP_FP": {
+          "584": [
+            5,
+            1
+          ],
+          "585": [
+            5,
+            1
+          ],
+          "586": [
+            5,
+            1
+          ],
+          "587": [
+            5,
+            1
+          ],
+          "588": [
+            5,
+            1
+          ],
+          "589": [
+            5,
+            1
+          ]
+        }
+      },
+      {
+        "x_axes_jpeg_pixel_candidates": [
+          60.5,
+          274.0
+        ],
+        "visible_green_pink_unclassified": [
+          17,
+          33,
+          2
+        ],
+        "ordered_pairs_pCR_higher_rank_than_other": 511,
+        "rank_AUC_if_no_scores_tied": 0.8588235294,
+        "using_published_external_17_predicted_positive": {
+          "true_positive": 13,
+          "false_positive": 4
+        },
+        "fixed_training_score_threshold_pixel_rows_and_counts_TP_FP": {
+          "584": [
+            5,
+            1
+          ],
+          "585": [
+            5,
+            1
+          ],
+          "586": [
+            5,
+            1
+          ],
+          "587": [
+            5,
+            1
+          ],
+          "588": [
+            5,
+            1
+          ],
+          "589": [
+            5,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "supplement_S3": {
+    "number_of_tables": 17,
+    "numbered_gene_cells": 2675,
+    "unique_names": 2675,
+    "unique_serial_numbers": 2675,
+    "first_last_serial": [
+      1,
+      2695
+    ],
+    "missing_numbered_entries": [
+      2441,
+      2442,
+      2443,
+      2444,
+      2445,
+      2446,
+      2447,
+      2448,
+      2449,
+      2450,
+      2451,
+      2452,
+      2453,
+      2454,
+      2455,
+      2456,
+      2457,
+      2458,
+      2459,
+      2460
+    ]
+  },
+  "GSE45670_aggregate_labels": {
+    "all_samples": 38,
+    "tumor_count": 28,
+    "excluded_normals": 10,
+    "pCR_and_nonpCR": [
+      11,
+      17
+    ],
+    "tumor_age_60_or_above": 8,
+    "tumor_sex": {
+      "male": 25,
+      "female": 3
+    },
+    "tumor_TNM": {
+      "T3N1M0": 20,
+      "T2N1M0": 8
+    }
+  },
+  "conditional_discovery_replication": {
+    "quantile_with_28_tumor_only": {
+      "mapped_legacy_symbols": 2647,
+      "branch_results": {
+        "published_numeric_mean_8.473": {
+          "cut": 8.473,
+          "retained": 1056,
+          "passing_both_tests": 14,
+          "also_in_table_S4": [
+            "AIM2",
+            "CTSV",
+            "DSG1",
+            "EPS8",
+            "FST",
+            "INHBA",
+            "KLK5",
+            "LGALS1",
+            "MMP1",
+            "MMP12",
+            "MMP9",
+            "PLAUR"
+          ],
+          "S4_items_not_recovered": [
+            "PTN",
+            "SERPINE1"
+          ],
+          "only_in_current_replication": [
+            "KLK7",
+            "PLAU"
+          ],
+          "variance_prior_df": 2.797698745,
+          "published_vs_recomputed_log2FC_and_P": {
+            "MMP1": {
+              "publication": [
+                2.2744,
+                0.0066
+              ],
+              "recomputed": [
+                2.256186517,
+                0.007497458035
+              ],
+              "current_mean_log2_expression": 12.22033336
+            },
+            "INHBA": {
+              "publication": [
+                2.2112,
+                0.0117
+              ],
+              "recomputed": [
+                2.213425618,
+                0.01001814095
+              ],
+              "current_mean_log2_expression": 8.60202243
+            },
+            "SERPINE1": {
+              "publication": [
+                1.6531,
+                0.0081
+              ],
+              "recomputed": null,
+              "current_mean_log2_expression": 7.868506919
+            },
+            "KLK5": {
+              "publication": [
+                1.5559,
+                0.0005
+              ],
+              "recomputed": [
+                1.556532601,
+                0.0006084700156
+              ],
+              "current_mean_log2_expression": 9.422126771
+            },
+            "DSG1": {
+              "publication": [
+                1.4588,
+                0.0159
+              ],
+              "recomputed": [
+                1.460731456,
+                0.01657672342
+              ],
+              "current_mean_log2_expression": 10.52786098
+            },
+            "MMP12": {
+              "publication": [
+                1.3701,
+                0.0026
+              ],
+              "recomputed": [
+                1.378654119,
+                0.002221545163
+              ],
+              "current_mean_log2_expression": 11.11048596
+            },
+            "MMP9": {
+              "publication": [
+                1.2776,
+                0.0037
+              ],
+              "recomputed": [
+                1.279571051,
+                0.003360837417
+              ],
+              "current_mean_log2_expression": 10.08332138
+            },
+            "FST": {
+              "publication": [
+                1.1942,
+                0.0231
+              ],
+              "recomputed": [
+                1.09946123,
+                0.03074307274
+              ],
+              "current_mean_log2_expression": 9.591276051
+            },
+            "LGALS1": {
+              "publication": [
+                1.1901,
+                0.0398
+              ],
+              "recomputed": [
+                1.188032295,
+                0.0403133938
+              ],
+              "current_mean_log2_expression": 11.91346714
+            },
+            "AIM2": {
+              "publication": [
+                1.0682,
+                0.0095
+              ],
+              "recomputed": [
+                1.058094053,
+                0.01060451865
+              ],
+              "current_mean_log2_expression": 9.694840578
+            },
+            "PLAUR": {
+              "publication": [
+                1.0271,
+                0.0072
+              ],
+              "recomputed": [
+                1.037838629,
+                0.00701320283
+              ],
+              "current_mean_log2_expression": 9.040469199
+            },
+            "CTSV": {
+              "publication": [
+                1.0036,
+                0.0026
+              ],
+              "recomputed": [
+                1.034388683,
+                0.002477790474
+              ],
+              "current_mean_log2_expression": 11.36465633
+            },
+            "PTN": {
+              "publication": [
+                -1.0622,
+                0.0474
+              ],
+              "recomputed": [
+                -0.8247099393,
+                0.06033778593
+              ],
+              "current_mean_log2_expression": 8.932362651
+            },
+            "EPS8": {
+              "publication": [
+                -1.0714,
+                0.0095
+              ],
+              "recomputed": [
+                -1.073684231,
+                0.009637409839
+              ],
+              "current_mean_log2_expression": 10.47173087
+            }
+          }
+        },
+        "recomputed_symbol_mean": {
+          "cut": 7.839948821,
+          "retained": 1302,
+          "passing_both_tests": 16,
+          "also_in_table_S4": [
+            "AIM2",
+            "CTSV",
+            "DSG1",
+            "EPS8",
+            "FST",
+            "INHBA",
+            "KLK5",
+            "LGALS1",
+            "MMP1",
+            "MMP12",
+            "MMP9",
+            "PLAUR",
+            "SERPINE1"
+          ],
+          "S4_items_not_recovered": [
+            "PTN"
+          ],
+          "only_in_current_replication": [
+            "GBP5",
+            "KLK7",
+            "PLAU"
+          ],
+          "variance_prior_df": 2.828958709,
+          "published_vs_recomputed_log2FC_and_P": {
+            "MMP1": {
+              "publication": [
+                2.2744,
+                0.0066
+              ],
+              "recomputed": [
+                2.256186517,
+                0.007472291871
+              ],
+              "current_mean_log2_expression": 12.22033336
+            },
+            "INHBA": {
+              "publication": [
+                2.2112,
+                0.0117
+              ],
+              "recomputed": [
+                2.213425618,
+                0.009986374476
+              ],
+              "current_mean_log2_expression": 8.60202243
+            },
+            "SERPINE1": {
+              "publication": [
+                1.6531,
+                0.0081
+              ],
+              "recomputed": [
+                1.226088656,
+                0.02897043662
+              ],
+              "current_mean_log2_expression": 7.868506919
+            },
+            "KLK5": {
+              "publication": [
+                1.5559,
+                0.0005
+              ],
+              "recomputed": [
+                1.556532601,
+                0.000607714901
+              ],
+              "current_mean_log2_expression": 9.422126771
+            },
+            "DSG1": {
+              "publication": [
+                1.4588,
+                0.0159
+              ],
+              "recomputed": [
+                1.460731456,
+                0.01654391895
+              ],
+              "current_mean_log2_expression": 10.52786098
+            },
+            "MMP12": {
+              "publication": [
+                1.3701,
+                0.0026
+              ],
+              "recomputed": [
+                1.378654119,
+                0.002219414391
+              ],
+              "current_mean_log2_expression": 11.11048596
+            },
+            "MMP9": {
+              "publication": [
+                1.2776,
+                0.0037
+              ],
+              "recomputed": [
+                1.279571051,
+                0.003358805481
+              ],
+              "current_mean_log2_expression": 10.08332138
+            },
+            "FST": {
+              "publication": [
+                1.1942,
+                0.0231
+              ],
+              "recomputed": [
+                1.09946123,
+                0.03071046204
+              ],
+              "current_mean_log2_expression": 9.591276051
+            },
+            "LGALS1": {
+              "publication": [
+                1.1901,
+                0.0398
+              ],
+              "recomputed": [
+                1.188032295,
+                0.04025809678
+              ],
+              "current_mean_log2_expression": 11.91346714
+            },
+            "AIM2": {
+              "publication": [
+                1.0682,
+                0.0095
+              ],
+              "recomputed": [
+                1.058094053,
+                0.01060358316
+              ],
+              "current_mean_log2_expression": 9.694840578
+            },
+            "PLAUR": {
+              "publication": [
+                1.0271,
+                0.0072
+              ],
+              "recomputed": [
+                1.037838629,
+                0.007017369369
+              ],
+              "current_mean_log2_expression": 9.040469199
+            },
+            "CTSV": {
+              "publication": [
+                1.0036,
+                0.0026
+              ],
+              "recomputed": [
+                1.034388683,
+                0.002483831611
+              ],
+              "current_mean_log2_expression": 11.36465633
+            },
+            "PTN": {
+              "publication": [
+                -1.0622,
+                0.0474
+              ],
+              "recomputed": [
+                -0.8247099393,
+                0.06031895935
+              ],
+              "current_mean_log2_expression": 8.932362651
+            },
+            "EPS8": {
+              "publication": [
+                -1.0714,
+                0.0095
+              ],
+              "recomputed": [
+                -1.073684231,
+                0.00963641217
+              ],
+              "current_mean_log2_expression": 10.47173087
+            }
+          }
+        }
+      }
+    },
+    "quantile_with_normals_in_normalization": {
+      "mapped_legacy_symbols": 2647,
+      "branch_results": {
+        "published_numeric_mean_8.473": {
+          "cut": 8.473,
+          "retained": 1057,
+          "passing_both_tests": 14,
+          "also_in_table_S4": [
+            "AIM2",
+            "CTSV",
+            "DSG1",
+            "EPS8",
+            "FST",
+            "INHBA",
+            "KLK5",
+            "LGALS1",
+            "MMP1",
+            "MMP12",
+            "MMP9",
+            "PLAUR"
+          ],
+          "S4_items_not_recovered": [
+            "PTN",
+            "SERPINE1"
+          ],
+          "only_in_current_replication": [
+            "KLK7",
+            "PLAU"
+          ],
+          "variance_prior_df": 2.796742263,
+          "published_vs_recomputed_log2FC_and_P": {
+            "MMP1": {
+              "publication": [
+                2.2744,
+                0.0066
+              ],
+              "recomputed": [
+                2.254400498,
+                0.007516835976
+              ],
+              "current_mean_log2_expression": 12.22181056
+            },
+            "INHBA": {
+              "publication": [
+                2.2112,
+                0.0117
+              ],
+              "recomputed": [
+                2.213298941,
+                0.01004685994
+              ],
+              "current_mean_log2_expression": 8.603535886
+            },
+            "SERPINE1": {
+              "publication": [
+                1.6531,
+                0.0081
+              ],
+              "recomputed": null,
+              "current_mean_log2_expression": 7.871419733
+            },
+            "KLK5": {
+              "publication": [
+                1.5559,
+                0.0005
+              ],
+              "recomputed": [
+                1.552448744,
+                0.0006085689191
+              ],
+              "current_mean_log2_expression": 9.423635892
+            },
+            "DSG1": {
+              "publication": [
+                1.4588,
+                0.0159
+              ],
+              "recomputed": [
+                1.459372177,
+                0.01657853541
+              ],
+              "current_mean_log2_expression": 10.52902308
+            },
+            "MMP12": {
+              "publication": [
+                1.3701,
+                0.0026
+              ],
+              "recomputed": [
+                1.37961292,
+                0.002218499568
+              ],
+              "current_mean_log2_expression": 11.11036769
+            },
+            "MMP9": {
+              "publication": [
+                1.2776,
+                0.0037
+              ],
+              "recomputed": [
+                1.277856112,
+                0.003337999937
+              ],
+              "current_mean_log2_expression": 10.08389995
+            },
+            "FST": {
+              "publication": [
+                1.1942,
+                0.0231
+              ],
+              "recomputed": [
+                1.097559928,
+                0.0307101459
+              ],
+              "current_mean_log2_expression": 9.593055973
+            },
+            "LGALS1": {
+              "publication": [
+                1.1901,
+                0.0398
+              ],
+              "recomputed": [
+                1.191206458,
+                0.03988003267
+              ],
+              "current_mean_log2_expression": 11.91426971
+            },
+            "AIM2": {
+              "publication": [
+                1.0682,
+                0.0095
+              ],
+              "recomputed": [
+                1.056362195,
+                0.01054753586
+              ],
+              "current_mean_log2_expression": 9.696112872
+            },
+            "PLAUR": {
+              "publication": [
+                1.0271,
+                0.0072
+              ],
+              "recomputed": [
+                1.035620228,
+                0.007018507571
+              ],
+              "current_mean_log2_expression": 9.043205833
+            },
+            "CTSV": {
+              "publication": [
+                1.0036,
+                0.0026
+              ],
+              "recomputed": [
+                1.035729394,
+                0.002460027793
+              ],
+              "current_mean_log2_expression": 11.36403614
+            },
+            "PTN": {
+              "publication": [
+                -1.0622,
+                0.0474
+              ],
+              "recomputed": [
+                -0.8236984699,
+                0.06044968474
+              ],
+              "current_mean_log2_expression": 8.931536901
+            },
+            "EPS8": {
+              "publication": [
+                -1.0714,
+                0.0095
+              ],
+              "recomputed": [
+                -1.072485626,
+                0.009692696919
+              ],
+              "current_mean_log2_expression": 10.47161952
+            }
+          }
+        },
+        "recomputed_symbol_mean": {
+          "cut": 7.8408611,
+          "retained": 1304,
+          "passing_both_tests": 16,
+          "also_in_table_S4": [
+            "AIM2",
+            "CTSV",
+            "DSG1",
+            "EPS8",
+            "FST",
+            "INHBA",
+            "KLK5",
+            "LGALS1",
+            "MMP1",
+            "MMP12",
+            "MMP9",
+            "PLAUR",
+            "SERPINE1"
+          ],
+          "S4_items_not_recovered": [
+            "PTN"
+          ],
+          "only_in_current_replication": [
+            "GBP5",
+            "KLK7",
+            "PLAU"
+          ],
+          "variance_prior_df": 2.826020177,
+          "published_vs_recomputed_log2FC_and_P": {
+            "MMP1": {
+              "publication": [
+                2.2744,
+                0.0066
+              ],
+              "recomputed": [
+                2.254400498,
+                0.007493708176
+              ],
+              "current_mean_log2_expression": 12.22181056
+            },
+            "INHBA": {
+              "publication": [
+                2.2112,
+                0.0117
+              ],
+              "recomputed": [
+                2.213298941,
+                0.0100176169
+              ],
+              "current_mean_log2_expression": 8.603535886
+            },
+            "SERPINE1": {
+              "publication": [
+                1.6531,
+                0.0081
+              ],
+              "recomputed": [
+                1.224363669,
+                0.02911235502
+              ],
+              "current_mean_log2_expression": 7.871419733
+            },
+            "KLK5": {
+              "publication": [
+                1.5559,
+                0.0005
+              ],
+              "recomputed": [
+                1.552448744,
+                0.0006080972276
+              ],
+              "current_mean_log2_expression": 9.423635892
+            },
+            "DSG1": {
+              "publication": [
+                1.4588,
+                0.0159
+              ],
+              "recomputed": [
+                1.459372177,
+                0.01654953701
+              ],
+              "current_mean_log2_expression": 10.52902308
+            },
+            "MMP12": {
+              "publication": [
+                1.3701,
+                0.0026
+              ],
+              "recomputed": [
+                1.37961292,
+                0.002217142174
+              ],
+              "current_mean_log2_expression": 11.11036769
+            },
+            "MMP9": {
+              "publication": [
+                1.2776,
+                0.0037
+              ],
+              "recomputed": [
+                1.277856112,
+                0.003337132908
+              ],
+              "current_mean_log2_expression": 10.08389995
+            },
+            "FST": {
+              "publication": [
+                1.1942,
+                0.0231
+              ],
+              "recomputed": [
+                1.097559928,
+                0.03068357109
+              ],
+              "current_mean_log2_expression": 9.593055973
+            },
+            "LGALS1": {
+              "publication": [
+                1.1901,
+                0.0398
+              ],
+              "recomputed": [
+                1.191206458,
+                0.03983195436
+              ],
+              "current_mean_log2_expression": 11.91426971
+            },
+            "AIM2": {
+              "publication": [
+                1.0682,
+                0.0095
+              ],
+              "recomputed": [
+                1.056362195,
+                0.01054947884
+              ],
+              "current_mean_log2_expression": 9.696112872
+            },
+            "PLAUR": {
+              "publication": [
+                1.0271,
+                0.0072
+              ],
+              "recomputed": [
+                1.035620228,
+                0.007024778606
+              ],
+              "current_mean_log2_expression": 9.043205833
+            },
+            "CTSV": {
+              "publication": [
+                1.0036,
+                0.0026
+              ],
+              "recomputed": [
+                1.035729394,
+                0.002466858454
+              ],
+              "current_mean_log2_expression": 11.36403614
+            },
+            "PTN": {
+              "publication": [
+                -1.0622,
+                0.0474
+              ],
+              "recomputed": [
+                -0.8236984699,
+                0.06043991368
+              ],
+              "current_mean_log2_expression": 8.931536901
+            },
+            "EPS8": {
+              "publication": [
+                -1.0714,
+                0.0095
+              ],
+              "recomputed": [
+                -1.072485626,
+                0.009694232018
+              ],
+              "current_mean_log2_expression": 10.47161952
+            }
+          }
+        }
+      }
+    },
+    "log2_only_control": {
+      "mapped_legacy_symbols": 2647,
+      "branch_results": {
+        "published_numeric_mean_8.473": {
+          "cut": 8.473,
+          "retained": 1056,
+          "passing_both_tests": 14,
+          "also_in_table_S4": [
+            "AIM2",
+            "CTSV",
+            "DSG1",
+            "EPS8",
+            "FST",
+            "INHBA",
+            "KLK5",
+            "LGALS1",
+            "MMP1",
+            "MMP12",
+            "MMP9",
+            "PLAUR"
+          ],
+          "S4_items_not_recovered": [
+            "PTN",
+            "SERPINE1"
+          ],
+          "only_in_current_replication": [
+            "KLK7",
+            "PLAU"
+          ],
+          "variance_prior_df": 2.90772067,
+          "published_vs_recomputed_log2FC_and_P": {
+            "MMP1": {
+              "publication": [
+                2.2744,
+                0.0066
+              ],
+              "recomputed": [
+                2.276037363,
+                0.006607653306
+              ],
+              "current_mean_log2_expression": 12.18389073
+            },
+            "INHBA": {
+              "publication": [
+                2.2112,
+                0.0117
+              ],
+              "recomputed": [
+                2.202979809,
+                0.01001246464
+              ],
+              "current_mean_log2_expression": 8.616963257
+            },
+            "SERPINE1": {
+              "publication": [
+                1.6531,
+                0.0081
+              ],
+              "recomputed": null,
+              "current_mean_log2_expression": 7.888275892
+            },
+            "KLK5": {
+              "publication": [
+                1.5559,
+                0.0005
+              ],
+              "recomputed": [
+                1.558949336,
+                0.0005466799624
+              ],
+              "current_mean_log2_expression": 9.425905766
+            },
+            "DSG1": {
+              "publication": [
+                1.4588,
+                0.0159
+              ],
+              "recomputed": [
+                1.460561502,
+                0.0158705741
+              ],
+              "current_mean_log2_expression": 10.53038952
+            },
+            "MMP12": {
+              "publication": [
+                1.3701,
+                0.0026
+              ],
+              "recomputed": [
+                1.370974062,
+                0.002555029115
+              ],
+              "current_mean_log2_expression": 11.10590515
+            },
+            "MMP9": {
+              "publication": [
+                1.2776,
+                0.0037
+              ],
+              "recomputed": [
+                1.27889585,
+                0.00370511722
+              ],
+              "current_mean_log2_expression": 10.0890335
+            },
+            "FST": {
+              "publication": [
+                1.1942,
+                0.0231
+              ],
+              "recomputed": [
+                1.087058421,
+                0.03282986963
+              ],
+              "current_mean_log2_expression": 9.604644921
+            },
+            "LGALS1": {
+              "publication": [
+                1.1901,
+                0.0398
+              ],
+              "recomputed": [
+                1.190557796,
+                0.0397627153
+              ],
+              "current_mean_log2_expression": 11.89470751
+            },
+            "AIM2": {
+              "publication": [
+                1.0682,
+                0.0095
+              ],
+              "recomputed": [
+                1.069559881,
+                0.009468382817
+              ],
+              "current_mean_log2_expression": 9.70135274
+            },
+            "PLAUR": {
+              "publication": [
+                1.0271,
+                0.0072
+              ],
+              "recomputed": [
+                1.033028319,
+                0.007242510159
+              ],
+              "current_mean_log2_expression": 9.052750536
+            },
+            "CTSV": {
+              "publication": [
+                1.0036,
+                0.0026
+              ],
+              "recomputed": [
+                1.003969835,
+                0.002580469998
+              ],
+              "current_mean_log2_expression": 11.36599096
+            },
+            "PTN": {
+              "publication": [
+                -1.0622,
+                0.0474
+              ],
+              "recomputed": [
+                -0.8115047894,
+                0.0689987562
+              ],
+              "current_mean_log2_expression": 8.929175491
+            },
+            "EPS8": {
+              "publication": [
+                -1.0714,
+                0.0095
+              ],
+              "recomputed": [
+                -1.072546359,
+                0.009497512386
+              ],
+              "current_mean_log2_expression": 10.45588918
+            }
+          }
+        },
+        "recomputed_symbol_mean": {
+          "cut": 7.840290501,
+          "retained": 1302,
+          "passing_both_tests": 16,
+          "also_in_table_S4": [
+            "AIM2",
+            "CTSV",
+            "DSG1",
+            "EPS8",
+            "FST",
+            "INHBA",
+            "KLK5",
+            "LGALS1",
+            "MMP1",
+            "MMP12",
+            "MMP9",
+            "PLAUR",
+            "SERPINE1"
+          ],
+          "S4_items_not_recovered": [
+            "PTN"
+          ],
+          "only_in_current_replication": [
+            "GBP5",
+            "KLK7",
+            "PLAU"
+          ],
+          "variance_prior_df": 2.919073171,
+          "published_vs_recomputed_log2FC_and_P": {
+            "MMP1": {
+              "publication": [
+                2.2744,
+                0.0066
+              ],
+              "recomputed": [
+                2.276037363,
+                0.006603461704
+              ],
+              "current_mean_log2_expression": 12.18389073
+            },
+            "INHBA": {
+              "publication": [
+                2.2112,
+                0.0117
+              ],
+              "recomputed": [
+                2.202979809,
+                0.01000632232
+              ],
+              "current_mean_log2_expression": 8.616963257
+            },
+            "SERPINE1": {
+              "publication": [
+                1.6531,
+                0.0081
+              ],
+              "recomputed": [
+                1.215947331,
+                0.02936606558
+              ],
+              "current_mean_log2_expression": 7.888275892
+            },
+            "KLK5": {
+              "publication": [
+                1.5559,
+                0.0005
+              ],
+              "recomputed": [
+                1.558949336,
+                0.0005482693819
+              ],
+              "current_mean_log2_expression": 9.425905766
+            },
+            "DSG1": {
+              "publication": [
+                1.4588,
+                0.0159
+              ],
+              "recomputed": [
+                1.460561502,
+                0.01587414527
+              ],
+              "current_mean_log2_expression": 10.53038952
+            },
+            "MMP12": {
+              "publication": [
+                1.3701,
+                0.0026
+              ],
+              "recomputed": [
+                1.370974062,
+                0.002560559032
+              ],
+              "current_mean_log2_expression": 11.10590515
+            },
+            "MMP9": {
+              "publication": [
+                1.2776,
+                0.0037
+              ],
+              "recomputed": [
+                1.27889585,
+                0.003713475229
+              ],
+              "current_mean_log2_expression": 10.0890335
+            },
+            "FST": {
+              "publication": [
+                1.1942,
+                0.0231
+              ],
+              "recomputed": [
+                1.087058421,
+                0.0328526007
+              ],
+              "current_mean_log2_expression": 9.604644921
+            },
+            "LGALS1": {
+              "publication": [
+                1.1901,
+                0.0398
+              ],
+              "recomputed": [
+                1.190557796,
+                0.03977371229
+              ],
+              "current_mean_log2_expression": 11.89470751
+            },
+            "AIM2": {
+              "publication": [
+                1.0682,
+                0.0095
+              ],
+              "recomputed": [
+                1.069559881,
+                0.00949020762
+              ],
+              "current_mean_log2_expression": 9.70135274
+            },
+            "PLAUR": {
+              "publication": [
+                1.0271,
+                0.0072
+              ],
+              "recomputed": [
+                1.033028319,
+                0.007264672349
+              ],
+              "current_mean_log2_expression": 9.052750536
+            },
+            "CTSV": {
+              "publication": [
+                1.0036,
+                0.0026
+              ],
+              "recomputed": [
+                1.003969835,
+                0.002595267419
+              ],
+              "current_mean_log2_expression": 11.36599096
+            },
+            "PTN": {
+              "publication": [
+                -1.0622,
+                0.0474
+              ],
+              "recomputed": [
+                -0.8115047894,
+                0.06906250529
+              ],
+              "current_mean_log2_expression": 8.929175491
+            },
+            "EPS8": {
+              "publication": [
+                -1.0714,
+                0.0095
+              ],
+              "recomputed": [
+                -1.072546359,
+                0.009519157227
+              ],
+              "current_mean_log2_expression": 10.45588918
+            }
+          }
+        }
+      }
+    }
+  }
+}
