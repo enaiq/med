@@ -10,6 +10,7 @@
 | [Ⅰ期精原细胞瘤及国内转引](seminoma-early-management/report-zh.md) | 河北曲线分组、华西 OS、TE19 摘要符号与 TRISST 正对照。 |
 | [DSRCT 签名和秩检验补证](cancer-communications-dsrct-irs/signature-ranks.md) | 公开签名恰为前99条；可见点数与图印 P 值。 |
 | [SFXN3 放疗应答取样补证](an-sfxn3-timepoint/report.md) | 分开公开的治疗前后测量和三源合并的人数。 |
+| [路易体人脑病理与脑区来源](dlb-neuropathology/report-zh.md) | BA9 脑区及芯片、共病引文、610尸检的分母与统计列。 |
 
 ## 证据边界
 
