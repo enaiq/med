@@ -1,0 +1,231 @@
+{
+  "author_hf_exact_digest_bridge": {
+    "label_cross_tab_for_matching_files": {
+      "benign_v3_0": 560,
+      "malignant_v3_1": 367
+    },
+    "patient_scope": {
+      "cases_in_three": 4,
+      "matched_names_by_split": {
+        "test": 141,
+        "train": 647,
+        "validation": 139
+      },
+      "pairwise_case_scope": {
+        "train__test": {
+          "case_count": 11,
+          "images_in_test": 16,
+          "images_in_train": 30
+        },
+        "train__validation": {
+          "case_count": 16,
+          "images_in_train": 50,
+          "images_in_validation": 23
+        },
+        "validation__test": {
+          "case_count": 4,
+          "images_in_test": 5,
+          "images_in_validation": 8
+        }
+      },
+      "physical_patient_counts_by_split": {
+        "test": 135,
+        "train": 576,
+        "validation": 132
+      },
+      "test_images_remain_pathology": {
+        "0": 85,
+        "1": 40
+      },
+      "test_patients_exclusive_to_evaluation": 124,
+      "test_total_images_after_excluding_all_dev_patients": 125
+    },
+    "unique_images_matched_by_split": {
+      "test": 141,
+      "train": 647,
+      "validation": 139
+    }
+  },
+  "emganet_git_workbook": {
+    "class_by_image": {
+      "0": 560,
+      "1": 367
+    },
+    "class_by_patient": {
+      "0": 560,
+      "1": 256
+    },
+    "images": 927,
+    "images_per_patient": {
+      "1": 778,
+      "2": 15,
+      "3": 4,
+      "4": 6,
+      "5": 5,
+      "6": 2,
+      "7": 3,
+      "8": 2,
+      "9": 1
+    },
+    "patients": 816
+  },
+  "hf_byte_repeat_positive_control": {
+    "train__test": {
+      "identical_image_sha256": 0,
+      "identical_mask_sha256": 0
+    },
+    "train__validation": {
+      "identical_image_sha256": 0,
+      "identical_mask_sha256": 0
+    },
+    "validation__test": {
+      "identical_image_sha256": 0,
+      "identical_mask_sha256": 0
+    }
+  },
+  "hf_release_unit_counts": {
+    "test": {
+      "folder_label_counts": {
+        "benign": 85,
+        "malignant": 56
+      },
+      "image_mask_pairs_by_normalized_name": 141,
+      "images": 141,
+      "literal_renamed_image_names_in_original_workbook": 0,
+      "masks": 141
+    },
+    "train": {
+      "folder_label_counts": {
+        "benign": 391,
+        "malignant": 256
+      },
+      "image_mask_pairs_by_normalized_name": 647,
+      "images": 647,
+      "literal_renamed_image_names_in_original_workbook": 0,
+      "masks": 647
+    },
+    "validation": {
+      "folder_label_counts": {
+        "benign": 84,
+        "malignant": 55
+      },
+      "image_mask_pairs_by_normalized_name": 139,
+      "images": 139,
+      "literal_renamed_image_names_in_original_workbook": 0,
+      "masks": 139
+    }
+  },
+  "orvile_reorganized": {
+    "exact_byte_matches_by_name_with_v3": 927,
+    "patient_scope": {
+      "cases_in_three": 7,
+      "matched_names_by_split": {
+        "test": 186,
+        "train": 555,
+        "validation": 186
+      },
+      "pairwise_case_scope": {
+        "train__test": {
+          "case_count": 19,
+          "images_in_test": 26,
+          "images_in_train": 55
+        },
+        "train__validation": {
+          "case_count": 13,
+          "images_in_train": 36,
+          "images_in_validation": 21
+        },
+        "validation__test": {
+          "case_count": 13,
+          "images_in_test": 19,
+          "images_in_validation": 21
+        }
+      },
+      "physical_patient_counts_by_split": {
+        "test": 178,
+        "train": 502,
+        "validation": 174
+      },
+      "test_images_remain_pathology": {
+        "0": 111,
+        "1": 42
+      },
+      "test_patients_exclusive_to_evaluation": 153,
+      "test_total_images_after_excluding_all_dev_patients": 153
+    },
+    "raw_file_count_by_split": {
+      "test": 186,
+      "train": 555,
+      "validation": 186
+    }
+  },
+  "release_commit": "f5951a0a1c56590d2d2e0c4c56363196c308e1f9",
+  "sources": {
+    "orvile_reorganized": {
+      "byte_length": 127311313,
+      "sha256": "44d97241fe154e24670503b6fc363b9c6ec6a6ec6b73456a2d2b66a49f2c5d20",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/orvile/busi-whu-breast-cancer-ultrasound-image-dataset"
+    },
+    "test/images": {
+      "byte_length": 43305,
+      "sha256": "a7dd27f7ef6e0322947b0ffc744dc6daddbe40b148a25a238802537cccc2f22e",
+      "url": "https://huggingface.co/api/datasets/huangjin520/busi-whu-seg/tree/f5951a0a1c56590d2d2e0c4c56363196c308e1f9/test/images?recursive=false&expand=false"
+    },
+    "test/masks": {
+      "byte_length": 43869,
+      "sha256": "0bbedb6e7fec63e90326dc5290557f9b14142ebdc1a519e23b3433e5f0c8a5d8",
+      "url": "https://huggingface.co/api/datasets/huangjin520/busi-whu-seg/tree/f5951a0a1c56590d2d2e0c4c56363196c308e1f9/test/masks?recursive=false&expand=false"
+    },
+    "train/images": {
+      "byte_length": 199338,
+      "sha256": "d19979719b04de28df9f400991674c3c46c5341cf7ff5d4c87daae1fce450107",
+      "url": "https://huggingface.co/api/datasets/huangjin520/busi-whu-seg/tree/f5951a0a1c56590d2d2e0c4c56363196c308e1f9/train/images?recursive=false&expand=false"
+    },
+    "train/masks": {
+      "byte_length": 201926,
+      "sha256": "26588df3266f8a191c29ec2551069154ca3c7ea428e11952d605c38cdd2549e6",
+      "url": "https://huggingface.co/api/datasets/huangjin520/busi-whu-seg/tree/f5951a0a1c56590d2d2e0c4c56363196c308e1f9/train/masks?recursive=false&expand=false"
+    },
+    "validation/images": {
+      "byte_length": 43524,
+      "sha256": "302bfd178520764c26b7d1272813a4d54b22cfd36a1f3f3be3045f71241a1bed",
+      "url": "https://huggingface.co/api/datasets/huangjin520/busi-whu-seg/tree/f5951a0a1c56590d2d2e0c4c56363196c308e1f9/validation/images?recursive=false&expand=false"
+    },
+    "validation/masks": {
+      "byte_length": 44080,
+      "sha256": "8e7fc81f371f403961db70c57506ee6d45f416ff0ebca115e5ab76c5e5d96edc",
+      "url": "https://huggingface.co/api/datasets/huangjin520/busi-whu-seg/tree/f5951a0a1c56590d2d2e0c4c56363196c308e1f9/validation/masks?recursive=false&expand=false"
+    },
+    "version3_official_archive": {
+      "byte_length": 128106790,
+      "sha256": "5d10c0bb931666e9cff48db9161febc0ec0c74e4b611c2edcbb9726f6d9d74cc",
+      "url": "https://data.mendeley.com/public-files/datasets/k6cpmwybk3/files/5aa18322-e19e-4779-8392-e621ec660f79/file_downloaded"
+    },
+    "version3_official_workbook": {
+      "byte_length": 92017,
+      "sha256": "14f6bb5332036218e4c59d119d12ea67281b0a4d1373668d35530763f9121d44",
+      "url": "https://data.mendeley.com/public-files/datasets/k6cpmwybk3/files/6f13c484-94e1-4378-bc73-293a68671948/file_downloaded"
+    },
+    "workbook": {
+      "byte_length": 92108,
+      "sha256": "f8492c99a8112f4c9d6330e6d63c95986bfeef41cac56a978b01ea16cf14c3b4",
+      "url": "https://raw.githubusercontent.com/huangjin520/EMGANet/main/Dataset/BUSI_WHU/BUSI-WHU_information.xlsx"
+    }
+  },
+  "version3_original_image_archive": {
+    "distinct_image_blobs": 927,
+    "images": 927,
+    "workbook_file_name_overlap": 927
+  },
+  "version3_patient_xlsx": {
+    "changes_in_0_1_label_for_common_name": 0,
+    "changes_in_case_id_for_common_name": 0,
+    "labels_by_image": {
+      "0": 560,
+      "1": 367
+    },
+    "n_images": 927,
+    "n_patients": 816,
+    "same_image_names_as_author_repository": 927
+  }
+}

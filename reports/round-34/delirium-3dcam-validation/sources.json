@@ -1,0 +1,339 @@
+{
+  "checked_utc_date": "2026-12-19",
+  "sources": [
+    {
+      "id": "mu-paper-pdf",
+      "filename": "miao2020.pdf",
+      "type": "pdf",
+      "url": "https://link.springer.com/content/pdf/10.1186/s12888-020-02544-w.pdf",
+      "checks": [
+        {
+          "name": "PDF p2, cohort and exclusion conditions",
+          "page": 2,
+          "tokens": [
+            "ChiCTR-OOC-17011887",
+            "more than 48 h",
+            "history of dementia",
+            "endotracheal intubation",
+            "less than 27"
+          ]
+        },
+        {
+          "name": "PDF p3, evaluation schedule",
+          "page": 3,
+          "tokens": [
+            "days 1 to 3",
+            "18:00 and 20:00",
+            "293 patients",
+            "73.0 (SD 10.0)",
+            "Kappa coefficient",
+            "SPSS 25.0"
+          ]
+        },
+        {
+          "name": "PDF p4, assessment units and Table 2 rows",
+          "page": 4,
+          "tokens": [
+            "647 paired assessments",
+            "9.8% (24/245)",
+            "264 paired assessments",
+            "383 in the general ward",
+            "from 96.7 to 98.1%",
+            "Delirium (yes) 34 5 39 33 6 39",
+            "Delirium (no) 20 588 608 16 592 608",
+            "0.820"
+          ]
+        },
+        {
+          "name": "PDF p5, Tables 3–4 printed rows in reading order",
+          "page": 5,
+          "tokens": [
+            "19 4 23 19 4 23 15 1 16 19 4 23",
+            "8 233 241 9 232 241 12 355 367 9 232 241",
+            "87.5% (71.3–100%)",
+            "96.3% (93.9–98.7%)",
+            "98.1% (96.7–99.5%)",
+            "100% (100–100%)",
+            "211 390 601",
+            "210 391 601",
+            "0.943 0.822"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mu-live-table2",
+      "filename": "mu-table-2.html",
+      "type": "html_table",
+      "url": "https://link.springer.com/article/10.1186/s12888-020-02544-w/tables/2",
+      "checks": [
+        {
+          "name": "publisher Table 2: row order and headline estimates",
+          "tokens": [
+            "34 5 39 33 6 39",
+            "20 588 608 16 592 608",
+            "87.2% (76.7–97.7%) 84.6% (73.3–95.9%)",
+            "96.7% (95.3–98.1%) 97.4% (96.1–98.6%)",
+            "Kappa 0.820"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mu-live-table3",
+      "filename": "mu-table-3.html",
+      "type": "html_table",
+      "url": "https://link.springer.com/article/10.1186/s12888-020-02544-w/tables/3",
+      "checks": [
+        {
+          "name": "publisher Table 3: exact row sequence and ward estimates",
+          "tokens": [
+            "In the ICU In the general ward Role A Role B Role A Role B",
+            "19 4 23 19 4 23 15 1 16 19 4 23",
+            "8 233 241 9 232 241 12 355 367 9 232 241",
+            "87.5% (71.3–100%)",
+            "96.3% (93.9–98.7%)",
+            "98.1% (96.7–99.5%)",
+            "0.817 0.822",
+            "28 4 32 26 6 32 6 1 7 7 0 7",
+            "14 456 470 11 459 470 6 132 138 5 133 138",
+            "100% (100–100%)",
+            "0.849 0.727"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mu-live-table4",
+      "filename": "mu-table-4.html",
+      "type": "html_table",
+      "url": "https://link.springer.com/article/10.1186/s12888-020-02544-w/tables/4",
+      "checks": [
+        {
+          "name": "publisher Table 4: item 6/7 marginal cells, kappa",
+          "tokens": [
+            "33 13 46 34 12 46 38 8 46 38 8 46",
+            "127 474 601 132 469 601 211 390 601 210 391 601",
+            "0.943 0.822"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-guide-authorized",
+      "filename": "guide2020_authorized.html",
+      "type": "html_div",
+      "url": "https://cmab.yiigle.com/uploads/guide_html/中国老年患者围手术期麻醉管理指导意见（2020版）（四）.html",
+      "checks": [
+        {
+          "name": "definition subsection s3a",
+          "scope": "s3a",
+          "tokens": [
+            "手术结束至出麻醉后恢复室",
+            "把术后第1天及以后1周内发生的谵妄称为术后谵妄[126]"
+          ]
+        },
+        {
+          "name": "epidemiology subsection s3b: 8–54% and 4.4% citations",
+          "scope": "s3b",
+          "tokens": [
+            "2020年对14篇研究的荟萃分析显示[126]，术后谵妄发生率为8%~54%",
+            "老年患者白内障手术后谵妄的发生率仅为4.4%[127]"
+          ]
+        },
+        {
+          "name": "diagnostic subsection s3d: 3D-CAM ranges",
+          "scope": "s3d",
+          "tokens": [
+            "普通病房使用",
+            "3D-CAM中文版的敏感度为84.6%~87.2%，特异度为96.7%~97.4%[143]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-guide-jats",
+      "filename": "guide2020.html",
+      "type": "jats_html",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn112137-20200503-01409",
+      "checks": [
+        {
+          "name": "official reference [126]: 2018 nomenclature consensus",
+          "scope": "R126",
+          "tokens": [
+            "Evered",
+            "nomenclature of cognitive change",
+            "2018",
+            "10.1097/ALN.0000000000002334"
+          ]
+        },
+        {
+          "name": "official reference [127]: 2020 colorectal surgery",
+          "scope": "R127",
+          "tokens": [
+            "Lee",
+            "Lim",
+            "colorectal surgery",
+            "10.1007/s00384-019-03498-6"
+          ]
+        },
+        {
+          "name": "official reference [143]: 2020 diagnostic validation",
+          "scope": "R143",
+          "tokens": [
+            "Mu",
+            "3D-CAM Chinese",
+            "10.1186/s12888-020-02544-w"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lee-2020",
+      "filename": "pmid-31897646.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31897646&retmode=xml",
+      "checks": [
+        {
+          "name": "PubMed; study scope, 14 included and observed range",
+          "tokens": [
+            "after colorectal surgery",
+            "14 articles",
+            "11 of the 14 studies",
+            "8% to 54%",
+            "10.1007/s00384-019-03498-6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milstein-2002",
+      "filename": "pmid-12475090.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12475090&retmode=xml",
+      "checks": [
+        {
+          "name": "PubMed; cataract single-study sample and immediate window",
+          "tokens": [
+            "following cataract surgery",
+            "community-dwelling patients",
+            "296",
+            "13 (4.4%)",
+            "immediate postoperative delirium",
+            "10.1017/s1041610202008499"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evered-2018",
+      "filename": "pmid-30325806.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30325806&retmode=xml",
+      "checks": [
+        {
+          "name": "PubMed; exact Anesthesiology edition cited by Chinese guide",
+          "tokens": [
+            "cognitive change associated with anaesthesia and surgery",
+            "Consensus Working Group",
+            "10.1097/ALN.0000000000002334"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adult-guideline-attributed",
+      "filename": "adult2021_reprint.html",
+      "type": "html_all",
+      "url": "https://www.cn-healthcare.com/articlewm/20210815/content-1253181.html",
+      "checks": [
+        {
+          "name": "attributed public republication; gastrointestinal scope and ref 12",
+          "tokens": [
+            "胃肠道手术后为8%~54%12",
+            "12.Scholz AF, Oldroyd C",
+            "older patients undergoing gastrointestinal surgery",
+            "103: e21-8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adult-guideline-institutional-record",
+      "filename": "adult2021.pdf",
+      "type": "pdf",
+      "url": "https://www.znhospital.cn/Uploads/Picture/2023/11/01/u6541bf389e403.pdf",
+      "checks": [
+        {
+          "name": "institutional source PDF p4; edition and official release year",
+          "page": 4,
+          "tokens": [
+            "成人术后谵妄防治的专家共识（2020版）",
+            "中华医学会麻醉学分会",
+            "2021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scholz-2016",
+      "filename": "pmid-26676760.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26676760&retmode=xml",
+      "checks": [
+        {
+          "name": "study composition and reported prevalence range",
+          "tokens": [
+            "Eleven studies",
+            "1427 patients (318 with delirium and 1109 without)",
+            "elective colorectal surgery",
+            "8·2 to 54·4 per cent",
+            "10.1002/bjs.10062"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mu-crossref",
+      "filename": "miao_crossref.json",
+      "type": "crossref",
+      "url": "https://api.crossref.org/works/10.1186/s12888-020-02544-w",
+      "doi": "10.1186/s12888-020-02544-w"
+    },
+    {
+      "id": "blacklight-csv",
+      "filename": "blackcsv",
+      "type": "catalogue",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv"
+    },
+    {
+      "id": "handmer-catalogue",
+      "filename": "handmer",
+      "type": "catalogue",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "id": "metascience-catalogue",
+      "filename": "metascience",
+      "type": "catalogue",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
+    }
+  ],
+  "catalogue_queries": [
+    "10.1186/s12888-020-02544-w",
+    "10.3760/cma.j.cn112137-20200503-01409",
+    "10.1007/s00384-019-03498-6",
+    "10.1097/ALN.0000000000002334",
+    "10.1017/s1041610202008499",
+    "Cross-cultural adaptation and validation of the 3D-CAM Chinese version",
+    "中国老年患者围手术期麻醉管理指导意见",
+    "10.1002/bjs.10062"
+  ],
+  "manual_sources": [
+    {
+      "id": "evered-co-published-full-text",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7069032/",
+      "locator": "BJA parallel edition of the working group's nomenclature recommendations; definition ending at 1 week/inpatient discharge, and delirium separate from delayed recovery and postoperative neurocognitive disorder"
+    }
+  ]
+}

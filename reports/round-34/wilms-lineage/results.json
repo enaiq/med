@@ -1,0 +1,295 @@
+{
+  "article_number_assertions": {
+    "data_availability_accessions": [
+      "GSE197047",
+      "TARGET-WT"
+    ],
+    "data_availability_link_targets": [
+      "https://www.ncbi.nlm.nih.gov/geo/",
+      "GSE197047",
+      "https://portal.gdc.cancer.gov/"
+    ],
+    "local_scRNA_tissue_pairs": 3,
+    "non_tumor_solid_controls": 6,
+    "primary_wt": 124,
+    "scRNA_summarized_cells": 46301,
+    "wt_in_OS_fig": 50
+  },
+  "bulk_GEO_lineage": {
+    "GEO_record_count": 16,
+    "expression_matrix_records": 58302,
+    "expression_matrix_unique_bulk_sample_count": 16,
+    "expression_matrix_value_column_count": 32,
+    "expression_matrix_value_columns_by_measure": {
+      "FPKM": 16,
+      "count": 16
+    },
+    "library_strategy_counts": {
+      "RNA-Seq": 16
+    },
+    "original_source_doi": "10.3389/fimmu.2022.920666",
+    "source_name_counts": {
+      "nontumoral renal tissue": 8,
+      "wilms tumor tissue": 8
+    }
+  },
+  "national_historical_EFS": {
+    "UFH_proportion_pct": [
+      9.6385542169,
+      2.6819923372
+    ],
+    "WT2009_total": 332,
+    "WT2015_total": 261,
+    "by_histology": {
+      "FH": {
+        "WT2009_5year_EFS_pct": 81.2,
+        "WT2009_n": 300,
+        "WT2015_3year_EFS_pct": 88.9,
+        "WT2015_n": 254,
+        "displayed_different_time_difference_pp": 7.7,
+        "identifiable_same_3year_difference_percentage_point_bounds": [
+          -11.1,
+          7.7
+        ]
+      },
+      "UFH": {
+        "WT2009_5year_EFS_pct": 71.7,
+        "WT2009_n": 32,
+        "WT2015_3year_EFS_pct": 80.0,
+        "WT2015_n": 7,
+        "displayed_different_time_difference_pp": 8.3,
+        "identifiable_same_3year_difference_percentage_point_bounds": [
+          -20.0,
+          8.3
+        ]
+      }
+    }
+  },
+  "prognostic_denominator": {
+    "Fig5D_low_high_n": [
+      16,
+      34
+    ],
+    "Fig5D_rebuilt_logrank": {
+      "chi2": 22.9266054286,
+      "p": 1.6830611574330537e-06
+    },
+    "Fig5D_survivors_at_completed_years_low_high": [
+      [
+        14,
+        22
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "Fig5E_ROC_point_estimates": {
+      "1": {
+        "Fig5E_auc": 0.651,
+        "Fig5E_printed_95CI": [
+          0.567,
+          0.734
+        ],
+        "auc_plus_minus_one_SE": [
+          0.5671652424,
+          0.7344220592
+        ],
+        "concordant_pairs": 328,
+        "days": 365,
+        "early_deaths": 14,
+        "later_deaths": 36,
+        "min_round_trip_day_separation_from_boundary": 7,
+        "ordered_pairs": 504,
+        "recalculated_auc": 0.6507936508,
+        "timeROC_0_4_pointwise_95CI_normal_unclipped": [
+          0.4868849822,
+          0.8147023194
+        ],
+        "timeROC_0_4_uncensored_iid_SE": 0.0836284084
+      },
+      "2": {
+        "Fig5E_auc": 0.842,
+        "Fig5E_printed_95CI": [
+          0.782,
+          0.902
+        ],
+        "auc_plus_minus_one_SE": [
+          0.7820483078,
+          0.90197947
+        ],
+        "concordant_pairs": 485,
+        "days": 730,
+        "early_deaths": 32,
+        "later_deaths": 18,
+        "min_round_trip_day_separation_from_boundary": 3,
+        "ordered_pairs": 576,
+        "recalculated_auc": 0.8420138889,
+        "timeROC_0_4_pointwise_95CI_normal_unclipped": [
+          0.7244835097,
+          0.9595442681
+        ],
+        "timeROC_0_4_uncensored_iid_SE": 0.0599655811
+      },
+      "3": {
+        "Fig5E_auc": 0.976,
+        "Fig5E_printed_95CI": [
+          0.958,
+          0.995
+        ],
+        "auc_plus_minus_one_SE": [
+          0.9575419842,
+          0.9948389682
+        ],
+        "concordant_pairs": 328,
+        "days": 1095,
+        "early_deaths": 42,
+        "later_deaths": 8,
+        "min_round_trip_day_separation_from_boundary": 19,
+        "ordered_pairs": 336,
+        "recalculated_auc": 0.9761904762,
+        "timeROC_0_4_pointwise_95CI_normal_unclipped": [
+          0.9396401036,
+          1.0127408488
+        ],
+        "timeROC_0_4_uncensored_iid_SE": 0.018648492
+      }
+    },
+    "Fig5F_points": {
+      "RGB_width_height": [
+        2008,
+        2406
+      ],
+      "image_xref": 203,
+      "legend_xyxy_in_global_crop": [
+        1927,
+        1823,
+        1991,
+        1878
+      ],
+      "pdf_page_1_based": 14,
+      "points_xyxy_half_open": [
+        1477,
+        1823,
+        1991,
+        2049
+      ],
+      "sorted_plot_vs_sorted_source_death_time_r": 0.9999984957,
+      "threshold_controls": [
+        {
+          "blue_n": 0,
+          "max_one_to_one_matches_within_point03_years": {
+            "alive_os": 11,
+            "death_efs": 22,
+            "death_os": 50
+          },
+          "os_death_match_mae_years": 0.0069832447,
+          "os_death_match_max_abs_years": 0.0133707591,
+          "red_n": 50,
+          "threshold_R_min_exclusive": 65,
+          "threshold_red_difference_min_exclusive": 34
+        },
+        {
+          "blue_n": 0,
+          "max_one_to_one_matches_within_point03_years": {
+            "alive_os": 11,
+            "death_efs": 22,
+            "death_os": 50
+          },
+          "os_death_match_mae_years": 0.0067925319,
+          "os_death_match_max_abs_years": 0.0132781964,
+          "red_n": 50,
+          "threshold_R_min_exclusive": 85,
+          "threshold_red_difference_min_exclusive": 45
+        },
+        {
+          "blue_n": 0,
+          "max_one_to_one_matches_within_point03_years": {
+            "alive_os": 11,
+            "death_efs": 21,
+            "death_os": 50
+          },
+          "os_death_match_mae_years": 0.0070800433,
+          "os_death_match_max_abs_years": 0.0149390817,
+          "red_n": 50,
+          "threshold_R_min_exclusive": 90,
+          "threshold_red_difference_min_exclusive": 65
+        },
+        {
+          "blue_n": 0,
+          "max_one_to_one_matches_within_point03_years": {
+            "alive_os": 11,
+            "death_efs": 21,
+            "death_os": 50
+          },
+          "os_death_match_mae_years": 0.0073959466,
+          "os_death_match_max_abs_years": 0.0171752091,
+          "red_n": 50,
+          "threshold_R_min_exclusive": 100,
+          "threshold_red_difference_min_exclusive": 85
+        },
+        {
+          "blue_n": 0,
+          "max_one_to_one_matches_within_point03_years": {
+            "alive_os": 11,
+            "death_efs": 22,
+            "death_os": 50
+          },
+          "os_death_match_mae_years": 0.0073897218,
+          "os_death_match_max_abs_years": 0.0200909072,
+          "red_n": 50,
+          "threshold_R_min_exclusive": 120,
+          "threshold_red_difference_min_exclusive": 100
+        }
+      ],
+      "tick_y_px": [
+        2025,
+        1994,
+        1962,
+        1931,
+        1900,
+        1869,
+        1838
+      ],
+      "y_years_intercept": 65.9415071168,
+      "y_years_slope": -0.0320726792
+    },
+    "Table_S1_total": 124,
+    "alive_os_min_median_max_days": [
+      290,
+      2625.0,
+      4795
+    ],
+    "clinical_days_present_counts": {
+      "alive_os": 74,
+      "death_os": 50
+    },
+    "death_os_min_median_max_365_day_years": [
+      0.49,
+      1.55,
+      7.16
+    ],
+    "death_os_min_median_max_days": [
+      180,
+      564.0,
+      2615
+    ],
+    "pdf_rows_same_publisher_and_NLM": true,
+    "vital_status_counts": {
+      "Alive": 74,
+      "Dead": 50
+    }
+  }
+}

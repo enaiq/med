@@ -1,0 +1,907 @@
+{
+  "bus_data_current_csv": {
+    "bytes": 180163,
+    "inner_path": "BUSBRA/bus_data.csv",
+    "rows": 1875,
+    "sha256": "f218d0f10b0aeeb14ff4b2cfed8631b2f4a7cf608e564548b35bddd55f3aafb3"
+  },
+  "bus_data_previous_csv": {
+    "bytes": 203055,
+    "inner_path": "BUSBRA/bus_data.csv",
+    "rows": 1875,
+    "sha256": "1a7756e34fa27cda4faa48f41c1b5a5443e2bd0af8aa2a41e24ad8b1a96ede71"
+  },
+  "conditional_random_image_stratified_baselines": {
+    "70_10_20": {
+      "expected_patients_in_both_train_and_test": 226.80245304933098,
+      "expected_patients_in_two_or_more_partitions": 373.28637966013883,
+      "expected_share_of_test_images_with_same_case_in_training": 0.6064236712548957,
+      "expected_test_images_with_same_case_in_training": 226.80245304933098,
+      "test_image_count": 374
+    },
+    "85_15_train_validation_treated_as_train_test": {
+      "expected_patients_in_both_train_and_test": 206.87509506858515,
+      "expected_patients_in_two_or_more_partitions": 206.87509506858515,
+      "expected_share_of_test_images_with_same_case_in_training": 0.7362103027351785,
+      "expected_test_images_with_same_case_in_training": 206.87509506858515,
+      "test_image_count": 281
+    }
+  },
+  "current_row_units": {
+    "case_pathology": {
+      "benign": 722,
+      "malignant": 342
+    },
+    "image_id_prefix_matches_case_as_integer": 1875,
+    "image_pathology": {
+      "benign": 1268,
+      "malignant": 607
+    },
+    "images_by_case_multiplicity": {
+      "1": 253,
+      "2": 811
+    },
+    "n_case": 1064,
+    "n_unique_image_ids": 1875,
+    "unique_image_id_prefix": 1064
+  },
+  "exact_current_archive": {
+    "bytes": 133917740,
+    "md5_publisher": "1f8b2be6476d58fc97bfb5e5a1ea9bab",
+    "sha256": "ba3e6ed19cc37c682d8d39e25435bbf8a555a12cb7e641b5f2117685c95580ff",
+    "url": "https://zenodo.org/records/8231412/files/BUSBRA.zip?download=1"
+  },
+  "exact_previous_archive": {
+    "bytes": 133904343,
+    "md5_publisher": "94395b21049c12fd8973554ac93f1977",
+    "sha256": "fa30a408e41f8bf62fc8b603fbfde1fa4e0705e5db10089940b4fdb821694ab6",
+    "url": "https://zenodo.org/records/7730709/files/BUSBRA.zip"
+  },
+  "official_current_folds": {
+    "10": {
+      "fold_metrics": [
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 193
+            }
+          },
+          "fold": 1,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 244,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 309,
+              "images": 335,
+              "pathology": {
+                "benign": 227,
+                "malignant": 108
+              }
+            },
+            "1": {
+              "cases": 893,
+              "images": 1347,
+              "pathology": {
+                "benign": 912,
+                "malignant": 435
+              }
+            }
+          },
+          "test": {
+            "cases": 106,
+            "images": 193,
+            "pathology": {
+              "benign": 129,
+              "malignant": 64
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 244
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 193
+            }
+          },
+          "fold": 2,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 234,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 300,
+              "images": 335,
+              "pathology": {
+                "benign": 227,
+                "malignant": 108
+              }
+            },
+            "1": {
+              "cases": 891,
+              "images": 1347,
+              "pathology": {
+                "benign": 911,
+                "malignant": 436
+              }
+            }
+          },
+          "test": {
+            "cases": 107,
+            "images": 193,
+            "pathology": {
+              "benign": 130,
+              "malignant": 63
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 234
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 186
+            }
+          },
+          "fold": 3,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 239,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 310,
+              "images": 337,
+              "pathology": {
+                "benign": 228,
+                "malignant": 109
+              }
+            },
+            "1": {
+              "cases": 887,
+              "images": 1352,
+              "pathology": {
+                "benign": 914,
+                "malignant": 438
+              }
+            }
+          },
+          "test": {
+            "cases": 106,
+            "images": 186,
+            "pathology": {
+              "benign": 126,
+              "malignant": 60
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 239
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 183
+            }
+          },
+          "fold": 4,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 245,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 311,
+              "images": 337,
+              "pathology": {
+                "benign": 228,
+                "malignant": 109
+              }
+            },
+            "1": {
+              "cases": 892,
+              "images": 1355,
+              "pathology": {
+                "benign": 916,
+                "malignant": 439
+              }
+            }
+          },
+          "test": {
+            "cases": 106,
+            "images": 183,
+            "pathology": {
+              "benign": 124,
+              "malignant": 59
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 245
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 184
+            }
+          },
+          "fold": 5,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 236,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 309,
+              "images": 338,
+              "pathology": {
+                "benign": 229,
+                "malignant": 109
+              }
+            },
+            "1": {
+              "cases": 884,
+              "images": 1353,
+              "pathology": {
+                "benign": 916,
+                "malignant": 437
+              }
+            }
+          },
+          "test": {
+            "cases": 107,
+            "images": 184,
+            "pathology": {
+              "benign": 123,
+              "malignant": 61
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 236
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 185
+            }
+          },
+          "fold": 6,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 227,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 304,
+              "images": 337,
+              "pathology": {
+                "benign": 228,
+                "malignant": 109
+              }
+            },
+            "1": {
+              "cases": 880,
+              "images": 1353,
+              "pathology": {
+                "benign": 913,
+                "malignant": 440
+              }
+            }
+          },
+          "test": {
+            "cases": 107,
+            "images": 185,
+            "pathology": {
+              "benign": 127,
+              "malignant": 58
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 227
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 189
+            }
+          },
+          "fold": 7,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 228,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 305,
+              "images": 336,
+              "pathology": {
+                "benign": 228,
+                "malignant": 108
+              }
+            },
+            "1": {
+              "cases": 880,
+              "images": 1350,
+              "pathology": {
+                "benign": 915,
+                "malignant": 435
+              }
+            }
+          },
+          "test": {
+            "cases": 107,
+            "images": 189,
+            "pathology": {
+              "benign": 125,
+              "malignant": 64
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 228
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 193
+            }
+          },
+          "fold": 8,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 221,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 305,
+              "images": 335,
+              "pathology": {
+                "benign": 227,
+                "malignant": 108
+              }
+            },
+            "1": {
+              "cases": 874,
+              "images": 1347,
+              "pathology": {
+                "benign": 911,
+                "malignant": 436
+              }
+            }
+          },
+          "test": {
+            "cases": 106,
+            "images": 193,
+            "pathology": {
+              "benign": 130,
+              "malignant": 63
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 221
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 188
+            }
+          },
+          "fold": 9,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 240,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 310,
+              "images": 337,
+              "pathology": {
+                "benign": 227,
+                "malignant": 110
+              }
+            },
+            "1": {
+              "cases": 888,
+              "images": 1350,
+              "pathology": {
+                "benign": 910,
+                "malignant": 440
+              }
+            }
+          },
+          "test": {
+            "cases": 106,
+            "images": 188,
+            "pathology": {
+              "benign": 131,
+              "malignant": 57
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 240
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 181
+            }
+          },
+          "fold": 10,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 236,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 309,
+              "images": 338,
+              "pathology": {
+                "benign": 229,
+                "malignant": 109
+              }
+            },
+            "1": {
+              "cases": 885,
+              "images": 1356,
+              "pathology": {
+                "benign": 916,
+                "malignant": 440
+              }
+            }
+          },
+          "test": {
+            "cases": 106,
+            "images": 181,
+            "pathology": {
+              "benign": 123,
+              "malignant": 58
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 236
+        }
+      ],
+      "inner_file": {
+        "bytes": 82728,
+        "inner_path": "BUSBRA/10-fold-cv.csv",
+        "rows": 1875,
+        "sha256": "e4b788a1073b51179e2d1e501a1e87ebbff8c743248787b8f1641aea51e9e242"
+      },
+      "outer_assignment_matches_older_KP_rows": 1875,
+      "row_order_same_as_bus_data": true
+    },
+    "5": {
+      "fold_metrics": [
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 376
+            }
+          },
+          "fold": 1,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 210,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 278,
+              "images": 299,
+              "pathology": {
+                "benign": 202,
+                "malignant": 97
+              }
+            },
+            "1": {
+              "cases": 784,
+              "images": 1200,
+              "pathology": {
+                "benign": 812,
+                "malignant": 388
+              }
+            }
+          },
+          "test": {
+            "cases": 212,
+            "images": 376,
+            "pathology": {
+              "benign": 254,
+              "malignant": 122
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 210
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 385
+            }
+          },
+          "fold": 2,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 201,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 270,
+              "images": 297,
+              "pathology": {
+                "benign": 201,
+                "malignant": 96
+              }
+            },
+            "1": {
+              "cases": 782,
+              "images": 1193,
+              "pathology": {
+                "benign": 807,
+                "malignant": 386
+              }
+            }
+          },
+          "test": {
+            "cases": 213,
+            "images": 385,
+            "pathology": {
+              "benign": 260,
+              "malignant": 125
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 201
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 366
+            }
+          },
+          "fold": 3,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 212,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 274,
+              "images": 301,
+              "pathology": {
+                "benign": 204,
+                "malignant": 97
+              }
+            },
+            "1": {
+              "cases": 789,
+              "images": 1208,
+              "pathology": {
+                "benign": 818,
+                "malignant": 390
+              }
+            }
+          },
+          "test": {
+            "cases": 213,
+            "images": 366,
+            "pathology": {
+              "benign": 246,
+              "malignant": 120
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 212
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 365
+            }
+          },
+          "fold": 4,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 216,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 280,
+              "images": 301,
+              "pathology": {
+                "benign": 204,
+                "malignant": 97
+              }
+            },
+            "1": {
+              "cases": 786,
+              "images": 1209,
+              "pathology": {
+                "benign": 818,
+                "malignant": 391
+              }
+            }
+          },
+          "test": {
+            "cases": 214,
+            "images": 365,
+            "pathology": {
+              "benign": 246,
+              "malignant": 119
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 216
+        },
+        {
+          "actual_MATLAB_filter_without_manually_excluding_test": {
+            "test_image_ids_also_selected_by_train_eq_1": 0,
+            "test_image_ids_also_selected_by_validation_eq_0": 0,
+            "test_marker_values": {
+              "NaN": 383
+            }
+          },
+          "fold": 5,
+          "n_test_cases_in_union_of_remaining_rows": 0,
+          "n_test_images_with_case_in_remaining_rows": 0,
+          "patient_overlaps": {
+            "0__1": 211,
+            "test__0": 0,
+            "test__1": 0
+          },
+          "status_buckets_not_in_test": {
+            "0": {
+              "cases": 276,
+              "images": 298,
+              "pathology": {
+                "benign": 201,
+                "malignant": 97
+              }
+            },
+            "1": {
+              "cases": 787,
+              "images": 1194,
+              "pathology": {
+                "benign": 805,
+                "malignant": 389
+              }
+            }
+          },
+          "test": {
+            "cases": 212,
+            "images": 383,
+            "pathology": {
+              "benign": 262,
+              "malignant": 121
+            }
+          },
+          "validation_images_by_code0_whose_case_also_in_code1": 211
+        }
+      ],
+      "inner_file": {
+        "bytes": 63756,
+        "inner_path": "BUSBRA/5-fold-cv.csv",
+        "rows": 1875,
+        "sha256": "8bed2d2efdf6ea370ab82a3cbda4c213f498274a68b434828ceeb636ce43a68d"
+      },
+      "outer_assignment_matches_older_KP_rows": 1875,
+      "row_order_same_as_bus_data": true
+    }
+  },
+  "previous_partition_columns": {
+    "HOB": {
+      "cases_in_more_than_one_category": 0,
+      "counts_by_category": {
+        "1": 369,
+        "2": 1506
+      },
+      "unique_reported_categories": [
+        "1",
+        "2"
+      ]
+    },
+    "HOP": {
+      "cases_in_more_than_one_category": 0,
+      "counts_by_category": {
+        "1": 386,
+        "2": 1489
+      },
+      "unique_reported_categories": [
+        "1",
+        "2"
+      ]
+    },
+    "K10B": {
+      "cases_in_more_than_one_category": 0,
+      "counts_by_category": {
+        "1": 184,
+        "10": 185,
+        "2": 191,
+        "3": 189,
+        "4": 183,
+        "5": 190,
+        "6": 184,
+        "7": 183,
+        "8": 196,
+        "9": 190
+      },
+      "unique_reported_categories": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    "K10P": {
+      "cases_in_more_than_one_category": 0,
+      "counts_by_category": {
+        "1": 193,
+        "10": 181,
+        "2": 193,
+        "3": 186,
+        "4": 183,
+        "5": 184,
+        "6": 185,
+        "7": 189,
+        "8": 193,
+        "9": 188
+      },
+      "unique_reported_categories": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    "K5B": {
+      "cases_in_more_than_one_category": 0,
+      "counts_by_category": {
+        "1": 384,
+        "2": 373,
+        "3": 380,
+        "4": 361,
+        "5": 377
+      },
+      "unique_reported_categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "K5P": {
+      "cases_in_more_than_one_category": 0,
+      "counts_by_category": {
+        "1": 376,
+        "2": 385,
+        "3": 366,
+        "4": 365,
+        "5": 383
+      },
+      "unique_reported_categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  },
+  "previous_row_units": {
+    "case_pathology": {
+      "benign": 722,
+      "malignant": 342
+    },
+    "image_id_prefix_matches_case_as_integer": 1875,
+    "image_pathology": {
+      "benign": 1268,
+      "malignant": 607
+    },
+    "images_by_case_multiplicity": {
+      "1": 253,
+      "2": 811
+    },
+    "n_case": 1064,
+    "n_unique_image_ids": 1875,
+    "unique_image_id_prefix": 1064
+  },
+  "same_image_id_between_releases": 1875,
+  "same_named_images_and_masks": {
+    "Images": {
+      "common_names": 1875,
+      "common_names_equal_bytes": 1875,
+      "current_internal_duplicate_groups_excess_entries": 0,
+      "exact_content_digest_intersection": 1875,
+      "files_current": 1875,
+      "files_previous": 1875
+    },
+    "Masks": {
+      "common_names": 1875,
+      "common_names_equal_bytes": 1875,
+      "current_internal_duplicate_groups_excess_entries": 0,
+      "exact_content_digest_intersection": 1875,
+      "files_current": 1875,
+      "files_previous": 1875
+    }
+  },
+  "shared_ids_changed_by_common_metadata_field": {
+    "BBOX": 0,
+    "BIRADS": 0,
+    "Case": 0,
+    "Device": 0,
+    "Height": 0,
+    "Histology": 0,
+    "ID": 0,
+    "Pathology": 0,
+    "Side": 0,
+    "Width": 0
+  }
+}

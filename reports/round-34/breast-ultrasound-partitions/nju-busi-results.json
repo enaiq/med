@@ -1,0 +1,563 @@
+{
+  "BUSI_original_folder_recount": {
+    "byte_exact": {
+      "all_groups": 779,
+      "cross_label_group_composition": [
+        {
+          "benign": 1,
+          "malignant": 1
+        }
+      ],
+      "cross_label_groups": 1,
+      "duplicate_excess_images": 1,
+      "duplicate_groups": 1,
+      "rows_in_cross_label_groups": 2
+    },
+    "decoded_RGB_natural_dimensions_exact": {
+      "all_groups": 779,
+      "cross_label_group_composition": [
+        {
+          "benign": 1,
+          "malignant": 1
+        }
+      ],
+      "cross_label_groups": 1,
+      "duplicate_excess_images": 1,
+      "duplicate_groups": 1,
+      "rows_in_cross_label_groups": 2
+    },
+    "raw_folder_image_counts": {
+      "benign": 437,
+      "malignant": 210,
+      "normal": 133
+    },
+    "raw_folder_mask_counts": {
+      "benign": 454,
+      "malignant": 211,
+      "normal": 133
+    }
+  },
+  "article_correct_source_role": "BUSI of Cairo cited in literature review; main Tang et al. SYU test is another dataset",
+  "cv_patient_count_conditional_on_66_in_each_phase_of_all_five_folds": [
+    {
+      "intersection_in_each_train_test": 66,
+      "patients_wholly_in_only_one_test_fold": 0,
+      "total_patients": 66
+    }
+  ],
+  "dynamic_augmentation_control": {
+    "negative_draw_count": 1310355,
+    "positive_draw_count": 188880,
+    "target_frames": 11805
+  },
+  "equality_counts": {
+    "table2": 16,
+    "table3": 5,
+    "table4": 20
+  },
+  "small_sets_cardinality": {
+    "guaranteed_overlap_in_at_least_one_pair": 28,
+    "master_images": 400,
+    "minimum_distinct_repeated_images": 55,
+    "minimum_excess_memberships": 165,
+    "sizes": [
+      80,
+      120,
+      175,
+      190
+    ],
+    "sum_memberships": 565
+  },
+  "source_Busi_three_classes_as_described_in_NJU": {
+    "benign": 210,
+    "malignant": 437,
+    "normal": 133
+  },
+  "sources": {
+    "article_html": {
+      "bytes": 178866,
+      "sha256": "fd59eb2e71e478ebab5b88fec4c3c5b478b07d7653af0aa1184ddeaceb181131",
+      "url": "https://jns.nju.edu.cn/CN/abstract/article/0469-5097/1592"
+    },
+    "article_pdf": {
+      "bytes": 1329651,
+      "sha256": "464e5ff215d4f11fbe51cbc9c7ed3201c5a9a12d9126a8dbcf9f692d7d5f5fc5",
+      "url": "https://jns.nju.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=1592"
+    },
+    "dataset_mirror_archive": {
+      "bytes": 205873341,
+      "sha256": "b2ce09f6063a31a73f628b6a6ee1245187cbaec225e93e563735691d68654de7",
+      "url": "https://www.mathworks.com/supportfiles/image/data/Dataset_BUSI.zip"
+    },
+    "dataset_original_paper": "https://doi.org/10.1016/j.dib.2019.104863"
+  },
+  "table_1_exact_transcription": [
+    [
+      "数据集",
+      "结构",
+      "病人数",
+      "视频数",
+      "相邻帧数",
+      "图片总数",
+      "图片数/批次",
+      "规范尺寸（像素）",
+      "出处"
+    ],
+    [
+      "预训练数据集",
+      "目标样本数据集",
+      "200",
+      "1360",
+      "5",
+      "11805",
+      "1",
+      "224×224",
+      "视频"
+    ],
+    [
+      "正样本数据集",
+      "200",
+      "1360",
+      "5",
+      "188880（动态生成）",
+      "16",
+      "224×224",
+      "相邻帧"
+    ],
+    [
+      "负样本数据集",
+      "200",
+      "1360",
+      "5",
+      "1310355（动态生成）",
+      "111",
+      "224×224",
+      "不同病人不同视频"
+    ],
+    [
+      "SYU数据集",
+      "微调数据集",
+      "66",
+      "-",
+      "-",
+      "320",
+      "64",
+      "224×224",
+      "中大三院"
+    ],
+    [
+      "测试数据集",
+      "66",
+      "-",
+      "-",
+      "80",
+      "64",
+      "224×224",
+      "中大三院"
+    ]
+  ],
+  "three_different_metrics_displayed": {
+    "table2": [
+      {
+        "AUC": "0.894",
+        "model": "随机初始化",
+        "sensitivity": "0.818",
+        "sensitivity_integer_count_for_225_positives": [
+          184
+        ],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.818",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.875",
+        "model": "ImageNet预训练模型",
+        "sensitivity": "0.786",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.786",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.943",
+        "model": "三胞胎网络+Hard Triplet Loss",
+        "sensitivity": "0.878",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.878",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.924",
+        "model": "三胞胎网络+InfoNCE Loss",
+        "sensitivity": "0.858",
+        "sensitivity_integer_count_for_225_positives": [
+          193
+        ],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.858",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.898",
+        "model": "随机初始化",
+        "sensitivity": "0.841",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.841",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.899",
+        "model": "ImageNet预训练模型",
+        "sensitivity": "0.820",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.820",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.938",
+        "model": "三胞胎网络+Hard Triplet Loss",
+        "sensitivity": "0.882",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.882",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.903",
+        "model": "三胞胎网络+InfoNCE Loss",
+        "sensitivity": "0.831",
+        "sensitivity_integer_count_for_225_positives": [
+          187
+        ],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.831",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.897",
+        "model": "随机初始化",
+        "sensitivity": "0.831",
+        "sensitivity_integer_count_for_225_positives": [
+          187
+        ],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.831",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.866",
+        "model": "ImageNet预训练模型",
+        "sensitivity": "0.788",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.788",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.952",
+        "model": "三胞胎网络+Hard Triplet Loss",
+        "sensitivity": "0.890",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.890",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.919",
+        "model": "三胞胎网络+InfoNCE Loss",
+        "sensitivity": "0.850",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [
+          20,
+          40,
+          60
+        ],
+        "single_test_n": 80,
+        "specificity": "0.850",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.896",
+        "model": "随机初始化",
+        "sensitivity": "0.831",
+        "sensitivity_integer_count_for_225_positives": [
+          187
+        ],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.831",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.863",
+        "model": "ImageNet预训练模型",
+        "sensitivity": "0.762",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.762",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.938",
+        "model": "三胞胎网络+Hard Triplet Loss",
+        "sensitivity": "0.877",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.877",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.926",
+        "model": "三胞胎网络+InfoNCE Loss",
+        "sensitivity": "0.850",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [
+          20,
+          40,
+          60
+        ],
+        "single_test_n": 80,
+        "specificity": "0.850",
+        "specificity_integer_count_for_175_negatives": []
+      }
+    ],
+    "table3": [
+      {
+        "AUC": "0.952",
+        "model": "DenseNet169⁃三胞胎网络 (Hard Triplet Loss)",
+        "sensitivity": "0.890",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.890",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.756",
+        "model": "MoCo⁃v2",
+        "sensitivity": "0.674",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.674",
+        "specificity_integer_count_for_175_negatives": [
+          118
+        ]
+      },
+      {
+        "AUC": "0.764",
+        "model": "BYOL",
+        "sensitivity": "0.676",
+        "sensitivity_integer_count_for_225_positives": [
+          152
+        ],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.676",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.752",
+        "model": "SwAV",
+        "sensitivity": "0.665",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.665",
+        "specificity_integer_count_for_175_negatives": []
+      },
+      {
+        "AUC": "0.899",
+        "model": "DenseNet161⁃ImageNet 预训练模型",
+        "sensitivity": "0.820",
+        "sensitivity_integer_count_for_225_positives": [],
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 80,
+        "specificity": "0.820",
+        "specificity_integer_count_for_175_negatives": []
+      }
+    ],
+    "table4": [
+      {
+        "AUC": "0.727",
+        "model": "随机初始化",
+        "sensitivity": "0.683",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 16,
+        "specificity": "0.683"
+      },
+      {
+        "AUC": "0.743",
+        "model": "ImageNet预训练模型",
+        "sensitivity": "0.667",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 16,
+        "specificity": "0.667"
+      },
+      {
+        "AUC": "0.800",
+        "model": "DenseNet169⁃三胞胎网络(Hard Triplet Loss)",
+        "sensitivity": "0.724",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 16,
+        "specificity": "0.724"
+      },
+      {
+        "AUC": "0.800",
+        "model": "DenseNet169⁃三胞胎网络(InfoNCE Loss)",
+        "sensitivity": "0.734",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 16,
+        "specificity": "0.734"
+      },
+      {
+        "AUC": "0.743",
+        "model": "Multi⁃task LR模型",
+        "sensitivity": "0.661",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 16,
+        "specificity": "0.661"
+      },
+      {
+        "AUC": "0.836",
+        "model": "随机初始化",
+        "sensitivity": "0.769",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 24,
+        "specificity": "0.769"
+      },
+      {
+        "AUC": "0.852",
+        "model": "ImageNet预训练模型",
+        "sensitivity": "0.764",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 24,
+        "specificity": "0.764"
+      },
+      {
+        "AUC": "0.901",
+        "model": "DenseNet169⁃三胞胎网络(Hard Triplet Loss)",
+        "sensitivity": "0.835",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 24,
+        "specificity": "0.835"
+      },
+      {
+        "AUC": "0.867",
+        "model": "DenseNet169⁃三胞胎网络(InfoNCE Loss)",
+        "sensitivity": "0.809",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 24,
+        "specificity": "0.809"
+      },
+      {
+        "AUC": "0.900",
+        "model": "Multi⁃task LR模型",
+        "sensitivity": "0.833",
+        "single_test_feasible_positive_counts": [
+          6,
+          12,
+          18
+        ],
+        "single_test_n": 24,
+        "specificity": "0.833"
+      },
+      {
+        "AUC": "0.859",
+        "model": "随机初始化",
+        "sensitivity": "0.793",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 35,
+        "specificity": "0.793"
+      },
+      {
+        "AUC": "0.842",
+        "model": "ImageNet预训练模型",
+        "sensitivity": "0.754",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 35,
+        "specificity": "0.754"
+      },
+      {
+        "AUC": "0.929",
+        "model": "DenseNet169⁃三胞胎网络(Hard Triplet Loss)",
+        "sensitivity": "0.865",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 35,
+        "specificity": "0.865"
+      },
+      {
+        "AUC": "0.889",
+        "model": "DenseNet169⁃三胞胎网络(InfoNCE Loss)",
+        "sensitivity": "0.818",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 35,
+        "specificity": "0.818"
+      },
+      {
+        "AUC": "0.897",
+        "model": "Multi⁃task LR模型",
+        "sensitivity": "0.834",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 35,
+        "specificity": "0.834"
+      },
+      {
+        "AUC": "0.832",
+        "model": "随机初始化",
+        "sensitivity": "0.776",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 38,
+        "specificity": "0.776"
+      },
+      {
+        "AUC": "0.848",
+        "model": "ImageNet预训练模型",
+        "sensitivity": "0.760",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 38,
+        "specificity": "0.760"
+      },
+      {
+        "AUC": "0.936",
+        "model": "DenseNet169⁃三胞胎网络(Hard Triplet Loss)",
+        "sensitivity": "0.870",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 38,
+        "specificity": "0.870"
+      },
+      {
+        "AUC": "0.901",
+        "model": "DenseNet169⁃三胞胎网络(InfoNCE Loss)",
+        "sensitivity": "0.837",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 38,
+        "specificity": "0.837"
+      },
+      {
+        "AUC": "0.929",
+        "model": "Multi⁃task LR模型",
+        "sensitivity": "0.868",
+        "single_test_feasible_positive_counts": [],
+        "single_test_n": 38,
+        "specificity": "0.868"
+      }
+    ]
+  }
+}
