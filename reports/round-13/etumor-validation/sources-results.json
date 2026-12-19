@@ -1,0 +1,71 @@
+{
+  "doi": "10.1016/j.gpb.2020.06.009",
+  "verification_sources": {
+    "article": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/PMC9402585.1.xml",
+      "sha256": "2d043beb8880ff3af1610e00072081bf57d78ec65d22794e593e2d33f6035981"
+    },
+    "figure3": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/gr3.jpg",
+      "sha256": "0c77bd8ab923d9b573333551884740160f1da7e5b0a8df3d2ee0bdf5e53c633c"
+    },
+    "source_zip": {
+      "url": "https://raw.githubusercontent.com/WangEdwinLab/eTumorMetastasis/258b10b5254bcbbe125ec4a91e73283201878a8d/Software_code.zip",
+      "sha256": "002753b2cf613f6361fd1474d3e6a83a935a3ee8b00c932950e165e0df15f490"
+    },
+    "S6": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc7.docx",
+      "sha256": "537439933150f882a5bfe5dd9ea7d6dfcc1df9d3a4e62243b438a164ea138726"
+    },
+    "S10": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc11.xlsx",
+      "sha256": "78df918e8a7c5453399a21e4972046bed526d3bab65481fd13c827775802e676"
+    },
+    "S11": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc12.docx",
+      "sha256": "f134b6759e09751cb6ef15ffb1aff0ec7ee6d243d10a092a310eb7690efa65ad"
+    }
+  },
+  "figure3_explicit_vote_parameters": {
+    "num_signatures": 18,
+    "relapse_free_votes_for_low": 9,
+    "recurrence_votes_for_high": 15
+  },
+  "S10_xlsx_worksheet_dimension": "A1:Q35",
+  "S10_gene_signature_columns": 17,
+  "S11_cell_proliferation3_rows_1_based_including_two_header_rows": [
+    20,
+    38,
+    56
+  ],
+  "article_methods_resample_screen": {
+    "test": "time-to-event log-rank",
+    "threshold": 0.05,
+    "fraction_comparison": "more than 80%"
+  },
+  "linked_repository_release": {
+    "commit": "258b10b5254bcbbe125ec4a91e73283201878a8d",
+    "R_scripts": [
+      "Software_code/MSS_modify.r",
+      "Software_code/Network_propagation.r"
+    ],
+    "MSS_script_name": "Software_code/MSS_modify.r",
+    "MSS_script_sha256": "779e5d6429435132a8961bbd99cf950f3d27e5d7b933e128a649be4d6d0fe7e5",
+    "MSS_listed_test": "Fisher on 2x2 group-count table",
+    "MSS_listed_threshold": 0.005,
+    "MSS_implementation_line_numbers": {
+      "threshold_line": 20,
+      "Fisher_on_label_crosstab_line": 68,
+      "threshold_comparison_line": 69,
+      "resampling_coverage_line": 17
+    }
+  },
+  "synthetic_test_non_equivalence_control": {
+    "each_group_event_count": 11,
+    "each_group_censored_count": 1,
+    "Fisher_p_value_with_either_time_layout": 1.0,
+    "logrank_p_value_same_times_both_groups": 1.0,
+    "logrank_p_value_one_groups_events_shifted_100_units": 0.00459135423693498,
+    "times_are_synthetic": true
+  }
+}

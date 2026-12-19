@@ -1,0 +1,622 @@
+{
+  "doi": "10.1016/j.gpb.2020.06.009",
+  "public_sources": {
+    "S3": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc4.xlsx",
+      "sha256": "821c26a12fbf11bc35c3135853324085316612a8a5356491d0773927b25fb7a5"
+    },
+    "S5": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc6.xlsx",
+      "sha256": "8d1186ea9f62129d3a33adbd972013beda66db4fbb242b1569792ba12240ca06"
+    },
+    "S7": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc8.xlsx",
+      "sha256": "b38fb182bbec4cd8d59a0903a207dfebb8a9695823c57a53fb4f7a66562c7f28"
+    },
+    "S10": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc11.xlsx",
+      "sha256": "78df918e8a7c5453399a21e4972046bed526d3bab65481fd13c827775802e676"
+    },
+    "S11": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc12.docx",
+      "sha256": "f134b6759e09751cb6ef15ffb1aff0ec7ee6d243d10a092a310eb7690efa65ad"
+    },
+    "S12": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402585.1/mmc13.docx",
+      "sha256": "3a2ed6bd48fd24c2fa51455f261186829513a203fb8396194497154891d9021e"
+    }
+  },
+  "clinical_cases_total_unique": 755,
+  "S5_propagation_ids_without_S3_clinical_rows": 18,
+  "disjoint_published_case_partitions_size": {
+    "Training": 200,
+    "TCGA-Nature": 200,
+    "TCGA-CPTAC": 295,
+    "Cutoff": 60
+  },
+  "signatures_reported_in_S11": 18,
+  "complete_signature_columns_in_S10": [
+    "Apop1",
+    "Apop2",
+    "Apop3",
+    "CCycle1",
+    "CCycle2",
+    "CCycle3",
+    "Cell Adh1",
+    "Cell Adh2",
+    "Cell Adh3",
+    "Cytosk1",
+    "Cytosk2",
+    "Cytosk3",
+    "ImmRes1",
+    "ImmRes2",
+    "ImmRes3",
+    "Prolif1",
+    "Prolif2"
+  ],
+  "unlisted_gene_set_in_S10": "Cell Proliferation 3",
+  "genes_across_public_signatures_unique": 287,
+  "signature_outcome_flip_rule": "Pearson vs zero-shrinkage (mean) class centers; the target is excluded from eligible center sources in every fit.",
+  "cohorts": {
+    "Training": {
+      "n": 200,
+      "true_recurrence_n": 30,
+      "true_relapse_free_n": 170,
+      "exact_center_cohorts": [
+        "Training"
+      ],
+      "eligible_other_labeled_n": 199,
+      "signature_rows_exact_both_nearest_integer_from_recalls": 17,
+      "max_precision_or_recall_rounding_error_percentage_points": 0.229411765,
+      "displayed_percentages_outside_rounding_tolerance_count": 4,
+      "candidate_center_scopes_zero_shrinkage": [
+        {
+          "center_source": [
+            "Training"
+          ],
+          "signature_rows_both_recall_counts_exact": 17,
+          "absolute_error_over_34_counts_summed": 0
+        },
+        {
+          "center_source": [
+            "TCGA-Nature"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 267
+        },
+        {
+          "center_source": [
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 398
+        },
+        {
+          "center_source": [
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 1,
+          "absolute_error_over_34_counts_summed": 203
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 115
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 302
+        },
+        {
+          "center_source": [
+            "Training",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 100
+        },
+        {
+          "center_source": [
+            "TCGA-Nature",
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 420
+        },
+        {
+          "center_source": [
+            "TCGA-Nature",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 242
+        },
+        {
+          "center_source": [
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 395
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature",
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 367
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 128
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 304
+        },
+        {
+          "center_source": [
+            "TCGA-Nature",
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 398
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature",
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 321
+        }
+      ],
+      "example_Apoptosis1_S11_target_TN_TP": [
+        98,
+        8
+      ],
+      "example_Apoptosis1_train_center_TN_TP": [
+        98,
+        8
+      ],
+      "exact_S7_prediction_cross_tab": {
+        "outcome_1_prediction_0": 19,
+        "outcome_1_prediction_1": 4,
+        "outcome_1_prediction_2": 7,
+        "outcome_2_prediction_0": 95,
+        "outcome_2_prediction_1": 10,
+        "outcome_2_prediction_2": 65
+      },
+      "maximum_rounding_error_S7_against_S12_percentage_points": 0.035294118,
+      "S11_proliferation3_missing_gene_list_component_counts": {
+        "correct_no_recurrence": 103,
+        "correct_recurrence": 20,
+        "published_percentages": [
+          91.2,
+          60.6,
+          23.0,
+          66.7
+        ]
+      },
+      "vote_boundary_using_17_reconstructed_components_and_one_unspecified_vote": {
+        "minimum_disagreements_unconstrained_missing_vote": 38,
+        "minimum_disagreements_with_S11_missing_signature_class_totals": 38,
+        "inevitable_disagreements_by_S7_predicted_category": {
+          "0": 30,
+          "1": 5,
+          "2": 3
+        }
+      },
+      "optimal_any_exclusive_two_integer_vote_thresholds": {
+        "min_unexplained_labels": 22,
+        "first_five_equally_best_ln_hn": [
+          [
+            11,
+            15
+          ]
+        ],
+        "tested_exclusive_ln_hn_pairs": 171
+      }
+    },
+    "TCGA-Nature": {
+      "n": 200,
+      "true_recurrence_n": 20,
+      "true_relapse_free_n": 180,
+      "exact_center_cohorts": [
+        "TCGA-Nature",
+        "TCGA-CPTAC"
+      ],
+      "eligible_other_labeled_n": 494,
+      "signature_rows_exact_both_nearest_integer_from_recalls": 17,
+      "max_precision_or_recall_rounding_error_percentage_points": 0.054098361,
+      "displayed_percentages_outside_rounding_tolerance_count": 1,
+      "candidate_center_scopes_zero_shrinkage": [
+        {
+          "center_source": [
+            "Training"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 540
+        },
+        {
+          "center_source": [
+            "TCGA-Nature"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 560
+        },
+        {
+          "center_source": [
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 125
+        },
+        {
+          "center_source": [
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 749
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 581
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 147
+        },
+        {
+          "center_source": [
+            "Training",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 651
+        },
+        {
+          "center_source": [
+            "TCGA-Nature",
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 17,
+          "absolute_error_over_34_counts_summed": 0
+        },
+        {
+          "center_source": [
+            "TCGA-Nature",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 681
+        },
+        {
+          "center_source": [
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 156
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature",
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 114
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 665
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 158
+        },
+        {
+          "center_source": [
+            "TCGA-Nature",
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 117
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature",
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 175
+        }
+      ],
+      "example_Apoptosis1_S11_target_TN_TP": [
+        49,
+        19
+      ],
+      "example_Apoptosis1_train_center_TN_TP": [
+        122,
+        9
+      ],
+      "exact_S7_prediction_cross_tab": {
+        "outcome_1_prediction_0": 11,
+        "outcome_1_prediction_1": 7,
+        "outcome_1_prediction_2": 2,
+        "outcome_2_prediction_0": 93,
+        "outcome_2_prediction_1": 47,
+        "outcome_2_prediction_2": 40
+      },
+      "maximum_rounding_error_S7_against_S12_percentage_points": 0.038095238,
+      "S11_proliferation3_missing_gene_list_component_counts": {
+        "correct_no_recurrence": 71,
+        "correct_recurrence": 9,
+        "published_percentages": [
+          86.6,
+          39.4,
+          7.6,
+          45.0
+        ]
+      },
+      "vote_boundary_using_17_reconstructed_components_and_one_unspecified_vote": {
+        "minimum_disagreements_unconstrained_missing_vote": 39,
+        "minimum_disagreements_with_S11_missing_signature_class_totals": 39,
+        "inevitable_disagreements_by_S7_predicted_category": {
+          "0": 33,
+          "1": 6,
+          "2": 0
+        }
+      },
+      "optimal_any_exclusive_two_integer_vote_thresholds": {
+        "min_unexplained_labels": 23,
+        "first_five_equally_best_ln_hn": [
+          [
+            11,
+            14
+          ]
+        ],
+        "tested_exclusive_ln_hn_pairs": 171
+      },
+      "target_label_dependency_controls": {
+        "component_by_case_decisions_count": 3400,
+        "decisions_changed_swapping_to_fixed_training_centers": 1828,
+        "decisions_changed_rotating_validation_labels_one_row_within_each_cohort": 956,
+        "fixed_training_decisions_changed_under_same_label_rotation": 0
+      }
+    },
+    "TCGA-CPTAC": {
+      "n": 295,
+      "true_recurrence_n": 34,
+      "true_relapse_free_n": 261,
+      "exact_center_cohorts": [
+        "TCGA-Nature",
+        "TCGA-CPTAC"
+      ],
+      "eligible_other_labeled_n": 494,
+      "signature_rows_exact_both_nearest_integer_from_recalls": 17,
+      "max_precision_or_recall_rounding_error_percentage_points": 0.052941176,
+      "displayed_percentages_outside_rounding_tolerance_count": 5,
+      "candidate_center_scopes_zero_shrinkage": [
+        {
+          "center_source": [
+            "Training"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 685
+        },
+        {
+          "center_source": [
+            "TCGA-Nature"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 631
+        },
+        {
+          "center_source": [
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 187
+        },
+        {
+          "center_source": [
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 861
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 707
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 137
+        },
+        {
+          "center_source": [
+            "Training",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 804
+        },
+        {
+          "center_source": [
+            "TCGA-Nature",
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 17,
+          "absolute_error_over_34_counts_summed": 0
+        },
+        {
+          "center_source": [
+            "TCGA-Nature",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 797
+        },
+        {
+          "center_source": [
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 145
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature",
+            "TCGA-CPTAC"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 309
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 775
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 181
+        },
+        {
+          "center_source": [
+            "TCGA-Nature",
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 0,
+          "absolute_error_over_34_counts_summed": 164
+        },
+        {
+          "center_source": [
+            "Training",
+            "TCGA-Nature",
+            "TCGA-CPTAC",
+            "Cutoff"
+          ],
+          "signature_rows_both_recall_counts_exact": 1,
+          "absolute_error_over_34_counts_summed": 507
+        }
+      ],
+      "example_Apoptosis1_S11_target_TN_TP": [
+        175,
+        21
+      ],
+      "example_Apoptosis1_train_center_TN_TP": [
+        96,
+        14
+      ],
+      "exact_S7_prediction_cross_tab": {
+        "outcome_1_prediction_0": 15,
+        "outcome_1_prediction_1": 7,
+        "outcome_1_prediction_2": 12,
+        "outcome_2_prediction_0": 99,
+        "outcome_2_prediction_1": 25,
+        "outcome_2_prediction_2": 137
+      },
+      "maximum_rounding_error_S7_against_S12_percentage_points": 0.046308725,
+      "S11_proliferation3_missing_gene_list_component_counts": {
+        "correct_no_recurrence": 122,
+        "correct_recurrence": 18,
+        "published_percentages": [
+          88.4,
+          46.7,
+          11.5,
+          52.9
+        ]
+      },
+      "vote_boundary_using_17_reconstructed_components_and_one_unspecified_vote": {
+        "minimum_disagreements_unconstrained_missing_vote": 46,
+        "minimum_disagreements_with_S11_missing_signature_class_totals": 46,
+        "inevitable_disagreements_by_S7_predicted_category": {
+          "0": 40,
+          "1": 5,
+          "2": 1
+        }
+      },
+      "optimal_any_exclusive_two_integer_vote_thresholds": {
+        "min_unexplained_labels": 35,
+        "first_five_equally_best_ln_hn": [
+          [
+            11,
+            14
+          ]
+        ],
+        "tested_exclusive_ln_hn_pairs": 171
+      },
+      "target_label_dependency_controls": {
+        "component_by_case_decisions_count": 5015,
+        "decisions_changed_swapping_to_fixed_training_centers": 2791,
+        "decisions_changed_rotating_validation_labels_one_row_within_each_cohort": 1298,
+        "fixed_training_decisions_changed_under_same_label_rotation": 0
+      }
+    }
+  }
+}
