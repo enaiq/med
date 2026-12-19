@@ -1,0 +1,338 @@
+{
+  "Lazo_archive_csv_member": "baldder_tissue_classification/annotations.csv",
+  "external_test": {
+    "HRNet": {
+      "estimated_ROI_prevalence": {
+        "accuracy_constraint": [
+          0.65,
+          0.75
+        ],
+        "intersection": [
+          0.7115673194191202,
+          0.7135542396620159
+        ],
+        "precision_constraint": [
+          0.7115673194191202,
+          0.7135542396620159
+        ]
+      },
+      "full_Lazo_standard_ROI_matrices": [
+        [
+          694,
+          556,
+          290,
+          214
+        ]
+      ],
+      "full_minus_one_NST_matrices": [
+        [
+          694,
+          556,
+          289,
+          214
+        ]
+      ],
+      "integer_constraints_with_source_maximums": {
+        "consistent_integer_matrices": 453,
+        "largest_n_witnesses_TP_FN_TN_FP": [
+          [
+            694,
+            556,
+            290,
+            214
+          ]
+        ],
+        "max_n": 1754,
+        "min_n": 369
+      },
+      "published_rates_1000": [
+        555,
+        575,
+        561,
+        764,
+        643
+      ]
+    },
+    "ResNeXt": {
+      "estimated_ROI_prevalence": {
+        "accuracy_constraint": [
+          0.7106227106227107,
+          0.717948717948718
+        ],
+        "intersection": [
+          0.7123656730875152,
+          0.7153046944332775
+        ],
+        "precision_constraint": [
+          0.7123656730875152,
+          0.7153046944332775
+        ]
+      },
+      "full_Lazo_standard_ROI_matrices": [],
+      "full_minus_one_NST_matrices": [
+        [
+          632,
+          618,
+          392,
+          111
+        ]
+      ],
+      "integer_constraints_with_source_maximums": {
+        "consistent_integer_matrices": 224,
+        "largest_n_witnesses_TP_FN_TN_FP": [
+          [
+            632,
+            618,
+            392,
+            111
+          ]
+        ],
+        "max_n": 1753,
+        "min_n": 363
+      },
+      "published_rates_1000": [
+        506,
+        779,
+        584,
+        851,
+        634
+      ]
+    },
+    "ResNet": {
+      "estimated_ROI_prevalence": {
+        "accuracy_constraint": [
+          0.45121951219512196,
+          0.47560975609756095
+        ],
+        "intersection": [
+          0.4632818274890209,
+          0.4658070441521204
+        ],
+        "precision_constraint": [
+          0.4632818274890209,
+          0.4658070441521204
+        ]
+      },
+      "full_Lazo_standard_ROI_matrices": [],
+      "full_minus_one_NST_matrices": [],
+      "integer_constraints_with_source_maximums": {
+        "consistent_integer_matrices": 10,
+        "largest_n_witnesses_TP_FN_TN_FP": [
+          [
+            290,
+            147,
+            376,
+            128
+          ]
+        ],
+        "max_n": 941,
+        "min_n": 250
+      },
+      "published_rates_1000": [
+        664,
+        746,
+        708,
+        694,
+        678
+      ]
+    },
+    "Swin-Transformer": {
+      "estimated_ROI_prevalence": {
+        "accuracy_constraint": [
+          0.43243243243243246,
+          0.4864864864864865
+        ],
+        "intersection": [
+          0.4608612627788104,
+          0.46561167341920434
+        ],
+        "precision_constraint": [
+          0.4608612627788104,
+          0.46561167341920434
+        ]
+      },
+      "full_Lazo_standard_ROI_matrices": [],
+      "full_minus_one_NST_matrices": [],
+      "integer_constraints_with_source_maximums": {
+        "consistent_integer_matrices": 41,
+        "largest_n_witnesses_TP_FN_TN_FP": [
+          [
+            367,
+            63,
+            447,
+            55
+          ]
+        ],
+        "max_n": 932,
+        "min_n": 424
+      },
+      "published_rates_1000": [
+        853,
+        890,
+        873,
+        870,
+        862
+      ]
+    }
+  },
+  "internal_test": {
+    "HRNet": {
+      "matrices_at_219": [
+        [
+          90,
+          40,
+          81,
+          8
+        ]
+      ],
+      "pub_rates_1000": [
+        692,
+        910,
+        781,
+        918,
+        789
+      ]
+    },
+    "ResNeXt": {
+      "matrices_at_219": [
+        [
+          98,
+          32,
+          70,
+          19
+        ]
+      ],
+      "pub_rates_1000": [
+        754,
+        787,
+        767,
+        838,
+        794
+      ]
+    },
+    "ResNet": {
+      "matrices_at_219": [
+        [
+          90,
+          40,
+          70,
+          19
+        ]
+      ],
+      "pub_rates_1000": [
+        692,
+        787,
+        731,
+        826,
+        753
+      ]
+    },
+    "Swin-Transformer": {
+      "matrices_at_219": [
+        [
+          110,
+          20,
+          72,
+          17
+        ]
+      ],
+      "pub_rates_1000": [
+        846,
+        809,
+        831,
+        866,
+        856
+      ]
+    }
+  },
+  "metadata": {
+    "CystoDS": {
+      "air_bubbles_by_released_class": {
+        "Foreign bodies": 210
+      },
+      "by_class": {
+        "Anatomical landmarks": 211,
+        "Foreign bodies": 251,
+        "Malignant": 998,
+        "Non-malignant": 221,
+        "Normal mucosa": 6386
+      },
+      "paper_benchmark_class_counts": {
+        "Anatomical landmarks": 421,
+        "Foreign bodies": 41,
+        "Malignant": 994,
+        "Non-malignant": 221,
+        "Normal mucosa": 540
+      },
+      "paper_quoted_split": [
+        70,
+        15,
+        15
+      ],
+      "printed_images": [
+        1772,
+        226,
+        219
+      ],
+      "printed_people": [
+        128,
+        15,
+        17
+      ],
+      "segmented": 768,
+      "unique_images": 8067,
+      "unique_pid": 160,
+      "unique_pid_visit": 268
+    },
+    "Lazo": {
+      "source_by_roles": {
+        "test": {
+          "HGC": 74,
+          "LGC": 53,
+          "NST": 37,
+          "NTL": 25
+        },
+        "train": {
+          "HGC": 309,
+          "LGC": 482,
+          "NST": 379,
+          "NTL": 87
+        },
+        "val": {
+          "HGC": 86,
+          "LGC": 112,
+          "NST": 88,
+          "NTL": 22
+        }
+      },
+      "source_counts": {
+        "HGC": 469,
+        "LGC": 647,
+        "NST": 504,
+        "NTL": 134
+      },
+      "standard_ROI_counts": [
+        1250,
+        504
+      ]
+    }
+  },
+  "sources": {
+    "cystods-pdf.pdf": {
+      "sha256": "8192ae688ed3f404bec9ecb3152a6c19e60f1bbb8e95c3c63eb216fdc9810d99",
+      "url": "https://www.nature.com/articles/s41597-026-06887-z.pdf"
+    },
+    "cystods-readme.md": {
+      "sha256": "a3be4e55d4d2687ba0dc5241beb463de5b0a87fa7b45f45efb54202a38fab0a2",
+      "url": "https://raw.githubusercontent.com/liaolabsu/CystoDS/a5729c718f1477afcad74db1755697a8a6a59564/README.md"
+    },
+    "cystods.csv": {
+      "sha256": "789eb367917a64e2f5ee163b83fce81041edb3b22f8659897b8e7ac6ca0ce6b5",
+      "url": "https://osf.io/download/n8cxz/"
+    },
+    "lazo-source-annotations.csv": {
+      "sha256": "a59c3e39119df42bb5384c39055ca54f0c6ac286bfeebb959fbde41e8d95f042",
+      "url": "https://zenodo.org/api/records/7741476/files/baldder_tissue_classification.zip/content"
+    }
+  }
+}
