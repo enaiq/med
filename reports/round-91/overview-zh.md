@@ -7,6 +7,7 @@
 | [软组织肉瘤 CINSARC 验证谱系](sts-cinsarc-provenance/report-zh.md) | 三个外验的公共档案重合、在险分母和转移端点。 |
 | [脑脊液 AQP4 ROC 图例](aqp4-perugia-roc-legend/REPORT.md) | 红黄曲线反向对应图例；病例阶梯和合并曲线独立复验。 |
 | [额颞叶痴呆指南语言证据](ftd-guideline-language-evidence/report-zh.md) | 指南引文、原试验量表分母和 SD／SE 标注。 |
+| [AQP4 区间补证](aqp4-perugia-roc-legend/DELONG-ADDENDUM.md) | 在经验 ROC 和共同对照条件下，两条图例的区间亦反向对应。 |
 
 ## 证据边界
 
