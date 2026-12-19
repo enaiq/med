@@ -1,0 +1,54 @@
+{
+  "article_doi": "10.3760/cma.j.cn321828-20240208-00058",
+  "groups": {"CU": 48, "MCI": 15, "AD": 16},
+  "table2_means_sds_f": [
+    {"region":"全脑", "means":[1.07,1.12,1.27], "sds":[0.09,0.09,0.18], "F":17.29},
+    {"region":"右侧额叶", "means":[1.03,1.10,1.39], "sds":[0.14,0.13,0.26], "F":15.34},
+    {"region":"左侧额叶", "means":[1.04,1.07,1.45], "sds":[0.12,0.14,0.27], "F":14.30},
+    {"region":"右侧前扣带回", "means":[0.96,1.09,1.26], "sds":[0.13,0.19,0.32], "F":15.41},
+    {"region":"左侧前扣带回", "means":[1.06,1.15,1.33], "sds":[0.13,0.20,0.30], "F":12.79},
+    {"region":"右侧楔前叶", "means":[1.05,1.18,1.39], "sds":[0.15,0.17,0.26], "F":22.34},
+    {"region":"左侧楔前叶", "means":[1.10,1.25,1.45], "sds":[0.16,0.16,0.27], "F":22.16},
+    {"region":"右侧顶叶", "means":[1.13,1.17,1.39], "sds":[0.14,0.12,0.21], "F":18.13},
+    {"region":"左侧顶叶", "means":[1.08,1.09,1.30], "sds":[0.14,0.14,0.23], "F":11.15},
+    {"region":"右侧外侧颞叶", "means":[1.17,1.20,1.43], "sds":[0.10,0.11,0.20], "F":22.38},
+    {"region":"左侧外侧颞叶", "means":[1.14,1.14,1.35], "sds":[0.11,0.11,0.22], "F":14.44},
+    {"region":"右侧枕叶", "means":[1.19,1.24,1.44], "sds":[0.08,0.08,0.23], "F":21.63},
+    {"region":"左侧枕叶", "means":[1.21,1.24,1.46], "sds":[0.10,0.08,0.22], "F":20.31}
+  ],
+  "table3": {
+    "row_explanation": "[threshold, AUC, true positives out of 16, true negatives out of 48 or 15, reported specificity % when given, printed correct numerator, printed accuracy %]",
+    "rows": [
+      {"region":"额叶","CU-AD":[1.19,0.78,11,44,91.7,55,85.9],"MCI-AD":[1.31,0.74,10,15,null,25,80.6]},
+      {"region":"前扣带回","CU-AD":[1.18,0.82,10,44,91.7,54,84.4],"MCI-AD":[1.34,0.73,13,13,null,26,83.9]},
+      {"region":"楔前叶","CU-AD":[1.20,0.85,12,44,91.7,56,87.5],"MCI-AD":[1.39,0.75,13,13,null,26,83.9]},
+      {"region":"顶叶","CU-AD":[1.21,0.79,12,41,85.4,53,82.8],"MCI-AD":[1.32,0.79,11,15,null,26,83.9]},
+      {"region":"外侧颞叶","CU-AD":[1.31,0.80,12,44,93.8,56,87.5],"MCI-AD":[1.33,0.79,11,13,null,24,83.9]},
+      {"region":"枕叶","CU-AD":[1.25,0.81,12,35,73.3,47,73.4],"MCI-AD":[1.26,0.76,11,12,null,23,74.2]}
+    ]
+  },
+  "visual_vs_suvr": [
+    {"group":"AD","n":16,"semiquant_positive":14,"visual_positive":13,"kappa":0.765},
+    {"group":"MCI","n":15,"semiquant_positive":14,"visual_positive":8,"kappa":0.151},
+    {"group":"CU","n":48,"semiquant_positive":26,"visual_positive":8,"kappa":0.211}
+  ],
+  "table1_integer_mmse": [
+    {"group":"CU","n":48,"mean":27.67,"sd":1.96},
+    {"group":"MCI","n":15,"mean":24.27,"sd":3.43},
+    {"group":"AD","n":16,"mean":13.18,"sd":6.22}
+  ],
+  "table1_anova": [
+    {"name":"age","means":[64,68,68],"sds":[7,6,9],"half_last":0.5,"F":2.64},
+    {"name":"years_education","means":[14.4,12.9,11.3],"sds":[2.7,3.9,4.2],"half_last":0.05,"F":6.37},
+    {"name":"MMSE","means":[27.67,24.27,13.18],"sds":[1.96,3.43,6.22],"half_last":0.005,"F":100.65},
+    {"name":"MoCA-B","means":[26.15,21.80,11.12],"sds":[3.32,5.06,5.71],"half_last":0.005,"F":74.35},
+    {"name":"Abeta42/Abeta40","means":[0.06,0.05,0.05],"sds":[0.01,0.01,0.01],"half_last":0.005,"F":6.41},
+    {"name":"p-tau181","means":[2.07,2.51,3.59],"sds":[0.94,0.81,1.41],"half_last":0.005,"F":12.53,"n_from_footnote_if_excluding_217_only":[47,15,15]}
+  ],
+  "a4": {
+    "nct":"NCT02008357", "doi":"10.1056/NEJMoa2305032",
+    "randomized":[578,591], "cognitive_change_week240":[-1.43,-1.13],
+    "cognitive_contrast":-0.30,"ci":[-0.82,0.22],"p":0.26,
+    "amyloid_change_centiloid":[11.6,19.3]
+  }
+}
