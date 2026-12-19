@@ -1,0 +1,170 @@
+{
+  "sources": {
+    "table_1": "https://www.nature.com/articles/s41597-026-08123-0/tables/1",
+    "official_tcia_pathdb_csv": "https://pathdb.cancerimagingarchive.net/system/files/collectionmetadata/202407/cptac_metadata_07-09-2024.csv",
+    "primary_dataset_collection_notes": "https://www.cancerimagingarchive.net/collection/cptac-cm/",
+    "table_1_selected_fields_canonical_sha256": "276f035bd506df2b085edbdc8add05e921a11c8b047fe6095910fd885b1b8556",
+    "pathdb_csv_sha256": "4b09fc5f0c7ae801485397b60259a24dd9c06290cafb25ec7a58ab49c0e88dc4"
+  },
+  "historical_v11_as_described_in_paper": {
+    "slides": 404,
+    "patients": 92,
+    "reported_excluded_normal_control_slides": 114
+  },
+  "current_tcia_pathdb_rows_matched_to_v12_aggregate": {
+    "slides": 777,
+    "patients": 182
+  },
+  "published_curated_set": {
+    "slides": 82,
+    "patients": 32,
+    "slide_counts_by_number_of_slides_per_patient": {
+      "1": 10,
+      "2": 5,
+      "3": 8,
+      "4": 7,
+      "5": 2
+    },
+    "patients_with_more_than_one_published_subtype": 7,
+    "selected_patients_with_additional_nonselected_slides_in_current_catalog": 30,
+    "selected_subtype_slide_counts": {
+      "ALM": 3,
+      "LMM": 18,
+      "NM": 31,
+      "SSM": 30
+    },
+    "archive_matches": {
+      "SSM": {
+        "doi": "10.6084/m9.figshare.32749864.v1",
+        "file_url": "https://ndownloader.figshare.com/files/65733445",
+        "bytes": 9978063897,
+        "directory_entries": 92,
+        "unique_svs_files": 30,
+        "svs_exact_key_matches_to_published_subtype": 30
+      },
+      "NM": {
+        "doi": "10.6084/m9.figshare.32748578.v1",
+        "file_url": "https://ndownloader.figshare.com/files/65725220",
+        "bytes": 8149150124,
+        "directory_entries": 94,
+        "unique_svs_files": 31,
+        "svs_exact_key_matches_to_published_subtype": 31
+      },
+      "LMM": {
+        "doi": "10.6084/m9.figshare.32748457.v1",
+        "file_url": "https://ndownloader.figshare.com/files/65724829",
+        "bytes": 5020738793,
+        "directory_entries": 55,
+        "unique_svs_files": 18,
+        "svs_exact_key_matches_to_published_subtype": 18
+      },
+      "ALM": {
+        "doi": "10.6084/m9.figshare.32749508.v1",
+        "file_url": "https://ndownloader.figshare.com/files/65731097",
+        "bytes": 1323845541,
+        "directory_entries": 13,
+        "unique_svs_files": 3,
+        "svs_exact_key_matches_to_published_subtype": 3
+      }
+    }
+  },
+  "pathdb_specimen_type_among_curated_slides": {
+    "normal_tissue": 2,
+    "tumor_tissue": 80
+  },
+  "curated_LMM_which_current_catalog_calls_normal_tissue": {
+    "n_slides": 2,
+    "n_patients": 1,
+    "published_subtypes": {
+      "LMM": 2
+    },
+    "current_disease_histology_field": {
+      "Malignant melanoma": 2
+    }
+  },
+  "sex_metadata": {
+    "known_mismatching_slides": 4,
+    "known_mismatching_patients": 1,
+    "table_1_vs_current_tcia_counts": [
+      {
+        "published": "Female",
+        "tcia": "Female",
+        "slides": 23
+      },
+      {
+        "published": "Female",
+        "tcia": "Not Reported",
+        "slides": 6
+      },
+      {
+        "published": "Male",
+        "tcia": "Female",
+        "slides": 4
+      },
+      {
+        "published": "Male",
+        "tcia": "Male",
+        "slides": 44
+      },
+      {
+        "published": "Male",
+        "tcia": "Not Reported",
+        "slides": 5
+      }
+    ],
+    "current_tcia_other_rows_for_mismatch_patient_have_recorded_values": [
+      "Female"
+    ]
+  },
+  "race_metadata": {
+    "known_mismatching_slides": 1,
+    "known_mismatching_patients": 1,
+    "table_1_vs_current_tcia_counts": [
+      {
+        "published": "Other",
+        "tcia": "White",
+        "slides": 1
+      },
+      {
+        "published": "White",
+        "tcia": "Not Reported",
+        "slides": 11
+      },
+      {
+        "published": "White",
+        "tcia": "White",
+        "slides": 70
+      }
+    ]
+  },
+  "as_printed_v11_full_denominator_statistics": {
+    "sex_Pearson_no_correction": {
+      "included": [
+        53,
+        29
+      ],
+      "excluded_full_denominator": [
+        183,
+        139
+      ],
+      "published_p": 0.19,
+      "computed_p": 0.20064628082632935,
+      "p_rounded_to_two_decimals": 0.2,
+      "fits_printed_p_by_varying_only_excluded_nonmissing_n_up_to_322": []
+    },
+    "race_two_sided_Fisher_exact": {
+      "included": [
+        81,
+        1
+      ],
+      "excluded_full_denominator": [
+        300,
+        22
+      ],
+      "published_p": 0.13,
+      "computed_p": 0.05945329701910799,
+      "p_rounded_to_two_decimals": 0.06,
+      "fits_printed_p_by_varying_only_excluded_nonmissing_n_up_to_322": []
+    }
+  }
+}
