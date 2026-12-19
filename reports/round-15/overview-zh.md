@@ -5,6 +5,7 @@
 | 工作线 | 公开记录与复算 | 出处与证据 |
 |---|---|---|
 | 肝癌仑伐替尼耐药 | HuH-7 的 8 个运行同时登记为短读长平台单端和约 929–1,037 碱基/spot，并带 ONT 文件别名。成瘤图的组间检验可复现，额外的剂量斜率诊断显示偏离单击模型；补表另有两处常规 Wald 组合差异。 | [原刊](https://doi.org/10.1038/s41392-024-01963-5) · [报告](hcc-lenvatinib-fit/report-zh.md) · [复算](hcc-lenvatinib-fit/results.json) |
+| 乳腺癌 PIK3CA 多中心影像模型 | 同名 TCGA 测试集的真实类别计数在三图中对调；外院同一病例集条件下 7/9 个模型–中心的准确率与敏感性、特异性和人数的恒等式分离。 | [原刊](https://doi.org/10.20892/j.issn.2095-3941.2025.0771) · [报告](pik3ca-reporting-audit/report-zh.md) · [复算](pik3ca-reporting-audit/results.json) |
 
 ## 证据边界
 

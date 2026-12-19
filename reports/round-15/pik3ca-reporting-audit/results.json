@@ -1,0 +1,1090 @@
+{
+  "source_sha256": {
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/PMC13059889.1.xml": "0fad3f637c164a90559e42ce1d9641670c8762aa080207196bb5af25c3814ef1",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/cbm-23-03-430-g002.jpg": "b595f9550b1fd910f12041daf98cec9b65c04bffef5a04fdb3cebf6714687fca",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/cbm-23-03-430-g003a.jpg": "e3db606d04f542081802fb8653814880590c66c472939a8c16b16d7a0b27ad9c",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/cbm-23-03-430-g003b.jpg": "b1a6751a4d3ae1fcbc167d2e42b97988ebdabaf4daa0287b520d59873385b7b1",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/cbm-23-03-430-g004a.jpg": "023ecbb308e7ebf2604414f2dfe0d3211e835f1cf4e83c314f1d4271cbffa929",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/cbm-23-03-430-g004b.jpg": "e384ed2e4fed0778a8d4d423245c1e2aa13d54d7eae63cf7b16760a4fb660c5b",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/cbm-23-03-430-g005a.jpg": "e8486a33c37da01e37c74c09d0ff55b571433e0b05cb44f6f5336776848e5c5f",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/cbm-23-03-430-g005b.jpg": "52a1b783d4ce08a679900fff9b489a9f32808f3023df4111b9d92ca5f003935b"
+  },
+  "table_1_true_wild_type_and_mutant": {
+    "TCGA test set": [
+      728,
+      319
+    ],
+    "HBMU": [
+      39,
+      31
+    ],
+    "CMU": [
+      26,
+      26
+    ],
+    "SCU": [
+      23,
+      21
+    ]
+  },
+  "tcga_patient_split": {
+    "figure_2_patient_n": [
+      742,
+      195,
+      110
+    ],
+    "figure_2_wsi_n": [
+      777,
+      225,
+      110
+    ],
+    "figure_2_patient_percent": [
+      70.869149952,
+      18.624641834,
+      10.506208214
+    ],
+    "methods_patient_percent": [
+      80,
+      10,
+      10
+    ],
+    "table_1_wild_type_and_mutant_n": [
+      728,
+      319
+    ],
+    "table_1_mutation_percent": 30.46800382,
+    "figure_3c_4c_5a_mutation_percent": [
+      67.272727273,
+      32.727272727,
+      32.727272727
+    ]
+  },
+  "external_table_4_denominator_comparisons": {
+    "reported_external_models_times_cohorts": 9,
+    "rows_failing_either_positive_class_within_printed_precision": [
+      "3D",
+      "4D",
+      "4E",
+      "4F",
+      "5B",
+      "5C",
+      "5D"
+    ],
+    "rows_failing_either_positive_class_with_up_to_0_005_per_metric": [
+      "4E",
+      "5C",
+      "5D"
+    ]
+  },
+  "auc_annotation_comparisons": {
+    "panels": 12,
+    "fold_min_max_equal_table_4_bootstrap_interval": [
+      "4C",
+      "4E",
+      "5A",
+      "5B",
+      "5C",
+      "5D"
+    ],
+    "all_five_match_four_equal_subdivisions_of_interval": [
+      "5A",
+      "5C",
+      "5D"
+    ]
+  },
+  "panels": {
+    "3C": {
+      "source": "cbm-23-03-430-g003a.jpg",
+      "model": "histopathology",
+      "cohort": "TCGA test set",
+      "true_wild_type_and_mutant": [
+        36,
+        74
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          28,
+          8
+        ],
+        [
+          32,
+          42
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.636363636,
+        "sen": 0.567567568,
+        "spec": 0.777777778,
+        "f1": 0.677419355
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.636363636,
+        "sen": 0.777777778,
+        "spec": 0.567567568,
+        "f1": 0.583333333
+      },
+      "table_4_point": {
+        "auc": 0.715,
+        "acc": 0.682,
+        "f1": 0.532,
+        "sen": 0.561,
+        "spec": 0.768
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.410628019,
+        0.420289855
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {},
+      "figure_auc_fold_1_to_5": [
+        0.706,
+        0.699,
+        0.716,
+        0.724,
+        0.738
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": false,
+      "table_4_auc_ci": [
+        0.655,
+        0.775
+      ],
+      "figure_auc_exact_table_4_interval_grid": false,
+      "figure_auc_endpoints_equal_table_4_ci": false,
+      "figure_auc_center_equals_table_4_auc": false,
+      "figure_auc_average_minus_table_4_auc": 0.0016,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "3D": {
+      "source": "cbm-23-03-430-g003b.jpg",
+      "model": "histopathology",
+      "cohort": "HBMU",
+      "true_wild_type_and_mutant": [
+        39,
+        31
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          29,
+          10
+        ],
+        [
+          16,
+          15
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.628571429,
+        "sen": 0.483870968,
+        "spec": 0.743589744,
+        "f1": 0.535714286
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.628571429,
+        "sen": 0.743589744,
+        "spec": 0.483870968,
+        "f1": 0.69047619
+      },
+      "table_4_point": {
+        "auc": 0.68,
+        "acc": 0.62,
+        "f1": 0.65,
+        "sen": 0.5,
+        "spec": 0.75
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.516,
+        0.524
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {
+        "mutant": {
+          "expected_acc": 0.639285714,
+          "published_minus_expected_acc": -0.019285714,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        },
+        "wild_type": {
+          "expected_acc": 0.610714286,
+          "published_minus_expected_acc": 0.009285714,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": true
+        }
+      },
+      "figure_auc_fold_1_to_5": [
+        0.66,
+        0.676,
+        0.681,
+        0.686,
+        0.701
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": false,
+      "table_4_auc_ci": [
+        0.54,
+        0.8
+      ],
+      "figure_auc_exact_table_4_interval_grid": false,
+      "figure_auc_endpoints_equal_table_4_ci": false,
+      "figure_auc_center_equals_table_4_auc": false,
+      "figure_auc_average_minus_table_4_auc": 0.0008,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "3E": {
+      "source": "cbm-23-03-430-g003b.jpg",
+      "model": "histopathology",
+      "cohort": "CMU",
+      "true_wild_type_and_mutant": [
+        26,
+        26
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          21,
+          5
+        ],
+        [
+          16,
+          10
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.596153846,
+        "sen": 0.384615385,
+        "spec": 0.807692308,
+        "f1": 0.487804878
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.596153846,
+        "sen": 0.807692308,
+        "spec": 0.384615385,
+        "f1": 0.666666667
+      },
+      "table_4_point": {
+        "auc": 0.68,
+        "acc": 0.6,
+        "f1": 0.5,
+        "sen": 0.4,
+        "spec": 0.8
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.4975,
+        0.5025
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {
+        "mutant": {
+          "expected_acc": 0.6,
+          "published_minus_expected_acc": 0.0,
+          "consistent_at_display_precision": true,
+          "consistent_allowing_half_a_percentage_point_per_metric": true
+        },
+        "wild_type": {
+          "expected_acc": 0.6,
+          "published_minus_expected_acc": 0.0,
+          "consistent_at_display_precision": true,
+          "consistent_allowing_half_a_percentage_point_per_metric": true
+        }
+      },
+      "figure_auc_fold_1_to_5": [
+        0.663,
+        0.672,
+        0.68,
+        0.688,
+        0.698
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": false,
+      "table_4_auc_ci": [
+        0.55,
+        0.81
+      ],
+      "figure_auc_exact_table_4_interval_grid": false,
+      "figure_auc_endpoints_equal_table_4_ci": false,
+      "figure_auc_center_equals_table_4_auc": true,
+      "figure_auc_average_minus_table_4_auc": 0.0002,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "3F": {
+      "source": "cbm-23-03-430-g003b.jpg",
+      "model": "histopathology",
+      "cohort": "SCU",
+      "true_wild_type_and_mutant": [
+        23,
+        21
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          18,
+          5
+        ],
+        [
+          13,
+          8
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.590909091,
+        "sen": 0.380952381,
+        "spec": 0.782608696,
+        "f1": 0.470588235
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.590909091,
+        "sen": 0.782608696,
+        "spec": 0.380952381,
+        "f1": 0.666666667
+      },
+      "table_4_point": {
+        "auc": 0.67,
+        "acc": 0.59,
+        "f1": 0.48,
+        "sen": 0.38,
+        "spec": 0.78
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.4725,
+        0.4775
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {
+        "mutant": {
+          "expected_acc": 0.589090909,
+          "published_minus_expected_acc": 0.000909091,
+          "consistent_at_display_precision": true,
+          "consistent_allowing_half_a_percentage_point_per_metric": true
+        },
+        "wild_type": {
+          "expected_acc": 0.570909091,
+          "published_minus_expected_acc": 0.019090909,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        }
+      },
+      "figure_auc_fold_1_to_5": [
+        0.65,
+        0.66,
+        0.671,
+        0.681,
+        0.692
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": false,
+      "table_4_auc_ci": [
+        0.52,
+        0.82
+      ],
+      "figure_auc_exact_table_4_interval_grid": false,
+      "figure_auc_endpoints_equal_table_4_ci": false,
+      "figure_auc_center_equals_table_4_auc": false,
+      "figure_auc_average_minus_table_4_auc": 0.0008,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "4C": {
+      "source": "cbm-23-03-430-g004a.jpg",
+      "model": "clinical",
+      "cohort": "TCGA test set",
+      "true_wild_type_and_mutant": [
+        74,
+        36
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          54,
+          20
+        ],
+        [
+          15,
+          21
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.681818182,
+        "sen": 0.583333333,
+        "spec": 0.72972973,
+        "f1": 0.545454545
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.681818182,
+        "sen": 0.72972973,
+        "spec": 0.583333333,
+        "f1": 0.755244755
+      },
+      "table_4_point": {
+        "auc": 0.694,
+        "acc": 0.619,
+        "f1": 0.674,
+        "sen": 0.57,
+        "spec": 0.732
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.691358025,
+        0.703703704
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {},
+      "figure_auc_fold_1_to_5": [
+        0.647,
+        0.67,
+        0.694,
+        0.72,
+        0.741
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": false,
+      "table_4_auc_ci": [
+        0.647,
+        0.741
+      ],
+      "figure_auc_exact_table_4_interval_grid": false,
+      "figure_auc_endpoints_equal_table_4_ci": true,
+      "figure_auc_center_equals_table_4_auc": true,
+      "figure_auc_average_minus_table_4_auc": 0.0004,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "4D": {
+      "source": "cbm-23-03-430-g004b.jpg",
+      "model": "clinical",
+      "cohort": "HBMU",
+      "true_wild_type_and_mutant": [
+        39,
+        31
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          26,
+          13
+        ],
+        [
+          13,
+          18
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.628571429,
+        "sen": 0.580645161,
+        "spec": 0.666666667,
+        "f1": 0.580645161
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.628571429,
+        "sen": 0.666666667,
+        "spec": 0.580645161,
+        "f1": 0.666666667
+      },
+      "table_4_point": {
+        "auc": 0.66,
+        "acc": 0.63,
+        "f1": 0.65,
+        "sen": 0.6,
+        "spec": 0.68
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.6125,
+        0.6375
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {
+        "mutant": {
+          "expected_acc": 0.644571429,
+          "published_minus_expected_acc": -0.014571429,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        },
+        "wild_type": {
+          "expected_acc": 0.635428571,
+          "published_minus_expected_acc": -0.005428571,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": true
+        }
+      },
+      "figure_auc_fold_1_to_5": [
+        0.58,
+        0.64,
+        0.66,
+        0.68,
+        0.74
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": false,
+      "table_4_auc_ci": [
+        0.56,
+        0.76
+      ],
+      "figure_auc_exact_table_4_interval_grid": false,
+      "figure_auc_endpoints_equal_table_4_ci": false,
+      "figure_auc_center_equals_table_4_auc": true,
+      "figure_auc_average_minus_table_4_auc": 0.0,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "4E": {
+      "source": "cbm-23-03-430-g004b.jpg",
+      "model": "clinical",
+      "cohort": "CMU",
+      "true_wild_type_and_mutant": [
+        26,
+        26
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          17,
+          9
+        ],
+        [
+          11,
+          15
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.615384615,
+        "sen": 0.576923077,
+        "spec": 0.653846154,
+        "f1": 0.6
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.615384615,
+        "sen": 0.653846154,
+        "spec": 0.576923077,
+        "f1": 0.62962963
+      },
+      "table_4_point": {
+        "auc": 0.64,
+        "acc": 0.6,
+        "f1": 0.62,
+        "sen": 0.58,
+        "spec": 0.65
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.7,
+        0.728571429
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {
+        "mutant": {
+          "expected_acc": 0.615,
+          "published_minus_expected_acc": -0.015,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        },
+        "wild_type": {
+          "expected_acc": 0.615,
+          "published_minus_expected_acc": -0.015,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        }
+      },
+      "figure_auc_fold_1_to_5": [
+        0.52,
+        0.59,
+        0.64,
+        0.69,
+        0.76
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": false,
+      "table_4_auc_ci": [
+        0.52,
+        0.76
+      ],
+      "figure_auc_exact_table_4_interval_grid": false,
+      "figure_auc_endpoints_equal_table_4_ci": true,
+      "figure_auc_center_equals_table_4_auc": true,
+      "figure_auc_average_minus_table_4_auc": 0.0,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "4F": {
+      "source": "cbm-23-03-430-g004b.jpg",
+      "model": "clinical",
+      "cohort": "SCU",
+      "true_wild_type_and_mutant": [
+        23,
+        21
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          15,
+          8
+        ],
+        [
+          8,
+          13
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.636363636,
+        "sen": 0.619047619,
+        "spec": 0.652173913,
+        "f1": 0.619047619
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.636363636,
+        "sen": 0.652173913,
+        "spec": 0.619047619,
+        "f1": 0.652173913
+      },
+      "table_4_point": {
+        "auc": 0.65,
+        "acc": 0.62,
+        "f1": 0.64,
+        "sen": 0.59,
+        "spec": 0.67
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.6125,
+        0.6375
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {
+        "mutant": {
+          "expected_acc": 0.631818182,
+          "published_minus_expected_acc": -0.011818182,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        },
+        "wild_type": {
+          "expected_acc": 0.628181818,
+          "published_minus_expected_acc": -0.008181818,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": true
+        }
+      },
+      "figure_auc_fold_1_to_5": [
+        0.56,
+        0.65,
+        0.74,
+        0.69,
+        0.61
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": false,
+      "table_4_auc_ci": [
+        0.53,
+        0.77
+      ],
+      "figure_auc_exact_table_4_interval_grid": false,
+      "figure_auc_endpoints_equal_table_4_ci": false,
+      "figure_auc_center_equals_table_4_auc": false,
+      "figure_auc_average_minus_table_4_auc": 0.0,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "5A": {
+      "source": "cbm-23-03-430-g005a.jpg",
+      "model": "mpm",
+      "cohort": "TCGA test set",
+      "true_wild_type_and_mutant": [
+        74,
+        36
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          57,
+          17
+        ],
+        [
+          14,
+          22
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.718181818,
+        "sen": 0.611111111,
+        "spec": 0.77027027,
+        "f1": 0.586666667
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.718181818,
+        "sen": 0.77027027,
+        "spec": 0.611111111,
+        "f1": 0.786206897
+      },
+      "table_4_point": {
+        "auc": 0.745,
+        "acc": 0.7,
+        "f1": 0.64,
+        "sen": 0.615,
+        "spec": 0.775
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.4625,
+        0.475
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {},
+      "figure_auc_fold_1_to_5": [
+        0.715,
+        0.73,
+        0.745,
+        0.76,
+        0.775
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": true,
+      "table_4_auc_ci": [
+        0.715,
+        0.775
+      ],
+      "figure_auc_exact_table_4_interval_grid": true,
+      "figure_auc_endpoints_equal_table_4_ci": true,
+      "figure_auc_center_equals_table_4_auc": true,
+      "figure_auc_average_minus_table_4_auc": 0.0,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "5B": {
+      "source": "cbm-23-03-430-g005a.jpg",
+      "model": "mpm",
+      "cohort": "HBMU",
+      "true_wild_type_and_mutant": [
+        39,
+        31
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          28,
+          11
+        ],
+        [
+          13,
+          18
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.657142857,
+        "sen": 0.580645161,
+        "spec": 0.717948718,
+        "f1": 0.6
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.657142857,
+        "sen": 0.717948718,
+        "spec": 0.580645161,
+        "f1": 0.7
+      },
+      "table_4_point": {
+        "auc": 0.695,
+        "acc": 0.645,
+        "f1": 0.66,
+        "sen": 0.575,
+        "spec": 0.74
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.56969697,
+        0.581818182
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {
+        "mutant": {
+          "expected_acc": 0.666928571,
+          "published_minus_expected_acc": -0.021928571,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        },
+        "wild_type": {
+          "expected_acc": 0.648071429,
+          "published_minus_expected_acc": -0.003071429,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": true
+        }
+      },
+      "figure_auc_fold_1_to_5": [
+        0.615,
+        0.665,
+        0.695,
+        0.725,
+        0.775
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": false,
+      "table_4_auc_ci": [
+        0.615,
+        0.775
+      ],
+      "figure_auc_exact_table_4_interval_grid": false,
+      "figure_auc_endpoints_equal_table_4_ci": true,
+      "figure_auc_center_equals_table_4_auc": true,
+      "figure_auc_average_minus_table_4_auc": 0.0,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "5C": {
+      "source": "cbm-23-03-430-g005b.jpg",
+      "model": "mpm",
+      "cohort": "CMU",
+      "true_wild_type_and_mutant": [
+        26,
+        26
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          20,
+          6
+        ],
+        [
+          13,
+          13
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.634615385,
+        "sen": 0.5,
+        "spec": 0.769230769,
+        "f1": 0.577777778
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.634615385,
+        "sen": 0.769230769,
+        "spec": 0.5,
+        "f1": 0.677966102
+      },
+      "table_4_point": {
+        "auc": 0.69,
+        "acc": 0.615,
+        "f1": 0.59,
+        "sen": 0.525,
+        "spec": 0.76
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.612765957,
+        0.621276596
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {
+        "mutant": {
+          "expected_acc": 0.6425,
+          "published_minus_expected_acc": -0.0275,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        },
+        "wild_type": {
+          "expected_acc": 0.6425,
+          "published_minus_expected_acc": -0.0275,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        }
+      },
+      "figure_auc_fold_1_to_5": [
+        0.61,
+        0.65,
+        0.69,
+        0.73,
+        0.77
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": true,
+      "table_4_auc_ci": [
+        0.61,
+        0.77
+      ],
+      "figure_auc_exact_table_4_interval_grid": true,
+      "figure_auc_endpoints_equal_table_4_ci": true,
+      "figure_auc_center_equals_table_4_auc": true,
+      "figure_auc_average_minus_table_4_auc": 0.0,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "5D": {
+      "source": "cbm-23-03-430-g005b.jpg",
+      "model": "mpm",
+      "cohort": "SCU",
+      "true_wild_type_and_mutant": [
+        23,
+        21
+      ],
+      "figure_matrix_true_rows_wild_type_then_mutant": [
+        [
+          17,
+          6
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "figure_metrics_mutant_positive": {
+        "acc": 0.636363636,
+        "sen": 0.523809524,
+        "spec": 0.739130435,
+        "f1": 0.578947368
+      },
+      "figure_metrics_wild_type_positive": {
+        "acc": 0.636363636,
+        "sen": 0.739130435,
+        "spec": 0.523809524,
+        "f1": 0.68
+      },
+      "table_4_point": {
+        "auc": 0.68,
+        "acc": 0.62,
+        "f1": 0.605,
+        "sen": 0.535,
+        "spec": 0.755
+      },
+      "table_4_positive_fraction_interval_from_acc_sen_spec": [
+        0.609090909,
+        0.618181818
+      ],
+      "table_4_cf_fixed_same_cohort_interpretations": {
+        "mutant": {
+          "expected_acc": 0.65,
+          "published_minus_expected_acc": -0.03,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        },
+        "wild_type": {
+          "expected_acc": 0.64,
+          "published_minus_expected_acc": -0.02,
+          "consistent_at_display_precision": false,
+          "consistent_allowing_half_a_percentage_point_per_metric": false
+        }
+      },
+      "figure_auc_fold_1_to_5": [
+        0.6,
+        0.64,
+        0.68,
+        0.72,
+        0.76
+      ],
+      "figure_auc_five_exact_arithmetic_grid_points": true,
+      "table_4_auc_ci": [
+        0.6,
+        0.76
+      ],
+      "figure_auc_exact_table_4_interval_grid": true,
+      "figure_auc_endpoints_equal_table_4_ci": true,
+      "figure_auc_center_equals_table_4_auc": true,
+      "figure_auc_average_minus_table_4_auc": 0.0,
+      "figure_auc_no_ties_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "figure_auc_half_pair_lattice_consistent_given_figure_margins": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  }
+}
