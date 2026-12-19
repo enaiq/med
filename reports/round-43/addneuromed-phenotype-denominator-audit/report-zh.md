@@ -44,6 +44,8 @@ diff -u results.json reread.json
 
 [原件、SHA-256 与页码](sources.json) · [主图逐格数值](published-correlations.tsv) · [复算结果](results.json) · [查重范围](prior-checks.json)。证据采用公开论文、原生图像和附录的聚合读数，查重覆盖本库相应公开树、Blacklight、Metascience 与出版勘误索引。
 
+[补核：WGCNA 教程调用的合成对照](pairwise-addendum/wgcna-addendum-zh.md)。
+
 ## 解释边界
 
 分母冲突针对论文所写的普通 Pearson 检验及公开有效病例上限。若另有表型插补、重复访视记录或不同权重，需由原作者说明其样本定义与计算；Methods 在此明确说明组学缺失值的处理，MRI 和认知分母以 Table 1 为公开依据。读图并不认定具体的程序调用或作者意图。疾病诊断、混合组、各方向的特征保存以及临床相关须分别核实。样本并集的算术不证明 ART 与发现集合实际共享病例；总数 586 也可能专指两个发现组学。原病例资料受许可限制；本核查没有取得或发布病例级记录。
