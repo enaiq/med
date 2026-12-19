@@ -7,6 +7,7 @@
 | [dMMR 结直肠癌新辅助免疫](dmmr-neoadjuvant-response/report-zh.md) | 国内共识把 12/20 结肠 pCR 写入直肠癌；核对两项信迪利单抗试验及 AZUR-1 的早期反应与持续缓解分母。 |
 | [鼻咽癌蛋白亚型与生存](npc-proteomic-subtype-survival-audit/report-zh.md) | 发现队列图分母比状态完整记录多四条；外验表的日/月与在险格核对，明确公开时间粒度的影响。 |
 | [PACA-AU 胰腺癌表达谱系](paca-au/REPORT.md) | 训练对象含两种表达测量共有的 77 位供者；限定癌种母档和测试规模给出重合边界，再现单列去除对选模的影响。 |
+| [带状疱疹疫苗与痴呆](zoster-dementia-estimands/report-zh.md) | 两部国内共识混用资格、接种和延迟时间；公开模型复现 9.75 天队列差及 164 天重标；原疫苗表四行效应复算不闭合。 |
 
 ## 证据边界
 
