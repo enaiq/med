@@ -1,0 +1,38 @@
+{
+  "guidelines": {
+    "example_attenuation_HU": {"unenhanced":50,"enhanced":100,"delayed":65},
+    "washout_threshold_pct":{"absolute":60,"relative":40},
+    "localization":[["China",310,"一.1和一.2、二.1"],["China",311,"三.2和三.3"],["ESE","G5–G6","Table 1"],["ESE","G25","R.4.3–4.5"],["CUA","14–17","Imaging and laboratory evaluation"]]
+  },
+  "fan": {
+    "N_CT":19004,"N_detected":939,"N_incidental":191,
+    "laterality":{"left":110,"right":63,"bilateral":18},
+    "imaging":[["Adenoma",147,70.3],["Pheochromocytoma",24,11.5],["Cyst",13,6.2],["Myelolipoma",8,3.8],["Carcinoma",5,2.4],["Metastasis",1,0.5],["Other",11,5.3]],
+    "prose_adenomas":140,
+    "endocrine":[["Nonfunctioning",34,44.7],["Pheochromocytoma",17,22.4],["Primary aldosteronism",7,9.2],["Subclinical Cushing's syndrome",5,6.6],["Indeterminate",13,17.1]],
+    "N_endocrine":76
+  },
+  "liu": {
+    "total":493,"incidental":289,"surgery":440,
+    "strata":{"function":[264,229],"behavior":[348,145]},
+    "diameter":{"reported":[69.35,27.64],"function":[[68.33,25.61],[70.51,29.87]],"behavior":[[67.12,26.69],[73.85,29.84]],"P":[0.389,0.019],"decimals":2},
+    "age":{"reported":[47.7,14.3],"function":[[47.9,14.1],[47.7,14.5]],"behavior":[[47.2,14.3],[49.2,14.4]],"P":[0.883,0.156],"decimals":1},
+    "table2_matrix_columns":"total, functional, nonfunctional, benign, malignant",
+    "table2_matrix":[[173,173,0,112,61],[54,54,0,34,20],[3,3,0,0,3],[13,13,0,13,0],[38,10,28,0,38],[10,10,0,10,0],[1,1,0,1,0],[51,0,51,51,0],[46,0,46,46,0],[31,0,31,31,0],[21,0,21,21,0],[20,0,20,20,0],[20,0,20,0,20],[2,0,2,0,2],[1,0,1,0,1],[9,0,9,9,0]]
+  },
+  "jing":{
+    "annals_figure1_invited":28046,"annals_figure1_exclusions":[2644,45,1],
+    "annals_figure2_each_age_total_numerator_denominator":[[1,484],[13,4571],[38,5728],[118,7338],[97,4576],[84,2659]],
+    "annals_or_registry_screened":25356,"two_chinese_proceedings_screened":25456,
+    "detected":351,"adenomas":337,"other_benign":14,"not_evaluated_among_adenomas":125,
+    "adenoma_endocrine":[147,40,25],
+    "registry_actual_dates":["2020-11-20","2021-11-30"],"paper_calendar_month_limit_sensitivity":["2020-11-01","2021-11-30"],
+    "additional_official_weekend_workdays_in_registry_window_2021":["2021-02-07","2021-02-20","2021-04-25","2021-05-08","2021-09-18","2021-09-26","2021-10-09"]
+  },
+  "endocrine_2026":{
+    "order":"bilateral, unilateral",
+    "all":[32,319],"declined":[7,118],"fig1_remaining":[25,201],
+    "nonfunctioning":[12,135],"cortisol":[5,35],"aldosterone":[5,20],"figure_comparison_control_other":[3,1],
+    "abstract_p":{"comparison_control":0.004,"cortisol":0.464,"aldosterone":0.168}
+  }
+}
