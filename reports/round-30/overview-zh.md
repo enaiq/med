@@ -4,7 +4,7 @@
 
 | 专题 | 主要事实 |
 | --- | --- |
-| [TransCell 交叉验证](transcell-cross-validation-audit/report-zh.md) | 突变基准先用全样本标签筛特征，再切测试折；六类基准公开脚本在各折继续训练同一编码器。 |
+| [TransCell 交叉验证](transcell-cross-validation-audit/report-zh.md) | 突变基准先用全样本标签筛特征，再切测试折；六类基准公开脚本在各折继续训练同一编码器；[前瞻补件](transcell-cross-validation-audit/prospective-addendum-zh.md)给出零输入基准。 |
 | [脑淀粉样血管病诊断](caa-boston2-reference/report-zh.md) | 同文 CT 高风险分级由全样本重建 21 人，112 人子集图反推 28 人；另复得随访分母及尸检区间。 |
 | [COMPASSION-16 宫颈癌试验](compassion16-cervical-chain/report-zh.md) | 国内综述列重度治疗相关不良事件 65.8%，原试验实验臂 82.3%；另核同截点生存率及亚组分母。 |
 | [唾液腺腺样囊性癌](acc-lineage/report-zh.md) | 两条随访曲线跨出所列手术窗口；另有转移分母差异，26 份“RNA测序”依原档重建为 18 份 DNA 与 8 份 RNA 芯片。 |

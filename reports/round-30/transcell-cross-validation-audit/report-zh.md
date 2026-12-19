@@ -39,6 +39,10 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONWARNINGS=ignore python verify.py 
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONWARNINGS=ignore python verify.py --source-dir /path/to/frozen-sources | cmp - results.json
 ```
 
+## 补件
+
+[前瞻细胞系零输入基准](prospective-addendum-zh.md)用 19Q3 旧数据的固定逐基因均值比较条件性重建的 36 项候选。
+
 ## 证据边界
 
 公开脚本和汇总输出形成可追查的代码路径与数值指纹。未取得历史执行日志及每个测量项完整的原训练矩阵，无法确认某次历史运行曾用额外初始化或折内筛选，也不能将合成 AUC 降幅外推至真实数据。上例 1,210 是主文表达数据规模，特定测量项经缺失过滤后的实际分母另计；即使最初表达矩阵无监督预训练见到全部细胞，也与这里识别的监督标签跨界属于两类问题。源码和汇总结果未验证网站实际门槛或服务端指标，外部转录组/蛋白质数据的细胞系身份重合也需逐样本映射。本报告复核评估独立性与统计口径，不推断作者动机。
