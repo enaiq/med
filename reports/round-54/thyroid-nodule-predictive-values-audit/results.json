@@ -1,0 +1,513 @@
+{
+  "paper_and_code": {
+    "amendment_scope": "iProX accession only: IPX0001444000",
+    "published_FNA_text": [
+      294,
+      250,
+      92,
+      71,
+      80,
+      87
+    ],
+    "published_Bethesda_III_IV_text": [
+      74,
+      59,
+      85,
+      70,
+      73,
+      83
+    ],
+    "published_feature_selection_A_B_counts": [
+      386,
+      193
+    ],
+    "published_weight_training_and_internal_holdout": [
+      463,
+      116
+    ],
+    "external_code_fits_normalizer_from_discovery": true,
+    "public_metrics_code_lines": [
+      10,
+      15,
+      23,
+      35
+    ],
+    "public_training_runner_lines": [
+      75,
+      76,
+      227,
+      237,
+      238
+    ]
+  },
+  "six_nodule_sets": {
+    "Discovery": {
+      "n": 579,
+      "labelled_malignant": 194,
+      "labelled_benign": 385,
+      "TP": 181,
+      "FN": 13,
+      "TN": 347,
+      "FP": 38,
+      "nodule_accuracy": 0.9119170984455959,
+      "sensitivity": 0.9329896907216495,
+      "specificity": 0.9012987012987013,
+      "correct_PPV_M_positive": 0.8264840182648402,
+      "correct_NPV_M_positive": 0.9638888888888889,
+      "auc_from_S3_benign_score_reversed_to_malignant": 0.9408689248895434,
+      "correct_PPV_Wilson95_nodule_independence": [
+        77.08,
+        87.09
+      ],
+      "correct_NPV_Wilson95_nodule_independence": [
+        93.92,
+        97.88
+      ],
+      "S4_rows_with_reversed_label_and_recreated_CI": {
+        "PPV": {
+          "published_value": 96.39,
+          "true_measure_for_malignant_positive": "NPV",
+          "success_and_conditional_denominator": [
+            347,
+            360
+          ],
+          "published_Wilson95": [
+            94.52,
+            97.62
+          ],
+          "correct_conditional_Wilson95": [
+            93.92,
+            97.88
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            558,
+            579
+          ]
+        },
+        "NPV": {
+          "published_value": 82.65,
+          "true_measure_for_malignant_positive": "PPV",
+          "success_and_conditional_denominator": [
+            181,
+            219
+          ],
+          "published_Wilson95": [
+            79.44,
+            85.59
+          ],
+          "correct_conditional_Wilson95": [
+            77.08,
+            87.09
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            479,
+            579
+          ]
+        }
+      }
+    },
+    "Retrospective_Test": {
+      "n": 288,
+      "labelled_malignant": 144,
+      "labelled_benign": 144,
+      "TP": 121,
+      "FN": 23,
+      "TN": 135,
+      "FP": 9,
+      "nodule_accuracy": 0.8888888888888888,
+      "sensitivity": 0.8402777777777778,
+      "specificity": 0.9375,
+      "correct_PPV_M_positive": 0.9307692307692308,
+      "correct_NPV_M_positive": 0.8544303797468354,
+      "auc_from_S3_benign_score_reversed_to_malignant": 0.9362220293209876,
+      "correct_PPV_Wilson95_nodule_independence": [
+        87.37,
+        96.32
+      ],
+      "correct_NPV_Wilson95_nodule_independence": [
+        79.1,
+        90.1
+      ],
+      "S4_rows_with_reversed_label_and_recreated_CI": {
+        "PPV": {
+          "published_value": 85.44,
+          "true_measure_for_malignant_positive": "NPV",
+          "success_and_conditional_denominator": [
+            135,
+            158
+          ],
+          "published_Wilson95": [
+            80.87,
+            89.03
+          ],
+          "correct_conditional_Wilson95": [
+            79.1,
+            90.1
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            246,
+            288
+          ]
+        },
+        "NPV": {
+          "published_value": 93.08,
+          "true_measure_for_malignant_positive": "PPV",
+          "success_and_conditional_denominator": [
+            121,
+            130
+          ],
+          "published_Wilson95": [
+            89.52,
+            95.46
+          ],
+          "correct_conditional_Wilson95": [
+            87.37,
+            96.32
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            268,
+            288
+          ]
+        }
+      }
+    },
+    "Prospective_Test": {
+      "n": 294,
+      "labelled_malignant": 200,
+      "labelled_benign": 94,
+      "TP": 183,
+      "FN": 17,
+      "TN": 67,
+      "FP": 27,
+      "nodule_accuracy": 0.8503401360544217,
+      "sensitivity": 0.915,
+      "specificity": 0.7127659574468085,
+      "correct_PPV_M_positive": 0.8714285714285714,
+      "correct_NPV_M_positive": 0.7976190476190477,
+      "auc_from_S3_benign_score_reversed_to_malignant": 0.9278723404255319,
+      "correct_PPV_Wilson95_nodule_independence": [
+        81.94,
+        91.01
+      ],
+      "correct_NPV_Wilson95_nodule_independence": [
+        69.96,
+        86.96
+      ],
+      "S4_rows_with_reversed_label_and_recreated_CI": {
+        "PPV": {
+          "published_value": 79.76,
+          "true_measure_for_malignant_positive": "NPV",
+          "success_and_conditional_denominator": [
+            67,
+            84
+          ],
+          "published_Wilson95": [
+            74.98,
+            84.11
+          ],
+          "correct_conditional_Wilson95": [
+            69.96,
+            86.96
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            235,
+            294
+          ]
+        },
+        "NPV": {
+          "published_value": 87.14,
+          "true_measure_for_malignant_positive": "PPV",
+          "success_and_conditional_denominator": [
+            183,
+            210
+          ],
+          "published_Wilson95": [
+            82.76,
+            90.44
+          ],
+          "correct_conditional_Wilson95": [
+            81.94,
+            91.01
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            256,
+            294
+          ]
+        }
+      }
+    },
+    "Bethesda_III+IV": {
+      "n": 74,
+      "labelled_malignant": 47,
+      "labelled_benign": 27,
+      "TP": 40,
+      "FN": 7,
+      "TN": 19,
+      "FP": 8,
+      "nodule_accuracy": 0.7972972972972973,
+      "sensitivity": 0.851063829787234,
+      "specificity": 0.7037037037037037,
+      "correct_PPV_M_positive": 0.8333333333333334,
+      "correct_NPV_M_positive": 0.7307692307692307,
+      "auc_from_S3_benign_score_reversed_to_malignant": 0.8873128447596532,
+      "correct_PPV_Wilson95_nodule_independence": [
+        70.42,
+        91.3
+      ],
+      "correct_NPV_Wilson95_nodule_independence": [
+        53.92,
+        86.3
+      ],
+      "S4_rows_with_reversed_label_and_recreated_CI": {
+        "PPV": {
+          "published_value": 73.08,
+          "true_measure_for_malignant_positive": "NPV",
+          "success_and_conditional_denominator": [
+            19,
+            26
+          ],
+          "published_Wilson95": [
+            61.91,
+            81.77
+          ],
+          "correct_conditional_Wilson95": [
+            53.92,
+            86.3
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            54,
+            74
+          ]
+        },
+        "NPV": {
+          "published_value": 83.33,
+          "true_measure_for_malignant_positive": "PPV",
+          "success_and_conditional_denominator": [
+            40,
+            48
+          ],
+          "published_Wilson95": [
+            73.76,
+            90.47
+          ],
+          "correct_conditional_Wilson95": [
+            70.42,
+            91.3
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            62,
+            74
+          ]
+        }
+      }
+    },
+    "Bethesda_III": {
+      "n": 52,
+      "labelled_malignant": 30,
+      "labelled_benign": 22,
+      "TP": 24,
+      "FN": 6,
+      "TN": 14,
+      "FP": 8,
+      "nodule_accuracy": 0.7307692307692307,
+      "sensitivity": 0.8,
+      "specificity": 0.6363636363636364,
+      "correct_PPV_M_positive": 0.75,
+      "correct_NPV_M_positive": 0.7,
+      "auc_from_S3_benign_score_reversed_to_malignant": 0.8287878787878787,
+      "correct_PPV_Wilson95_nodule_independence": [
+        57.89,
+        86.75
+      ],
+      "correct_NPV_Wilson95_nodule_independence": [
+        48.1,
+        85.45
+      ],
+      "S4_rows_with_reversed_label_and_recreated_CI": {
+        "PPV": {
+          "published_value": 70.0,
+          "true_measure_for_malignant_positive": "NPV",
+          "success_and_conditional_denominator": [
+            14,
+            20
+          ],
+          "published_Wilson95": [
+            55.73,
+            80.09
+          ],
+          "correct_conditional_Wilson95": [
+            48.1,
+            85.45
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            36,
+            52
+          ]
+        },
+        "NPV": {
+          "published_value": 75.0,
+          "true_measure_for_malignant_positive": "PPV",
+          "success_and_conditional_denominator": [
+            24,
+            32
+          ],
+          "published_Wilson95": [
+            61.79,
+            84.77
+          ],
+          "correct_conditional_Wilson95": [
+            57.89,
+            86.75
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            39,
+            52
+          ]
+        }
+      }
+    },
+    "Bethesda_IV": {
+      "n": 22,
+      "labelled_malignant": 17,
+      "labelled_benign": 5,
+      "TP": 16,
+      "FN": 1,
+      "TN": 5,
+      "FP": 0,
+      "nodule_accuracy": 0.9545454545454546,
+      "sensitivity": 0.9411764705882353,
+      "specificity": 1.0,
+      "correct_PPV_M_positive": 1.0,
+      "correct_NPV_M_positive": 0.8333333333333334,
+      "auc_from_S3_benign_score_reversed_to_malignant": 0.9764705882352941,
+      "correct_PPV_Wilson95_nodule_independence": [
+        80.64,
+        100
+      ],
+      "correct_NPV_Wilson95_nodule_independence": [
+        43.65,
+        96.99
+      ],
+      "S4_rows_with_reversed_label_and_recreated_CI": {
+        "PPV": {
+          "published_value": 83.33,
+          "true_measure_for_malignant_positive": "NPV",
+          "success_and_conditional_denominator": [
+            5,
+            6
+          ],
+          "published_Wilson95": [
+            61.48,
+            92.69
+          ],
+          "correct_conditional_Wilson95": [
+            43.65,
+            96.99
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            18,
+            22
+          ]
+        },
+        "NPV": {
+          "published_value": 100.0,
+          "true_measure_for_malignant_positive": "PPV",
+          "success_and_conditional_denominator": [
+            16,
+            16
+          ],
+          "published_Wilson95": [
+            85.13,
+            100.0
+          ],
+          "correct_conditional_Wilson95": [
+            80.64,
+            100
+          ],
+          "unique_success_by_search_over_whole_cohort_n": [
+            22,
+            22
+          ]
+        }
+      }
+    }
+  },
+  "table_S4_matches": {
+    "full_count_row_cells": 30,
+    "full_count_mismatches": [
+      {
+        "set": "Bethesda_III+IV",
+        "printed_row": "Malignant nodules",
+        "printed_S4": 40,
+        "from_S3": 47
+      },
+      {
+        "set": "Bethesda_III+IV",
+        "printed_row": "Benign nodules",
+        "printed_S4": 19,
+        "from_S3": 27
+      },
+      {
+        "set": "Bethesda_III",
+        "printed_row": "Predict B/B",
+        "printed_S4": 16,
+        "from_S3": 14
+      },
+      {
+        "set": "Bethesda_IV",
+        "printed_row": "Predict M/M",
+        "printed_S4": 14,
+        "from_S3": 16
+      }
+    ],
+    "all_ppv_and_npv_rows_reversed": 12,
+    "predictive_intervals_reproduced_by_whole_N": 12,
+    "other_metric_intervals_proper_denominator": 24,
+    "control_max_abs_percentage_point_difference": 0.0
+  },
+  "whole_FNA_text_integer_enumeration": {
+    "S4_denominator_independent_integer_tables_meeting_first_metrics": 10,
+    "also_match_printed_PPV_then_NPV": 0,
+    "also_match_printed_PPV_NPV_if_swapped": 2
+  },
+  "aggregate_cohort_controls": {
+    "independent_surgical_pathology_control": {
+      "n_of_Bethesda_II_V_VI": 188,
+      "cytopathology_agrees": 154,
+      "model_agrees": 166
+    },
+    "historical_rate_reweighting_positive_control": {
+      "assumed_prevalence": 0.3,
+      "NPV_if_sensitivity_specificity_transport": 0.9513763515021199
+    },
+    "S1_public_key_counts": {
+      "Discovery": {
+        "nodule_rows": 579,
+        "distinct_open_Centers_PatientID_keys": 579
+      },
+      "Retrospective_Test": {
+        "nodule_rows": 288,
+        "distinct_open_Centers_PatientID_keys": 288
+      },
+      "Prospective_Test": {
+        "nodule_rows": 294,
+        "distinct_open_Centers_PatientID_keys": 294
+      }
+    },
+    "S3_exact_open_Hospital_PatientID_within_counts": {
+      "Discovery": 579,
+      "Retrospective_Test": 288,
+      "Prospective_Test": 294
+    },
+    "S3_exact_open_key_intersections": {
+      "Discovery__Retrospective_Test": 0,
+      "Discovery__Prospective_Test": 0,
+      "Retrospective_Test__Prospective_Test": 0
+    },
+    "reported_participant_counts_distinct_from_nodule_counts": {
+      "Discovery": 578,
+      "Retrospective_Test": 271,
+      "Prospective_Test": 284
+    }
+  }
+}
