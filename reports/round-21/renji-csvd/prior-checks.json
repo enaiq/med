@@ -1,0 +1,163 @@
+{
+  "pr": {
+    "url": "https://pubpeer.com/v3/publications?devkey=PubMedChrome",
+    "dois": [
+      "10.1136/svn-2018-000209",
+      "10.1016/j.nicl.2019.101712",
+      "10.18632/aging.202438",
+      "10.3969/j.issn.2096-5516.2026.04.006",
+      "10.1038/nature04533"
+    ],
+    "result": {
+      "status": "good",
+      "feedbacks": [
+        {
+          "id": "10.1038/nature04533",
+          "title": "RETRACTED ARTICLE: A specific amyloid-β protein assembly in the brain impairs memory",
+          "total_comments": 30,
+          "url": "https://pubpeer.com/publications/8FF7E6996524B73ACB4A9EF5C0AACF"
+        }
+      ]
+    }
+  },
+  "co": {
+    "error": "<HTTPError 404: 'Not Found'>"
+  },
+  "rw": {
+    "url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv",
+    "rows": 74813,
+    "sha256": "42d1e52935f03ad6a6ffba7873a50587d25f0c9809dc7b5cb71ccef369741fee",
+    "hits": [
+      {
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory",
+        "Record ID": "54372",
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "RetractionDOI": "10.1038/nature04533",
+        "RetractionNature": "Expression of concern"
+      },
+      {
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory",
+        "Record ID": "54364",
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "RetractionDOI": "10.1038/s41586-024-07691-8",
+        "RetractionNature": "Retraction"
+      }
+    ]
+  },
+  "pm": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31338220,30772684,33535189&retmode=xml",
+    "rows": [
+      {
+        "pmid": "31338220",
+        "corrections": []
+      },
+      {
+        "pmid": "30772684",
+        "corrections": []
+      },
+      {
+        "pmid": "33535189",
+        "corrections": []
+      }
+    ]
+  },
+  "audits": {
+    "blacklight": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "rows": 500,
+      "direct_hits": {
+        "10.1136/svn-2018-000209": 0,
+        "10.1016/j.nicl.2019.101712": 0,
+        "10.18632/aging.202438": 0,
+        "10.3969/j.issn.2096-5516.2026.04.006": 0,
+        "NCT03544801": 0,
+        "NCT01334749": 0,
+        "PMC6378318": 0,
+        "PMC8064168": 0
+      },
+      "positive_control": {
+        "10.1371/journal.pone.0344573": 1
+      },
+      "cached_public_snapshot": false
+    },
+    "observatory_supp": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "rows": 26,
+      "direct_hits": {
+        "10.1136/svn-2018-000209": 0,
+        "10.1016/j.nicl.2019.101712": 0,
+        "10.18632/aging.202438": 0,
+        "10.3969/j.issn.2096-5516.2026.04.006": 0,
+        "NCT03544801": 0,
+        "NCT01334749": 0,
+        "PMC6378318": 0,
+        "PMC8064168": 0
+      },
+      "positive_control": {
+        "10.1038/s41586-022-05374-w": 1
+      },
+      "cached_public_snapshot": true
+    },
+    "observatory_rng": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "rows": 418,
+      "direct_hits": {
+        "10.1136/svn-2018-000209": 0,
+        "10.1016/j.nicl.2019.101712": 0,
+        "10.18632/aging.202438": 0,
+        "10.3969/j.issn.2096-5516.2026.04.006": 0,
+        "NCT03544801": 0,
+        "NCT01334749": 0,
+        "PMC6378318": 0,
+        "PMC8064168": 0
+      },
+      "positive_control": {
+        "10.1038/s41467-024-50072-y": 1
+      },
+      "cached_public_snapshot": true
+    }
+  },
+  "checked_utc": "2026-12-19T04:34:09.006490+00:00",
+  "search_terms": [
+    "NCT01334749 Renji NCT03544801 MRI error correction PubPeer registry typo",
+    "10.18632/aging.202438 PubPeer correction Table 1 Table 3 SVD smoking diabetes NCT01334749",
+    "10.1016/j.nicl.2019.101712 PubPeer correction NCT01334749 Renji",
+    "10.3969/j.issn.2096-5516.2026.04.006 2018年12月 Feb date cognition correction PubPeer"
+  ],
+  "public_fulltext_repeated_id_crosscheck": {
+    "Europe_PMC_query": "NCT01334749 AND (Renji OR \"Shanghai Jiao Tong\")",
+    "Europe_PMC_count": 3,
+    "Europe_PMC_hits": [
+      {
+        "pmcid": "PMC8064168",
+        "doi": "10.18632/aging.202438",
+        "title": "Modified cerebral small vessel disease score is associated with vascular cognitive impairment after lacunar stroke."
+      },
+      {
+        "pmcid": "PMC6378318",
+        "doi": "10.1016/j.nicl.2019.101712",
+        "title": "Structural brain network measures are superior to vascular burden scores in predicting early cognitive impairment in post stroke patients with small vessel disease."
+      },
+      {
+        "pmcid": "PMC12181183",
+        "doi": "10.1177/23969873251345751",
+        "title": "11th European Stroke Organisation Conference Abstracts - 21-23 May 2025, Helsinki, Finland: Late Breaking Abstracts."
+      }
+    ],
+    "NCBI_PMC_query": "NCT01334749[All Fields] AND (Renji[All Fields] OR \"Shanghai Jiao Tong\"[All Fields])",
+    "NCBI_PMC_count": 3,
+    "NCBI_PMC_hits": [
+      "PMC12181183",
+      "PMC8064168",
+      "PMC6378318"
+    ],
+    "same_paragraph_links_renji_and_german_number": [
+      "PMC6378318",
+      "PMC8064168"
+    ],
+    "conference_abstract_collection_unrelated_cooccurrence": "PMC12181183"
+  }
+}
