@@ -1,0 +1,578 @@
+{
+  "schema": "med-evidence-1",
+  "audit_utc": "2026-12-19",
+  "registry_id": "ChiCTR-IPR-14005706",
+  "orientation": "For VD, A=with late pulses; B=omit late pulses. U is a one-sided 95% upper bound for A minus B for probability of 5-year EFS.",
+  "sources": {
+    "zh_primary": {
+      "doi": "10.3760/cma.j.cn112140-20220719-00895",
+      "landing": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112140-20220719-00895",
+      "issue": "https://cs.medjournals.cn/cn/toc/60479",
+      "nlm": "https://pubmed.ncbi.nlm.nih.gov/36207846/",
+      "location": "Chinese/English abstracts, 2022;60(10):1002–1010",
+      "status": "Publisher's article page is preview-only. The indexed abstract verifies the principal .05 statement and Ph+ test pair."
+    },
+    "nlm": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36207846,34329606,31944221,34478673&retmode=xml",
+      "sha256_at_read": "ad6d36126b534a50080b32652e300b5b28591291535567a6ce8d5d40772191ed",
+      "kind": "nlm",
+      "records": {
+        "31944221": [
+          "71.0%",
+          "48.9%",
+          "88.4%",
+          "69.2%",
+          "P = .005",
+          "26.4"
+        ],
+        "34329606": [
+          "6141",
+          "5054",
+          "0·024",
+          "0·055",
+          "85·7",
+          "84·0"
+        ],
+        "34478673": [
+          "Correction to Lancet Oncol"
+        ],
+        "36207846": [
+          "7 640",
+          "0.020",
+          "60.1%",
+          "39.4%",
+          "0.05 and 0.01",
+          "lower than"
+        ]
+      }
+    },
+    "zh_copy": {
+      "url": "https://www.sohu.com/a/602062888_121119113",
+      "sha256_at_read": "75693b2be0722163d34b88520335b1d30224c88e2f220ee32254789a9ac4fb19",
+      "kind": "html",
+      "anchors": [
+        "7 677",
+        "7 640",
+        "2021年8月30日",
+        "A组均进入B组",
+        "83.0%",
+        "80.6%",
+        "85.6%",
+        "81.4%",
+        "78.7%",
+        "84.2%",
+        "达沙替尼（Ph-I）",
+        "伊马替尼（Ph-D）"
+      ],
+      "location": "Attributed republication, methods §3 and results §3–4; not the publisher PDF"
+    },
+    "who": {
+      "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR-IPR-14005706",
+      "sha256_at_read": "9affcf603a062cf258acf94564c83027395866ffea1f1130646f40ddf6a64feb",
+      "kind": "html",
+      "anchors": [
+        "25 February 2019",
+        "2014-06-04",
+        "2015-01-01",
+        "VCR+Dex group:6000",
+        "imatinib vs. dasatinib:2000",
+        "Phase:",
+        "4",
+        "Low risk patients will be randomized",
+        "Intermediate and high risk patients will be randomized",
+        "25mg/m2",
+        "40mg/m2",
+        "Bone marrow morphology"
+      ],
+      "location": "WHO ICTRP mirror snapshot of ChiCTR",
+      "qa_sha256_additional_read": "1882080e0c236b99f04e5c78c625ebe6af2defcf4aa510e94e7d2d7b5013f245"
+    },
+    "lancet": {
+      "doi": "10.1016/S1470-2045(21)00328-4",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8416799.1/PMC8416799.1.xml",
+      "sha256": "e67f4511ddc2ed9b27143258f0f027c9401f4784e452cad0872ef4d0ae93ad99",
+      "kind": "xml",
+      "anchors": [
+        "6141",
+        "6108",
+        "5993",
+        "2923",
+        "2131",
+        "1442",
+        "1481",
+        "1071",
+        "1060",
+        "0.055",
+        "0.056",
+        "0.051",
+        "0.024",
+        "0.013",
+        "0.018",
+        "February 17, 2020",
+        "February 20, 2020"
+      ],
+      "landing": "https://www.sciencedirect.com/science/article/pii/S1470204521003284",
+      "location": "Accepted NIH manuscript; final abstract via NLM and final Research in Context via publisher"
+    },
+    "lancet_correction": {
+      "doi": "10.1016/S1470-2045(21)00476-9",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/34478673/",
+      "scope": "Indexed 2021 erratum, text unavailable in open sources checked; final abstract preserves decision numbers"
+    },
+    "bp_ph": {
+      "doi": "10.1001/jamaoncol.2019.5868",
+      "landing": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2758575",
+      "nlm": "https://pubmed.ncbi.nlm.nih.gov/31944221/",
+      "location": "Results/Study Population and Abstract: 4-year randomized contrast"
+    },
+    "protocol": {
+      "url": "https://cdn.jamanetwork.com/ama/content_public/journal/oncology/0/coi190104supp1_prod.pdf?Expires=2147483647&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA&Signature=sP0XMcpE4ZT0-h6UzWaaf0wuFLEXUgrUrLvMqKvuXoaD2S~hbgcUMmeX8Ydc0TuQaOAZmNJwLvjU56xb8DssqtnuBTUcak4DX4XyNAu1VqTIIu9X2qUEvg35MQ0ms7wbh5qCCC3W05GxDDX7ThMRUMwpnkniZPobVQOPA6ocuSsMmKlo3KyqNDbJhEh9AKtG6MY~1wHw4YppyajrxqSIbZTm-9BSQhX1rs9zyRF3q-5paMJyl2jPfG3QsWYbcWNTcvj-4ZahJ35KZRdtZvgl5LDbbeUBSUEDgDo3GhJRrBTUwNt7D1uck61Q48QNaKjK4OX0TQILi~7I8kmI126voA__",
+      "landing": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2758575#supplemental-tab",
+      "sha256": "a343a9251efe11d2a41d3b4b64b8719425be81b3d8b876b6873e6b2ac6612d1c",
+      "kind": "pdf",
+      "pageanchors": {
+        "1": [
+          "January 1, 2015",
+          "March 1, 2019"
+        ],
+        "6": [
+          "October 4, 2018",
+          "225 patients",
+          "randomization and treating all Ph+ ALL patients with dasatinib"
+        ],
+        "31": [
+          "1500 patients",
+          "less than 0.05",
+          "two-sided log-rank test",
+          "204 patients"
+        ],
+        "32": [
+          "0.01 significance level"
+        ]
+      },
+      "location": "JAMA Oncology Supplement 1, CCCG-ALL-2015 version 2019, §3.1 and §14"
+    },
+    "tcf": {
+      "doi": "10.1111/bjh.18437",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9649883.1/PMC9649883.1.xml",
+      "sha256": "90c357ca916ad29d9a1c3d2bc2ca01ad1ef9bd9250406d392ae9b82413479a37",
+      "kind": "xml",
+      "anchors": [
+        "Outcomes and serious adverse event",
+        "263",
+        "133",
+        "130",
+        "160",
+        "103",
+        "0.003",
+        "0.036",
+        "0.07",
+        "0.784",
+        "0.156",
+        "December 25, 2021",
+        "results and conclusions were consistent"
+      ],
+      "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9649883/",
+      "location": "Results/figure 1/figure 2A–D; Discussion"
+    },
+    "cn_review": {
+      "doi": "10.7499/j.issn.1008-8830.2211041",
+      "url": "https://www.zgddek.com/EN/article/downloadArticleFile.do?attachType=PDF&id=25699",
+      "sha256": "9978a3f5aa910c3e17273aac00eb8818343e93b7fa112e5db6e90997583d0692",
+      "kind": "pdf",
+      "pageanchors": {
+        "3": [
+          "82.8%",
+          "80.8%",
+          "90.1%",
+          "94.7%",
+          "89.2%",
+          "95.6%",
+          "差异均无统计学意义"
+        ],
+        "4": [
+          "非劣效研究",
+          "189 例",
+          "71.0%",
+          "48.9%"
+        ]
+      },
+      "landing": "https://www.zgddek.com/fileup/1008-8830/HTML/2023-4-344.htm",
+      "location": "Publication pages 346–347, §2.2 and §2.3"
+    },
+    "later_letter": {
+      "doi": "10.1097/CM9.0000000000003865",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13485849.1/PMC13485849.1.pdf",
+      "sha256": "866681108a9638852902296f20fdc22fbef2fd0a8ac221b83e19ef8beba9f3ca",
+      "kind": "pdf",
+      "pageanchors": {
+        "3": [
+          "without compromising event-free survival",
+          "we modified our 2020 study"
+        ]
+      },
+      "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13485849/",
+      "location": "Chinese Medical Journal issue 2026;139(16):2517–2519, online 2025-11-13, final discussion paragraph and ref. 8"
+    },
+    "plan2020_copy": {
+      "url": "https://download.s21i.co99.net/32190883/0/0/ABUIABA9GAAgn9WEsAYovMXCgQE.pdf?f=CCCG-ALL-2020%EF%BC%88%E7%99%BD%E8%A1%80%E7%97%85%EF%BC%89.pdf&v=1711352479",
+      "sha256": "8e58651df3c8aa7923f1d282031df76f6c976c1da05dba479cde8270a94f8798",
+      "kind": "pdf",
+      "pageanchors": {
+        "8": [
+          "中期分析结果表明",
+          "无论在低危",
+          "中危病人中",
+          "2020 年 XX 月 XX 日"
+        ],
+        "13": [
+          "2.9.12",
+          "第二阶段维持治疗不再给长春新碱和地塞米松"
+        ]
+      },
+      "location": "Public mirror marked first version 2020-06-01, ethics date placeholder; internal printed pages 3 & 8 (PDF pages 8 & 13); not proven to be final implementation"
+    },
+    "caca": {
+      "url": "https://wap.cacakp.com/appnews/detail/id/22675",
+      "sha256_at_read": "20f3657d84d60bcbe1bf05cbb86d7f95225e0ea4b462178299dde19b0a03f937",
+      "kind": "html",
+      "anchors": [
+        "取消2020方案低危组ALL7个周期",
+        "80.8-82.8%",
+        "71.0%",
+        "48.9%",
+        "P=0.007"
+      ],
+      "location": "China Anti-Cancer Association, 2024 discipline development report excerpt, pediatric ALL, references 89–91",
+      "qa_sha256_additional_read": "7da811c61967320e58b4ed62c77bc6c0d1ce0ed095396b45fef78545a20d3dab"
+    },
+    "blood": {
+      "doi": "10.1182/blood-2019-126219",
+      "landing": "https://ashpublications.org/blood/article/134/Supplement_1/828/427001/Effect-of-Dasatinib-Vs-Imatinib-in-the-Treatment",
+      "location": "2019 ASH abstract, same four-year EFS, with distinct log-rank and HR-associated P"
+    }
+  },
+  "registration": {
+    "who_snapshot_refresh": "2019-02-25",
+    "listed_registration": "2014-06-04",
+    "first_enrolment": "2015-01-01",
+    "phase": "4",
+    "protocols": [
+      {
+        "name": "low-risk VD",
+        "target": 6000
+      },
+      {
+        "name": "intermediate/high risk MTX",
+        "target": 6000
+      },
+      {
+        "name": "Ph+ and sensitive Ph-like TKI",
+        "target": 2000
+      }
+    ],
+    "published_amended_plan": {
+      "initial_date": "2015-01-01",
+      "amendment_date": "2019-03-01",
+      "version": "2019",
+      "vd_per_risk_stratum_n": 1500,
+      "vd_design": "ITT and U<0.05 on 5-year EFS",
+      "ph_target_n": 204,
+      "ph_design": "two-sided log-rank superiority",
+      "ph_interim_p": 0.01,
+      "ph_monitoring_stop_pdf_page": 6
+    }
+  },
+  "denominators": {
+    "full": {
+      "entered": 7677,
+      "removed": 37,
+      "analyzed": 7640,
+      "registered_diagnosis_window_ends": "2019-12-31",
+      "median_observed_followup_years": 3.5,
+      "window_note": "Year endpoint, not median follow-up; window and 37 from attributed reprint."
+    },
+    "vd": {
+      "registered": 6141,
+      "risk_misassignment_exclusions": 33,
+      "evaluable": 6108,
+      "evaluable_risk_counts": [
+        3177,
+        2805,
+        126
+      ],
+      "confirmed_remission": 5993,
+      "analysis_sets": {
+        "ITT_low": [
+          1442,
+          1481
+        ],
+        "ITT_ihr": [
+          1071,
+          1060
+        ],
+        "AT_low": [
+          1660,
+          1263
+        ],
+        "AT_ihr": [
+          1242,
+          889
+        ]
+      },
+      "actual_assignment_date_cut": "2020-02-20",
+      "interim": "2020-02-17",
+      "main_median_followup_alive_years": 3.7,
+      "cn_followup_substudy": "2021-08-30",
+      "cn_followup_full": "2021-08-31"
+    },
+    "tcf": {
+      "subset_parent_registrations": 7677,
+      "qualified_genotype": 384,
+      "pre_random_exclusion": 121,
+      "pre_random_exclusion_counts": [
+        74,
+        17,
+        10,
+        10,
+        5,
+        5
+      ],
+      "itt": [
+        133,
+        130
+      ],
+      "as_treated": [
+        160,
+        103
+      ],
+      "switched": 31,
+      "cut": "2021-12-25"
+    },
+    "ph": {
+      "parent_then": 5525,
+      "diagnosed": 225,
+      "declined": 35,
+      "died_before_treatment": 1,
+      "itt": [
+        92,
+        97
+      ],
+      "stopped": "2018-10-04",
+      "last_enrolment": "2018-09-18",
+      "jama_analysis_through": "2019-08-04",
+      "jama_median_followup_months": 26.4
+    }
+  },
+  "noninferiority": {
+    "margin": 0.05,
+    "rows": {
+      "lancet_lrit": {
+        "n": [
+          1442,
+          1481
+        ],
+        "ctrl": [
+          0.903,
+          0.884,
+          0.922
+        ],
+        "omit": [
+          0.902,
+          0.882,
+          0.922
+        ],
+        "u": 0.024,
+        "os_u": 0.018,
+        "logrank": 0.9,
+        "source": "Final Lancet abstract; main Results for OS"
+      },
+      "lancet_ihrit": {
+        "n": [
+          1071,
+          1060
+        ],
+        "ctrl": [
+          0.828,
+          0.8,
+          0.857
+        ],
+        "omit": [
+          0.808,
+          0.777,
+          0.84
+        ],
+        "u": 0.055,
+        "os_u": 0.013,
+        "logrank": 0.9,
+        "source": "Final Lancet abstract; main Results for OS"
+      },
+      "lancet_ihrit_accepted_abstract": {
+        "ctrl": [
+          0.828,
+          0.8,
+          0.856
+        ],
+        "omit": [
+          0.808,
+          0.777,
+          0.839
+        ],
+        "u": 0.055,
+        "source": "PMC NIH accepted manuscript Abstract"
+      },
+      "lancet_ihrat": {
+        "n": [
+          1242,
+          889
+        ],
+        "u": 0.051,
+        "os_u": 0.023,
+        "logrank": 0.5
+      },
+      "chinese_lrit": {
+        "n": [
+          1442,
+          1481
+        ],
+        "ctrl": [
+          0.901,
+          0.884,
+          0.919
+        ],
+        "omit": [
+          0.899,
+          0.882,
+          0.917
+        ],
+        "u_print": 0.02,
+        "u_decimals": 2,
+        "os_u": 0.01,
+        "source": "Abstract and attributed reprint body"
+      },
+      "chinese_ihrit": {
+        "n": [
+          1071,
+          1060
+        ],
+        "ctrl": [
+          0.83,
+          0.806,
+          0.856
+        ],
+        "omit": [
+          0.814,
+          0.787,
+          0.842
+        ],
+        "u_print": 0.05,
+        "u_decimals": 2,
+        "os_u": 0.01,
+        "logrank": 0.9,
+        "source": "Abstract and attributed reprint body; separate cutoff"
+      },
+      "tcf_itt": {
+        "n": [
+          133,
+          130
+        ],
+        "ctrl": [
+          0.901,
+          0.851,
+          0.954
+        ],
+        "omit": [
+          0.892,
+          0.841,
+          0.947
+        ],
+        "u": 0.07,
+        "os_u": 0.036,
+        "logrank": 0.784,
+        "source": "Figure 2 A/B and Results"
+      },
+      "tcf_at": {
+        "n": [
+          160,
+          103
+        ],
+        "ctrl": [
+          0.874,
+          0.824,
+          0.927
+        ],
+        "omit": [
+          0.932,
+          0.885,
+          0.982
+        ],
+        "u": 0.003,
+        "os_u": 0.01,
+        "logrank": 0.156,
+        "source": "Figure 2 C/D and Results"
+      }
+    }
+  },
+  "ph_check": {
+    "jama_horizon_years": 4,
+    "jama_efs": [
+      0.71,
+      0.489
+    ],
+    "jama_os": [
+      0.884,
+      0.692
+    ],
+    "jama_efs_logrank_p": 0.005,
+    "jama_os_logrank_p": 0.04,
+    "blood_efs_hr": 2.36,
+    "blood_efs_hr_ci": [
+      1.27,
+      4.4
+    ],
+    "blood_efs_hr_p": 0.007,
+    "cn_horizon_years": 5,
+    "cn_efs": [
+      0.601,
+      0.394
+    ],
+    "cn_efs_chisq": 5,
+    "cn_efs_chisq_dp": 2,
+    "cn_efs_p": 0.02,
+    "cn_os": [
+      0.744,
+      0.723
+    ],
+    "cn_os_chisq": 1.5,
+    "cn_os_p": 0.2
+  },
+  "originality": {
+    "searched": [
+      "Exact DOI/PMID and trial label plus correcting/notices.",
+      "Original Chinese titles and P/CI phrases in PubPeer/Retraction Watch public search; direct coverage may be incomplete.",
+      "Blacklight and two public Metascience DOI CSV snapshots."
+    ],
+    "added_work": "Cross-article propagation, strict threshold/rounding calibration, switching arithmetic and separating Ph+ superiority from VD non-inferiority.",
+    "existing_public_correction": "DOI 10.1016/S1470-2045(21)00476-9 for the Lancet Oncology original; registration and numeric abstract available."
+  },
+  "catalogs": {
+    "blacklight": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "field": "paper_link",
+      "n": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    "mo_rng": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "field": "doi",
+      "n": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"
+    },
+    "mo_supp": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "field": "doi",
+      "n": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"
+    }
+  }
+}
