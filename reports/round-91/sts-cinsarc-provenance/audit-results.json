@@ -1,0 +1,409 @@
+{
+  "bmc_2021_AB_overlap_min_max_if_subsets_of_archives": [
+    256,
+    286
+  ],
+  "endpoint_versions": {
+    "all_A_B_direct": {
+      "events_left_x_right": {
+        "missing": {
+          "missing": 0,
+          "no": 1,
+          "yes": 0
+        },
+        "no": {
+          "missing": 0,
+          "no": 178,
+          "yes": 6
+        },
+        "yes": {
+          "missing": 0,
+          "no": 3,
+          "yes": 115
+        }
+      },
+      "pairs": 303,
+      "time_complete_pairs": 302,
+      "time_exact": 20,
+      "time_median_absolute_difference": 0.023918549,
+      "time_within_0_01": 108
+    },
+    "all_B_C_pairs": {
+      "events_left_x_right": {
+        "missing": {
+          "missing": 0,
+          "no": 0,
+          "yes": 0
+        },
+        "no": {
+          "missing": 0,
+          "no": 50,
+          "yes": 1
+        },
+        "yes": {
+          "missing": 0,
+          "no": 0,
+          "yes": 44
+        }
+      },
+      "pairs": 95,
+      "time_complete_pairs": 95,
+      "time_exact": 90,
+      "time_median_absolute_difference": 0.0,
+      "time_within_0_01": 90
+    },
+    "candidate_A_B_direct": {
+      "events_left_x_right": {
+        "missing": {
+          "missing": 0,
+          "no": 0,
+          "yes": 0
+        },
+        "no": {
+          "missing": 0,
+          "no": 178,
+          "yes": 6
+        },
+        "yes": {
+          "missing": 0,
+          "no": 3,
+          "yes": 95
+        }
+      },
+      "pairs": 282,
+      "time_complete_pairs": 282,
+      "time_exact": 0,
+      "time_median_absolute_difference": 0.037289528,
+      "time_within_0_01": 88
+    },
+    "candidate_B_C_pairs": {
+      "events_left_x_right": {
+        "missing": {
+          "missing": 0,
+          "no": 0,
+          "yes": 0
+        },
+        "no": {
+          "missing": 0,
+          "no": 50,
+          "yes": 1
+        },
+        "yes": {
+          "missing": 0,
+          "no": 0,
+          "yes": 36
+        }
+      },
+      "pairs": 87,
+      "time_complete_pairs": 87,
+      "time_exact": 82,
+      "time_median_absolute_difference": 0.0,
+      "time_within_0_01": 82
+    }
+  },
+  "pcm_bounded_from_published_n_289_312_123": {
+    "AB_direct_overlap_min_max": [
+      282,
+      289
+    ],
+    "BC_explicit_pair_min_max": [
+      82,
+      95
+    ],
+    "documented_components_min_max": [
+      340,
+      360
+    ],
+    "triple_lower_bound": 52
+  },
+  "pcm_original_fields_risk_set_replay": {
+    "AB": 282,
+    "BC": 87,
+    "candidate_rule": "A and C require archived time > 0, B keep all archive rows",
+    "components": 355,
+    "early_event_fraction_full_B_zero_time": 0.067307692,
+    "high_risk_fraction": [
+      0.429065744,
+      0.493589744,
+      0.81300813
+    ],
+    "input_record_rows": 724,
+    "redundant_rows": 369,
+    "risk_sets": {
+      "GSE21050": {
+        "at_risk_all_with_numeric_time": [
+          309,
+          87,
+          28,
+          5,
+          0
+        ],
+        "axis_time_years": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "figure_equal_all_risk_times": false,
+        "figure_equal_candidate_risk_times": true,
+        "figure_total": [
+          289,
+          87,
+          28,
+          5,
+          0
+        ],
+        "selection_candidate_at_risk": [
+          289,
+          87,
+          28,
+          5,
+          0
+        ],
+        "selection_candidate_events": {
+          "no": 188,
+          "yes": 101
+        },
+        "selection_candidate_n": 289,
+        "source_all_numeric_time": 309,
+        "source_events": {
+          "missing": 1,
+          "no": 188,
+          "yes": 121
+        },
+        "source_time_positive": 289,
+        "source_zero_time_event_labels": {
+          "yes": 20
+        }
+      },
+      "GSE71118": {
+        "at_risk_all_with_numeric_time": [
+          312,
+          123,
+          51,
+          9
+        ],
+        "axis_time_years": [
+          0,
+          5,
+          10,
+          15
+        ],
+        "figure_equal_all_risk_times": true,
+        "figure_equal_candidate_risk_times": true,
+        "figure_total": [
+          312,
+          123,
+          51,
+          9
+        ],
+        "selection_candidate_at_risk": [
+          312,
+          123,
+          51,
+          9
+        ],
+        "selection_candidate_events": {
+          "no": 188,
+          "yes": 124
+        },
+        "selection_candidate_n": 312,
+        "source_all_numeric_time": 312,
+        "source_events": {
+          "no": 188,
+          "yes": 124
+        },
+        "source_time_positive": 291,
+        "source_zero_time_event_labels": {
+          "yes": 21
+        }
+      },
+      "GSE71119": {
+        "at_risk_all_with_numeric_time": [
+          136,
+          34,
+          14,
+          6,
+          2
+        ],
+        "axis_time_years": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "figure_equal_all_risk_times": false,
+        "figure_equal_candidate_risk_times": true,
+        "figure_total": [
+          123,
+          34,
+          14,
+          6,
+          2
+        ],
+        "selection_candidate_at_risk": [
+          123,
+          34,
+          14,
+          6,
+          2
+        ],
+        "selection_candidate_events": {
+          "no": 84,
+          "yes": 39
+        },
+        "selection_candidate_n": 123,
+        "source_all_numeric_time": 136,
+        "source_events": {
+          "no": 85,
+          "yes": 51
+        },
+        "source_time_positive": 123,
+        "source_zero_time_event_labels": {
+          "no": 1,
+          "yes": 12
+        }
+      }
+    },
+    "single_components": 64,
+    "triple": 78,
+    "twice_components": 213
+  },
+  "printed_roc_and_km": {
+    "liu_frontiers_figure1": {
+      "GSE21050": {
+        "auc_at_1_3_5": [
+          0.627,
+          0.589,
+          0.531
+        ],
+        "km_p": 0.014,
+        "panels": "N/O"
+      },
+      "GSE71118": {
+        "auc_at_1_3_5": [
+          0.623,
+          0.587,
+          0.553
+        ],
+        "km_p": 0.047,
+        "panels": "R/S"
+      }
+    },
+    "song_2021_table1": {
+      "GSE21050": 286,
+      "GSE71118": 289
+    },
+    "wang_pcm_figure_3": {
+      "p_rocs": {
+        "GSE21050": {
+          "auc_at_1_3_5": [
+            0.632,
+            0.608,
+            0.602
+          ],
+          "high_risk": [
+            124,
+            29,
+            12,
+            3,
+            0
+          ],
+          "low_risk": [
+            165,
+            58,
+            16,
+            2,
+            0
+          ],
+          "p_display": "0.0045",
+          "panels": "A/B",
+          "years": [
+            0,
+            5,
+            10,
+            15,
+            20
+          ]
+        },
+        "GSE71118": {
+          "auc_at_1_3_5": [
+            0.641,
+            0.616,
+            0.647
+          ],
+          "high_risk": [
+            154,
+            47,
+            21,
+            2
+          ],
+          "low_risk": [
+            158,
+            76,
+            30,
+            7
+          ],
+          "p_display": "<0.0001",
+          "panels": "C/D",
+          "years": [
+            0,
+            5,
+            10,
+            15
+          ]
+        },
+        "GSE71119": {
+          "auc_at_1_3_5": [
+            0.421,
+            0.501,
+            0.559
+          ],
+          "high_risk": [
+            100,
+            24,
+            11,
+            4,
+            1
+          ],
+          "low_risk": [
+            23,
+            10,
+            3,
+            2,
+            1
+          ],
+          "p_display": "0.025",
+          "panels": "E/F",
+          "years": [
+            0,
+            5,
+            10,
+            15,
+            20
+          ]
+        }
+      },
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12793454.1/pbaf027fig3.jpg"
+    }
+  },
+  "public_series_cardinality": {
+    "GSE21050": 310,
+    "GSE71118": 312,
+    "GSE71119": 136
+  },
+  "public_totals": {
+    "ABC_triple_components": 86,
+    "GSE71118_to_GSE21050_direct_reanalyses": 303,
+    "GSE71118_to_GSE71119_reciprocal_same_biospecimen": 95,
+    "components_at_documented_links": 360,
+    "sum_of_record_rows": 758
+  },
+  "raw_cel_spot": {
+    "byte_identical_uncompressed_pairs": 3,
+    "number_of_predefined_spot_pairs": 3,
+    "rule": "first, upper-middle, last of direct reanalyses in ascending GSE71118 GSM order"
+  }
+}
