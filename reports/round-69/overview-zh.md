@@ -9,6 +9,7 @@
 | [原发中枢神经系统淋巴瘤资料口径](pcnsl-provenance/report-zh.md) | 材料数与供者数、候选分型筛选、韦恩图和国内 Hans 分型逐项核查。 |
 | [胰腺囊性肿瘤模型统计口径](cbm-pancreatic-cyst-validation/REPORT.md) | 表 1 逐项符合指数化风险差而非常规未调整 OR；另核 CRP 分组和 MCHC 阈值。 |
 | [局限性前列腺癌的监测与终点分母](localized-prostate-monitoring/report-zh.md) | ProtecT 两事件人年行交换复现 18 格；T1c 亚组区间和 PIVOT 国内转引按原刊核对。 |
+| [乳腺 MRI 四幅模型曲线补证](breast-mri-four-curves/report-zh.md) | 同条件 288 个图面位置均相差至多 0.8 个百分点，错配曲线为独立对照。 |
 
 ## 证据边界
 
