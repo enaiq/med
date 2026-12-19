@@ -1,0 +1,239 @@
+{
+  "checked_utc_date": "2026-12-19",
+  "sources": [
+    {
+      "id": "cn-2026-jats",
+      "filename": "cns2026official.html",
+      "type": "jats_html",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn115354-20251113-00724",
+      "checks": [
+        {
+          "name": "official reference [128]",
+          "scope": "R128",
+          "tokens": [
+            "Cantuaria",
+            "10.1001/jamaoto.2023.3509"
+          ]
+        },
+        {
+          "name": "official reference [129]",
+          "scope": "R129",
+          "tokens": [
+            "Lin FR",
+            "ACHIEVE",
+            "10.1016/S0140-6736(23)01406-X"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn-2026-attributed-full-text",
+      "filename": "cns2026post.html",
+      "type": "html_all",
+      "url": "https://www.brainmed.com/info/detail?id=56904",
+      "checks": [
+        {
+          "name": "attributed republication; hearing loss paragraph",
+          "tokens": [
+            "阿尔茨海默病高危因素管理专家共识",
+            "使用助听器但有听力损失人群的痴呆发病风险(HR=1.06，95%CI：1.01~1.10)",
+            "未使用助听器但有听力损失人群(HR=1.20，95%CI：1.09~1.32)",
+            "痴呆高风险人群的效果更为突出[128-129]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantuaria-primary-nlm",
+      "filename": "pmid-38175662.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38175662&retmode=xml",
+      "checks": [
+        {
+          "name": "structured abstract: two exposure labels and hazard ratios",
+          "tokens": [
+            "573 088 persons",
+            "23 023 cases",
+            "Severe hearing loss in the better and worse ear",
+            "1.20 (95% CI, 1.09-1.32)",
+            "were not using hearing aids",
+            "1.20 (95% CI, 1.13-1.27)",
+            "1.06 (95% CI, 1.01-1.10)",
+            "10.1001/jamaoto.2023.3509"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "achieve-primary-nlm",
+      "filename": "pmid-37478886.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=37478886&retmode=xml",
+      "checks": [
+        {
+          "name": "structured abstract: endpoint, total, arms and interaction",
+          "tokens": [
+            "NCT03243422",
+            "238 [24%] from ARIC and 739 [76%] de novo",
+            "490 (50%)",
+            "487 (50%)",
+            "difference 0·002 [-0·077 to 0·081]",
+            "p=0·96",
+            "p interaction =0·010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "achieve-registry",
+      "filename": "achieve-registry.json",
+      "type": "registry",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03243422",
+      "checks": [
+        {
+          "name": "ClinicalTrials.gov identity and endpoint",
+          "tokens": [
+            "NCT03243422",
+            "2017-08-09",
+            "Change in Global Cognitive Function",
+            "3 years"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tsinghua-hospital-copy",
+      "filename": "tsinghua.html",
+      "type": "html_all",
+      "url": "https://www.btch.edu.cn/ksdh/ebyhtjwk/jkjy_ebhk/1eb259de867d4ed9b19964914f93b3b3.htm",
+      "checks": [
+        {
+          "name": "actual original publicity: date, 48 percent and reference 6",
+          "tokens": [
+            "2025-11-11",
+            "使用助听器可在3年内延缓48%的认知衰退[6]",
+            "越早配戴，效果越好",
+            "(ACHIEVE): a multicentre, randomised controlled trial",
+            "Lin FR, Pike JR, Albert MS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beijing-health-commission",
+      "filename": "beijingwjw.html",
+      "type": "html_all",
+      "url": "https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202511/t20251112_4278280.html",
+      "checks": [
+        {
+          "name": "government repost: publication date, byline source and 48% claim",
+          "tokens": [
+            "发布日期：2025-11-12",
+            "来源：北京清华长庚医院",
+            "使用助听器可在3年内延缓48%的认知衰退",
+            "越早配戴，效果越好"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choice-primary-nlm",
+      "filename": "pmid-42804222.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42804222&retmode=xml",
+      "checks": [
+        {
+          "name": "structured abstract: setting, primary and prespecified secondary outcomes",
+          "tokens": [
+            "703 randomized patients",
+            "610 (86.77%) completed the trial",
+            "CDR global score 1 or more",
+            "cognitive improvement (CDR = 0)",
+            "3.09%",
+            "4.74%",
+            "0.59",
+            "0.25-1.38",
+            "15.34%",
+            "2.36%",
+            "5.94",
+            "2.46-14.37",
+            "ChiCTR2000036139"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choice-sjtu-original",
+      "filename": "sjtu.html",
+      "type": "html_all",
+      "url": "https://www.shsmu.edu.cn/news/info/1005/31087.htm",
+      "checks": [
+        {
+          "name": "university report: main and secondary outcomes explicitly kept distinct",
+          "tokens": [
+            "703例轻度认知障碍",
+            "610例完成24个月随访",
+            "3.09% vs 4.74%",
+            "15.34%",
+            "2.36%",
+            "5.94"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blacklight-csv",
+      "filename": "blackcsv",
+      "type": "catalogue",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv"
+    },
+    {
+      "id": "handmer-catalogue",
+      "filename": "handmer",
+      "type": "catalogue",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "id": "metascience-catalogue",
+      "filename": "metascience",
+      "type": "catalogue",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
+    }
+  ],
+  "catalogue_queries": [
+    "10.3760/cma.j.cn115354-20251113-00724",
+    "10.1001/jamaoto.2023.3509",
+    "10.1016/S0140-6736(23)01406-X",
+    "10.1001/jamaneurol.2026.3395",
+    "NCT03243422",
+    "ChiCTR2000036139",
+    "Hearing Loss, Hearing Aid Use, and Risk of Dementia in Older Adults"
+  ],
+  "manual_sources": [
+    {
+      "id": "cantuaria-publisher",
+      "url": "https://jamanetwork.com/journals/jamaotolaryngology/fullarticle/2813302",
+      "locator": "Results/abstract and Table 4; distinct better-ear severe loss and no-hearing-aid exposure, same HR and two different CIs."
+    },
+    {
+      "id": "achieve-publisher",
+      "url": "https://www.sciencedirect.com/science/article/pii/S014067362301406X",
+      "locator": "Results; Figure 3 and accompanying text: prespecified ARIC and de novo cohorts, global-cognition SD effect estimates."
+    },
+    {
+      "id": "achieve-authors-subgroups",
+      "url": "https://alz-journals.onlinelibrary.wiley.com/doi/abs/10.1002/alz.083084",
+      "locator": "Author report of ARIC subgroup arms and the overall reference arms."
+    },
+    {
+      "id": "choice-publisher",
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2854483",
+      "locator": "Statistical Analysis; Table 2 footnotes and Sensitivity Analyses for 89 imputations, 4 carry-forwards, per-protocol counts, and source-adjusted estimates."
+    },
+    {
+      "id": "choice-protocol",
+      "url": "https://link.springer.com/article/10.1186/s13063-023-07813-z",
+      "locator": "Protocol Methods and Primary Outcome; CDR conversion."
+    }
+  ]
+}
