@@ -6,6 +6,7 @@
 | --- | --- |
 | [SYMBAD：痴呆激越试验的分母和转引](symbad-dementia-agitation/report-zh.md) | 中文刊本称每臂102例完成数据，12周实测为79与87；NIHR摘要与两家目录对调了主比较标签。 |
 | [帕金森病列线图：输入尺度与验证队列](parkinson-nomogram-units-validation/REPORT.md) | 瑞金报告的 CER 阈值按同量纲及样本标准差最多容纳2人，所列普通 OR 至少需要63人；所谓外验来自同源随机留出。 |
+| [骨髓瘤全国共识：PFS、TTNT 与 MRD](mm-mrd-endpoint-lineage/report-zh.md) | 全国共识将 POLLUX、CASTOR 的至下一次治疗时间列为无进展生存，并将一项维持期测序结果标为流式。 |
 
 ## 证据边界
 
