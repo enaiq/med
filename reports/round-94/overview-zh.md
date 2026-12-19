@@ -7,6 +7,7 @@
 | [AD2000 与国内指南疗程](ad2000-guideline-duration/report-zh.md) | 两版指南的比较时点及 NIHR 原有分母。 |
 | [附件肿物超声工作点](adnexal-roc-operating-points/REPORT.md) | 两张四格、原 ROC 及标准配对检验的范围。 |
 | [骨肉瘤 H&E 图块评测](osteosarcoma-confusion-provenance/report-zh.md) | 混淆图非整数／负值、评估分母及供者隔离。 |
+| [胸肺 NUT 癌证据谱系](nut-lineage/report-zh.md) | 胸水生存图注、检索分母及跨刊部位标签。 |
 
 ## 证据边界
 
