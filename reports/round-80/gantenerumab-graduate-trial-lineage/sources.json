@@ -1,0 +1,89 @@
+{
+  "capture_day_utc": "2026-12-19",
+  "artifacts": {
+    "I_us": {
+      "file": "gi.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03444870",
+      "locator": "Study identification, flow (global and China extension), registered week 116 CDR-SB outcome and risk sets",
+      "sha256": "1241cfad7fed4319b5d9acf4ee99ebc4da3d79b182a188924d96f26c136ed3ab"
+    },
+    "II_us": {
+      "file": "gii.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03443973",
+      "locator": "Study identification, preAssignmentDetails, flow, CDR-SB primary outcome and three safety transfers",
+      "sha256": "4886a69a576fa95d6ba935a0952dfe6887aa9991ec9667f69899359d1457b949"
+    },
+    "I_eu": {
+      "file": "gi-eu.html",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-001364-38/results",
+      "locator": "Result v1, NCT, worldwide/China numbers and both Week 116 CDR-SB outcomes",
+      "sha256": "44da360ec2c35a16575d8e639d9c5e7aee5484283f06c684eb7b384cd904cb09"
+    },
+    "II_eu": {
+      "file": "gii-eu.html",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-001365-24/results",
+      "locator": "Result v2, NCT, worldwide number, global Week 116 CDR-SB outcome",
+      "sha256": "de17e3a46bf5c848e20bc96c2b9dbada39b58605f331795b5753913cc86cfb62"
+    },
+    "I_protocol": {
+      "file": "gi-prot.pdf",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT03444870/Prot_000.pdf",
+      "locator": "PDF page 1, protocol v5 cover, a correct identification control",
+      "sha256": "1fb028dd9f2c409bac9a77e033b7fc7be0e17574be1ed9b01da3309855fb2ef3"
+    },
+    "II_protocol": {
+      "file": "gii-prot.pdf",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/73/NCT03443973/Prot_002.pdf",
+      "locator": "PDF pages 1 & 14, protocol v5 cover and amendment acceptance form with distinct NCT fields",
+      "sha256": "987481d45e0d390d279b58be5924cb733751e15c627a53521d3f2984380a5e8f"
+    },
+    "primary_article": {
+      "file": "grad-print.pdf",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10184309/1/nejmoa2304430.pdf",
+      "locator": "PDF pages 1, 6, 8, 10, 11; journal print deposited at UCL, Figure 1, clinical primary result and PET",
+      "sha256": "f8e5838bc6ddc3f27024fd89fc1b0dd88e44c1ed395302d8578215a1ceff0d71"
+    },
+    "china_authority": {
+      "file": "most-wn29922.html",
+      "url": "https://fuwu.most.gov.cn/html/tztg/xzxkzx/20230110/123124549.html",
+      "locator": "Public government list, GH6943 row, WN29922, Beijing Tiantan Hospital",
+      "sha256": "c8633c4d52b56c97ad44834ee64faedf224c32866ca3b16535eadfc1e52870be"
+    },
+    "china_biblio": {
+      "file": "cn-biblio.html",
+      "url": "https://www.alzcn.com/CN/Y2023/V6/I2/151",
+      "locator": "Journal bibliographic landing page; the independently located society full text is listed separately",
+      "sha256": "e74e3b3f566eb02f84e42fc6e2bf73e55c20a0d43bfbbc94349153f0c54f2c30"
+    },
+    "external_OLE_primary": {
+      "file": "delmar-roche.pdf",
+      "url": "https://medically.roche.com/content/dam/pdmahub/restricted/neurology/aaic-2022/AAIC-2022-presentation-delmar-using-an-external-control-to-contextualize-efficacy-data.pdf",
+      "locator": "AAIC 2022 sponsor/author presentation, PDF pages 10 (each filter count), 12–14 (clinical outcome, interpretation)",
+      "sha256": "35f03bb40c8eab65b1a3eed20fa1ce0ed08a22052434ab2dac1db0a0bacfc3bd"
+    },
+    "article_reference_49": {
+      "file": "klein36.html",
+      "url": "https://www.jpreventionalzheimer.com/4586-thirty-six-month-amyloid-positron-emission-tomography-results-show-continued-reduction-in-amyloid-burden-with-subcutaneous-gantenerumab.html",
+      "locator": "Original publisher, Results and Figure 1: follow-up PET subcohort",
+      "sha256": "bd6dbca5b540d23182febe145b25c14a25edb08d79b643f4659bf4533eca8324"
+    }
+  },
+  "manual_visible_checks": {
+    "domestic_section_4_1_and_reference_49": {
+      "url": "https://www.cjalz.com.cn/qkzz/2023/2023NDEQ/art/2023/art_5d873b33a5874b32bfa55bcd706d2006.html",
+      "locator": "Section heading 4.1 Gantenerumab and terminal bibliography [49].",
+      "observed": "77, 87, 430 appear in the external-control passage; the sentence concerning 3-year CDR-SB and other measures carries [49]; [49] names Klein's 36-month PET article. Publisher-indexed full text query 430名 + Gantenerumab治疗3年, and a second query Thirty-Six-Month + KLEIN.",
+      "availability": "Society publisher's visible indexed full-text, read separately; no byte snapshot from shell transport."
+    },
+    "publication_version": {
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2304430",
+      "locator": "Notes",
+      "observed": "Current journal notes an update on 2024-06-06; numbers in currently accessible Figure 1 and primary results are used."
+    },
+    "eudract_prior_version": {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-001365-24/results/historical/version/1",
+      "locator": "II v2 lists this historical result link with first-version date 2023-10-08.",
+      "availability": "Historical version URL observed in current v2 HTML; transport did not return its historical record, current findings limited to v2."
+    }
+  }
+}

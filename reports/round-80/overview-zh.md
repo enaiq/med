@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [卒中后三个月认知障碍模型](bengbu-psci-threshold-audit/report-zh.md) | 正式摘要和公开文本所列阈值指标的共享计数分母至少 288，高于验证组 145；原表 NIHSS 一行的 β 与 OR 方向相反。 |
+| [Gantenerumab 两项Ⅲ期登记与国内引文](gantenerumab-graduate-trial-lineage/report-zh.md) | 两项欧洲结果共用 I 的美国号，II 同一方案封面和签字页异号；国内综述把 77／87／430 人结果挂到另一 PET 论文。 |
 
 ## 证据边界
 
