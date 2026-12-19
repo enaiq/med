@@ -6,6 +6,7 @@
 | --- | --- |
 | [中国乳腺筛查文献的比较口径与临床分母](breast-screening-comparison/report-zh.md) | 可触及肿块良恶标签、三随机臂与配对比较、浸润癌分母 |
 | [上海 iNPH 人口外推与诊断共识引用](inph-prevalence-census/report-zh.md) | 核实六处累计年龄倒挂、56 格舍入指纹及患病率指标更名 |
+| [POUT 引文版本与国内队列的总生存和毒性表](pout-utuc-chain/report-zh.md) | 两项 HR 和区间错向、四格毒性分母及 DFS/OS 临界 P 值 |
 
 ## 证据边界
 
