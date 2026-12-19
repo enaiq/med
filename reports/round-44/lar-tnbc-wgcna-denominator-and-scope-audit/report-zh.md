@@ -33,6 +33,8 @@ diff -u results.json reread.json
 
 [原件与 SHA-256](sources.json) · [70 个公开汇总格](published-fig4h.tsv) · [复算结果](results.json) · [查重记录](prior-checks.json)。
 
+[补核：LAR-S 模型排序、风险阈值和分母方向](model-addendum/model-addendum-zh.md)。
+
 ## 解释边界
 
 有效样本量是给定普通双侧 Pearson 模型、展示精度和原标题下的反推，不是病例名单。其他亚型编码、分层、重复观测、插补和相异 P 值程序可以提出可核的替代解释，需逐格说明。显示的星级、模块成员或图版差异本身不证明人为修改，也不直接推翻未用这些模块重新拟合的预后或其他结论。本核查仅处理公开统计、图版和汇总样本量。
