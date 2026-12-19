@@ -1,0 +1,688 @@
+{
+  "Fan2026": {
+    "AUC_reported_uncorrected_and_10_fold": [
+      0.893,
+      0.873
+    ],
+    "alternative_single_cohort_pearson_controls_chi_P": {
+      "G3": [
+        40.70039530177224,
+        1.7745127640119705e-10
+      ],
+      "age_ge70": [
+        33.79408019127884,
+        6.126500567847988e-09
+      ],
+      "node_yes": [
+        16.455372510449962,
+        4.9808826203018504e-05
+      ],
+      "pT3_4": [
+        11.519748559455213,
+        0.0006886070315744246
+      ]
+    },
+    "denominator_sum": 251,
+    "enumerations_for_displayed_se_sp": [
+      [
+        [
+          103,
+          119
+        ]
+      ],
+      [
+        [
+          115,
+          132
+        ]
+      ]
+    ],
+    "n_total": 132,
+    "published_margins_events_A_S_G_L": [
+      32,
+      49,
+      47,
+      22
+    ],
+    "published_margins_no_recurrence_A_S_G_L": [
+      13,
+      66,
+      33,
+      11
+    ],
+    "recurrences": 49,
+    "same_rounded_five_year_number_equal_to_83_over_132_pct": 62.878787878787875,
+    "sharp_marginal_discrimination_and_threshold_checks": {
+      "AUC_twice_concordance_denominator": 8134,
+      "above_cut_lowest_probability": 0.5336988354329009,
+      "below_cut_highest_probability": 0.3516031059824349,
+      "compatible_AUC_numerator_twice_concordance": 7266,
+      "compatible_AUC_value": 0.8932874354561101,
+      "fixed_threshold_FP_count_range": [
+        0,
+        24
+      ],
+      "fixed_threshold_TP_count_range": [
+        30,
+        49
+      ],
+      "integer_optimisation_global_AUC_min_max": [
+        0.8234570936808459,
+        1.0
+      ],
+      "nominal_score_pattern_count": 16,
+      "patterns_called_positive_in_16": 5,
+      "positive_class_pattern_table_count": 170,
+      "strict_loglik_improvement_derivative_at_printed_fit_min_from_17": 0.09317437175431345
+    },
+    "threshold": 0.3536
+  },
+  "Fan2026_Wald_internal_control": {
+    "常量": {
+      "OR_from_beta": 0.005511050613703027,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": true,
+        "printed_P_matches_printed_Wald1": true,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": null,
+        "printed_upper_CI_matches_beta_SE_log_Wald": null
+      },
+      "p_from_point_beta_SE": 1.933378507623475e-11,
+      "p_from_printed_Wald1": 1.9079644946811536e-11,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        -5.201,
+        0.775,
+        45.063,
+        0.006,
+        null,
+        null,
+        "< 0.001"
+      ],
+      "wald_CI_from_beta_SE": [
+        0.001206571891300296,
+        0.02517187669113161
+      ],
+      "wald_chisq_from_point_beta_SE": 45.03708803329864
+    },
+    "年龄": {
+      "OR_from_beta": 5.685960122920831,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": true,
+        "printed_P_matches_printed_Wald1": true,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": true,
+        "printed_upper_CI_matches_beta_SE_log_Wald": true
+      },
+      "p_from_point_beta_SE": 2.573760379521786e-05,
+      "p_from_printed_Wald1": 2.5917102437476673e-05,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        1.738,
+        0.413,
+        17.696,
+        5.688,
+        2.531,
+        12.786,
+        "< 0.001"
+      ],
+      "wald_CI_from_beta_SE": [
+        2.530798522252052,
+        12.774680495180878
+      ],
+      "wald_chisq_from_point_beta_SE": 17.70922031553213
+    },
+    "淋巴结转移": {
+      "OR_from_beta": 13.599050851830924,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": true,
+        "printed_P_matches_printed_Wald1": true,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": true,
+        "printed_upper_CI_matches_beta_SE_log_Wald": true
+      },
+      "p_from_point_beta_SE": 3.2515309848755043e-09,
+      "p_from_printed_Wald1": 3.180633443321294e-09,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        2.61,
+        0.441,
+        35.07,
+        13.594,
+        5.731,
+        32.244,
+        "< 0.001"
+      ],
+      "wald_CI_from_beta_SE": [
+        5.729658227675611,
+        32.27665189127814
+      ],
+      "wald_chisq_from_point_beta_SE": 35.027072053311116
+    },
+    "病理分期": {
+      "OR_from_beta": 5.0480397519504905,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": true,
+        "printed_P_matches_printed_Wald1": true,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": true,
+        "printed_upper_CI_matches_beta_SE_log_Wald": true
+      },
+      "p_from_point_beta_SE": 0.003188058550542492,
+      "p_from_printed_Wald1": 0.0032031191237679377,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        1.619,
+        0.549,
+        8.688,
+        5.049,
+        1.72,
+        14.819,
+        "0.003"
+      ],
+      "wald_CI_from_beta_SE": [
+        1.7211277980439839,
+        14.805818235132094
+      ],
+      "wald_chisq_from_point_beta_SE": 8.696590256833918
+    },
+    "病理分级": {
+      "OR_from_beta": 7.235503862340522,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": true,
+        "printed_P_matches_printed_Wald1": true,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": true,
+        "printed_upper_CI_matches_beta_SE_log_Wald": true
+      },
+      "p_from_point_beta_SE": 5.564651382933887e-05,
+      "p_from_printed_Wald1": 5.559755905088152e-05,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        1.979,
+        0.491,
+        16.247,
+        7.236,
+        2.764,
+        18.944,
+        "< 0.001"
+      ],
+      "wald_CI_from_beta_SE": [
+        2.7639413421449035,
+        18.941254412192933
+      ],
+      "wald_chisq_from_point_beta_SE": 16.245332481614064
+    }
+  },
+  "Fan2026_incompatible_row_names_by_check": {
+    "printed_OR_matches_beta": [],
+    "printed_P_matches_beta_SE_Wald": [],
+    "printed_P_matches_printed_Wald1": [],
+    "printed_Wald_matches_beta_SE": [],
+    "printed_lower_CI_matches_beta_SE_log_Wald": [],
+    "printed_upper_CI_matches_beta_SE_log_Wald": []
+  },
+  "Tian2022": {
+    "AUC_paired_with_printed_interval": [
+      0.847,
+      0.805,
+      0.839
+    ],
+    "N_death_survival": [
+      52,
+      188
+    ],
+    "identical_CI_label_grade_and_location": [
+      1.87,
+      5.116
+    ],
+    "reported_Figure3_corrected_pAUC_labels_SP_SE": [
+      0.847,
+      0.79
+    ]
+  },
+  "Tian2022_Wald_tests": {
+    "年龄": {
+      "OR_from_beta": 1.8385918872918934,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": false,
+        "printed_P_matches_printed_Wald1": false,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": false,
+        "printed_upper_CI_matches_beta_SE_log_Wald": false
+      },
+      "p_from_point_beta_SE": 0.11745337087885757,
+      "p_from_printed_Wald1": 0.11759976591845431,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        0.609,
+        0.389,
+        2.449,
+        1.838,
+        1.524,
+        4.613,
+        "0.041"
+      ],
+      "wald_CI_from_beta_SE": [
+        0.8577642449934029,
+        3.9409664692208817
+      ],
+      "wald_chisq_from_point_beta_SE": 2.450955254062555
+    },
+    "术后未辅助化疗": {
+      "OR_from_beta": 1.4506329812931589,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": false,
+        "printed_P_matches_printed_Wald1": false,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": false,
+        "printed_upper_CI_matches_beta_SE_log_Wald": false
+      },
+      "p_from_point_beta_SE": 0.35477184848480875,
+      "p_from_printed_Wald1": 0.3548604894634808,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        0.372,
+        0.402,
+        0.856,
+        1.45,
+        0.984,
+        5.431,
+        "0.234"
+      ],
+      "wald_CI_from_beta_SE": [
+        0.6597425988430378,
+        3.1896319111510483
+      ],
+      "wald_chisq_from_point_beta_SE": 0.8563154377366895
+    },
+    "淋巴结转移": {
+      "OR_from_beta": 1.1399677813119904,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": false,
+        "printed_P_matches_printed_Wald1": false,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": false,
+        "printed_upper_CI_matches_beta_SE_log_Wald": false
+      },
+      "p_from_point_beta_SE": 0.8352785429230767,
+      "p_from_printed_Wald1": 0.83572527243636,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        0.131,
+        0.63,
+        0.043,
+        1.14,
+        1.045,
+        1.628,
+        "0.000"
+      ],
+      "wald_CI_from_beta_SE": [
+        0.33161609806553,
+        3.9187679669657802
+      ],
+      "wald_chisq_from_point_beta_SE": 0.04323759133282943
+    },
+    "病理分期": {
+      "OR_from_beta": 3.0771381716642967,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": false,
+        "printed_P_matches_printed_Wald1": false,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": false,
+        "printed_upper_CI_matches_beta_SE_log_Wald": false
+      },
+      "p_from_point_beta_SE": 0.024006318194728527,
+      "p_from_printed_Wald1": 0.02400875306878445,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        1.124,
+        0.498,
+        5.094,
+        3.078,
+        2.374,
+        6.012,
+        "0.000"
+      ],
+      "wald_CI_from_beta_SE": [
+        1.1594409342387852,
+        8.166676755922962
+      ],
+      "wald_chisq_from_point_beta_SE": 5.094175900388704
+    },
+    "肿瘤位置": {
+      "OR_from_beta": 3.336759078067415,
+      "flags": {
+        "printed_OR_matches_beta": false,
+        "printed_P_matches_beta_SE_Wald": false,
+        "printed_P_matches_printed_Wald1": false,
+        "printed_Wald_matches_beta_SE": false,
+        "printed_lower_CI_matches_beta_SE_log_Wald": false,
+        "printed_upper_CI_matches_beta_SE_log_Wald": false
+      },
+      "p_from_point_beta_SE": 0.19315719135053178,
+      "p_from_printed_Wald1": 0.0005797182596241305,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        1.205,
+        0.926,
+        11.84,
+        2.903,
+        1.87,
+        5.116,
+        "0.021"
+      ],
+      "wald_CI_from_beta_SE": [
+        0.5433907254941192,
+        20.489788696597472
+      ],
+      "wald_chisq_from_point_beta_SE": 1.6933710098008572
+    },
+    "肿瘤直径": {
+      "OR_from_beta": 1.640498239057044,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": false,
+        "printed_P_matches_printed_Wald1": false,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": false,
+        "printed_upper_CI_matches_beta_SE_log_Wald": false
+      },
+      "p_from_point_beta_SE": 0.5509176966956602,
+      "p_from_printed_Wald1": 0.551296306846972,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        0.495,
+        0.83,
+        0.355,
+        1.64,
+        1.321,
+        1.928,
+        "0.000"
+      ],
+      "wald_CI_from_beta_SE": [
+        0.32246195871772915,
+        8.345897553469447
+      ],
+      "wald_chisq_from_point_beta_SE": 0.355675714907824
+    },
+    "肿瘤等级": {
+      "OR_from_beta": 2.5472134577390078,
+      "flags": {
+        "printed_OR_matches_beta": true,
+        "printed_P_matches_beta_SE_Wald": false,
+        "printed_P_matches_printed_Wald1": false,
+        "printed_Wald_matches_beta_SE": true,
+        "printed_lower_CI_matches_beta_SE_log_Wald": false,
+        "printed_upper_CI_matches_beta_SE_log_Wald": false
+      },
+      "p_from_point_beta_SE": 0.014125017334779196,
+      "p_from_printed_Wald1": 0.014128626732148526,
+      "printed_beta_SE_Wald_OR_CI_P": [
+        0.935,
+        0.381,
+        6.022,
+        2.548,
+        1.87,
+        5.116,
+        "0.015"
+      ],
+      "wald_CI_from_beta_SE": [
+        1.2071397542784414,
+        5.374933909922502
+      ],
+      "wald_chisq_from_point_beta_SE": 6.022450933790758
+    }
+  },
+  "Tian2022_incompatible_row_names_by_check": {
+    "printed_OR_matches_beta": [
+      "肿瘤位置"
+    ],
+    "printed_P_matches_beta_SE_Wald": [
+      "年龄",
+      "肿瘤等级",
+      "肿瘤位置",
+      "肿瘤直径",
+      "病理分期",
+      "淋巴结转移",
+      "术后未辅助化疗"
+    ],
+    "printed_P_matches_printed_Wald1": [
+      "年龄",
+      "肿瘤等级",
+      "肿瘤位置",
+      "肿瘤直径",
+      "病理分期",
+      "淋巴结转移",
+      "术后未辅助化疗"
+    ],
+    "printed_Wald_matches_beta_SE": [
+      "肿瘤位置"
+    ],
+    "printed_lower_CI_matches_beta_SE_log_Wald": [
+      "年龄",
+      "肿瘤等级",
+      "肿瘤位置",
+      "肿瘤直径",
+      "病理分期",
+      "淋巴结转移",
+      "术后未辅助化疗"
+    ],
+    "printed_upper_CI_matches_beta_SE_log_Wald": [
+      "年龄",
+      "肿瘤等级",
+      "肿瘤位置",
+      "肿瘤直径",
+      "病理分期",
+      "淋巴结转移",
+      "术后未辅助化疗"
+    ]
+  },
+  "public_figure_reads": {
+    "22": {
+      "conservative_full_AUC_rectangle_lower_bound": 0.89595,
+      "image_tests": {
+        "105": [
+          [
+            0.02,
+            128,
+            0.6348773841961853,
+            0.6
+          ],
+          [
+            0.05,
+            145,
+            0.7983651226158038,
+            0.78
+          ],
+          [
+            0.125,
+            186,
+            0.8801089918256131,
+            0.86
+          ],
+          [
+            0.18,
+            216,
+            0.9146230699364214,
+            0.9
+          ],
+          [
+            0.3,
+            282,
+            0.9346049046321526,
+            0.925
+          ],
+          [
+            0.6,
+            447,
+            0.9709355131698456,
+            0.95
+          ],
+          [
+            0.81,
+            563,
+            0.9981834695731153,
+            0.985
+          ]
+        ],
+        "65": [
+          [
+            0.02,
+            128,
+            0.6348773841961853,
+            0.6
+          ],
+          [
+            0.05,
+            145,
+            0.7983651226158038,
+            0.78
+          ],
+          [
+            0.125,
+            186,
+            0.8801089918256131,
+            0.86
+          ],
+          [
+            0.18,
+            216,
+            0.9146230699364214,
+            0.9
+          ],
+          [
+            0.3,
+            282,
+            0.9346049046321526,
+            0.925
+          ],
+          [
+            0.6,
+            447,
+            0.9709355131698456,
+            0.95
+          ],
+          [
+            0.81,
+            563,
+            0.9981834695731153,
+            0.985
+          ]
+        ],
+        "85": [
+          [
+            0.02,
+            128,
+            0.6348773841961853,
+            0.6
+          ],
+          [
+            0.05,
+            145,
+            0.7983651226158038,
+            0.78
+          ],
+          [
+            0.125,
+            186,
+            0.8801089918256131,
+            0.86
+          ],
+          [
+            0.18,
+            216,
+            0.9146230699364214,
+            0.9
+          ],
+          [
+            0.3,
+            282,
+            0.9346049046321526,
+            0.925
+          ],
+          [
+            0.6,
+            447,
+            0.9709355131698456,
+            0.95
+          ],
+          [
+            0.81,
+            563,
+            0.9981834695731153,
+            0.985
+          ]
+        ]
+      },
+      "interpretation_pixel_calibration": [
+        117.0,
+        667.5,
+        34.0,
+        584.5
+      ],
+      "source_pdf_xref": 15
+    },
+    "26": {
+      "image_tests": {
+        "105": {
+          "approximate_full_AUC": 0.8962106046819424,
+          "left_to_right_y_rows_at_x185_through_193": [
+            163,
+            160,
+            157,
+            153,
+            150,
+            147,
+            144,
+            144,
+            144
+          ],
+          "maximum_image_Youden": 0.6643609893291422,
+          "nominal_FPR_0p1288_plot_TPR": 0.7852957233848954
+        },
+        "65": {
+          "approximate_full_AUC": 0.8958946149392009,
+          "left_to_right_y_rows_at_x185_through_193": [
+            163,
+            160,
+            157,
+            154,
+            151,
+            148,
+            145,
+            144,
+            144
+          ],
+          "maximum_image_Youden": 0.6625428075109604,
+          "nominal_FPR_0p1288_plot_TPR": 0.7834758871701547
+        },
+        "85": {
+          "approximate_full_AUC": 0.8960468194226157,
+          "left_to_right_y_rows_at_x185_through_193": [
+            163,
+            160,
+            157,
+            154,
+            150,
+            147,
+            144,
+            144,
+            144
+          ],
+          "maximum_image_Youden": 0.6643609893291422,
+          "nominal_FPR_0p1288_plot_TPR": 0.7850045495905369
+        }
+      },
+      "interpretation_pixel_calibration": [
+        118.0,
+        668.0,
+        32.5,
+        582.0
+      ],
+      "source_pdf_xref": 26
+    }
+  },
+  "raw_aggregate_table_snapshots_canonical_sha256": {
+    "Fan": "95af333bfb6ab991fe05850825dcf611caca306292594c71e18aae4613da6f82",
+    "Tian": "9ae6048c48ce3a842f395f20840d82705482c586c8798c46941483f2fd49a17f"
+  }
+}
