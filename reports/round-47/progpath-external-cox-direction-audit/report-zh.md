@@ -40,6 +40,8 @@ Yuan 等，Signal Transduction and Targeted Therapy，2025，10:285，[论文](h
 
 走本地原件复算时传入 --source-dir，按 [sources.json](sources.json) 的 file 字段排列。输入依次是正式原刊 XML、官方补充 DOCX、发表前版本的示例 CSV、README 和两个评估代码文本；程序读取原件，只输出汇总。[results.json](results.json) 记录三项外验分母和 Cox 方向情景、补表同模型重复(同一结果列重复出现是阳性对照)及 SR 严格分母。[prior-checks.json](prior-checks.json) 记录去重范围。
 
+[补核：SR-CRC 时间字段与五年风险集](surgen-addendum/surgen-addendum-zh.md)。
+
 ## 范围
 
 方向互补是对已刊数字的灵敏度分析。缺少各 PLCO 队列 Cox 的原分数、事件分型和实际分期映射，不能断定 C-index 的方向由代码错误而非真正的域偏移造成。SR 的公开代码例不代表另 16 个外验的历史运行方法；分期单变量对照不替代独立模型复现。本文只记录出处、统计约束和对照，未访问受控队列，也不判断作者动机。

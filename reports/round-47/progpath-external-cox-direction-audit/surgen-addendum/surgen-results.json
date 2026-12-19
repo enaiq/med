@@ -1,0 +1,75 @@
+{
+  "EBI_n": 427,
+  "ProgPath_public_n": 423,
+  "event_cross_tab": {
+    "status0|source_died5_0": 264,
+    "status0|source_died5_1": 66,
+    "status1|source_died5_1": 93
+  },
+  "five_year_source_vs_eval": {
+    "at_risk_immediately_after_1825_days": 9,
+    "event_free_survival_at_1825": 0.766077300713897,
+    "event_free_survival_at_last_record": 0.6128618405711177
+  },
+  "longer_five_year_boundary_counts": {
+    "CRC_events_gt_1825": 1,
+    "CRC_events_gt_1827": 1,
+    "death_days_gt_1825": 9,
+    "death_days_gt_1827": 9
+  },
+  "matching": {
+    "Alive_encoded_as_censored_day_1825": 264,
+    "Alive_records": 264,
+    "age": 423,
+    "cause_specific_event_from_source": 423,
+    "filename_stem": 423,
+    "numeric_death_days_agree": 159,
+    "numeric_death_days_records": 159,
+    "sex_after_encoding": 423,
+    "stage_integer_after_substage_collapse": 423
+  },
+  "sensitivity": [
+    {
+      "comparable_pairs": 32265,
+      "events": 93,
+      "horizon_days": null,
+      "published_C_on_grid": true,
+      "stage_C": 0.6816209514954285,
+      "stage_C_fraction": "8797/12906",
+      "twice_implied": 50110.0
+    },
+    {
+      "comparable_pairs": 32261,
+      "events": 92,
+      "horizon_days": 1825,
+      "published_C_on_grid": false,
+      "stage_C": 0.6815969746753046,
+      "stage_C_fraction": "21989/32261",
+      "twice_implied": 50103.787695645435
+    },
+    {
+      "comparable_pairs": 32261,
+      "events": 92,
+      "horizon_days": 1826,
+      "published_C_on_grid": false,
+      "stage_C": 0.6815969746753046,
+      "stage_C_fraction": "21989/32261",
+      "twice_implied": 50103.787695645435
+    },
+    {
+      "comparable_pairs": 32261,
+      "events": 92,
+      "horizon_days": 1827,
+      "published_C_on_grid": false,
+      "stage_C": 0.6815969746753046,
+      "stage_C_fraction": "21989/32261",
+      "twice_implied": 50103.787695645435
+    }
+  ],
+  "shared_case_key": 423,
+  "synthetic_tie_control": {
+    "capped_pairs": 5,
+    "original_pairs": 5
+  },
+  "unmatched_in_source_only": 4
+}
