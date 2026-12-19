@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Aggregate audit of Hu et al. 2025 Figure 2 versus public Xena/METABRIC files."""
-import argparse, collections, csv, gzip, hashlib, json, math, os, pathlib, urllib.request
+import argparse, collections, csv, gzip, hashlib, json, math, os, pathlib, subprocess
 import numpy as np
 
 ROOT='https://media.githubusercontent.com/media/cBioPortal/datahub/'
@@ -41,11 +41,20 @@ def sources(fetch):
         if not p.exists():
             if not fetch:raise FileNotFoundError(f'{p} (use --fetch or provide source cache)')
             t=p.with_suffix(p.suffix+'.download')
+            cmd=['curl','-fLsS','--retry','2','--connect-timeout','15','--max-time','90']
             if filename in HEAD:
-                rq=urllib.request.Request(url,headers={'Range':'bytes=0-65535'})
-                with urllib.request.urlopen(rq,timeout=60) as f: t.write_bytes(f.readline())
+                # Fetch a public prefix; the output is expressly the verified header only.
+                # Close the stream after the first line if the host sends a longer response.
+                with subprocess.Popen(cmd+['--range','0-65535',url],stdout=subprocess.PIPE,
+                                      stderr=subprocess.DEVNULL) as cp:
+                    first=cp.stdout.readline()
+                    cp.stdout.close()
+                    code=cp.wait()
+                if code not in (0,23) or not first.startswith(b'Hugo_Symbol\tEntrez_Gene_Id\t'):
+                    raise RuntimeError(f'Unable to read public TSV header: {url}')
+                t.write_bytes(first)
             else:
-                urllib.request.urlretrieve(url,t)
+                subprocess.run(cmd+[url,'-o',str(t)],check=True)
             t.replace(p)
         out[filename]={'url':url,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size,
                        'scope':'first TSV line only' if filename in HEAD else 'complete object'}

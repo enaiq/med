@@ -52,7 +52,7 @@
 
 ## 复查
 
-[复算脚本](verify-audit.py)｜[风险表、源文件链接与 SHA-256](audit-results.json)。输入仅用公开平台处理表，不分发个案键；旧档与 2024 档的表达文件仅读第一行，不需下载整矩阵。期刊 PDF 原件第 4 页可用 `pdftoppm -f 4 -l 4 -r 200 -png`独立核对。
+[复算脚本](verify-audit.py)｜[风险表、源文件链接与 SHA-256](audit-results.json)。输入仅用公开平台处理表，不分发个案键；旧档与 2024 档的表达文件仅读第一行，不需下载整矩阵。首次下载使用系统 `curl`；期刊 PDF 原件第 4 页可用 `pdftoppm -f 4 -l 4 -r 200 -png`独立核对。
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python3 verify-audit.py --cache ./source-cache --fetch > rerun.json

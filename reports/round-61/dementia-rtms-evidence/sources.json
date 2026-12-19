@@ -1,0 +1,88 @@
+{
+  "checked_utc_date": "2026-12-19",
+  "sources": [
+    {
+      "filename": "tao.pdf",
+      "doi": "10.31083/j.jin2105140",
+      "url": "https://storage.imrpress.com/imr/journal/JIN/article/498145/1752785328614.pdf",
+      "location": "期刊实际 PDF，§2.6 p.2；§3.1、3.3 p.3；图2（对象77 0）p.4；表2 p.5。",
+      "bytes": 469482,
+      "sha256": "677abe7164d5c62a557ee46bc7d217580583c416e16903b21211f2a62de2366b"
+    },
+    {
+      "filename": "consensus2025.pdf",
+      "doi": "10.3969/j.issn.2096-5516.2025.03.001",
+      "url": "https://www.ddzxhospital.com/library/up_f/file/20250703/202507031535072584.pdf",
+      "location": "医院公开镜像中的期刊版式，§2.2.3 共识意见6及[59]引文 p.7（刊页153）；[59]书目 p.15（刊页161）。",
+      "bytes": 1732618,
+      "sha256": "0329d56b65315ad81bbddbd16396d6e03dad630d71ad627cedd69d8c870f51e6"
+    },
+    {
+      "filename": "long.xml",
+      "doi": "10.1186/s13195-025-01709-7",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11963669&retmode=xml",
+      "location": "NCBI PMC 发布版 JATS，表1/3/4、Results 随机分配／失访／NPI，以及 Discussion 百分比。",
+      "bytes": 134649,
+      "sha256": "0d7597aa953f1be05d9656d2daea964c081805336f873a028643c1bd3eb72804"
+    },
+    {
+      "filename": "flow.png",
+      "doi": "10.1186/s13195-025-01709-7",
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13195-025-01709-7/MediaObjects/13195_2025_1709_Fig1_HTML.png",
+      "location": "Springer Nature 直出的图1原件，可对照完成与续入；数值程序直接引用同稿正文。",
+      "bytes": 263567,
+      "sha256": "be770758e2657aadaf351dda5626007aff8a5dd8b8d1f8704dee0d39b690b464"
+    },
+    {
+      "filename": "short.xml",
+      "doi": "10.1093/brain/awac285",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9679166&retmode=xml",
+      "location": "NCBI PMC 发布版 JATS，Table 1 组数、年龄、MMSE、女性及载体人数／比例。",
+      "bytes": 122868,
+      "sha256": "0af9f3f42ba8d08b9afa717f74d8e8a666f7c28ad4b782c9c4545c637514e23d"
+    },
+    {
+      "filename": "nma.pdf",
+      "doi": "10.3389/fnins.2026.1890235",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1890235/pdf",
+      "location": "Frontiers 实际 PDF，表1 p.5三行、p.7终点脚注及 Discussion p.14三项。",
+      "bytes": 9766729,
+      "sha256": "576fb6ec8eeb77ec46d0bf2475703b2d7bcf63b92d49e55e1d9ba7b1825fe192"
+    },
+    {
+      "filename": "nma.html",
+      "doi": "10.3389/fnins.2026.1890235",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1890235/full",
+      "location": "Frontiers 发布版 HTML，表1行允许结构化核对。适用同一版 HTML 内容动态，哈希记录为抓取实物。",
+      "bytes": 1295065,
+      "sha256": "657de26bc149e20211bdaf93669e77157b889bcee709fdf356583c83c403fd10"
+    },
+    {
+      "filename": "jung.xml",
+      "doi": "10.1001/jamanetworkopen.2024.9220",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11074813&retmode=xml",
+      "location": "NCBI PMC发布版 JATS。摘要及结果的完成者汇总年龄、主要论文表（依次假刺激/主动）的两臂数及基线 MMSE。",
+      "bytes": 121636,
+      "sha256": "0bd5cbff1404cc143acefcab495f26cfd6853b12145d8e58df865d587bd88e13"
+    }
+  ],
+  "manual_visual_recheck": {
+    "Tao_figure2": "pdfimages -f 4 -l 4 -j tao.pdf tao-fig; tao-fig-000.jpg (1116×706) panel C and panels A/B/D",
+    "LiU_table1": "pdftotext -f 5 -l 5 -layout nma.pdf - ; Compare NCT05454540, NCT03778151, NCT04260724 row blocks",
+    "Koch_extension_flow": "flow.png"
+  },
+  "publisher_article_links": {
+    "consensus2025": "https://www.alzcn.com/CN/10.3969/j.issn.2096-5516.2025.03.001",
+    "koch_long": "https://link.springer.com/article/10.1186/s13195-025-01709-7",
+    "koch_short": "https://academic.oup.com/brain/article/145/11/3776/6701823",
+    "jung": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2818365"
+  },
+  "processing_note": "Date-specific HTML and JATS envelopes may change. Hashes identify the locally verified captures. Code checks content separately.",
+  "limited_prior_flag_queries": [
+    "\"10.31083/j.jin2105140\" \"total\" PubPeer retraction correction Blacklight Metascience 60.88 Tao",
+    "\"10.1186/s13195-025-01709-7\" \"52%\" \"96%\" PubPeer correction Koch precuneus \"one-sided\" NPI",
+    "\"10.3389/fnins.2026.1890235\" PubPeer Blacklight Metascience correction NCT03778151 NCT05454540",
+    "\"10.3389/fnins.2026.1890235\" correction OR retraction OR erratum overlapping randomized participants",
+    "\"10.3969/j.issn.2096-5516.2025.03.001\" ADAS-Cog 勘误 降低"
+  ]
+}
