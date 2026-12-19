@@ -1,0 +1,39 @@
+{
+  "checked_utc": "2026-12-19",
+  "doi": "10.1093/gpbjnl/qzae004",
+  "methods_refs": {
+    "GDC TCGA aliquot barcode anatomy": "https://docs.gdc.cancer.gov/Encyclopedia/pages/TCGA_Barcode/",
+    "GDC case API": "https://docs.gdc.cancer.gov/API/Users_Guide/Search_and_Retrieval/",
+    "MIMcall source study as cited by the paper": "https://doi.org/10.1101/gr.255026.119",
+    "PCAWG open storage documentation": "https://docs.icgc-argo.org/docs/data-access/icgc-25k-data",
+    "PCAWG primary consortium article": "https://doi.org/10.1038/s41586-020-1969-6"
+  },
+  "publisher": "https://academic.oup.com/gpb/article/22/3/qzae004/7515254",
+  "source_files": {
+    "article": {
+      "filename": "PMC12016039.1.xml",
+      "location": "Results and discussion, paragraph beginning “To evaluate the performance using bulk RNA-seq data”; Method > Model training and testing",
+      "sha256": "3eea8ca56f9adc76a1b59d89b4c2bbe28f7d859987ccb56c9807dc072d577aa5",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12016039.1/PMC12016039.1.xml"
+    },
+    "article_supplement": {
+      "filename": "qzae004_supplementary_data.zip",
+      "location": "Table S8 A4:A1678 and D:M; Table S9 E4:E35; original S1 RNA-seq sheet A4:G15",
+      "sha256": "56770d778a363fb986725d9462fbf728595bb573bb9c12e430ac0783da296df8",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12016039.1/qzae004_supplementary_data.zip"
+    },
+    "gdc_biospecimen": {
+      "canonical_sha256": "019113eb606a66cf6156b07f362179acbd7a4583a8650607b8b54c503cac5df4",
+      "filename": "gdc-biospecimen.json",
+      "location": "Open TCGA metadata for four complete GDC project scopes, 1636 cases; case_id, submitter_id, samples and aliquots; no sequence files",
+      "sha256": "209b5ed04c386011765e69e6f213e13a0a889e8dd5dce451602c1d67536096dd",
+      "url": "https://api.gdc.cancer.gov/cases?filters=%7B%22op%22%3A%22in%22%2C%22content%22%3A%7B%22field%22%3A%22project.project_id%22%2C%22value%22%3A%5B%22TCGA-COAD%22%2C%22TCGA-READ%22%2C%22TCGA-STAD%22%2C%22TCGA-UCEC%22%5D%7D%7D&fields=case_id%2Csubmitter_id%2Cproject.project_id%2Csamples.sample_id%2Csamples.submitter_id%2Csamples.portions.analytes.aliquots.aliquot_id%2Csamples.portions.analytes.aliquots.submitter_id&sort=submitter_id%3Aasc&size=3000"
+    },
+    "pca_sample_sheet": {
+      "filename": "pcawg_sample_sheet.tsv",
+      "location": "PCAWG dated open catalog v1.4; aliquot_id, submitter_donor_id, dcc_project_code, library_strategy and dcc_specimen_type",
+      "sha256": "0dc9871196e5c4587b2b562d94e1c62305adc2daf7f9439a7ad759f17bec7572",
+      "url": "https://object.genomeinformatics.org/icgc25k-open/PCAWG/data_releases/latest/pcawg_sample_sheet.v1.4.2016-09-14.tsv"
+    }
+  }
+}

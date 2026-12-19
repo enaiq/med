@@ -1,0 +1,219 @@
+{
+  "CPTAC_only": {
+    "MSI_H_rows": 24,
+    "MSI_popular_auc": 1.0,
+    "rows": 106,
+    "tumor_specific_auc": 0.9979674796747967
+  },
+  "descriptive_pool_CPTAC_and_ICGC_without_training_donor_match": {
+    "MSI_H_rows": 27,
+    "MSI_popular_auc": 0.9996059889676912,
+    "rows": 121,
+    "tumor_specific_auc": 0.9972419227738377
+  },
+  "external_scores_from_S8": {
+    "ALL": {
+      "all_ICGC": {
+        "MSI_H_rows": 23,
+        "MSI_popular_auc": 0.9760501105379513,
+        "rows": 141,
+        "tumor_specific_auc": 0.9961311717022845
+      },
+      "no_training_donor_match": {
+        "MSI_H_rows": 3,
+        "MSI_popular_auc": 1.0,
+        "rows": 15,
+        "tumor_specific_auc": 0.9722222222222222
+      },
+      "same_training_donor": {
+        "MSI_H_rows": 20,
+        "MSI_popular_auc": 0.9726415094339622,
+        "rows": 126,
+        "tumor_specific_auc": 0.9974056603773584
+      }
+    },
+    "CRC": {
+      "all_ICGC": {
+        "MSI_H_rows": 8,
+        "MSI_popular_auc": 0.9879807692307693,
+        "rows": 60,
+        "tumor_specific_auc": 1.0
+      },
+      "no_training_donor_match": {
+        "MSI_H_rows": 2,
+        "MSI_popular_auc": 1.0,
+        "rows": 8,
+        "tumor_specific_auc": 1.0
+      },
+      "same_training_donor": {
+        "MSI_H_rows": 6,
+        "MSI_popular_auc": 0.9818840579710145,
+        "rows": 52,
+        "tumor_specific_auc": 1.0
+      }
+    },
+    "STAD": {
+      "all_ICGC": {
+        "MSI_H_rows": 4,
+        "MSI_popular_auc": 1.0,
+        "rows": 30,
+        "tumor_specific_auc": 1.0
+      },
+      "no_training_donor_match": {
+        "MSI_H_rows": 0,
+        "MSI_popular_auc": null,
+        "rows": 4,
+        "tumor_specific_auc": null
+      },
+      "same_training_donor": {
+        "MSI_H_rows": 4,
+        "MSI_popular_auc": 1.0,
+        "rows": 26,
+        "tumor_specific_auc": 1.0
+      }
+    },
+    "UCEC": {
+      "all_ICGC": {
+        "MSI_H_rows": 11,
+        "MSI_popular_auc": 0.9522727272727273,
+        "rows": 51,
+        "tumor_specific_auc": 0.9931818181818182
+      },
+      "no_training_donor_match": {
+        "MSI_H_rows": 1,
+        "MSI_popular_auc": 1.0,
+        "rows": 3,
+        "tumor_specific_auc": 1.0
+      },
+      "same_training_donor": {
+        "MSI_H_rows": 10,
+        "MSI_popular_auc": 0.95,
+        "rows": 48,
+        "tumor_specific_auc": 0.9947368421052631
+      }
+    }
+  },
+  "label_crosswalk_for_exact_aliquot_pairs": {
+    "train_MSI-H__test_MSI-H": 20,
+    "train_MSI-H__test_MSS": 1,
+    "train_MSS__test_MSS": 105
+  },
+  "linkage_by_cancer": {
+    "ALL": {
+      "GDC_aliquot_and_donor_match": 141,
+      "ICGC_test_rows": 141,
+      "PCAWG_project_COAD-US": 45,
+      "PCAWG_project_READ-US": 15,
+      "PCAWG_project_STAD-US": 30,
+      "PCAWG_project_UCEC-US": 51,
+      "PCAWG_unique_aliquot_match": 141,
+      "shared_TCGA_donor": 126,
+      "shared_TCGA_full_aliquot_barcode": 126,
+      "shared_TCGA_tissue_sample_barcode": 126
+    },
+    "CRC": {
+      "GDC_aliquot_and_donor_match": 60,
+      "ICGC_test_rows": 60,
+      "PCAWG_project_COAD-US": 45,
+      "PCAWG_project_READ-US": 15,
+      "PCAWG_unique_aliquot_match": 60,
+      "shared_TCGA_donor": 52,
+      "shared_TCGA_full_aliquot_barcode": 52,
+      "shared_TCGA_tissue_sample_barcode": 52
+    },
+    "STAD": {
+      "GDC_aliquot_and_donor_match": 30,
+      "ICGC_test_rows": 30,
+      "PCAWG_project_STAD-US": 30,
+      "PCAWG_unique_aliquot_match": 30,
+      "shared_TCGA_donor": 26,
+      "shared_TCGA_full_aliquot_barcode": 26,
+      "shared_TCGA_tissue_sample_barcode": 26
+    },
+    "UCEC": {
+      "GDC_aliquot_and_donor_match": 51,
+      "ICGC_test_rows": 51,
+      "PCAWG_project_UCEC-US": 51,
+      "PCAWG_unique_aliquot_match": 51,
+      "shared_TCGA_donor": 48,
+      "shared_TCGA_full_aliquot_barcode": 48,
+      "shared_TCGA_tissue_sample_barcode": 48
+    }
+  },
+  "positive_control_published_S9_AUC_matches": [
+    {
+      "cancer": "CRC",
+      "model": "MSIsensor-RNA (tumor-specific model)",
+      "recomputed": 0.9979674796747967,
+      "reported": 0.997967479674796,
+      "source": "CPTAC"
+    },
+    {
+      "cancer": "CRC",
+      "model": "MSIsensor-RNA (MSI-popular model)",
+      "recomputed": 1.0,
+      "reported": 1,
+      "source": "CPTAC"
+    },
+    {
+      "cancer": "CRC",
+      "model": "MSIsensor-RNA (tumor-specific model)",
+      "recomputed": 1.0,
+      "reported": 1,
+      "source": "ICGC"
+    },
+    {
+      "cancer": "CRC",
+      "model": "MSIsensor-RNA (MSI-popular model)",
+      "recomputed": 0.9879807692307693,
+      "reported": 0.987980769230769,
+      "source": "ICGC"
+    },
+    {
+      "cancer": "UCEC",
+      "model": "MSIsensor-RNA (tumor-specific model)",
+      "recomputed": 0.9931818181818182,
+      "reported": 0.993181818181818,
+      "source": "ICGC"
+    },
+    {
+      "cancer": "UCEC",
+      "model": "MSIsensor-RNA (MSI-popular model)",
+      "recomputed": 0.9522727272727273,
+      "reported": 0.952272727272727,
+      "source": "ICGC"
+    },
+    {
+      "cancer": "STAD",
+      "model": "MSIsensor-RNA (tumor-specific model)",
+      "recomputed": 1.0,
+      "reported": 1,
+      "source": "ICGC"
+    },
+    {
+      "cancer": "STAD",
+      "model": "MSIsensor-RNA (MSI-popular model)",
+      "recomputed": 1.0,
+      "reported": 1,
+      "source": "ICGC"
+    }
+  ],
+  "score_matches_for_exact_aliquot_pairs": {
+    "MSI_popular_exact": 39,
+    "both_exact": 8,
+    "tumor_specific_exact": 10
+  },
+  "universe": {
+    "CPTAC_test_rows": 106,
+    "GDC_aliquot_records": 26625,
+    "GDC_case_records": 1636,
+    "GDC_queried_projects": 4,
+    "ICGC_test_rows": 141,
+    "TCGA_train_distinct_donors": 1406,
+    "TCGA_train_distinct_tissue_sample_barcodes": 1420,
+    "TCGA_train_rows": 1428,
+    "declared_external_bulk_RNAseq_rows": 247,
+    "verified_overlap_aliquot_rows_lower_bound": 126,
+    "verified_overlap_fraction_lower_bound": 0.5101214574898786
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "checked_utc": "2026-12-19",
+  "article": "10.1093/gpbjnl/qzae004",
+  "search_keys": ["10.1093/gpbjnl/qzae004", "MSIsensor-RNA", "PMC12016039", "39341794", "10.1101/2023.10.09.561613"],
+  "case_lists": [
+    {
+      "source": "Blacklight",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "parsed_records": 500,
+      "matched_records": 0,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    {
+      "source": "Metascience Observatory: Europe PMC RNG (including minor issues)",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "parsed_records": 418,
+      "matched_records": 0,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"
+    },
+    {
+      "source": "Metascience Observatory: Europe PMC supplementary workbooks",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "parsed_records": 26,
+      "matched_records": 0,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"
+    }
+  ],
+  "other_checks": [
+    {
+      "url": "https://api.crossref.org/works/10.1093/gpbjnl/qzae004",
+      "result": "Crossref relation has-preprint 10.1101/2023.10.09.561613; update-to and updated-by absent in snapshot. No publication-specific correction was retrieved from the publisher/DOI/title searches."
+    },
+    {
+      "url": "https://pubpeer.com/search?q=10.1093%2Fgpbjnl%2Fqzae004",
+      "result": "Indexed searches combining title/DOI and PubPeer returned no corresponding comment. Direct search page returned 403; this is not an exhaustive PubPeer check."
+    },
+    {
+      "url": "https://github.com/xjtu-omics/msisensor-rna/issues",
+      "result": "Five records in GitHub's public issues API (state=all), including #4 on running single-cell training and #5 on normalization. No report of the audited ICGC/PCAWG-to-TCGA aliquot linkage appeared in the retrieved issue titles."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11317526/",
+      "result": "A prior comparative study benchmarks several MSI methods. No retrieved passage maps the S8 ICGC test UUIDs to the training aliquots of qzae004."
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan",
+      "result": "The separately flagged GSE39084/GSE39582 overlap in DOI 10.1186/s12864-018-5193-9 is a known precedent, not the ICGC/TCGA evidence audited here."
+    },
+    {
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "result": "Methodological precedent for double-checking apparent matches against publication evidence; exact DOI not present on the linked page."
+    },
+    {
+      "url": "https://github.com/enaiq/med",
+      "result": "Searched 1,764 paths of complete GitHub tree b7aee40803851e77c2fd9153126479df5c45586425b6d46ad8a74f3393a06e64 for msisensor, qzae004 and msi-; zero path matches."
+    }
+  ],
+  "scope": "These searches bound novelty in the retrieved public records; they do not establish total coverage. No messages were sent to authors or archives."
+}
