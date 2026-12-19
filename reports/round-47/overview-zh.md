@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [乳腺癌 CDK4/6 辅助治疗](breast-cdk46-table-timepoint-eligibility/README.md) | 同一国内综述表三项长期 HR 与原刊截点不符，另核亚组获益和入组阶段。 |
+| [低剂量 CT 肺癌筛查](lung-ldct-mortality/report-zh.md) | 上海研究的 19.1 个百分点按确诊病例计算；同分子改按全分析组计，差 0.137 个百分点。 |
 
 ## 证据边界
 
