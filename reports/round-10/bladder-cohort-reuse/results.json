@@ -1,0 +1,238 @@
+{
+  "source_digests": {
+    "train_scores": "3560917cc69507f16a81039e60cc4dadda7852b946c8d9cffc39a5ce26d7d787",
+    "test_scores": "f3685e70fd2a23da729aaf397366f617f8ed81d2a086ba9361751ccf9115eecc",
+    "train_clinical": "4fe1797fea5f6aa7e1fed3231efe4a00e9369300bfa5afd6895b843307e60690",
+    "test_clinical": "5432ca92bc201c3b6d7606926f6164fc90f3b31a5c69ef07ebdca0e32ba21e51",
+    "train_geo": "a9d7f7967c15892b5f8d8e342171f379a7968eb782442814abc9ccbd3428de2b",
+    "test_geo": "e27dd44069c98612f6d163fed3f39dc7806f15c0cd0b188fd94c8b9b7e0fc503",
+    "train_raw": "e868ef79e4398670906492cad871a7d85470248f13befb3ea2762851fd1bc844",
+    "test_raw": "aa151139b6bfe6f07c7b428524507d07a6b432068262e0cf550ad7a1ce992590"
+  },
+  "geo": {
+    "GSE32894": 308,
+    "GSE32548": 131,
+    "common_gsm": 0,
+    "common_patient_keys": 117,
+    "exact_specimen_keys": 111,
+    "GSE32894_numeric_months_and_yes_no_DOD": 224,
+    "GSE32548_patient_keys_shared_with_eligible_GSE32894": 85,
+    "training_published_score_keys_equal_eligible_GEO": true,
+    "published_training_time_exact_and_event_match": 224,
+    "GSE32894_time_field": "time_to_dod_(months)",
+    "GSE32894_event_field": "dod_event_(yes/no)"
+  },
+  "author_score_overlap": {
+    "training_declared": 224,
+    "test_declared": 131,
+    "training": 224,
+    "test": 130,
+    "same_patient_key": 85,
+    "same_specimen_key": 82,
+    "same_event": 85,
+    "followup_within_0_006_months": 83,
+    "same_recorded_sex": 85,
+    "same_recorded_age": 82,
+    "risk_score_pearson": 0.9318719020982694,
+    "different_specimen_patient_keys": [
+      "UC_0106",
+      "UC_0349",
+      "UC_0513"
+    ],
+    "published_clinical_rows": [
+      308,
+      131
+    ],
+    "clinical_test_id_without_published_score": [
+      "UC_0400_1b"
+    ],
+    "public_train_score_median": 45.53495204,
+    "public_test_score_median": 46.059038675
+  },
+  "risk_results": {
+    "training": {
+      "n": 224,
+      "events": 25,
+      "comparable_pairs": 4186,
+      "concordant_pairs": 3705,
+      "tied_scores": 0,
+      "event_censor_same_time_pairs_excluded": 3,
+      "harrell_c_strict_time": 0.8850931677018633,
+      "logrank_test_median_locked": {
+        "high_n": 77,
+        "low_n": 147,
+        "high_events": 23,
+        "low_events": 2,
+        "chisq": 40.87410516410349,
+        "p": 1.6235822976812708e-10
+      },
+      "logrank_training_median_locked": {
+        "high_n": 112,
+        "low_n": 112,
+        "high_events": 25,
+        "low_events": 0,
+        "chisq": 27.052919737729244,
+        "p": 1.9796099364507584e-7
+      }
+    },
+    "test_all": {
+      "n": 130,
+      "events": 25,
+      "comparable_pairs": 2488,
+      "concordant_pairs": 1869,
+      "tied_scores": 0,
+      "event_censor_same_time_pairs_excluded": 0,
+      "harrell_c_strict_time": 0.7512057877813505,
+      "logrank_test_median_locked": {
+        "high_n": 65,
+        "low_n": 65,
+        "high_events": 20,
+        "low_events": 5,
+        "chisq": 12.08391460840654,
+        "p": 0.0005085870038949287
+      },
+      "logrank_training_median_locked": {
+        "high_n": 79,
+        "low_n": 51,
+        "high_events": 22,
+        "low_events": 3,
+        "chisq": 9.578292452566766,
+        "p": 0.0019689144130024395
+      }
+    },
+    "test_common_patient_keys_only": {
+      "n": 85,
+      "events": 13,
+      "comparable_pairs": 855,
+      "concordant_pairs": 748,
+      "tied_scores": 0,
+      "event_censor_same_time_pairs_excluded": 0,
+      "harrell_c_strict_time": 0.8748538011695907,
+      "logrank_test_median_locked": {
+        "high_n": 38,
+        "low_n": 47,
+        "high_events": 12,
+        "low_events": 1,
+        "chisq": 14.774119979782304,
+        "p": 0.00012118734175205189
+      },
+      "logrank_training_median_locked": {
+        "high_n": 48,
+        "low_n": 37,
+        "high_events": 13,
+        "low_events": 0,
+        "chisq": 11.807651453082148,
+        "p": 0.0005898779467837789
+      }
+    },
+    "test_after_removing_common_patient_keys": {
+      "n": 45,
+      "events": 12,
+      "comparable_pairs": 398,
+      "concordant_pairs": 228,
+      "tied_scores": 0,
+      "event_censor_same_time_pairs_excluded": 0,
+      "harrell_c_strict_time": 0.5728643216080402,
+      "logrank_test_median_locked": {
+        "high_n": 27,
+        "low_n": 18,
+        "high_events": 8,
+        "low_events": 4,
+        "chisq": 0.5999309330080004,
+        "p": 0.43860437947989306
+      },
+      "logrank_training_median_locked": {
+        "high_n": 31,
+        "low_n": 14,
+        "high_events": 9,
+        "low_events": 3,
+        "chisq": 0.36443172537596485,
+        "p": 0.5460552112440066
+      }
+    },
+    "test_after_removing_only_same_specimen_key": {
+      "n": 48,
+      "events": 12,
+      "comparable_pairs": 431,
+      "concordant_pairs": 252,
+      "tied_scores": 0,
+      "event_censor_same_time_pairs_excluded": 0,
+      "harrell_c_strict_time": 0.5846867749419954,
+      "logrank_test_median_locked": {
+        "high_n": 27,
+        "low_n": 21,
+        "high_events": 8,
+        "low_events": 4,
+        "chisq": 1.1299377608876284,
+        "p": 0.287788614988064
+      },
+      "logrank_training_median_locked": {
+        "high_n": 32,
+        "low_n": 16,
+        "high_events": 9,
+        "low_events": 3,
+        "chisq": 0.5540949691571833,
+        "p": 0.4566493025410882
+      }
+    },
+    "test_after_removing_only_raw_identical_signals": {
+      "n": 61,
+      "events": 14,
+      "comparable_pairs": 647,
+      "concordant_pairs": 425,
+      "tied_scores": 0,
+      "event_censor_same_time_pairs_excluded": 0,
+      "harrell_c_strict_time": 0.6568778979907264,
+      "logrank_test_median_locked": {
+        "high_n": 33,
+        "low_n": 28,
+        "high_events": 10,
+        "low_events": 4,
+        "chisq": 2.516175103332117,
+        "p": 0.11268360734795951
+      },
+      "logrank_training_median_locked": {
+        "high_n": 39,
+        "low_n": 22,
+        "high_events": 11,
+        "low_events": 3,
+        "chisq": 1.538447737347601,
+        "p": 0.2148490042938147
+      }
+    },
+    "test_after_removing_only_raw_identical_both_columns": {
+      "n": 103,
+      "events": 20,
+      "comparable_pairs": 1556,
+      "concordant_pairs": 1108,
+      "tied_scores": 0,
+      "event_censor_same_time_pairs_excluded": 0,
+      "harrell_c_strict_time": 0.712082262210797,
+      "logrank_test_median_locked": {
+        "high_n": 49,
+        "low_n": 54,
+        "high_events": 15,
+        "low_events": 5,
+        "chisq": 8.383798888539175,
+        "p": 0.0037858030746091348
+      },
+      "logrank_training_median_locked": {
+        "high_n": 62,
+        "low_n": 41,
+        "high_events": 17,
+        "low_events": 3,
+        "chisq": 6.403848186729793,
+        "p": 0.01138732762990817
+      }
+    }
+  },
+  "raw": {
+    "shared_probes": 48803,
+    "raw_same_specimen_keys": 111,
+    "all_signal_strings_equal": 93,
+    "all_detection_p_strings_equal": 34,
+    "both_entire_columns_equal": 34,
+    "all_signal_strings_equal_in_both_score_tables": 69,
+    "both_entire_columns_equal_in_both_score_tables": 27
+  }
+}

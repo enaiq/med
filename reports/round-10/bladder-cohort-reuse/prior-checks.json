@@ -1,0 +1,114 @@
+{
+  "checked_utc": "2026-12-19",
+  "ordered_dois": [
+    "10.18632/aging.202553",
+    "10.3877/cma.j.issn.1674-3253.2024.02.003",
+    "10.18632/aging.205782",
+    "10.7150/ijms.110096"
+  ],
+  "snapshots": [
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "bytes": 466414,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "doi_match": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "header": "journal,year,title,citation_count,paper_link,source_data_link,summary,note",
+      "control_pone0344573": 1,
+      "native_doi_examples": []
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "bytes": 1420552,
+      "sha256": "275752579a228a68af31119d84f7b4aa50467e2e5deb25e3150a1178a9fc9152",
+      "doi_match": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "header": "minor,doi,finding_url,authors,title,journal,volume,issue,pages,year,citations,badges,severity,review,reviewed_by,reviewed_on,ai_model,source,added,pubpeer_date,email_dates,repo_url,finding,card_markdown",
+      "control_pone0344573": 0,
+      "native_doi_examples": [
+        "10.64898/2026.04.06.716785",
+        "10.1038/s41598-026-43967-x",
+        "10.3390/s26082319"
+      ]
+    },
+    {
+      "url": "https://api.crossref.org/works/10.7150/ijms.110096",
+      "bytes": 2124,
+      "sha256": "e04bd798c76565594e5e587226a88d64488c3ba0e35538303d2826864d4e04a4",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2025-08-24T00:05:50Z",
+      "title": [
+        "FAM174B remodels the tumor microenvironment, inhibits the infiltration of macrophage, predicts the molecular subtype and therapeutic response of bladder cancer"
+      ]
+    },
+    {
+      "url": "https://api.crossref.org/works/10.18632/aging.205782",
+      "bytes": 17800,
+      "sha256": "ad6961d886bb21094fe1fa145e6a6b6809e9f5979fb2ad7dcfd2f0dc6d029fa8",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2025-07-03T04:25:16Z",
+      "title": [
+        "The identification of a N6-methyladenosin-modifed immune pattern to predict immunotherapy response and survival in urothelial carcinoma"
+      ]
+    },
+    {
+      "url": "https://api.crossref.org/works/10.18632/aging.202553",
+      "bytes": 17640,
+      "sha256": "e24982dda13ca421facbfcadfc0cf5f48727de94eed85d6e05701a59c3883471",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2026-08-27T08:38:26Z",
+      "title": [
+        "Identification of a ten-long noncoding RNA signature for predicting the survival and immune status of patients with bladder urothelial carcinoma based on the GEO database: a superior machine learning model"
+      ]
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3877/cma.j.issn.1674-3253.2024.02.003",
+      "error": "CalledProcessError(22, ['curl', '-fLsS', '--max-time', '23', '--retry', '2', '--retry-all-errors', 'https://api.crossref.org/works/10.3877/cma.j.issn.1674-3253.2024.02.003'])"
+    }
+  ],
+  "queries": [
+    {
+      "q": "\"10.18632/aging.202553\" PubPeer correction retraction \"GSE32548\" GSE32894 overlap",
+      "result": "Author paper and primary archive; no matching indexed PubPeer thread or publisher correction located."
+    },
+    {
+      "q": "\"GSE32548\" \"GSE32894\" bladder \"overlap\" \"independent\" reused test \"202553\" lncRNA",
+      "result": "Original Mao study and GEO lineage; no indexed prior reanalysis of the author Supplementary Tables 6–7 patient leakage and Figure 4B subgroup statistics surfaced."
+    },
+    {
+      "q": "\"10.3877/cma.j.issn.1674-3253.2024.02.003\" 更正 撤稿 PubPeer 膀胱",
+      "result": "Original article and issue; Crossref retrieval did not return a usable work record. No indexed publisher correction located."
+    },
+    {
+      "q": "\"10.18632/aging.205782\" PubPeer correction \"GSE32894\" \"GSE32548\"",
+      "result": "Original article and its PubMed Central archive; no matching indexed PubPeer thread or publisher correction located."
+    },
+    {
+      "q": "\"FAM174B remodels the tumor microenvironment\" \"10.7150/ijms.110096\" PubPeer overlap correction GSE32894 GSE32548",
+      "result": "Original article, full PDF and PubMed archive; no matching indexed PubPeer thread or publisher correction located."
+    },
+    {
+      "q": "curatedBladderData \"GSE32548\" \"GSE32894\" overlap duplicate Waldron",
+      "result": "Related bladder expression papers. DOI 10.1111/jcmm.14918 Venn diagram compares gene lists. PMC10336357 states that microarray profiles were deduplicated in that separate study."
+    },
+    {
+      "q": "\"GSE32548\" \"GSE32894\" \"partially overlap\" bladder patient prognosis not independent",
+      "result": "Positive prior source GEO GSE32894 declaration of partial overlap with GSE32549; GSE32549 lists GSE32548 as a constituent. The overlap at source-series level is prior knowledge."
+    }
+  ],
+  "limitations": "The above is an exact-DOI and indexed web search, not an exhaustive check. Blacklight/Metascience RNG lists have narrower scope than this lineage audit. Indexed PubPeer result visibility differs by provider. Novelty claim is limited to the exact author-score manifest, raw probe concordance and locked-score sensitivity reported here."
+}
