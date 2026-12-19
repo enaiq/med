@@ -6,6 +6,7 @@
 | --- | --- |
 | [匹莫范色林精神病试验与国内引文](pimavanserin-psychosis-trial-lineage/report-zh.md) | 原刊与海报共印 6/13 为 42.6%；轻症亚组标准效应量在两个下游放大十倍，国内转述的 37% 对应帕金森专用量表。 |
 | [复发卵巢癌二次减瘤及国内转引](ovarian-second-cytoreduction/report-zh.md) | SOC-1 总图与完整分层图 22 格在险有 13 格不同；补表和会议百分比、手术选择标准及试验号可逐源复核。 |
+| [胸膜间皮瘤的公开对照与鉴别分母](meso-differential-controls/report-zh.md) | 国内摘要所列一档 41 份对照实际为肺实质；原图 ACADL 对正常胸膜的 1.000 可复得，换其他肿瘤对照为 .742。 |
 
 ## 证据边界
 
