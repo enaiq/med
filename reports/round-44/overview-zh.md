@@ -7,6 +7,7 @@
 | [三阴性乳腺癌 LAR 模块](lar-tnbc-wgcna-denominator-and-scope-audit/report-zh.md) | 图题限于 LAR，63 个公开检验与全队列人数相容；七格另有分母冲突。 |
 | [社交隔离与认知证据](social-isolation-cognition-citations/report-zh.md) | 追溯国内指南的灰质和 Aβ 引文，核对分档边界及中英队列表格。 |
 | [黏膜黑色素瘤试验登记](mucosal-melanoma-trial-identity/README.md) | 同一 NCT 的登记与论文列不同方案号和入组数；另复核研究设计与严重毒性。 |
+| [前列腺癌 PSA 筛查证据](psa-screening-evidence/report-zh.md) | 鄞州队列两个结局的 12 项模型值原样重复；复核国内引文的随访、分母与随机化对象。 |
 
 ## 证据边界
 
