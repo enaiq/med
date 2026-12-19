@@ -6,6 +6,7 @@
 | --- | --- |
 | [Solanezumab 有症状痴呆 EXPEDITION 项目](solanezumab-symptomatic-expedition/report-zh.md) | 原表两条区间有中心或 P 值问题；国内综述把另一试验的停试归到延伸研究，二次报道混用轻度亚组及百分比量纲。 |
 | [结直肠癌术后随访与国内早癌共识](colorectal-surveillance-intensity/report-zh.md) | 两版共识将癌术后总体生存证据写入早癌／癌前随访；荟萃表的绝对效应对应 OR 而表列 HR，另核 COLOFOL 部位计数。 |
+| [7T 黑质 DNH 的诊断侧别及验证表](su-7t-dnh-diagnostic/report-zh.md) | 单回波恰一侧和附表侧别筛选的人数不同；一处 6／36 与 22.2% 分离，四项特异度可复算。 |
 
 ## 证据边界
 
