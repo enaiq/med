@@ -23,6 +23,8 @@ Li 原文 p.8 将临床 IHC 验证描述为 39 名 ICC 患者；图 1B–D 另�
 
 图 1E 中，左侧 H-score 散点仅绘 I、II、III。右侧淋巴结转移柱：低组 1 有、18 无；高组 6 有、14 无，共 39。Li 补表 S1 的 IHC 为工作表第 38–76 行（含端点）；B 列标题 `Patient`。四个重复编码行对是 **38/48、42/57、44/58、54/69**。D 列年龄在四对都不同；C 列性别在 38/48、44/58、54/69 不同。这里记录行号和相异字段，省去患者代码和具体值。S1 全部本地项目计 100 条记录、70 个不同编码，后者与 Methods p.2 的 70 个本地患者数字相同。
 
+**同稿的本地分期正对照。** Li 原刊 PDF 第 15 页图 4F（TREM2）的图注将 I、II、III 期列为 **24、7、8**，合计 39；图内右栏同为低组转移 1、无转移 18，高组转移 6、无转移 14。相邻的图 1E 分析的是 CD68。本对照用于确认稿内本地 39 记录的另一处口径，四格计数相同本身只表示汇总一致。[图 4 全幅原件](https://pmc-oa-opendata.s3.amazonaws.com/PMC13650241.1/cancomm.0056.fig.004.webp)为 1600×2255 px，F 区为 `[1256,943,1599,1202]`（左上原点），SHA-256 `2286e2fa72244ff6003e32dbd1fabb05881202e6f24f3abb6b57a47970996abf`。
+
 ### 单细胞图谱：8 个 GSE 登录、5 个原始供者码
 
 Li p.2 与 p.8 都按 16 + 8 表述病例，S6 行 3 列 GSE138709。S1 第 22–29 行将公开 GSM 写入 `Patient` 栏，覆盖公开库八条记录。病例映射读取 [GEO 各登录题名](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138709&targ=gsm&form=text&view=brief)，以 [Zhang 原发表](https://doi.org/10.1016/j.jhep.2020.05.039) 的[出版社补表](https://ars.els-cdn.com/content/image/1-s2.0-S0168827820303603-mmc1.pdf) pp.24–25（尤其病例 24 的两个 24T 条目）及 [ENA PRJNA576876 元信息](https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA576876&result=read_run&fields=run_accession,sample_accession,experiment_accession,sample_title,library_layout,instrument_model&format=tsv) 的 45 个 runs / 8 个实验交叉核对。ENA 八种题名分组与 GEO 一致。
