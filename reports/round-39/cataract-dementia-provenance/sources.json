@@ -1,0 +1,482 @@
+{
+  "checked_utc_date": "2026-12-19",
+  "sources": [
+    {
+      "id": "china_first_adult_cataract_guideline_pdf",
+      "type": "pdf",
+      "filename": "eye23.pdf",
+      "url": "https://www.gzzoc.org.cn/sites/zoc.live1.sysucloud2.sysu.edu.cn/files/2025-10/zhongguochengrenbaineizhangzhaichushoushuzhinan-2023nian.pdf",
+      "publisher_record": "https://rs.yiigle.com/cmaid/1483073",
+      "checks": [
+        {
+          "page": 1,
+          "name": "≥18 and incidence claim, three value fingerprint",
+          "tokens": [
+            "中国成人（18岁及以上）白内障的发病率达到",
+            "22.78%",
+            "1.3亿",
+            "2.4亿"
+          ]
+        },
+        {
+          "page": 6,
+          "name": "reference 1 points to Song",
+          "tokens": [
+            "[1] Song P, Wang H, Theodoratou E",
+            "subnational prevalence of cataract and cataract blindness",
+            "10.7189/jogh.08.010804"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song2018_original_publisher_pdf",
+      "type": "pdf",
+      "filename": "song.pdf",
+      "url": "https://jogh.org/documents/issue201801/jogh-08-010804.pdf",
+      "checks": [
+        {
+          "page": 10,
+          "name": "projected age band",
+          "tokens": [
+            "(aged 45-89 years)",
+            "22.78%",
+            "131.92 million",
+            "240.83 million"
+          ]
+        },
+        {
+          "page": 11,
+          "name": "Table 6 actual projection",
+          "tokens": [
+            "Table 6",
+            "Projected prevalence and number of people with cataract",
+            "22.78 33.34 131.92 240.83",
+            "109.91-156.49",
+            "206.07-277.35"
+          ]
+        },
+        {
+          "page": 17,
+          "name": "population projection vintage",
+          "tokens": [
+            "World Population Prospects, the 2015",
+            "Revision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nbs_population_18_plus",
+      "type": "manual",
+      "url": "https://www.stats.gov.cn/zs/tjwh/tjkw/tjzl/202304/P020230419425670560273.pdf#page=2",
+      "locator": "Figure 1: 2020 child (0–17) 298m, 18-and-above 1,114m."
+    },
+    {
+      "id": "miloop_2026_cma_intro_and_refs",
+      "type": "jats_html",
+      "filename": "miloop.html",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn115909-20251120-00400",
+      "checks": [
+        {
+          "name": "actual 2026 reuse",
+          "tokens": [
+            "中国成人白内障的发病率达22.78%",
+            "1.3亿",
+            "2.4亿"
+          ]
+        },
+        {
+          "name": "explicitly cites the 2023 guide [1]",
+          "scope": "R1",
+          "tokens": [
+            "中国成人白内障摘除手术指南",
+            "10.3760/cma.j.cn112142-20230829-00066"
+          ]
+        },
+        {
+          "name": "explicitly also cites the original projection [2]",
+          "scope": "R2",
+          "tokens": [
+            "Song",
+            "10.7189/jogh.08.010804"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "national_health_commission_english_reprint",
+      "type": "html",
+      "filename": "nhc.html",
+      "url": "https://en.nhc.gov.cn/2026-09/10/c_86636.htm",
+      "checks": [
+        {
+          "name": "same fingerprint, adults scope repeated; attributed to China Daily",
+          "tokens": [
+            "China Daily",
+            "130 million adults in China in 2020",
+            "22.78 percent of the age group",
+            "exceed 240 million by 2050"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shanghai_jingan_community_primary",
+      "type": "manual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9453016/",
+      "locator": "Discussion 948/2894; direct correct use of age 45–89, projected prevalence, 22.78 to 33.34, [5]."
+    },
+    {
+      "id": "cnph_2026_journal_article_pdf",
+      "type": "pdf",
+      "filename": "cnph.pdf",
+      "url": "https://castjournals.cast.org.cn/joweb/zgggws/CN/PDF/10.11847/zgggws1149493",
+      "checks": [
+        {
+          "page": 1,
+          "name": "original abstract and identity",
+          "tokens": [
+            "10.11847/zgggws1149493",
+            "全因痴呆风险升高78%",
+            "36.8%",
+            "60.1%",
+            "风险增加42%"
+          ]
+        },
+        {
+          "page": 3,
+          "name": "distinct outcomes and percent signs in print",
+          "tokens": [
+            "1.78，95%CI=1.62%～1.98%",
+            "1.55%～2.07%",
+            "0.421%～0.947%",
+            "HR=3.15",
+            "HR=1.56",
+            "晚期AMD的风险增加42%（HR=1.42）",
+            "10年内认知功能下降风险显著升高"
+          ]
+        },
+        {
+          "page": 5,
+          "name": "actual references 7,8,13,14,24",
+          "tokens": [
+            "[7] Yu W K, Chen Y T, Wang S J",
+            "[8] Ma L Z, Zhang Y R, Li Y Z",
+            "[13] Park D Y, Kim M, Bae Y",
+            "[14] Crump C, Sundquist J, Sieh W",
+            "[24] Le J T, Agrón E, Keenan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cnph_2026_journal_live_version",
+      "type": "html",
+      "filename": "cnph.html",
+      "url": "https://castjournals.cast.org.cn/joweb/zgggws/CN/1320427737546870802",
+      "checks": [
+        {
+          "name": "numbers same in official PDF and online article",
+          "tokens": [
+            "10.11847/zgggws1149493",
+            "HR=1.78",
+            "HR=1.42",
+            "风险增加42%",
+            "10年内认知功能下降风险显著升高",
+            "1370-e80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yu2015_original_nlm",
+      "type": "pubmed_xml",
+      "filename": "eutils.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25196252,39750603,35940935,34758100,36822436,37839560&retmode=xml",
+      "checks": [
+        {
+          "name": "both groups cataract, exact matched cases and rates",
+          "pmid": "25196252",
+          "tokens": [
+            "10.1111/ene.12561",
+            "491 226 subjects aged 70 or older",
+            "113 123 patients in each cohort",
+            "365 days",
+            "22.40 per 1000 person-years",
+            "28.87",
+            "0.77, 95% confidence interval 0.75-0.79"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geng_conference_abs_official_pdf",
+      "type": "bioc_json",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11710083/unicode",
+      "mirror_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11710083/pdf/#page=1",
+      "locator": "One-page poster abstract, Results; 1.78/1.62–1.98, AD 1.79/1.92–2.48, VD 1.78/1.54–2.04.",
+      "filename": "geng_bioc.json",
+      "publisher_version": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.083581",
+      "checks": [
+        {
+          "name": "published poster text preserved by NCBI BioC",
+          "tokens": [
+            "Age at Diagnosis of Cataract and Subsequent Risk of Dementia",
+            "1.78, 95% confidence interval [CI]: 1.62‐1.98",
+            "AD (HR:1.79, 95% CI: 1.92‐2.48)",
+            "VD (HR: 1.78, 95% CI: 1.54‐2.04)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geng_crossmark",
+      "type": "html",
+      "filename": "cros_Geng.html",
+      "url": "https://crossmark.crossref.org/dialog/?doi=10.1002%2Falz.083581",
+      "checks": [
+        {
+          "name": "version as viewed",
+          "tokens": [
+            "Document is current",
+            "10.1002/alz.083581"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma2023_original_nlm",
+      "type": "pubmed_xml",
+      "filename": "eutils.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25196252,39750603,35940935,34758100,36822436,37839560&retmode=xml",
+      "checks": [
+        {
+          "name": "actual cataract group and surgery contrasts",
+          "pmid": "35940935",
+          "tokens": [
+            "300,823 individuals",
+            "mean follow-up of 8.4 years",
+            "3226 individuals",
+            "0.632",
+            "0.421-0.947",
+            "0.399",
+            "0.196-0.812"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma_publisher_manuscript_and_ukb",
+      "type": "manual",
+      "url": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223%2822%2901320-8/pdf",
+      "locator": "Published Abstract plus baseline non-surgical comparison (HR 1.214 [1.012,1.456], 1.479 [1.105,1.981]); conference version 10.1002/alz.077567 also reproduces these values."
+    },
+    {
+      "id": "areds2_original_nlm_abstract",
+      "type": "pubmed_xml",
+      "filename": "eutils.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25196252,39750603,35940935,34758100,36822436,37839560&retmode=xml",
+      "checks": [
+        {
+          "name": "forward positive and reverse separate",
+          "pmid": "34758100",
+          "tokens": [
+            "Five thousand one hundred eighty-nine eyes",
+            "3157 participants",
+            "1.24",
+            "1.08-1.43",
+            "1.20",
+            "1.05-1.37",
+            "Worse baseline AMD severity was not associated with developing cognitive impairment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "areds2_original_full_figures",
+      "type": "bioc_json",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC9085971/unicode",
+      "locator": "Figs 2–3 and 3.1–3.2, reverse at 5y 1.13 (0.89–1.44), at 10y 1.10 (0.92–1.32), person-based TICS-M n=2684, any followup events 670.",
+      "filename": "areds_bioc.json",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9085971/",
+      "checks": [
+        {
+          "name": "original reverse model, exact CI and units",
+          "tokens": [
+            "670/2684 (25%) participants",
+            "1.13; 95% CI, 0.89 to 1.44",
+            "1.10; 95% CI, 0.92 to 1.32",
+            "5,189 eyes of 3,157 participants",
+            "n = 2,684 participants",
+            "1.24; 95% Confidence Interval [95% CI], 1.08 to 1.43"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crump_2024_positive_control",
+      "type": "pubmed_xml",
+      "filename": "eutils.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25196252,39750603,35940935,34758100,36822436,37839560&retmode=xml",
+      "checks": [
+        {
+          "name": "three outcome labels from Swedish nationwide cohort",
+          "pmid": "37839560",
+          "tokens": [
+            "1.39",
+            "1.35-1.43",
+            "1.66",
+            "1.61-1.72",
+            "1.57",
+            "1.54-1.59"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "park_2023_nlm",
+      "type": "pubmed_xml",
+      "filename": "eutils.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25196252,39750603,35940935,34758100,36822436,37839560&retmode=xml",
+      "checks": [
+        {
+          "name": "age interaction is dementia overall, separate from AD",
+          "pmid": "36822436",
+          "tokens": [
+            "788 961 participants",
+            "1.89",
+            "1.57-2.27",
+            "risk of dementia in relation to glaucoma",
+            "3.15",
+            "1.56",
+            "P < 0.0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_guidelines_community_pdf",
+      "type": "pdf",
+      "filename": "community25.pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202601/20260105142656_c8mu0wbhe1.pdf",
+      "checks": [
+        {
+          "page": 7,
+          "name": "vision-specific effect phrase",
+          "tokens": [
+            "AD的风险增加40%~60%",
+            "接受白内障手术"
+          ]
+        },
+        {
+          "page": 8,
+          "name": "separate cataract sentence carries citation 63",
+          "tokens": [
+            "的患者痴呆风险显著降低",
+            "63"
+          ]
+        },
+        {
+          "page": 16,
+          "name": "Nagarajan [62] and Lee [63]",
+          "tokens": [
+            "e047929",
+            "10.1136/bmjopen-2020-047929",
+            "10.1001/jamainternmed.2021.6990"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_guidelines_rehabilitation_pdf",
+      "type": "pdf",
+      "filename": "rec25a.pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202506/20250617162950_4nvfk9j6vl.pdf",
+      "publisher_record": "https://www.alzcn.com/CN/10.3969/j.issn.2096-5516.2025.03.001",
+      "checks": [
+        {
+          "page": 5,
+          "name": "same vision-specific AD effect range",
+          "tokens": [
+            "视力障碍者患AD的风险增加40%～60%",
+            "接受白内障手术"
+          ]
+        },
+        {
+          "page": 14,
+          "name": "Nagarajan [22] and Lee [23]",
+          "tokens": [
+            "[22] Nagarajan N, Assi L",
+            "e047929",
+            "[23] Lee CS, Gibbons LE, Lee AY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nagarajan2022_primary_pdf",
+      "type": "pdf",
+      "filename": "nag.pdf",
+      "url": "https://rcastoragev2.blob.core.windows.net/5e3ef2a51a47faf9a89426afd86ebbb3/PMC8739068.pdf",
+      "publisher_record": "https://bmjopen.bmj.com/content/12/1/e047929",
+      "checks": [
+        {
+          "page": 1,
+          "name": "counts of studies and design, not their patient effects",
+          "tokens": [
+            "110 full-text articles",
+            "53 were cross-sectional",
+            "43 longitudinal",
+            "14 were case-control",
+            "Ninety-one (83%)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lee_2022_ACT_and_shang_2021",
+      "type": "manual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8649913/",
+      "other_original": "https://pubmed.ncbi.nlm.nih.gov/33422559/",
+      "locator": "ACT Table 2 group overall dementia .71 (.62-.83), n3038 and 23554 person-years. Shang reports all dementia 1.47 and cognition 1.35; do not transpose."
+    },
+    {
+      "id": "blacklight",
+      "type": "catalogue",
+      "filename": "blackcsv",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv"
+    },
+    {
+      "id": "handmer",
+      "type": "catalogue",
+      "filename": "handmer",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "id": "metascience",
+      "type": "catalogue",
+      "filename": "metascience",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
+    }
+  ],
+  "catalogue_queries": [
+    "10.11847/zgggws1149493",
+    "10.3760/cma.j.cn112142-20230829-00066",
+    "10.1002/alz.083581",
+    "10.1002/alz.12473",
+    "10.7189/jogh.08.010804",
+    "10.3760/cma.j.issn.0254-9026.2025.11.002",
+    "10.3969/j.issn.2096-5516.2025.03.001",
+    "Age at Diagnosis of Cataract and Subsequent Risk of Dementia"
+  ],
+  "targeted_web_queries": [
+    "site:pubpeer.com 10.11847/zgggws1149493",
+    "site:pubpeer.com 10.3760/cma.j.cn112142-20230829-00066 22.78",
+    "site:pubpeer.com 10.1002/alz.083581 1.79 1.92",
+    "10.11847/zgggws1149493 更正 1.42 1.24 1.78 白内障",
+    "中国成人白内障摘除手术指南 22.78% 45–89 岁 发病率 更正",
+    "10.1002/alz.083581 correction HR 1.79 1.92",
+    "10.1136/bmjopen-2020-047929 40% 60% AD guideline correction"
+  ]
+}
