@@ -8,6 +8,7 @@
 | [痴呆护理指南的六月风险与上海生存曲线](dementia-prognosis-evidence/report-zh.md) | 构造汇总反例核分层死亡风险，并核原图编号与临床分母 |
 | [仁济脑小血管病的登记、计数与认知统计](renji-csvd/report-zh.md) | 两篇登记号冲突、原表暴露差二十人、萎缩评分范围及双语招募窗 |
 | [Neotorch 的病理反应比较轴与期中分母](neotorch-trial-chain/report-zh.md) | 核对两种 MPR 比较、404/501 人口径及主要终点的检验层级 |
+| [CBioProfiler 的重复阵列与外部复验](cbioprofiler-audit/report-zh.md) | 核实同阵列和结局重复、森林图权重、ROC 重拟和外部图轴单位 |
 
 ## 证据边界
 
