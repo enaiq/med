@@ -1,0 +1,222 @@
+{
+  "pr": {
+    "url": "https://pubpeer.com/v3/publications?devkey=PubMedChrome",
+    "dois": [
+      "10.1093/gpbjnl/qzaf005",
+      "10.1038/s41467-024-45737-7",
+      "10.1172/jci.insight.124928",
+      "10.1038/nature04533"
+    ],
+    "result": {
+      "status": "good",
+      "feedbacks": [
+        {
+          "id": "10.1038/nature04533",
+          "title": "RETRACTED ARTICLE: A specific amyloid-β protein assembly in the brain impairs memory",
+          "total_comments": 30,
+          "url": "https://pubpeer.com/publications/8FF7E6996524B73ACB4A9EF5C0AACF"
+        }
+      ]
+    }
+  },
+  "co": {
+    "10.1093/gpbjnl/qzaf005": {
+      "title": [
+        "Resolving Leukemia Heterogeneity and Lineage Aberrations with HematoMap"
+      ],
+      "is-referenced-by-count": 5,
+      "update-to": null,
+      "relation": {}
+    },
+    "10.1038/s41467-024-45737-7": {
+      "title": [
+        "Cellular hierarchy insights reveal leukemic stem-like cells and early death risk in acute promyelocytic leukemia"
+      ],
+      "is-referenced-by-count": 16,
+      "update-to": null,
+      "relation": {}
+    },
+    "10.1172/jci.insight.124928": {
+      "title": [
+        "Human bone marrow assessment by single-cell RNA sequencing, mass cytometry, and flow cytometry"
+      ],
+      "is-referenced-by-count": 292,
+      "update-to": null,
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.1101/416750",
+            "asserted-by": "object"
+          }
+        ],
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1172/jci.insight.124928ds1",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1172/jci.insight.124928ds2",
+            "asserted-by": "subject"
+          }
+        ]
+      }
+    },
+    "10.1038/nature04533": {
+      "title": [
+        "RETRACTED ARTICLE: A specific amyloid-β protein assembly in the brain impairs memory"
+      ],
+      "is-referenced-by-count": 2415,
+      "update-to": [
+        {
+          "DOI": "10.1038/nature04533",
+          "type": "expression_of_concern",
+          "label": "Expression of concern",
+          "source": "retraction-watch",
+          "updated": {
+            "date-parts": [
+              [
+                2022,
+                7,
+                14
+              ]
+            ],
+            "date-time": "2022-07-14T00:00:00Z",
+            "timestamp": 1657756800000
+          },
+          "record-id": "54372"
+        }
+      ],
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.14028.368788",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.14028.371713",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.14028.368908",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.14028.471426",
+            "asserted-by": "object"
+          }
+        ]
+      }
+    }
+  },
+  "rw": {
+    "url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv",
+    "rows": 74813,
+    "sha256": "42d1e52935f03ad6a6ffba7873a50587d25f0c9809dc7b5cb71ccef369741fee",
+    "hits": [
+      {
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory",
+        "Record ID": "54372",
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "RetractionDOI": "10.1038/nature04533",
+        "RetractionNature": "Expression of concern"
+      },
+      {
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory",
+        "Record ID": "54364",
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "RetractionDOI": "10.1038/s41586-024-07691-8",
+        "RetractionNature": "Retraction"
+      }
+    ]
+  },
+  "pm": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39945785,38365836,30518681&retmode=xml",
+    "rows": [
+      {
+        "pmid": "39945785",
+        "corrections": []
+      },
+      {
+        "pmid": "38365836",
+        "corrections": []
+      },
+      {
+        "pmid": "30518681",
+        "corrections": []
+      }
+    ]
+  },
+  "audits": {
+    "blacklight": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "rows": 500,
+      "direct_hits": {
+        "10.1093/gpbjnl/qzaf005": 0,
+        "10.1038/s41467-024-45737-7": 0,
+        "10.1172/jci.insight.124928": 0,
+        "GSE120221": 0,
+        "GSE130116": 0,
+        "PMC12343003": 0,
+        "HRA003777": 0
+      },
+      "positive_control": {
+        "10.1371/journal.pone.0344573": 1
+      },
+      "cached_public_snapshot": false
+    },
+    "observatory_supp": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "rows": 26,
+      "direct_hits": {
+        "10.1093/gpbjnl/qzaf005": 0,
+        "10.1038/s41467-024-45737-7": 0,
+        "10.1172/jci.insight.124928": 0,
+        "GSE120221": 0,
+        "GSE130116": 0,
+        "PMC12343003": 0,
+        "HRA003777": 0
+      },
+      "positive_control": {
+        "10.1038/s41586-022-05374-w": 1
+      },
+      "cached_public_snapshot": true
+    },
+    "observatory_rng": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "rows": 418,
+      "direct_hits": {
+        "10.1093/gpbjnl/qzaf005": 0,
+        "10.1038/s41467-024-45737-7": 0,
+        "10.1172/jci.insight.124928": 0,
+        "GSE120221": 0,
+        "GSE130116": 0,
+        "PMC12343003": 0,
+        "HRA003777": 0
+      },
+      "positive_control": {
+        "10.1038/s41467-024-50072-y": 1
+      },
+      "cached_public_snapshot": true
+    }
+  },
+  "checked_utc": "2026-12-19T04:51:00.993147+00:00",
+  "search_terms": [
+    "HematoMap qzaf005 Mann–Whitney correction Fig 3D GMP Dai PubPeer",
+    "HematoMap qzaf005 bulkDS4 bulkDS5 AML BCP-ALL corrigendum PubPeer Blacklight",
+    "HematoMap Dai qzaf005 25 healthy donors independent validation GSE120221 PubPeer retraction concerns"
+  ],
+  "search_targets": [
+    "期刊原文及 NLM 可定位；公开检索结果里无同一图、检验配对和编号倒置的既有专门报告。",
+    "检索同行评论与项目覆盖不同，未来更新可改变。"
+  ]
+}
