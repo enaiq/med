@@ -1,0 +1,449 @@
+{
+  "calculator_revision": {
+    "coefficient_count_including_intercept": 39,
+    "coefficients_within_0.005": 39,
+    "contrasts": [
+      {
+        "input_id": "step_frequency",
+        "linear_source_line": 1117,
+        "s1_declared_codes": [
+          1,
+          2
+        ],
+        "s1_number_a_minus_b": -1,
+        "s1_variable": "Walking pace",
+        "s8_beta": -0.27,
+        "s8_delta_log_odds": 0.27,
+        "s8_odds_ratio_a_over_b": 1.309964451,
+        "selected_code_a_b": [
+          1,
+          2
+        ],
+        "web_beta": -0.266,
+        "web_delta_log_odds": -0.266,
+        "web_labels_a_b": [
+          "变慢",
+          "无变化"
+        ],
+        "web_number_a_minus_b": 1,
+        "web_odds_ratio_a_over_b": 0.766439128
+      },
+      {
+        "input_id": "eating_behaviors",
+        "linear_source_line": 1138,
+        "s1_declared_codes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "s1_number_a_minus_b": 5,
+        "s1_variable": "Eating behaviors",
+        "s8_beta": -0.33,
+        "s8_delta_log_odds": -1.65,
+        "s8_odds_ratio_a_over_b": 0.192049909,
+        "selected_code_a_b": [
+          6,
+          1
+        ],
+        "web_beta": -0.33,
+        "web_delta_log_odds": -0.0,
+        "web_labels_a_b": [
+          "不吃晚餐",
+          "不吃早餐"
+        ],
+        "web_number_a_minus_b": 0,
+        "web_odds_ratio_a_over_b": 1.0
+      },
+      {
+        "input_id": "defecation_habit",
+        "linear_source_line": 1151,
+        "s1_declared_codes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "s1_number_a_minus_b": 2,
+        "s1_variable": "Defecation habit",
+        "s8_beta": -0.15,
+        "s8_delta_log_odds": -0.3,
+        "s8_odds_ratio_a_over_b": 0.740818221,
+        "selected_code_a_b": [
+          3,
+          1
+        ],
+        "web_beta": -0.148,
+        "web_delta_log_odds": -0.0,
+        "web_labels_a_b": [
+          "晚上",
+          "早上"
+        ],
+        "web_number_a_minus_b": 0,
+        "web_odds_ratio_a_over_b": 1.0
+      },
+      {
+        "input_id": "defecation_habit",
+        "linear_source_line": 1151,
+        "s1_declared_codes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "s1_number_a_minus_b": 3,
+        "s1_variable": "Defecation habit",
+        "s8_beta": -0.15,
+        "s8_delta_log_odds": -0.45,
+        "s8_odds_ratio_a_over_b": 0.637628152,
+        "selected_code_a_b": [
+          4,
+          1
+        ],
+        "web_beta": -0.148,
+        "web_delta_log_odds": -0.148,
+        "web_labels_a_b": [
+          "无规律",
+          "早上"
+        ],
+        "web_number_a_minus_b": 1,
+        "web_odds_ratio_a_over_b": 0.862431115
+      },
+      {
+        "input_id": "cognitive_activity",
+        "linear_source_line": 1140,
+        "s1_declared_codes": [
+          0,
+          1
+        ],
+        "s1_number_a_minus_b": 1,
+        "s1_variable": "Cognitive activity",
+        "s8_beta": -0.75,
+        "s8_delta_log_odds": -0.75,
+        "s8_odds_ratio_a_over_b": 0.472366553,
+        "selected_code_a_b": [
+          1,
+          0
+        ],
+        "web_beta": -0.754,
+        "web_delta_log_odds": -0.754,
+        "web_labels_a_b": [
+          "参与",
+          "不参与"
+        ],
+        "web_number_a_minus_b": 1,
+        "web_odds_ratio_a_over_b": 0.47048086
+      }
+    ],
+    "supplement_0.055_logit_percent_positive_control": 51.37465349,
+    "synthetic_fixed_other_fields": {
+      "anemia": 0,
+      "cervical": 0,
+      "cognitiveActivity": 1,
+      "defecationDuration": 8,
+      "defecationHabit": 1,
+      "depression": 0,
+      "diabetesFamily": 0,
+      "eatingBehaviors": 0,
+      "eduYears": 1,
+      "facialInfection": 0,
+      "familySupport": 1,
+      "fishConsumption": 1,
+      "friendsCount": 0,
+      "fruitConsumption": 1,
+      "gaitInstability": 0,
+      "gripStrength": 19,
+      "hasSiblings": 0,
+      "headTrauma": 0,
+      "hearingAcuity": 0,
+      "heartRate": 70,
+      "height": 160,
+      "hypertension": 0,
+      "incomeSatisfaction": 0,
+      "livingArrangement": 0,
+      "medicalInsurance": 0,
+      "memoryConcern": 0,
+      "memoryDoctor": 0,
+      "memoryWorse": 0,
+      "nightAwakenings": 0,
+      "parkinson": 0,
+      "senseOfSmell": 0,
+      "strokeFamily": 0,
+      "thyroid": 0,
+      "visionAcuity": 0,
+      "waist": 89,
+      "weight": 60
+    },
+    "synthetic_threshold_crossings": [
+      {
+        "normal": {
+          "log_odds": 0.057,
+          "shown_percent": 51.42,
+          "threshold_class": "high"
+        },
+        "slower": {
+          "log_odds": -0.209,
+          "shown_percent": 44.79,
+          "threshold_class": "low"
+        },
+        "synthetic_age": 79
+      },
+      {
+        "normal": {
+          "log_odds": 0.145,
+          "shown_percent": 53.62,
+          "threshold_class": "high"
+        },
+        "slower": {
+          "log_odds": -0.121,
+          "shown_percent": 46.98,
+          "threshold_class": "low"
+        },
+        "synthetic_age": 80
+      },
+      {
+        "normal": {
+          "log_odds": 0.233,
+          "shown_percent": 55.8,
+          "threshold_class": "high"
+        },
+        "slower": {
+          "log_odds": -0.033,
+          "shown_percent": 49.18,
+          "threshold_class": "low"
+        },
+        "synthetic_age": 81
+      }
+    ],
+    "threshold_percent": 51.37
+  },
+  "comparator_report": {
+    "main_text_precision_and_ci": [
+      0.81,
+      0.78,
+      0.83
+    ],
+    "s7_and_table2_all_six_lr_entries_match": true,
+    "s7_lr_accuracy_and_ci": [
+      0.81,
+      0.78,
+      0.83
+    ],
+    "s7_lr_cogdrisk_sensitivity": [
+      0.78,
+      0.85
+    ],
+    "s7_lr_ppv_and_ci": [
+      0.32,
+      0.26,
+      0.38
+    ],
+    "s7_same_888_single_pool_compatibility": [
+      {
+        "compatible_matrix_count": {
+          "ANU-ADRI": 1,
+          "CogDisk": 8,
+          "LR": 2,
+          "Modified-LIBRA": 3
+        },
+        "dementia_positives": 93
+      },
+      {
+        "compatible_matrix_count": {
+          "ANU-ADRI": 4,
+          "CogDisk": 8,
+          "LR": 1,
+          "Modified-LIBRA": 4
+        },
+        "dementia_positives": 94
+      }
+    ]
+  },
+  "external_validation": {
+    "all_negative_s6_dt_control": {
+      "n_possible_raw": 7813,
+      "n_published_table": 6932,
+      "printed_accuracy_and_npv": [
+        0.89,
+        0.89
+      ],
+      "raw_pool_accuracy_and_npv": 0.965826187,
+      "table_pool_accuracy_and_npv": 0.887334103
+    },
+    "claimed_smote_enn_target_percent": 11.2,
+    "conditional_minimum_nonoriginal_positive_fraction": 0.658130602,
+    "conditional_minimum_nonoriginal_positive_rows_if_same_labels_pool": 514,
+    "fixed_event_compatible_n_min_max": [
+      5622,
+      5741
+    ],
+    "fixed_n_p_matrix_order": [
+      "TP",
+      "FN",
+      "FP",
+      "TN"
+    ],
+    "main_table_case_percent": 11.266589729,
+    "main_table_n_and_fig2_transcription": 6932,
+    "main_table_noncase_case": [
+      6151,
+      781
+    ],
+    "raw_enrollment_eMethods": 7813,
+    "raw_percent_from_these_counts": 3.417381288,
+    "raw_printed_percent": 4.7,
+    "raw_reported_events_eMethods": 267,
+    "s6_matrix_counts_if_raw_n_and_raw_cases": {
+      "DT": 0,
+      "KNN": 0,
+      "LGBM": 0,
+      "LR": 0,
+      "NNET": 0,
+      "RF": 0,
+      "SVM": 0,
+      "XGB": 0
+    },
+    "s6_single_pool_matrices_summary": {
+      "DT": {
+        "count": 74,
+        "first": [
+          0,
+          781,
+          16,
+          6135
+        ]
+      },
+      "KNN": {
+        "count": 78,
+        "first": [
+          248,
+          533,
+          1169,
+          4982
+        ]
+      },
+      "LGBM": {
+        "count": 259,
+        "first": [
+          614,
+          167,
+          4274,
+          1877
+        ]
+      },
+      "LR": {
+        "count": 332,
+        "first": [
+          660,
+          121,
+          4558,
+          1593
+        ]
+      },
+      "NNET": {
+        "count": 267,
+        "first": [
+          215,
+          566,
+          993,
+          5158
+        ]
+      },
+      "RF": {
+        "count": 284,
+        "first": [
+          668,
+          113,
+          4397,
+          1754
+        ]
+      },
+      "SVM": {
+        "count": 20,
+        "first": [
+          635,
+          146,
+          4050,
+          2101
+        ]
+      },
+      "XGB": {
+        "count": 196,
+        "first": [
+          621,
+          160,
+          4172,
+          1979
+        ]
+      }
+    },
+    "split_lr_area_hmacs_38_vs_retrained_clhls_15": [
+      0.86,
+      0.644
+    ]
+  },
+  "hmacs_baseline": {
+    "highest_missing_age_implied_by_common_observed_and_no_other_changes": -7803.075,
+    "least_mean_if_keep_ages_and_only_fill_missing_at_minimum_age_65": 73.40216239,
+    "mean_and_sd_by_status": [
+      [
+        70.52,
+        5.23
+      ],
+      [
+        72.76,
+        5.22
+      ]
+    ],
+    "n_by_dementia_status": [
+      2670,
+      292
+    ],
+    "pooled_sd_from_group_moments": 5.27061903,
+    "results_printed_mean_age": 71.64,
+    "s3_age_missing": 1,
+    "s3_candidate_missing_fractions": {
+      "Anemia (yes, %)": {
+        "included_fraction": 0.5729237,
+        "included_n_missing": 1697,
+        "total_n_missing": 4135
+      },
+      "Defecation duration (minutes) (mean (SD))": {
+        "included_fraction": 0.411208643,
+        "included_n_missing": 1218,
+        "total_n_missing": 7867
+      },
+      "Familial emotional support (yes, %)": {
+        "included_fraction": 0.408845375,
+        "included_n_missing": 1211,
+        "total_n_missing": 7552
+      },
+      "Nighttime awakenings (%)": {
+        "included_fraction": 0.513841999,
+        "included_n_missing": 1522,
+        "total_n_missing": 8316
+      }
+    },
+    "s3_observed_age_mean": 73.41,
+    "s3_observed_living_alone_vs_main_table_total": [
+      588,
+      497
+    ],
+    "unweighted_group_means_average": 71.64,
+    "weighted_mean_and_rounding_range": [
+      70.740823768,
+      70.735823768,
+      70.745823768
+    ]
+  },
+  "source_sha256": {
+    "article": "190458a14f87bb8aed086c878f534c9c986c588db917a047bf449556ac274ce6",
+    "calculator": "f27e96202a8f105afd9f49a1f43990812e220ce4eee9367b5657dd493dd01375",
+    "figure2": "282b3e529d759ac8141c63bd37d3ff6c7c227da6b20351260a2969ff94ec25af",
+    "figure3": "5a45317fd6aa698036ed11848867821dea09d31304769e09cd666cb27d63a733",
+    "supplement": "bad30f318066596f6af3cd3bbf1c6e5d95ba14560eedfe5fbb2a8697dce8ca92"
+  }
+}

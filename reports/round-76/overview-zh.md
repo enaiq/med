@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [宫颈癌预后模型的 DFS、OS 与 C 指数](ren-dfs-os-figure5/report.md) | 官方外验的逐月在险及事件指纹，五基因分组和出版图6C标签。 |
+| [喉癌保喉试验与国内传播](larynx-preservation-provenance/report-zh.md) | RTOG 端点和两臂、GORTEC 两矩阵、TAX324 适用人群及国内共识。 |
+| [General Psychiatry 的 Cog-Free 外验](general-psychiatry-cog-free/REPORT.md) | 网页步频等编码、不同外验模型与分母、基线和 PPV。 |
 
 ## 证据边界
 
