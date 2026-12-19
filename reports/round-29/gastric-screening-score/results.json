@@ -1,0 +1,223 @@
+{
+  "cai_calibration_mapping": {
+    "model_1": {
+      "auc_and_ci": [
+        "0.760",
+        "0.732",
+        "0.788"
+      ],
+      "calibration_p": "0.605"
+    },
+    "model_2": {
+      "auc_and_ci": [
+        "0.752",
+        "0.725",
+        "0.780"
+      ],
+      "calibration_p": "0.629"
+    }
+  },
+  "cai_early_counts": {
+    "derivation": [
+      71,
+      101
+    ],
+    "pool_if_same_early_definition": [
+      101,
+      150
+    ],
+    "validation_only_integer_pair_consistent_with_two_printed_percentages": [
+      30,
+      49
+    ]
+  },
+  "cai_threshold_12": {
+    "derivation": {
+      "fn": 78,
+      "fp": 3085,
+      "fraction_screened_out": "66.721",
+      "n": 9838,
+      "positive_n": 267,
+      "sensitivity": "70.787",
+      "specificity": "67.767",
+      "test_positive_n": 3274,
+      "tn": 6486,
+      "tp": 189
+    },
+    "pooled": {
+      "fn": 120,
+      "fp": 4728,
+      "fraction_screened_out": "66.421",
+      "n": 14929,
+      "positive_n": 405,
+      "sensitivity": "70.370",
+      "specificity": "67.447",
+      "test_positive_n": 5013,
+      "tn": 9796,
+      "tp": 285
+    },
+    "validation": {
+      "fn": 42,
+      "fp": 1643,
+      "fraction_screened_out": "65.842",
+      "n": 5091,
+      "positive_n": 138,
+      "sensitivity": "69.565",
+      "specificity": "66.828",
+      "test_positive_n": 1739,
+      "tn": 3310,
+      "tp": 96
+    }
+  },
+  "exact_score_auc": {
+    "derivation": {
+      "auc_ci_rounded_3_dp": [
+        "0.757",
+        "0.729",
+        "0.786"
+      ],
+      "auc_wald_ci": [
+        "0.757282944",
+        "0.728718041",
+        "0.785847846"
+      ],
+      "delong_se": "0.014574198",
+      "negative_n": 9571,
+      "pos_neg_pairs": 2555457,
+      "positive_n": 267,
+      "twice_tie_adjusted_concordance": 3870408
+    },
+    "validation": {
+      "auc_ci_rounded_3_dp": [
+        "0.727",
+        "0.683",
+        "0.771"
+      ],
+      "auc_wald_ci": [
+        "0.726750293",
+        "0.682525546",
+        "0.770975040"
+      ],
+      "delong_se": "0.022564061",
+      "negative_n": 4953,
+      "pos_neg_pairs": 683514,
+      "positive_n": 138,
+      "twice_tie_adjusted_concordance": 993488
+    }
+  },
+  "score_version_crosswalk": {
+    "class_map": {
+      "0->0": 135,
+      "0->1": 41,
+      "1->0": 6,
+      "1->1": 102,
+      "1->2": 28,
+      "2->1": 6,
+      "2->2": 66
+    },
+    "max_printed_rule_five": 23,
+    "max_printed_rule_seven": 25,
+    "total_constructed_input_combinations": 384,
+    "transition_examples": {
+      "0->1": {
+        "points": [
+          9,
+          12
+        ],
+        "stratum_category_indices": {
+          "age": 0,
+          "antibody": 1,
+          "fried": 1,
+          "g17": 2,
+          "pgr": 1,
+          "pickled": 1,
+          "sex": 0
+        }
+      },
+      "1->0": {
+        "points": [
+          12,
+          11
+        ],
+        "stratum_category_indices": {
+          "age": 0,
+          "antibody": 0,
+          "fried": 0,
+          "g17": 2,
+          "pgr": 1,
+          "pickled": 0,
+          "sex": 1
+        }
+      },
+      "1->2": {
+        "points": [
+          15,
+          18
+        ],
+        "stratum_category_indices": {
+          "age": 1,
+          "antibody": 0,
+          "fried": 1,
+          "g17": 1,
+          "pgr": 1,
+          "pickled": 1,
+          "sex": 1
+        }
+      },
+      "2->1": {
+        "points": [
+          17,
+          15
+        ],
+        "stratum_category_indices": {
+          "age": 1,
+          "antibody": 0,
+          "fried": 0,
+          "g17": 2,
+          "pgr": 1,
+          "pickled": 0,
+          "sex": 1
+        }
+      }
+    },
+    "unreachable_printed_high_score_values": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ]
+  },
+  "wenzhou_early_hits_12": 65,
+  "wenzhou_early_n": 88,
+  "wenzhou_exact_score_positive_control": {
+    "auc_ci_rounded_3_dp": [
+      "0.788",
+      "0.757",
+      "0.819"
+    ],
+    "auc_wald_ci": [
+      "0.787793532",
+      "0.756583130",
+      "0.819003933"
+    ],
+    "delong_se": "0.015923967",
+    "fn": 41,
+    "fp": 2200,
+    "fraction_screened_out": "64.946",
+    "n": 6701,
+    "negative_n": 6511,
+    "pos_neg_pairs": 1237090,
+    "positive_n": 190,
+    "sensitivity": "78.421",
+    "specificity": "66.211",
+    "test_positive_n": 2349,
+    "tn": 4311,
+    "tp": 149,
+    "twice_tie_adjusted_concordance": 1949143
+  }
+}
