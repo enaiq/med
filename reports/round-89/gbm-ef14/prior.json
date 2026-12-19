@@ -1,0 +1,106 @@
+{
+  "catalogues": {
+    "blacklight.csv": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "rows": 500,
+      "exact_substring_counts": {
+        "10.1186/s41016-022-00294-0": 0,
+        "10.3760/cma.j.cn112050-20210406-00165": 0,
+        "10.1001/jama.2017.18718": 0,
+        "10.1002/cam4.210": 0,
+        "10.1038/bjc.2015.238": 0,
+        "10.1053/j.seminoncol.2014.09.008": 0,
+        "10.1053/j.seminoncol.2014.09.010": 0,
+        "nct00916409": 0,
+        "nct00379470": 0,
+        "pmc9440597": 0,
+        "pmc5820703": 0
+      }
+    },
+    "msosupp.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "rows": 26,
+      "exact_substring_counts": {
+        "10.1186/s41016-022-00294-0": 0,
+        "10.3760/cma.j.cn112050-20210406-00165": 0,
+        "10.1001/jama.2017.18718": 0,
+        "10.1002/cam4.210": 0,
+        "10.1038/bjc.2015.238": 0,
+        "10.1053/j.seminoncol.2014.09.008": 0,
+        "10.1053/j.seminoncol.2014.09.010": 0,
+        "nct00916409": 0,
+        "nct00379470": 0,
+        "pmc9440597": 0,
+        "pmc5820703": 0
+      }
+    },
+    "msorng.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "rows": 418,
+      "exact_substring_counts": {
+        "10.1186/s41016-022-00294-0": 0,
+        "10.3760/cma.j.cn112050-20210406-00165": 0,
+        "10.1001/jama.2017.18718": 0,
+        "10.1002/cam4.210": 0,
+        "10.1038/bjc.2015.238": 0,
+        "10.1053/j.seminoncol.2014.09.008": 0,
+        "10.1053/j.seminoncol.2014.09.010": 0,
+        "nct00916409": 0,
+        "nct00379470": 0,
+        "pmc9440597": 0,
+        "pmc5820703": 0
+      }
+    }
+  },
+  "manual": {
+    "search_date": "2026-12-19 UTC",
+    "queries": [
+      "\"10.1186/s41016-022-00294-0\" \"12.63\" correction OR erratum OR PubPeer",
+      "\"10.1186/s41016-022-00294-0\" \"Kanner\" \"Mrugala\" swapped swapped report",
+      "\"10.1001/jama.2017.18718\" \"0.22-0.77\" correction \"94\" table 3 EF14"
+    ],
+    "known": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29562063/",
+        "scope": "JAMA 2018 original correction; final article says signature block and Table 2. Current checks are Table 3, Figure 1 and current Figure 4 caption."
+      },
+      {
+        "url": "https://www.nature.com/articles/bjc2015404",
+        "scope": "British Journal of Cancer 2015 corrigendum clearly published. Referenced dose groups and survivals taken from the corrected article."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040518/",
+        "scope": "Later dedicated elderly EF-14 subgroup published Table 2 correction; this is not the JAMA figure-caption audit."
+      },
+      {
+        "url": "https://www.hca.wa.gov/assets/program/tumor-treating-fields-final-report-20181016.pdf#page=132",
+        "scope": "Prior HTA already identifies Wong and Kanner as EF-11 subgroups; the new check is their new handling and mislabels in Li 2022."
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s11060-023-04348-w.pdf#page=6",
+        "scope": "2023 independent forest correctly attributes HR 0.43 [0.29,0.63] to Mrugala, positive control; not an allegation about the previous forest."
+      }
+    ],
+    "coverage": "Exact DOI/registration keys in three public snapshots and targeted corrections, comments and chart-number queries. Limits any claim of originality to the audited row identity, recovered model and tracked downstream replication.",
+    "med_dedup": "Public nontruncated tree at 3b25b619a092dac432ce027970e96db9ab3c54da7637fba5fe7e8c98978d9ae5 (4171 paths). Prior R18 brain cell types, R52 GlioML and R68 BraTS are separate computational cases, no shared EF-14, EF-11 or Li targets.",
+    "pubpeer_search_urls": [
+      "https://pubpeer.com/search?q=10.1186%2Fs41016-022-00294-0",
+      "https://pubpeer.com/search?q=10.3760%2Fcma.j.cn112050-20210406-00165",
+      "https://pubpeer.com/search?q=10.1001%2Fjama.2017.18718",
+      "https://pubpeer.com/search?q=10.1002%2Fcam4.210",
+      "https://pubpeer.com/search?q=10.1038%2Fbjc.2015.238",
+      "https://pubpeer.com/search?q=10.1053%2Fj.seminoncol.2014.09.008",
+      "https://pubpeer.com/search?q=10.1053%2Fj.seminoncol.2014.09.010",
+      "https://pubpeer.com/search?q=nct00916409",
+      "https://pubpeer.com/search?q=nct00379470",
+      "https://pubpeer.com/search?q=pmc9440597",
+      "https://pubpeer.com/search?q=pmc5820703"
+    ]
+  }
+}
