@@ -1,0 +1,253 @@
+{
+  "confusion_cell_order": [
+    "TP",
+    "FN",
+    "TN",
+    "FP"
+  ],
+  "source_sha256": {
+    "GSE76019.matrix.gz": "9d41cfb0b371870ff0f72e9f5198048f3fa70d1dbe09a41b8abcdf09fef780d2",
+    "GSE76021.matrix.gz": "3d6599dfe4b0ba504b2c8e52700a3efe1e0247116ebc8ae28bc8518ead34ab97",
+    "PMC8215582.1.xml": "59a2d729a1d677391c1a5b06d0053f5cfc75ab72286315880fe742dbe5177d8e"
+  },
+  "table5": {
+    "GSE76019": {
+      "archive": {
+        "EFS_events": 12,
+        "histology": {
+          "ACA": 0,
+          "ACC": 34,
+          "UND": 0
+        },
+        "n": 34
+      },
+      "classifiers": {
+        "KNN": {
+          "accuracy_printed": "0.7059",
+          "correct_at_source_n": 24,
+          "kappa_printed": "0.2056",
+          "matching_integer_tables_with_EFS_positives": [
+            [
+              2,
+              10,
+              22,
+              0
+            ]
+          ],
+          "maximum_possible_kappa_at_accuracy": 0.458598726,
+          "possible_true_positive_class_sizes": [
+            2,
+            12,
+            22,
+            32
+          ]
+        },
+        "LDA": {
+          "accuracy_printed": "0.7647",
+          "correct_at_source_n": 26,
+          "kappa_printed": null
+        },
+        "Linear-SVM": {
+          "accuracy_printed": "0.7059",
+          "correct_at_source_n": 24,
+          "kappa_printed": "0.3561",
+          "matching_integer_tables_with_EFS_positives": [
+            [
+              7,
+              5,
+              17,
+              5
+            ]
+          ],
+          "maximum_possible_kappa_at_accuracy": 0.458598726,
+          "possible_true_positive_class_sizes": [
+            12,
+            22
+          ]
+        },
+        "Polynomial-SVM": {
+          "accuracy_printed": "0.6471",
+          "correct_at_source_n": 22,
+          "kappa_printed": "0",
+          "matching_integer_tables_with_EFS_positives": [
+            [
+              0,
+              12,
+              22,
+              0
+            ]
+          ],
+          "maximum_possible_kappa_at_accuracy": 0.372307692,
+          "possible_true_positive_class_sizes": [
+            0,
+            12,
+            22,
+            34
+          ]
+        },
+        "RBF-SVM": {
+          "accuracy_printed": "0.7353",
+          "correct_at_source_n": 25,
+          "kappa_printed": "0.3319",
+          "matching_integer_tables_with_EFS_positives": [
+            [
+              4,
+              8,
+              21,
+              1
+            ]
+          ],
+          "maximum_possible_kappa_at_accuracy": 0.504854369,
+          "possible_true_positive_class_sizes": [
+            5,
+            12,
+            22,
+            29
+          ]
+        },
+        "Sigmoid-SVM": {
+          "accuracy_printed": "0.7647",
+          "correct_at_source_n": 26,
+          "kappa_printed": "0.5211",
+          "matching_integer_tables_with_EFS_positives": [
+            [
+              10,
+              2,
+              16,
+              6
+            ]
+          ],
+          "maximum_possible_kappa_at_accuracy": 0.554098361,
+          "possible_true_positive_class_sizes": [
+            12,
+            16,
+            18,
+            22
+          ]
+        }
+      },
+      "only_denominator_up_to_archive_n": [
+        34
+      ],
+      "positive_class_sizes_shared_by_feasible_printed_pairs": [
+        12,
+        22
+      ],
+      "printed_split": "Testing set 2"
+    },
+    "GSE76021": {
+      "archive": {
+        "EFS_events": 11,
+        "histology": {
+          "ACA": 7,
+          "ACC": 19,
+          "UND": 3
+        },
+        "n": 29
+      },
+      "classifiers": {
+        "KNN": {
+          "accuracy_printed": "0.7241",
+          "correct_at_source_n": 21,
+          "kappa_printed": "0.7241",
+          "matching_integer_tables_with_EFS_positives": [],
+          "maximum_possible_kappa_at_accuracy": 0.486725664,
+          "possible_true_positive_class_sizes": []
+        },
+        "LDA": {
+          "accuracy_printed": "0.6207",
+          "correct_at_source_n": 18,
+          "kappa_printed": null
+        },
+        "Linear-SVM": {
+          "accuracy_printed": "0.7931",
+          "correct_at_source_n": 23,
+          "kappa_printed": "0.5272",
+          "matching_integer_tables_with_EFS_positives": [
+            [
+              6,
+              5,
+              17,
+              1
+            ]
+          ],
+          "maximum_possible_kappa_at_accuracy": 0.602739726,
+          "possible_true_positive_class_sizes": [
+            7,
+            11,
+            18,
+            22
+          ]
+        },
+        "Polynomial-SVM": {
+          "accuracy_printed": "0.6897",
+          "correct_at_source_n": 20,
+          "kappa_printed": "0.2162",
+          "matching_integer_tables_with_EFS_positives": [
+            [
+              2,
+              9,
+              18,
+              0
+            ]
+          ],
+          "maximum_possible_kappa_at_accuracy": 0.433839479,
+          "possible_true_positive_class_sizes": [
+            2,
+            11,
+            18,
+            27
+          ]
+        },
+        "RBF-SVM": {
+          "accuracy_printed": "0.5862",
+          "correct_at_source_n": 17,
+          "kappa_printed": "−0.0235",
+          "matching_integer_tables_with_EFS_positives": [
+            [
+              1,
+              10,
+              16,
+              2
+            ]
+          ],
+          "maximum_possible_kappa_at_accuracy": 0.292682927,
+          "possible_true_positive_class_sizes": [
+            3,
+            11,
+            18,
+            26
+          ]
+        },
+        "Sigmoid-SVM": {
+          "accuracy_printed": "0.7931",
+          "correct_at_source_n": 23,
+          "kappa_printed": "0.5272",
+          "matching_integer_tables_with_EFS_positives": [
+            [
+              6,
+              5,
+              17,
+              1
+            ]
+          ],
+          "maximum_possible_kappa_at_accuracy": 0.602739726,
+          "possible_true_positive_class_sizes": [
+            7,
+            11,
+            18,
+            22
+          ]
+        }
+      },
+      "only_denominator_up_to_archive_n": [
+        29
+      ],
+      "positive_class_sizes_shared_by_feasible_printed_pairs": [
+        11,
+        18
+      ],
+      "printed_split": "Testing set 3"
+    }
+  }
+}
