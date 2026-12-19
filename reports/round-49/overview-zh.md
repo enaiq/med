@@ -9,6 +9,7 @@
 | [结直肠癌 FIND 试验和国内转引](crc-ctdna-find-dynamic/report-zh.md) | 两幅对照风险表在 18–24 月推出零事件，原图却上升；提前检出的经验曲线指向 36 人，随机层 728 人与分析层 584 人分列。 |
 | [绝经激素、认知与 WHIMS](whims-hormone-cognition/report-zh.md) | 同文两个民族的 BMI 四格一致，汉族加权均值与总表不合；追溯国内指南引用与 WHIMS 多重计权、终点错列。 |
 | [胰腺癌表达队列与模型排名](pdac-provenance/REPORT.md) | GEO–EBI 的 80 条阵列来源与 79 条生存记录对应；去掉重复评估列后，SEMet 原冠军降至第五。 |
+| [亨廷顿病 CAPZA1 与队列来源](huntington-lineage/report-zh.md) | 两个血液档案是同一批 31 人的双平台测量；独立 RNA 验证可复算，对模型与测序平台敏感。 |
 
 ## 证据边界
 

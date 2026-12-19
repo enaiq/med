@@ -1,0 +1,388 @@
+{
+  "GSE51799_independent_RNA_seq": {
+    "discovery_completed_total": 124,
+    "fit_gene_count": 16657,
+    "models": {
+      "GAIIx_subset_ordinary": {
+        "PreHD_and_control_n": [
+          21,
+          27
+        ],
+        "coef": 0.4769158826045926,
+        "df": 44,
+        "p": 0.0021994137489237658,
+        "se": 0.14662754442681536
+      },
+      "HiSeq2000_subset_ordinary": {
+        "PreHD_and_control_n": [
+          6,
+          6
+        ],
+        "coef": -0.4696032394460766,
+        "df": 8,
+        "p": 0.2316768413900705,
+        "se": 0.362829129749112
+      },
+      "age_sex": {
+        "coef": 0.2970605217313914,
+        "moderated_95_interval": [
+          0.017423489817112447,
+          0.5766975536456703
+        ],
+        "moderated_p": 0.037724975882209806,
+        "ordinary_p": 0.037153085815511355
+      },
+      "age_sex_Hb": {
+        "coef": 0.2532708951433703,
+        "moderated_95_interval": [
+          -0.015493460306177431,
+          0.522035250592918
+        ],
+        "moderated_p": 0.06426203136538852,
+        "ordinary_p": 0.06330247136504755
+      },
+      "age_sex_platform": {
+        "coef": 0.3009748347369183,
+        "moderated_95_interval": [
+          0.019892692934539713,
+          0.5820569765392969
+        ],
+        "moderated_p": 0.036286202140437096,
+        "ordinary_p": 0.03593747463995157
+      },
+      "age_sex_platform_Hb": {
+        "coef": 0.2564533354887388,
+        "moderated_95_interval": [
+          -0.014518679874234275,
+          0.5274253508517117
+        ],
+        "moderated_p": 0.0631457704156042,
+        "ordinary_p": 0.06252029608604966
+      },
+      "age_sex_platform_interaction": {
+        "coef": 0.4763397187304606,
+        "interaction": {
+          "coef": -0.8840278850059077,
+          "moderated_95_interval": [
+            -1.5539104387143616,
+            -0.21414533129745383
+          ],
+          "moderated_p": 0.010598989921440587,
+          "ordinary_p": 0.010238349161171728
+        },
+        "moderated_95_interval": [
+          0.17737643159750688,
+          0.7753030058634143
+        ],
+        "moderated_p": 0.0023072704411625147,
+        "ordinary_p": 0.0022182524264183203
+      },
+      "age_sex_platform_interaction_Hb": {
+        "coef": 0.42774106071747114,
+        "interaction": {
+          "coef": -0.855377104408007,
+          "moderated_95_interval": [
+            -1.494306274694208,
+            -0.2164479341218063
+          ],
+          "moderated_p": 0.009600744912135936,
+          "ordinary_p": 0.009244066549739647
+        },
+        "moderated_95_interval": [
+          0.1401987024964078,
+          0.7152834189385344
+        ],
+        "moderated_p": 0.004256320991482481,
+        "ordinary_p": 0.004084182432871275
+      }
+    },
+    "models_n": 60,
+    "registered_seq_groups_per_instrument": {
+      "Illumina Genome Analyzer IIx": {
+        "Control": 27,
+        "Manifest": 50,
+        "PreHD": 21
+      },
+      "Illumina HiSeq 2000": {
+        "Control": 6,
+        "Manifest": 14,
+        "PreHD": 6
+      }
+    }
+  },
+  "TRACK_HD_check": {
+    "records_by_year": {
+      "1": 96,
+      "3": 82
+    },
+    "time_specific_Capza1": {
+      "1": {
+        "208374_s_at": {
+          "coef": -0.038854158180112,
+          "df": 54,
+          "p": 0.4824988143608114,
+          "se": 0.05494281504506486
+        },
+        "241275_at": {
+          "coef": 0.11538117644961181,
+          "df": 54,
+          "p": 0.4906161015417391,
+          "se": 0.166239515752264
+        },
+        "PreHD_and_control_n": [
+          35,
+          24
+        ],
+        "two_probe_mean": {
+          "coef": 0.03826350913475126,
+          "df": 54,
+          "p": 0.704684287220685,
+          "se": 0.1004242154240232
+        }
+      },
+      "3": {
+        "208374_s_at": {
+          "coef": -0.04969476795243534,
+          "df": 45,
+          "p": 0.3469532551752463,
+          "se": 0.052284700907602476
+        },
+        "241275_at": {
+          "coef": -0.11252178262331741,
+          "df": 45,
+          "p": 0.4716550173839189,
+          "se": 0.15500870935752667
+        },
+        "PreHD_and_control_n": [
+          30,
+          20
+        ],
+        "two_probe_mean": {
+          "coef": -0.08110827528787791,
+          "df": 45,
+          "p": 0.3866635601156909,
+          "se": 0.09278245409695307
+        }
+      }
+    }
+  },
+  "blood_repeated_measures": {
+    "CAPZA1_cross_platform_probe_signal_Pearson_on_log2_values": {
+      "all_31": 0.9373505964858426,
+      "controls_14": 0.7960778131350456,
+      "presymptomatic_5": 0.20070309607338124
+    },
+    "archive_platforms": [
+      {
+        "comparison_against_control": {
+          "HD": {
+            "group_sizes": [
+              12,
+              14
+            ],
+            "log2_difference": 1.8225843317272563,
+            "two_sided_Welch_p": 2.1051827398750064e-08
+          },
+          "P": {
+            "group_sizes": [
+              5,
+              14
+            ],
+            "log2_difference": 1.7272284271770264,
+            "two_sided_Welch_p": 0.00026158667540671933
+          }
+        },
+        "conditions": {
+          "HD": 12,
+          "N": 14,
+          "P": 5
+        },
+        "platform": "GPL96",
+        "probe": "208374_s_at",
+        "sample_count": 31
+      },
+      {
+        "comparison_against_control": {
+          "HD": {
+            "group_sizes": [
+              12,
+              14
+            ],
+            "log2_difference": 1.7171165194716616,
+            "two_sided_Welch_p": 6.73370009620429e-11
+          },
+          "P": {
+            "group_sizes": [
+              5,
+              14
+            ],
+            "log2_difference": 1.5687669129779889,
+            "two_sided_Welch_p": 2.3480433846851646e-06
+          }
+        },
+        "conditions": {
+          "HD": 12,
+          "N": 14,
+          "P": 5
+        },
+        "platform": "GPL1449",
+        "probe": "NM_006135.1_PROBE1",
+        "sample_count": 31
+      }
+    ],
+    "same_label_tissue_source_and_RNA": 31
+  },
+  "brain_comparator": {
+    "GSE26927_HD_tissue_selected_counts": {
+      "Control": 10,
+      "HD": 10
+    },
+    "dash_GSE33000_excluding_AD_public_total": 314,
+    "dash_GSE33000_source_diagnosis_counts": {
+      "Alzheimer's disease": 310,
+      "Huntington's disease": 157,
+      "non-demented": 157
+    },
+    "dash_pdf_section3_3_printed": [
+      426,
+      238,
+      186,
+      339,
+      87
+    ],
+    "dash_supplement_figure_S2": {
+      "bar_sequence": [
+        "train_HD",
+        "train_Control",
+        "test_HD",
+        "test_Control"
+      ],
+      "native_jpeg_sha256": "aab9a706ce224f4f69d937c7186858668c7eedbb3a7fe0393c78425d2d04a754",
+      "native_wh": [
+        857,
+        1103
+      ],
+      "nearest_integer_counts": [
+        190,
+        149,
+        48,
+        37
+      ],
+      "raw_count_estimation_from_pixels": [
+        189.67741935483872,
+        148.90322580645162,
+        47.74193548387097,
+        36.645161290322584
+      ],
+      "sum_train_and_test": [
+        339,
+        85
+      ],
+      "x_and_top_y": [
+        [
+          309,
+          90
+        ],
+        [
+          433,
+          248
+        ],
+        [
+          615,
+          640
+        ],
+        [
+          736,
+          683
+        ]
+      ],
+      "y_axis_at_0_and_200": [
+        825,
+        50
+      ]
+    },
+    "distinct_public_tissue_keys": 203,
+    "pooled_archived_record_total": 424,
+    "pooled_archived_records": {
+      "Control": 186,
+      "HD": 238
+    },
+    "same_tissue_across_platforms": 201,
+    "two_platform_counts": [
+      {
+        "Control": 87,
+        "HD": 114
+      },
+      {
+        "Control": 89,
+        "HD": 114
+      }
+    ]
+  },
+  "mao_figure": {
+    "native_OCR_xyxy": {
+      "A": [
+        40,
+        0,
+        510,
+        43
+      ],
+      "E": [
+        42,
+        449,
+        505,
+        495
+      ],
+      "Jleft_label": [
+        1060,
+        974,
+        1475,
+        1015
+      ],
+      "Jleft_n": [
+        1200,
+        1155,
+        1260,
+        1200
+      ],
+      "Jright_label": [
+        1590,
+        974,
+        1953,
+        1015
+      ],
+      "Jright_n": [
+        1728,
+        1155,
+        1784,
+        1203
+      ],
+      "K": [
+        533,
+        1565,
+        653,
+        1635
+      ],
+      "O": [
+        510,
+        2290,
+        752,
+        2340
+      ]
+    },
+    "native_image_wh": [
+      2031,
+      2821
+    ],
+    "published_figure_panels": {
+      "A": "GSE1751: HD vs N\nUpregulated: 229 Downregulated: 18 Not Significant: 13268",
+      "E": "GSE1767: HD vs N\nUpregulated: 90 Downregulated: 41 Not Significant: 13067",
+      "Jleft_label": "GSE1751-Downregulated",
+      "Jleft_n": "41",
+      "Jright_label": "GSE1767-Downregulated",
+      "Jright_n": "18",
+      "K": "CAPZA1 g\n1",
+      "O": "Adjusted logFC = 0.297\nAge- and sex-adjusted P = 0.0377"
+    }
+  }
+}
