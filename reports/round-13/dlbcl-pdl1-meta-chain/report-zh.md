@@ -42,6 +42,8 @@
 
 运行 `python3 verify.py --cache .audit-source`，核定原 JATS、PDF 和森林图的 SHA-256，读取 Hu 原表并复算。加 `--pixels` 以 Pillow 和 PyMuPDF 复核图版坐标，同 [results.json](results.json) 对照。公开检索与筛查范围留在 [prior-checks.json](prior-checks.json)。遵循 [Casey Handmer 的原件复读思路](https://science.caseyhandmer.com/alzheimers/)：先锁定冲突标签，再查多份原刊和原始图层，用全表及不同论文的合并结果交叉验证。
 
+同一源队列的阳性分子、组织和生存分析分母，以及阈值组间比较另见[补查](denominator-zh.md)。
+
 ## 解释边界
 
 证据是表格尺度、已发表森林图输入和可复算传播链，不据此认定故意伪造或外推 PD-L1 的临床用途。Qiu 2019 已经刊出与指数变换一致至精度的输入，本次独立核查新增的是原表全列的尺度验证、Zeng 2020 同一队列的换位、原图定位和更换输入的后果，以及 Qiu 阈值与地区亚组的原始输入对照。Zeng 正文未逐项披露抽取工作表，无法判断数值在哪一步换位；也不能以各图略有不同的舍入值追推出原软件运行结果。复算只更换或移除一项研究，并非新的系统综述。
