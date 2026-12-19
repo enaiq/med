@@ -41,6 +41,8 @@ Piccini 是 AXAFA-AFNET 5 中已有消融并有认知随访的 518 人；母试�
 - [原始来源与页码](sources.json)、[验源脚本](verify_sources.py)、[已读版本指纹](source-check.json)。共识 DOI 串行可用 Poppler 渲染原 PDF 第 14 页，且可独立提取官方网页引文逐条比对；其余定位见清单。
 - 按共识 DOI、题名、三个 DOI 配对、358 名房颤及筛阳等关键词检索期刊更正、PubPeer 及 [Blacklight](https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv)、[Handmer](https://science.caseyhandmer.com/alzheimers/)、[Metascience Observatory](https://metascienceobservatory.org/scaling-forensic-metascience/findings)。可见结果未出现这组国内共识错误的既有记录。Medi 原文已有一则作者署名信息更正，与本报告的三条中文参考文献串行分开。 [Medi 更正](https://doi.org/10.1016/j.jacc.2013.09.011)。
 
+[患病率与传播增补](dissemination-addendum-zh.md)复核 28%–51% 的引文和两项房颤推荐等级。
+
 ## 解释边界
 
 Cacciatore 区间复算只在普通对数 Wald 与对应印刷精度下成立；低风险随机抗凝、人群房颤与痴呆关联及术后重测各有适用范围。出版记录可说明引用、分母和终点差异，无法裁定改表过程、作者动机或研究不端。本报告不是诊疗建议。
