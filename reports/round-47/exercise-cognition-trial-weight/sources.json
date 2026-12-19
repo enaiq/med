@@ -1,0 +1,557 @@
+{
+  "cutoff_utc": "2026-12-19",
+  "sources": [
+    {
+      "id": "A1-YANG-OPEN-ORIGINAL",
+      "filename": "yang.pdf",
+      "type": "pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7132349.1/PMC7132349.1.pdf",
+      "checks": [
+        {
+          "name": "Figure-2-global-cognition",
+          "tokens": [
+            "363 495 48.1",
+            "19.06",
+            "p = 0.0008",
+            "2.42 (p = 0.02)",
+            "1089 949 100.0",
+            "0.40 [0.24, 0.55]"
+          ],
+          "page": 6
+        },
+        {
+          "name": "Section-3-4-2-memory-prose",
+          "tokens": [
+            "855",
+            "0.37",
+            "0.24 to 0.51"
+          ],
+          "page": 7
+        },
+        {
+          "name": "Figure-3-memory",
+          "tokens": [
+            "1050 1463 100.0",
+            "0.34 [0.19, 0.49]",
+            "4.34 (p < 0.0001)"
+          ],
+          "page": 8
+        }
+      ],
+      "expected_sha256": "95ed4460f3ad385c3b245a3bda84288783a0ae7cdf075b7f017bb395a3e2c435"
+    },
+    {
+      "id": "A1-YANG-OPEN-JATS",
+      "filename": "yang.nxml",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7132349.1/PMC7132349.1.xml",
+      "checks": [
+        {
+          "name": "Prose-3.4.1-and-3.4.2",
+          "tokens": [
+            "0.0008",
+            "858",
+            "590",
+            "0.37",
+            "855"
+          ]
+        }
+      ],
+      "expected_sha256": "948ff05bb8aa230136dad661cfb913f8cda7b99a5e88b100eb918ef6ae08b65e"
+    },
+    {
+      "id": "A1-YANG-ORIGINAL-FIGURE-2",
+      "filename": "yang_fig2.jpg",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7132349.1/ECAM2020-3620534.002.jpg",
+      "locator": "PDF p.6 Figure 2; all rows and subtotal; viewed against publisher archive",
+      "checks": [],
+      "expected_sha256": "dfbb216d9dad9d717f17e5e7e07e5e9d6e358d8368a96d587cf2befdc5d701ba"
+    },
+    {
+      "id": "A1-YANG-ORIGINAL-FIGURE-3",
+      "filename": "yang_fig3.jpg",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7132349.1/ECAM2020-3620534.003.jpg",
+      "locator": "PDF p.8 Figure 3; all rows and subtotal; viewed against publisher archive",
+      "checks": [],
+      "expected_sha256": "68f3c8f088efb8b606438194d92796573a0f9c4acefb05658e289ed4e112f4c0"
+    },
+    {
+      "id": "A1-YANG-OPEN-PROVENANCE",
+      "filename": "yang.json",
+      "type": "registry_json",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7132349.1/PMC7132349.1.json",
+      "checks": [
+        {
+          "name": "NLM-OA-metadata",
+          "tokens": [
+            "10.1155/2020/3620534",
+            "\"is_retracted\": false",
+            "\"license_code\": \"CC BY\""
+          ]
+        }
+      ],
+      "expected_sha256": "a9eb362e015bb90d7a06a59a91d0635b0398cdc40c2eb4f0841e52a8fd3db85f"
+    },
+    {
+      "id": "A2-B2-B4-B8-C1-C2-NLM",
+      "filename": "pubmed.xml",
+      "type": "pubmed_xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22579072,21495078,25001031,33523004,32404355,32788246,29769247,29848412,32308706,26556080,26305648&retmode=xml",
+      "checks": [
+        {
+          "name": "Lam-2011-interim",
+          "tokens": [
+            "389",
+            "171",
+            "218",
+            "5th months"
+          ],
+          "pmid": "21495078"
+        },
+        {
+          "name": "Lam-2012-final",
+          "tokens": [
+            "389",
+            "171",
+            "218",
+            "92 (54%)",
+            "169 (78%)",
+            "0.21",
+            "0.05-0.92"
+          ],
+          "pmid": "22579072"
+        },
+        {
+          "name": "FIT-AD-change-values",
+          "tokens": [
+            "1.0±4.6",
+            "0.1±4.1",
+            "2.4±5.2",
+            "2.2±5.7",
+            "0.386",
+            "0.856",
+            "3.2±6.3"
+          ],
+          "pmid": "33523004"
+        },
+        {
+          "name": "Guadagni-design-and-secondary-estimates",
+          "tokens": [
+            "206",
+            "quasi-experimental single group",
+            "0.205",
+            "0.013",
+            "0.106",
+            "0.03"
+          ],
+          "pmid": "32404355"
+        },
+        {
+          "name": "Neurology-correction-identity",
+          "tokens": [
+            "10.1212/WNL.0000000000010637"
+          ],
+          "pmid": "32788246"
+        },
+        {
+          "name": "DAPA-main-randomized-endpoint",
+          "tokens": [
+            "329",
+            "165",
+            "25.2",
+            "23.8",
+            "-1.4",
+            "-2.6 to -0.2"
+          ],
+          "pmid": "29769247"
+        },
+        {
+          "name": "LIFE-original-randomized-and-outcome",
+          "tokens": [
+            "818",
+            "817",
+            "98",
+            "91",
+            "1.08",
+            "0.80 to 1.46"
+          ],
+          "pmid": "26305648"
+        }
+      ],
+      "expected_sha256": "6c8a695ae78ebb7163b48e6b4419154895a070f50a39b62fb221d9ba9bbd9fcd"
+    },
+    {
+      "id": "A3-A4-HK-REPUBLICATION-GOVERNMENT-DEPOSIT",
+      "filename": "lam14issue_a.pdf",
+      "type": "pdf",
+      "url": "https://rfs.healthbureau.gov.hk/images/HKMJ/HKMJ_Vol20_No3_Supple3_Jun2014.pdf",
+      "checks": [
+        {
+          "name": "Funding-identifier",
+          "tokens": [
+            "05060501",
+            "4 to 6 weeks",
+            "12th month"
+          ],
+          "page": 21
+        },
+        {
+          "name": "Randomized-groups-and-completer-counts",
+          "tokens": [
+            "171",
+            "218",
+            "92 (53.8%)",
+            "169 (77.5%)",
+            "[OR]=0.28",
+            "0.05-0.92, P=0.064"
+          ],
+          "page": 22
+        },
+        {
+          "name": "Table-2-MMSE-and-delay-recall",
+          "tokens": [
+            "(n=96)",
+            "(n=169)",
+            "25.1±3.0",
+            "25.4±3.3",
+            "24.4±2.9",
+            "24.2±3.4",
+            "4.9±2.3",
+            "4.0±2.3",
+            "No. of patients with dementia 0 0 4 28 0.064"
+          ],
+          "page": 23
+        },
+        {
+          "name": "Explicit-republication-acknowledgment",
+          "tokens": [
+            "#05060501",
+            "568.e15-20",
+            "Reprinted with"
+          ],
+          "page": 24
+        }
+      ],
+      "expected_sha256": "24f4fe6b3f2b0b7019603bbb641b34c537bfc64826bf94ca51cd84c295a699f0"
+    },
+    {
+      "id": "A5-CAI-DOSE-CONSENSUS-PUBLISHER",
+      "filename": "caiexercise.html",
+      "type": "html",
+      "url": "https://html.rhhz.net/SHTYXYXB/weixin/73e3fde6-1dc5-4fb7-8dc6-5093e6ba3e01.htm",
+      "checks": [
+        {
+          "name": "Table-10-and-dose-counts",
+          "tokens": [
+            "10.16099/j.sus.2021.01.006",
+            "84/82",
+            "92/88",
+            "835人",
+            "1.20、0.60、0.40、0.22",
+            "9项Ⅰ级证据"
+          ]
+        },
+        {
+          "name": "Effect-definition",
+          "tokens": [
+            "代表干预前2组均值之差",
+            "代表干预后2组均值之差",
+            "代表合并标准差"
+          ]
+        }
+      ],
+      "expected_sha256": "d75bbbbdf00ae724d69ecc3b45b8d78d0456380e4c958ec5e3da43bd8f1f98a9"
+    },
+    {
+      "id": "A6-NONPHARM-CONSENSUS-PUBLISHER",
+      "filename": "consensus_nonpharm.pdf",
+      "type": "pdf",
+      "url": "https://jf2.hep.com.cn/61df0007ddae4c8688593ab2474cdc6a.pdf",
+      "html_url": "https://cjournal.hep.com.cn/2096-0328/CN/1242853226609778790",
+      "checks": [
+        {
+          "name": "Section-2-2-1-and-2-2-3",
+          "tokens": [
+            "延迟记忆能力［49］",
+            "有氧-抗阻混合运动训练",
+            "［49，55］"
+          ],
+          "page": 4
+        },
+        {
+          "name": "Reference-49",
+          "tokens": [
+            "［49］",
+            "YANG J J",
+            "3620534"
+          ],
+          "page": 8
+        }
+      ],
+      "expected_sha256": "492763722aeddac87dd75549e5ee59171d7fe3f000461fd889f0a3abe1c2463d"
+    },
+    {
+      "id": "B1-AD-REHABILITATION-CONSENSUS-PUBLISHER",
+      "filename": "rehab.pdf",
+      "type": "pdf",
+      "url": "https://www.alzcn.com/CN/PDF/10.3969/j.issn.2096-5516.2025.03.001",
+      "checks": [
+        {
+          "name": "Opinion-11-and-cited-pilot",
+          "tokens": [
+            "共识意见 11",
+            "证据质量：高",
+            "96 例轻中度 AD",
+            "延缓整体认知功能的衰退"
+          ],
+          "page": 9
+        },
+        {
+          "name": "Reference-87",
+          "tokens": [
+            "[87] Yu F",
+            "80(1): 233-244"
+          ],
+          "page": 16
+        }
+      ],
+      "expected_sha256": "0329d56b65315ad81bbddbd16396d6e03dad630d71ad627cedd69d8c870f51e6"
+    },
+    {
+      "id": "B3-COMMUNITY-CONSENSUS-PRINT",
+      "filename": "cn25.pdf",
+      "type": "pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202601/20260105142656_c8mu0wbhe1.pdf",
+      "checks": [
+        {
+          "name": "Evidence-label-and-endpoint",
+          "tokens": [
+            "一项 RCT",
+            "为期6个月",
+            "有氧运动可以提高健康老年人的认知评分",
+            "脑血管阻力"
+          ],
+          "page": 10
+        }
+      ],
+      "expected_sha256": "ce4ff6ee4c66083b2877969c0710d7859ec2be677cd56f77c72450f24f86a7b1"
+    },
+    {
+      "id": "B3-COMMUNITY-ORIGINAL-REFERENCE-HTML",
+      "filename": "cn25pub.html",
+      "type": "jats_html",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.issn.0254-9026.2025.11.002",
+      "checks": [
+        {
+          "name": "Reference-93",
+          "tokens": [
+            "Guadagni",
+            "10.1212/wnl.0000000000009478"
+          ],
+          "scope": "R93"
+        }
+      ],
+      "expected_sha256": "e1553fc6bf0b425bebe85aeb7cd43b438281ecfbfca7059e38a434cf7cf873b6"
+    },
+    {
+      "id": "B5-AD-HIGH-RISK-CONSENSUS-PRINT",
+      "filename": "cn26complete.pdf",
+      "type": "pdf",
+      "url": "https://www.angen23.com/data/upload/2026-09-21/6ab0967376ce5.pdf",
+      "checks": [
+        {
+          "name": "Exercise-type-attribution",
+          "tokens": [
+            "有氧运动、抗阻力训练还是太极拳",
+            "使痴呆发病风险降低40%、痴呆相关",
+            "死亡率降低44%"
+          ],
+          "page": 5
+        },
+        {
+          "name": "Reference-47",
+          "tokens": [
+            "[47] Tari AR",
+            "10.1016/S0140-6736(25)00184-9"
+          ],
+          "page": 13
+        }
+      ],
+      "expected_sha256": "e20068511620eebff1985548a452f7e792c4ccd7d837eb4310d96041f117a51e"
+    },
+    {
+      "id": "B6-TARI-2025-REFERENCE-12",
+      "type": "manual",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0140673625001849",
+      "locator": "Review text p.1094 n=30,375, 40% and 44%, reference 12",
+      "checks": []
+    },
+    {
+      "id": "B7-TARI-2019-HUNT",
+      "type": "manual",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2468266719301835",
+      "locator": "Original Methods and Findings, 4 trajectory groups, adjusted HRs",
+      "checks": []
+    },
+    {
+      "id": "B8-GUADAGNI-ERRATUM",
+      "type": "manual",
+      "url": "https://doi.org/10.1212/WNL.0000000000010637",
+      "locator": "Two test names",
+      "checks": []
+    },
+    {
+      "id": "C3-EXERT-PRIMARY",
+      "type": "manual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12019696/",
+      "locator": "Abstract, sections 2.5.1 and 3.2",
+      "checks": []
+    },
+    {
+      "id": "C4-EXERT-ADNI",
+      "type": "manual",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40271887/",
+      "locator": "Methods: propensity-matched historical ADNI-1",
+      "checks": []
+    },
+    {
+      "id": "BLACKLIGHT",
+      "filename": "fresh-black",
+      "type": "catalogue",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "expected_sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    {
+      "id": "HANDMER",
+      "filename": "fresh-handmer",
+      "type": "catalogue",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "expected_sha256": "fd6cef361c0b5ba96abb028384c634f1cdb7e699e9e13ac36a9326de879c9c10"
+    },
+    {
+      "id": "METASCIENCE",
+      "filename": "fresh-metascience",
+      "type": "catalogue",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "expected_sha256": "ea046f3880ad40579abdcff0baa90721a51710f5f936f31b1cf18559f4f5d123"
+    },
+    {
+      "id": "B2-FITAD-TABLE-2",
+      "filename": "fit_orig.nxml",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8075384.1/PMC8075384.1.xml",
+      "checks": [
+        {
+          "name": "Table-2-labeled-groups-and-points",
+          "tokens": [
+            "1.0±4.6",
+            "0.1±4.1",
+            "2.4±5.2",
+            "2.2±5.7",
+            "0.386",
+            "0.856"
+          ],
+          "node": "table-wrap",
+          "scope": "jad-80-jad201100-t002"
+        }
+      ],
+      "expected_sha256": "a969561904c72085230f310b5bb2d2d5ca4e7dfad8a65c2219a6a799f0dde0f6"
+    },
+    {
+      "id": "C2-LIFE-ORIGINAL-TABLE",
+      "filename": "life_orig.nxml",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4698980.1/PMC4698980.1.xml",
+      "checks": [
+        {
+          "name": "Table-3-exact-adjudication-marginals",
+          "tokens": [
+            "98/743",
+            "91/747",
+            "1.08",
+            "0.80 to 1.46",
+            "unadjusted logistic regression"
+          ],
+          "node": "table-wrap",
+          "scope": "T3"
+        }
+      ],
+      "expected_sha256": "ef2c4aca0d7e375f1b465f3181f12e59f67e74aabe2a04623d78aaaf94000332"
+    },
+    {
+      "id": "C3-EXERT-OPEN-ORIGINAL",
+      "filename": "exert_orig.nxml",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12019696.1/PMC12019696.1.xml",
+      "checks": [
+        {
+          "name": "ADAS-Cog-Exec-mITT-text",
+          "tokens": [
+            "0.078",
+            "0.074",
+            "NCT02814526"
+          ]
+        }
+      ],
+      "expected_sha256": "ce9d3cc34d1005b94a2785dbbe5453632e4c4217fdcaec266b6e6e62d376f7ca"
+    },
+    {
+      "id": "A7-SHAO-PUBLISHER-TABLE-2",
+      "filename": "tai2024.nxml",
+      "type": "jats_xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11625727.1/PMC11625727.1.xml",
+      "checks": [
+        {
+          "name": "Both-Lam-records",
+          "node": "table-wrap",
+          "scope": "tab2",
+          "tokens": [
+            "Lam LC 2012",
+            "171/218",
+            "48 weeks",
+            "Lam LC 2014",
+            "96/169",
+            "12 weeks"
+          ]
+        }
+      ],
+      "expected_sha256": "1b7e89e90c701d0a1b4405e3f3cdc5b74bdadfa61fec2cc4179e3843d8d4c377",
+      "locator": "Table 2"
+    },
+    {
+      "id": "A7-SHAO-PUBLISHER-FIGURE-4",
+      "filename": "tai2024_g004.jpg",
+      "type": "image_sha256",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11625727.1/fnins-18-1467595-g004.jpg",
+      "checks": [],
+      "expected_sha256": "1bc3f696ec488c10b6b2a5952a644a3d45bec9a91a8d353ae103015a9def3057",
+      "locator": "PDF p.7 Figure 4; two Lam entries and 21.35%, 20.80%, 100.00% weights"
+    }
+  ],
+  "catalogue_queries": [
+    "10.16099/j.sus.2021.01.006",
+    "10.1155/2020/3620534",
+    "10.1002/gps.2602",
+    "10.1016/j.jamda.2012.03.008",
+    "25001031",
+    "10.3724/SP.J.1329.2026.02003",
+    "10.3969/j.issn.2096-5516.2025.03.001",
+    "10.3233/JAD-201100",
+    "10.3760/cma.j.issn.0254-9026.2025.11.002",
+    "10.1212/WNL.0000000000009478",
+    "10.3760/cma.j.cn115354-20251113-00724",
+    "10.1016/S0140-6736(25)00184-9",
+    "10.1016/S2468-2667(19)30183-5",
+    "10.3389/fnins.2024.1467595"
+  ],
+  "limited_manual_searches": [
+    "10.1155/2020/3620534 + Lam 2011 + Lam 2012 + duplicate same participants PubPeer correction",
+    "10.1155/2020/3620534 + 0.0008 + heterogeneity correction",
+    "10.16099/j.sus.2021.01.006 + Lam + 84/82 + 92/88 + 更正",
+    "10.3233/JAD-201100 + 10.3969/j.issn.2096-5516.2025.03.001 + PubPeer correction",
+    "Guadagni 32404355 erratum and reference 93 in guideline",
+    "10.3389/fnins.2024.1467595 + Lam 2012 + Lam 2014 + DRT + duplicate"
+  ]
+}

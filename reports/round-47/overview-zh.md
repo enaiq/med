@@ -8,6 +8,7 @@
 | [低剂量 CT 肺癌筛查](lung-ldct-mortality/report-zh.md) | 上海研究的 19.1 个百分点按确诊病例计算；同分子改按全分析组计，差 0.137 个百分点。 |
 | [PROGPATH 泛癌预后](progpath-external-cox-direction-audit/report-zh.md) | 核查外验队列人数、Cox 预测方向敏感性及公开结直肠癌对照。 |
 | [脑膜瘤取样与分型证据](meningioma-lineage/report-zh.md) | 交界和核心样本来自完全不同的来源；复核病例、切片和研究单位。 |
+| [运动与认知证据](exercise-cognition-trial-weight/report-zh.md) | 同一香港太极试验的多次访视或授权再刊，在多份综述和共识中分别计权。 |
 
 ## 证据边界
 
