@@ -1,0 +1,59 @@
+{
+  "meta2017_fig3_MMSE_12_months": [
+    ["Xia 2013",27.81,2.08,123,25.42,1.75,122],
+    ["Wang 2012",23.84,1.97,45,22.93,2.03,42],
+    ["Dong 2012",27.62,2.18,58,25.27,3.18,55],
+    ["Han 2016",26.41,3.79,60,25.11,3.08,60]
+  ],
+  "meta2017_fig3_MMSE_6_months_Han": ["Han 2016",25.11,3.08,60,22.17,2.49,60],
+  "meta2017_fig4_CDT": {
+    "6": [
+      ["Xia 2013",3.47,0.71,123,3.04,0.64,122],
+      ["Xiao 2011",3.35,0.71,54,2.93,0.99,44],
+      ["Dong 2012",3.45,0.38,58,3.0,1.0,55]
+    ],
+    "12": [
+      ["Xia 2013",3.54,0.83,123,2.91,0.94,122],
+      ["Dong 2012",3.35,0.55,58,2.90,1.02,55]
+    ]
+  },
+  "meta2017_fig5_RR": {
+    "6": [["Zhang 2013",1,43,2,40],["Dong 2012",1,58,5,55]],
+    "12": [["Xia 2013",4,123,13,122],["Dong 2012",3,58,8,55],["Han 2016",3,60,10,60]]
+  },
+  "meta2017_Table2_roster": [
+    ["Xiao 2011",54,44,[6],["MMSE","CDT"]],
+    ["Li 2013",35,34,[3],["MMSE","CDT","dementia"]],
+    ["Dong 2012",58,55,[6,12],["MMSE","CDT","dementia"]],
+    ["Wang 2012",45,42,[12],["MMSE"]],
+    ["Han 2016",60,60,[6,12],["MMSE","dementia"]],
+    ["Xia 2013",123,122,[6,12],["MMSE","CDT","dementia"]],
+    ["Zhang 2013",43,40,[3,6],["MMSE","dementia"]]
+  ],
+  "han2016_original_table4_MQ_and_table5_MMSE": [
+    {"endpoint":"MMSE","arm":"control","n":60,"mean":[20.14,22.17,22.55],"sd":[3.20,2.49,3.54],"F_as_printed":0.987,"P_as_printed":"0.654"},
+    {"endpoint":"MMSE","arm":"active","n":60,"mean":[20.05,25.11,26.41],"sd":[3.12,3.08,3.79],"F_as_printed":15.260,"P_as_printed":"0.000"},
+    {"endpoint":"MQ","arm":"control","n":60,"mean":[78.26,80.20,78.33],"sd":[16.75,11.30,10.31],"F_as_printed":1.007,"P_as_printed":"0.459"},
+    {"endpoint":"MQ","arm":"active","n":60,"mean":[77.34,86.36,87.80],"sd":[15.34,15.30,16.40],"F_as_printed":9.586,"P_as_printed":"0.000"}
+  ],
+  "dong2012_liu_2017_quote_and_original_percentages": [
+    ["Dong 2012 6m","1.72",58,"9.09",55],
+    ["Dong 2012 12m","5.17",58,"14.55",55],
+    ["Li 2013 3m","5.71",35,"17.6",34],
+    ["Han 2016 12m","5.0",60,"16.7",60]
+  ],
+  "dodge2008": {
+    "randomized": 134, "analyzed":[60,58], "after_randomization_exclusions":[9,3,4],
+    "CDR_zero_to_half_events":[7,14], "subsequent_CDR_ge_1_events":[1,3], "followup_months":42,
+    "main_CDR_logrank_P":0.06,"main_CDR_Cox":[0.43,0.17,1.08,0.066],
+    "adherence_adjusted_CDR_Cox":[0.33,0.12,0.89,0.02],
+    "main_delayed_recall_P":0.05,"adherence_adjusted_delayed_recall_P":0.04
+  },
+  "gem2008": {
+    "randomized":[1545,1524], "all_dementia_events":[277,246], "all_dementia_HR":[1.12,0.94,1.33],
+    "total_AD_events":[257,220],"total_AD_HR":[1.16,0.97,1.39],
+    "MCI_randomized":[256,226],"MCI_all_dementia_events":[112,87],"MCI_all_dementia_HR":[1.13,0.85,1.50],
+    "MCI_AD_events":[104,83],"MCI_AD_HR":[1.10,0.83,1.47], "median_followup_years":6.1
+  },
+  "guidage2012": {"registry_actual":2878,"randomized":2854,"at_least_one_dose":[1406,1414],"AD_events":[61,73],"AD_HR":[0.84,0.60,1.18,0.306],"trial_followup_years":5}
+}
