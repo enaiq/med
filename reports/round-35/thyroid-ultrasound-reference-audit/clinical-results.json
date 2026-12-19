@@ -1,0 +1,769 @@
+{
+  "internal_image_table_arithmetic": {
+    "internal_test_counts": {
+      "FN": 76,
+      "FP": 100,
+      "TN": 700,
+      "TP": 724,
+      "accuracy": 0.89
+    },
+    "split_success_counts": {
+      "external": 205,
+      "internal_test": 1582,
+      "validation": 1580
+    },
+    "validation_counts": {
+      "FN": 94,
+      "FP": 194,
+      "TN": 606,
+      "TP": 706,
+      "accuracy": 0.82
+    }
+  },
+  "source_snapshots": {},
+  "table2": {
+    "categorical_control": {
+      "female": {
+        "counts": [
+          686,
+          167
+        ],
+        "p": 0.6943666041086292,
+        "printed_chi2": 0.154,
+        "printed_p": 0.694,
+        "reconstructed_chi2": 0.15439885699765812
+      },
+      "hypoechoic": {
+        "counts": [
+          384,
+          98
+        ],
+        "p": 0.45607300399702444,
+        "printed_chi2": 0.556,
+        "printed_p": 0.456,
+        "reconstructed_chi2": 0.5555149479511106
+      },
+      "irregular": {
+        "counts": [
+          171,
+          38
+        ],
+        "p": 0.6386437949928214,
+        "printed_chi2": 0.221,
+        "printed_p": 0.639,
+        "reconstructed_chi2": 0.22052025605505263
+      },
+      "malignant": {
+        "counts": [
+          375,
+          100
+        ],
+        "p": 0.20522159177696747,
+        "printed_chi2": 1.605,
+        "printed_p": 0.205,
+        "reconstructed_chi2": 1.6048192208671654
+      },
+      "punctate_calcification": {
+        "counts": [
+          285,
+          63
+        ],
+        "p": 0.4802666519200446,
+        "printed_chi2": 0.498,
+        "printed_p": 0.48,
+        "reconstructed_chi2": 0.4982577538547678
+      },
+      "solid": {
+        "counts": [
+          439,
+          114
+        ],
+        "p": 0.27512274122670055,
+        "printed_chi2": 1.191,
+        "printed_p": 0.275,
+        "reconstructed_chi2": 1.1910257835114626
+      },
+      "taller_than_wide": {
+        "counts": [
+          281,
+          62
+        ],
+        "p": 0.4751665298536577,
+        "printed_chi2": 0.51,
+        "printed_p": 0.475,
+        "reconstructed_chi2": 0.5099360754176492
+      },
+      "unclear_boundary": {
+        "counts": [
+          244,
+          42
+        ],
+        "p": 0.020270422524434596,
+        "printed_chi2": 5.388,
+        "printed_p": 0.02,
+        "reconstructed_chi2": 5.388453980807755
+      }
+    },
+    "continuous": {
+      "age": {
+        "if_printed_as_F1_df1079": 0.00018933188726063564,
+        "if_printed_as_chi_squared_df1": 0.00017982149928478608,
+        "if_printed_as_t_df1079": 3.324006416178657e-41,
+        "reconstruction": {
+          "pooled": {
+            "abs_t_range_if_all_reported_values_rounded_to_tenths": [
+              3.044248303265641,
+              3.2653113884692675
+            ],
+            "df": 1079,
+            "p_range_on_rounding_box_corners": [
+              0.0011278156085651073,
+              0.0023891486969899074
+            ],
+            "p_two_sided": 0.0016529572943098153,
+            "signed_t": 3.1543609570957645
+          },
+          "welch": {
+            "abs_t_range_if_all_reported_values_rounded_to_tenths": [
+              3.3213745464044426,
+              3.5650228098060164
+            ],
+            "df": 353.33295224368294,
+            "p_range_on_rounding_box_corners": [
+              0.00041383690798097947,
+              0.0009893398892134545
+            ],
+            "p_two_sided": 0.0006450482979892893,
+            "signed_t": 3.442694956756175
+          }
+        },
+        "transcription": {
+          "mean": [
+            48,
+            44.8
+          ],
+          "printed_p": "<.001",
+          "printed_t": 14.031,
+          "sd": [
+            13.5,
+            11.7
+          ]
+        }
+      },
+      "max_diameter": {
+        "if_printed_as_F1_df1079": 0.023242476472661155,
+        "if_printed_as_chi_squared_df1": 0.023046457642577577,
+        "if_printed_as_t_df1079": 2.862094058155498e-7,
+        "reconstruction": {
+          "pooled": {
+            "abs_t_range_if_all_reported_values_rounded_to_tenths": [
+              1.7630494989238015,
+              1.9144777829967663
+            ],
+            "df": 1079,
+            "p_range_on_rounding_box_corners": [
+              0.05582337844736336,
+              0.07817517480011307
+            ],
+            "p_two_sided": 0.066254971418885,
+            "signed_t": -1.8385577600308831
+          },
+          "welch": {
+            "abs_t_range_if_all_reported_values_rounded_to_tenths": [
+              1.916156822994972,
+              2.0817183823925824
+            ],
+            "df": 351.334831320574,
+            "p_range_on_rounding_box_corners": [
+              0.03809142493354348,
+              0.05615660870635995
+            ],
+            "p_two_sided": 0.04641167821960182,
+            "signed_t": -1.9986929669425406
+          }
+        },
+        "transcription": {
+          "mean": [
+            22.1,
+            24.7
+          ],
+          "printed_p": ".023",
+          "printed_t": 5.165,
+          "sd": [
+            18.8,
+            16.4
+          ]
+        }
+      }
+    },
+    "record_group_denominators": [
+      872,
+      209
+    ]
+  },
+  "table3": {
+    "counts_columns_true_positive_and_true_negative": {
+      "AI": [
+        [
+          89,
+          96
+        ]
+      ],
+      "junior": [
+        [
+          82,
+          90
+        ]
+      ],
+      "senior": [
+        [
+          90,
+          105
+        ]
+      ]
+    },
+    "metrics": {
+      "accuracy": {
+        "AI": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              83.39694147646932,
+              92.50228014683671
+            ],
+            "wald": [
+              84.19439425999093,
+              92.83909856297556
+            ],
+            "wilson": [
+              83.48236318800922,
+              92.16079434909103
+            ]
+          },
+          "denominator": 209,
+          "numerator": 185,
+          "reported_interval_width_percent": 0.19999999999998863,
+          "reported_percent_row": [
+            88.5,
+            88.4,
+            88.6
+          ],
+          "wald_matches_report_to_one_decimal": [
+            false,
+            false
+          ]
+        },
+        "Pearson_independent_rows": {
+          "chi_square": 12.085652173913044,
+          "df": 2,
+          "p": 0.0023748379225607386,
+          "printed_stat_and_p": [
+            12.086,
+            0.002
+          ]
+        },
+        "junior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              76.43381891224492,
+              87.21831546245922
+            ],
+            "wald": [
+              77.1218485983789,
+              87.47145283702778
+            ],
+            "wilson": [
+              76.55283125097499,
+              86.8746610937985
+            ]
+          },
+          "denominator": 209,
+          "numerator": 172,
+          "reported_interval_width_percent": 0.20000000000000284,
+          "reported_percent_row": [
+            82.3,
+            82.2,
+            82.4
+          ],
+          "wald_matches_report_to_one_decimal": [
+            false,
+            false
+          ]
+        },
+        "senior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              89.01627543382263,
+              96.28973145582876
+            ],
+            "wald": [
+              89.91213561149905,
+              96.69073520189806
+            ],
+            "wilson": [
+              89.07160706382834,
+              95.96821600583093
+            ]
+          },
+          "denominator": 209,
+          "numerator": 195,
+          "reported_interval_width_percent": 0.20000000000000284,
+          "reported_percent_row": [
+            93.3,
+            93.2,
+            93.4
+          ],
+          "wald_matches_report_to_one_decimal": [
+            false,
+            false
+          ]
+        }
+      },
+      "npv": {
+        "AI": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              82.34978590221802,
+              94.75527525073187
+            ],
+            "wald": [
+              83.9651687120013,
+              95.47408362444729
+            ],
+            "wilson": [
+              82.5240244677948,
+              94.16208279239807
+            ]
+          },
+          "denominator": 107,
+          "numerator": 96,
+          "reported_interval_width_percent": 11.5,
+          "reported_percent_row": [
+            89.7,
+            84,
+            95.5
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        },
+        "Pearson_independent_rows": {
+          "chi_square": 3.754890325557685,
+          "df": 2,
+          "p": 0.15298044705557198,
+          "printed_stat_and_p": [
+            3.755,
+            0.153
+          ]
+        },
+        "junior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              74.9444411083799,
+              89.81268222374051
+            ],
+            "wald": [
+              76.30471493399078,
+              90.36195173267589
+            ],
+            "wilson": [
+              75.18731501613105,
+              89.18952766743182
+            ]
+          },
+          "denominator": 108,
+          "numerator": 90,
+          "reported_interval_width_percent": 14.100000000000009,
+          "reported_percent_row": [
+            83.3,
+            76.3,
+            90.4
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        },
+        "senior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              84.58947687845908,
+              95.75108227090323
+            ],
+            "wald": [
+              86.1544812187206,
+              96.4542144334533
+            ],
+            "wilson": [
+              84.73028279572065,
+              95.20815025846652
+            ]
+          },
+          "denominator": 115,
+          "numerator": 105,
+          "reported_interval_width_percent": 10.299999999999997,
+          "reported_percent_row": [
+            91.3,
+            86.2,
+            96.5
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        }
+      },
+      "ppv": {
+        "AI": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              79.19194259306632,
+              93.03581165200127
+            ],
+            "wald": [
+              80.78325954352412,
+              93.72654437804451
+            ],
+            "wilson": [
+              79.40734419985598,
+              92.39816646374088
+            ]
+          },
+          "denominator": 102,
+          "numerator": 89,
+          "reported_interval_width_percent": 12.900000000000006,
+          "reported_percent_row": [
+            87.3,
+            80.8,
+            93.7
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        },
+        "Pearson_independent_rows": {
+          "chi_square": 9.741823863561102,
+          "df": 2,
+          "p": 0.007666370891916393,
+          "printed_stat_and_p": [
+            9.742,
+            0.008
+          ]
+        },
+        "junior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              72.19221173953618,
+              88.27724430175255
+            ],
+            "wald": [
+              73.56645554951827,
+              88.80978207424411
+            ],
+            "wilson": [
+              72.47785721409386,
+              87.61287474314285
+            ]
+          },
+          "denominator": 101,
+          "numerator": 82,
+          "reported_interval_width_percent": 15.200000000000003,
+          "reported_percent_row": [
+            81.2,
+            73.6,
+            88.8
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        },
+        "senior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              89.46191022005965,
+              98.82857753060928
+            ],
+            "wald": [
+              91.66423554482184,
+              99.82512615730583
+            ],
+            "wilson": [
+              89.56435421811827,
+              98.33294518499572
+            ]
+          },
+          "denominator": 94,
+          "numerator": 90,
+          "reported_interval_width_percent": 8.099999999999994,
+          "reported_percent_row": [
+            95.7,
+            91.7,
+            99.8
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        }
+      },
+      "sensitivity": {
+        "AI": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              81.16988678035574,
+              94.37929797145125
+            ],
+            "wald": [
+              82.86747345259758,
+              95.13252654740242
+            ],
+            "wilson": [
+              81.3687034969197,
+              93.74580364293543
+            ]
+          },
+          "denominator": 100,
+          "numerator": 89,
+          "reported_interval_width_percent": 12.199999999999989,
+          "reported_percent_row": [
+            89,
+            82.9,
+            95.1
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        },
+        "Pearson_independent_rows": {
+          "chi_square": 3.359858532272325,
+          "df": 2,
+          "p": 0.18638715945710552,
+          "printed_stat_and_p": [
+            3.36,
+            0.186
+          ]
+        },
+        "junior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              73.05229140331882,
+              88.96887708467393
+            ],
+            "wald": [
+              74.47006426365766,
+              89.52993573634232
+            ],
+            "wilson": [
+              73.33264161369925,
+              88.29977450105363
+            ]
+          },
+          "denominator": 100,
+          "numerator": 82,
+          "reported_interval_width_percent": 15,
+          "reported_percent_row": [
+            82,
+            74.5,
+            89.5
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        },
+        "senior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              82.37774022599773,
+              95.09953107785141
+            ],
+            "wald": [
+              84.12010804637984,
+              95.87989195362016
+            ],
+            "wilson": [
+              82.56343384950866,
+              94.47708629393249
+            ]
+          },
+          "denominator": 100,
+          "numerator": 90,
+          "reported_interval_width_percent": 11.800000000000011,
+          "reported_percent_row": [
+            90,
+            84.1,
+            95.9
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        }
+      },
+      "specificity": {
+        "AI": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              80.4688895225517,
+              93.49429063633386
+            ],
+            "wald": [
+              81.98902420855306,
+              94.15776478227264
+            ],
+            "wilson": [
+              80.65849974518468,
+              92.89602610677865
+            ]
+          },
+          "denominator": 109,
+          "numerator": 96,
+          "reported_interval_width_percent": 12.200000000000003,
+          "reported_percent_row": [
+            88.1,
+            82,
+            94.2
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        },
+        "Pearson_independent_rows": {
+          "chi_square": 10.675257731958762,
+          "df": 2,
+          "p": 0.004807255855013878,
+          "printed_stat_and_p": [
+            10.675,
+            0.005
+          ]
+        },
+        "junior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              74.12508878230024,
+              89.16662627072448
+            ],
+            "wald": [
+              75.44673469200063,
+              89.69087998689847
+            ],
+            "wilson": [
+              74.37300767903885,
+              88.54712889312255
+            ]
+          },
+          "denominator": 109,
+          "numerator": 90,
+          "reported_interval_width_percent": 14.299999999999997,
+          "reported_percent_row": [
+            82.6,
+            75.4,
+            89.7
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        },
+        "senior": {
+          "binomial_95_CI_percent": {
+            "exact": [
+              90.87016828247805,
+              98.99122754264384
+            ],
+            "wald": [
+              92.80061428659936,
+              99.85993617211624
+            ],
+            "wilson": [
+              90.94227992822938,
+              98.5638298434368
+            ]
+          },
+          "denominator": 109,
+          "numerator": 105,
+          "reported_interval_width_percent": 7.1000000000000085,
+          "reported_percent_row": [
+            96.3,
+            92.8,
+            99.9
+          ],
+          "wald_matches_report_to_one_decimal": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "paired_exact_bounds_given_marginals": {
+      "junior": {
+        "accuracy": {
+          "discordant_total_range": [
+            13,
+            61
+          ],
+          "exact_two_sided_mcnemar_p_range": [
+            0.000244140625,
+            0.12373144253809215
+          ]
+        },
+        "sensitivity": {
+          "discordant_total_range": [
+            7,
+            29
+          ],
+          "exact_two_sided_mcnemar_p_range": [
+            0.015625,
+            0.26493089646101
+          ]
+        },
+        "specificity": {
+          "discordant_total_range": [
+            6,
+            32
+          ],
+          "exact_two_sided_mcnemar_p_range": [
+            0.03125,
+            0.37708558747544885
+          ]
+        }
+      },
+      "senior": {
+        "accuracy": {
+          "discordant_total_range": [
+            10,
+            38
+          ],
+          "exact_two_sided_mcnemar_p_range": [
+            0.001953125,
+            0.14330665429588407
+          ]
+        },
+        "sensitivity": {
+          "discordant_total_range": [
+            1,
+            21
+          ],
+          "exact_two_sided_mcnemar_p_range": [
+            1,
+            1
+          ]
+        },
+        "specificity": {
+          "discordant_total_range": [
+            9,
+            17
+          ],
+          "exact_two_sided_mcnemar_p_range": [
+            0.00390625,
+            0.049041748046875
+          ]
+        }
+      }
+    }
+  }
+}

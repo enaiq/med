@@ -9,6 +9,7 @@
 | [胆囊息肉风险证据](gallbladder-polyp-lineage/report-zh.md) | 2,272 例原刊表中两项系数方向与列线图相反；完整化验分母的上界和四项标准误也可独立核对。 |
 | [p53 代理任务的 ROC](p53-hard-label-roc-audit/report-zh.md) | 肺癌 10 条矢量 ROC 各只含一个分类工作点；两组 20 次 AUC 与宏平均召回逐项相同。 |
 | [口腔鳞癌 TPF](zho-tpf-oscc-posthoc/report-zh.md) | 两份 ROC 补表 150 格逐值相同；四项 AUC 超过各自补表所列最大约登值允许的理论上界。 |
+| [甲状腺超声原件与真值](thyroid-ultrasound-reference-audit/README.md) | 外验 209 人三项准确率区间各宽 0.2 个百分点；另核临床复算、DDTI 公开影像来源与两种分割真值。 |
 
 ## 证据边界
 

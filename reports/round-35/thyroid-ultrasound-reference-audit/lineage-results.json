@@ -1,0 +1,273 @@
+{
+  "TRFE_nested_DDTI_exact_competition_team_demo": {
+    "bytes": 137163353,
+    "identical_archive_bytes": true,
+    "sha256": "583d9c76a2f348856c975af6f63040220b37035e9c8e76114d5bce7c328f7a07"
+  },
+  "bundle_source_rows": {
+    "Thyroid Dataset/tg3k/thyroid-image/": 3585,
+    "Thyroid Dataset/tg3k/thyroid-mask/": 3585,
+    "Thyroid Dataset/tn3k/test-image/": 614,
+    "Thyroid Dataset/tn3k/test-mask/": 614,
+    "Thyroid Dataset/tn3k/trainval-image/": 2879,
+    "Thyroid Dataset/tn3k/trainval-mask/": 2879
+  },
+  "competition_team_demo_archive": {
+    "decoded_stage_metadata_label_matches": 637,
+    "demonstration_category_tables": {
+      "1_or_data/category.csv": {
+        "bytes": 7655,
+        "id_equals_image_keys": true,
+        "n": 637,
+        "preserved_release_binary_demo_cate_counts": {
+          "0": 260,
+          "1": 377
+        },
+        "sha256": "e499f57043f5df59255f502dbabc68ea7711045fbeab89e8ec3f1b495068865a"
+      },
+      "2_preprocessed_data/train.csv": {
+        "bytes": 11934,
+        "id_equals_image_keys": true,
+        "n": 637,
+        "preserved_release_binary_demo_cate_counts": {
+          "0": 260,
+          "1": 377
+        },
+        "sha256": "b175fffec4fca94ef604ee9414a8814eca0f0b2ffd18cc372762a81fac86a34f"
+      }
+    },
+    "duplicate_stage1_payloads": {
+      "duplicate_image_groups_containing_distinct_mask_bytes": 1,
+      "identical_image_byte_group_size_histogram": {
+        "2": 2
+      },
+      "mask_pairwise_aggregate": [
+        {
+          "binary_mask_dice": 1,
+          "binary_mask_foreground_pixels_sorted": [
+            15792,
+            15792
+          ],
+          "binary_mask_xor_pixels": 0,
+          "same_mask_bytes": true,
+          "shape": [
+            256,
+            256
+          ]
+        },
+        {
+          "binary_mask_dice": 0.959628877046352,
+          "binary_mask_foreground_pixels_sorted": [
+            12887,
+            13196
+          ],
+          "binary_mask_xor_pixels": 1053,
+          "same_mask_bytes": false,
+          "shape": [
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    "original_demo_readme_integrity": {
+      "1_or_data/readme.txt": {
+        "bytes": 2281,
+        "sha256": "59eeff8ddae39fb9705dabdd61898cb2da698c1d3512d7e45bebc3feac884766"
+      },
+      "2_preprocessed_data/readme.txt": {
+        "bytes": 889,
+        "sha256": "e04dca3df013be3bdab7480d6724de2e69127f5cef47c39183715bcf7f9bbf01"
+      },
+      "readme.txt": {
+        "bytes": 781,
+        "sha256": "7049bbd6d1b245f615250fc8ae199253f2ebbb100a2dc25b17445d49ff0711b1"
+      }
+    },
+    "six_structure_file_counts": {
+      "1_or_data/image/": 637,
+      "1_or_data/mask/": 637,
+      "2_preprocessed_data/stage1/p_image/": 637,
+      "2_preprocessed_data/stage1/p_mask/": 637,
+      "2_preprocessed_data/stage2/p_image/": 637,
+      "2_preprocessed_data/stage2/p_mask/": 637
+    },
+    "team_stage1_vs_eiraoi_version": {
+      "p_image/": {
+        "kaggle_names": 637,
+        "matching_name_and_sha256": 637,
+        "shared_content_sha256_count": 635,
+        "shared_file_names": 637,
+        "team_archive_stage1_names": 637
+      },
+      "p_mask/": {
+        "kaggle_names": 637,
+        "matching_name_and_sha256": 637,
+        "shared_content_sha256_count": 636,
+        "shared_file_names": 637,
+        "team_archive_stage1_names": 637
+      }
+    }
+  },
+  "cross_atlas_image_checksum_controls": {
+    "TG3K_and_TN3K_image_digest_intersection": {
+      "test": 0,
+      "trainval": 0
+    }
+  },
+  "foreground_area_controls": {
+    "DDTI_demo_stage1_nodule": {
+      "foreground_fraction_q05_q25_q50_q75_q95": [
+        0.025048828125,
+        0.053375244140625,
+        0.110137939453125,
+        0.2132110595703125,
+        0.3764190673828122
+      ],
+      "n_empty": 0,
+      "n_masks": 637,
+      "n_shapes": 1
+    },
+    "TG3K_gland": {
+      "foreground_fraction_q05_q25_q50_q75_q95": [
+        0.020141536874224812,
+        0.05123604465709729,
+        0.08811325360019527,
+        0.11717834544176237,
+        0.19182354255849535
+      ],
+      "n_empty": 0,
+      "n_masks": 3585,
+      "n_shapes": 15
+    },
+    "TN3K_test_nodule": {
+      "foreground_fraction_q05_q25_q50_q75_q95": [
+        0.0074539357295343835,
+        0.026045292355978314,
+        0.07038398579058086,
+        0.18280718147284747,
+        0.3856228745686637
+      ],
+      "n_empty": 0,
+      "n_masks": 614,
+      "n_shapes": 555
+    },
+    "TN3K_trainval_nodule": {
+      "foreground_fraction_q05_q25_q50_q75_q95": [
+        0.01072483091828933,
+        0.03335395103967513,
+        0.08569148256927596,
+        0.21151418046275106,
+        0.44828987692320277
+      ],
+      "n_empty": 0,
+      "n_masks": 2879,
+      "n_shapes": 2443
+    }
+  },
+  "mixed_MS_AGUNet_article_numerical_source_reconciliation": {
+    "annotation_source_shares": {
+      "TG3K_gland_fraction": 0.849123638086215
+    },
+    "combined_count_from_primary_archives": 4222,
+    "minimum_TG3K_rows_in_1267_holdout_if_no_resampling": 630,
+    "paper_training_test_counts": [
+      2955,
+      1267
+    ]
+  },
+  "raw_ddti_reference_mirror": {
+    "jpg_count_by_case_histogram": {
+      "1": 318,
+      "2": 58,
+      "3": 11,
+      "4": 2,
+      "5": 1
+    },
+    "jpg_distinct_case_prefixes": 390,
+    "n_raw_jpg": 480,
+    "xml_label_availability": {
+      "False": 92,
+      "True": 298
+    },
+    "xml_records": 390
+  },
+  "sources": {
+    "competition_team_demo": {
+      "bytes": 137163353,
+      "sha256": "583d9c76a2f348856c975af6f63040220b37035e9c8e76114d5bce7c328f7a07",
+      "url": "https://drive.usercontent.google.com/download?id=1wwlsEhwfSyvQsJBRjeDLhUjqZh8eaH2R&export=download&confirm=t"
+    },
+    "kaggle_cimalab_style_raw": {
+      "bytes": 18036883,
+      "sha256": "c6bc36f4b555008073333f0aa4888ddc5f51fc90e23ee1a8a0512e770a5ea7d3",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/dasmehdixtr/ddti-thyroid-ultrasound-images"
+    },
+    "kaggle_processed": {
+      "bytes": 26221548,
+      "sha256": "2cb9f49305bb633e165dc9005e4c76c1d924dbfe04582949c278ca346315f315",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/eiraoi/thyroidultrasound"
+    },
+    "trfe_bundle": {
+      "bytes": 394984103,
+      "sha256": "0ba1770076dab01b1f8fd661a227d80982168bc433de61c80fd266427b20cf60",
+      "url": "https://drive.usercontent.google.com/download?id=1reHyY5eTZ5uePXMVMzFOq5j3eFOSp50F&export=download&confirm=t"
+    }
+  },
+  "unscaled_image_content_match_control": {
+    "ambiguous_panel_matches": 7,
+    "case_multiplicity_histogram": {
+      "1": 180,
+      "2": 167,
+      "3": 15,
+      "4": 6,
+      "5": 1
+    },
+    "distinct_case_prefixes_where_confirmed": 369,
+    "random_image_level_8_1_1_illustrative_splits": {
+      "expected_confirmed_test_rows_with_train_sibling_uniform_image_partition": 34.09249578804709,
+      "scenarios": {
+        "lexical": {
+          "single_MT19937_three_slices": {
+            "confirmed_case_prefixes_shared_between_train_and_test": 29,
+            "confirmed_test_rows_in_training_case_prefix": 31,
+            "test_rows_with_unambiguous_source_prefix": 55
+          },
+          "single_PCG64_three_slices": {
+            "confirmed_case_prefixes_shared_between_train_and_test": 32,
+            "confirmed_test_rows_in_training_case_prefix": 32,
+            "test_rows_with_unambiguous_source_prefix": 56
+          },
+          "two_sklearn_style_split_reseed_42": {
+            "confirmed_case_prefixes_shared_between_train_and_test": 39,
+            "confirmed_test_rows_in_training_case_prefix": 40,
+            "test_rows_with_unambiguous_source_prefix": 61
+          }
+        },
+        "natural": {
+          "single_MT19937_three_slices": {
+            "confirmed_case_prefixes_shared_between_train_and_test": 31,
+            "confirmed_test_rows_in_training_case_prefix": 31,
+            "test_rows_with_unambiguous_source_prefix": 59
+          },
+          "single_PCG64_three_slices": {
+            "confirmed_case_prefixes_shared_between_train_and_test": 36,
+            "confirmed_test_rows_in_training_case_prefix": 38,
+            "test_rows_with_unambiguous_source_prefix": 61
+          },
+          "two_sklearn_style_split_reseed_42": {
+            "confirmed_case_prefixes_shared_between_train_and_test": 31,
+            "confirmed_test_rows_in_training_case_prefix": 31,
+            "test_rows_with_unambiguous_source_prefix": 62
+          }
+        }
+      },
+      "train_validation_test_rows": [
+        509,
+        64,
+        64
+      ]
+    },
+    "unscaled_full_or_half_panel_unique_confirmed_rows": 588
+  }
+}
