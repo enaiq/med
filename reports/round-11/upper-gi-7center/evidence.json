@@ -1,0 +1,217 @@
+{
+  "audit_date": "2026-12-19",
+  "registry": {
+    "id": "ChiCTR-EOR-16008577",
+    "date_reported_in_baseline": "2016-06-01",
+    "start_reported": "2015-05",
+    "source": "https://link.springer.com/article/10.1186/s12876-020-01517-3",
+    "linked_registry": "http://www.chictr.org.cn/showprojen.aspx?proj=14372"
+  },
+  "sources": {
+    "primary_baseline": {
+      "doi": "10.1186/s12876-020-01517-3",
+      "url": "https://link.springer.com/article/10.1186/s12876-020-01517-3",
+      "raw_xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7686770.1/PMC7686770.1.xml",
+      "sha256_xml": "bc940264fb767e4eb9b83ac9fde5634e53de9e9f1a1653c5a8b2f3ccb3a772b2",
+      "pdf": "https://link.springer.com/content/pdf/10.1186/s12876-020-01517-3.pdf",
+      "sections": [
+        "Statistical analysis",
+        "Results / Screening findings; Table 2 patients undergoing endoscopy",
+        "Results / Clinical characteristics; Table 4",
+        "Results / Complications"
+      ]
+    },
+    "protocol_journal": {
+      "doi": "10.21147/j.issn.1000-9604.2017.04.02",
+      "url": "https://www.cjcrcn.org/article/html_9738.html",
+      "sections": [
+        "Randomization and enrollment",
+        "Outcome assessment",
+        "Statistical analysis"
+      ]
+    },
+    "supplemental_protocol": {
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0016508524057895-mmc2.pdf",
+      "sha256": "3dfb3de46ca9c109ee8499df0ac4d4e8fc91f91eb6b42372bf2081d89c5ece87",
+      "cover_date": "2015-04-08",
+      "sections": [
+        "p.18 §7.2.1 eligible through questionnaire; §7.3",
+        "p.20 §7.4.2 Poisson when nonproportional hazards"
+      ]
+    },
+    "primary_followup": {
+      "doi": "10.1053/j.gastro.2024.11.025",
+      "official": "https://www.gastrojournal.org/article/S0016-5085%2824%2905789-5/fulltext",
+      "journal_pdf": "https://www.gastrojournal.org/article/S0016-5085%2824%2905789-5/pdf#page=1",
+      "checked_version_of_record_copy": "https://sage.org.ar/wp-content/uploads/2025/04/Effect-of-an-Endoscopy-Screening.pdf",
+      "sha256_pdf_copy": "5188ce926b9f2fe52897a704b69aa6cb4ab72c79882b2450e58cf9942c99df47",
+      "sections": [
+        "Graphical abstract (PDF p1)",
+        "Figure 1 flow (PDF p4, printed 728)",
+        "Statistical Analyses (PDF p5, printed 729)",
+        "Table 2: paired denominator analyses (PDF pp8–9, printed 732–733)",
+        "Table 3: footnotes a–b (PDF p12, printed 736)"
+      ]
+    },
+    "novelty_catalog_checks": [
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+        "records": 26,
+        "doi_col": "doi",
+        "hits": {
+          "10.1186/s12876-020-01517-3": 0,
+          "10.1053/j.gastro.2024.11.025": 0,
+          "10.21147/j.issn.1000-9604.2017.04.02": 0
+        },
+        "control_first_identifier": "10.1371/journal.pdig.0001259",
+        "control_matches": 1
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+        "records": 409,
+        "doi_col": "doi",
+        "hits": {
+          "10.1186/s12876-020-01517-3": 0,
+          "10.1053/j.gastro.2024.11.025": 0,
+          "10.21147/j.issn.1000-9604.2017.04.02": 0
+        },
+        "control_first_identifier": "10.64898/2026.04.06.716785",
+        "control_matches": 1
+      },
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+        "records": 500,
+        "doi_col": "paper_link",
+        "hits": {
+          "10.1186/s12876-020-01517-3": 0,
+          "10.1053/j.gastro.2024.11.025": 0,
+          "10.21147/j.issn.1000-9604.2017.04.02": 0
+        },
+        "control_first_identifier": "10.1099/acmi.0.001097.v3",
+        "control_matches": 1
+      }
+    ]
+  },
+  "observations": {
+    "baseline": {
+      "endoscopy_high": 26633,
+      "endoscopy_nonhigh": 11289,
+      "events_total": 12,
+      "reported_high_per_1000": 0.2,
+      "reported_nonhigh_per_1000": 0.5,
+      "reported_overall_per_1000": 0.3,
+      "reported_p": "<.001",
+      "types": [
+        8,
+        2,
+        1,
+        1
+      ],
+      "comparison_control_esophageal_cancer_high": 52,
+      "comparison_control_esophageal_cancer_nonhigh": 7,
+      "comparison_control_reported_p": 0.003,
+      "site_pathology_counts": [
+        59,
+        195,
+        167,
+        117
+      ],
+      "both_sites_count": 10,
+      "positive_distinct": 528,
+      "overall_early_stage": 436
+    },
+    "followup": {
+      "arm_order": [
+        "high screening",
+        "high control",
+        "non-high screening",
+        "non-high control"
+      ],
+      "cluster_allocations": [
+        81,
+        82,
+        92,
+        90
+      ],
+      "all_eligible": [
+        64836,
+        59379,
+        58367,
+        52053
+      ],
+      "questionnaires": [
+        27290,
+        32678,
+        47954,
+        41471
+      ],
+      "all_eligible_deaths": [
+        480,
+        545,
+        146,
+        149
+      ],
+      "respondent_deaths": [
+        145,
+        311,
+        116,
+        119
+      ],
+      "all_eligible_adjusted_rr": [
+        [
+          0.78,
+          0.66,
+          0.91
+        ],
+        [
+          0.86,
+          0.65,
+          1.13
+        ]
+      ],
+      "questionnaire_adjusted_rr": [
+        [
+          0.57,
+          0.46,
+          0.72
+        ],
+        [
+          0.83,
+          0.64,
+          1.06
+        ]
+      ],
+      "high_area_crude_rr": [
+        0.79,
+        0.55
+      ],
+      "flow_pp": [
+        26441,
+        32352,
+        33418,
+        39175
+      ],
+      "flow_nonhigh_screen_pp_components": [
+        10599,
+        22819
+      ],
+      "table3_nonhigh_screen_pp_components": [
+        10604,
+        22852
+      ],
+      "reported_pp_total": 131386,
+      "rates_nonhigh_full_pp": [
+        0.76,
+        0.55,
+        1.02
+      ],
+      "rates_nonhigh_endoscopy_only_pp": [
+        0.65,
+        0.39,
+        1.01
+      ],
+      "followup_cut_calendar": "2022-12-31",
+      "analysis_years": 7.5
+    }
+  }
+}
