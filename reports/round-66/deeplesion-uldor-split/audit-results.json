@@ -1,0 +1,225 @@
+{
+  "CJIG_reference_audit": {
+    "3DCE_CJIG_and_2018_post_release_table_sensitivities": [
+      62.48,
+      73.37,
+      80.7,
+      85.65
+    ],
+    "Auto_RECIST_1_71_trace_to_MULAN_secondary_table_value_mm": 1.7088,
+    "Auto_RECIST_original_stated_patient_count": 4459,
+    "Auto_RECIST_own_stated_test_images": 500,
+    "Auto_RECIST_own_stated_test_patients": 200,
+    "Auto_RECIST_own_unit": "original image pixels",
+    "MULAN_no_score_refinement_table1_original": [
+      84.24,
+      1.426,
+      1.9687
+    ],
+    "NIH_source_lesion_rows": 32735,
+    "rows_difference": 615,
+    "stated_NIH_scan_studies_described_as_cases": 10594,
+    "stated_NIH_unique_slices_described_as_lesion_annotations": 32120
+  },
+  "CMSJ_ULDor": {
+    "NLST_extra_pool_required_if_disjoint_and_no_other_exclusions": 7,
+    "NLST_final_test_scans_stated": 187,
+    "NLST_pool_scans_stated": 216,
+    "NLST_separate_scans_stated_for_model_fine_tuning": 36,
+    "UFH_final_test": 164,
+    "UFH_outer_pool": 188,
+    "external_PPV_and_sensitivity": [
+      0.5794117647058824,
+      0.6700680272108843
+    ],
+    "external_TP_FP_FN": [
+      197,
+      143,
+      97
+    ],
+    "internal_PPV_and_sensitivity": [
+      0.7533039647577092,
+      0.5197568389057751
+    ],
+    "internal_TP_FP_FN": [
+      171,
+      56,
+      158
+    ],
+    "minimum_combined_pool_for_disjoint_counts": 223,
+    "same_pool_max_test_scans_disjoint_from_tune": 180,
+    "same_pool_test_overlap_fraction_bound": [
+      0.0374331550802139,
+      0.1925133689839572
+    ],
+    "same_pool_unique_scan_intersection_range": [
+      7,
+      36
+    ]
+  },
+  "DL_Union_patient_and_series_threshold_tests": {
+    "patient": {
+      "original_gt30_keys": 163,
+      "original_gt30_keys_box_increase": 1606,
+      "original_gt30_keys_enlarged_in_union": 132,
+      "original_gt30_maximum_boxes_in_a_key": 114,
+      "union_gt30_keys_enlarged_over_original": 399,
+      "union_gt30_patients_with_enlarged_keys": 399
+    },
+    "patient_study": {
+      "original_gt30_keys": 0,
+      "original_gt30_keys_box_increase": 0,
+      "original_gt30_keys_enlarged_in_union": 0,
+      "original_gt30_maximum_boxes_in_a_key": 28,
+      "union_gt30_keys_enlarged_over_original": 161,
+      "union_gt30_patients_with_enlarged_keys": 161
+    },
+    "patient_study_series": {
+      "original_gt30_keys": 0,
+      "original_gt30_keys_box_increase": 0,
+      "original_gt30_keys_enlarged_in_union": 0,
+      "original_gt30_maximum_boxes_in_a_key": 23,
+      "union_gt30_keys_enlarged_over_original": 110,
+      "union_gt30_patients_with_enlarged_keys": 109
+    }
+  },
+  "UnionDL": {
+    "test": {
+      "lesions": 8185,
+      "matched_original_key_slices": 4831,
+      "noise_flag_count": 15,
+      "patients": 665,
+      "reference_key_slices_with_fewer_boxes": 1,
+      "series": 2184,
+      "slices": 7267,
+      "studies": 1609
+    },
+    "train": {
+      "lesions": 38517,
+      "matched_original_key_slices": 22496,
+      "noise_flag_count": 11,
+      "patients": 3059,
+      "reference_key_slices_with_fewer_boxes": 7,
+      "series": 10224,
+      "slices": 34144,
+      "studies": 7386
+    },
+    "validation": {
+      "lesions": 7808,
+      "matched_original_key_slices": 4793,
+      "noise_flag_count": 2,
+      "patients": 703,
+      "reference_key_slices_with_fewer_boxes": 1,
+      "series": 2193,
+      "slices": 7091,
+      "studies": 1599
+    }
+  },
+  "UnionDL_patient_fold_crossings": 0,
+  "UnionDL_total": {
+    "lesions": 54510,
+    "patients": 4427,
+    "series": 14601,
+    "slices": 48502,
+    "studies": 10594
+  },
+  "input_SHA256": {
+    "3dce-original.pdf": "cad93f61935bdcf5a1ae01f92d625b91ee2c2397fceefdf40d34ce677b53008b",
+    "DL_info-official.csv": "00a5b4914d7f68c026333e9e04cc596e0072f49faf9c5f6e7513e87c32a3f706",
+    "auto.pdf": "79c9dd7e5b24ce27f62357380d09eab8617c6b89c66daee064a6aac9761cd43f",
+    "cjig.pdf": "b5f2c799cb32b3c8bbc5a17c90ee13a12d2a82fd55f7441fbe2381c23465623e",
+    "cmsj.pdf": "b8619b6e1109663c923a7e4db3d4138a7893a27c4121270cc3bce00ba4106b60",
+    "enriched.zip": "fe19520f12607ac0e9bf1dc7014f705988a132b7f05f48f813052a90c8b019ae",
+    "manual-1k.pkl": "a3cd0bb3eca0ed9529fd93729dccc74924fa0788cc306d49e194325898413128",
+    "mulan.pdf": "ff52da3933fd9812233b1d8146e7176dac9d7a80e2d3ee39603f813518476aad"
+  },
+  "input_urls": {
+    "3dce-original.pdf": "https://arxiv.org/pdf/1806.09648v2",
+    "DL_info-official.csv": "https://nihcc.app.box.com/index.php?rm=box_download_shared_file&shared_name=pealvgmu6kw3you44a8bc1blrluzf0hv&file_id=f_305569842654",
+    "auto.pdf": "https://arxiv.org/pdf/1806.09507v1",
+    "cjig.pdf": "https://www.cjig.cn/rc-pub/front/front-article/download/55707943/lowqualitypdf/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%A4%9A%E9%83%A8%E4%BD%8D%E7%97%85%E7%81%B6%E6%A3%80%E6%B5%8B%E4%B8%8E%E5%88%86%E5%89%B2.pdf",
+    "cmsj.pdf": "https://www.cs.jhu.edu/~lelu/publication/External_and_Internal_Validation_DeepLesion.pdf",
+    "enriched.zip": "https://raw.githubusercontent.com/ComputationalImageAnalysisLab/DeepLesionData/1de93981a739b7824a512ef9b864e1c89f1c37a2/DeepLesionDataFromMSKCC.zip",
+    "manual-1k.pkl": "https://raw.githubusercontent.com/viggin/DeepLesion_manual_test_set/5ada113ae40301b31dba3e40aee6b408679f6836/DeepLesion_manual_1K_test_release.pkl",
+    "mulan.pdf": "https://arxiv.org/pdf/1908.04373v1"
+  },
+  "manual_1k": {
+    "test": {
+      "different_patients": 519,
+      "inclusive_slice_occurrences": 34114,
+      "subvolumes": 800,
+      "subvolumes_joined_to_official_test_patient_and_series": 800,
+      "unique_series_slice_keys_in_ranges": 34114
+    },
+    "val": {
+      "different_patients": 99,
+      "inclusive_slice_occurrences": 9181,
+      "subvolumes": 200,
+      "subvolumes_joined_to_official_test_patient_and_series": 200,
+      "unique_series_slice_keys_in_ranges": 9181
+    }
+  },
+  "manual_1k_cross_internal_patient_overlap": 0,
+  "original_DL": {
+    "archive_full": {
+      "lesions": 32735,
+      "patients": 4427,
+      "series": 14601,
+      "slices": 32120,
+      "studies": 10594
+    },
+    "archive_numeric_patient_identifier_maximum": 4459,
+    "clean_of_flagged": {
+      "test": {
+        "lesions": 4912,
+        "patients": 663,
+        "series": 2175,
+        "slices": 4817,
+        "studies": 1600
+      },
+      "train": {
+        "lesions": 22901,
+        "patients": 3057,
+        "series": 10216,
+        "slices": 22478,
+        "studies": 7384
+      },
+      "validation": {
+        "lesions": 4887,
+        "patients": 702,
+        "series": 2192,
+        "slices": 4791,
+        "studies": 1598
+      }
+    },
+    "full": {
+      "test": {
+        "lesions": 4927,
+        "patients": 665,
+        "series": 2184,
+        "slices": 4831,
+        "studies": 1609
+      },
+      "train": {
+        "lesions": 22919,
+        "patients": 3059,
+        "series": 10224,
+        "slices": 22496,
+        "studies": 7386
+      },
+      "validation": {
+        "lesions": 4889,
+        "patients": 703,
+        "series": 2193,
+        "slices": 4793,
+        "studies": 1599
+      }
+    },
+    "missing_indices_in_inclusive_index_range": 32,
+    "removed_annotation_rows_by_fold": {
+      "test": 15,
+      "train": 18,
+      "validation": 2
+    }
+  }
+}
