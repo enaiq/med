@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [SRPS 预后切点与折外评估](srps-ppic-survival-audit/report-zh.md) | 原图四个 P 值均来自各自的最小切点搜索；按相同的搜索流程复算后分别为 .0574、.1809、.3006、.4530。 |
+| [CADASIL 诊断依据](cadasil-diagnostic-evidence/report-zh.md) | 国内共识的特异度下限 20.69% 来自阳性者确诊比例；两份指南流程图与正文的病理阴性解释有别。 |
 
 ## 证据边界
 
