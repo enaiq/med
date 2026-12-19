@@ -1,0 +1,584 @@
+{
+  "paper_doi": "10.1093/gpbjnl/qzaf122",
+  "source_provenance": {
+    "published_article": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13222492.1/PMC13222492.1.xml",
+      "sha256": "e9fd5baa08e36aac17229c9be7636653754ddce4950690020ce422e618f58696",
+      "size_bytes": 207993
+    },
+    "published_supplement": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13222492.1/qzaf122_supplementary_data.zip",
+      "sha256": "59120544598b59465e5bf87251d49ac2d320e3ef0da73c36088e003957927834",
+      "size_bytes": 10769939
+    },
+    "upstream_clinical_case_table": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6160438.1/41467_2018_6485_MOESM4_ESM.xlsx",
+      "sha256": "3189256ded33cb21aff07c7b9ad7fb75dca6eec4062ffd86f96f5ea5db8fe7eb",
+      "size_bytes": 14517
+    },
+    "upstream_naming_convention": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8783930.1/PMC8783930.1.xml",
+      "sha256": "aacff06d38361e741b3e3a6796fc52d33d447efddcde55109d2da365ff848b9d",
+      "size_bytes": 200219
+    }
+  },
+  "sample_role_record_counts": {
+    "Train": 1769,
+    "TestData1": 703,
+    "TestData2": 1032,
+    "TestData3": 48,
+    "ClinicalRare": 13
+  },
+  "upstream_clinical_dual_source_pseudonymous_case_checks": [
+    {
+      "dataset": "ST",
+      "class_label_as_published": "MEL",
+      "training_source_row": "Table S10!B1338:I1338",
+      "test_source_row": "Table S17!B10:O10",
+      "upstream_source_row": "1.CASES!A48:E48",
+      "authoritative_case_matches_both_prefixes": true,
+      "authoritative_tumor_id_equals_test_specimen": true,
+      "distinct_full_training_specimen_id": true,
+      "training_suffix": "D1",
+      "test_suffix": "D2",
+      "canid_prediction_exact_match": true,
+      "otter_exact_match": false,
+      "otter_below_threshold": true,
+      "otter_notes_as_published": "No prediction"
+    },
+    {
+      "dataset": "HM",
+      "class_label_as_published": "AMLRUNX1RUNX1T1",
+      "training_source_row": "Table S10!B333:I333",
+      "test_source_row": "Table S17!B32:O32",
+      "upstream_source_row": "1.CASES!A16:E16",
+      "authoritative_case_matches_both_prefixes": true,
+      "authoritative_tumor_id_equals_test_specimen": true,
+      "distinct_full_training_specimen_id": true,
+      "training_suffix": "D",
+      "test_suffix": "E",
+      "canid_prediction_exact_match": true,
+      "otter_exact_match": false,
+      "otter_below_threshold": false,
+      "otter_notes_as_published": "Partial match"
+    }
+  ],
+  "overlap_scope_denominator": {
+    "shared_cases": 2,
+    "verified_test_data3_cases": 48,
+    "verification_scope": "public research case and specimen fields, no person-name or raw expression retained"
+  },
+  "pairwise_label_audit": {
+    "full_case_prefix": {
+      "case_counts": {
+        "Train": 1667,
+        "TestData1": 675,
+        "TestData2": 909,
+        "TestData3": 48,
+        "ClinicalRare": 13
+      },
+      "case_counts_with_multiple_samples": {
+        "Train": 84,
+        "TestData1": 26,
+        "TestData2": 114,
+        "TestData3": 0,
+        "ClinicalRare": 0
+      },
+      "pairwise_counts": [
+        {
+          "partitions": [
+            "Train",
+            "TestData1"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "Train",
+            "TestData2"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "Train",
+            "TestData3"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 2
+        },
+        {
+          "partitions": [
+            "Train",
+            "ClinicalRare"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData1",
+            "TestData2"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData1",
+            "TestData3"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData1",
+            "ClinicalRare"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData2",
+            "TestData3"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData2",
+            "ClinicalRare"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData3",
+            "ClinicalRare"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        }
+      ]
+    },
+    "six_digit_cross_disease_sensitivity": {
+      "case_counts": {
+        "Train": 1664,
+        "TestData1": 675,
+        "TestData2": 909,
+        "TestData3": 48,
+        "ClinicalRare": 13
+      },
+      "case_counts_with_multiple_samples": {
+        "Train": 86,
+        "TestData1": 26,
+        "TestData2": 114,
+        "TestData3": 0,
+        "ClinicalRare": 0
+      },
+      "pairwise_counts": [
+        {
+          "partitions": [
+            "Train",
+            "TestData1"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "Train",
+            "TestData2"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "Train",
+            "TestData3"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 2
+        },
+        {
+          "partitions": [
+            "Train",
+            "ClinicalRare"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData1",
+            "TestData2"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData1",
+            "TestData3"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData1",
+            "ClinicalRare"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData2",
+            "TestData3"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData2",
+            "ClinicalRare"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        },
+        {
+          "partitions": [
+            "TestData3",
+            "ClinicalRare"
+          ],
+          "literal_shared_specimens": 0,
+          "normalized_shared_case_labels": 0
+        }
+      ]
+    }
+  },
+  "outcome_accounting": {
+    "TestData1": {
+      "ST": {
+        "admitted": 181,
+        "scored": 175,
+        "below_threshold": 6,
+        "correct": 173,
+        "missed_among_scored": 2,
+        "accuracy_among_scored": {
+          "numerator": 173,
+          "denominator": 175,
+          "fraction": "173/175",
+          "percent": 98.857143
+        },
+        "correct_fraction_of_all_admitted": {
+          "numerator": 173,
+          "denominator": 181,
+          "fraction": "173/181",
+          "percent": 95.58011
+        },
+        "coverage": {
+          "numerator": 175,
+          "denominator": 181,
+          "fraction": "175/181",
+          "percent": 96.685083
+        },
+        "supplement_s3_coordinate": "Table S3!D6:I6"
+      },
+      "HM": {
+        "admitted": 522,
+        "scored": 484,
+        "below_threshold": 38,
+        "correct": 453,
+        "missed_among_scored": 31,
+        "accuracy_among_scored": {
+          "numerator": 453,
+          "denominator": 484,
+          "fraction": "453/484",
+          "percent": 93.595041
+        },
+        "correct_fraction_of_all_admitted": {
+          "numerator": 453,
+          "denominator": 522,
+          "fraction": "151/174",
+          "percent": 86.781609
+        },
+        "coverage": {
+          "numerator": 484,
+          "denominator": 522,
+          "fraction": "242/261",
+          "percent": 92.720307
+        },
+        "supplement_s3_coordinate": "Table S3!D7:I7"
+      }
+    },
+    "TestData2": {
+      "ST": {
+        "admitted": 451,
+        "scored": 451,
+        "below_threshold": 0,
+        "correct": 446,
+        "missed_among_scored": 5,
+        "accuracy_among_scored": {
+          "numerator": 446,
+          "denominator": 451,
+          "fraction": "446/451",
+          "percent": 98.891353
+        },
+        "correct_fraction_of_all_admitted": {
+          "numerator": 446,
+          "denominator": 451,
+          "fraction": "446/451",
+          "percent": 98.891353
+        },
+        "coverage": {
+          "numerator": 451,
+          "denominator": 451,
+          "fraction": "1",
+          "percent": 100.0
+        },
+        "supplement_s3_coordinate": "Table S3!D8:I8"
+      },
+      "HM": {
+        "admitted": 581,
+        "scored": 515,
+        "below_threshold": 66,
+        "correct": 474,
+        "missed_among_scored": 41,
+        "accuracy_among_scored": {
+          "numerator": 474,
+          "denominator": 515,
+          "fraction": "474/515",
+          "percent": 92.038835
+        },
+        "correct_fraction_of_all_admitted": {
+          "numerator": 474,
+          "denominator": 581,
+          "fraction": "474/581",
+          "percent": 81.583477
+        },
+        "coverage": {
+          "numerator": 515,
+          "denominator": 581,
+          "fraction": "515/581",
+          "percent": 88.640275
+        },
+        "supplement_s3_coordinate": "Table S3!D9:I9"
+      }
+    },
+    "TestData3": {
+      "ST": {
+        "admitted": 20,
+        "scored": 19,
+        "below_threshold": 1,
+        "correct": 19,
+        "missed_among_scored": 0,
+        "accuracy_among_scored": {
+          "numerator": 19,
+          "denominator": 19,
+          "fraction": "1",
+          "percent": 100.0
+        },
+        "correct_fraction_of_all_admitted": {
+          "numerator": 19,
+          "denominator": 20,
+          "fraction": "19/20",
+          "percent": 95.0
+        },
+        "coverage": {
+          "numerator": 19,
+          "denominator": 20,
+          "fraction": "19/20",
+          "percent": 95.0
+        },
+        "supplement_s3_coordinate": "Table S3!D10:I10",
+        "post_hoc_case_exclusion_sensitivity": {
+          "admitted": 19,
+          "scored": 18,
+          "below_threshold": 1,
+          "correct": 18,
+          "missed_among_scored": 0,
+          "accuracy_among_scored": {
+            "numerator": 18,
+            "denominator": 18,
+            "fraction": "1",
+            "percent": 100.0
+          },
+          "correct_fraction_of_all_admitted": {
+            "numerator": 18,
+            "denominator": 19,
+            "fraction": "18/19",
+            "percent": 94.736842
+          },
+          "coverage": {
+            "numerator": 18,
+            "denominator": 19,
+            "fraction": "18/19",
+            "percent": 94.736842
+          }
+        },
+        "otter_counts_original": {
+          "n": 20,
+          "below_threshold": 3,
+          "exact": 7,
+          "nonexact_among_outputs": 10,
+          "partial_match": 2,
+          "incorrect": 8
+        },
+        "otter_counts_post_hoc_case_exclusion": {
+          "n": 19,
+          "below_threshold": 2,
+          "exact": 7,
+          "nonexact_among_outputs": 10,
+          "partial_match": 2,
+          "incorrect": 8
+        }
+      },
+      "HM": {
+        "admitted": 28,
+        "scored": 25,
+        "below_threshold": 3,
+        "correct": 23,
+        "missed_among_scored": 2,
+        "accuracy_among_scored": {
+          "numerator": 23,
+          "denominator": 25,
+          "fraction": "23/25",
+          "percent": 92.0
+        },
+        "correct_fraction_of_all_admitted": {
+          "numerator": 23,
+          "denominator": 28,
+          "fraction": "23/28",
+          "percent": 82.142857
+        },
+        "coverage": {
+          "numerator": 25,
+          "denominator": 28,
+          "fraction": "25/28",
+          "percent": 89.285714
+        },
+        "supplement_s3_coordinate": "Table S3!D11:I11",
+        "post_hoc_case_exclusion_sensitivity": {
+          "admitted": 27,
+          "scored": 24,
+          "below_threshold": 3,
+          "correct": 22,
+          "missed_among_scored": 2,
+          "accuracy_among_scored": {
+            "numerator": 22,
+            "denominator": 24,
+            "fraction": "11/12",
+            "percent": 91.666667
+          },
+          "correct_fraction_of_all_admitted": {
+            "numerator": 22,
+            "denominator": 27,
+            "fraction": "22/27",
+            "percent": 81.481481
+          },
+          "coverage": {
+            "numerator": 24,
+            "denominator": 27,
+            "fraction": "8/9",
+            "percent": 88.888889
+          }
+        },
+        "otter_counts_original": {
+          "n": 28,
+          "below_threshold": 0,
+          "exact": 3,
+          "nonexact_among_outputs": 25,
+          "partial_match": 10,
+          "incorrect": 15
+        },
+        "otter_counts_post_hoc_case_exclusion": {
+          "n": 27,
+          "below_threshold": 0,
+          "exact": 3,
+          "nonexact_among_outputs": 24,
+          "partial_match": 9,
+          "incorrect": 15
+        }
+      }
+    }
+  },
+  "label_and_reporting_claims": {
+    "article_abstract_vs_method": {
+      "explicitly_expression_informed_records": 7,
+      "article_old_label": "TALLHOXA",
+      "article_curated_label": "AMLKMT2A",
+      "by_partition": {
+        "Train": {
+          "count": 7,
+          "rows": [
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229
+          ],
+          "published_labels": {
+            "AMLKMT2A": 7
+          },
+          "correct_among_scored": 6,
+          "below_threshold": 1
+        },
+        "TestData1": {
+          "count": 0,
+          "rows": [],
+          "published_labels": {},
+          "correct_among_scored": 0,
+          "below_threshold": 0
+        },
+        "TestData2": {
+          "count": 0,
+          "rows": [],
+          "published_labels": {},
+          "correct_among_scored": 0,
+          "below_threshold": 0
+        },
+        "TestData3": {
+          "count": 0,
+          "rows": [],
+          "published_labels": {},
+          "correct_among_scored": 0,
+          "below_threshold": 0
+        },
+        "ClinicalRare": {
+          "count": 0,
+          "rows": [],
+          "published_labels": {},
+          "correct_among_scored": 0,
+          "below_threshold": 0
+        }
+      }
+    },
+    "HM_TestData1_text_disagreement": {
+      "results_paragraph_total": 523,
+      "results_paragraph_scored": 485,
+      "reported_below_threshold": 38,
+      "displayed_conditional_accuracy": 0.936
+    },
+    "solid_rhabdoid_source": {
+      "article_table_label": "TGT-S Train",
+      "article_table_value_at_RT_row": 6,
+      "training_supplement_rows_by_cohort": {
+        "SJCloud": 5,
+        "ZERO": 6
+      }
+    }
+  },
+  "spreadsheet_member_sha256": "0626e5f834a178a7f063bec286cd7bf4ecdb10710d13a1c6c74a4ee076933d96"
+}

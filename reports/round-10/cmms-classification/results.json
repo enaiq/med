@@ -1,0 +1,236 @@
+{
+  "Qin2022_CHARLS": {
+    "table1_wilson": [
+      [
+        "overall",
+        [
+          22.239915,
+          20.940748,
+          23.595627
+        ],
+        [
+          "22.24",
+          "20.94",
+          "23.60"
+        ],
+        true
+      ],
+      [
+        "age_band_1",
+        [
+          21.038666,
+          19.525993,
+          22.635563
+        ],
+        [
+          "21.04",
+          "19.52",
+          "22.64"
+        ],
+        false
+      ],
+      [
+        "age_band_2",
+        [
+          23.906409,
+          21.344979,
+          26.670987
+        ],
+        [
+          "23.91",
+          "21.34",
+          "26.68"
+        ],
+        false
+      ],
+      [
+        "age_band_3",
+        [
+          32.653061,
+          25.598239,
+          40.591428
+        ],
+        [
+          "32.65",
+          "25.51",
+          "40.70"
+        ],
+        false
+      ],
+      [
+        "male",
+        [
+          21.787026,
+          20.197621,
+          23.464728
+        ],
+        [
+          "21.79",
+          "20.20",
+          "23.47"
+        ],
+        false
+      ],
+      [
+        "female",
+        [
+          23.082764,
+          20.887333,
+          25.434764
+        ],
+        [
+          "23.08",
+          "20.88",
+          "25.44"
+        ],
+        false
+      ]
+    ],
+    "table2_female": [
+      1.077320674,
+      0.917957059,
+      1.264350902,
+      0.361841515
+    ],
+    "table2_female_printed": [
+      "1.08",
+      "1.92",
+      "2.60",
+      "0.362"
+    ],
+    "total_age_eligible": 10818,
+    "complete_score_pct": 34.830837,
+    "removed_pct": 65.169163,
+    "unweighted_missing_score_unknown_extreme_percent": [
+      7.746349,
+      72.915511
+    ]
+  },
+  "Zhou_and_Peng_same_registry": {
+    "Zhou_table1_dementia_screen_count": [
+      3102,
+      10289
+    ],
+    "Peng_table1_CI_screen_count": [
+      2526,
+      9471
+    ],
+    "different_n": 818,
+    "if_nested_identical_scores_and_education_rules_discarded_positives": 576,
+    "if_nested_and_identical_rules_min_max_stroke_positives": [
+      519,
+      576
+    ]
+  },
+  "Peng2026": {
+    "sample_total": 9471,
+    "printed_in_methods": 9525,
+    "printed_in_table1_N": 9741,
+    "raw_educational_screen_pct": 26.67089,
+    "raw_uniform_screen_pct": 50.068631,
+    "extra_positive_by_SUA_quartile": [
+      655,
+      599,
+      506,
+      456
+    ],
+    "extra_positive_total": 2216,
+    "change_in_percentage_points": 23.39774,
+    "table3_crude_from_table1": [
+      {
+        "Q": 1,
+        "OR_95_p": [
+          1.466956604,
+          1.295885146,
+          1.660611424,
+          1e-09
+        ],
+        "prevalence_ratio": 1.301655,
+        "printed_HR_row": [
+          "1.47",
+          "1.30",
+          "1.66",
+          "<0.001"
+        ]
+      },
+      {
+        "Q": 3,
+        "OR_95_p": [
+          0.837585708,
+          0.734905693,
+          0.954612035,
+          0.007905161
+        ],
+        "prevalence_ratio": 0.876292,
+        "printed_HR_row": [
+          "0.84",
+          "0.73",
+          "0.95",
+          "0.008"
+        ]
+      },
+      {
+        "Q": 4,
+        "OR_95_p": [
+          0.687209413,
+          0.600735977,
+          0.786130338,
+          4.6e-08
+        ],
+        "prevalence_ratio": 0.751103,
+        "printed_HR_row": [
+          "0.69",
+          "0.60",
+          "0.79",
+          "<0.001"
+        ]
+      }
+    ],
+    "table2_crude_Q1_Q3_Q4_minus_Q2": [
+      -1.35,
+      1.01,
+      1.75
+    ],
+    "linear_scale_check_iid_OLS_conditional": {
+      "N": 9471,
+      "SE_from_published_interval": 0.227045,
+      "SE_if_exposure_standardized": 0.050854,
+      "SE_range_from_published_CI_if_last_place_rounding": [
+        0.224494,
+        0.229596
+      ],
+      "SE_range_if_standardized_from_beta_and_outcome_SD_rounding": [
+        0.050745,
+        0.050963
+      ],
+      "implied_log_SUA_sd_if_ordinary_unstandardized_model": 0.285729,
+      "implied_slope_per_SD_if_same_raw_log_model": 1.168631
+    },
+    "incompatible_claims_same_threshold": {
+      "OR_95_in_abstract": [
+        "0.43",
+        "0.27",
+        "0.69"
+      ],
+      "OR_95_in_table5": [
+        "0.53",
+        "0.38",
+        "0.74"
+      ],
+      "difference_in_reduction_percentage_points": 10.0,
+      "e_power_6_1": 445.85777,
+      "10_power_6_1": 1258925.411794,
+      "table5_OR_natural_log_converted_to_one_log10_unit": 0.231804
+    },
+    "illustrative_literacy_composition_only": {
+      "illiteracy_percent_Q1_Q4": [
+        49.29457,
+        25.115111
+      ],
+      "expected_mean_score_difference_due_to_marginal_composition_if_group_means_held_fixed": 2.147136,
+      "actual_crude_mean_score_difference": 3.1,
+      "expected_CI_prevalence_difference_in_pp_if_marginal_group_rates_held_fixed": 8.991393,
+      "actual_CI_prevalence_difference_in_pp": 14.972787
+    }
+  }
+}

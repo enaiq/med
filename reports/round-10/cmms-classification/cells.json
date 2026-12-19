@@ -1,0 +1,59 @@
+{
+  "Li2016_current_abstract": {
+    "age_minimum": 65,
+    "n": 9629,
+    "normal": 7110,
+    "MCI": 2024,
+    "dementia": 495,
+    "test": "CMMS",
+    "ROC_target": "dementia vs no dementia",
+    "education_ascending_cutoffs": ["16/17", "19/20", "23/24"],
+    "dementia_sensitivity_percent": ["87.6", "93.6", "94.3"],
+    "dementia_specificity_percent": ["80.8", "92.7", "94.3"],
+    "fig2_A_C_AUC": ["0.92", "0.97", "0.98"],
+    "fig2_D_F_MCI_vs_normal_AUC": ["0.81", "0.77", "0.82"]
+  },
+  "Qin2022_CHARLS": {
+    "supp_figure1": {"start": 19816, "age_missing_or_under_60": 8998, "age_eligible": 10818, "refusal_or_score_missing": 7050, "included": 3768},
+    "table1_total": [838, 3768, "22.24", "20.94", "23.60"],
+    "table1_age": [[555, 2638, "21.04", "19.52", "22.64"], [235, 983, "23.91", "21.34", "26.68"], [48, 147, "32.65", "25.51", "40.70"]],
+    "table1_sex": {"male": [534, 2451, "21.79", "20.20", "23.47"], "female": [304, 1317, "23.08", "20.88", "25.44"]},
+    "table2_female_unadjusted_OR": ["1.08", "1.92", "2.60", "0.362"],
+    "table2_oldest_unadjusted_OR": ["1.82", "1.27", "2.60", "<0.001"]
+  },
+  "Zhou2023_Htype_registry": {
+    "registry": "ChiCTR1800017274",
+    "initial": 14234,
+    "missing_score": 3945,
+    "included": 10289,
+    "table1_wwi_group_n": [2570, 2574, 2572, 2573],
+    "table1_dementia_label_n": [550, 623, 790, 1139],
+    "education_ascending_positive_integer_less_than": [17, 20, 24],
+    "current_ref_26_title": "Chinese adapted MMSE (CAMSE) in Elderly Chinese: A Population-Based Normative Study"
+  },
+  "Peng2026_Htype_registry": {
+    "registry": "ChiCTR1800017274",
+    "figure1": {"initial": 14234, "missing_CAMSE": 3945, "unknown_education": 57, "stroke": 761, "included": 9471},
+    "in_methods_section": 9525,
+    "in_table1_total_N_cell": 9741,
+    "table1_SUA_ranges_umol": [[93,341],[342,413],[414,499],[500,1236]],
+    "table1_quartile_n": [2339, 2368, 2375, 2389],
+    "table1_quartile_group_means": ["20.34", "21.69", "22.70", "23.44"],
+    "table1_CAMSE_total_mean_SD": ["22.05","6.42"],
+    "table1_illiterate_n": [1153, 956, 769, 600],
+    "table1_education_threshold_cases": [828, 644, 566, 488],
+    "tableS1_uniform_under24_cases": [1483, 1243, 1072, 944],
+    "tableS4_CAMSE_means_by_literacy": {"illiterate":"16.43","literate":"25.31"},
+    "tableS5_CAMSE_case_counts_by_literacy": {"illiterate":[1746,3478],"literate":[780,5993]},
+    "table2_Model_I_unit_as_printed": "per SD",
+    "table2_Model_I_continuous_point_95": ["4.09","3.65","4.54"],
+    "table2_Model_I_crude_dummies_Q1_Q3_Q4": ["-1.35","1.01","1.75"],
+    "table2_Model_III_Q1_vs_Q2": ["-0.35","-0.65","-0.05","0.022"],
+    "table3_Model_I_effect_column_as_printed": "HR",
+    "table3_Model_I_Q1_Q3_Q4": [["1.47","1.30","1.66","<0.001"],["0.84","0.73","0.95","0.008"],["0.69","0.60","0.79","<0.001"]],
+    "table5_fold_ln_threshold": "6.1",
+    "raw_threshold": "445.9",
+    "abstract_below_OR_95": ["0.43", "0.27", "0.69"],
+    "table5_below_OR_95": ["0.53", "0.38", "0.74"]
+  }
+}
