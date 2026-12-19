@@ -1,0 +1,117 @@
+{
+  "cohort": {
+    "analyzed_total": 287,
+    "randomized_total": 290,
+    "withdrawal_accounting": [
+      144,
+      143
+    ]
+  },
+  "label_cross_checks": {
+    "China_phase_API_vs_article": [
+      "PHASE4",
+      "Phase III"
+    ],
+    "China_rituximab_experimental_registered_detail_and_article": [
+      2,
+      4
+    ],
+    "FLYER_total_rituximab_each_arm": [
+      6,
+      6
+    ],
+    "TTF_registered_vs_PFS_published": [
+      "TTF",
+      "PFS at 3 years"
+    ],
+    "two_mint_OS_cells_equal_PFS_cells": true
+  },
+  "milestone_reconciliation": {
+    "12": {
+      "S1_Fisher_2sided": 0.0281267385,
+      "S1_complement_events": 9,
+      "figure_events_by_arm": [
+        5,
+        6
+      ],
+      "figure_events_total": 11,
+      "figure_minus_S1": 2,
+      "sensitivity_with_nested_missing_events": [
+        {
+          "Fisher_2sided": 0.0415707468,
+          "additional_events_allocated_to_Deauville_3": 0,
+          "stratum_1_2_events": 9,
+          "stratum_3_events": 2
+        },
+        {
+          "Fisher_2sided": 0.0031260091,
+          "additional_events_allocated_to_Deauville_3": 1,
+          "stratum_1_2_events": 8,
+          "stratum_3_events": 3
+        },
+        {
+          "Fisher_2sided": 0.0001358628,
+          "additional_events_allocated_to_Deauville_3": 2,
+          "stratum_1_2_events": 7,
+          "stratum_3_events": 4
+        }
+      ]
+    },
+    "24": {
+      "S1_Fisher_2sided": 0.0415707468,
+      "S1_complement_events": 11,
+      "figure_events_by_arm": [
+        7,
+        8
+      ],
+      "figure_events_total": 15,
+      "figure_minus_S1": 4,
+      "sensitivity_with_nested_missing_events": [
+        {
+          "Fisher_2sided": 0.074267582,
+          "additional_events_allocated_to_Deauville_3": 0,
+          "stratum_1_2_events": 13,
+          "stratum_3_events": 2
+        },
+        {
+          "Fisher_2sided": 0.0080781738,
+          "additional_events_allocated_to_Deauville_3": 1,
+          "stratum_1_2_events": 12,
+          "stratum_3_events": 3
+        },
+        {
+          "Fisher_2sided": 0.0005302588,
+          "additional_events_allocated_to_Deauville_3": 2,
+          "stratum_1_2_events": 11,
+          "stratum_3_events": 4
+        },
+        {
+          "Fisher_2sided": 2.14106e-05,
+          "additional_events_allocated_to_Deauville_3": 3,
+          "stratum_1_2_events": 10,
+          "stratum_3_events": 5
+        },
+        {
+          "Fisher_2sided": 5.251e-07,
+          "additional_events_allocated_to_Deauville_3": 4,
+          "stratum_1_2_events": 9,
+          "stratum_3_events": 6
+        }
+      ]
+    }
+  },
+  "noninferiority": {
+    "absolute_difference": 0.0073329448,
+    "criterion_retained": true,
+    "figure_implied_no_censor_probability": [
+      0.9513888888888888,
+      0.9440559440559441
+    ],
+    "newcombe_one_sided_inversion_at_margin_conditional_p": 0.0031174008,
+    "newcombe_wilson_cc_95ci": [
+      -0.0532208186,
+      0.0686345717
+    ],
+    "wald_one_sided_conditional_p": 0.0004444626
+  }
+}

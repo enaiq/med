@@ -1,0 +1,125 @@
+{
+  "catalogues": {
+    "blacklight.csv": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "rows": 500,
+      "exact_substring_counts": {
+        "10.1002/cac2.12462": 0,
+        "10.3760/cma.j.cn112152-20250605-00260": 0,
+        "10.3760/cma.j.cn321828-20240924-00333": 0,
+        "10.1016/s0140-6736(19)33008-9": 0,
+        "10.1016/s1470-2045(06)70664-7": 0,
+        "10.1016/s1470-2045(11)70235-2": 0,
+        "10.1200/jco.20.00999": 0,
+        "10.1200/jco.20.02475": 0,
+        "10.1016/j.annonc.2025.11.006": 0,
+        "10.1182/blood-2017-07-793984": 0,
+        "10.1186/s12885-024-11876-9": 0,
+        "nct02752815": 0,
+        "nct00278421": 0,
+        "nct00400907": 0,
+        "nct01359592": 0,
+        "nct01285765": 0,
+        "pmc10397561": 0
+      }
+    },
+    "msosupp.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "rows": 26,
+      "exact_substring_counts": {
+        "10.1002/cac2.12462": 0,
+        "10.3760/cma.j.cn112152-20250605-00260": 0,
+        "10.3760/cma.j.cn321828-20240924-00333": 0,
+        "10.1016/s0140-6736(19)33008-9": 0,
+        "10.1016/s1470-2045(06)70664-7": 0,
+        "10.1016/s1470-2045(11)70235-2": 0,
+        "10.1200/jco.20.00999": 0,
+        "10.1200/jco.20.02475": 0,
+        "10.1016/j.annonc.2025.11.006": 0,
+        "10.1182/blood-2017-07-793984": 0,
+        "10.1186/s12885-024-11876-9": 0,
+        "nct02752815": 0,
+        "nct00278421": 0,
+        "nct00400907": 0,
+        "nct01359592": 0,
+        "nct01285765": 0,
+        "pmc10397561": 0
+      }
+    },
+    "msorng.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "rows": 418,
+      "exact_substring_counts": {
+        "10.1002/cac2.12462": 0,
+        "10.3760/cma.j.cn112152-20250605-00260": 0,
+        "10.3760/cma.j.cn321828-20240924-00333": 0,
+        "10.1016/s0140-6736(19)33008-9": 0,
+        "10.1016/s1470-2045(06)70664-7": 0,
+        "10.1016/s1470-2045(11)70235-2": 0,
+        "10.1200/jco.20.00999": 0,
+        "10.1200/jco.20.02475": 0,
+        "10.1016/j.annonc.2025.11.006": 0,
+        "10.1182/blood-2017-07-793984": 0,
+        "10.1186/s12885-024-11876-9": 0,
+        "nct02752815": 0,
+        "nct00278421": 0,
+        "nct00400907": 0,
+        "nct01359592": 0,
+        "nct01285765": 0,
+        "pmc10397561": 0
+      }
+    }
+  },
+  "manual": {
+    "search_date": "2026-12-19 UTC",
+    "queries": [
+      "\"10.1002/cac2.12462\" S1 PFS24 11 15 erratum correction PubPeer",
+      "\"10.1002/cac2.12462\" \"80.2\" \"63.9\" MInT label correction",
+      "\"NCT02752815\" four cycles two rituximab phase 4 3 registration statement",
+      "\"10.3760/cma.j.cn112152-20250605-00260\" FLYER 4 6 phase trial applicability",
+      "site:pubpeer.com \"10.1002/cac2.12462\" OR \"10.1016/S0140-6736(19)33008-9\" OR \"10.1016/S1470-2045(11)70235-2\"",
+      "\"10.1200/JCO.20.02475\" S1001 erratum corrected"
+    ],
+    "already_published": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7840094/",
+        "scope": "Known S1001 correction; specifies patient characteristics. This is not counted as new."
+      },
+      {
+        "url": "https://doi.org/10.1016/S1470-2045(11)70235-2",
+        "scope": "Original MInT mature trial update, repository links author curves preserved in teaching. Its correctly labeled PFS/OS are not claimed as novel; the identical Chinese duplicate in two columns is the case."
+      },
+      {
+        "url": "https://doi.org/10.1186/s12885-024-11876-9",
+        "scope": "Separate original clinical report reproduces correct MInT R-CHOP OS versus PFS labels."
+      }
+    ],
+    "coverage": "Exact bounded public catalogue queries and indexed DOI, endpoint, number, title and correction search. No matched targeted record other than the listed known erratum and published source papers. PubPeer direct query links are retained; search coverage is not proof of absence.",
+    "repository_dedup": "Untruncated live med main c87dd792e05d274df735d95484a661b4769261d9c0a6f4f180de3707e88fec0b, 3804 paths; R13 PD-L1 meta, R31 POLARIX and R60 expression validation have different DOI, endpoints and trial populations.",
+    "pubpeer_search_urls": [
+      "https://pubpeer.com/search?q=10.1002%2Fcac2.12462",
+      "https://pubpeer.com/search?q=10.3760%2Fcma.j.cn112152-20250605-00260",
+      "https://pubpeer.com/search?q=10.3760%2Fcma.j.cn321828-20240924-00333",
+      "https://pubpeer.com/search?q=10.1016%2Fs0140-6736%2819%2933008-9",
+      "https://pubpeer.com/search?q=10.1016%2Fs1470-2045%2806%2970664-7",
+      "https://pubpeer.com/search?q=10.1016%2Fs1470-2045%2811%2970235-2",
+      "https://pubpeer.com/search?q=10.1200%2Fjco.20.00999",
+      "https://pubpeer.com/search?q=10.1200%2Fjco.20.02475",
+      "https://pubpeer.com/search?q=10.1016%2Fj.annonc.2025.11.006",
+      "https://pubpeer.com/search?q=10.1182%2Fblood-2017-07-793984",
+      "https://pubpeer.com/search?q=10.1186%2Fs12885-024-11876-9",
+      "https://pubpeer.com/search?q=nct02752815",
+      "https://pubpeer.com/search?q=nct00278421",
+      "https://pubpeer.com/search?q=nct00400907",
+      "https://pubpeer.com/search?q=nct01359592",
+      "https://pubpeer.com/search?q=nct01285765",
+      "https://pubpeer.com/search?q=pmc10397561"
+    ]
+  }
+}
