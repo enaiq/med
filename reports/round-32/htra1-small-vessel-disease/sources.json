@@ -1,0 +1,303 @@
+{
+  "audit_date_utc": "2026-12-19",
+  "sources": [
+    {
+      "id": "Wan-2022",
+      "doi": "10.12376/j.issn.2097-0501.2022.02.008",
+      "page_url": "https://jrd.pumch.cn/cn/article/doi/10.12376/j.issn.2097-0501.2022.02.008",
+      "download_url": "https://jrd.pumch.cn/fileHJBYJ/journal/article/hjbyj/2022/2/hjbyj-1-2-142.pdf",
+      "filename": "peking_main.pdf",
+      "type": "pdf",
+      "checks": [
+        {
+          "page": 1,
+          "name": "Chinese-abstract",
+          "tokens": [
+            "起病较非携带者早",
+            "58.76",
+            "63.46",
+            "22例(7.53%)"
+          ]
+        },
+        {
+          "page": 2,
+          "name": "English-abstract",
+          "tokens": [
+            "diagnosed at a younger age",
+            "58.76",
+            "63.46"
+          ]
+        },
+        {
+          "page": 4,
+          "name": "table1-and-total",
+          "tokens": [
+            "103例患者一级亲属有卒中史",
+            "49(39.8)13(50.0)41(30.6)0.032",
+            "59.03±13.67",
+            "57.46±14.11"
+          ]
+        },
+        {
+          "page": 5,
+          "name": "clinical-results-and-subgroups",
+          "tokens": [
+            "n=120,51.4%",
+            "就诊年龄早于非携带者",
+            "58.76",
+            "63.46",
+            "26.7%vs.36.8%",
+            "43.1%vs.30.6%",
+            "信息不详的13例",
+            "n=176",
+            "n=103",
+            "83例(47.16%)"
+          ]
+        },
+        {
+          "page": 6,
+          "name": "table2-unit",
+          "tokens": [
+            "HTRA1(n=27)",
+            "(12)",
+            "(7)"
+          ]
+        },
+        {
+          "page": 7,
+          "name": "discussion",
+          "tokens": [
+            "26.7%患者无明确的卒中家族史",
+            "起病年龄明显早于非携带者",
+            "8.6%"
+          ]
+        }
+      ],
+      "visual_locators": [
+        {
+          "pdf_page": 5,
+          "printed_page": 146,
+          "command": "pdftoppm -f 5 -l 5 -r 110 -png peking_main.pdf wan-p5",
+          "locator": "left upper: 120/51.4 and family history contrast; right: §2.3 and §2.4",
+          "renderer_output_sha256": "52084f2dff02a59b6dd24b2cf26c61c3f2d7a1bf4b76394f0ea355b02b3532bb"
+        },
+        {
+          "pdf_page": 7,
+          "printed_page": 148,
+          "command": "pdftoppm -f 7 -l 7 -r 110 -png peking_main.pdf wan-p7",
+          "locator": "right upper: 26.7% and direction",
+          "renderer_output_sha256": "fee97f26e6a79c50854f43cf4f031b1d00117c8281f4c2898d01981df0aaa03f"
+        }
+      ]
+    },
+    {
+      "id": "CMA-Congress-2023",
+      "download_url": "https://files.sciconf.cn/upload/file/20230420/20230420232808_51579.pdf",
+      "filename": "congress.pdf",
+      "type": "pdf",
+      "checks": [
+        {
+          "page": 515,
+          "name": "proceedings-OR384",
+          "tokens": [
+            "OR-384",
+            "万梦瑶",
+            "292例",
+            "22例(7.53%)",
+            "47.16%",
+            "起病较非携带者早",
+            "58.76±13.71",
+            "63.46±13.21",
+            "P=0.003"
+          ]
+        }
+      ],
+      "notes": "Conference organized by Chinese Medical Association and Chinese Society of Neurology, Chongqing, 2023-04-13–16. Analysis used this explicit public document page only."
+    },
+    {
+      "id": "Zhang-Tiantan-2022",
+      "doi": "10.1002/acn3.51654",
+      "page_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/acn3.51654",
+      "download_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9539375.1/PMC9539375.1.xml",
+      "filename": "tiantan_v2.xml",
+      "type": "xml",
+      "checks": [
+        {
+          "name": "adult-cohort-and-denominators",
+          "tokens": [
+            "181 unrelated",
+            "11 index patients (6.08%)",
+            "11 affected family members",
+            "Eighteen (95.5%)"
+          ]
+        },
+        {
+          "name": "table3",
+          "table": "Table 3",
+          "tokens": [
+            "n=20",
+            "n=34",
+            "19(95.0)",
+            "16(47.1)",
+            "2(10.0)",
+            "30(88.2)",
+            "6(35.3)",
+            "19(63.3)",
+            "0.064",
+            "0.600",
+            "0.970"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Zhou-Xiangya-2022",
+      "doi": "10.1002/mgg3.2032",
+      "page_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/mgg3.2032",
+      "download_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9544214.1/PMC9544214.1.xml",
+      "filename": "xiangya_v2.xml",
+      "type": "xml",
+      "checks": [
+        {
+          "name": "table4",
+          "table": "TABLE 4",
+          "tokens": [
+            "n=87",
+            "n=29",
+            "57(66.5)",
+            "12(41.4)",
+            ".022",
+            "42(54.5)",
+            "2(6.9)",
+            "51(58.6)",
+            "21(72.4)",
+            ".185"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Verdura-2015",
+      "doi": "10.1093/brain/awv155",
+      "page_url": "https://pubmed.ncbi.nlm.nih.gov/26063658/",
+      "download_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26063658&retmode=xml",
+      "filename": "verdura.xml",
+      "type": "xml",
+      "checks": [
+        {
+          "name": "additional-screened-cohort",
+          "tokens": [
+            "Ten probands of 201",
+            "4.97%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Lee-2018",
+      "doi": "10.1161/STROKEAHA.118.021283",
+      "page_url": "https://pubmed.ncbi.nlm.nih.gov/29895533/",
+      "download_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=29895533&retmode=xml",
+      "filename": "taiwan.xml",
+      "type": "xml",
+      "checks": [
+        {
+          "name": "full-and-tested-cohorts",
+          "tokens": [
+            "222 subjects",
+            "337 unrelated",
+            "2.08%",
+            "7 of 337"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "European-Academy-2020",
+      "doi": "10.1111/ene.14183",
+      "download_url": "https://www.ean.org/fileadmin/user_upload/ean/ean/research/EAN_Guidelines/Guideline_Reference_Center/Guidelines/Monogenic_cerebral_small-vessel_diseases.pdf",
+      "filename": "ean.pdf",
+      "type": "pdf",
+      "checks": [
+        {
+          "page": 11,
+          "name": "clinical-inheritance-categories",
+          "tokens": [
+            "CARASIL",
+            "HAD-HTRA1",
+            "biallelic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Liu-PUMCH-2021",
+      "doi": "10.1097/CM9.0000000000001176",
+      "page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7817319/",
+      "download_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7817319.1/PMC7817319.1.xml",
+      "filename": "pugong_v2.xml",
+      "type": "xml",
+      "checks": [
+        {
+          "name": "table1-and-item-level-missing",
+          "table": "Table 1.",
+          "tokens": [
+            "n=44",
+            "n=22",
+            "32(72.7)",
+            "9(40.9)",
+            "1(6.3)",
+            "not provided in literatures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Domestic-classification-2024",
+      "doi": "10.13406/j.cnki.cyxb.003487",
+      "download_url": "https://cjournal.hep.com.cn/0253-3626/CN/1160143634965389600",
+      "filename": "qitao2024.html",
+      "type": "html",
+      "checks": [
+        {
+          "name": "distinct-CARASIL-and-HTRA1-dominant",
+          "tokens": [
+            "重庆医科大学学报",
+            "非动脉硬化性脑小血管病的治疗进展",
+            "HTRA1相关显性遗传性脑小血管病",
+            "HTRA1基因纯合或复合杂合突变"
+          ]
+        }
+      ]
+    }
+  ],
+  "originality_checks": {
+    "queries": [
+      "10.12376/j.issn.2097-0501.2022.02.008 26.7 无明确 更正 家族史",
+      "万梦瑶 卒中家族史 26.7 罕见病研究 勘误",
+      "10.12376/j.issn.2097-0501.2022.02.008 更正 51.03 HTRA1",
+      "万梦瑶 58.76 63.46 论文汇编",
+      "10.1002/acn3.51654 correction erratum retraction PubPeer HTRA1 clinical comparison",
+      "Novel mutations in HTRA1-related cerebral small vessel disease Eighteen 95.5 corrigendum",
+      "10.1002/mgg3.2032 HTRA1 57 42 Table 更正",
+      "HTRA1 10.1002/mgg3.2032 57 (66.5) correction PubPeer",
+      "site:pubpeer.com HTRA1 51654 OR 2032 OR 2022.02.008"
+    ],
+    "local_snapshot_search_regex": "10.1002/(acn3[.]51654|mgg3[.]2032)|0501.2022.02.008|HTRA1|CARASIL",
+    "snapshots": [
+      {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "csv": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+        "csv_sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+      },
+      {
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "sha256": "ff165e7cd8e96822d208cd2d8ee2608e6bd76288196fdb1f319be042fd31a414"
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "sha256": "f29d63549987828a5f0b2e8082d798e3d1b1d2fd11e98e497136a29f41fcc529"
+      }
+    ]
+  }
+}

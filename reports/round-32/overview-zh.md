@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [HyperSTAR 空间表达模型](hyperstar-release-and-figure-audit/report-zh.md) | 两个公开代码包采用坐标超边与普通图注意力；乳腺癌生存图所标高低组方向与正文相反。 |
+| [HTRA1 与遗传性脑小血管病](htra1-small-vessel-disease/report-zh.md) | 同一亚组 26.7% 的家族史在原刊被写成相反方向；全国会议沿用原刊摘要把就诊年龄写作起病。 |
 
 ## 证据边界
 
