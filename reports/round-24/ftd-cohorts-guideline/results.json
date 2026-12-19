@@ -1,0 +1,1342 @@
+{
+  "xiangya": {
+    "order_incompatibilities": [
+      {
+        "group": "SD",
+        "test": "MMSE",
+        "median": "14.5",
+        "q1": "14.1",
+        "q3": "14.1",
+        "first_value_position": "above q3",
+        "printed_gap": "0.4",
+        "closed_rounding_resolution_gap": "0.30",
+        "common_precision_order_incompatible": true
+      },
+      {
+        "group": "FTD-ALS",
+        "test": "MMSE",
+        "median": "13.2",
+        "q1": "13.3",
+        "q3": "14.1",
+        "first_value_position": "below q1",
+        "printed_gap": "0.1",
+        "closed_rounding_resolution_gap": "0.00",
+        "common_precision_order_incompatible": true
+      },
+      {
+        "group": "SD",
+        "test": "MoCA",
+        "median": "7.7",
+        "q1": "3.3",
+        "q3": "7.2",
+        "first_value_position": "above q3",
+        "printed_gap": "0.5",
+        "closed_rounding_resolution_gap": "0.40",
+        "common_precision_order_incompatible": true
+      },
+      {
+        "group": "SD",
+        "test": "ADL",
+        "median": "32.3",
+        "q1": "33.8",
+        "q3": "33.8",
+        "first_value_position": "below q1",
+        "printed_gap": "1.5",
+        "closed_rounding_resolution_gap": "1.40",
+        "common_precision_order_incompatible": true
+      },
+      {
+        "group": "FTD-ALS",
+        "test": "ADL",
+        "median": "34.4",
+        "q1": "33.8",
+        "q3": "33.8",
+        "first_value_position": "above q3",
+        "printed_gap": "0.6",
+        "closed_rounding_resolution_gap": "0.50",
+        "common_precision_order_incompatible": true
+      },
+      {
+        "group": "FTD-P",
+        "test": "ADL",
+        "median": "33.2",
+        "q1": "33.8",
+        "q3": "33.8",
+        "first_value_position": "below q1",
+        "printed_gap": "0.6",
+        "closed_rounding_resolution_gap": "0.50",
+        "common_precision_order_incompatible": true
+      },
+      {
+        "group": "SD",
+        "test": "NPI",
+        "median": "22.3",
+        "q1": "22.9",
+        "q3": "22.9",
+        "first_value_position": "below q1",
+        "printed_gap": "0.6",
+        "closed_rounding_resolution_gap": "0.50",
+        "common_precision_order_incompatible": true
+      },
+      {
+        "group": "FTD-ALS",
+        "test": "NPI",
+        "median": "24.4",
+        "q1": "22.9",
+        "q3": "23.7",
+        "first_value_position": "above q3",
+        "printed_gap": "0.7",
+        "closed_rounding_resolution_gap": "0.60",
+        "common_precision_order_incompatible": true
+      },
+      {
+        "group": "FTD-P",
+        "test": "NPI",
+        "median": "22.0",
+        "q1": "22.4",
+        "q3": "22.9",
+        "first_value_position": "below q1",
+        "printed_gap": "0.4",
+        "closed_rounding_resolution_gap": "0.30",
+        "common_precision_order_incompatible": true
+      }
+    ],
+    "rounding_note": "One common nondecreasing rounding function cannot reverse the order; the printed 13.2/13.3 cell just touches under closed interval arithmetic.",
+    "non_half_integer_first_values_if_untransformed_integer_scores": [
+      {
+        "group": "All",
+        "test": "MMSE",
+        "median": "14.1",
+        "q1": "11.0",
+        "q3": "16.3"
+      },
+      {
+        "group": "bvFTD",
+        "test": "MMSE",
+        "median": "14.6",
+        "q1": "11.0",
+        "q3": "19.0"
+      },
+      {
+        "group": "PNFA",
+        "test": "MMSE",
+        "median": "11.9",
+        "q1": "4.0",
+        "q3": "15.0"
+      },
+      {
+        "group": "FTD-ALS",
+        "test": "MMSE",
+        "median": "13.2",
+        "q1": "13.3",
+        "q3": "14.1"
+      },
+      {
+        "group": "FTD-P",
+        "test": "MMSE",
+        "median": "14.4",
+        "q1": "13.0",
+        "q3": "15.0"
+      },
+      {
+        "group": "All",
+        "test": "MoCA",
+        "median": "7.2",
+        "q1": "1.0",
+        "q3": "10.0"
+      },
+      {
+        "group": "bvFTD",
+        "test": "MoCA",
+        "median": "7.7",
+        "q1": "1.0",
+        "q3": "12.0"
+      },
+      {
+        "group": "PNFA",
+        "test": "MoCA",
+        "median": "6.1",
+        "q1": "0.0",
+        "q3": "9.0"
+      },
+      {
+        "group": "SD",
+        "test": "MoCA",
+        "median": "7.7",
+        "q1": "3.3",
+        "q3": "7.2"
+      },
+      {
+        "group": "FTD-P",
+        "test": "MoCA",
+        "median": "6.8",
+        "q1": "1.5",
+        "q3": "8.5"
+      },
+      {
+        "group": "All",
+        "test": "ADL",
+        "median": "33.8",
+        "q1": "32.8",
+        "q3": "33.8"
+      },
+      {
+        "group": "bvFTD",
+        "test": "ADL",
+        "median": "33.6",
+        "q1": "29.0",
+        "q3": "34.0"
+      },
+      {
+        "group": "PNFA",
+        "test": "ADL",
+        "median": "36.6",
+        "q1": "33.8",
+        "q3": "43.0"
+      },
+      {
+        "group": "SD",
+        "test": "ADL",
+        "median": "32.3",
+        "q1": "33.8",
+        "q3": "33.8"
+      },
+      {
+        "group": "FTD-ALS",
+        "test": "ADL",
+        "median": "34.4",
+        "q1": "33.8",
+        "q3": "33.8"
+      },
+      {
+        "group": "FTD-P",
+        "test": "ADL",
+        "median": "33.2",
+        "q1": "33.8",
+        "q3": "33.8"
+      },
+      {
+        "group": "All",
+        "test": "NPI",
+        "median": "22.9",
+        "q1": "20.0",
+        "q3": "22.9"
+      },
+      {
+        "group": "bvFTD",
+        "test": "NPI",
+        "median": "22.3",
+        "q1": "14.8",
+        "q3": "22.9"
+      },
+      {
+        "group": "PNFA",
+        "test": "NPI",
+        "median": "25.6",
+        "q1": "15.0",
+        "q3": "31.0"
+      },
+      {
+        "group": "SD",
+        "test": "NPI",
+        "median": "22.3",
+        "q1": "22.9",
+        "q3": "22.9"
+      },
+      {
+        "group": "FTD-ALS",
+        "test": "NPI",
+        "median": "24.4",
+        "q1": "22.9",
+        "q3": "23.7"
+      }
+    ],
+    "equal_noninteger_quartiles_with_count_condition": [
+      {
+        "group": "SD",
+        "test": "MMSE",
+        "median": "14.5",
+        "q1": "14.1",
+        "q3": "14.1"
+      },
+      {
+        "group": "SD",
+        "test": "ADL",
+        "median": "32.3",
+        "q1": "33.8",
+        "q3": "33.8"
+      },
+      {
+        "group": "FTD-ALS",
+        "test": "ADL",
+        "median": "34.4",
+        "q1": "33.8",
+        "q3": "33.8"
+      },
+      {
+        "group": "FTD-P",
+        "test": "ADL",
+        "median": "33.2",
+        "q1": "33.8",
+        "q3": "33.8"
+      },
+      {
+        "group": "SD",
+        "test": "NPI",
+        "median": "22.3",
+        "q1": "22.9",
+        "q3": "22.9"
+      }
+    ],
+    "valid_triplets_count_in_four_scales": 15,
+    "valid_education_and_disease_duration_triplets": 12,
+    "plasma_subsample": {
+      "ftd_n": 106,
+      "healthy_n": 187,
+      "full_clinical_cases": 248,
+      "wgs_healthy_n": 2010,
+      "difference_from_guideline_case_denominator": 142,
+      "full_case_fraction_pct": "42.7419",
+      "published_age_group_difference_years": "6.200",
+      "smd_if_parenthetic_age_values_are_SD": "0.816515",
+      "female_subgroup_counts_close": true
+    },
+    "positive_controls": {
+      "counts_conserve": true,
+      "chi_square_sex": {
+        "chi_squared": "6.656430159",
+        "df": 4,
+        "p": "0.155197024"
+      },
+      "chi_square_family_history": {
+        "chi_squared": "2.288781680",
+        "df": 4,
+        "p": "0.682812270"
+      },
+      "age_at_onset_rounded_summary_model": {
+        "pooled_mean": "59.424597",
+        "pooled_sd": "10.378934",
+        "F": "1.675012",
+        "p": "0.156395"
+      }
+    },
+    "ROC_comparison": [
+      {
+        "endpoint": "GFAP",
+        "body": [
+          "0.742",
+          "0.681",
+          "0.802"
+        ],
+        "fig6_A": [
+          "0.742",
+          "0.681",
+          "0.802"
+        ],
+        "identical": true
+      },
+      {
+        "endpoint": "alpha_syn",
+        "body": [
+          "0.742",
+          "0.682",
+          "0.801"
+        ],
+        "fig6_A": [
+          "0.742",
+          "0.682",
+          "0.801"
+        ],
+        "identical": true
+      },
+      {
+        "endpoint": "NfL",
+        "body": [
+          "0.707",
+          "0.644",
+          "0.801"
+        ],
+        "fig6_A": [
+          "0.707",
+          "0.644",
+          "0.770"
+        ],
+        "identical": false
+      },
+      {
+        "endpoint": "p_tau181",
+        "body": [
+          "0.680",
+          "0.614",
+          "0.745"
+        ],
+        "fig6_A": [
+          "0.680",
+          "0.614",
+          "0.745"
+        ],
+        "identical": true
+      }
+    ],
+    "only_NfL_disagreement_upper_gap": "0.031"
+  },
+  "xuanwu": {
+    "pooled_moments": {
+      "Age (years)": {
+        "family_history": {
+          "printed_mean_sd": [
+            "60.2",
+            "10.6"
+          ],
+          "part_names": [
+            "Sporadic FTD",
+            "Familial FTD"
+          ],
+          "part_n": [
+            229,
+            32
+          ],
+          "pooled_mean": "60.466284",
+          "pooled_sd": "10.045616",
+          "conservative_mean_interval": [
+            "60.41628352",
+            "60.51628352"
+          ],
+          "conservative_sd_interval": [
+            "9.98425922",
+            "10.10783954"
+          ],
+          "mean_feasible_by_bound": false,
+          "sd_feasible_by_bound": false,
+          "unobserved_counts_for_mean_condition": {
+            "exists_even_if_some_records_missing": true,
+            "minimum_missing_if_same_observed_groups": 44,
+            "one_feasible_N_split_from_closed_rounding_intervals": [
+              185,
+              32
+            ]
+          }
+        },
+        "clinical_phenotype": {
+          "printed_mean_sd": [
+            "60.2",
+            "10.6"
+          ],
+          "part_names": [
+            "bvFTD",
+            "svPPA",
+            "nvPPA",
+            "FTD-ALS",
+            "FTD-P"
+          ],
+          "part_n": [
+            185,
+            40,
+            14,
+            9,
+            13
+          ],
+          "pooled_mean": "61.342146",
+          "pooled_sd": "7.848639",
+          "conservative_mean_interval": [
+            "61.29214559",
+            "61.39214559"
+          ],
+          "conservative_sd_interval": [
+            "7.79187843",
+            "7.90657388"
+          ],
+          "mean_feasible_by_bound": false,
+          "sd_feasible_by_bound": false
+        }
+      },
+      "AAO (years)": {
+        "family_history": {
+          "printed_mean_sd": [
+            "57.7",
+            "10.9"
+          ],
+          "part_names": [
+            "Sporadic FTD",
+            "Familial FTD"
+          ],
+          "part_n": [
+            229,
+            32
+          ],
+          "pooled_mean": "58.039847",
+          "pooled_sd": "9.730315",
+          "conservative_mean_interval": [
+            "57.98984674",
+            "58.08984674"
+          ],
+          "conservative_sd_interval": [
+            "9.66965775",
+            "9.79187519"
+          ],
+          "mean_feasible_by_bound": false,
+          "sd_feasible_by_bound": false,
+          "unobserved_counts_for_mean_condition": {
+            "exists_even_if_some_records_missing": true,
+            "minimum_missing_if_same_observed_groups": 63,
+            "one_feasible_N_split_from_closed_rounding_intervals": [
+              166,
+              32
+            ]
+          }
+        },
+        "clinical_phenotype": {
+          "printed_mean_sd": [
+            "57.7",
+            "10.9"
+          ],
+          "part_names": [
+            "bvFTD",
+            "svPPA",
+            "nvPPA",
+            "FTD-ALS",
+            "FTD-P"
+          ],
+          "part_n": [
+            185,
+            40,
+            14,
+            9,
+            13
+          ],
+          "pooled_mean": "58.547510",
+          "pooled_sd": "7.593945",
+          "conservative_mean_interval": [
+            "58.49750958",
+            "58.59750958"
+          ],
+          "conservative_sd_interval": [
+            "7.53904571",
+            "7.65008474"
+          ],
+          "mean_feasible_by_bound": false,
+          "sd_feasible_by_bound": false
+        }
+      },
+      "Minimum disease durationa (years)": {
+        "family_history": {
+          "printed_mean_sd": [
+            "2.6",
+            "1.8"
+          ],
+          "part_names": [
+            "Sporadic FTD",
+            "Familial FTD"
+          ],
+          "part_n": [
+            229,
+            32
+          ],
+          "pooled_mean": "2.438697",
+          "pooled_sd": "1.792430",
+          "conservative_mean_interval": [
+            "2.38869732",
+            "2.48869732"
+          ],
+          "conservative_sd_interval": [
+            "1.73905192",
+            "1.85068800"
+          ],
+          "mean_feasible_by_bound": false,
+          "sd_feasible_by_bound": true,
+          "unobserved_counts_for_mean_condition": {
+            "exists_even_if_some_records_missing": false,
+            "minimum_missing_if_same_observed_groups": null
+          }
+        },
+        "clinical_phenotype": {
+          "printed_mean_sd": [
+            "2.6",
+            "1.8"
+          ],
+          "part_names": [
+            "bvFTD",
+            "svPPA",
+            "nvPPA",
+            "FTD-ALS",
+            "FTD-P"
+          ],
+          "part_n": [
+            185,
+            40,
+            14,
+            9,
+            13
+          ],
+          "pooled_mean": "2.732567",
+          "pooled_sd": "1.904219",
+          "conservative_mean_interval": [
+            "2.68256705",
+            "2.78256705"
+          ],
+          "conservative_sd_interval": [
+            "1.84477292",
+            "1.96803445"
+          ],
+          "mean_feasible_by_bound": false,
+          "sd_feasible_by_bound": true
+        }
+      },
+      "MMSE score": {
+        "family_history": {
+          "printed_mean_sd": [
+            "17.8",
+            "6.9"
+          ],
+          "part_names": [
+            "Sporadic FTD",
+            "Familial FTD"
+          ],
+          "part_n": [
+            229,
+            32
+          ],
+          "pooled_mean": "17.852874",
+          "pooled_sd": "6.564034",
+          "conservative_mean_interval": [
+            "17.80287356",
+            "17.90287356"
+          ],
+          "conservative_sd_interval": [
+            "6.51101760",
+            "6.61851849"
+          ],
+          "mean_feasible_by_bound": true,
+          "sd_feasible_by_bound": false,
+          "unobserved_counts_for_mean_condition": {
+            "exists_even_if_some_records_missing": true,
+            "minimum_missing_if_same_observed_groups": 0,
+            "one_feasible_N_split_from_closed_rounding_intervals": [
+              229,
+              32
+            ]
+          }
+        },
+        "clinical_phenotype": {
+          "printed_mean_sd": [
+            "17.8",
+            "6.9"
+          ],
+          "part_names": [
+            "bvFTD",
+            "svPPA",
+            "nvPPA",
+            "FTD-ALS",
+            "FTD-P"
+          ],
+          "part_n": [
+            185,
+            40,
+            14,
+            9,
+            13
+          ],
+          "pooled_mean": "17.304981",
+          "pooled_sd": "6.215011",
+          "conservative_mean_interval": [
+            "17.25498084",
+            "17.35498084"
+          ],
+          "conservative_sd_interval": [
+            "6.15593708",
+            "6.27552055"
+          ],
+          "mean_feasible_by_bound": false,
+          "sd_feasible_by_bound": false
+        }
+      },
+      "MoCA score": {
+        "family_history": {
+          "printed_mean_sd": [
+            "11.5",
+            "6.4"
+          ],
+          "part_names": [
+            "Sporadic FTD",
+            "Familial FTD"
+          ],
+          "part_n": [
+            229,
+            32
+          ],
+          "pooled_mean": "11.991571",
+          "pooled_sd": "6.067635",
+          "conservative_mean_interval": [
+            "11.94157088",
+            "12.04157088"
+          ],
+          "conservative_sd_interval": [
+            "6.01268750",
+            "6.12413607"
+          ],
+          "mean_feasible_by_bound": false,
+          "sd_feasible_by_bound": false,
+          "unobserved_counts_for_mean_condition": {
+            "exists_even_if_some_records_missing": true,
+            "minimum_missing_if_same_observed_groups": 171,
+            "one_feasible_N_split_from_closed_rounding_intervals": [
+              58,
+              32
+            ]
+          }
+        },
+        "clinical_phenotype": {
+          "printed_mean_sd": [
+            "11.5",
+            "6.4"
+          ],
+          "part_names": [
+            "bvFTD",
+            "svPPA",
+            "nvPPA",
+            "FTD-ALS",
+            "FTD-P"
+          ],
+          "part_n": [
+            185,
+            40,
+            14,
+            9,
+            13
+          ],
+          "pooled_mean": "11.032950",
+          "pooled_sd": "5.899487",
+          "conservative_mean_interval": [
+            "10.98295019",
+            "11.08295019"
+          ],
+          "conservative_sd_interval": [
+            "5.84418346",
+            "5.95610762"
+          ],
+          "mean_feasible_by_bound": false,
+          "sd_feasible_by_bound": false
+        }
+      }
+    },
+    "positive_count_controls": {
+      "Female, n (%)": "counts partition consistently",
+      "Early-onset n (%)": "counts partition consistently",
+      "Genetically diagnosed": "counts partition consistently"
+    },
+    "percent_mismatches": [
+      {
+        "row": "Female, n (%)",
+        "group": "svPPA",
+        "k": 21,
+        "n": 40,
+        "printed_pct": "52.1",
+        "recomputed_pct": "52.5"
+      }
+    ]
+  },
+  "pathology_atn": {
+    "from_original_table3": {
+      "tau": {
+        "binary_maps": [
+          {
+            "positive": [],
+            "TP": 0,
+            "TN": 67,
+            "FP": 0,
+            "FN": 27,
+            "sensitivity": "0.000000",
+            "specificity": "1.000000",
+            "accuracy": "0.712766",
+            "round_pair": [
+              "0.00",
+              "1.00"
+            ]
+          },
+          {
+            "positive": [
+              "pure_SNAP"
+            ],
+            "TP": 12,
+            "TN": 65,
+            "FP": 2,
+            "FN": 15,
+            "sensitivity": "0.444444",
+            "specificity": "0.970149",
+            "accuracy": "0.819149",
+            "round_pair": [
+              "0.44",
+              "0.97"
+            ]
+          },
+          {
+            "positive": [
+              "mixed_AD_and_SNAP"
+            ],
+            "TP": 0,
+            "TN": 56,
+            "FP": 11,
+            "FN": 27,
+            "sensitivity": "0.000000",
+            "specificity": "0.835821",
+            "accuracy": "0.595745",
+            "round_pair": [
+              "0.00",
+              "0.84"
+            ]
+          },
+          {
+            "positive": [
+              "mixed_AD_and_SNAP",
+              "pure_SNAP"
+            ],
+            "TP": 12,
+            "TN": 54,
+            "FP": 13,
+            "FN": 15,
+            "sensitivity": "0.444444",
+            "specificity": "0.805970",
+            "accuracy": "0.702128",
+            "round_pair": [
+              "0.44",
+              "0.81"
+            ]
+          },
+          {
+            "positive": [
+              "AD_continuum"
+            ],
+            "TP": 4,
+            "TN": 15,
+            "FP": 52,
+            "FN": 23,
+            "sensitivity": "0.148148",
+            "specificity": "0.223881",
+            "accuracy": "0.202128",
+            "round_pair": [
+              "0.15",
+              "0.22"
+            ]
+          },
+          {
+            "positive": [
+              "AD_continuum",
+              "pure_SNAP"
+            ],
+            "TP": 16,
+            "TN": 13,
+            "FP": 54,
+            "FN": 11,
+            "sensitivity": "0.592593",
+            "specificity": "0.194030",
+            "accuracy": "0.308511",
+            "round_pair": [
+              "0.59",
+              "0.19"
+            ]
+          },
+          {
+            "positive": [
+              "AD_continuum",
+              "mixed_AD_and_SNAP"
+            ],
+            "TP": 4,
+            "TN": 4,
+            "FP": 63,
+            "FN": 23,
+            "sensitivity": "0.148148",
+            "specificity": "0.059701",
+            "accuracy": "0.085106",
+            "round_pair": [
+              "0.15",
+              "0.06"
+            ]
+          },
+          {
+            "positive": [
+              "AD_continuum",
+              "mixed_AD_and_SNAP",
+              "pure_SNAP"
+            ],
+            "TP": 16,
+            "TN": 2,
+            "FP": 65,
+            "FN": 11,
+            "sensitivity": "0.592593",
+            "specificity": "0.029851",
+            "accuracy": "0.191489",
+            "round_pair": [
+              "0.59",
+              "0.03"
+            ]
+          },
+          {
+            "positive": [
+              "normal"
+            ],
+            "TP": 11,
+            "TN": 65,
+            "FP": 2,
+            "FN": 16,
+            "sensitivity": "0.407407",
+            "specificity": "0.970149",
+            "accuracy": "0.808511",
+            "round_pair": [
+              "0.41",
+              "0.97"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "pure_SNAP"
+            ],
+            "TP": 23,
+            "TN": 63,
+            "FP": 4,
+            "FN": 4,
+            "sensitivity": "0.851852",
+            "specificity": "0.940299",
+            "accuracy": "0.914894",
+            "round_pair": [
+              "0.85",
+              "0.94"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "mixed_AD_and_SNAP"
+            ],
+            "TP": 11,
+            "TN": 54,
+            "FP": 13,
+            "FN": 16,
+            "sensitivity": "0.407407",
+            "specificity": "0.805970",
+            "accuracy": "0.691489",
+            "round_pair": [
+              "0.41",
+              "0.81"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "mixed_AD_and_SNAP",
+              "pure_SNAP"
+            ],
+            "TP": 23,
+            "TN": 52,
+            "FP": 15,
+            "FN": 4,
+            "sensitivity": "0.851852",
+            "specificity": "0.776119",
+            "accuracy": "0.797872",
+            "round_pair": [
+              "0.85",
+              "0.78"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "AD_continuum"
+            ],
+            "TP": 15,
+            "TN": 13,
+            "FP": 54,
+            "FN": 12,
+            "sensitivity": "0.555556",
+            "specificity": "0.194030",
+            "accuracy": "0.297872",
+            "round_pair": [
+              "0.56",
+              "0.19"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "AD_continuum",
+              "pure_SNAP"
+            ],
+            "TP": 27,
+            "TN": 11,
+            "FP": 56,
+            "FN": 0,
+            "sensitivity": "1.000000",
+            "specificity": "0.164179",
+            "accuracy": "0.404255",
+            "round_pair": [
+              "1.00",
+              "0.16"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "AD_continuum",
+              "mixed_AD_and_SNAP"
+            ],
+            "TP": 15,
+            "TN": 2,
+            "FP": 65,
+            "FN": 12,
+            "sensitivity": "0.555556",
+            "specificity": "0.029851",
+            "accuracy": "0.180851",
+            "round_pair": [
+              "0.56",
+              "0.03"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "AD_continuum",
+              "mixed_AD_and_SNAP",
+              "pure_SNAP"
+            ],
+            "TP": 27,
+            "TN": 0,
+            "FP": 67,
+            "FN": 0,
+            "sensitivity": "1.000000",
+            "specificity": "0.000000",
+            "accuracy": "0.287234",
+            "round_pair": [
+              "1.00",
+              "0.00"
+            ]
+          }
+        ],
+        "matches": {
+          "print_abstract": [
+            [
+              "pure_SNAP"
+            ]
+          ],
+          "print_body_3_2_2": []
+        },
+        "AD_with_Aplus_tag": [
+          63,
+          67
+        ],
+        "FTLD_with_any_SNAP_tag": [
+          12,
+          27
+        ]
+      },
+      "nfl": {
+        "binary_maps": [
+          {
+            "positive": [],
+            "TP": 0,
+            "TN": 67,
+            "FP": 0,
+            "FN": 27,
+            "sensitivity": "0.000000",
+            "specificity": "1.000000",
+            "accuracy": "0.712766",
+            "round_pair": [
+              "0.00",
+              "1.00"
+            ]
+          },
+          {
+            "positive": [
+              "pure_SNAP"
+            ],
+            "TP": 21,
+            "TN": 63,
+            "FP": 4,
+            "FN": 6,
+            "sensitivity": "0.777778",
+            "specificity": "0.940299",
+            "accuracy": "0.893617",
+            "round_pair": [
+              "0.78",
+              "0.94"
+            ]
+          },
+          {
+            "positive": [
+              "mixed_AD_and_SNAP"
+            ],
+            "TP": 4,
+            "TN": 58,
+            "FP": 9,
+            "FN": 23,
+            "sensitivity": "0.148148",
+            "specificity": "0.865672",
+            "accuracy": "0.659574",
+            "round_pair": [
+              "0.15",
+              "0.87"
+            ]
+          },
+          {
+            "positive": [
+              "mixed_AD_and_SNAP",
+              "pure_SNAP"
+            ],
+            "TP": 25,
+            "TN": 54,
+            "FP": 13,
+            "FN": 2,
+            "sensitivity": "0.925926",
+            "specificity": "0.805970",
+            "accuracy": "0.840426",
+            "round_pair": [
+              "0.93",
+              "0.81"
+            ]
+          },
+          {
+            "positive": [
+              "AD_continuum"
+            ],
+            "TP": 0,
+            "TN": 13,
+            "FP": 54,
+            "FN": 27,
+            "sensitivity": "0.000000",
+            "specificity": "0.194030",
+            "accuracy": "0.138298",
+            "round_pair": [
+              "0.00",
+              "0.19"
+            ]
+          },
+          {
+            "positive": [
+              "AD_continuum",
+              "pure_SNAP"
+            ],
+            "TP": 21,
+            "TN": 9,
+            "FP": 58,
+            "FN": 6,
+            "sensitivity": "0.777778",
+            "specificity": "0.134328",
+            "accuracy": "0.319149",
+            "round_pair": [
+              "0.78",
+              "0.13"
+            ]
+          },
+          {
+            "positive": [
+              "AD_continuum",
+              "mixed_AD_and_SNAP"
+            ],
+            "TP": 4,
+            "TN": 4,
+            "FP": 63,
+            "FN": 23,
+            "sensitivity": "0.148148",
+            "specificity": "0.059701",
+            "accuracy": "0.085106",
+            "round_pair": [
+              "0.15",
+              "0.06"
+            ]
+          },
+          {
+            "positive": [
+              "AD_continuum",
+              "mixed_AD_and_SNAP",
+              "pure_SNAP"
+            ],
+            "TP": 25,
+            "TN": 0,
+            "FP": 67,
+            "FN": 2,
+            "sensitivity": "0.925926",
+            "specificity": "0.000000",
+            "accuracy": "0.265957",
+            "round_pair": [
+              "0.93",
+              "0.00"
+            ]
+          },
+          {
+            "positive": [
+              "normal"
+            ],
+            "TP": 2,
+            "TN": 67,
+            "FP": 0,
+            "FN": 25,
+            "sensitivity": "0.074074",
+            "specificity": "1.000000",
+            "accuracy": "0.734043",
+            "round_pair": [
+              "0.07",
+              "1.00"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "pure_SNAP"
+            ],
+            "TP": 23,
+            "TN": 63,
+            "FP": 4,
+            "FN": 4,
+            "sensitivity": "0.851852",
+            "specificity": "0.940299",
+            "accuracy": "0.914894",
+            "round_pair": [
+              "0.85",
+              "0.94"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "mixed_AD_and_SNAP"
+            ],
+            "TP": 6,
+            "TN": 58,
+            "FP": 9,
+            "FN": 21,
+            "sensitivity": "0.222222",
+            "specificity": "0.865672",
+            "accuracy": "0.680851",
+            "round_pair": [
+              "0.22",
+              "0.87"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "mixed_AD_and_SNAP",
+              "pure_SNAP"
+            ],
+            "TP": 27,
+            "TN": 54,
+            "FP": 13,
+            "FN": 0,
+            "sensitivity": "1.000000",
+            "specificity": "0.805970",
+            "accuracy": "0.861702",
+            "round_pair": [
+              "1.00",
+              "0.81"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "AD_continuum"
+            ],
+            "TP": 2,
+            "TN": 13,
+            "FP": 54,
+            "FN": 25,
+            "sensitivity": "0.074074",
+            "specificity": "0.194030",
+            "accuracy": "0.159574",
+            "round_pair": [
+              "0.07",
+              "0.19"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "AD_continuum",
+              "pure_SNAP"
+            ],
+            "TP": 23,
+            "TN": 9,
+            "FP": 58,
+            "FN": 4,
+            "sensitivity": "0.851852",
+            "specificity": "0.134328",
+            "accuracy": "0.340426",
+            "round_pair": [
+              "0.85",
+              "0.13"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "AD_continuum",
+              "mixed_AD_and_SNAP"
+            ],
+            "TP": 6,
+            "TN": 4,
+            "FP": 63,
+            "FN": 21,
+            "sensitivity": "0.222222",
+            "specificity": "0.059701",
+            "accuracy": "0.106383",
+            "round_pair": [
+              "0.22",
+              "0.06"
+            ]
+          },
+          {
+            "positive": [
+              "normal",
+              "AD_continuum",
+              "mixed_AD_and_SNAP",
+              "pure_SNAP"
+            ],
+            "TP": 27,
+            "TN": 0,
+            "FP": 67,
+            "FN": 0,
+            "sensitivity": "1.000000",
+            "specificity": "0.000000",
+            "accuracy": "0.287234",
+            "round_pair": [
+              "1.00",
+              "0.00"
+            ]
+          }
+        ],
+        "matches": {
+          "print_abstract": [],
+          "print_body_3_2_2": []
+        },
+        "AD_with_Aplus_tag": [
+          63,
+          67
+        ],
+        "FTLD_with_any_SNAP_tag": [
+          25,
+          27
+        ]
+      }
+    },
+    "FTLD_any_SNAP_sensitivity_possible_exact_paired_tests": [
+      {
+        "both_correct": 10,
+        "large_only": 15,
+        "small_only": 2,
+        "two_sided_exact_p": "0.002349854"
+      },
+      {
+        "both_correct": 11,
+        "large_only": 14,
+        "small_only": 1,
+        "two_sided_exact_p": "0.000976563"
+      },
+      {
+        "both_correct": 12,
+        "large_only": 13,
+        "small_only": 0,
+        "two_sided_exact_p": "0.000244141"
+      }
+    ],
+    "AD_Aplus_tag_diagnosis_pct_both": "94.029851",
+    "version_warning": "A mixed assignment can carry both the AD and SNAP labels in a multi-label method."
+  }
+}

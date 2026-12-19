@@ -23,5 +23,6 @@
 - [第二十一轮核查报告与证据索引](reports/round-21/overview-zh.md)
 - [第二十二轮核查报告与证据索引](reports/round-22/overview-zh.md)
 - [第二十三轮核查报告与证据索引](reports/round-23/overview-zh.md)
+- [第二十四轮核查报告与证据索引](reports/round-24/overview-zh.md)
 
 报告以已核实的问题或筛查结果开头；每项附原始出处和仓库内的复核入口。证据边界与说明统一放在各报告末尾。
