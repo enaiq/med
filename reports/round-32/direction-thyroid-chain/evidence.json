@@ -1,0 +1,374 @@
+{
+  "schema": "direction-rair-dtc-safety-trace-v1",
+  "date_utc": "2026-12-19",
+  "scope": "Four named safety-table columns; two DIRECTION phase-specific registries; efficacy population for phase III",
+  "scope_dois": [
+    "10.3760/cma.j.cn321828-20240125-00034",
+    "10.1007/s00259-025-07222-1",
+    "10.1158/1078-0432.CCR-20-2950",
+    "10.1158/1078-0432.CCR-22-3406",
+    "10.1158/1078-0432.CCR-22-3613",
+    "10.1089/thy.2020.0235",
+    "10.19401/j.cnki.1007-3639.2023.09.009",
+    "10.7659/j.issn.1005-6947.250273"
+  ],
+  "sources": {
+    "G24": {
+      "url": "https://chinanm.cma.org.cn/attach/0/554e313f32d54bab835b826a50c1480b.pdf",
+      "sha256": "991a07ae2f0e16778b63d1ce5071cea631d38abd4a34dd8af75797e1dc399593",
+      "doi": "10.3760/cma.j.cn321828-20240125-00034",
+      "locator": "Printed pp. 365–366, Tables 3 and 5; safety references [66] ALTER01032 and [60] DIRECTION."
+    },
+    "G25": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12316754/",
+      "archive_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12316754.1/PMC12316754.1.xml",
+      "sha256": "0cacac5427e137a3cc87f2c84998b4af22265f62fcf6eaf17cb89e3925640e84",
+      "locator": "Question 17 Tables 2/4; safety references [74] DIRECTION, [80] lenvatinib China 308, [81] ALTER01032, [73] REALITY."
+    },
+    "C23": {
+      "url": "https://www.china-oncology.com/fileup/1007-3639/PDF/2023-0674.pdf#page=3",
+      "locator": "Printed p. 881 Table 1; n=62 and reference 11. Whole consensus addresses advanced thyroid cancer including MTC.",
+      "doi": "10.19401/j.cnki.1007-3639.2023.09.009"
+    },
+    "MTC": {
+      "url": "https://aacrjournals.org/clincancerres/article-abstract/27/13/3567/671471",
+      "locator": "Safety prose and Table 2; IIB ALTER01031, NCT02586350, n=62/29.",
+      "doi": "10.1158/1078-0432.CCR-20-2950"
+    },
+    "DTC": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10570678/",
+      "archive_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10570678.1/PMC10570678.1.xml",
+      "sha256": "004f97ffedfc25fcd5b9d3d3dcf301a8d3866b78f127a1e4b4002da47c25b059",
+      "locator": "ALTER01032, NCT02586337, n=76/37. Translational Relevance; Results—Safety and Table 2, PDF p. 7 (printed p. 4053).",
+      "doi": "10.1158/1078-0432.CCR-22-3406"
+    },
+    "DIRECTION": {
+      "url": "https://aacrjournals.org/clincancerres/article-abstract/29/15/2791/727964/Multicenter-Randomized-Double-Blind-Phase-III",
+      "alt": "https://pubmed.ncbi.nlm.nih.gov/37184934/",
+      "locator": "Protocol section/primary analysis and adverse events abstract; Appendix S2, S3, S4, S6. Phase III NCT03602495, CTR20180191, ZGDD3.",
+      "doi": "10.1158/1078-0432.CCR-22-3613"
+    },
+    "Appendix": {
+      "url": "https://api.figshare.com/v2/articles/23814734",
+      "download_url": "https://ndownloader.figshare.com/files/41784032",
+      "duplicate_file_ids": [
+        41254018,
+        59834394
+      ],
+      "sha256": "ef83c820b1b543ed2b59a6289bb01d43d099bd10eacf730b8e1271d8a36ecf25",
+      "locator": "AACR deposit ccr-22-3613_supplementary_tables_1_suppts1.docx. S2 iITT + definitions, S3 prior TKI, S4 all-causality TEAE, S6 open-label crossover."
+    },
+    "ESMO": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2903575-X/fulltext",
+      "doi": "10.1016/j.annonc.2022.07.1724",
+      "locator": "1644O Results, grade ≥3 TRAE n=56, 18-month OS and PFS subgroups."
+    },
+    "LENV": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9401493/",
+      "archive_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9401493.1/PMC9401493.1.xml",
+      "sha256": "16bb6ae4096f6b1478b395ebd4bc781a9501b53de72c82a7b34e42328a9999e8",
+      "doi": "10.1158/1078-0432.CCR-21-0761",
+      "locator": "China 308, Table 3 grade ≥3 TEAEs and related subset."
+    },
+    "REALITY": {
+      "url": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2786815",
+      "locator": "Results/Safety, treatment-emergent all-cause grade ≥3 and related subset; 46 per arm."
+    },
+    "CT3": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03602495",
+      "sha256": "f058ef24a2d5913082bd01f439b817ab122c7b694b23b8e02a4370c663caabdc",
+      "locator": "protocolSection.designModule.enrollmentInfo; eligibilityModule.eligibilityCriteria; outcomesModule.secondaryOutcomes; last posted 2021-12-13. ClinicalTrials.gov History: https://clinicaltrials.gov/study/NCT03602495?tab=history."
+    },
+    "CN3": {
+      "url": "https://linchuang.chujingyi.cn/trials/769409.html",
+      "alt": "https://www.pharnexcloud.com/data/lcsy_f6dd3e94b8bfa51cd986156d9e36aae0.html",
+      "locator": "CDE record reproductions (mirrors), CTR20180191, V5 2020-08-17; target/actual, prior TKI washout, first posting."
+    },
+    "CT2": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02870569",
+      "locator": "Phase II enrollmentInfo and registration history."
+    },
+    "CN2": {
+      "url": "https://www.changbaicao.cn/trialsdetail-id-12590.html",
+      "locator": "Domestic copied registry CTR20160220; target and actual; informative corroboration only."
+    },
+    "Phase2": {
+      "url": "https://journals.sagepub.com/doi/full/10.1089/thy.2020.0235?doi=10.1089%2Fthy.2020.0235",
+      "doi": "10.1089/thy.2020.0235",
+      "locator": "Methods statistics and Results study patients; 48 planned, 35 randomized 17/18, 31 efficacy analysis 16/15."
+    },
+    "Review26": {
+      "url": "https://cjournal.hep.com.cn/1005-6947/CN/1242879784088056175",
+      "locator": "《中国普通外科杂志》2025 34(11):2442–2453, Table 1, NCT03602495 row 128/63 and 23.3%/1.7%. Issue posted 2026-03-23.",
+      "doi": "10.7659/j.issn.1005-6947.250273"
+    },
+    "NHSA": {
+      "url": "https://www.nhsa.gov.cn/attach/Ypsn2023/YPSN202300034/YPSN202300034-N2.pdf",
+      "sha256": "848c75f7e6c838b1fec354d0935c6696e883d637cbf7fd22db6fbc5ade5bccf8",
+      "locator": "2023 company application (public copy) p. 8 fairness section; p. 7 Roman phase identifiers confirmed via PDF text."
+    },
+    "CACA": {
+      "url": "https://wap.cacakp.com/appnews/detail/id/17621",
+      "locator": "《中国恶性肿瘤学科发展报告（2023）》甲状腺癌研究进展 §2.2.1，93.3/79.3 called 直接缓解率; trial Appendix S2 attributes these to the ≥6-week DCR (includes stable disease)."
+    }
+  },
+  "g24_g25_rows": {
+    "anlotinib": {
+      "grade3": 58.1,
+      "dose_reduction": 32.3,
+      "ae_discontinuation": 16.1
+    },
+    "donafenib": {
+      "any": 99.2,
+      "grade3": 43.8,
+      "dose_interruption_or_reduction": 42.2,
+      "ae_discontinuation": 6.3,
+      "dose_printing": {
+        "G24": "42.2% in dose-reduction row; interruption row has dash",
+        "G25": "42.2% merged across reduction/interruption rows (rowspan=2)"
+      }
+    },
+    "lenvatinib": {
+      "grade3": 87.4
+    },
+    "apatinib": {
+      "grade3": 78.3
+    }
+  },
+  "anlotinib": {
+    "MTC": {
+      "phase": "IIB",
+      "registry": "NCT02586350",
+      "safety": [
+        62,
+        29
+      ],
+      "grade3_related": [
+        36,
+        62
+      ],
+      "dose_reduction": [
+        20,
+        62
+      ],
+      "ae_discontinuation": [
+        10,
+        62
+      ],
+      "related_discontinuation": [
+        5,
+        62
+      ],
+      "median_exposure_months": 14
+    },
+    "DTC": {
+      "phase": "II",
+      "registry": "NCT02586337",
+      "safety": [
+        76,
+        37
+      ],
+      "grade3_related": [
+        58,
+        76
+      ],
+      "dose_reduction": [
+        26,
+        76
+      ],
+      "ae_discontinuation": [
+        8,
+        76
+      ],
+      "median_exposure_months": 24.4
+    }
+  },
+  "grade3": {
+    "donafenib": {
+      "all_arms": [
+        [
+          65,
+          128
+        ],
+        [
+          16,
+          63
+        ]
+      ],
+      "related_arm": [
+        56,
+        128
+      ],
+      "any_arms": [
+        [
+          127,
+          128
+        ],
+        [
+          49,
+          63
+        ]
+      ],
+      "dose_change_all": [
+        [
+          58,
+          128
+        ],
+        [
+          7,
+          63
+        ]
+      ],
+      "stop_all": [
+        [
+          12,
+          128
+        ],
+        [
+          2,
+          63
+        ]
+      ]
+    },
+    "lenvatinib": {
+      "all_arms": [
+        [
+          90,
+          103
+        ],
+        [
+          22,
+          48
+        ]
+      ],
+      "related_arm": [
+        88,
+        103
+      ]
+    },
+    "apatinib": {
+      "all_arms": [
+        [
+          36,
+          46
+        ],
+        [
+          8,
+          46
+        ]
+      ],
+      "related_arm": [
+        34,
+        46
+      ]
+    }
+  },
+  "phase3": {
+    "randomized": [
+      128,
+      63
+    ],
+    "prior_tki": [
+      24,
+      11
+    ],
+    "iitt": [
+      120,
+      58
+    ],
+    "without_postbaseline_still_blinded": [
+      8,
+      5
+    ],
+    "or_counts": [
+      28,
+      1
+    ],
+    "dcr_6wk_counts": [
+      112,
+      46
+    ],
+    "dcr_6mo_posthoc_counts": [
+      63,
+      17
+    ],
+    "dcr_ct_minimum_days": 28,
+    "dcr_s2_minimum_weeks": 6,
+    "pfs_months": [
+      12.9,
+      6.4
+    ],
+    "pfs_hr": 0.39,
+    "pfs_ci": [
+      0.25,
+      0.61
+    ],
+    "pfs_p": "<0.0001",
+    "crossover": [
+      26,
+      39
+    ],
+    "crossover_pfs": [
+      5.8,
+      5.6
+    ],
+    "crossover_orr": [
+      0,
+      12.8
+    ],
+    "observed_os_18mo": [
+      88.3,
+      73.5
+    ]
+  },
+  "registration": {
+    "phase2": {
+      "us_actual": 48,
+      "china_target": 48,
+      "trial_randomized": 35,
+      "arms": [
+        17,
+        18
+      ],
+      "analysis": [
+        16,
+        15
+      ]
+    },
+    "phase3": {
+      "us_actual": 204,
+      "china_target": 204,
+      "trial_randomized": 191,
+      "arms": [
+        128,
+        63
+      ]
+    }
+  },
+  "catalogs": {
+    "blacklight": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "field": "paper_link",
+      "n": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    "mo_rng": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "field": "doi",
+      "n": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"
+    },
+    "mo_supp": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "field": "doi",
+      "n": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"
+    }
+  },
+  "catalog_results": {
+    "date_utc": "2026-12-19",
+    "blacklight": [],
+    "mo_rng": [],
+    "mo_supp": []
+  }
+}
