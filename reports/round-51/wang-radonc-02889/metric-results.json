@@ -1,0 +1,483 @@
+{
+  "S1_totals_from_reported_category_counts": {
+    "Age": [
+      352,
+      152,
+      132
+    ],
+    "Chemotherapy": [
+      352,
+      152,
+      132
+    ],
+    "Gender": [
+      352,
+      152,
+      132
+    ],
+    "N": [
+      352,
+      152,
+      132
+    ],
+    "Smoking": [
+      342,
+      152,
+      132
+    ],
+    "Stage": [
+      352,
+      152,
+      132
+    ],
+    "T": [
+      352,
+      152,
+      132
+    ]
+  },
+  "S2_identical_imaging_parameter_rows_RADCURE_OPC": [
+    "Slice Thickness (mm)",
+    "Pixel Spacing (mm)",
+    "Number of Slices",
+    "Bits",
+    "Peak Kilovoltage (kVp)",
+    "Exposure (mAs)",
+    "Manufacturer",
+    "Convolution Kernel"
+  ],
+  "S2_n_compared_parameters": 8,
+  "article_pdf_sha256": "338cbafbb897e07ae73da010ed446d62da4b2356190ab6ae9a171a397b180bb2",
+  "formal_S1_headers": [
+    "Training setn=352",
+    "Validation setn=152",
+    "Test setn=133"
+  ],
+  "intervals": "Conservatively includes both half-bin edges; assumes each row lists point metrics from one common integer 2x2 table, not independently averaged metrics.",
+  "reported_subgroup_text": {
+    "test": 152,
+    "training": 352,
+    "validation": 133
+  },
+  "reported_subgroup_text_390_166_160_article_full_counts": {
+    "test": 160,
+    "training": 390,
+    "validation": 166
+  },
+  "suppl_metrics_arithmetic": {
+    "10": {
+      "test": {
+        "count_model_rows": 1,
+        "details": {
+          "Test set": {
+            "jointly_compatible_n_and_matrices_TP_FN_TN_FP": {
+              "132": [
+                [
+                  23,
+                  4,
+                  88,
+                  17
+                ]
+              ]
+            },
+            "printed_metrics_thousandths": [
+              841,
+              852,
+              838,
+              575,
+              957
+            ]
+          }
+        },
+        "n_jointly_compatible_across_all_model_rows": [
+          132
+        ],
+        "n_match_counts_at_relevant_denominators": {
+          "fingerprint_subgroup": {
+            "n": 132,
+            "rows_matching": 1
+          },
+          "main_text_subgroup": {
+            "n": 152,
+            "rows_matching": 0
+          },
+          "supp_header_subgroup": {
+            "n": 133,
+            "rows_matching": 0
+          }
+        }
+      },
+      "training": {
+        "count_model_rows": 1,
+        "details": {
+          "Training set": {
+            "jointly_compatible_n_and_matrices_TP_FN_TN_FP": {
+              "290": [
+                [
+                  95,
+                  9,
+                  153,
+                  33
+                ]
+              ],
+              "352": [
+                [
+                  115,
+                  11,
+                  186,
+                  40
+                ]
+              ]
+            },
+            "printed_metrics_thousandths": [
+              855,
+              913,
+              823,
+              742,
+              944
+            ]
+          }
+        },
+        "n_jointly_compatible_across_all_model_rows": [
+          290,
+          352
+        ],
+        "n_match_counts_at_relevant_denominators": {
+          "fingerprint_subgroup": {
+            "n": 352,
+            "rows_matching": 1
+          },
+          "main_text_subgroup": {
+            "n": 352,
+            "rows_matching": 1
+          },
+          "supp_header_subgroup": {
+            "n": 352,
+            "rows_matching": 1
+          }
+        }
+      },
+      "validation": {
+        "count_model_rows": 1,
+        "details": {
+          "Validation set": {
+            "jointly_compatible_n_and_matrices_TP_FN_TN_FP": {
+              "76": [
+                [
+                  24,
+                  3,
+                  40,
+                  9
+                ]
+              ],
+              "152": [
+                [
+                  48,
+                  6,
+                  80,
+                  18
+                ]
+              ]
+            },
+            "printed_metrics_thousandths": [
+              842,
+              889,
+              816,
+              727,
+              930
+            ]
+          }
+        },
+        "n_jointly_compatible_across_all_model_rows": [
+          76,
+          152
+        ],
+        "n_match_counts_at_relevant_denominators": {
+          "fingerprint_subgroup": {
+            "n": 152,
+            "rows_matching": 1
+          },
+          "main_text_subgroup": {
+            "n": 133,
+            "rows_matching": 0
+          },
+          "supp_header_subgroup": {
+            "n": 152,
+            "rows_matching": 1
+          }
+        }
+      }
+    },
+    "4": {
+      "test": {
+        "count_model_rows": 10,
+        "n_jointly_compatible_across_all_model_rows": [],
+        "n_match_counts_at_relevant_denominators": {
+          "main_full": {
+            "n": 160,
+            "rows_matching": 0
+          }
+        }
+      },
+      "training": {
+        "count_model_rows": 10,
+        "n_jointly_compatible_across_all_model_rows": [
+          390
+        ],
+        "n_match_counts_at_relevant_denominators": {
+          "main_full": {
+            "n": 390,
+            "rows_matching": 10
+          }
+        }
+      },
+      "validation": {
+        "count_model_rows": 10,
+        "n_jointly_compatible_across_all_model_rows": [],
+        "n_match_counts_at_relevant_denominators": {
+          "main_full": {
+            "n": 166,
+            "rows_matching": 0
+          }
+        }
+      }
+    },
+    "5": {
+      "test": {
+        "count_model_rows": 1,
+        "details": {
+          "Test set": {
+            "jointly_compatible_n_and_matrices_TP_FN_TN_FP": {
+              "160": [
+                [
+                  19,
+                  10,
+                  117,
+                  14
+                ]
+              ]
+            },
+            "printed_metrics_thousandths": [
+              850,
+              655,
+              893,
+              576,
+              921
+            ]
+          }
+        },
+        "n_jointly_compatible_across_all_model_rows": [
+          160
+        ],
+        "n_match_counts_at_relevant_denominators": {
+          "main_full": {
+            "n": 160,
+            "rows_matching": 1
+          }
+        }
+      },
+      "training": {
+        "count_model_rows": 1,
+        "details": {
+          "Training set": {
+            "jointly_compatible_n_and_matrices_TP_FN_TN_FP": {
+              "271": [
+                [
+                  82,
+                  16,
+                  139,
+                  34
+                ]
+              ],
+              "390": [
+                [
+                  118,
+                  23,
+                  200,
+                  49
+                ]
+              ]
+            },
+            "printed_metrics_thousandths": [
+              815,
+              837,
+              803,
+              707,
+              897
+            ]
+          }
+        },
+        "n_jointly_compatible_across_all_model_rows": [
+          271,
+          390
+        ],
+        "n_match_counts_at_relevant_denominators": {
+          "main_full": {
+            "n": 390,
+            "rows_matching": 1
+          }
+        }
+      },
+      "validation": {
+        "count_model_rows": 1,
+        "details": {
+          "Validation set": {
+            "jointly_compatible_n_and_matrices_TP_FN_TN_FP": {
+              "166": [
+                [
+                  46,
+                  15,
+                  89,
+                  16
+                ]
+              ]
+            },
+            "printed_metrics_thousandths": [
+              813,
+              754,
+              848,
+              742,
+              856
+            ]
+          }
+        },
+        "n_jointly_compatible_across_all_model_rows": [
+          166
+        ],
+        "n_match_counts_at_relevant_denominators": {
+          "main_full": {
+            "n": 166,
+            "rows_matching": 1
+          }
+        }
+      }
+    },
+    "8": {
+      "test": {
+        "case_counts_implied_if_the_expected_denominator_is_used": {},
+        "count_model_rows": 10,
+        "n_jointly_compatible_across_all_model_rows": [],
+        "n_match_counts_at_relevant_denominators": {
+          "fingerprint_subgroup": {
+            "n": 132,
+            "rows_matching": 0
+          },
+          "main_text_subgroup": {
+            "n": 152,
+            "rows_matching": 0
+          },
+          "supp_header_subgroup": {
+            "n": 133,
+            "rows_matching": 0
+          }
+        }
+      },
+      "training": {
+        "case_counts_implied_if_the_expected_denominator_is_used": {
+          "352": [
+            126
+          ]
+        },
+        "count_model_rows": 10,
+        "n_jointly_compatible_across_all_model_rows": [],
+        "n_match_counts_at_relevant_denominators": {
+          "fingerprint_subgroup": {
+            "n": 352,
+            "rows_matching": 7
+          },
+          "main_text_subgroup": {
+            "n": 352,
+            "rows_matching": 7
+          },
+          "supp_header_subgroup": {
+            "n": 352,
+            "rows_matching": 7
+          }
+        }
+      },
+      "validation": {
+        "case_counts_implied_if_the_expected_denominator_is_used": {},
+        "count_model_rows": 10,
+        "n_jointly_compatible_across_all_model_rows": [],
+        "n_match_counts_at_relevant_denominators": {
+          "fingerprint_subgroup": {
+            "n": 152,
+            "rows_matching": 0
+          },
+          "main_text_subgroup": {
+            "n": 133,
+            "rows_matching": 0
+          },
+          "supp_header_subgroup": {
+            "n": 152,
+            "rows_matching": 0
+          }
+        }
+      }
+    },
+    "9": {
+      "test": {
+        "case_counts_implied_if_the_expected_denominator_is_used": {},
+        "count_model_rows": 10,
+        "n_jointly_compatible_across_all_model_rows": [],
+        "n_match_counts_at_relevant_denominators": {
+          "fingerprint_subgroup": {
+            "n": 132,
+            "rows_matching": 0
+          },
+          "main_text_subgroup": {
+            "n": 152,
+            "rows_matching": 0
+          },
+          "supp_header_subgroup": {
+            "n": 133,
+            "rows_matching": 0
+          }
+        }
+      },
+      "training": {
+        "case_counts_implied_if_the_expected_denominator_is_used": {
+          "352": [
+            126
+          ]
+        },
+        "count_model_rows": 10,
+        "n_jointly_compatible_across_all_model_rows": [],
+        "n_match_counts_at_relevant_denominators": {
+          "fingerprint_subgroup": {
+            "n": 352,
+            "rows_matching": 7
+          },
+          "main_text_subgroup": {
+            "n": 352,
+            "rows_matching": 7
+          },
+          "supp_header_subgroup": {
+            "n": 352,
+            "rows_matching": 7
+          }
+        }
+      },
+      "validation": {
+        "case_counts_implied_if_the_expected_denominator_is_used": {},
+        "count_model_rows": 10,
+        "n_jointly_compatible_across_all_model_rows": [],
+        "n_match_counts_at_relevant_denominators": {
+          "fingerprint_subgroup": {
+            "n": 152,
+            "rows_matching": 0
+          },
+          "main_text_subgroup": {
+            "n": 133,
+            "rows_matching": 0
+          },
+          "supp_header_subgroup": {
+            "n": 152,
+            "rows_matching": 0
+          }
+        }
+      }
+    }
+  },
+  "supplement_docx_sha256": "ed75d07131c76dcbc46d0437133263eb3a2da434d248b046d557fd12e02d9644"
+}

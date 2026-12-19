@@ -1,0 +1,526 @@
+{
+  "cutoff_utc": "2026-12-19",
+  "catalogue_queries": [
+    "10.3877/cma.j.issn.2095-123X.2023.03.005",
+    "10.3389/fnagi.2020.578071",
+    "10.1155/2016/9027484",
+    "10.1016/j.jalz.2010.12.014",
+    "10.3389/fnagi.2022.788407",
+    "10.1212/WNL.0000000000009277"
+  ],
+  "sources": [
+    {
+      "id": "C1-Guo-chinese-original",
+      "type": "manual",
+      "url": "https://zhnkjbykfzz.cma-cmc.com.cn/CN/10.3877/cma.j.issn.2095-123X.2023.03.005",
+      "proof_fields": [
+        "102/50",
+        "表1：15、87；15、35；82、20；22、23；14.974",
+        "表2：38.179、30.169、14.484、.296、152.639；四自变量系数与区间",
+        "摘要：95.06%、92.01%、0.908"
+      ],
+      "locator": "原刊2023;13(3):156–161，中文摘要与表1/2/3/4；检索公开全文索引覆盖原数字，网络直接保存返回403。"
+    },
+    {
+      "id": "C1-Guo-English-edition",
+      "type": "manual",
+      "url": "https://zhnkjbykfzz.cma-cmc.com.cn/EN/10.3877/cma.j.issn.2095-123X.2023.03.005",
+      "locator": "同刊英语记录有同一中文表1/2/3/4，可独立核数。"
+    },
+    {
+      "id": "C1-2025-same-journal-reference",
+      "type": "manual",
+      "url": "https://zhnkjbykfzz.cma-cmc.com.cn/CN/abstract/abstract39798.shtml",
+      "locator": "2025;15(1):15–20 参考文献27及内部验证摘要。仅证明引证。"
+    },
+    {
+      "id": "C2-Cardiology-paper-pages",
+      "type": "pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202309/20230920101510_23odo72fcn.pdf",
+      "landing": "https://cs.medjournals.cn/cn/zhxxgbzz/toc/61735",
+      "alternate": "https://bjrmyylib.yuntsg.com/ueditor/jsp/upload/file/20230919/1695130720958002714.pdf",
+      "filename": "card.pdf",
+      "sha256": "10499d177ed37dd2a7b0239fbef3ad0a7bdedb0b512b3bac3583818eb22d2555",
+      "checks": [
+        {
+          "name": "page 461 section III",
+          "tokens": [
+            "冠心病合并认知障碍的治疗",
+            "有研究证实氯吡格雷可降低痴呆的发病风险"
+          ],
+          "page": 7
+        },
+        {
+          "name": "page 462 table 5",
+          "tokens": [
+            "关于冠心病合并认知障碍治疗的推荐意见",
+            "进行认知功能评估"
+          ],
+          "page": 8
+        },
+        {
+          "name": "page 467 reference 83",
+          "tokens": [
+            "Pan D, Rong X",
+            "10.3389/fnagi.2022.788407"
+          ],
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "C2-Publisher-consensus-reference",
+      "type": "jats_html",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112148-20230220-00096",
+      "filename": "card.html",
+      "sha256": "8fb023b404aa901d260e51376d31cb7ce95171726ea85ef9d9064681480f49ab",
+      "checks": [
+        {
+          "name": "ref83",
+          "tokens": [
+            "10.3389/fnagi.2022.788407"
+          ],
+          "scope": "R83"
+        }
+      ]
+    },
+    {
+      "id": "C3-Chinese-translation-page6",
+      "type": "pdf",
+      "url": "https://cspmr.cma.org.cn/uploadfiles/img/file/20201027/20201027205059105910.pdf",
+      "filename": "rehab.pdf",
+      "sha256": "3b32d3085d142f8347de157700c0a7f2af92e121500b4cd88851b35c69d79e91",
+      "checks": [
+        {
+          "name": "item 14",
+          "tokens": [
+            "阿司匹林与老年人认知能力下降",
+            "19014",
+            "平均 4.7 年",
+            "488 人和 476 人",
+            "838",
+            "816",
+            "10.1212/WNL.0000000000009277"
+          ],
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "P1-Pan-online",
+      "type": "xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9008232.1/PMC9008232.1.xml",
+      "landing": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2022.788407/full",
+      "filename": "pan.xml",
+      "sha256": "902e14948bfbc5cdb9a91dce50cc2f495229f950e7d7ab288894a140e4bb3a53",
+      "checks": [
+        {
+          "name": "table1 CAD",
+          "tokens": [
+            "Coronary heart disease",
+            "47 (17.9)",
+            "19 (14.5)",
+            "28 (21.4)"
+          ],
+          "scope": "T1"
+        },
+        {
+          "name": "table3 clopidogrel",
+          "tokens": [
+            "78/131 (59.5)",
+            "63/131 (48.1)",
+            "0.56 (0.32–0.98)"
+          ],
+          "scope": "T3"
+        },
+        {
+          "name": "text variants",
+          "tokens": [
+            "0.16, 95% CI 0.05–0.46",
+            "1.09, 95% CI 0.55–2.17",
+            "1.64, 95% CI 0.36–7.53",
+            "0.14, 95% CI 0.04–0.46"
+          ],
+          "path": ".//body"
+        }
+      ]
+    },
+    {
+      "id": "P1-Pan-original-figure2",
+      "type": "hash_visual",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9008232.1/fnagi-14-788407-g002.jpg",
+      "filename": "panfig.jpg",
+      "sha256": "c1dc4ba4ac32a918d52995c7fc7ebe9798137d80d979941a4cca8f441047d725",
+      "locator": "图2由纸页5/原图核读。主APT、Clopidogrel、Aspirin、Cilostazol与敏感性模型各行。"
+    },
+    {
+      "id": "P1-Pan-Supplement",
+      "type": "pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9008232.1/Presentation_1.pdf",
+      "filename": "panS.pdf",
+      "sha256": "72618270341508b67e9bc6b5aa1168eb25dda34cdfc8bcafc9ac286d1371aee9",
+      "checks": [
+        {
+          "name": "S3.1",
+          "tokens": [
+            "0.15",
+            "0.05 – 0.45",
+            "History of CHD"
+          ],
+          "page": 5
+        },
+        {
+          "name": "S3.2",
+          "tokens": [
+            "0.14",
+            "0.04 – 0.45"
+          ],
+          "page": 6
+        },
+        {
+          "name": "S4.1",
+          "tokens": [
+            "0.30",
+            "0.14 – 0.62"
+          ],
+          "page": 7
+        },
+        {
+          "name": "S4.2",
+          "tokens": [
+            "0.27",
+            "0.12 – 0.61"
+          ],
+          "page": 8
+        },
+        {
+          "name": "S6 Clopidogrel",
+          "tokens": [
+            "0.64 (0.10-4.14)",
+            "0.19 (0.05-0.77)",
+            "0.14 (0.02-0.85)"
+          ],
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "P2-ASPREE-randomization",
+      "type": "registry",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01038583",
+      "filename": "aspreg.json",
+      "sha256": "45570073df66bd8253a038660e7dcd3d83e05aa2b58a4ef9e4a5e5cd0cd1ccff",
+      "checks": [
+        {
+          "name": "NCT01038583",
+          "tokens": [
+            "19114",
+            "physical disability",
+            "Dementia",
+            "Major hemorrhagic events"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P2-ASPREE-NEJM-main",
+      "type": "xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426126.1/PMC6426126.1.xml",
+      "landing": "https://www.nejm.org/doi/full/10.1056/NEJMoa1800722",
+      "filename": "primary.xml",
+      "sha256": "93f39ece5876529956312e1b9a771726e92ea0a2c6ba08865ebb9bc7c53d5d99",
+      "checks": [
+        {
+          "name": "NEJM Table 2",
+          "tokens": [
+            "Aspirin (N = 9525)",
+            "Placebo (N = 9589)",
+            "0.98 (0.83–1.15)",
+            "1.38 (1.18–1.62)"
+          ],
+          "scope": "T2"
+        }
+      ]
+    },
+    {
+      "id": "P2-ASPREE-Neurology-clinical-report",
+      "type": "manual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7455352/",
+      "printed_table": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7455352/table/T2/",
+      "publisher": "https://www.neurology.org/doi/10.1212/WNL.0000000000009277",
+      "authors_original_print_copy": "https://www.academia.edu/71712996/Randomized_placebo_controlled_trial_of_the_effects_of_aspirin_on_dementia_and_cognitive_decline",
+      "locator": "Methods, Outcome measures/MCI；Results, Study participants、Incident dementia、MCI and cognitive decline；Table 2原出版表，核488/476、205/184、838/816与4.7年IQR。"
+    },
+    {
+      "id": "P2-ASPREE-XT",
+      "type": "xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12551462.1/PMC12551462.1.xml",
+      "landing": "https://doi.org/10.1016/j.lanhl.2025.100764",
+      "filename": "asp-legacy.xml",
+      "sha256": "664980359ae072f12e425f3fd3d40faae5bd898e601663363eb3dea3d84c8b15",
+      "checks": [
+        {
+          "name": "full period coded dementia",
+          "tokens": [
+            "601",
+            "616",
+            "0ˑ99 (0ˑ89, 1ˑ11)"
+          ],
+          "scope": "T3"
+        }
+      ]
+    },
+    {
+      "id": "P3-ADAPT-registry",
+      "type": "registry",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT00007189",
+      "filename": "adaptreg.json",
+      "sha256": "7406951d84f0342f17f484a500741f5569e8835772e3fc0f21c2e3128cbf1960",
+      "checks": [
+        {
+          "name": "NCT00007189 enrollment field",
+          "tokens": [
+            "\"count\": 2625"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P3-ADAPT-2007-randomized",
+      "type": "pdf",
+      "url": "https://www.bu.edu/alzresearch/files/pdf/ADAPT_NaproxedandCelecoxibdonotpreventAD_20076.pdf",
+      "landing": "https://doi.org/10.1212/01.wnl.0000260269.93245.d2",
+      "filename": "adapt0.pdf",
+      "sha256": "f3ca254e5dd74485fb7a8632fe0f95a0d84c731b1a069ef7589d1368f75b6470",
+      "checks": [
+        {
+          "name": "randomized counts",
+          "tokens": [
+            "No. randomized",
+            "2,528",
+            "726",
+            "719",
+            "1,083"
+          ],
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "P3-ADAPT-2011-journal-PDF",
+      "type": "pdf",
+      "url": "https://www.genomes2people.org/wp-content/uploads/2019/04/20110707_OTHER_AlzDement_Breitner_ADAPT-extended.pdf",
+      "landing": "https://doi.org/10.1016/j.jalz.2010.12.014",
+      "filename": "adapt11-publisher.pdf",
+      "sha256": "20832354838d6286207d137fbe2b3fc1ce2168cb8ae127ccc6a45cf7f1fcd29e",
+      "checks": [
+        {
+          "name": "p407 primary lines 1 to 7",
+          "tokens": [
+            "655 (2220)",
+            "668 (2234)",
+            "985 (3336)",
+            "AD or death (rate)",
+            "50 (0.023)",
+            "60 (0.027)",
+            "77 (0.023)"
+          ],
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "P3-ADAPT-2011-XML",
+      "type": "xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3149804.1/PMC3149804.1.xml",
+      "filename": "adapt2011.xml",
+      "sha256": "e0800c364b52455291588bbf80e6eb05c32444731de34c1fa45df9726408392b",
+      "checks": [
+        {
+          "name": "T2 components",
+          "tokens": [
+            "18 (0.008)",
+            "24 (0.011)",
+            "30 (0.009)",
+            "24 (0.011)",
+            "31 (0.014)",
+            "38 (0.012)",
+            "50 (0.023)",
+            "60 (0.027)",
+            "77 (0.023)"
+          ],
+          "scope": "T2"
+        }
+      ]
+    },
+    {
+      "id": "P3-ADAPT-2013-XML",
+      "type": "xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3823756.1/PMC3823756.1.xml",
+      "landing": "https://doi.org/10.1016/j.jalz.2012.11.012",
+      "filename": "adapt2013.xml",
+      "sha256": "873bcf101bd4ae28af1a914ace1c469f51e38aa4d4acefb3028a35a2f4cca0b2",
+      "checks": [
+        {
+          "name": "updated outcome event table",
+          "tokens": [
+            "2685",
+            "2672",
+            "4074",
+            "3028",
+            "3002",
+            "4525",
+            "143",
+            "110",
+            "96"
+          ],
+          "scope": "T2"
+        },
+        {
+          "name": "all follow-up HR",
+          "tokens": [
+            "0.92",
+            "0.62",
+            "1.35"
+          ],
+          "scope": "T3"
+        }
+      ]
+    },
+    {
+      "id": "P4-Li-systematic-review",
+      "type": "xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7890199.1/PMC7890199.1.xml",
+      "landing": "https://doi.org/10.3389/fnagi.2020.578071",
+      "filename": "li.xml",
+      "sha256": "264ec255b37ab793ceed254aa62c3869b80bf98fb54c348704efdc2c32c2ae15",
+      "checks": [
+        {
+          "name": "low-dose and methods",
+          "tokens": [
+            "50.5%",
+            "0.63–0.9",
+            "overlapping data",
+            "five cohort studies"
+          ],
+          "path": ".//body"
+        },
+        {
+          "name": "Table 1 Chang and Nilsson",
+          "tokens": [
+            "13,596",
+            "702"
+          ],
+          "scope": "T1"
+        },
+        {
+          "name": "Table 2 ASPREE timing",
+          "tokens": [
+            "19,114",
+            "Median 4.7 (range 3.6–5.7)"
+          ],
+          "scope": "T2"
+        }
+      ]
+    },
+    {
+      "id": "P4-Li-forest-figure2",
+      "type": "hash_visual",
+      "url": "https://www.frontiersin.org/files/Articles/578071/xml-images/fnagi-12-578071-g0002.webp",
+      "filename": "liF2.webp",
+      "sha256": "46400454bb950466f562233b5fea319b713f12986e525c323d3e28a341a7400d",
+      "locator": "Figure 2 Chang all-dose comparator 1.45 [1.15,1.84]."
+    },
+    {
+      "id": "P4-Li-forest-figure3",
+      "type": "hash_visual",
+      "url": "https://www.frontiersin.org/files/Articles/578071/xml-images/fnagi-12-578071-g0003.webp",
+      "filename": "liF3.webp",
+      "sha256": "a70f42f71e19706d546b1aa12b1daf0316f215a7c5b88bb8469f511230507fd0",
+      "locator": "Figure 3 seven rows, source estimates and weights; 0.75 (0.63–0.90)."
+    },
+    {
+      "id": "P4-Li-forest-figure4",
+      "type": "hash_visual",
+      "url": "https://www.frontiersin.org/files/Articles/578071/xml-images/fnagi-12-578071-g0004.webp",
+      "filename": "liF4.webp",
+      "sha256": "d15d213b8fba2baab9f7ab3f55cba358757e8fc76d109b72344e750fe034937f",
+      "locator": "Figure 4 Ryan 0.98 [0.83,1.15]; one ASPREE row."
+    },
+    {
+      "id": "P5-Chang-primary",
+      "type": "xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5102734.1/PMC5102734.1.xml",
+      "landing": "https://doi.org/10.1155/2016/9027484",
+      "filename": "chang.xml",
+      "sha256": "98158837fae87e4e56b8f09856f228e178a6e51bbd49ca15fa07f94caa342cb5",
+      "checks": [
+        {
+          "name": "Table 2 nested end points",
+          "tokens": [
+            "360/10720",
+            "117/2876",
+            "308/10668",
+            "93/2852",
+            "52/10412",
+            "24/2783",
+            "1.45 (1.15–1.84)",
+            "1.37 (1.05–1.78)",
+            "0.48 (0.26–0.89)",
+            "0.51 (0.27–0.97)",
+            "2.35 (1.75–3.15)",
+            "2.26 (1.64–3.12)"
+          ],
+          "scope": "tab2"
+        },
+        {
+          "name": "different AD sentence in discussion",
+          "tokens": [
+            "0.48, 95% CI 0.25–0.90"
+          ],
+          "path": ".//body"
+        }
+      ]
+    },
+    {
+      "id": "P6-Nilsson-2003-abstract",
+      "type": "epmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A12827329&format=json&resultType=core",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/12827329/",
+      "filename": "nilsson-epmc.json",
+      "sha256": "def08d861e8d2f8f22ecc948db759b2ff77bd560ee75c5884df6783279f3f274",
+      "checks": [
+        {
+          "name": "shared source cohort",
+          "tokens": [
+            "702 individuals",
+            "cross-sectional",
+            "longitudinal"
+          ],
+          "pmid": "12827329"
+        }
+      ]
+    },
+    {
+      "id": "N-Blacklight",
+      "type": "catalog",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "filename": "fresh-black-current",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    {
+      "id": "N-Handmer",
+      "type": "catalog",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "filename": "fresh-handmer-current",
+      "sha256": "fd6cef361c0b5ba96abb028384c634f1cdb7e699e9e13ac36a9326de879c9c10"
+    },
+    {
+      "id": "N-Metascience",
+      "type": "catalog",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "filename": "fresh-meta-current",
+      "sha256": "41353c85c09ab84798ecb804bbdc8e37a43d837959145c0318976890fb2c3eb1"
+    }
+  ]
+}

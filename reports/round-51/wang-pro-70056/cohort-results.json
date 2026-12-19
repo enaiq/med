@@ -1,0 +1,190 @@
+{
+  "HN1": {
+    "current_hn1_public_clinical_cause_of_death_field": false,
+    "current_public_v3_surgery_yes_in_scope": 3,
+    "older_public_v2_same_stage_candidates": 74,
+    "older_public_v2_surgery_yes_in_scope": 3,
+    "oropharynx_full": 88,
+    "profile_excluding_surgery": {
+      "OS_events": 44,
+      "chemo": {
+        "concomitant": 24,
+        "concurrent": 10,
+        "none": 37
+      },
+      "detailed_stage": {
+        "iii": 14,
+        "iva": 50,
+        "ivb": 7
+      },
+      "median_age": 60.0,
+      "n": 71,
+      "sex": {
+        "female": 16,
+        "male": 55
+      }
+    },
+    "profile_stage_only": {
+      "OS_events": 45,
+      "chemo": {
+        "concomitant": 26,
+        "concurrent": 11,
+        "none": 37
+      },
+      "detailed_stage": {
+        "iii": 14,
+        "iva": 52,
+        "ivb": 8
+      },
+      "median_age": 58.5,
+      "n": 74,
+      "sex": {
+        "female": 17,
+        "male": 57
+      }
+    },
+    "published_table1_median_age": 62,
+    "published_table1_no_surgery_text": true,
+    "total": 137
+  },
+  "MDACC_Clinical": {
+    "Child_imaging_manifest": {
+      "CT_archive_people": 412,
+      "RTSTRUCT_archive_people": 402,
+      "published_stage_only_candidate_with_CT": 395,
+      "published_stage_only_candidate_with_CT_and_RTSTRUCT": 386
+    },
+    "Parent_imaging_manifest": {
+      "CT_archive_people": 627,
+      "RTSTRUCT_archive_people": 604,
+      "published_stage_only_candidate_with_CT": 472,
+      "published_stage_only_candidate_with_CT_and_RTSTRUCT": 458
+    },
+    "atlas_cause_counts_when_both_sources_mark_dead": {
+      "HN Cancer": 13,
+      "Non cancer related": 3,
+      "Other Cancer": 1,
+      "Unknown": 1
+    },
+    "atlas_cause_counts_within_certified_subset": {
+      "Alive": 48,
+      "HN Cancer": 13,
+      "Non cancer related": 3,
+      "Other Cancer": 2,
+      "Unknown": 1
+    },
+    "certified_intersection_within_stage_candidate": 67,
+    "current_clinical_source_rows": 492,
+    "current_public_radiomics_cause_field": false,
+    "fingerprint_stage_III_IV_only": {
+      "median_age": 57.0,
+      "n": 473,
+      "sex": {
+        "Female": 62,
+        "Male": 411
+      },
+      "stage": {
+        "III": 67,
+        "IV": 406
+      },
+      "treatment": {
+        "Concurrent chemoradiotherapy": 257,
+        "Induction chemotherapy + concurrent chemoradiotherapy": 124,
+        "Induction chemotherapy+Radiation alone": 46,
+        "Radiation alone": 46
+      },
+      "vital": {
+        "Alive": 363,
+        "Dead": 110
+      }
+    },
+    "officially_listed_intersection_all": 70,
+    "same_identifier_two_current_columns": 492,
+    "vitstatus_disagreement_in_certified_subset": 4
+  },
+  "OPC_606_control": {
+    "clinical_records": 606,
+    "publish_RBOPC_n": 470,
+    "source_cause_filter_profile": {
+      "chemotherapy": {
+        "Yes": 256,
+        "none": 185
+      },
+      "sex": {
+        "Female": 93,
+        "Male": 348
+      },
+      "stage": {
+        "III": 63,
+        "IVA": 318,
+        "IVB": 60
+      }
+    },
+    "stage_III_IV": 557,
+    "stage_III_IV_alive_or_index_death_only": 441
+  },
+  "SHA256_public_inputs": {
+    "hn1-v2.csv": "b9886f90e1161dd8c0e239955bcca8f8e6a34d8e3840f5ebbf673f9202eb7a56",
+    "hn1.zip": "b8214d4822204e807f13a3ba97e17076aeee8dbe2980277abae3fa05f5fb9f1f",
+    "md-atlas.xlsx": "a3ddd0b3e02dda2e7679c71e3473bfba4ce4e5563c5f21aa2dbef78234b20679",
+    "md-current.csv": "94e2b05d271282f4ff31684307d6ae79f0779117a5dd69608bfd169ed5dba688",
+    "md-digest.xlsx": "a7a94eaf3d0e48db0a8cb3446d21da90ca93da70f4236797c444b6572f582ab7",
+    "md-legacy.csv": "5f913bb4e8c05ce695217c2db82414989d87d4c17f2938dc2ee7328dbc7d5e2b",
+    "md-map.csv": "518af4d3005792b2b9344bb250e5cd146e8e49ee387f28128066bdae01b721b8",
+    "md-parent-digest.xlsx": "73ce93a05360188c05b5d0e7b011c7d74f5b0ff31d2f7779eaa44dedc146c845",
+    "opc.xlsx": "4287a1a3a653d33446a2e5220ee3b12649e77db0dcfe865ef74331c162ad6051",
+    "wang.pdf": "2cd8c47358cddf36a0e5da274a16bb2a6efb48e497535ac2d33b40f479189559"
+  },
+  "TCIA_MDACC_EndPoint_Fix_legacy_comparison": {
+    "Freedom from distant metastasis_duration": {
+      "events_only_numeric_corrected": 44,
+      "events_only_numeric_old": 44,
+      "events_unequal_native_numeric_values_with_both": 44,
+      "flag_labels_literal_disagreements": 0,
+      "median_corrected_native_units": 2437.0,
+      "median_old_native_units": 81.25,
+      "numeric_timings_both": 490,
+      "unequal_native_numeric_values_gt_1e_7": 490
+    },
+    "Local control_duration": {
+      "events_only_numeric_corrected": 52,
+      "events_only_numeric_old": 52,
+      "events_unequal_native_numeric_values_with_both": 52,
+      "flag_labels_literal_disagreements": 0,
+      "median_corrected_native_units": 2384.0,
+      "median_old_native_units": 2490.0,
+      "numeric_timings_both": 491,
+      "unequal_native_numeric_values_gt_1e_7": 491
+    },
+    "Locoregional control_duration": {
+      "events_only_numeric_corrected": 70,
+      "events_only_numeric_old": 70,
+      "events_unequal_native_numeric_values_with_both": 70,
+      "flag_labels_literal_disagreements": 0,
+      "median_corrected_native_units": 2345.0,
+      "median_old_native_units": 2490.0,
+      "numeric_timings_both": 491,
+      "unequal_native_numeric_values_gt_1e_7": 491
+    },
+    "Overall survival_duration": {
+      "events_only_numeric_corrected": 116,
+      "events_only_numeric_old": 116,
+      "events_unequal_native_numeric_values_with_both": 115,
+      "flag_labels_literal_disagreements": 0,
+      "median_corrected_native_units": 2452.5,
+      "median_old_native_units": 2485.5,
+      "numeric_timings_both": 492,
+      "unequal_native_numeric_values_gt_1e_7": 491
+    },
+    "Regional control_duration": {
+      "events_only_numeric_corrected": 33,
+      "events_only_numeric_old": 33,
+      "events_unequal_native_numeric_values_with_both": 33,
+      "flag_labels_literal_disagreements": 0,
+      "median_corrected_native_units": 2417.0,
+      "median_old_native_units": 2490.0,
+      "numeric_timings_both": 491,
+      "unequal_native_numeric_values_gt_1e_7": 491
+    }
+  }
+}
