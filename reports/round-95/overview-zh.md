@@ -9,6 +9,7 @@
 | [利伐斯的明贴剂：指南术语与试验原表](rivastigmine-ad-patch/report-zh.md) | 两版国内指南把 IDEAL 的恶心率写成胃肠反应；OPTIMA 表2的一项95%区间跨零而 P=.035。 |
 | [弥漫性中线胶质瘤：在险表、外验与病理分母](dmg-lineage/report-zh.md) | 华西两篇105例研究的98格在险数中96格相同，另两格对调；唐都外验 ATRX 缺失数写成38与33。 |
 | [结直肠癌腹膜循证链：切除等级与结局](crc-peritoneal-provenance/report-zh.md) | 两版共识把仅宏观完全切除组的五年45%扩至 CC-0/1；南华原刊正文与图的 P 分为 .0347、.0184。 |
+| [AutoPET 同基准补证：验证、测试与检查点](autopet-test-roles/addendum-zh.md) | 预印本称200次仅用于测试；发布名单显示验证与测试完全重合，静态代码以测试标签 Dice 选模。 |
 
 ## 证据边界
 
