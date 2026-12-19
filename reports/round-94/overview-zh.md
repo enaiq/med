@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [AD2000 与国内指南疗程](ad2000-guideline-duration/report-zh.md) | 两版指南的比较时点及 NIHR 原有分母。 |
+| [附件肿物超声工作点](adnexal-roc-operating-points/REPORT.md) | 两张四格、原 ROC 及标准配对检验的范围。 |
 
 ## 证据边界
 

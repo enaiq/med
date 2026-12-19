@@ -1,0 +1,432 @@
+{
+  "2023_positive_controls": {
+    "AUC": 0.9469804275,
+    "LR_positive_from_printed_one_decimal_rates": {
+      "T1": 8.2719298246,
+      "T2": 41.3571428571
+    },
+    "T1_at_least_4": {
+      "LR_negative": 0.0640792913,
+      "LR_positive": 8.3235795455,
+      "Pearson_chi_square": 241.202116055,
+      "TP_FP_FN_TN": [
+        83,
+        40,
+        5,
+        313
+      ],
+      "Youden": 0.8298673706,
+      "percent": {
+        "NPV": 98.427672956,
+        "PPV": 67.4796747967,
+        "accuracy": 89.7959183673,
+        "sensitivity": 94.3181818182,
+        "specificity": 88.6685552408
+      }
+    },
+    "T2_at_least_5": {
+      "LR_negative": 0.426495559,
+      "LR_positive": 40.9159090909,
+      "Pearson_chi_square": 203.1093227618,
+      "TP_FP_FN_TN": [
+        51,
+        5,
+        37,
+        348
+      ],
+      "Youden": 0.5653811486,
+      "percent": {
+        "NPV": 90.3896103896,
+        "PPV": 91.0714285714,
+        "accuracy": 90.4761904762,
+        "sensitivity": 57.9545454545,
+        "specificity": 98.5835694051
+      }
+    },
+    "ordinal_O_RADS_2_to_5_positive_negative": [
+      [
+        3,
+        261
+      ],
+      [
+        2,
+        52
+      ],
+      [
+        32,
+        35
+      ],
+      [
+        51,
+        5
+      ]
+    ],
+    "pair_denominator": 31064,
+    "win_plus_half_ties": 29417
+  },
+  "2024_Fig4": {
+    "GI_PPV_NPV_projects_to_pixel": [
+      308.7230215827,
+      23.347826087
+    ],
+    "GI_dark_green_y_range_at_x175_184": [
+      280,
+      302
+    ],
+    "GI_green_fit_columns_count": 66,
+    "GI_green_fit_left_y": 418.0298507463,
+    "GI_green_fit_max_residual_px": 2.6059701493,
+    "GI_green_fit_y_at_PPV_NPV_x": 23.1815546206,
+    "GI_polygon_candidate_with_rounded_AUC": [
+      {
+        "AUC": 0.9098373475,
+        "left_vertex_y_residual_px": 2.8397144711,
+        "vertices_FP_TP": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            55
+          ],
+          [
+            40,
+            137
+          ],
+          [
+            139,
+            138
+          ]
+        ]
+      }
+    ],
+    "GI_polygon_maximum_Youden": 0.704983839,
+    "GI_sensitivity_interval_from_rendered_line_at_x175_184": [
+      0.5762331839,
+      0.6091180867
+    ],
+    "GI_table_sensitivity_specificity_projects_to_pixel": [
+      179.6474820144,
+      105.7608695652
+    ],
+    "IOTA_blue_fit_max_residual_px": 3.3647863248,
+    "IOTA_blue_fit_x_at_candidate_plateau_y": 198.2664793097,
+    "IOTA_rates_projects_to_pixel": [
+      198.7697841727,
+      23.347826087
+    ],
+    "O_RADS_pink_y_range_at_x179_180": [
+      40,
+      46
+    ],
+    "O_RADS_rates_projects_to_pixel": [
+      179.6474820144,
+      42.7391304348
+    ],
+    "frame_x0_x1_y0_y1": [
+      117.5,
+      782.0,
+      687.5,
+      18.5
+    ],
+    "size_width_height": [
+      827,
+      779
+    ]
+  },
+  "2024_T2": {
+    "GI-RADS": {
+      "all_four_match": [],
+      "as_printed_Se_Sp_PPV_NPV_percent": [
+        "87.0",
+        "90.6",
+        "77.40",
+        "99.00"
+      ],
+      "by_PPV_NPV": [
+        {
+          "LR_negative": 0.0101742058,
+          "LR_positive": 3.4498188406,
+          "TP_FP_FN_TN": [
+            137,
+            40,
+            1,
+            99
+          ],
+          "Youden": 0.704983839,
+          "percent": {
+            "NPV": 99.0,
+            "PPV": 77.4011299435,
+            "accuracy": 85.1985559567,
+            "sensitivity": 99.2753623188,
+            "specificity": 71.2230215827
+          }
+        }
+      ],
+      "by_Se_Sp": [
+        {
+          "LR_negative": 0.1438923395,
+          "LR_positive": 9.2976588629,
+          "TP_FP_FN_TN": [
+            120,
+            13,
+            18,
+            126
+          ],
+          "Youden": 0.7760400375,
+          "percent": {
+            "NPV": 87.5,
+            "PPV": 90.2255639098,
+            "accuracy": 88.8086642599,
+            "sensitivity": 86.9565217391,
+            "specificity": 90.6474820144
+          }
+        }
+      ]
+    },
+    "GI_implied_positive_prevalence_decimal": {
+      "from_printed_NPV_Se_Sp_bounds": [
+        0.0651880726,
+        0.0663491465
+      ],
+      "from_printed_PPV_Se_Sp_bounds": [
+        0.2688715778,
+        0.2713081335
+      ],
+      "from_reported_lesion_totals": 0.4981949458
+    },
+    "IOTA": {
+      "all_four_match": [
+        {
+          "LR_negative": 0.0082561178,
+          "LR_positive": 8.1172208014,
+          "TP_FP_FN_TN": [
+            137,
+            17,
+            1,
+            122
+          ],
+          "Youden": 0.8704514649,
+          "percent": {
+            "NPV": 99.1869918699,
+            "PPV": 88.961038961,
+            "accuracy": 93.5018050542,
+            "sensitivity": 99.2753623188,
+            "specificity": 87.7697841727
+          }
+        }
+      ],
+      "as_printed_Se_Sp_PPV_NPV_percent": [
+        "99.3",
+        "87.8",
+        "88.96",
+        "99.19"
+      ],
+      "by_PPV_NPV": [
+        {
+          "LR_negative": 0.0082561178,
+          "LR_positive": 8.1172208014,
+          "TP_FP_FN_TN": [
+            137,
+            17,
+            1,
+            122
+          ],
+          "Youden": 0.8704514649,
+          "percent": {
+            "NPV": 99.1869918699,
+            "PPV": 88.961038961,
+            "accuracy": 93.5018050542,
+            "sensitivity": 99.2753623188,
+            "specificity": 87.7697841727
+          }
+        }
+      ],
+      "by_Se_Sp": [
+        {
+          "LR_negative": 0.0082561178,
+          "LR_positive": 8.1172208014,
+          "TP_FP_FN_TN": [
+            137,
+            17,
+            1,
+            122
+          ],
+          "Youden": 0.8704514649,
+          "percent": {
+            "NPV": 99.1869918699,
+            "PPV": 88.961038961,
+            "accuracy": 93.5018050542,
+            "sensitivity": 99.2753623188,
+            "specificity": 87.7697841727
+          }
+        }
+      ]
+    },
+    "IOTA_binary_AUC": 0.9352257325,
+    "O-RADS": {
+      "all_four_match": [],
+      "as_printed_Se_Sp_PPV_NPV_percent": [
+        "96.4",
+        "90.6",
+        "91.21",
+        "96.18"
+      ],
+      "by_PPV_NPV": [],
+      "by_Se_Sp": [
+        {
+          "LR_negative": 0.0399700943,
+          "LR_positive": 10.3049052397,
+          "TP_FP_FN_TN": [
+            133,
+            13,
+            5,
+            126
+          ],
+          "Youden": 0.8702429361,
+          "percent": {
+            "NPV": 96.1832061069,
+            "PPV": 91.095890411,
+            "accuracy": 93.5018050542,
+            "sensitivity": 96.3768115942,
+            "specificity": 90.6474820144
+          }
+        }
+      ]
+    },
+    "O_RADS_abstract_predictive_value_candidate": [],
+    "fixed_reported_Se_Sp_O_minus_GI_percentage_points": {
+      "NPV": 8.6832061069,
+      "PPV": 0.8703265012
+    },
+    "lesion_matrix_count": 19460,
+    "normal_two_sided_P_from_printed_Z": {
+      "IOTA_vs_GI": {
+        "P": 0.164528877355,
+        "P_range_from_Z_rounding": [
+          0.163015839563,
+          0.166052467365
+        ],
+        "printed_P": ".160",
+        "printed_Z": "1.39",
+        "same_rounding": false
+      },
+      "O_vs_GI": {
+        "P": 0.00221336991482,
+        "P_range_from_Z_rounding": [
+          0.0021766999713,
+          0.00225060522129
+        ],
+        "printed_P": ".002",
+        "printed_Z": "3.06",
+        "same_rounding": true
+      },
+      "O_vs_IOTA": {
+        "P": 3.580635145e-07,
+        "P_range_from_Z_rounding": [
+          3.48741255651e-07,
+          3.67626069129e-07
+        ],
+        "printed_P": ".003",
+        "printed_Z": "5.09",
+        "same_rounding": false
+      }
+    }
+  },
+  "2024_paired_DeLong": {
+    "IOTA_vs_GI_bound_conditioned_on_GI_polygon_candidate": [
+      1.1639735581,
+      1.9181844494
+    ],
+    "O_RADS_2_to_5_aggregate_witness_for_min_and_max": [
+      [
+        [
+          [
+            1,
+            20
+          ],
+          [
+            4,
+            106
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            133,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            122
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            47,
+            13
+          ],
+          [
+            86,
+            0
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            2,
+            46
+          ],
+          [
+            3,
+            80
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            133,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            108
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            31,
+            13
+          ],
+          [
+            102,
+            0
+          ]
+        ]
+      ]
+    ],
+    "O_RADS_matched_ordinal_tables": 2656,
+    "O_RADS_ordinal_tables_tested": 1429512,
+    "O_vs_GI_bound_conditioned_on_GI_polygon_candidate": [
+      3.8741889305,
+      6.2368721684
+    ],
+    "O_vs_IOTA_full_bound_no_figure_assumption": [
+      2.49807694,
+      4.3134215206
+    ],
+    "synthetic_permutation_control": true
+  }
+}
