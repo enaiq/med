@@ -1,0 +1,313 @@
+{
+  "fang": {
+    "checked_table1_row_labels": [
+      "Number of subjects",
+      "Gender (Male/Female)",
+      "Age (Year)",
+      "Cancer type"
+    ],
+    "printed_subject_counts_in_F18PSMA_F18FDG_Ga68PSMA_order": [
+      369,
+      170,
+      170
+    ],
+    "prompt_generated_from_ground_truth_at_test": true
+  },
+  "hio": {
+    "between_table_duplicate_reference_numbers": [
+      20,
+      21,
+      33
+    ],
+    "huang_hio_row_sample_and_correlation": "DLBCL Retrospective; Total: 310(fivefold cross-validation) Achieved DSC of 0.75; TMTV strongly correlated with ground truth (r = 0.91)",
+    "published_methods_included_and_domain_counts": [
+      53,
+      22,
+      11,
+      24
+    ],
+    "table1_2_3_original_study_row_counts": [
+      21,
+      12,
+      24
+    ],
+    "unique_table_DOI_count": 54,
+    "unique_table_reference_count": 54
+  },
+  "huang": {
+    "fold_tables": {
+      "autopet": {
+        "dice_rows": [
+          {
+            "common_fold_Dice_interval": [
+              0.6821454805996472,
+              0.6887806583914053
+            ],
+            "method": "UnetR",
+            "printed_Dice": 0.6865,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.6649174397779171,
+              0.670934875325642
+            ],
+            "method": "SegResNet",
+            "printed_Dice": 0.674,
+            "printed_rounding_interval_relative_to_bound": "above"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7223337383488682,
+              0.7292953071438365
+            ],
+            "method": "Swin-UnetR",
+            "printed_Dice": 0.7282,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7242374793865436,
+              0.7307240524083196
+            ],
+            "method": "SwinCross",
+            "printed_Dice": 0.7267,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7274148302263649,
+              0.7350265099986396
+            ],
+            "method": "Unet++",
+            "printed_Dice": 0.7302,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.6918112705264939,
+              0.6966648306301134
+            ],
+            "method": "Att-Unet",
+            "printed_Dice": 0.6941,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7401712756168967,
+              0.7499789514032397
+            ],
+            "method": "Ours",
+            "printed_Dice": 0.7441,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          }
+        ],
+        "star_rows_exceeding_bound_if_five_fold_pairs": [
+          {
+            "method": "SwinCross",
+            "metric": "Dice",
+            "printed_mark": "**",
+            "smallest_possible_two_sided_p_bound": 0.014112091965435614
+          },
+          {
+            "method": "SwinCross",
+            "metric": "Sensitivity",
+            "printed_mark": "*",
+            "smallest_possible_two_sided_p_bound": 0.051264562701407
+          }
+        ]
+      },
+      "private": {
+        "dice_rows": [
+          {
+            "common_fold_Dice_interval": [
+              0.710802027680631,
+              0.7117766386848549
+            ],
+            "method": "UnetR",
+            "printed_Dice": 0.7107,
+            "printed_rounding_interval_relative_to_bound": "below"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7217805858874916,
+              0.7232050777739372
+            ],
+            "method": "SegResNet",
+            "printed_Dice": 0.7223,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7330871838956945,
+              0.7337510271410107
+            ],
+            "method": "Swin-UnetR",
+            "printed_Dice": 0.7271,
+            "printed_rounding_interval_relative_to_bound": "below"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7412561610700057,
+              0.7418975434694703
+            ],
+            "method": "SwinCross",
+            "printed_Dice": 0.7414,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7445213703550214,
+              0.7447817953020134
+            ],
+            "method": "Unet++",
+            "printed_Dice": 0.7446,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7461936533795495,
+              0.7465324529691371
+            ],
+            "method": "Att-Unet",
+            "printed_Dice": 0.7463,
+            "printed_rounding_interval_relative_to_bound": "inside"
+          },
+          {
+            "common_fold_Dice_interval": [
+              0.7578184482990453,
+              0.7579869096306068
+            ],
+            "method": "Ours",
+            "printed_Dice": 0.7512,
+            "printed_rounding_interval_relative_to_bound": "below"
+          }
+        ],
+        "star_rows_exceeding_bound_if_five_fold_pairs": []
+      }
+    },
+    "released_test_code_uses_common_pooled_counts": true,
+    "tmtv": {
+      "autopet": {
+        "abs_error_SD_printed": 1699.52,
+        "abs_error_SD_recomputed_if_same_cases_and_sample_SD": 1699.514474030214,
+        "abs_error_SD_recomputed_rounding_interval": [
+          1699.5042412891244,
+          1699.524706724403
+        ],
+        "fig8_equal_fold_mean_R_squared": 0.754,
+        "fig8_equal_fold_mean_positive_r_interval": [
+          0.8622067133653774,
+          0.8680289628792857
+        ],
+        "pooled_r_from_variance_identity_if_same_cases": 0.8770344478910352,
+        "pooled_r_input_rounding_interval": [
+          0.8770334673692743,
+          0.8770354284064269
+        ],
+        "signed_error_mean_from_printed_mean_difference": 437.1300000000001
+      },
+      "private": {
+        "abs_error_SD_printed": 61.84,
+        "abs_error_SD_recomputed_if_same_cases_and_sample_SD": 338.2359871279439,
+        "abs_error_SD_recomputed_rounding_interval": [
+          338.22867568839695,
+          338.2432984833586
+        ],
+        "fig8_equal_fold_mean_R_squared": 0.89,
+        "fig8_equal_fold_mean_positive_r_interval": [
+          0.9402797823591208,
+          0.9455877303942619
+        ],
+        "pooled_r_from_variance_identity_if_same_cases": 0.9533765189373657,
+        "pooled_r_input_rounding_interval": [
+          0.9533747607530784,
+          0.9533782771761498
+        ],
+        "signed_error_mean_from_printed_mean_difference": 10.330000000000041
+      }
+    }
+  },
+  "source_fdg_psma": {
+    "FDG_by_diagnostic_label": {
+      "LUNG_CANCER": {
+        "donors": 168,
+        "exam_multiplicity_histogram": {
+          "1": 168
+        },
+        "exams": 168
+      },
+      "LYMPHOMA": {
+        "donors": 144,
+        "exam_multiplicity_histogram": {
+          "1": 143,
+          "2": 1
+        },
+        "exams": 145
+      },
+      "MELANOMA": {
+        "donors": 177,
+        "exam_multiplicity_histogram": {
+          "1": 169,
+          "2": 6,
+          "3": 1,
+          "4": 1
+        },
+        "exams": 188
+      },
+      "NEGATIVE": {
+        "donors": 441,
+        "exam_multiplicity_histogram": {
+          "1": 392,
+          "2": 33,
+          "3": 10,
+          "4": 5,
+          "5": 1
+        },
+        "exams": 513
+      }
+    },
+    "FDG_total_exams_and_donors": [
+      1014,
+      900
+    ],
+    "Fang_F18_age_four_printed_values_match": true,
+    "Fang_F18_aggregate_age_mean_population_SD_min_max": [
+      71.70460704607046,
+      8.484451292480623,
+      48,
+      90
+    ],
+    "Fang_F18_if_visit_partition_269_vs100_test_exams_with_donor_in_269_possible_range": [
+      0,
+      100
+    ],
+    "PSMA_by_tracer": {
+      "18F": {
+        "donors": 253,
+        "exam_multiplicity_histogram": {
+          "1": 157,
+          "2": 83,
+          "3": 7,
+          "4": 5,
+          "5": 1
+        },
+        "exams": 369
+      },
+      "68Ga": {
+        "donors": 166,
+        "exam_multiplicity_histogram": {
+          "1": 114,
+          "2": 42,
+          "3": 10
+        },
+        "exams": 228
+      }
+    },
+    "PSMA_donors_present_in_both_tracers": 41,
+    "PSMA_total_exams_and_donors": [
+      597,
+      378
+    ]
+  }
+}
