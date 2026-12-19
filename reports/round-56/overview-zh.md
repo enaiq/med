@@ -8,6 +8,8 @@
 | [低剂量 CT 筛查与入组口径](ldct-selection/report-zh.md) | 广州两种分层均反推172例而整体I期165例；另核入组条件、TALENT家族史行和NELSON轮次分数。 |
 | [痴呆睡眠量表与指南](dementia-sleep-scale-audit/report-zh.md) | 同组 MMSE 隐含均值超过量表上限；多组 PSQI 汇总冲突，核对谵妄安全表述的原引。 |
 | [宫颈肿瘤转录差异阈值补核](necc-rna-threshold-audit/ADDENDUM.md) | 1,101 个标签未达到图注界值；另核富集表中的公开标签来源。 |
+| [乳腺新辅助化疗表达基准](breast-nac-benchmark/README.md) | 外验标签进入特征筛选；64 对原始芯片全字节相同，固定模型去同源组后 AUC 由 .809 降至 .649。 |
+| [肾上腺皮质癌 GEO 来源](acc-provenance/report-zh.md) | 两档 63 份原始芯片逐字节相同；图 5B 的七个 AUC 按源矩阵行序复现，六项标签错位。 |
 
 ## 证据边界
 

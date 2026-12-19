@@ -1,0 +1,866 @@
+{
+  "GEO_binary_outcomes": {
+    "GSE20194": {
+      "RD": 222,
+      "missing_or_other": 0,
+      "pCR": 56,
+      "rows": 278
+    },
+    "GSE20271": {
+      "RD": 152,
+      "missing_or_other": 0,
+      "pCR": 26,
+      "rows": 178
+    },
+    "GSE22093": {
+      "RD": 69,
+      "missing_or_other": 6,
+      "pCR": 28,
+      "rows": 103
+    },
+    "GSE23988": {
+      "RD": 41,
+      "missing_or_other": 0,
+      "pCR": 20,
+      "rows": 61
+    },
+    "GSE25055": {
+      "RD": 249,
+      "missing_or_other": 4,
+      "pCR": 57,
+      "rows": 310
+    },
+    "GSE25065": {
+      "RD": 140,
+      "missing_or_other": 16,
+      "pCR": 42,
+      "rows": 198
+    },
+    "GSE25066": {
+      "RD": 389,
+      "missing_or_other": 20,
+      "pCR": 99,
+      "rows": 508
+    },
+    "GSE32646": {
+      "RD": 88,
+      "missing_or_other": 0,
+      "pCR": 27,
+      "rows": 115
+    }
+  },
+  "GSE20194_title_repeat_suffix_groups": {
+    "both_pCR_RD_groups": 0,
+    "groups": 248,
+    "multirow_groups": 30
+  },
+  "GSE25066_official_super_series_check": {
+    "both_children_intersect": 0,
+    "children_union_equals_parent": true
+  },
+  "Zhang_Li_2019_metric_check": {
+    "balanced_stratified_test_n": 66,
+    "published_accuracy_recall_precision_F1_percent": [
+      65.15,
+      78.78,
+      61.9,
+      69.33
+    ],
+    "recall_truncation_others_rounding_solutions": [
+      {
+        "TP_FN_TN_FP": [
+          26,
+          7,
+          17,
+          16
+        ],
+        "printed_recall_formula_percent": 60.46511628,
+        "standard_recall_percent": 78.78787879
+      }
+    ],
+    "source_unbalanced_majority_RD_accuracy": 0.7971311475,
+    "strict_rounding_solutions": []
+  },
+  "input_sha256": {
+    "GPL570.annot.gz": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+    "GPL96.annot.gz": "88e0b22362bac779eb220b3b185c80faa6510a92b9358eaad159a561ab4351c4",
+    "GSE20194_series_matrix.txt.gz": "ad0467234c5b7440f63e4c6dd96b17b4e930ce155985d8c421641b4f74ebb7cb",
+    "GSE20271_series_matrix.txt.gz": "711fe86a702893a68290b3b6d46f31baa2257d07a3bf69197f079ef662becca3",
+    "GSE22093_series_matrix.txt.gz": "5c71ee1057b37094db1af5b39b002c81e7b1167813a9d55a9e19818cae2d7389",
+    "GSE23988_series_matrix.txt.gz": "7b13b1601c4e5eea54d1b8333983ab58c0e6c3ffd69c110bc685bc39b3d3cbc5",
+    "GSE25055_series_matrix.txt.gz": "9f8a94a9226f38d16380d776ab007c0453c3d31c9915d69562d5854baf3d6777",
+    "GSE25065_series_matrix.txt.gz": "adac6710a8452be19e0f73070668b186a282ebeb34f9aaec09c884906034f6e9",
+    "GSE25066_series_matrix.txt.gz": "beef319fba17f38e05ff0994513763dfbc7c9cfa9f6c4b2b7c31dcdd036060fb",
+    "GSE32646_series_matrix.txt.gz": "1a0f6c79a73982c51386da46cd9623a8daad0c124f89ccdd9d8a773d8212cc40"
+  },
+  "pairs": {
+    "GSE20194:GSE20271": {
+      "combined_evidence": {
+        "left_rows": 34,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 34,
+        "pairs": 34,
+        "residual_correlation_range": [
+          0.4154154742,
+          0.6646887702
+        ],
+        "right_rows": 34
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 29,
+        "missing_or_other": 0,
+        "pCR": 5,
+        "rows": 34
+      },
+      "left_maximum_R_residual": 0.7152476794,
+      "right_labeled_subset_also_left": {
+        "RD": 29,
+        "missing_or_other": 0,
+        "pCR": 5,
+        "rows": 34
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 34,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 34,
+        "pairs": 34,
+        "residual_correlation_range": [
+          0.4154154742,
+          0.6646887702
+        ],
+        "right_rows": 34
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE20194:GSE22093": {
+      "combined_evidence": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 3,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 3,
+        "pairs": 3,
+        "residual_correlation_range": [
+          0.9605506186,
+          0.9843104907
+        ],
+        "right_rows": 3
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "left_maximum_R_residual": 0.9843104907,
+      "right_labeled_subset_also_left": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE20194:GSE23988": {
+      "combined_evidence": {
+        "left_rows": 1,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 1,
+        "pairs": 1,
+        "residual_correlation_range": [
+          0.9897377424,
+          0.9897377424
+        ],
+        "right_rows": 1
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 1,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 1
+      },
+      "left_maximum_R_residual": 0.9897377424,
+      "right_labeled_subset_also_left": {
+        "RD": 1,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 1
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 1,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 1,
+        "pairs": 1,
+        "residual_correlation_range": [
+          0.9897377424,
+          0.9897377424
+        ],
+        "right_rows": 1
+      }
+    },
+    "GSE20194:GSE32646": {
+      "combined_evidence": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "left_maximum_R_residual": 0.3633786298,
+      "right_labeled_subset_also_left": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22215,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE20271:GSE22093": {
+      "combined_evidence": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "left_maximum_R_residual": 0.6695170459,
+      "right_labeled_subset_also_left": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE20271:GSE23988": {
+      "combined_evidence": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "left_maximum_R_residual": 0.6223261756,
+      "right_labeled_subset_also_left": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE20271:GSE32646": {
+      "combined_evidence": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "left_maximum_R_residual": 0.4686435057,
+      "right_labeled_subset_also_left": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22215,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE22093:GSE23988": {
+      "combined_evidence": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "left_maximum_R_residual": 0.6475365806,
+      "right_labeled_subset_also_left": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE22093:GSE32646": {
+      "combined_evidence": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "left_maximum_R_residual": 0.3464146113,
+      "right_labeled_subset_also_left": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22215,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE23988:GSE32646": {
+      "combined_evidence": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "left_maximum_R_residual": 0.2933197064,
+      "right_labeled_subset_also_left": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22215,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE25066:GSE20194": {
+      "combined_evidence": {
+        "left_rows": 187,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 187,
+        "pairs": 187,
+        "residual_correlation_range": [
+          0.913380613,
+          0.987478285
+        ],
+        "right_rows": 187
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 156,
+        "missing_or_other": 0,
+        "pCR": 31,
+        "rows": 187
+      },
+      "left_maximum_R_residual": 0.987478285,
+      "right_labeled_subset_also_left": {
+        "RD": 156,
+        "missing_or_other": 0,
+        "pCR": 31,
+        "rows": 187
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 187,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 187,
+        "pairs": 187,
+        "residual_correlation_range": [
+          0.913380613,
+          0.987478285
+        ],
+        "right_rows": 187
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 186,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 186,
+        "pairs": 186,
+        "residual_correlation_range": [
+          0.9258076945,
+          0.987478285
+        ],
+        "right_rows": 186
+      }
+    },
+    "GSE25066:GSE20271": {
+      "combined_evidence": {
+        "left_rows": 75,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 75,
+        "pairs": 75,
+        "residual_correlation_range": [
+          0.3248661434,
+          0.6248145767
+        ],
+        "right_rows": 75
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 65,
+        "missing_or_other": 0,
+        "pCR": 10,
+        "rows": 75
+      },
+      "left_maximum_R_residual": 0.6248145767,
+      "right_labeled_subset_also_left": {
+        "RD": 65,
+        "missing_or_other": 0,
+        "pCR": 10,
+        "rows": 75
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 75,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 75,
+        "pairs": 75,
+        "residual_correlation_range": [
+          0.3248661434,
+          0.6248145767
+        ],
+        "right_rows": 75
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    },
+    "GSE25066:GSE22093": {
+      "combined_evidence": {
+        "left_rows": 3,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 3,
+        "pairs": 3,
+        "residual_correlation_range": [
+          0.9543460987,
+          0.9555750707
+        ],
+        "right_rows": 3
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 2,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 2,
+        "pairs": 2,
+        "residual_correlation_range": [
+          0.9630578666,
+          0.9706061587
+        ],
+        "right_rows": 2
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 3,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 3
+      },
+      "left_maximum_R_residual": 0.9706061587,
+      "right_labeled_subset_also_left": {
+        "RD": 3,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 3
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 3,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 3,
+        "pairs": 3,
+        "residual_correlation_range": [
+          0.9543460987,
+          0.9555750707
+        ],
+        "right_rows": 3
+      }
+    },
+    "GSE25066:GSE23988": {
+      "combined_evidence": {
+        "left_rows": 3,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 3,
+        "pairs": 3,
+        "residual_correlation_range": [
+          0.9735379612,
+          0.975782345
+        ],
+        "right_rows": 3
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 49,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 49,
+        "pairs": 49,
+        "residual_correlation_range": [
+          0.93229506,
+          0.9815260277
+        ],
+        "right_rows": 49
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 1,
+        "missing_or_other": 0,
+        "pCR": 2,
+        "rows": 3
+      },
+      "left_maximum_R_residual": 0.9815260277,
+      "right_labeled_subset_also_left": {
+        "RD": 1,
+        "missing_or_other": 0,
+        "pCR": 2,
+        "rows": 3
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22283,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 3,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 3,
+        "pairs": 3,
+        "residual_correlation_range": [
+          0.9735379612,
+          0.975782345
+        ],
+        "right_rows": 3
+      }
+    },
+    "GSE25066:GSE32646": {
+      "combined_evidence": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "expression_only_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "left_labeled_subset_also_right": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "left_maximum_R_residual": 0.3253778325,
+      "right_labeled_subset_also_left": {
+        "RD": 0,
+        "missing_or_other": 0,
+        "pCR": 0,
+        "rows": 0
+      },
+      "same_archive_CEL_basename": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      },
+      "shared_informative_probe_count": 22215,
+      "source_label_and_reciprocal_correlation_ge_0_92": {
+        "left_rows": 0,
+        "outcome_discordant_among_labeled_pairs": 0,
+        "pCR_RD_labeled_pairs": 0,
+        "pairs": 0,
+        "residual_correlation_range": [],
+        "right_rows": 0
+      }
+    }
+  }
+}

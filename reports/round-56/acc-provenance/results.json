@@ -1,0 +1,370 @@
+{
+  "Xena_Toil": {
+    "GTEX": {
+      "distinct_study_donor_prefixes": 127,
+      "metadata_tissue_taxonomy": [
+        "Adrenal Gland"
+      ],
+      "official_sample_type_count": {
+        "Normal Tissue": 128
+      }
+    },
+    "TCGA": {
+      "distinct_study_donor_prefixes": 77,
+      "metadata_tissue_taxonomy": [
+        "Adrenocortical Cancer"
+      ],
+      "official_sample_type_count": {
+        "Primary Tumor": 77
+      }
+    }
+  },
+  "Yang_Fig5_rank_AUC": {
+    "by_gene": {
+      "AURKA": {
+        "discovery_calculated": 0.9824561403508771,
+        "discovery_concordance_count_times_two": 560,
+        "platform_gene_symbol_probes": 1,
+        "probe_used_both": "11718943_a_at",
+        "rounded_validation_matches_label": false,
+        "validation_calculated": 0.9859649122807017,
+        "validation_concordance_count_times_two": 562,
+        "validation_matrix_probe_row_one_based": 3844,
+        "validation_printed": 0.905
+      },
+      "BIRC5": {
+        "discovery_calculated": 0.9789473684210527,
+        "discovery_concordance_count_times_two": 558,
+        "platform_gene_symbol_probes": 12,
+        "probe_used_both": "11733864_a_at",
+        "rounded_validation_matches_label": false,
+        "validation_calculated": 0.9614035087719298,
+        "validation_concordance_count_times_two": 548,
+        "validation_matrix_probe_row_one_based": 18765,
+        "validation_printed": 0.965
+      },
+      "CCNB1": {
+        "discovery_calculated": 0.968421052631579,
+        "discovery_concordance_count_times_two": 552,
+        "platform_gene_symbol_probes": 1,
+        "probe_used_both": "11723939_a_at",
+        "rounded_validation_matches_label": true,
+        "validation_calculated": 0.9614035087719298,
+        "validation_concordance_count_times_two": 548,
+        "validation_matrix_probe_row_one_based": 8840,
+        "validation_printed": 0.961
+      },
+      "CCNB2": {
+        "discovery_calculated": 0.9754385964912281,
+        "discovery_concordance_count_times_two": 556,
+        "platform_gene_symbol_probes": 1,
+        "probe_used_both": "11716793_a_at",
+        "rounded_validation_matches_label": false,
+        "validation_calculated": 0.968421052631579,
+        "validation_concordance_count_times_two": 552,
+        "validation_matrix_probe_row_one_based": 1694,
+        "validation_printed": 0.986
+      },
+      "CDK1": {
+        "discovery_calculated": 0.9929824561403509,
+        "discovery_concordance_count_times_two": 566,
+        "platform_gene_symbol_probes": 3,
+        "probe_used_both": "11726617_s_at",
+        "rounded_validation_matches_label": false,
+        "validation_calculated": 0.9929824561403509,
+        "validation_concordance_count_times_two": 566,
+        "validation_matrix_probe_row_one_based": 11518,
+        "validation_printed": 0.968
+      },
+      "TOP2A": {
+        "discovery_calculated": 0.9719298245614035,
+        "discovery_concordance_count_times_two": 554,
+        "platform_gene_symbol_probes": 3,
+        "probe_used_both": "11720970_at",
+        "rounded_validation_matches_label": false,
+        "validation_calculated": 0.9649122807017544,
+        "validation_concordance_count_times_two": 550,
+        "validation_matrix_probe_row_one_based": 5871,
+        "validation_printed": 0.961
+      },
+      "TYMS": {
+        "discovery_calculated": 0.9263157894736842,
+        "discovery_concordance_count_times_two": 528,
+        "platform_gene_symbol_probes": 2,
+        "probe_used_both": "11718058_a_at",
+        "rounded_validation_matches_label": false,
+        "validation_calculated": 0.9052631578947369,
+        "validation_concordance_count_times_two": 516,
+        "validation_matrix_probe_row_one_based": 2959,
+        "validation_printed": 0.993
+      }
+    },
+    "declared_precision_decimals": 3,
+    "discovery_fig5A_rounding_are_equal": 7,
+    "fig5B_equal_AUC_multiset": true,
+    "fig5B_per_gene_mismatches": 6,
+    "independently_fixed_validation_probe_from_discovery": true,
+    "numerator_is_2_times_case_control_concordances_half_ties": true,
+    "printed_validation_AUC_order_exactly_equals_source_row_order": true,
+    "printed_validation_legend_gene_order": [
+      "CDK1",
+      "AURKA",
+      "CCNB2",
+      "BIRC5",
+      "CCNB1",
+      "TYMS",
+      "TOP2A"
+    ],
+    "rank_auc_denominator_times_two": 570,
+    "rank_sum_class_counts": {
+      "ACC_tissue": 57,
+      "excluded_cell_line": 1,
+      "normal_tissue": 5
+    },
+    "tie_comment": "Equal rounded AUCs remain indistinguishable as rank magnitudes only.",
+    "validation_source_matrix_order_auc": [
+      0.968,
+      0.905,
+      0.986,
+      0.965,
+      0.961,
+      0.993,
+      0.961
+    ],
+    "validation_source_matrix_order_genes": [
+      "CCNB2",
+      "TYMS",
+      "AURKA",
+      "TOP2A",
+      "CCNB1",
+      "CDK1",
+      "BIRC5"
+    ]
+  },
+  "controls": {
+    "GSE10927 vs GSE12368": {
+      "full_column_matches": 0,
+      "probes_in_identical_order": 54675,
+      "shared_GSM": 0
+    },
+    "GSE10927 vs GSE33371": {
+      "full_column_matches": 65,
+      "probes_in_identical_order": 54675,
+      "shared_GSM": 0
+    },
+    "clinical_origins_of_GSE10927_normal_tissues": {
+      "adrenocortical_adenoma": 3,
+      "cortical_hyperplasia": 1,
+      "metastatic_lung_carcinoma": 1,
+      "pheochromocytoma": 2,
+      "renal_cell_carcinoma": 3,
+      "total_normal_tissues": 10
+    }
+  },
+  "metadata": {
+    "GSE10927": {
+      "assay_records": 65,
+      "official_platforms": [
+        "GPL570"
+      ],
+      "sample_material_counts": {
+        "acc_tissue": 33,
+        "adenoma": 22,
+        "normal_tissue": 10
+      }
+    },
+    "GSE12368": {
+      "assay_records": 34,
+      "official_platforms": [
+        "GPL570"
+      ],
+      "sample_material_counts": {
+        "acc_tissue": 12,
+        "adenoma": 16,
+        "normal_tissue": 6
+      }
+    },
+    "GSE143383": {
+      "assay_records": 63,
+      "official_platforms": [
+        "GPL16043"
+      ],
+      "sample_material_counts": {
+        "acc_tissue": 57,
+        "cell_line": 1,
+        "normal_tissue": 5
+      }
+    },
+    "GSE33371": {
+      "assay_records": 65,
+      "official_platforms": [
+        "GPL570"
+      ],
+      "sample_material_counts": {
+        "acc_tissue": 33,
+        "adenoma": 22,
+        "normal_tissue": 10
+      }
+    },
+    "GSE75415": {
+      "assay_records": 31,
+      "official_platforms": [
+        "GPL96"
+      ],
+      "sample_material_counts": {
+        "acc_tissue": 18,
+        "adenoma": 5,
+        "normal_tissue": 7,
+        "other": 1
+      }
+    },
+    "GSE90713": {
+      "assay_records": 63,
+      "official_platforms": [
+        "GPL15207"
+      ],
+      "sample_material_counts": {
+        "acc_tissue": 57,
+        "cell_line": 1,
+        "normal_tissue": 5
+      }
+    }
+  },
+  "published_locations": {
+    "CENPM_2025": {
+      "figure_3_file": "CTM2-15-e70182-g009.jpg",
+      "figure_4_file": "CTM2-15-e70182-g006.jpg",
+      "pp_WGCNA_GTEx_TCGA": [
+        4
+      ],
+      "pp_local_adjacent_tissue": [
+        5
+      ]
+    },
+    "Fojo_source": {
+      "pp_RNA_63": [
+        3
+      ]
+    },
+    "Frontiers_2023": {
+      "figure_1_file": "fendo-14-1250033-g001.jpg",
+      "pp_novel_claim": [
+        7
+      ],
+      "pp_reported_127_and_16": [
+        3
+      ],
+      "printed_degs_total": 206
+    },
+    "Shi_2021": {
+      "pp_two_validation_sets": [
+        4
+      ]
+    },
+    "Yang_2025": {
+      "auc_reported": {
+        "asserted_independent": [
+          0.968,
+          0.905,
+          0.986,
+          0.965,
+          0.961,
+          0.993,
+          0.961
+        ],
+        "discovery": [
+          0.993,
+          0.982,
+          0.975,
+          0.979,
+          0.968,
+          0.926,
+          0.972
+        ],
+        "genes": [
+          "CDK1",
+          "AURKA",
+          "CCNB2",
+          "BIRC5",
+          "CCNB1",
+          "TYMS",
+          "TOP2A"
+        ]
+      },
+      "figure_5_file": "12672_2025_2396_Fig5_HTML.jpg",
+      "pp_claim_416_45_91_43": [
+        3
+      ],
+      "pp_figure_5": [
+        7
+      ],
+      "pp_independent_roc": [
+        5
+      ]
+    },
+    "Zalivako_2026": {
+      "equal_CEL_if_five_normals_excluded_in_both": 57,
+      "max_distinct_human_tumor_record_if_five_normals_excluded_in_both": 355,
+      "minimum_equal_CEL_if_subsets_of_63": 52,
+      "pp_merged_413": [
+        14
+      ],
+      "pp_table_2": [
+        6
+      ],
+      "reported_all_merged": 413,
+      "reported_two_partition_sizes": [
+        58,
+        57
+      ]
+    }
+  },
+  "raw_CEL": {
+    "combined_public_GEO_2023_deduplicated": {
+      "cell_line": 1,
+      "human_ACC_tissue": 69,
+      "normal_tissue": 11
+    },
+    "cross_accession_nonmatching_pairs": 3906,
+    "distinct_instrument_intensities": {
+      "GSE143383": 63,
+      "GSE90713": 63
+    },
+    "first_group_maps_to_multiple_second": 7,
+    "float32_values_each": 535824,
+    "material_in_union": {
+      "acc_tissue": 57,
+      "cell_line": 1,
+      "normal_tissue": 5
+    },
+    "pairwise_tests": {
+      "decompressed_full_bytes_equal": 63,
+      "instrument_file_id_equal": 63,
+      "intensity_block_hash_equal": 63
+    },
+    "published_group_code_counts": {
+      "GSE143383": 42,
+      "GSE90713": 44
+    },
+    "same_gsm": 0,
+    "second_group_maps_to_multiple_first": 7,
+    "shared_full_cel_hash": 63,
+    "sizes": {
+      "GSE143383": 63,
+      "GSE90713": 63
+    },
+    "source_label_pairs": {
+      "acc_tissue -> acc_tissue": 57,
+      "cell_line -> cell_line": 1,
+      "normal_tissue -> normal_tissue": 5
+    },
+    "within_accession_distinct_CEL_pairs": {
+      "GSE143383": 1953,
+      "GSE90713": 1953
+    },
+    "within_series_repeated_groups": {
+      "GSE143383": 9,
+      "GSE90713": 9
+    }
+  }
+}
