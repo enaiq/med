@@ -118,6 +118,20 @@ def compare_first_read(first_path, geo):
     same_donor_visit="SU010_Total_Post"
     assert sum(observed.values())==22008 and len(observed)==17 and observed==independently_matched
     assert observed[same_donor_visit]==38 and all(observed[s]==0 for s in SAMPLES)
+    donors=Counter()
+    for visit,count in observed.items():
+        donors[visit.split("_")[0]]+=count
+    th1_by_query=Counter(group for (group,_),cluster in geo.items()
+                         if cluster=="Cluster6" and group in SAMPLES)
+    by_visit={}
+    for visit in SAMPLES:
+        n=upstream_immune[visit]
+        unknown=th1_by_query[visit]
+        by_visit[visit]={"test_stage2_total":n,"test_Th1_unknown":unknown,
+                         "matched_class":n-unknown,"cell_accuracy":(n-unknown)/n,
+                         "reference_other_visits_from_same_donor":donors[visit.split("_")[0]]}
+    assert [(v["matched_class"],v["test_stage2_total"]) for v in by_visit.values()]==[(601,618),(182,188)]
+    assert len(donors)==5
     return {
         "author_atlas_public_url":SOURCE,
         "author_atlas_observation_count":obj["obs_count"],
@@ -129,6 +143,8 @@ def compare_first_read(first_path, geo):
         "atlas_visit_counts":dict(sorted(observed.items())),
         "upstream_visit_counts_in_clusters_1_to_14_for_the_observed_atlas_visits":independently_matched,
         "exact_group_level_matches":len(observed),
+        "reference_donor_counts":dict(sorted(donors.items())),
+        "per_query_accuracy_from_GEO_counts_and_published_full_Th1_cluster_as_unknown":by_visit,
         "query_visits_absent_from_reference":list(SAMPLES),
         "participant_other_visit":same_donor_visit,
         "participant_other_visit_reference_count":observed[same_donor_visit],
@@ -137,6 +153,7 @@ def compare_first_read(first_path, geo):
 
 
 def analyze(he, geo):
+    import h5py
     ob=he["obs"]
     fields=list(ob)
     idx=ob.attrs.get("_index","_index")
@@ -216,7 +233,6 @@ def main():
         print(json.dumps(compare_first_read(args.first_counts,geo),ensure_ascii=False,indent=2))
         return
     import h5py
-    globals()["h5py"]=h5py
     if args.h5ad:
         if args.h5ad.stat().st_size!=SIZE:
             raise ValueError("Unexpected author atlas size")
