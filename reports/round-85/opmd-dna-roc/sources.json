@@ -1,0 +1,93 @@
+{
+  "checked_utc": "2026-12-19",
+  "DOI": "10.20892/j.issn.2095-3941.2020.0531",
+  "main_abbreviated": "Li, Zhou et al., Cancer Biology & Medicine 2021;18:763–771",
+  "software": {
+    "python": "3.10+",
+    "libraries": [
+      "NumPy",
+      "SciPy",
+      "Pillow",
+      "PyMuPDF"
+    ],
+    "command": "python verify.py > rerun.json",
+    "offline": "python verify.py --source-dir DIRECTORY > rerun.json"
+  },
+  "byte_frozen": [
+    {
+      "file": "PMC8330543.1.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8330543.1/PMC8330543.1.xml",
+      "sha256": "941180b7ddc218e500af5b3e3111c9053e064a81a30da383437e56475236985f",
+      "bytes": 83431,
+      "locator": "Methods > Patients; Methods > Statistical analysis; Results; table-wrap tb001–tb003; DOI 10.20892/j.issn.2095-3941.2020.0531"
+    },
+    {
+      "file": "PMC8330543.1.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8330543.1/PMC8330543.1.pdf",
+      "sha256": "188614e50fb8371b49b28d2198f77bf12e6002bae27be6cf81cc2d3fb6f2f698",
+      "bytes": 1237297,
+      "locator": "Print p.766 / PDF page 4 Fig. 1A, p.767 / PDF page 5 Table 1, p.768 / PDF page 6 Figure 2 and Tables 2–3; embedded image 131 sx 2529 sy 1194 sha256 2adc17f38ceec65faee2d02987adbf945da0a7524dc931ff38a7102f6ad917fe"
+    },
+    {
+      "file": "cbm-18-763-s001.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8330543.1/cbm-18-763-s001.pdf",
+      "sha256": "10ce3323a003186648cb3462e463c9cb333adf53ef40643153c7fe4d13ce8de1",
+      "bytes": 1445857,
+      "locator": "Only two supplemental figures S1 and S2; chapter lacks distributed per-person rank scores"
+    },
+    {
+      "file": "PMC9201530.1.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9201530.1/PMC9201530.1.xml",
+      "sha256": "9d409ce41632d1acea491ddca7b1f17c14809900045cdfd98884cf4ffec02978",
+      "bytes": 45627,
+      "locator": "Tang et al. 10.1016/j.jds.2021.10.010, Methods, Discussion, table-wrap tbl1, and refs 4–6"
+    },
+    {
+      "file": "PMC7476813.1.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7476813.1/PMC7476813.1.xml",
+      "sha256": "a1b1b13cdbad5cf0824d3fbbaa7af5b34244d472007d0e095575ab19563ddb6f",
+      "bytes": 95305,
+      "locator": "Li et al. Cancer Medicine 2020, DOI 10.1002/cam4.3293; §2.1 enrolment, §3.2, Table 3 id cam43293-tbl-0003"
+    }
+  ],
+  "semantic_check": [
+    {
+      "file": "who-17013359.html",
+      "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR-DDD-17013359",
+      "sha256_instances": [
+        "6c2af67c27148e24730cbe5d98423c19677fc64b7f9c0bd863b1077f308cb924",
+        "f3bdcb0d51281698ac1410a35470b64329e39d879116ce9d1746dd240da5f9a3",
+        "11a939da7fe1f96492f385f487750888a7f4c680fa2a37cf6a8ab4cb8a984dae"
+      ],
+      "locator": "WHO ICTRP record mirrored from ChiCTR; Date_registrationLabel, Date_enrollementLabel, Outcome_NameLabel, Last_updatedLabel; compares visible labels, not ASP.NET request variables"
+    }
+  ],
+  "further_public_sources": [
+    {
+      "url": "https://www.sciopen.com/article/10.20892/j.issn.2095-3941.2020.0531",
+      "locator": "CBM official publication and e-supplement listing"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8330543/",
+      "locator": "National Library of Medicine indexed article and official figure/table anchors"
+    },
+    {
+      "url": "https://xuebao.shsmu.edu.cn/article/2024/1674-8115/1674-8115-2024-44-9-1146.shtml",
+      "locator": "2024 Li et al., doi:10.3969/j.issn.1674-8115.2024.09.009, Abstract, §1.1 and Clinical Trial Registry statement; publisher public HTML wording"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00784-020-03568-y",
+      "locator": "Yang et al. abstract (810 OPMD / 62 microinvasive); Tang reference 4"
+    },
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8330543.1/cbm-18-763-g001.jpg",
+      "sha256": "ec5d0b16bf8d761f799246586c87cd2db0777f53526d0b89efdfc88ab08b3abb",
+      "locator": "PMC Figure 1 standalone replica"
+    },
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8330543.1/cbm-18-763-g002.jpg",
+      "sha256": "07d1f47510ccdc6d28f68449644e38fdb4dbd27527bb71acb36c5e2ef945336a",
+      "locator": "PMC Figure 2 standalone lower-resolution replica"
+    }
+  ]
+}
