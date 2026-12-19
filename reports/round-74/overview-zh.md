@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [《集成技术》ISA-DUNet 与 HECKTOR](isa-dunet-hecktor/report.md) | 核对两条比赛转引、正式盲测与本地训练池、DSC 与 HD95 口径。 |
+| [前列腺 PI-RADS 的分档与 ROC](cmj-pirads-roc-binning/REPORT.md) | 同一 798 分区口径下，表 2 的五档 AUC 与图 4 的九级 ROC 复算。 |
+| [MA3DSeg 公开实现补证](ma3dseg-public-release/report.md) | 公开三套命令、演示的验证用途及 AutoPET 指标排序分开核对。 |
 
 ## 证据边界
 

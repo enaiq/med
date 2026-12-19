@@ -1,0 +1,687 @@
+{
+  "Table1": {
+    "DWI": [
+      [
+        "1",
+        72,
+        528
+      ],
+      [
+        "2",
+        17,
+        67
+      ],
+      [
+        "3",
+        24,
+        26
+      ],
+      [
+        "4",
+        42,
+        7
+      ],
+      [
+        "5",
+        14,
+        1
+      ]
+    ],
+    "T2WI": [
+      [
+        "1",
+        2,
+        70
+      ],
+      [
+        "2",
+        76,
+        431
+      ],
+      [
+        "3",
+        53,
+        100
+      ],
+      [
+        "4",
+        30,
+        27
+      ],
+      [
+        "5",
+        8,
+        1
+      ]
+    ],
+    "T2WI + DWI": [
+      [
+        "1–2",
+        1,
+        67
+      ],
+      [
+        "3–4",
+        77,
+        494
+      ],
+      [
+        "5–6",
+        38,
+        54
+      ],
+      [
+        "7–8",
+        41,
+        13
+      ],
+      [
+        "9–10",
+        12,
+        1
+      ]
+    ]
+  },
+  "Table2": {
+    "DWI": {
+      "AUC": 0.735,
+      "CI95_printed": [
+        0.703,
+        0.766
+      ],
+      "SD": 0.024,
+      "cutoff_printed": "3",
+      "row_P_printed": "<0.001",
+      "sensitivity_pct": 47.3,
+      "specificity_pct": 94.6,
+      "youden": 0.419
+    },
+    "T2WI": {
+      "AUC": 0.7,
+      "CI95_printed": [
+        0.667,
+        0.732
+      ],
+      "SD": 0.024,
+      "cutoff_printed": "3",
+      "row_P_printed": "<0.001",
+      "sensitivity_pct": 53.8,
+      "specificity_pct": 79.7,
+      "youden": 0.335
+    },
+    "T2WI + DWI": {
+      "AUC": 0.749,
+      "CI95_printed": [
+        0.717,
+        0.778
+      ],
+      "SD": 0.023,
+      "cutoff_printed": "5–6",
+      "row_P_printed": "<0.001",
+      "sensitivity_pct": 53.8,
+      "specificity_pct": 89.2,
+      "youden": 0.43
+    }
+  },
+  "either_score_ge3_extra_over_sum_ge5_margins_only": [
+    [
+      3,
+      37
+    ],
+    [
+      60,
+      81
+    ]
+  ],
+  "figure4": {
+    "axis_pixel_intervals": {
+      "x": [
+        [
+          93,
+          96
+        ],
+        [
+          556,
+          559
+        ]
+      ],
+      "y": [
+        [
+          500,
+          503
+        ],
+        [
+          38,
+          40
+        ]
+      ]
+    },
+    "full_printed_triangle_footprints": {
+      "dark_pixels_in_user_visible_triangle_windows": [
+        91,
+        114,
+        98,
+        116
+      ],
+      "integer_extreme_Witness_matrices": [
+        {
+          "delta_twice_wins": 1677,
+          "purely_aggregate_extreme": true,
+          "raw_AUC": 0.7565074646523
+        },
+        {
+          "delta_twice_wins": 5060,
+          "purely_aggregate_extreme": true,
+          "raw_AUC": 0.7724198267185
+        }
+      ],
+      "pixel_windows_x_y": [
+        [
+          [
+            218,
+            231
+          ],
+          [
+            184,
+            197
+          ]
+        ],
+        [
+          [
+            112,
+            125
+          ],
+          [
+            291,
+            305
+          ]
+        ],
+        [
+          [
+            92,
+            105
+          ],
+          [
+            411,
+            425
+          ]
+        ],
+        [
+          [
+            89,
+            101
+          ],
+          [
+            476,
+            490
+          ]
+        ]
+      ],
+      "raw_AUC_min_max_under_all_margins": [
+        0.7565074646523,
+        0.7724198267185
+      ],
+      "raw_cutoffs": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "unconstrained_integer_window_FP": [
+        [
+          166,
+          187
+        ],
+        [
+          22,
+          43
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "unconstrained_integer_window_TP": [
+        [
+          111,
+          116
+        ],
+        [
+          72,
+          77
+        ],
+        [
+          28,
+          33
+        ],
+        [
+          4,
+          9
+        ]
+      ]
+    },
+    "narrower_marker_windows": {
+      "dark_pixels_in_user_visible_triangle_windows": [
+        65,
+        80,
+        69,
+        84
+      ],
+      "integer_extreme_Witness_matrices": [
+        {
+          "delta_twice_wins": 2350,
+          "purely_aggregate_extreme": true,
+          "raw_AUC": 0.7596730040169
+        },
+        {
+          "delta_twice_wins": 4367,
+          "purely_aggregate_extreme": true,
+          "raw_AUC": 0.7691602148616
+        }
+      ],
+      "pixel_windows_x_y": [
+        [
+          [
+            221,
+            227
+          ],
+          [
+            186,
+            196
+          ]
+        ],
+        [
+          [
+            115,
+            121
+          ],
+          [
+            293,
+            304
+          ]
+        ],
+        [
+          [
+            95,
+            101
+          ],
+          [
+            413,
+            424
+          ]
+        ],
+        [
+          [
+            91,
+            98
+          ],
+          [
+            478,
+            489
+          ]
+        ]
+      ],
+      "raw_AUC_min_max_under_all_margins": [
+        0.7596730040169,
+        0.7691602148616
+      ],
+      "raw_cutoffs": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "unconstrained_integer_window_FP": [
+        [
+          170,
+          182
+        ],
+        [
+          26,
+          38
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "unconstrained_integer_window_TP": [
+        [
+          112,
+          115
+        ],
+        [
+          72,
+          76
+        ],
+        [
+          28,
+          32
+        ],
+        [
+          5,
+          9
+        ]
+      ]
+    },
+    "two_fixed_synthetic_unclustered_example_allocations": [
+      {
+        "raw_sum": {
+          "AUC": 0.7565074646523,
+          "paired_naive_DeLong_P_two_sided_vs_DWI": 0.06110777662345
+        },
+        "sum_binned": {
+          "AUC": 0.748619486176,
+          "paired_naive_DeLong_P_two_sided_vs_DWI": 0.323778908218
+        }
+      },
+      {
+        "raw_sum": {
+          "AUC": 0.7724198267185,
+          "paired_naive_DeLong_P_two_sided_vs_DWI": 0.001382442312899
+        },
+        "sum_binned": {
+          "AUC": 0.748619486176,
+          "paired_naive_DeLong_P_two_sided_vs_DWI": 0.1130896876244
+        }
+      }
+    ]
+  },
+  "fractional_beta_n_scan_80_through_3499_matching_all_six_rounded_limits": [
+    792,
+    793,
+    794,
+    795,
+    796,
+    797,
+    798,
+    799,
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806
+  ],
+  "metrics_recomputed": {
+    "DWI": {
+      "95pct_naive_independent_sextant_DeLong": [
+        0.6929187283003,
+        0.7778764664768
+      ],
+      "95pct_wald_using_Hanley_McNeil": [
+        0.6892927438649,
+        0.7815024509122
+      ],
+      "Hanley_McNeil_SE": 0.02352288445083,
+      "ROC_corners_FP_TP": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          8,
+          56
+        ],
+        [
+          34,
+          80
+        ],
+        [
+          101,
+          97
+        ],
+        [
+          629,
+          169
+        ]
+      ],
+      "auc": 0.7353975973885,
+      "fractional_beta_total_sextants": [
+        0.7033316343439,
+        0.7657133375779
+      ],
+      "naive_independent_sextant_DeLong_SE": 0.02167289239197,
+      "negative_positive": [
+        629,
+        169
+      ],
+      "rank_numerator_wins_plus_half_ties": 78173.5,
+      "scaled_DeLong_pos_neg_components": [
+        [
+          528,
+          1123,
+          1216,
+          1249,
+          1257
+        ],
+        [
+          266,
+          177,
+          136,
+          70,
+          14
+        ]
+      ],
+      "score_ge3_or_five_bin_3_FPR_TPR": [
+        34,
+        80
+      ],
+      "score_ge3_or_five_bin_3_sensitivity_specificity": [
+        0.4733727810651,
+        0.9459459459459
+      ],
+      "score_ge3_or_five_bin_3_youden": 0.419318727011,
+      "trend_Z_magnitude": 14.45055341275
+    },
+    "T2WI": {
+      "95pct_naive_independent_sextant_DeLong": [
+        0.6598740284578,
+        0.7405643493561
+      ],
+      "95pct_wald_using_Hanley_McNeil": [
+        0.6526425705889,
+        0.7477958072251
+      ],
+      "Hanley_McNeil_SE": 0.02427378485618,
+      "ROC_corners_FP_TP": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          28,
+          38
+        ],
+        [
+          128,
+          91
+        ],
+        [
+          559,
+          167
+        ],
+        [
+          629,
+          169
+        ]
+      ],
+      "auc": 0.700219188907,
+      "fractional_beta_total_sextants": [
+        0.667106344976,
+        0.731844795554
+      ],
+      "naive_independent_sextant_DeLong_SE": 0.02058426553529,
+      "negative_positive": [
+        629,
+        169
+      ],
+      "rank_numerator_wins_plus_half_ties": 74434.0,
+      "scaled_DeLong_pos_neg_components": [
+        [
+          70,
+          571,
+          1102,
+          1229,
+          1257
+        ],
+        [
+          336,
+          258,
+          129,
+          46,
+          8
+        ]
+      ],
+      "score_ge3_or_five_bin_3_FPR_TPR": [
+        128,
+        91
+      ],
+      "score_ge3_or_five_bin_3_sensitivity_specificity": [
+        0.5384615384615,
+        0.7965023847377
+      ],
+      "score_ge3_or_five_bin_3_youden": 0.3349639231992,
+      "trend_Z_magnitude": 9.909711416028
+    },
+    "T2WI + DWI": {
+      "95pct_naive_independent_sextant_DeLong": [
+        0.710510786308,
+        0.7867281860441
+      ],
+      "95pct_wald_using_Hanley_McNeil": [
+        0.7031792859403,
+        0.7940596864118
+      ],
+      "Hanley_McNeil_SE": 0.02318377563047,
+      "ROC_corners_FP_TP": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          14,
+          53
+        ],
+        [
+          68,
+          91
+        ],
+        [
+          562,
+          168
+        ],
+        [
+          629,
+          169
+        ]
+      ],
+      "auc": 0.748619486176,
+      "fractional_beta_total_sextants": [
+        0.7170097415001,
+        0.7783798977625
+      ],
+      "naive_independent_sextant_DeLong_SE": 0.0194432142184,
+      "negative_positive": [
+        629,
+        169
+      ],
+      "rank_numerator_wins_plus_half_ties": 79579.0,
+      "scaled_DeLong_pos_neg_components": [
+        [
+          67,
+          628,
+          1176,
+          1243,
+          1257
+        ],
+        [
+          337,
+          259,
+          144,
+          65,
+          12
+        ]
+      ],
+      "score_ge3_or_five_bin_3_FPR_TPR": [
+        68,
+        91
+      ],
+      "score_ge3_or_five_bin_3_sensitivity_specificity": [
+        0.5384615384615,
+        0.8918918918919
+      ],
+      "score_ge3_or_five_bin_3_youden": 0.4303534303534,
+      "trend_Z_magnitude": 13.60962013739
+    }
+  },
+  "paired_DeLong_independent_sextant_sensitivity": {
+    "DWI_minus_T2WI": {
+      "attainable_min_P_max_P": [
+        0.007049663395811,
+        0.2634517592355
+      ],
+      "attainable_min_SE_max_SE": [
+        0.01305568784034,
+        0.03145788867343
+      ],
+      "auc_b_minus_a": 0.03517840848158
+    },
+    "sum_bins_minus_DWI": {
+      "attainable_min_P_max_P": [
+        0.1096148445369,
+        0.4089959751318
+      ],
+      "attainable_min_SE_max_SE": [
+        0.008264059070532,
+        0.01601368623665
+      ],
+      "auc_b_minus_a": 0.0132218887875
+    },
+    "sum_bins_minus_T2WI": {
+      "attainable_min_P_max_P": [
+        9.734954285316e-09,
+        0.04090455550887
+      ],
+      "attainable_min_SE_max_SE": [
+        0.008439042251099,
+        0.02367345950983
+      ],
+      "auc_b_minus_a": 0.04840029726908
+    }
+  },
+  "patient_rule_any_positive_sextant": {
+    "MRI_positive_histology_negative_min_max": [
+      0,
+      68
+    ],
+    "detected_histology_positive_min_max": [
+      16,
+      60
+    ],
+    "joint_minimum_MRI_positive_people": 27,
+    "minimum_true_patient_detections_at_100pct_specificity": 27,
+    "patient_level_cells_feasible": 3039
+  }
+}

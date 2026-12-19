@@ -1,0 +1,165 @@
+{
+  "archives": {
+    "3DUX-Net_commit": "14ea46b7b4c4980b46aba066aaaa24b1d9c1bb0d",
+    "MA3DSeg_commit": "1aab1f1b87f2997b6d3add44fc304a3936dacc77",
+    "same_relative_path_and_blob_count": 311,
+    "specific_same_blobs": {
+      "dataset_AMOS.json": true,
+      "dataset_FLARE.json": true,
+      "dataset_FeTA.json": true,
+      "screenshots/Figure1.png": false,
+      "screenshots/Figure2.png": false,
+      "screenshots/Figure_1.png": true,
+      "screenshots/Figure_2.png": true
+    }
+  },
+  "canonical_tree_metadata_sha256": {
+    "3DUX-Net": "a46810bf80a3e13da258ec577a6c9cb3b66cafd6032379b02f2e9567e1051105",
+    "MA3DSeg": "7beb36c6c60e97a1a9bba9c6e6d068901f0329a5690e9ba898fc9a098b43bd62"
+  },
+  "model_selection_aggregation": {
+    "N_equal_batch_synthetic": 16,
+    "all_batch_equal_mean": 0.3125,
+    "first_batch_weight": 0.21129556207681208,
+    "first_over_last": 54.09166389166389,
+    "last_batch_weight": 0.00390625,
+    "same_scores_early_ones": 0.6554361437173937,
+    "same_scores_late_ones": 0.06441449175824175
+  },
+  "published_tables": {
+    "table1_train_validation_slices": {
+      "AutoPET": [
+        2263,
+        437
+      ],
+      "ECPC-IDS": [
+        953,
+        240
+      ],
+      "HECKTOR2022": [
+        1408,
+        515
+      ]
+    },
+    "table2_HECKTOR_ours_minus_3DUX_Dice": "0.005",
+    "table2_HECKTOR_ours_minus_MEFN_Dice": "0.002",
+    "table3_AutoPET_Dice_high_to_low": [
+      [
+        "ours",
+        "0.723"
+      ],
+      [
+        "Swin-UNETR",
+        "0.714"
+      ],
+      [
+        "ISA-Net",
+        "0.711"
+      ],
+      [
+        "3D UX-Net",
+        "0.708"
+      ],
+      [
+        "MEFN",
+        "0.708"
+      ],
+      [
+        "UNETR",
+        "0.695"
+      ],
+      [
+        "nnUNet",
+        "0.682"
+      ],
+      [
+        "VNet",
+        "0.678"
+      ],
+      [
+        "AttnUNet",
+        "0.669"
+      ]
+    ],
+    "table3_AutoPET_ours_minus_best_competitor_Dice": "0.009",
+    "table3_AutoPET_ours_minus_best_competitor_RVD": "0.012",
+    "table3_AutoPET_ours_minus_claimed_runner_up_Dice": "0.015"
+  },
+  "raw_text_source_sha256": {
+    "ma3tree-README.md": "f580a76b06430eefe95befffe9897b74e2178fe33fbe59d638468646b9c29578",
+    "ma3tree-TRAINING.md": "8487e04382bb387f26876290c1524f32cab907f8a0288d3d5de3e0858eefb583",
+    "ma3tree-dataset_LBT.json": "3e63259fd083b5692fe4d1aef71ae582cdecd4036da98dda3c0df6bbad39cd16",
+    "ma3tree-load_datasets_transforms.py": "d8ece6fa005f5a4fb8bdfeb3344187a1c80dd11535d5d7f863ee7f0505be8a1a",
+    "ma3tree-main_finetune.py": "ee4ee3b3dcf9d734f49466319bcb8b5b5b67579a82a69f6d2fad2a77110eca39",
+    "ma3tree-main_train.py": "686063128aeab2c31a11a0eaf3e56186f4712848965b302a2eff41e101855fb4",
+    "ma3tree-test_seg.py": "d486577ed6efb08798cb943f47f92ae127c3ff619f106f2ff1e2341cf4f332c2"
+  },
+  "replacement_demo_LBT2024": {
+    "dataset_LBT_json_declared_training_test": [
+      146,
+      1
+    ],
+    "dataset_LBT_json_modality": {
+      "0": "CT"
+    },
+    "dataset_LBT_json_name": "Mcl",
+    "files_by_directory": {
+      "imagesTr": 130,
+      "imagesTs": 5,
+      "imagesVal": 16
+    },
+    "test_same_stem_and_blob_in_validation": 5,
+    "test_same_stem_with_val_label_and_output": 5,
+    "train_test_blob_overlap": 0,
+    "train_val_blob_overlap": 0,
+    "val_test_blob_overlap": 5
+  },
+  "static_arguments": {
+    "data_loader_dataset_branches": [
+      "lbt"
+    ],
+    "documented_inference_dataset_network": [
+      [
+        "flare",
+        "MA3DSeg"
+      ]
+    ],
+    "documented_training_dataset_network": [
+      [
+        "feta",
+        "MA3DSeg"
+      ],
+      [
+        "flare",
+        "MA3DSeg"
+      ],
+      [
+        "amos",
+        "MA3DSeg"
+      ]
+    ],
+    "entrypoint_model_branches": {
+      "main_finetune.py": [
+        "3DUXNET",
+        "SwinUNETR",
+        "TransBTS",
+        "UNETR",
+        "nnFormer"
+      ],
+      "main_train.py": [
+        "3DUXNET",
+        "SwinUNETR",
+        "TransBTS",
+        "UNETR",
+        "nnFormer"
+      ],
+      "test_seg.py": [
+        "3DUXNET",
+        "SwinUNETR",
+        "TransBTS",
+        "UNETR",
+        "nnFormer"
+      ]
+    }
+  }
+}
