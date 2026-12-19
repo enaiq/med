@@ -1,0 +1,620 @@
+{
+  "schema": "SYSUCC-001-trial-audit-v1",
+  "date_utc": "2026-12-19",
+  "scope_dois": [
+    "10.1016/j.breast.2024.103740",
+    "10.21203/rs.3.rs-3331565/v1",
+    "10.1001/jama.2020.23370",
+    "10.1016/S1470-2045(25)00545-5",
+    "10.19401/j.cnki.1007-3639.2025.12.009",
+    "10.21037/tbcr-22-21",
+    "10.1056/NEJMoa1612645",
+    "10.1200/JCO.19.00904"
+  ],
+  "sources": {
+    "posthoc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103481/",
+      "archive_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11103481.1/PMC11103481.1.xml",
+      "sha256": "f6639186c4c6c4d7b85e4601f190184977d814e793445b99a1d4245e9b1d8c60",
+      "locator": "The Breast 76 (2024) 103740, §§2.2–2.3, 3.1, 3.3 and Figure 3. Journal: https://www.sciencedirect.com/science/article/pii/S0960977624000717."
+    },
+    "figure3": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11103481.1/gr3.jpg",
+      "sha256": "8292e9721675030c091061f2b89f451aebf50a5a1a07dee96b48c0c72cc4cd32",
+      "dimensions_px": [
+        789,
+        1137
+      ],
+      "locator": "Official article JPEG from public PMC OA storage. A/B are different endpoints labeled DFS and OS. C/D and E/F compare those endpoints separately by treatment within the respective disjoint risk groups."
+    },
+    "posthoc_protocol": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11103481.1/mmc1.docx",
+      "sha256": "5dd3d41b577a777a1da1a0e4dc89a1b3d7fbfcbec10743d51a968a10b70556ec",
+      "locator": "Figures S1 (ordinary cohort Cox CI), S2 Schoenfeld, S4 validation and S5 maximally selected threshold; category table."
+    },
+    "preprint": {
+      "url": "https://assets-eu.researchsquare.com/files/rs-3331565/v1/b216a5e1-23ef-4fdf-a567-a3ef44cf4156.pdf",
+      "sha256": "f33ee8fd90e46d9f1888e4ed8bd1035e91575161d0d38ed8b286824042e97b69",
+      "locator": "Posted Sep 11 2023, v1, Figure 3 printed/PDF page 17 (embedded xref 50). Early version already shows A/B reuse. Same Cox figures in Results §risk stratification.",
+      "figure_xref": 50,
+      "extracted_figure_sha256": "cbbf2555dbd113c80310ea227682d6496cca844bdd678652dde0a4f7346a35bb"
+    },
+    "jama": {
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2774295",
+      "alt": "https://pubmed.ncbi.nlm.nih.gov/33300950/",
+      "pdf": "https://jamanetwork.com/journals/jama/articlepdf/2774295/jama_wang_2020_oi_200127_1609784418.73619.pdf",
+      "locator": "JAMA primary report Methods, Statistical Analysis, Figure 1, Figure 2, and Discussion."
+    },
+    "jama_erratum": {
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2791660",
+      "doi": "10.1001/jama.2022.7048",
+      "locator": "2022-04-22, JAMA original Figure 2 A,C,D endpoint labels and y-axis, not 2024 The Breast Figure 3."
+    },
+    "registry": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01112826",
+      "sha256": "cdf3ea9885fcc8c29dd1682402ce644c46482bfeac6af3f245dc3e1efca49143",
+      "locator": "ClinicalTrials.gov NCT01112826. 443 ACTUAL; start 2010-04-23; first submission 2010-04-22, first posted field 2010-04-28; updated 2020-05-27. Methods text target 432; end 36 months after recruitment."
+    },
+    "asco": {
+      "url": "https://s3.amazonaws.com/files.oncologymeetings.org/prod/s3fs-public/2020-05/AM20-proceedings-Covertocover-FINAL-REV.pdf#page=19",
+      "locator": "Abstract 507; median follow-up 56.5 months, 83% vs 73% DFS and p=.027, treats 434 in abstract as randomized."
+    },
+    "proposal": {
+      "url": "https://ictr.johnshopkins.edu/wp-content/uploads/2014/03/SYSU-RFA-20140317.pdf#page=20",
+      "locator": "Investigator's SYSU collaborations public project prospectus 2014, p20. Accrual plan 424; on Nov 2013 189 randomized (95/94)."
+    },
+    "long": {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1470204525005455/pdf",
+      "alt": "https://pubmed.ncbi.nlm.nih.gov/41308674/",
+      "locator": "The Lancet Oncology 2025 results; Study cutoff 2025-03-31; Evidence before this study and Introduction on CREATE-X and CIBOMA; supplement translation discrepancy."
+    },
+    "long_chinese": {
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1470204525005455-mmc1.pdf",
+      "sha256": "8b47c588bfab75a226e657eafb504d7c3ae32b3ddda2ed375d005bdd912fea65",
+      "locator": "Author-submitted Chinese translation of abstract, Appendix 1 PDF page 2: 434 described as included and randomly assigned (221/213). Publication cover says author translation not peer reviewed."
+    },
+    "long_supporting": {
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1470204525005455-mmc2.pdf",
+      "sha256": "77db8ab541cfe56f444a4280a46c117b8be9aa7dc8d1ef682ff76447e575c600",
+      "locator": "Appendix 2: Table S1 n=221/213; supplementary FOXC1 methods and subsequent therapy."
+    },
+    "caca": {
+      "url": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2025.12.009/",
+      "archive_url": "https://www.publish.founderss.cn/rc-pub/front/front-article/download/145257590/lowqualitypdf/",
+      "sha256": "85158f3289fc81b02e290523b99cdb7e3d7095432f28721d6c4ae824184ce272",
+      "locator": "中国癌症杂志 2025 35(12)，2026年版指南PDF p33, 两试验适用人群/疗程分别列出。"
+    },
+    "csco": {
+      "url": "https://tbcr.amegroups.org/article/view/63879/html",
+      "archive_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11093004.1/PMC11093004.1.xml",
+      "sha256": "c7f29f290a42ee69cd9ea3001d9b7e62d941cc37faa7990eb609fe4ee96e647e",
+      "locator": "CSCO 2022 treatment of early-stage TNBC. SYSUCC-001 median follow-up 56.5 months (meeting horizon) and correctly DFS; CREATE-X after non-pCR 6–8 cycles."
+    },
+    "pumch": {
+      "url": "https://xhyxzz.pumch.cn/article/doi/10.12290/xhyxzz.2022-0085?viewType=HTML",
+      "locator": "协和医学杂志《三阴性乳腺癌临床治疗进展》2022. Different populations; reproduces JAMA 82.8%, 73%, HR .64 and P .03."
+    },
+    "create_x": {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1612645?query=TOC",
+      "locator": "NEJM 2017 Results, 910 randomized, HER2- residual invasive disease after NAC; 5-year DFS whole set and TNBC subset."
+    },
+    "ciboma": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31804894/",
+      "full": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6968797/",
+      "locator": "Original JCO, 876 randomized; final DFS HR .82 [.63,1.06], p=.136 and adjusted p=.082. Distinguish the prespecified nonbasal subgroup."
+    }
+  },
+  "at_risk": {
+    "months": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108,
+      120
+    ],
+    "A": {
+      "high": [
+        127,
+        106,
+        86,
+        78,
+        55,
+        35,
+        20,
+        12,
+        7,
+        1,
+        0
+      ],
+      "low": [
+        307,
+        297,
+        290,
+        275,
+        215,
+        157,
+        103,
+        66,
+        33,
+        6,
+        0
+      ]
+    },
+    "B": {
+      "high": [
+        127,
+        106,
+        86,
+        78,
+        55,
+        35,
+        20,
+        12,
+        7,
+        1,
+        0
+      ],
+      "low": [
+        307,
+        297,
+        290,
+        275,
+        215,
+        157,
+        103,
+        66,
+        33,
+        6,
+        0
+      ]
+    },
+    "C": {
+      "capecitabine": [
+        154,
+        151,
+        148,
+        142,
+        113,
+        83,
+        55,
+        37,
+        18,
+        4,
+        0
+      ],
+      "observation": [
+        153,
+        146,
+        142,
+        133,
+        102,
+        74,
+        48,
+        29,
+        15,
+        2,
+        0
+      ]
+    },
+    "D": {
+      "capecitabine": [
+        154,
+        153,
+        150,
+        147,
+        116,
+        84,
+        56,
+        37,
+        18,
+        4,
+        0
+      ],
+      "observation": [
+        153,
+        153,
+        150,
+        141,
+        109,
+        79,
+        53,
+        30,
+        15,
+        2,
+        0
+      ]
+    },
+    "E": {
+      "capecitabine": [
+        67,
+        55,
+        47,
+        44,
+        29,
+        21,
+        11,
+        6,
+        4,
+        0,
+        0
+      ],
+      "observation": [
+        60,
+        51,
+        39,
+        34,
+        26,
+        14,
+        9,
+        6,
+        3,
+        1,
+        0
+      ]
+    },
+    "F": {
+      "capecitabine": [
+        67,
+        62,
+        54,
+        50,
+        31,
+        23,
+        12,
+        7,
+        5,
+        0,
+        0
+      ],
+      "observation": [
+        60,
+        55,
+        46,
+        42,
+        32,
+        20,
+        11,
+        7,
+        3,
+        1,
+        0
+      ]
+    }
+  },
+  "image_check": {
+    "coordinates": "Python slicing x0,y0,x1,y1, upper excluded.",
+    "crop_left_ab": [
+      78,
+      43,
+      378,
+      267
+    ],
+    "crop_left_cd": [
+      78,
+      431,
+      378,
+      655
+    ],
+    "crop_left_ef": [
+      78,
+      818,
+      378,
+      1042
+    ],
+    "search_dx": [
+      375,
+      408
+    ],
+    "search_dy": [
+      -3,
+      3
+    ],
+    "exact_translation": [
+      389,
+      0
+    ],
+    "color_rule": "red := r-g >= 28 and r-b >= 22 and r >=140; cyan := g-r >=30 and b-r >=20 and g >=80",
+    "ab_matched": {
+      "red": [
+        1153,
+        1154,
+        1134,
+        0.983095,
+        1
+      ],
+      "cyan": [
+        1213,
+        1218,
+        1188,
+        0.977376,
+        1
+      ]
+    },
+    "maximum_per_pair_sum_dice": [
+      1.960471,
+      0.773048,
+      0.168691
+    ],
+    "axis_a_100px_0px": [
+      50,
+      266
+    ],
+    "axis_a_60mo_xpx": 235,
+    "measured_a_60mo_y_px": {
+      "high": 154,
+      "low": 74
+    },
+    "reported_5yr": {
+      "dfs_low_high": [
+        88.6,
+        51.8
+      ],
+      "os_low_high": [
+        92,
+        62.7
+      ]
+    },
+    "axis_d_100px_0px": [
+      439,
+      655
+    ],
+    "axis_d_108mo_xpx": 726,
+    "measured_d_108mo_y_px": {
+      "capecitabine": 452,
+      "observation": 469
+    },
+    "d_min_survival_for_event_bound": 0.8,
+    "preprint": {
+      "width_height": [
+        820,
+        1200
+      ],
+      "crop": [
+        85,
+        58,
+        399,
+        289
+      ],
+      "search_dx": [
+        385,
+        416
+      ],
+      "search_dy": [
+        -3,
+        3
+      ],
+      "best_translation": [
+        400,
+        0
+      ],
+      "pixel_counts": {
+        "red": [
+          1244,
+          1247,
+          1235
+        ],
+        "cyan": [
+          1267,
+          1264,
+          1258
+        ]
+      },
+      "scores": [
+        0.9915696507426737,
+        0.9940734887396286
+      ]
+    }
+  },
+  "posthoc_stats": {
+    "total_dfs_events": 94,
+    "development_n": 306,
+    "validation_n": 128,
+    "development_dfs_events": 67,
+    "validation_dfs_events": 27,
+    "low_n": 307,
+    "high_n": 127,
+    "published_interaction_continuous_score_p": 0.096,
+    "cutoff_score": 5.89,
+    "results": [
+      {
+        "stratum": "low",
+        "endpoint": "DFS",
+        "n": 307,
+        "maximum_events": 94,
+        "source": "whole-study total DFS (within-group bound)",
+        "hr": 0.65,
+        "l": 0.46,
+        "u": 0.93,
+        "logrank_p": 0.014
+      },
+      {
+        "stratum": "low",
+        "endpoint": "OS",
+        "n": 307,
+        "maximum_events": 66,
+        "source": "Fig 3D OS curves at 108 months, both S>0.80; n=154/153 at time 0 and 4/2 still at risk at 108 months. Standard Kaplan–Meier bound.",
+        "hr": 0.66,
+        "l": 0.43,
+        "u": 0.99,
+        "logrank_p": 0.044,
+        "alternate_maximum_events_ignoring_curves": 307
+      },
+      {
+        "stratum": "high",
+        "endpoint": "DFS",
+        "n": 127,
+        "maximum_events": 94,
+        "source": "whole-study total DFS (within-group bound)",
+        "hr": 0.87,
+        "l": 0.67,
+        "u": 1.12,
+        "logrank_p": 0.28
+      },
+      {
+        "stratum": "high",
+        "endpoint": "OS",
+        "n": 127,
+        "maximum_events": 127,
+        "source": "one death per participant",
+        "hr": 0.97,
+        "l": 0.73,
+        "u": 1.29,
+        "logrank_p": 0.809
+      },
+      {
+        "stratum": "JAMA initial FAS",
+        "endpoint": "DFS",
+        "n": 434,
+        "maximum_events": 94,
+        "source": "reported actual event count, both groups",
+        "hr": 0.64,
+        "l": 0.42,
+        "u": 0.95,
+        "logrank_p": 0.03
+      },
+      {
+        "stratum": "The Breast development vs validation",
+        "endpoint": "DFS",
+        "n": 434,
+        "maximum_events": 94,
+        "source": "reported actual event count, both groups",
+        "hr": 0.95,
+        "l": 0.61,
+        "u": 1.49,
+        "logrank_p": 0.833
+      }
+    ]
+  },
+  "trial": {
+    "nct": "NCT01112826",
+    "initial_target": 684,
+    "proposal_2014_target": 424,
+    "registry_text_target": 432,
+    "primary_article_target": 424,
+    "sample_expected_events_revised": 109,
+    "randomized_arms": [
+      222,
+      221
+    ],
+    "withdrew_before_initiation": [
+      1,
+      8
+    ],
+    "fas_arms": [
+      221,
+      213
+    ],
+    "jama_cutoff": "2020-04-30",
+    "jama_dfs_events": [
+      38,
+      56
+    ],
+    "jama_os_events": [
+      32,
+      40
+    ],
+    "jama_5y_dfs": [
+      82.8,
+      73
+    ],
+    "jama_5y_os": [
+      85.5,
+      81.3
+    ],
+    "jama_5y_os_hr_ci": [
+      0.75,
+      0.47,
+      1.19
+    ],
+    "jama_5y_os_p": 0.22,
+    "asco_2020_abstract_randomized_label": 434,
+    "asco_2020_followup_median": 56.5,
+    "long_cutoff": "2025-03-31",
+    "long_fas_arms": [
+      221,
+      213
+    ],
+    "long_chinese_randomized_label": 434,
+    "long_followup_available": 420,
+    "biomarker_evaluable": 338,
+    "biomarker_strata": [
+      149,
+      189
+    ],
+    "long_10y_dfs": [
+      78.1,
+      66.6
+    ],
+    "long_10y_os": [
+      82.4,
+      73.7
+    ],
+    "long_10y_os_hr_ci": [
+      0.67,
+      0.45,
+      1.01
+    ],
+    "long_10y_os_p": 0.058
+  },
+  "reference_trials": {
+    "create_x": {
+      "randomized": 910,
+      "her2_negative_residual_invasive_after_NAC": true,
+      "overall_dfs_5y": [
+        74.1,
+        67.6
+      ],
+      "tnbc_dfs_5y": [
+        69.8,
+        56.1
+      ],
+      "citing_lancet_absolute_dfs_pp": 10.7
+    },
+    "ciboma": {
+      "randomized": 876,
+      "overall_dfs_5y": [
+        79.6,
+        76.8
+      ],
+      "overall_dfs_hr_ci": [
+        0.82,
+        0.63,
+        1.06
+      ],
+      "overall_dfs_p": 0.136,
+      "adjusted_dfs_p": 0.082
+    }
+  },
+  "novelty_catalogs": {
+    "blacklight": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "field": "paper_link",
+      "n": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    "mo_rng": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "field": "doi",
+      "n": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"
+    },
+    "mo_supp": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "field": "doi",
+      "n": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"
+    }
+  },
+  "catalog_check": {
+    "utc": "2026-12-19",
+    "blacklight": [],
+    "mo_rng": [],
+    "mo_supp": []
+  }
+}
