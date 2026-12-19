@@ -9,6 +9,7 @@
 | [光线性角化病：登记与证据转引](actinic-keratosis-provenance/report-zh.md) | 登记分级、两原刊的回归与结局计数、国内皮肤鳞癌转引。 |
 | [宫颈胃型腺癌：病理和生存](gas-pathology/report-zh.md) | 天津随访时钟、PD-L1 四格表及协和细胞学标题。 |
 | [肺腺癌 I-SSS](cbm-luad-isss-survival/REPORT.md) | 分期最低分与低分组图例冲突，复算 ROC、概率尺及检验边界。 |
+| [山东 AINCDS 小中心补证](aincds-subgroups/report.md) | 识别和分级分母的整数反推；原档同表与合并外验正对照。 |
 
 ## 证据边界
 
