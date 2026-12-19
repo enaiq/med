@@ -11,6 +11,7 @@
 | [慢性髓系白血病平台与 ROC](cml-lineage/report-zh.md) | 原刊所列 Affymetrix 工作流与 GEO 的 Rosetta 双通道不合；源分期有四份缓解记录，国内原刊 FOS 的 AUC 按源秩为 .861。 |
 | [胰腺癌甲基化诊断 FDR 与验证](jgo-methylation/REPORT.md) | TCGA 补表 7,628 行在 .05 调整门槛下为零；验证分区所在源档先参加候选筛选。 |
 | [补证：PACA-AU 测序标本口径](paca-rna-assay/REPORT.md) | 当前原发且生存完整的 80 位供者中 72 位见于训练对象；与文章的 81 人测试名册分开。 |
+| [HER2 阳性乳腺癌辅助治疗端点](her2-adjuvant-endpoints/report-zh.md) | 同一共识把三个 iDFS 补数称为复发率，把 DESTINY-Breast05 全组次要 BMFI 称作亚组生存。 |
 
 ## 证据边界
 
