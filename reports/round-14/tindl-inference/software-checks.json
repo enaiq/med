@@ -1,0 +1,58 @@
+{
+  "doi": "10.1016/j.gpb.2023.01.006",
+  "author_source_commit": "1f66a502a616aaabeabd3cf6aa0cf325e7fbd995",
+  "author_zip": "https://codeload.github.com/ddhostallero/tindl/zip/1f66a502a616aaabeabd3cf6aa0cf325e7fbd995",
+  "author_zip_sha256": "e6a3bd075b891a9ea7efa760e8ed0bb1109809b581448799eeb5c12727a1d063",
+  "archived_member_sha256": {
+    "model/model.py": "2040824f38a38ab97119765de8cf861e7003c12865a9a32bb3625026fc7e876c",
+    "train/main_train.py": "ce7bfe6acf5f5a9f60eaa4d843db7d4ff38c9988f77fcd731aefe40349177017",
+    "train/trainer.py": "9779f25026a442388b9605146261be0ff4aa344d7c371300a3df6b24d2d99d5a",
+    "utils/data_initializer.py": "90562699f53eb1494bc1fdf5b6c978dfa5c808971422c9e7df759cdf3488d42f",
+    "train/main_cv.py": "578042561abf3750f67ccf3718d1f729645160237eb0aec5fff91fdd9cfc0b99",
+    "main.py": "5e7407d5e1aae425596bddeada33e21d8b22fbc05948a64f18dc63b71956fa81"
+  },
+  "archived_line_numbers": {
+    "third_hidden_linear": 12,
+    "third_hidden_relu": 19,
+    "dropout_layer": 13,
+    "output_linear": 14,
+    "output_application": 22,
+    "prediction_model_eval": 35,
+    "all_rows_final_training": 43,
+    "dummy_validation_is_subset": 61,
+    "dummy_validation_passed_to_trainer": 73,
+    "early_stop_condition_uses_validation_mse": 141,
+    "target_IC50_normalized_before_split": 37,
+    "CV_feature_normalization_fitted_using_fold_training_only": 56
+  },
+  "ward_proof": "For alpha>0, rescale W3,b3 by alpha and W4 inversely. ReLU positively homogeneous; dropout disabled at prediction. Ward linkage scales linearly and increase in SSE quadratically.",
+  "synthetic_architecture_control": [
+    {
+      "hidden_scale": 0.0625,
+      "max_absolute_prediction_difference": 0.0,
+      "Ward_linkage_distance": 0.018959763434270985,
+      "distance_ratio": 0.0625,
+      "increase_in_sum_of_squared_errors_ratio": 0.00390625
+    },
+    {
+      "hidden_scale": 1,
+      "max_absolute_prediction_difference": 0.0,
+      "Ward_linkage_distance": 0.30335621494833576,
+      "distance_ratio": 1.0,
+      "increase_in_sum_of_squared_errors_ratio": 1.0
+    },
+    {
+      "hidden_scale": 16,
+      "max_absolute_prediction_difference": 0.0,
+      "Ward_linkage_distance": 4.853699439173372,
+      "distance_ratio": 16.0,
+      "increase_in_sum_of_squared_errors_ratio": 256.0
+    }
+  ],
+  "dummy_subset_monitor_synthetic_control": {
+    "maximum_epoch": 60,
+    "non_improving_val_mse_with_ratio_increase_stops_at": 32,
+    "non_improving_val_mse_without_ratio_increase_stops_at": 60,
+    "control_only_not_published_run": true
+  }
+}
