@@ -1,0 +1,695 @@
+{
+  "Saihood_BMC_original_matrix_recalculation": {
+    "Figure11_Scenario2_MD-GAN": {
+      "F1": 0.587991718426501,
+      "accuracy": 0.602,
+      "ground_truth_support": [
+        240,
+        260
+      ],
+      "n": 500,
+      "precision": 0.5843621399176955,
+      "printed_counts_TP_FN_FP_TN": [
+        142,
+        98,
+        101,
+        159
+      ],
+      "recall": 0.5916666666666667
+    },
+    "Figure11_Scenario2_Pyramid": {
+      "F1": 0.6574257425742575,
+      "accuracy": 0.654,
+      "ground_truth_support": [
+        248,
+        252
+      ],
+      "n": 500,
+      "precision": 0.6459143968871596,
+      "printed_counts_TP_FN_FP_TN": [
+        166,
+        82,
+        91,
+        161
+      ],
+      "recall": 0.6693548387096774
+    },
+    "Figure11_Scenario2_Reinforcement": {
+      "F1": 0.6166328600405679,
+      "accuracy": 0.622,
+      "ground_truth_support": [
+        242,
+        258
+      ],
+      "n": 500,
+      "precision": 0.6055776892430279,
+      "printed_counts_TP_FN_FP_TN": [
+        152,
+        90,
+        99,
+        159
+      ],
+      "recall": 0.628099173553719
+    },
+    "Figure11_Scenario2_proposed": {
+      "F1": 0.7339805825242719,
+      "accuracy": 0.726,
+      "ground_truth_support": [
+        256,
+        244
+      ],
+      "n": 500,
+      "precision": 0.7297297297297297,
+      "printed_counts_TP_FN_FP_TN": [
+        189,
+        67,
+        70,
+        174
+      ],
+      "recall": 0.73828125
+    },
+    "Figure4_Scenario1_proposed": {
+      "F1": 0.9348837209302325,
+      "accuracy": 0.9330143540669856,
+      "ground_truth_support": [
+        210,
+        208
+      ],
+      "n": 418,
+      "precision": 0.9136363636363637,
+      "printed_counts_TP_FN_FP_TN": [
+        201,
+        9,
+        19,
+        189
+      ],
+      "recall": 0.9571428571428572
+    },
+    "Figure4_Scenario2_LUNA16_proposed": {
+      "F1": 0.7339805825242719,
+      "accuracy": 0.726,
+      "ground_truth_support": [
+        256,
+        244
+      ],
+      "n": 500,
+      "precision": 0.7297297297297297,
+      "printed_counts_TP_FN_FP_TN": [
+        189,
+        67,
+        70,
+        174
+      ],
+      "recall": 0.73828125
+    },
+    "Figure4_Scenario2_LUNGx_proposed": {
+      "F1": 0.704225352112676,
+      "accuracy": 0.7123287671232876,
+      "ground_truth_support": [
+        34,
+        39
+      ],
+      "n": 73,
+      "precision": 0.6756756756756757,
+      "printed_counts_TP_FN_FP_TN": [
+        25,
+        9,
+        12,
+        27
+      ],
+      "recall": 0.7352941176470589
+    },
+    "Scenario2_proposed_body_text_scores": {
+      "F1": 0.587991718426501,
+      "accuracy": 0.602,
+      "ground_truth_support": [
+        243,
+        257
+      ],
+      "n": 500,
+      "precision": 0.5916666666666667,
+      "printed_counts_TP_FN_FP_TN": [
+        142,
+        101,
+        98,
+        159
+      ],
+      "recall": 0.5843621399176955
+    }
+  },
+  "digests": {
+    "bmc-fig11.png": "6e0071c442047fe8eec572e77984f4e346a190e021039fe9c9a1d68d3370b8a0",
+    "bmc-fig4.png": "0668e5f4b1a3c8b037cb49862c10f3fa2c6f51c3fed2f4f82360d534547eda08",
+    "bmc.pdf": "d3c1864c401de06db72c1f9d38af0166def0856fc89daaa7f07af2aaa49a845e",
+    "cac-code.zip": "3fd6abc7763a04ce95a13bb54601a3a805446be17af0f24f3cd74d83a5c1871b",
+    "cac.pdf": "9d8a38618a838e163f0e56c9dbf2ac578df68cf07885c57870bdc4d8ee8b65e6",
+    "deep-readme.md": "4a09746d546eea50b19019a74e8b6adba4817593e1c6362677e49c014493589d",
+    "deep.pdf": "d46369feb6faa828a17a42d526cf492721d76a69660bebed8c409892d655a3b3"
+  },
+  "hao_all_10_folds_exactly_reproduce_paper_Table1_from_official_v2": true,
+  "hao_public_code_uses_argmax_labels_in_AUC": true,
+  "hao_table2_integer_and_average_check": [
+    {
+      "false_positive_candidates_joint_integer_range": [
+        801,
+        801
+      ],
+      "fold": 0,
+      "printed_AUC_minus_average_printed_sen_spe_bps": -0.5,
+      "published_bps": [
+        9420,
+        9899,
+        9898,
+        9659
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 130
+    },
+    {
+      "false_positive_candidates_joint_integer_range": [
+        750,
+        754
+      ],
+      "fold": 1,
+      "printed_AUC_minus_average_printed_sen_spe_bps": -0.5,
+      "published_bps": [
+        9059,
+        9894,
+        9892,
+        9476
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 154
+    },
+    {
+      "false_positive_candidates_joint_integer_range": [
+        779,
+        783
+      ],
+      "fold": 2,
+      "printed_AUC_minus_average_printed_sen_spe_bps": 0.0,
+      "published_bps": [
+        9227,
+        9895,
+        9893,
+        9561
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 167
+    },
+    {
+      "false_positive_candidates_joint_integer_range": [
+        921,
+        928
+      ],
+      "fold": 3,
+      "printed_AUC_minus_average_printed_sen_spe_bps": 0.0,
+      "published_bps": [
+        8924,
+        9878,
+        9876,
+        9401
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 141
+    },
+    {
+      "false_positive_candidates_joint_integer_range": [
+        1079,
+        1081
+      ],
+      "fold": 4,
+      "printed_AUC_minus_average_printed_sen_spe_bps": -0.5,
+      "published_bps": [
+        9706,
+        9859,
+        9858,
+        9782
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 165
+    },
+    {
+      "false_positive_candidates_joint_integer_range": [
+        675,
+        676
+      ],
+      "fold": 5,
+      "printed_AUC_minus_average_printed_sen_spe_bps": -0.5,
+      "published_bps": [
+        9134,
+        9911,
+        9909,
+        9522
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 116
+    },
+    {
+      "false_positive_candidates_joint_integer_range": [
+        981,
+        983
+      ],
+      "fold": 6,
+      "printed_AUC_minus_average_printed_sen_spe_bps": -0.5,
+      "published_bps": [
+        9221,
+        9872,
+        9870,
+        9546
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 142
+    },
+    {
+      "false_positive_candidates_joint_integer_range": [
+        1098,
+        1104
+      ],
+      "fold": 7,
+      "printed_AUC_minus_average_printed_sen_spe_bps": 0.0,
+      "published_bps": [
+        9167,
+        9853,
+        9852,
+        9510
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 110
+    },
+    {
+      "false_positive_candidates_joint_integer_range": [
+        695,
+        701
+      ],
+      "fold": 8,
+      "printed_AUC_minus_average_printed_sen_spe_bps": 0.0,
+      "published_bps": [
+        9128,
+        9906,
+        9904,
+        9517
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 178
+    },
+    {
+      "false_positive_candidates_joint_integer_range": [
+        1944,
+        1950
+      ],
+      "fold": 9,
+      "printed_AUC_minus_average_printed_sen_spe_bps": 0.0,
+      "published_bps": [
+        9653,
+        9743,
+        9743,
+        9698
+      ],
+      "true_positive_candidates_from_rounded_sensitivity": 139
+    }
+  ],
+  "sources": {
+    "CACNNIDCode": "https://codeload.github.com/MIAinCS/CACNNID/zip/49b504424a2b77f40a7a0ade72b615c4c0baa8f8",
+    "CACNNIDPaper": "https://fei-lab.org/wp-content/uploads/2025/07/Lungnodule_Hao_2023SPIE.pdf",
+    "DeepLung2018": "https://arxiv.org/pdf/1801.09555",
+    "DeepLungReadme": "https://raw.githubusercontent.com/uci-cbcl/DeepLung/caa79ca248e0684bd2b2df844c868eb772cf5012/README.md",
+    "HuAttributionEarlier": "https://www.mdpi.com/2076-3417/9/16/3261",
+    "SaihoodArticle": "https://link.springer.com/content/pdf/10.1186/s12911-024-02820-9.pdf",
+    "SaihoodFig11": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12911-024-02820-9/MediaObjects/12911_2024_2820_Fig11_HTML.png",
+    "SaihoodFig4": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12911-024-02820-9/MediaObjects/12911_2024_2820_Fig4_HTML.png",
+    "Zhao2022": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9927347/",
+    "Zuo2019": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08662660.pdf#page=10"
+  },
+  "zhao_FROC_rows_from_original_tables_as_thousandths": {
+    "cpm_average_control": {
+      "table1": {
+        "Bray_Deep_Lung_ref27": {
+          "printed_cpm": 0.842,
+          "reported_from_rounded_sensitivity": 0.8418571428571429
+        },
+        "Dou_3D_CNN_ref25": {
+          "printed_cpm": 0.839,
+          "reported_from_rounded_sensitivity": 0.839
+        },
+        "Eun_2D_CNN_ref33": {
+          "printed_cpm": 0.838,
+          "reported_from_rounded_sensitivity": 0.8382857142857143
+        },
+        "Hu_SE_ref31": {
+          "printed_cpm": 0.824,
+          "reported_from_rounded_sensitivity": 0.824
+        },
+        "Krizhevsky_Deep_CNN_ref28": {
+          "printed_cpm": 0.742,
+          "reported_from_rounded_sensitivity": 0.742
+        },
+        "Liao_Deep_leaky_ref26": {
+          "printed_cpm": 0.834,
+          "reported_from_rounded_sensitivity": 0.8341428571428572
+        },
+        "Lin_R-CNN_ref9": {
+          "printed_cpm": 0.838,
+          "reported_from_rounded_sensitivity": 0.8381428571428572
+        },
+        "Pezeshk_CNN_ref32": {
+          "printed_cpm": 0.832,
+          "reported_from_rounded_sensitivity": 0.8322857142857143
+        },
+        "Shi_LIF-Net_ref29": {
+          "printed_cpm": 0.828,
+          "reported_from_rounded_sensitivity": 0.8284285714285714
+        },
+        "Xie_Deep_CNN_ref30": {
+          "printed_cpm": 0.79,
+          "reported_from_rounded_sensitivity": 0.7895714285714286
+        },
+        "own_MS-CSANet": {
+          "printed_cpm": 0.844,
+          "reported_from_rounded_sensitivity": 0.8441428571428572
+        }
+      },
+      "table3": {
+        "Res18+CBAM": {
+          "printed_cpm": 0.841,
+          "reported_from_rounded_sensitivity": 0.8412857142857143
+        },
+        "Res18+CBAM+MSB": {
+          "printed_cpm": 0.837,
+          "reported_from_rounded_sensitivity": 0.837
+        },
+        "Res18+MSB": {
+          "printed_cpm": 0.835,
+          "reported_from_rounded_sensitivity": 0.835
+        },
+        "Res18+MSB+CBAM": {
+          "printed_cpm": 0.844,
+          "reported_from_rounded_sensitivity": 0.8441428571428572
+        },
+        "Res18_3D": {
+          "printed_cpm": 0.834,
+          "reported_from_rounded_sensitivity": 0.8341428571428572
+        }
+      }
+    },
+    "equal_rows": {
+      "zhao_table1:Bray_Deep_Lung_ref27": [
+        "3D DPN"
+      ],
+      "zhao_table1:Dou_3D_CNN_ref25": [
+        "Dou et al 2017"
+      ],
+      "zhao_table1:Eun_2D_CNN_ref33": [],
+      "zhao_table1:Hu_SE_ref31": [
+        "Xiao_2019_Table3_UACNN"
+      ],
+      "zhao_table1:Krizhevsky_Deep_CNN_ref28": [
+        "Zuo_2019_Table5_MRC_6loss"
+      ],
+      "zhao_table1:Liao_Deep_leaky_ref26": [
+        "3D RES"
+      ],
+      "zhao_table1:Lin_R-CNN_ref9": [
+        "DIAG_ConvNet"
+      ],
+      "zhao_table1:Pezeshk_CNN_ref32": [],
+      "zhao_table1:Shi_LIF-Net_ref29": [],
+      "zhao_table1:Xie_Deep_CNN_ref30": [],
+      "zhao_table1:own_MS-CSANet": [],
+      "zhao_table3:Res18+CBAM": [],
+      "zhao_table3:Res18+CBAM+MSB": [],
+      "zhao_table3:Res18+MSB": [],
+      "zhao_table3:Res18+MSB+CBAM": [],
+      "zhao_table3:Res18_3D": [
+        "3D RES"
+      ]
+    },
+    "historical_tables": {
+      "3D DPN": [
+        692,
+        769,
+        824,
+        865,
+        893,
+        917,
+        933,
+        842
+      ],
+      "3D RES": [
+        662,
+        746,
+        815,
+        864,
+        902,
+        918,
+        932,
+        834
+      ],
+      "Aidence": [
+        601,
+        712,
+        783,
+        845,
+        885,
+        908,
+        917,
+        807
+      ],
+      "DIAG_ConvNet": [
+        692,
+        771,
+        809,
+        863,
+        895,
+        914,
+        923,
+        838
+      ],
+      "Dou et al 2017": [
+        659,
+        745,
+        819,
+        865,
+        906,
+        933,
+        946,
+        839
+      ],
+      "Etrocad": [
+        250,
+        522,
+        651,
+        752,
+        811,
+        856,
+        887,
+        676
+      ],
+      "MOT_M5Lv1": [
+        597,
+        670,
+        718,
+        759,
+        788,
+        816,
+        843,
+        742
+      ],
+      "VisiaCTLung": [
+        577,
+        644,
+        697,
+        739,
+        769,
+        788,
+        793,
+        715
+      ],
+      "Xiao_2019_Table3_UACNN": [
+        655,
+        745,
+        807,
+        849,
+        880,
+        907,
+        925,
+        824
+      ],
+      "ZENT": [
+        661,
+        724,
+        779,
+        831,
+        872,
+        892,
+        915,
+        811
+      ],
+      "Zuo_2019_Table5_MRC_6loss": [
+        672,
+        694,
+        714,
+        739,
+        766,
+        787,
+        822,
+        742
+      ]
+    },
+    "table1": {
+      "Bray_Deep_Lung_ref27": [
+        692,
+        769,
+        824,
+        865,
+        893,
+        917,
+        933,
+        842
+      ],
+      "Dou_3D_CNN_ref25": [
+        659,
+        745,
+        819,
+        865,
+        906,
+        933,
+        946,
+        839
+      ],
+      "Eun_2D_CNN_ref33": [
+        688,
+        726,
+        813,
+        865,
+        899,
+        930,
+        947,
+        838
+      ],
+      "Hu_SE_ref31": [
+        655,
+        745,
+        807,
+        849,
+        880,
+        907,
+        925,
+        824
+      ],
+      "Krizhevsky_Deep_CNN_ref28": [
+        672,
+        694,
+        714,
+        739,
+        766,
+        787,
+        822,
+        742
+      ],
+      "Liao_Deep_leaky_ref26": [
+        662,
+        746,
+        815,
+        864,
+        902,
+        918,
+        932,
+        834
+      ],
+      "Lin_R-CNN_ref9": [
+        692,
+        771,
+        809,
+        863,
+        895,
+        914,
+        923,
+        838
+      ],
+      "Pezeshk_CNN_ref32": [
+        637,
+        723,
+        804,
+        865,
+        907,
+        938,
+        952,
+        832
+      ],
+      "Shi_LIF-Net_ref29": [
+        702,
+        746,
+        797,
+        842,
+        861,
+        915,
+        936,
+        828
+      ],
+      "Xie_Deep_CNN_ref30": [
+        734,
+        744,
+        763,
+        796,
+        824,
+        832,
+        834,
+        790
+      ],
+      "own_MS-CSANet": [
+        697,
+        759,
+        826,
+        871,
+        902,
+        919,
+        935,
+        844
+      ]
+    },
+    "table3": {
+      "Res18+CBAM": [
+        689,
+        750,
+        819,
+        876,
+        907,
+        918,
+        930,
+        841
+      ],
+      "Res18+CBAM+MSB": [
+        689,
+        772,
+        804,
+        867,
+        896,
+        908,
+        923,
+        837
+      ],
+      "Res18+MSB": [
+        672,
+        764,
+        807,
+        870,
+        887,
+        920,
+        925,
+        835
+      ],
+      "Res18+MSB+CBAM": [
+        697,
+        759,
+        826,
+        871,
+        902,
+        919,
+        935,
+        844
+      ],
+      "Res18_3D": [
+        662,
+        746,
+        815,
+        864,
+        902,
+        918,
+        932,
+        834
+      ]
+    }
+  }
+}

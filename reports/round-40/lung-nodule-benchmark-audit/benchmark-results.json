@@ -1,0 +1,309 @@
+{
+  "candidate_label_audit": {
+    "v1": {
+      "0": {
+        "all": {
+          "patients": 887,
+          "rows": 549714,
+          "series": 888
+        },
+        "any_public_diagnosis_sheet_record": {
+          "patients": 156,
+          "rows": 110185,
+          "series": 157
+        },
+        "broad_public_histologic_benign_donor_upper": {
+          "patients": 8,
+          "rows": 5023,
+          "series": 8
+        },
+        "broad_public_histologic_malignancy_donor_upper": {
+          "patients": 76,
+          "rows": 54402,
+          "series": 77
+        }
+      },
+      "1": {
+        "all": {
+          "patients": 589,
+          "rows": 1351,
+          "series": 590
+        },
+        "any_public_diagnosis_sheet_record": {
+          "patients": 119,
+          "rows": 298,
+          "series": 120
+        },
+        "broad_public_histologic_benign_donor_upper": {
+          "patients": 8,
+          "rows": 19,
+          "series": 8
+        },
+        "broad_public_histologic_malignancy_donor_upper": {
+          "patients": 66,
+          "rows": 183,
+          "series": 67
+        }
+      },
+      "distinct_challenge_reference_nodules_reached_by_positives_at_half_diameter": 1120,
+      "published_BMC_250_positive_sample_minimum_without_public_histologic_malignancy_donor_candidate_match": 67
+    },
+    "v2": {
+      "0": {
+        "all": {
+          "patients": 887,
+          "rows": 753418,
+          "series": 888
+        },
+        "any_public_diagnosis_sheet_record": {
+          "patients": 156,
+          "rows": 147912,
+          "series": 157
+        },
+        "broad_public_histologic_benign_donor_upper": {
+          "patients": 8,
+          "rows": 7401,
+          "series": 8
+        },
+        "broad_public_histologic_malignancy_donor_upper": {
+          "patients": 76,
+          "rows": 75637,
+          "series": 77
+        }
+      },
+      "1": {
+        "all": {
+          "patients": 599,
+          "rows": 1557,
+          "series": 600
+        },
+        "any_public_diagnosis_sheet_record": {
+          "patients": 121,
+          "rows": 368,
+          "series": 122
+        },
+        "broad_public_histologic_benign_donor_upper": {
+          "patients": 8,
+          "rows": 22,
+          "series": 8
+        },
+        "broad_public_histologic_malignancy_donor_upper": {
+          "patients": 68,
+          "rows": 239,
+          "series": 69
+        }
+      },
+      "distinct_challenge_reference_nodules_reached_by_positives_at_half_diameter": 1166,
+      "published_BMC_250_positive_sample_minimum_without_public_histologic_malignancy_donor_candidate_match": 11
+    }
+  },
+  "lidc": {
+    "CT_patients": 1010,
+    "CT_scans": 1018,
+    "LUNA_CT_source_series_with_at_least_one_XML_malignancy_rating": 763,
+    "XML_records_with_CT_UID": 1036,
+    "multiple_timepoint_patients": 8,
+    "public_diagnosis_sheet_patients": 157,
+    "unique_CT_UIDs_from_XML": 1018
+  },
+  "luna": {
+    "CT_scans": 888,
+    "all_UIDs_exact_TCIA_match": 888,
+    "cross_scan_pair": [
+      {
+        "held_out_fold_reference_nodules": 128,
+        "held_out_fold_scans": 89,
+        "other_scan_source_fold": 6,
+        "reference_nodules": 1,
+        "scan_slices_TCiA": 292,
+        "test_fold": 2,
+        "v1_candidates": {
+          "0": 567,
+          "1": 1
+        },
+        "v2_candidates": {
+          "0": 914,
+          "1": 2
+        }
+      },
+      {
+        "held_out_fold_reference_nodules": 129,
+        "held_out_fold_scans": 89,
+        "other_scan_source_fold": 2,
+        "reference_nodules": 2,
+        "scan_slices_TCiA": 181,
+        "test_fold": 6,
+        "v1_candidates": {
+          "0": 498,
+          "1": 4
+        },
+        "v2_candidates": {
+          "0": 831,
+          "1": 9
+        }
+      }
+    ],
+    "folds": {
+      "0": {
+        "public_reference_lesions": 112,
+        "scans": 89,
+        "v2_negative_candidates": 78997,
+        "v2_positive_candidates": 138
+      },
+      "1": {
+        "public_reference_lesions": 128,
+        "scans": 89,
+        "v2_negative_candidates": 70842,
+        "v2_positive_candidates": 170
+      },
+      "2": {
+        "public_reference_lesions": 128,
+        "scans": 89,
+        "v2_negative_candidates": 74277,
+        "v2_positive_candidates": 181
+      },
+      "3": {
+        "public_reference_lesions": 119,
+        "scans": 89,
+        "v2_negative_candidates": 75792,
+        "v2_positive_candidates": 158
+      },
+      "4": {
+        "public_reference_lesions": 128,
+        "scans": 89,
+        "v2_negative_candidates": 76413,
+        "v2_positive_candidates": 170
+      },
+      "5": {
+        "public_reference_lesions": 108,
+        "scans": 89,
+        "v2_negative_candidates": 75564,
+        "v2_positive_candidates": 127
+      },
+      "6": {
+        "public_reference_lesions": 129,
+        "scans": 89,
+        "v2_negative_candidates": 76517,
+        "v2_positive_candidates": 154
+      },
+      "7": {
+        "public_reference_lesions": 111,
+        "scans": 89,
+        "v2_negative_candidates": 74943,
+        "v2_positive_candidates": 120
+      },
+      "8": {
+        "public_reference_lesions": 118,
+        "scans": 88,
+        "v2_negative_candidates": 74293,
+        "v2_positive_candidates": 195
+      },
+      "9": {
+        "public_reference_lesions": 105,
+        "scans": 88,
+        "v2_negative_candidates": 75780,
+        "v2_positive_candidates": 144
+      }
+    },
+    "leave_out_both_duplicate_source_scans": {
+      "CT_scans": 886,
+      "maximum_abs_change_at_fixed_threshold_sensitivity": 0.002529510961214165,
+      "reference_nodules": 1183
+    },
+    "multiple_timepoint_patient_count": 1,
+    "patients_across_folds": 1,
+    "reference_nodules": 1186,
+    "scans_with_reference_nodules": 601,
+    "unique_patients": 887
+  },
+  "sources": {
+    "lidc-series.json": {
+      "bytes": 852000,
+      "sha256": "f83ee343f229240226e6e554a2a4ce9a73a414b88cb6ee0cbddc2eef4cf968e0",
+      "url": "https://services.cancerimagingarchive.net/nbia-api/services/v1/getSeries?Collection=LIDC-IDRI&Modality=CT&format=json"
+    },
+    "lidc-xml.zip": {
+      "bytes": 9034311,
+      "sha256": "644557a3aa305602609c718b0cae33a93be762e8901a80bcd9df735b0ec6ab90",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/LIDC-XML-only.zip"
+    },
+    "luna-annot.csv": {
+      "bytes": 136986,
+      "published_Zenodo_md5_verified": "f4404df491aee6445a4485061bfdffdd",
+      "sha256": "db9adb75b381f3e95b1f601d9b63f2e42bd6536ab5a06dc539c5ec8a4005cec7",
+      "url": "https://huggingface.co/datasets/MedOtter/LUNA16/resolve/fb396557c4e23feaf9c432cea7fc8426214648fb/annotations.csv"
+    },
+    "luna-cand.csv": {
+      "bytes": 55427881,
+      "published_Zenodo_md5_verified": "2493fb3a766f71a7e1c6591d45191215",
+      "sha256": "f72af66d77b6d95d49d40745a371cecd91e758f467a83734b86521d627836649",
+      "url": "https://huggingface.co/datasets/MedOtter/LUNA16/resolve/fb396557c4e23feaf9c432cea7fc8426214648fb/candidates.csv"
+    },
+    "luna-cand2.csv": {
+      "bytes": 72058556,
+      "pinned_unzipped_mirror_md5": "eaef417c9e202327405f838f0e8bf7ac",
+      "sha256": "8c168d9113f97a3cfd609d18703c50a62067f8f61fe4833be1650a02baa43c82",
+      "url": "https://huggingface.co/datasets/MedOtter/LUNA16/resolve/fb396557c4e23feaf9c432cea7fc8426214648fb/candidates_V2.csv"
+    },
+    "medotter-scans.csv": {
+      "bytes": 303996,
+      "sha256": "dee31fe678eac20ba41d1f55b1b48cc5b662bae6d87c12cb83de5bafe4315f5e",
+      "url": "https://huggingface.co/datasets/MedOtter/LIDC-IDRI/resolve/6ddf7cab582ee2f9da278f996f3bc9c1940f57b2/scans.csv"
+    },
+    "subset0.json": {
+      "bytes": 46472,
+      "sha256": "e176cb34c04cdb3d82302e302127136ac7639aebe41ac11b7522dea3846d41de",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset0?limit=250"
+    },
+    "subset1.json": {
+      "bytes": 46470,
+      "sha256": "6d1a8fa438efafa01a95e560522dbc8c6ae7f07491ef5aa2c7eaffd79c1feaea",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset1?limit=250"
+    },
+    "subset2.json": {
+      "bytes": 46490,
+      "sha256": "4aa6d6ff4fec4cde06a5bab55cf335efd83df4eb98737abec4c2c395c0c8ab3f",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset2?limit=250"
+    },
+    "subset3.json": {
+      "bytes": 46482,
+      "sha256": "53c130d18f5bf0a397f22e88601b250e58314180a25b82a2cd4730c3790bf94d",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset3?limit=250"
+    },
+    "subset4.json": {
+      "bytes": 46480,
+      "sha256": "e078aa3a7fcc38bbcf99710a34344801a7cdc088f24adfc6520733a4759d7be9",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset4?limit=250"
+    },
+    "subset5.json": {
+      "bytes": 46468,
+      "sha256": "19e60f3a3bdb09cf4d62a54c875247471009771cdee723b5b18e973d0b46ff77",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset5?limit=250"
+    },
+    "subset6.json": {
+      "bytes": 46492,
+      "sha256": "538bfcdefd65157d5a6d99ae148a1d4e7bc73f19521a6e45602b949e2b5396d1",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset6?limit=250"
+    },
+    "subset7.json": {
+      "bytes": 46470,
+      "sha256": "0d2c021252d57ef2497e44424a7e61d7a5b9d3bdd81c7f51a02a35fafb97512e",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset7?limit=250"
+    },
+    "subset8.json": {
+      "bytes": 45935,
+      "sha256": "bb6a7d226334c9a1297feb36637f9cb46920346f5b3d9b34f6ca8ea2f56419b8",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset8?limit=250"
+    },
+    "subset9.json": {
+      "bytes": 45953,
+      "sha256": "8db57633ffb35516738438aa0b965d486d93357109b87ba75f054ca57daf892d",
+      "url": "https://huggingface.co/api/datasets/MedOtter/LUNA16/tree/fb396557c4e23feaf9c432cea7fc8426214648fb/subset9?limit=250"
+    },
+    "tcia-diag.xls": {
+      "bytes": 46080,
+      "sha256": "5b7cdcb0fc016e976f5c65d8122bb93c3665432d44e1573bac1cc9573079868a",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/tcia-diagnosis-data-2012-04-20.xls"
+    }
+  }
+}
