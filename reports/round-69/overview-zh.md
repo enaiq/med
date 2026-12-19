@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [认知障碍综述的试验输入与引文](dementia-insulin-meta-provenance/report-zh.md) | 重复计入同试验、基线作为效果、SE 当作 SD；原件复算固定和随机两类结果。 |
+| [乳腺癌 MRI 分型的跨刊图表对应](breast-mri-cohort-output-reuse/report-zh.md) | 两篇不同地点与年份的队列叙述共享三张对应病例图及十六项准确率，原图和逐项统计可复核。 |
 
 ## 证据边界
 
