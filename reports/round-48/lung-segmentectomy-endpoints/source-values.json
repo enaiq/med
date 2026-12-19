@@ -1,0 +1,80 @@
+{
+  "hattori_2024": {
+    "doi": "10.1016/S2213-2600(23)00382-X",
+    "cutoff": "2020-06-13",
+    "groups": ["lobectomy", "segmentectomy"],
+    "os_deaths_abstract": [55, 38],
+    "numbers_printed_adjacent_to_rfs_in_abstract": [34, 52],
+    "period_labels_year": [0,1,2,3,4,5,6,7,8,9,10,11],
+    "figure_1": {
+      "os_lobectomy": {"at_risk": [274,272,260,255,244,233,198,149,79,38,12,0], "censored": [0,1,0,0,1,1,27,46,67,38,26,12], "published_km_5y_pct": 86.1},
+      "os_segmentectomy": {"at_risk": [279,277,272,263,260,254,224,158,100,57,14,0], "censored": [0,1,0,1,0,2,25,62,53,42,42,13], "published_km_5y_pct": 92.4},
+      "rfs_lobectomy": {"at_risk": [274,264,251,239,228,221,187,141,75,33,11,0], "censored": [0,1,0,0,1,1,27,43,63,38,22,11], "published_km_5y_pct": 81.7},
+      "rfs_segmentectomy": {"at_risk": [279,269,253,240,231,225,196,136,85,47,10,0], "censored": [0,1,0,1,0,2,24,56,44,36,36,10], "published_km_5y_pct": 82.0}
+    },
+    "supplement_postoperative_recurrence": {"S2_age_ge70": [17,18], "S3_age_lt70": [17,34], "S4_male": [27,36], "S5_female": [7,16]},
+    "supplement_locoregional_recurrence": {
+      "S2_age_ge70": [14,15], "S3_age_lt70_print": [4,30], "S4_male": [17,29], "S5_female": [4,16],
+      "S3_young_lobectomy_loco_only_and_both": [3,4], "S3_young_sample": [160,167], "S3_young_lobectomy_print_pct": 4.4, "S3_p": 0.0001, "abstract": [21,45]
+    },
+    "os_hr_lower_95_ci_abstract_vs_figures": [0.41,0.42]
+  },
+  "calgb_140503": {
+    "doi": "10.1056/NEJMoa2212083",
+    "groups": ["sublobar", "lobar"],
+    "randomized_n": [340,357],
+    "main_dfs_5y_pct": [63.6,64.1],
+    "main_dfs_hr": 1.01,
+    "main_dfs_hr_90_ci": [0.83,1.24],
+    "noninferiority_hr_margin": 1.306,
+    "main_os_5y_pct": [80.3,78.9],
+    "posthoc_rfs_5y_pct": [70.2,71.2],
+    "posthoc_rfs_hr": 1.05,
+    "posthoc_rfs_hr_95_ci": [0.80,1.39],
+    "wclc_abstract_dfs_5y_pct": [63.9,64.3],
+    "wclc_abstract_dfs_hr": 0.999,
+    "wclc_abstract_dfs_hr_90_ci": [0.816,1.224],
+    "recurrence_pattern_n": [336,351],
+    "local_regional_events": [45,35],
+    "cross_from_sublobar_to_lobar": 10,
+    "cross_from_lobar_to_sublobar": 5,
+    "posthoc_actually_received_segment_and_wedge": [131,204]
+  },
+  "jcog_0802_main": {
+    "doi": "10.1016/S0140-6736(21)02333-3",
+    "umin": "UMIN000002317",
+    "groups": ["segmentectomy","lobectomy"],
+    "randomized_n": [552,554],
+    "prespecified_ni_primary": "OS",
+    "noninferiority_hr_margin": 1.54,
+    "primary_median_followup_years": 7.3,
+    "os_5y_pct": [94.3,91.1],
+    "os_hr": 0.663,
+    "os_ci": [0.474,0.927],
+    "os_superiority_p": 0.0082,
+    "rfs_5y_pct": [88.0,87.9],
+    "rfs_hr": 0.998,
+    "rfs_ci": [0.753,1.323],
+    "rfs_p": 0.9889,
+    "first_local_pct": [10.5,5.4],
+    "first_local_p": 0.0018,
+    "fev1_change_between_arm_medians_pp": 3.5,
+    "fev1_clinical_threshold_pp": 10,
+    "final_median_followup_years": 10.5,
+    "os_10y_pct": [83.6,79.8],
+    "final_os_hr": 0.864,
+    "final_os_ci": [0.668,1.119],
+    "final_local_pct": [11.2,5.8]
+  },
+  "chinese_reporting": {
+    "cjco_2023": "10.12354/j.issn.1000-8179.2023.20230037",
+    "cma_2023": "10.3760/cma.j.cn112137-20230510-00767",
+    "cma_2024": "10.3760/cma.j.cn112152-20240510-00189",
+    "china_lung_cancer_2022": "10.3779/j.issn.1009-3419.2022.102.50",
+    "china_oncology_2024": "10.19401/j.cnki.1007-3639.2024.04.001",
+    "local_2026_os_10y_pct": [83.0,79.8],
+    "local_2026_os_primary_report_p_upper": 0.001,
+    "local_2026_calgb_hr": 1.01,
+    "local_2026_calgb_dfs": [63.9,64.3]
+  }
+}
