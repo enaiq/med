@@ -1,0 +1,32 @@
+{
+  "panseer": {
+    "cohort":123115,"cancer_candidates":575,"diagnosis_before_QC":221,"selected_prediagnosis":191,"paragraph_prediagnosis":143,
+    "method_cutoff":0.583,"supplementary_note_1_cutoff":0.581,
+    "workbook_group_formula":"positive LR Call given heads; specificity uses healthy class",
+    "group_order":["Healthy","Post-Diagnosis","Pre-Diagnosis"],
+    "published_table_1":[
+      {"split":"Leave-In","n":[207,110,93],"percent":[94.7,88.2,91.4],"score_positive":[11,97,85],"workbook_correct":[196,97,85]},
+      {"split":"Leave-Out","n":[207,113,98],"percent":[96.1,87.6,94.9],"score_positive":[8,99,93],"workbook_correct":[199,99,93]}
+    ],
+    "both_thresholds_interval_scores":[0.58192498,0.58276637],
+    "prediagnosis_year_bucket":{"Leave-In":{"n":[22,21,19,31],"positive":[22,19,18,26]},"Leave-Out":{"n":[21,23,31,23],"positive":[20,22,29,22]}},
+    "reported_test_year_2_3":[93.6,78.6,99.2],"unconditional_source_direct_ids_or_rows_published":false
+  },
+  "thunder": {
+    "figure_1_prospective_enrolled":[1433,1075],"figure_1_age_matched":[505,505],"figure_1_quality_exclusions":[51,13],
+    "table_1_independent_cancer_sex":[198,275],
+    "stage_totals":[113,88,142,130],
+    "independent_Fig3D_ovary_row":[1,1,1,1,62,1],
+    "independent_Fig3D_full_matrices":[[36,1,0,1,1,0],[4,22,0,0,1,0],[0,1,71,0,0,0],[3,19,3,47,3,1],[1,1,1,1,62,1],[0,3,5,2,2,34]],
+    "s3_tumour_row_names":["Colorectal","Esophageal","Liver","Lung","Ovarian","Pancreatic"],
+    "s3_stage_denominators":[[14,14,25,6],[9,16,10,12],[22,22,20,18],[40,6,36,39],[3,6,34,30],[25,24,17,25]],
+    "s3_stage_detected":[[[4,10,19,6],[2,6,8,11],[17,18,19,18],[11,2,30,33],[1,4,32,30],[5,8,9,24]],[[5,11,22,6],[3,10,9,11],[18,19,20,18],[15,3,31,35],[1,5,32,30],[9,9,9,24]]],
+    "s4_sex_positive_ovary_omitted":[[[64,125],[196,275]],[[68,125],[219,275]]],
+    "s4_specificity_by_sex":[[[255,259],[213,214]],[[245,259],[205,214]]],
+    "s4_age_ovary_detected":[[[52,53],[15,20]],[[52,53],[16,20]]],
+    "printed_intervals_percent":[{"sen":[69.1,64.8,73.3],"spe":[98.9,97.6,99.7]},{"sen":[75.1,71.9,79.8],"spe":[95.1,92.8,96.9]}],
+    "tpo_1_tpo_2":[83.2,91.7],
+    "shared_centers_original_supp_p2":["Guangdong Provincial People’s Hospital","First Affiliated Hospital of Zhengzhou University","Shanghai Chest Hospital","Ruijin Hospital of Shanghai Jiao Tong University School of Medicine","Cancer Hospital Chinese Academy of Medical Sciences"],
+    "usual_care_five_year":31.4,"simulated_five_year_MCDBT1":[41.8,44.1]
+  }
+}

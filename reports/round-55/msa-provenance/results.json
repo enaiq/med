@@ -1,0 +1,247 @@
+{
+  "Piras_2020_Chen_2023": {
+    "Chen": {
+      "C2_controls_age": {
+        "max": 99.0,
+        "mean": 84.170212766,
+        "min": 53.0,
+        "n": 47,
+        "sample_sd": 9.0873039694
+      },
+      "C2_patients_MSA_C_age": {
+        "max": 73.0,
+        "mean": 63.5454545455,
+        "min": 56.0,
+        "n": 11,
+        "sample_sd": 6.4243853615
+      },
+      "age_only_rank_comparison": {
+        "auc_age_younger_as_case": 0.941972920696,
+        "control_rows_within_case_min_max": 3,
+        "pair_credit": 487.0,
+        "pairs": 517
+      },
+      "clinical_and_neuropath_category": {
+        "HC:HC": 47,
+        "MSA_C:MSA_OPCA": 9,
+        "MSA_C:SND_OPCA": 2,
+        "MSA_P:MSA_OPCA": 6,
+        "MSA_P:MSA_SND": 16,
+        "MSA_P:SND_OPCA": 14
+      },
+      "indie_NSW_C1_age_only_positive_direction": {
+        "auc_age_younger_as_case": 0.35,
+        "control_rows_within_case_min_max": 7,
+        "pair_credit": 17.5,
+        "pairs": 50
+      },
+      "indie_NSW_C1_count": [
+        5,
+        10
+      ],
+      "same_cohort_pmi_t_pvalue": 0.742101010713,
+      "six_feature_ROCs_printed_visual": {
+        "BID": 0.662,
+        "FTH1": 0.741,
+        "FTL": 0.716,
+        "IL33": 0.716,
+        "STEAP3": 0.741,
+        "TP53": 0.791
+      },
+      "source_adjusted_expression_controls": {
+        "FTH1": {
+          "C1_adjusted_p": 0.400767435,
+          "C1_log2_FC": -0.640759306,
+          "C2_adjusted_p": 0.062716516,
+          "C2_log2_FC": -0.999121099,
+          "combined_adjusted_p": 0.018372164,
+          "workbook_row": 426
+        },
+        "STEAP3": {
+          "C1_adjusted_p": 0.032651055,
+          "C1_log2_FC": 1.77887054,
+          "C2_adjusted_p": 0.063723087,
+          "C2_log2_FC": 1.241527181,
+          "combined_adjusted_p": 0.001661453,
+          "workbook_row": 72
+        }
+      }
+    },
+    "Piras": {
+      "C1_GEO_control_age": {
+        "max": 84.0,
+        "mean": 70.8947368421,
+        "min": 59.0,
+        "n": 19,
+        "sample_sd": 7.2025823829
+      },
+      "C1_LCM_public_title_matches_lower_bound": 6,
+      "C1_Published_Methods_reported_healthy_n": 10,
+      "C1_Table1A_GEO_healthy_n": 19,
+      "C1_age_ttests": [
+        {
+          "MSA": {
+            "max": 84.0,
+            "mean": 70.1578947368,
+            "min": 60.0,
+            "n": 19,
+            "sample_sd": 7.373097931
+          },
+          "cold_genomic_repository_p": 0.757136454563,
+          "cold_genomic_repository_t": -0.311607342333,
+          "group": "MSA-all",
+          "printed_p": 0.757,
+          "printed_t": -0.311,
+          "test_of_printed_control_mean": {
+            "p": 0.8059987677,
+            "t": 0.2474071465
+          }
+        },
+        {
+          "MSA": {
+            "max": 74.0,
+            "mean": 66.8,
+            "min": 61.0,
+            "n": 5,
+            "sample_sd": 5.8480766069
+          },
+          "cold_genomic_repository_p": 0.255373855171,
+          "cold_genomic_repository_t": -1.167836470477,
+          "group": "MSA-P",
+          "printed_p": 0.255,
+          "printed_t": -1.168,
+          "test_of_printed_control_mean": {
+            "p": 0.3924755123,
+            "t": -0.8722816164
+          }
+        },
+        {
+          "MSA": {
+            "max": 82.0,
+            "mean": 72.2,
+            "min": 64.0,
+            "n": 5,
+            "sample_sd": 6.6483080554
+          },
+          "cold_genomic_repository_p": 0.718228006634,
+          "cold_genomic_repository_t": 0.365501215561,
+          "group": "MSA-C",
+          "printed_p": 0.718,
+          "printed_t": 0.366,
+          "test_of_printed_control_mean": {
+            "p": 0.4365299558,
+            "t": 0.7925041802
+          }
+        }
+      ],
+      "C1_printed_control_age": [
+        69.6,
+        6.5
+      ],
+      "C1_site_counts": {
+        "Arizona": {
+          "cases": 9,
+          "controls": 9
+        },
+        "New South Wales": {
+          "cases": 10,
+          "controls": 10
+        }
+      },
+      "C2_final": {
+        "HC": 47,
+        "MSA_C": 11,
+        "MSA_P": 36
+      },
+      "C2_post_QC_MSA": 47,
+      "C2_pre_QC_MSA": 48,
+      "LCM_post_QC": 9,
+      "LCM_pre_QC": 12
+    }
+  },
+  "Taha_2023": {
+    "ROC": {
+      "MSA_vs_HC_AUC": 0.993,
+      "bootstrap_size_CI_description": 500,
+      "case_measurement_n_MSA": 30,
+      "control_measurement_n": 32,
+      "exact_zero_error_rate": 100.0,
+      "printed_sensitivity": 0.999,
+      "rate_one_error_if_n30": 96.666666667,
+      "upper_nonperfect_rate_if_1_to_S1_total_109": 99.082568807
+    },
+    "S1_sex_cell_copy_control": [
+      58,
+      51
+    ],
+    "tau_S2": {
+      "PD_UPDRS_printed_mean": 12.6,
+      "PD_UPDRS_range": [
+        0,
+        5
+      ],
+      "all_sex_cell": [
+        58,
+        51
+      ],
+      "cases_header": 153,
+      "control_header": 54,
+      "control_sex_cells": [
+        35,
+        16
+      ],
+      "group_sex_total": [
+        101,
+        49
+      ],
+      "mean_above_upper": 7.6
+    },
+    "weighted_age": [
+      {
+        "group_ages": [
+          60.2,
+          71.6,
+          62.7
+        ],
+        "header_group_n": [
+          32,
+          47,
+          30
+        ],
+        "pooled_same_n": 65.8036697,
+        "printed_overall": 66.8,
+        "rounding_gap_if_shared_denominators": 0.8963303
+      },
+      {
+        "group_ages": [
+          64.8,
+          71.1,
+          63.7
+        ],
+        "header_group_n": [
+          54,
+          51,
+          48
+        ],
+        "pooled_same_n": 66.554902,
+        "printed_overall": 67.1,
+        "rounding_gap_if_shared_denominators": 0.445098
+      },
+      {
+        "group_ages": [
+          66.4,
+          72.0,
+          62.5
+        ],
+        "header_group_n": [
+          88,
+          79,
+          74
+        ],
+        "pooled_same_n": 67.0381743,
+        "printed_overall": 67.0,
+        "rounding_gap_if_shared_denominators": 0
+      }
+    ]
+  }
+}

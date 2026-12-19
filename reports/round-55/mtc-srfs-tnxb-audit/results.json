@@ -1,0 +1,574 @@
+{
+  "publication": {
+    "SRFS_original_t0": "initial surgery",
+    "SRFS_original_event": "first structural disease",
+    "TMA_overlap_explicitly_disclosed_n": 27
+  },
+  "time_scope": {
+    "total": 102,
+    "event_labels": 25,
+    "non_event_labels": 77,
+    "usable_times": 93,
+    "usable_event_times": 16,
+    "unavailable_times_among_event_labels": 9,
+    "unavailable_times_among_other_labels": 0,
+    "usable_times_encoded_as_text": 1,
+    "S1_to_S10_exact_key_matches": 102
+  },
+  "time_to_event_comparisons": {
+    "Fig2d_RET_M918T_vs_other_RET": {
+      "groups": {
+        "first": {
+          "n_enrolled": 33,
+          "events_recorded": 14,
+          "n_with_time": 28,
+          "events_with_time": 9,
+          "events_without_time": 5,
+          "KM_end_with_usable_time": 0.5215909090909091
+        },
+        "second": {
+          "n_enrolled": 44,
+          "events_recorded": 6,
+          "n_with_time": 41,
+          "events_with_time": 3,
+          "events_without_time": 3,
+          "KM_end_with_usable_time": 0.8491898148148148
+        }
+      },
+      "logrank_usable_times": {
+        "P": 0.01001379434667303,
+        "U": 4.333230025962749,
+        "variance": 2.831066623267835,
+        "expected_high_events_unweighted": 4.66676997403725
+      },
+      "hypothetical_missing_time_grid": {
+        "months": [
+          2,
+          6,
+          12,
+          24,
+          48,
+          72,
+          96,
+          133
+        ],
+        "cases": 64,
+        "min": {
+          "P": 0.0001305327392339984,
+          "month_filled_first_group": 2,
+          "month_filled_second_group": 133,
+          "high_group_O_minus_E": 7.5522773252452975
+        },
+        "max": {
+          "P": 0.12776517369697138,
+          "month_filled_first_group": 133,
+          "month_filled_second_group": 2,
+          "high_group_O_minus_E": 2.9750027990343377
+        },
+        "number_P_gt_05": 7,
+        "number_first_group_O_less_than_E": 0
+      },
+      "printed_P": 0.01
+    },
+    "Fig3k_Mesenchymal_vs_Basal": {
+      "groups": {
+        "first": {
+          "n_enrolled": 33,
+          "events_recorded": 12,
+          "n_with_time": 30,
+          "events_with_time": 9,
+          "events_without_time": 3,
+          "KM_end_with_usable_time": 0.46478457603777307
+        },
+        "second": {
+          "n_enrolled": 36,
+          "events_recorded": 5,
+          "n_with_time": 33,
+          "events_with_time": 2,
+          "events_without_time": 3,
+          "KM_end_with_usable_time": 0.917763157894737
+        }
+      },
+      "logrank_usable_times": {
+        "P": 0.005032914022488913,
+        "U": 4.5500110883972065,
+        "variance": 2.631383164602469,
+        "expected_high_events_unweighted": 4.4499889116027935
+      },
+      "hypothetical_missing_time_grid": {
+        "months": [
+          2,
+          6,
+          12,
+          24,
+          48,
+          72,
+          96,
+          133
+        ],
+        "cases": 64,
+        "min": {
+          "P": 0.0016937701688528367,
+          "month_filled_first_group": 6,
+          "month_filled_second_group": 133,
+          "high_group_O_minus_E": 5.814271831982567
+        },
+        "max": {
+          "P": 0.16520528849953325,
+          "month_filled_first_group": 133,
+          "month_filled_second_group": 2,
+          "high_group_O_minus_E": 2.5745036756968913
+        },
+        "number_P_gt_05": 7,
+        "number_first_group_O_less_than_E": 0
+      },
+      "printed_P": 0.005
+    },
+    "Fig6d_TNC_high_vs_low": {
+      "groups": {
+        "first": {
+          "n_enrolled": 51,
+          "events_recorded": 21,
+          "n_with_time": 44,
+          "events_with_time": 14,
+          "events_without_time": 7,
+          "KM_end_with_usable_time": 0.5408575355352375
+        },
+        "second": {
+          "n_enrolled": 51,
+          "events_recorded": 4,
+          "n_with_time": 49,
+          "events_with_time": 2,
+          "events_without_time": 2,
+          "KM_end_with_usable_time": 0.9480249480249481
+        }
+      },
+      "logrank_usable_times": {
+        "P": 0.0011201458294167691,
+        "U": 6.496216456309075,
+        "variance": 3.9746000067385703,
+        "expected_high_events_unweighted": 7.503783543690924
+      },
+      "hypothetical_missing_time_grid": {
+        "months": [
+          2,
+          6,
+          12,
+          24,
+          48,
+          72,
+          96,
+          133
+        ],
+        "cases": 64,
+        "min": {
+          "P": 1.4053592970814143e-05,
+          "month_filled_first_group": 2,
+          "month_filled_second_group": 133,
+          "high_group_O_minus_E": 10.276834707668943
+        },
+        "max": {
+          "P": 0.011861182584988765,
+          "month_filled_first_group": 133,
+          "month_filled_second_group": 2,
+          "high_group_O_minus_E": 5.377729063567524
+        },
+        "number_P_gt_05": 0,
+        "number_first_group_O_less_than_E": 0
+      },
+      "printed_P": 0.0011
+    },
+    "Fig6d_TNXB_high_vs_low": {
+      "groups": {
+        "first": {
+          "n_enrolled": 51,
+          "events_recorded": 18,
+          "n_with_time": 48,
+          "events_with_time": 15,
+          "events_without_time": 3,
+          "KM_end_with_usable_time": 0.5373072248651913
+        },
+        "second": {
+          "n_enrolled": 51,
+          "events_recorded": 7,
+          "n_with_time": 45,
+          "events_with_time": 1,
+          "events_without_time": 6,
+          "KM_end_with_usable_time": 0.95
+        }
+      },
+      "logrank_usable_times": {
+        "P": 0.00021654852009986376,
+        "U": 7.375391496112143,
+        "variance": 3.9758359218095523,
+        "expected_high_events_unweighted": 7.624608503887856
+      },
+      "hypothetical_missing_time_grid": {
+        "months": [
+          2,
+          6,
+          12,
+          24,
+          48,
+          72,
+          96,
+          133
+        ],
+        "cases": 64,
+        "min": {
+          "P": 4.676089731934924e-06,
+          "month_filled_first_group": 96,
+          "month_filled_second_group": 133,
+          "high_group_O_minus_E": 9.745027504363776
+        },
+        "max": {
+          "P": 0.0489258977907512,
+          "month_filled_first_group": 133,
+          "month_filled_second_group": 2,
+          "high_group_O_minus_E": 4.661369754886151
+        },
+        "number_P_gt_05": 0,
+        "number_first_group_O_less_than_E": 0
+      },
+      "printed_P": 0.0036,
+      "conditional_month_tie_ordering": {
+        "U_bounds": [
+          7.327386665839585,
+          7.414050574916375
+        ],
+        "V_bounds": [
+          3.975025381371636,
+          3.9838337997364617
+        ],
+        "P_bounds": [
+          0.0002002883960122966,
+          0.0002414905325268644
+        ]
+      },
+      "alternative_weight_controls": {
+        "gehan_breslow": 0.00026614356250604895,
+        "tarone_ware": 0.00020419604501409103,
+        "FH_late_0_1": 0.004017073036636066
+      },
+      "alternative_within_93_median_controls": {
+        "strict_greater": 0.00010809640422720138,
+        "greater_or_equal": 0.00016880060532744383
+      },
+      "event_time_availability_fisher_descriptive_P": 0.0028708133971291866
+    }
+  },
+  "Fig6d_raster_calibration": {
+    "TNC_high": {
+      "points": [
+        {
+          "month": 11.5,
+          "raster": 0.9010695187165776,
+          "KM_S1_S10": 0.9016203703703702,
+          "raster_minus_KM": -0.00055085165379265
+        },
+        {
+          "month": 23.5,
+          "raster": 0.8168449197860963,
+          "KM_S1_S10": 0.8167275432900433,
+          "raster_minus_KM": 0.00011737649605303435
+        },
+        {
+          "month": 35.5,
+          "raster": 0.7232620320855615,
+          "KM_S1_S10": 0.7233496760217776,
+          "raster_minus_KM": -8.764393621607525e-05
+        },
+        {
+          "month": 47.5,
+          "raster": 0.68048128342246,
+          "KM_S1_S10": 0.68079969507932,
+          "raster_minus_KM": -0.00031841165686008477
+        },
+        {
+          "month": 59.5,
+          "raster": 0.5467914438502673,
+          "KM_S1_S10": 0.5408575355352375,
+          "raster_minus_KM": 0.005933908315029823
+        },
+        {
+          "month": 71.5,
+          "raster": 0.5414438502673797,
+          "KM_S1_S10": 0.5408575355352375,
+          "raster_minus_KM": 0.0005863147321422124
+        },
+        {
+          "month": 95.5,
+          "raster": 0.5414438502673797,
+          "KM_S1_S10": 0.5408575355352375,
+          "raster_minus_KM": 0.0005863147321422124
+        },
+        {
+          "month": 119.5,
+          "raster": 0.5414438502673797,
+          "KM_S1_S10": 0.5408575355352375,
+          "raster_minus_KM": 0.0005863147321422124
+        }
+      ],
+      "max_abs_raster_difference": 0.005933908315029823
+    },
+    "TNC_low": {
+      "points": [
+        {
+          "month": 11.5,
+          "raster": 0.9906417112299465,
+          "KM_S1_S10": 1.0,
+          "raster_minus_KM": -0.009358288770053513
+        },
+        {
+          "month": 23.5,
+          "raster": 0.9505347593582888,
+          "KM_S1_S10": 0.9480249480249481,
+          "raster_minus_KM": 0.002509811333340717
+        },
+        {
+          "month": 35.5,
+          "raster": 0.946524064171123,
+          "KM_S1_S10": 0.9480249480249481,
+          "raster_minus_KM": -0.0015008838538250746
+        },
+        {
+          "month": 47.5,
+          "raster": 0.9505347593582888,
+          "KM_S1_S10": 0.9480249480249481,
+          "raster_minus_KM": 0.002509811333340717
+        },
+        {
+          "month": 59.5,
+          "raster": 0.9478609625668449,
+          "KM_S1_S10": 0.9480249480249481,
+          "raster_minus_KM": -0.00016398545810314413
+        },
+        {
+          "month": 71.5,
+          "raster": 0.946524064171123,
+          "KM_S1_S10": 0.9480249480249481,
+          "raster_minus_KM": -0.0015008838538250746
+        },
+        {
+          "month": 95.5,
+          "raster": 0.946524064171123,
+          "KM_S1_S10": 0.9480249480249481,
+          "raster_minus_KM": -0.0015008838538250746
+        },
+        {
+          "month": 119.5,
+          "raster": 0.946524064171123,
+          "KM_S1_S10": 0.9480249480249481,
+          "raster_minus_KM": -0.0015008838538250746
+        }
+      ],
+      "max_abs_raster_difference": 0.009358288770053513
+    },
+    "TNXB_high": {
+      "points": [
+        {
+          "month": 11.5,
+          "raster": 0.8997326203208557,
+          "KM_S1_S10": 0.9073395740062407,
+          "raster_minus_KM": -0.007606953685384998
+        },
+        {
+          "month": 23.5,
+          "raster": 0.7820855614973262,
+          "KM_S1_S10": 0.7774901878024609,
+          "raster_minus_KM": 0.00459537369486529
+        },
+        {
+          "month": 35.5,
+          "raster": 0.6898395721925134,
+          "KM_S1_S10": 0.6895442719103289,
+          "raster_minus_KM": 0.00029530028218449633
+        },
+        {
+          "month": 47.5,
+          "raster": 0.6898395721925134,
+          "KM_S1_S10": 0.6895442719103289,
+          "raster_minus_KM": 0.00029530028218449633
+        },
+        {
+          "month": 59.5,
+          "raster": 0.5387700534759359,
+          "KM_S1_S10": 0.5373072248651913,
+          "raster_minus_KM": 0.0014628286107445376
+        },
+        {
+          "month": 71.5,
+          "raster": 0.5387700534759359,
+          "KM_S1_S10": 0.5373072248651913,
+          "raster_minus_KM": 0.0014628286107445376
+        },
+        {
+          "month": 95.5,
+          "raster": 0.5387700534759359,
+          "KM_S1_S10": 0.5373072248651913,
+          "raster_minus_KM": 0.0014628286107445376
+        },
+        {
+          "month": 119.5,
+          "raster": 0.5387700534759359,
+          "KM_S1_S10": 0.5373072248651913,
+          "raster_minus_KM": 0.0014628286107445376
+        }
+      ],
+      "max_abs_raster_difference": 0.007606953685384998
+    },
+    "TNXB_low": {
+      "points": [
+        {
+          "month": 11.5,
+          "raster": 1.0,
+          "KM_S1_S10": 1.0,
+          "raster_minus_KM": 0.0
+        },
+        {
+          "month": 23.5,
+          "raster": 1.0026737967914439,
+          "KM_S1_S10": 1.0,
+          "raster_minus_KM": 0.002673796791443861
+        },
+        {
+          "month": 35.5,
+          "raster": 1.0,
+          "KM_S1_S10": 1.0,
+          "raster_minus_KM": 0.0
+        },
+        {
+          "month": 47.5,
+          "raster": 0.9545454545454546,
+          "KM_S1_S10": 0.95,
+          "raster_minus_KM": 0.00454545454545463
+        },
+        {
+          "month": 59.5,
+          "raster": 0.9558823529411765,
+          "KM_S1_S10": 0.95,
+          "raster_minus_KM": 0.005882352941176561
+        },
+        {
+          "month": 71.5,
+          "raster": 0.9505347593582888,
+          "KM_S1_S10": 0.95,
+          "raster_minus_KM": 0.0005347593582888388
+        },
+        {
+          "month": 95.5,
+          "raster": 0.9505347593582888,
+          "KM_S1_S10": 0.95,
+          "raster_minus_KM": 0.0005347593582888388
+        },
+        {
+          "month": 119.5,
+          "raster": 0.9505347593582888,
+          "KM_S1_S10": 0.95,
+          "raster_minus_KM": 0.0005347593582888388
+        }
+      ],
+      "max_abs_raster_difference": 0.005882352941176561
+    }
+  },
+  "Table_S7": {
+    "row_24_no_row_25_yes_columns": [
+      "Total",
+      "Metabolic",
+      "Basal",
+      "Mesenchymal"
+    ],
+    "published": {
+      "No": [
+        "76 (74.5)",
+        "25 (75.8)",
+        "30 (83.3)",
+        "25 (75.8)"
+      ],
+      "Yes": [
+        "26 (25.5)",
+        "8 (24.2)",
+        "6 (16.7)",
+        "8 (24.2)"
+      ]
+    },
+    "S1_aggregate": {
+      "No": [
+        76,
+        25,
+        30,
+        21
+      ],
+      "Yes": [
+        26,
+        8,
+        6,
+        12
+      ]
+    },
+    "Fig3j_correct_Other_rows_controls": {
+      "stage_IV_Mesenchymal_vs_Basal": {
+        "n_matrix": [
+          [
+            23,
+            10
+          ],
+          [
+            13,
+            23
+          ]
+        ],
+        "Pearson_P": 0.005273231237549375
+      },
+      "stage_IV_Mesenchymal_vs_Metabolic": {
+        "n_matrix": [
+          [
+            23,
+            10
+          ],
+          [
+            14,
+            19
+          ]
+        ],
+        "Pearson_P": 0.025608025441668424
+      },
+      "BcR_or_BcPD_Mesenchymal_vs_Basal": {
+        "n_matrix": [
+          [
+            23,
+            10
+          ],
+          [
+            16,
+            20
+          ]
+        ],
+        "Pearson_P": 0.03454035716035183
+      },
+      "BcR_or_BcPD_Mesenchymal_vs_Metabolic": {
+        "n_matrix": [
+          [
+            23,
+            10
+          ],
+          [
+            15,
+            18
+          ]
+        ],
+        "Pearson_P": 0.04631984064460626
+      }
+    }
+  },
+  "Fig2c_e_controls": {
+    "M918T_vs_RET_other": {
+      "LN_t_test": 0.005123599137386032,
+      "TNM_III_IV_Fisher": 0.00037365982477162137
+    },
+    "M918T_vs_RET_wt": {
+      "LN_t_test": 0.0020963045488609495,
+      "TNM_III_IV_Fisher": 0.0017738382554399836
+    }
+  }
+}
