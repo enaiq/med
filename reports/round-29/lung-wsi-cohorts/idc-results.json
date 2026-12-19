@@ -1,0 +1,283 @@
+{
+  "article_reported_slide_counts": {
+    "cptac_lscc": 419,
+    "cptac_luad": 437,
+    "tcga_luad": 413,
+    "tcga_lusc": 405
+  },
+  "cptac_case_multiplier_limits": {
+    "any_candidate_whole_slide_patient_keys_ceiling": 456,
+    "conditional_bounds": {
+      "all_inc_normal_and_unspecified": {
+        "by_collection": {
+          "cptac_lscc": {
+            "candidate_capacity_histogram": {
+              "1": 2,
+              "2": 37,
+              "3": 40,
+              "4": 24,
+              "5": 7,
+              "6": 30,
+              "7": 2,
+              "8": 70
+            },
+            "expected_test_overlap_fraction_min_max": [
+              0.565607484,
+              0.999984404
+            ],
+            "expected_test_overlap_weight_sum_min_max": [
+              236.9895356198,
+              418.9934652371
+            ],
+            "images_from_repeated_patients_min_max": [
+              237,
+              419
+            ],
+            "max_capacity_any_one_patient": 8,
+            "repeat_patients_min_max": [
+              30,
+              209
+            ],
+            "reported_required_slides": 419,
+            "source_patient_keys": 212,
+            "source_slide_capacity": 1081
+          },
+          "cptac_luad": {
+            "candidate_capacity_histogram": {
+              "1": 4,
+              "2": 33,
+              "3": 46,
+              "4": 36,
+              "5": 15,
+              "6": 81,
+              "7": 8,
+              "8": 21
+            },
+            "expected_test_overlap_fraction_min_max": [
+              0.50798022,
+              0.999834815
+            ],
+            "expected_test_overlap_weight_sum_min_max": [
+              221.9873562422,
+              436.9278141299
+            ],
+            "images_from_repeated_patients_min_max": [
+              222,
+              437
+            ],
+            "max_capacity_any_one_patient": 8,
+            "repeat_patients_min_max": [
+              29,
+              218
+            ],
+            "reported_required_slides": 437,
+            "source_patient_keys": 244,
+            "source_slide_capacity": 1137
+          }
+        },
+        "combined_expected_test_overlap_fraction_min_max": [
+          0.536187958,
+          0.999908037
+        ]
+      },
+      "explicit_HE_tumor_only": {
+        "by_collection": {
+          "cptac_lscc": {
+            "candidate_capacity_histogram": {
+              "1": 36,
+              "2": 43,
+              "3": 31,
+              "4": 18,
+              "5": 75
+            },
+            "expected_test_overlap_fraction_min_max": [
+              0.643389153,
+              0.997779661
+            ],
+            "expected_test_overlap_weight_sum_min_max": [
+              269.5800552358,
+              418.0696779219
+            ],
+            "images_from_repeated_patients_min_max": [
+              270,
+              419
+            ],
+            "max_capacity_any_one_patient": 5,
+            "repeat_patients_min_max": [
+              54,
+              167
+            ],
+            "reported_required_slides": 419,
+            "source_patient_keys": 203,
+            "source_slide_capacity": 662
+          },
+          "cptac_luad": {
+            "candidate_capacity_histogram": {
+              "1": 33,
+              "2": 54,
+              "3": 48,
+              "4": 74,
+              "5": 20
+            },
+            "expected_test_overlap_fraction_min_max": [
+              0.61647567,
+              0.990420492
+            ],
+            "expected_test_overlap_weight_sum_min_max": [
+              269.3998679293,
+              432.8137550922
+            ],
+            "images_from_repeated_patients_min_max": [
+              271,
+              437
+            ],
+            "max_capacity_any_one_patient": 5,
+            "repeat_patients_min_max": [
+              63,
+              196
+            ],
+            "reported_required_slides": 437,
+            "source_patient_keys": 229,
+            "source_slide_capacity": 681
+          }
+        },
+        "combined_expected_test_overlap_fraction_min_max": [
+          0.629649443,
+          0.994022702
+        ]
+      }
+    },
+    "slide_total": 856,
+    "train_if_floor_80_percent": 684
+  },
+  "cross_collections": [
+    {
+      "PatientID_exact_intersection": 0,
+      "SeriesInstanceUID_exact_intersection": 0,
+      "StudyInstanceUID_exact_intersection": 0,
+      "a": "cptac_luad",
+      "b": "cptac_lscc"
+    },
+    {
+      "PatientID_exact_intersection": 0,
+      "SeriesInstanceUID_exact_intersection": 0,
+      "StudyInstanceUID_exact_intersection": 0,
+      "a": "cptac_luad",
+      "b": "tcga_luad"
+    },
+    {
+      "PatientID_exact_intersection": 0,
+      "SeriesInstanceUID_exact_intersection": 0,
+      "StudyInstanceUID_exact_intersection": 0,
+      "a": "cptac_luad",
+      "b": "tcga_lusc"
+    },
+    {
+      "PatientID_exact_intersection": 0,
+      "SeriesInstanceUID_exact_intersection": 0,
+      "StudyInstanceUID_exact_intersection": 0,
+      "a": "cptac_lscc",
+      "b": "tcga_luad"
+    },
+    {
+      "PatientID_exact_intersection": 0,
+      "SeriesInstanceUID_exact_intersection": 0,
+      "StudyInstanceUID_exact_intersection": 0,
+      "a": "cptac_lscc",
+      "b": "tcga_lusc"
+    },
+    {
+      "PatientID_exact_intersection": 0,
+      "SeriesInstanceUID_exact_intersection": 0,
+      "StudyInstanceUID_exact_intersection": 0,
+      "a": "tcga_luad",
+      "b": "tcga_lusc"
+    }
+  ],
+  "idc_index_parquet_sha256": "776043abf0734ae9e75f3309a78b37658cded0548a317257c02cc80ebd81bde8",
+  "modality": "SM",
+  "source_collections": {
+    "cptac_lscc": {
+      "classes_of_source_description": {
+        "he_unspecified": [
+          55,
+          10
+        ],
+        "normal_explicit": [
+          364,
+          198
+        ],
+        "tumor_explicit": [
+          662,
+          203
+        ]
+      },
+      "patients": 212,
+      "slides_as_derived_SM_series": 1081,
+      "sop_instance_count_sum": 6944,
+      "source_dois": [
+        "10.5281/zenodo.12666807"
+      ],
+      "studies": 212
+    },
+    "cptac_luad": {
+      "classes_of_source_description": {
+        "he_unspecified": [
+          77,
+          15
+        ],
+        "normal_explicit": [
+          379,
+          225
+        ],
+        "tumor_explicit": [
+          681,
+          229
+        ]
+      },
+      "patients": 244,
+      "slides_as_derived_SM_series": 1137,
+      "sop_instance_count_sum": 7055,
+      "source_dois": [
+        "10.5281/zenodo.12666813"
+      ],
+      "studies": 244
+    },
+    "tcga_luad": {
+      "classes_of_source_description": {
+        "ffpe_dx": [
+          541,
+          478
+        ],
+        "frozen_or_other": [
+          1067
+        ]
+      },
+      "patients": 522,
+      "slides_as_derived_SM_series": 1608,
+      "sop_instance_count_sum": 7031,
+      "source_dois": [
+        "10.5281/zenodo.12689915"
+      ],
+      "studies": 522
+    },
+    "tcga_lusc": {
+      "classes_of_source_description": {
+        "ffpe_dx": [
+          512,
+          478
+        ],
+        "frozen_or_other": [
+          1100
+        ]
+      },
+      "patients": 504,
+      "slides_as_derived_SM_series": 1612,
+      "sop_instance_count_sum": 6970,
+      "source_dois": [
+        "10.5281/zenodo.12690008"
+      ],
+      "studies": 504
+    }
+  }
+}
