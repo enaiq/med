@@ -8,6 +8,7 @@
 | [Aducanumab 安全性、疗效共识和 ENGAGE 登记](aducanumab-aria-and-engage/report-zh.md) | 国内复合事件率低于原表的单项下界；同页 MMSE 统计标记有异，ENGAGE 低剂量登记方向和区间与监管原表不同。 |
 | [胸腺瘤公开归档和转引的生存 AUC](thymoma-validation/report-zh.md) | 原图一个归档号指向白云杉，另两档为 DNA 测量；香港综述归至外部档的 .93 在上游文字与正式图的来源分开。 |
 | [p-tau181 诊断图表与 AD/PSP 参考阈值](tagai-ptau181-pet/report-zh.md) | 两个 ROC 面板可复得表 S10 指标，但阳阴分母与表 S9 不同；所引 Endo 的阈值标签配对相反。 |
+| [补证：p-tau181 刊载质控统计](tagai-ptau181-pet/qc-appendix.md) | 表 S3 的六项回收率可按总量的倒数复得；按文中扣基线口径得到另一范围。表 S2 两项 CV 也与所引正文不同。 |
 
 ## 证据边界
 
