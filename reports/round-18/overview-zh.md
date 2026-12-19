@@ -8,6 +8,7 @@
 | [多领域痴呆预防证据](dementia-multidomain-prevention/report-zh.md) | 综述正文写心血管监测 14/18，主表和原补件同为 11/18；归因比例 39.7% 被转写为干预降幅。中国随机试验的公开登记与发表摘要对认知和素养的主次层级不同。 |
 | [卵巢癌筛查共识](ovarian-screening-evidence/report-zh.md) | UKFOCSS 的 19 例含筛查检出 13 例及预防性手术发现 6 例；UKCTOCS 的 −10.2% 对应晚期人年发病率，原刊表 2 的死亡汇总漏计分期未定一列；CCGA3 的 4,077 人含 1,819 名男性。 |
 | [胶质母细胞瘤 Ivy 空间图谱](gbm-ivy-atlas/report-zh.md) | 图 3C 的 270 条 RNA 取样对应 37 名供者和两种取样设计。GSE141383 九份矩阵的 29,415 个细胞与源论文补表一致，下游期刊列 29,451。 |
+| [基底动脉闭塞取栓指南与试验](basilar-thrombectomy-guideline-chain/report-zh.md) | 中刊推荐图的入口覆盖两项原试验入组范围之外的条件；ATTENTION 的 507 是筛查人数，340 人分析；原刊图注把影像排除阈值写成入组要求。 |
 
 ## 证据边界
 
