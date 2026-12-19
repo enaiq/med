@@ -92,10 +92,22 @@ def figure(b,g,v):
         return np.array([[sum(r[k]>=h) for h in t] for _,r in d.groupby("Subtype")])
     literal=risk(v,"OS.time",[0,50,100,150,200,250]); correct=risk(v,"OS.time",[i*30 for i in [0,50,100,150,200,250]])
     t=risk(g,"time",[0,1000,2000,3000,4000])
+    # At a positive displayed tick h and printed n at risk, the
+    # feasible days/tick scale is (time[n]/h, time[n-1]/h] in descending order.
+    lower, upper = 0., float("inf")
+    for subtype, rows in v.groupby("Subtype"):
+        survival_days = np.sort(rows["OS.time"])[::-1]
+        for h,n in zip([50,100,150,200,250],vt[subtype-1,1:]):
+            if n < len(survival_days):
+                lower=max(lower,survival_days[n]/h)
+            if n:
+                upper=min(upper,survival_days[n-1]/h)
+    assert lower==29.98 and upper==30.02
     assert (vt==correct).all() and (gt==t).all() and (vt==literal).sum()==4
     return {"published_Fig7E_4x6":vt.tolist(),"from_public_CDR_same_days_literal_4x6":literal.tolist(),
             "from_public_CDR_30_day_month_4x6":correct.tolist(),"training_printed_and_reconstructed_days_4x5":gt.tolist(),
             "true_days_match":int((vt==literal).sum()),"scaled_match":int((vt==correct).sum()),
+            "exact_common_days_per_unit_interval_lower_exclusive_upper_inclusive":[float(lower),float(upper)],
             "matched_n": {"training":len(g),"external":len(v)}}
 
 def run(r,b,g,v):
