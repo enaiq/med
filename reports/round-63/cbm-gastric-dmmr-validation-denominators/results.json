@@ -1,0 +1,963 @@
+{
+  "doi": "10.20892/j.issn.2095-3941.2025.0254",
+  "S1_cohorts_positive_negative": {
+    "Training": [
+      68,
+      392
+    ],
+    "Internal validation": [
+      26,
+      171
+    ],
+    "External validation": [
+      39,
+      378
+    ]
+  },
+  "S1_external_centers_positive_negative": [
+    [
+      7,
+      66
+    ],
+    [
+      32,
+      312
+    ]
+  ],
+  "S1_nested_transcriptome_positive_negative": [
+    37,
+    18
+  ],
+  "S3_rate_grid_scans": {
+    "Training": {
+      "published_s1": {
+        "positive_n": 68,
+        "negative_n": 392,
+        "strict_one_round_passes": 4,
+        "two_round (4dp then 3dp)_passes": 3,
+        "within_0_0006_passes": 4,
+        "max_abs_rate_error": 0.007058824,
+        "squared_error": 0.000205877828
+      },
+      "candidate_splits_including_nominal": 459,
+      "best_fit_top3": [
+        {
+          "positive_n": 122,
+          "negative_n": 338,
+          "strict_one_round_passes": 8,
+          "two_round (4dp then 3dp)_passes": 7,
+          "within_0_0006_passes": 10,
+          "max_abs_rate_error": 0.003852459,
+          "squared_error": 3.5784236e-05
+        },
+        {
+          "positive_n": 259,
+          "negative_n": 201,
+          "strict_one_round_passes": 7,
+          "two_round (4dp then 3dp)_passes": 7,
+          "within_0_0006_passes": 9,
+          "max_abs_rate_error": 0.001891892,
+          "squared_error": 1.5959286e-05
+        },
+        {
+          "positive_n": 236,
+          "negative_n": 224,
+          "strict_one_round_passes": 7,
+          "two_round (4dp then 3dp)_passes": 8,
+          "within_0_0006_passes": 9,
+          "max_abs_rate_error": 0.002214286,
+          "squared_error": 1.7445042e-05
+        }
+      ],
+      "best_fit_count": 1,
+      "all_rates_within_0_0006": [],
+      "all_rates_two_stage_rounding": []
+    },
+    "Internal validation": {
+      "published_s1": {
+        "positive_n": 26,
+        "negative_n": 171,
+        "strict_one_round_passes": 3,
+        "two_round (4dp then 3dp)_passes": 4,
+        "within_0_0006_passes": 4,
+        "max_abs_rate_error": 0.017846154,
+        "squared_error": 0.000761116971
+      },
+      "candidate_splits_including_nominal": 196,
+      "best_fit_top3": [
+        {
+          "positive_n": 22,
+          "negative_n": 175,
+          "strict_one_round_passes": 13,
+          "two_round (4dp then 3dp)_passes": 16,
+          "within_0_0006_passes": 16,
+          "max_abs_rate_error": 0.000545455,
+          "squared_error": 1.681397e-06
+        },
+        {
+          "positive_n": 110,
+          "negative_n": 87,
+          "strict_one_round_passes": 10,
+          "two_round (4dp then 3dp)_passes": 13,
+          "within_0_0006_passes": 13,
+          "max_abs_rate_error": 0.005528736,
+          "squared_error": 8.0069235e-05
+        },
+        {
+          "positive_n": 88,
+          "negative_n": 109,
+          "strict_one_round_passes": 6,
+          "two_round (4dp then 3dp)_passes": 9,
+          "within_0_0006_passes": 9,
+          "max_abs_rate_error": 0.004522936,
+          "squared_error": 4.7673952e-05
+        }
+      ],
+      "best_fit_count": 1,
+      "all_rates_within_0_0006": [
+        [
+          22,
+          175
+        ]
+      ],
+      "all_rates_two_stage_rounding": [
+        [
+          22,
+          175
+        ]
+      ]
+    },
+    "External validation": {
+      "published_s1": {
+        "positive_n": 39,
+        "negative_n": 378,
+        "strict_one_round_passes": 16,
+        "two_round (4dp then 3dp)_passes": 16,
+        "within_0_0006_passes": 16,
+        "max_abs_rate_error": 0.000428571,
+        "squared_error": 9.2708e-07
+      },
+      "candidate_splits_including_nominal": 416,
+      "best_fit_top3": [
+        {
+          "positive_n": 39,
+          "negative_n": 378,
+          "strict_one_round_passes": 16,
+          "two_round (4dp then 3dp)_passes": 16,
+          "within_0_0006_passes": 16,
+          "max_abs_rate_error": 0.000428571,
+          "squared_error": 9.2708e-07
+        },
+        {
+          "positive_n": 78,
+          "negative_n": 339,
+          "strict_one_round_passes": 13,
+          "two_round (4dp then 3dp)_passes": 13,
+          "within_0_0006_passes": 13,
+          "max_abs_rate_error": 0.00119174,
+          "squared_error": 3.409507e-06
+        },
+        {
+          "positive_n": 234,
+          "negative_n": 183,
+          "strict_one_round_passes": 12,
+          "two_round (4dp then 3dp)_passes": 11,
+          "within_0_0006_passes": 12,
+          "max_abs_rate_error": 0.002502732,
+          "squared_error": 1.8101464e-05
+        }
+      ],
+      "best_fit_count": 1,
+      "all_rates_within_0_0006": [
+        [
+          39,
+          378
+        ]
+      ],
+      "all_rates_two_stage_rounding": [
+        [
+          39,
+          378
+        ]
+      ]
+    }
+  },
+  "S3_internal_metrics_two_prevalences": {
+    "rows": {
+      "whole": {
+        "s3_published": {
+          "sensitivity": 0.273,
+          "specificity": 0.983,
+          "accuracy": 0.889,
+          "ppv": 0.708,
+          "f1": 0.394
+        },
+        "s3_auc": 0.786,
+        "conditional_tp_fn_fp_tn": [
+          6,
+          16,
+          3,
+          172
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.273,
+          0.983
+        ],
+        "published_cohort_prevalence": [
+          0.889,
+          0.708,
+          0.394
+        ],
+        "rate_grid_prevalence": [
+          0.904,
+          0.667,
+          0.387
+        ],
+        "all_five_match_raw_confusion_to_3dp": 2
+      },
+      "s1": {
+        "s3_published": {
+          "sensitivity": 0.636,
+          "specificity": 0.743,
+          "accuracy": 0.729,
+          "ppv": 0.273,
+          "f1": 0.383
+        },
+        "s3_auc": 0.707,
+        "conditional_tp_fn_fp_tn": [
+          14,
+          8,
+          45,
+          130
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.636,
+          0.743
+        ],
+        "published_cohort_prevalence": [
+          0.729,
+          0.273,
+          0.382
+        ],
+        "rate_grid_prevalence": [
+          0.731,
+          0.237,
+          0.346
+        ],
+        "all_five_match_raw_confusion_to_3dp": 2
+      },
+      "s2": {
+        "s3_published": {
+          "sensitivity": 0.546,
+          "specificity": 0.851,
+          "accuracy": 0.811,
+          "ppv": 0.358,
+          "f1": 0.432
+        },
+        "s3_auc": 0.754,
+        "conditional_tp_fn_fp_tn": [
+          12,
+          10,
+          26,
+          149
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.545,
+          0.851
+        ],
+        "published_cohort_prevalence": [
+          0.811,
+          0.358,
+          0.432
+        ],
+        "rate_grid_prevalence": [
+          0.817,
+          0.316,
+          0.4
+        ],
+        "all_five_match_raw_confusion_to_3dp": 1
+      },
+      "s3": {
+        "s3_published": {
+          "sensitivity": 0.455,
+          "specificity": 0.977,
+          "accuracy": 0.908,
+          "ppv": 0.751,
+          "f1": 0.566
+        },
+        "s3_auc": 0.828,
+        "conditional_tp_fn_fp_tn": [
+          10,
+          12,
+          4,
+          171
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.455,
+          0.977
+        ],
+        "published_cohort_prevalence": [
+          0.908,
+          0.751,
+          0.566
+        ],
+        "rate_grid_prevalence": [
+          0.919,
+          0.714,
+          0.556
+        ],
+        "all_five_match_raw_confusion_to_3dp": 2
+      },
+      "s1+s2": {
+        "s3_published": {
+          "sensitivity": 0.409,
+          "specificity": 0.92,
+          "accuracy": 0.853,
+          "ppv": 0.437,
+          "f1": 0.423
+        },
+        "s3_auc": 0.786,
+        "conditional_tp_fn_fp_tn": [
+          9,
+          13,
+          14,
+          161
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.409,
+          0.92
+        ],
+        "published_cohort_prevalence": [
+          0.853,
+          0.437,
+          0.423
+        ],
+        "rate_grid_prevalence": [
+          0.863,
+          0.391,
+          0.4
+        ],
+        "all_five_match_raw_confusion_to_3dp": 2
+      },
+      "s1+s3": {
+        "s3_published": {
+          "sensitivity": 0.5,
+          "specificity": 0.937,
+          "accuracy": 0.879,
+          "ppv": 0.547,
+          "f1": 0.523
+        },
+        "s3_auc": 0.836,
+        "conditional_tp_fn_fp_tn": [
+          11,
+          11,
+          11,
+          164
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.5,
+          0.937
+        ],
+        "published_cohort_prevalence": [
+          0.879,
+          0.547,
+          0.523
+        ],
+        "rate_grid_prevalence": [
+          0.888,
+          0.5,
+          0.5
+        ],
+        "all_five_match_raw_confusion_to_3dp": 2
+      },
+      "s2+s3": {
+        "s3_published": {
+          "sensitivity": 0.546,
+          "specificity": 0.966,
+          "accuracy": 0.91,
+          "ppv": 0.707,
+          "f1": 0.616
+        },
+        "s3_auc": 0.852,
+        "conditional_tp_fn_fp_tn": [
+          12,
+          10,
+          6,
+          169
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.545,
+          0.966
+        ],
+        "published_cohort_prevalence": [
+          0.91,
+          0.708,
+          0.616
+        ],
+        "rate_grid_prevalence": [
+          0.919,
+          0.667,
+          0.6
+        ],
+        "all_five_match_raw_confusion_to_3dp": 1
+      },
+      "s1+s2+s3": {
+        "s3_published": {
+          "sensitivity": 0.546,
+          "specificity": 0.943,
+          "accuracy": 0.89,
+          "ppv": 0.592,
+          "f1": 0.568
+        },
+        "s3_auc": 0.863,
+        "conditional_tp_fn_fp_tn": [
+          12,
+          10,
+          10,
+          165
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.545,
+          0.943
+        ],
+        "published_cohort_prevalence": [
+          0.89,
+          0.592,
+          0.568
+        ],
+        "rate_grid_prevalence": [
+          0.898,
+          0.545,
+          0.545
+        ],
+        "all_five_match_raw_confusion_to_3dp": 1
+      }
+    },
+    "rate_grid": [
+      22,
+      175
+    ],
+    "published_label_counts": [
+      26,
+      171
+    ],
+    "aggregate_counts": {
+      "published_cohort_prevalence_matches_to_3dp": 22,
+      "published_cohort_prevalence_matches_within_display_unit_0_001": 24,
+      "rate_grid_prevalence_matches_to_3dp": 0,
+      "rate_grid_prevalence_matches_within_display_unit_0_001": 0
+    },
+    "order_acc_ppv_f1": [
+      "accuracy",
+      "ppv",
+      "f1"
+    ],
+    "candidate_prevalence_sweep": {
+      "numerator_range_inclusive": [
+        1,
+        196
+      ],
+      "full_match_numerators_within_one_display_unit": [
+        26
+      ],
+      "best_match_count": 24,
+      "published_numerator_matches": [
+        {
+          "within_one_unit": 24,
+          "exact_3dp": 22
+        }
+      ]
+    }
+  },
+  "S3_external_rate_control": {
+    "rows": {
+      "whole": {
+        "s3_published": {
+          "sensitivity": 0.564,
+          "specificity": 0.836,
+          "accuracy": 0.811,
+          "ppv": 0.262,
+          "f1": 0.358
+        },
+        "s3_auc": 0.775,
+        "conditional_tp_fn_fp_tn": [
+          22,
+          17,
+          62,
+          316
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.564,
+          0.836
+        ],
+        "published_cohort_prevalence": [
+          0.811,
+          0.262,
+          0.358
+        ],
+        "rate_grid_prevalence": [
+          0.811,
+          0.262,
+          0.358
+        ],
+        "all_five_match_raw_confusion_to_3dp": 5
+      },
+      "s1": {
+        "s3_published": {
+          "sensitivity": 0.385,
+          "specificity": 0.905,
+          "accuracy": 0.856,
+          "ppv": 0.294,
+          "f1": 0.333
+        },
+        "s3_auc": 0.684,
+        "conditional_tp_fn_fp_tn": [
+          15,
+          24,
+          36,
+          342
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.385,
+          0.905
+        ],
+        "published_cohort_prevalence": [
+          0.856,
+          0.294,
+          0.333
+        ],
+        "rate_grid_prevalence": [
+          0.856,
+          0.294,
+          0.333
+        ],
+        "all_five_match_raw_confusion_to_3dp": 5
+      },
+      "s2": {
+        "s3_published": {
+          "sensitivity": 0.359,
+          "specificity": 0.95,
+          "accuracy": 0.894,
+          "ppv": 0.424,
+          "f1": 0.389
+        },
+        "s3_auc": 0.734,
+        "conditional_tp_fn_fp_tn": [
+          14,
+          25,
+          19,
+          359
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.359,
+          0.95
+        ],
+        "published_cohort_prevalence": [
+          0.894,
+          0.424,
+          0.389
+        ],
+        "rate_grid_prevalence": [
+          0.894,
+          0.424,
+          0.389
+        ],
+        "all_five_match_raw_confusion_to_3dp": 5
+      },
+      "s3": {
+        "s3_published": {
+          "sensitivity": 0.59,
+          "specificity": 0.844,
+          "accuracy": 0.82,
+          "ppv": 0.28,
+          "f1": 0.38
+        },
+        "s3_auc": 0.8,
+        "conditional_tp_fn_fp_tn": [
+          23,
+          16,
+          59,
+          319
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.59,
+          0.844
+        ],
+        "published_cohort_prevalence": [
+          0.82,
+          0.28,
+          0.38
+        ],
+        "rate_grid_prevalence": [
+          0.82,
+          0.28,
+          0.38
+        ],
+        "all_five_match_raw_confusion_to_3dp": 5
+      },
+      "s1+s2": {
+        "s3_published": {
+          "sensitivity": 0.436,
+          "specificity": 0.923,
+          "accuracy": 0.878,
+          "ppv": 0.37,
+          "f1": 0.4
+        },
+        "s3_auc": 0.759,
+        "conditional_tp_fn_fp_tn": [
+          17,
+          22,
+          29,
+          349
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.436,
+          0.923
+        ],
+        "published_cohort_prevalence": [
+          0.878,
+          0.37,
+          0.4
+        ],
+        "rate_grid_prevalence": [
+          0.878,
+          0.37,
+          0.4
+        ],
+        "all_five_match_raw_confusion_to_3dp": 5
+      },
+      "s1+s3": {
+        "s3_published": {
+          "sensitivity": 0.667,
+          "specificity": 0.825,
+          "accuracy": 0.811,
+          "ppv": 0.283,
+          "f1": 0.397
+        },
+        "s3_auc": 0.824,
+        "conditional_tp_fn_fp_tn": [
+          26,
+          13,
+          66,
+          312
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.667,
+          0.825
+        ],
+        "published_cohort_prevalence": [
+          0.811,
+          0.283,
+          0.397
+        ],
+        "rate_grid_prevalence": [
+          0.811,
+          0.283,
+          0.397
+        ],
+        "all_five_match_raw_confusion_to_3dp": 5
+      },
+      "s2+s3": {
+        "s3_published": {
+          "sensitivity": 0.564,
+          "specificity": 0.929,
+          "accuracy": 0.895,
+          "ppv": 0.449,
+          "f1": 0.5
+        },
+        "s3_auc": 0.845,
+        "conditional_tp_fn_fp_tn": [
+          22,
+          17,
+          27,
+          351
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.564,
+          0.929
+        ],
+        "published_cohort_prevalence": [
+          0.894,
+          0.449,
+          0.5
+        ],
+        "rate_grid_prevalence": [
+          0.894,
+          0.449,
+          0.5
+        ],
+        "all_five_match_raw_confusion_to_3dp": 4
+      },
+      "s1+s2+s3": {
+        "s3_published": {
+          "sensitivity": 0.564,
+          "specificity": 0.926,
+          "accuracy": 0.892,
+          "ppv": 0.44,
+          "f1": 0.494
+        },
+        "s3_auc": 0.849,
+        "conditional_tp_fn_fp_tn": [
+          22,
+          17,
+          28,
+          350
+        ],
+        "nearest_empirical_rates_3dp": [
+          0.564,
+          0.926
+        ],
+        "published_cohort_prevalence": [
+          0.892,
+          0.44,
+          0.494
+        ],
+        "rate_grid_prevalence": [
+          0.892,
+          0.44,
+          0.494
+        ],
+        "all_five_match_raw_confusion_to_3dp": 5
+      }
+    },
+    "rate_grid": [
+      39,
+      378
+    ],
+    "published_label_counts": [
+      39,
+      378
+    ],
+    "aggregate_counts": {
+      "published_cohort_prevalence_matches_to_3dp": 23,
+      "published_cohort_prevalence_matches_within_display_unit_0_001": 24,
+      "rate_grid_prevalence_matches_to_3dp": 23,
+      "rate_grid_prevalence_matches_within_display_unit_0_001": 24
+    },
+    "order_acc_ppv_f1": [
+      "accuracy",
+      "ppv",
+      "f1"
+    ],
+    "candidate_prevalence_sweep": {
+      "numerator_range_inclusive": [
+        1,
+        416
+      ],
+      "full_match_numerators_within_one_display_unit": [
+        39
+      ],
+      "best_match_count": 24,
+      "published_numerator_matches": [
+        {
+          "within_one_unit": 24,
+          "exact_3dp": 23
+        }
+      ]
+    }
+  },
+  "main_figure_1A_auc_intervals": {
+    "cells": 36,
+    "midpoint_over_0_001": [
+      {
+        "cell": [
+          "whole",
+          "Training",
+          "SVM"
+        ],
+        "auc": 0.893,
+        "ci": [
+          0.87,
+          0.908
+        ],
+        "midpoint": 0.889,
+        "abs_offset": 0.004
+      },
+      {
+        "cell": [
+          "s2",
+          "External validation",
+          "SVM"
+        ],
+        "auc": 0.676,
+        "ci": [
+          0.647,
+          0.822
+        ],
+        "midpoint": 0.7345,
+        "abs_offset": 0.0585
+      }
+    ],
+    "same_ci_pairs": [
+      [
+        {
+          "cell": [
+            "s2",
+            "External validation",
+            "LR"
+          ],
+          "auc": 0.734,
+          "ci": [
+            0.647,
+            0.822
+          ],
+          "midpoint": 0.7345,
+          "abs_offset": 0.0005
+        },
+        {
+          "cell": [
+            "s2",
+            "External validation",
+            "SVM"
+          ],
+          "auc": 0.676,
+          "ci": [
+            0.647,
+            0.822
+          ],
+          "midpoint": 0.7345,
+          "abs_offset": 0.0585
+        }
+      ]
+    ],
+    "other_max_midpoint_offset": 0.0005
+  },
+  "main_figure_1C_thresholds": {
+    "s3": {
+      "class_counts_by_low_mid_high": [
+        [
+          22,
+          340
+        ],
+        [
+          12,
+          34
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "cutoffs": [
+        0.3009,
+        0.4817
+      ],
+      "lower_cut_confusion_tp_fp": [
+        17,
+        38
+      ],
+      "higher_cut_confusion_tp_fp": [
+        5,
+        4
+      ],
+      "S3_operating_confusion_tp_fp": [
+        23,
+        59
+      ],
+      "feasible_for_same_score_at_point_5": false,
+      "conditional_AUC_rank_bound": [
+        0.403608737,
+        0.940035273
+      ]
+    },
+    "s1+s2+s3": {
+      "class_counts_by_low_mid_high": [
+        [
+          12,
+          311
+        ],
+        [
+          10,
+          48
+        ],
+        [
+          17,
+          19
+        ]
+      ],
+      "cutoffs": [
+        0.2067,
+        0.4245
+      ],
+      "lower_cut_confusion_tp_fp": [
+        27,
+        67
+      ],
+      "higher_cut_confusion_tp_fp": [
+        17,
+        19
+      ],
+      "S3_operating_confusion_tp_fp": [
+        22,
+        28
+      ],
+      "feasible_for_same_score_at_point_5": false,
+      "conditional_AUC_rank_bound": [
+        0.624949125,
+        0.932573599
+      ]
+    }
+  },
+  "simple_constant_score_baselines": {
+    "Training": {
+      "const_probability": 0.147826087,
+      "const_brier": 0.125973535,
+      "const_majority_accuracy": 0.852173913,
+      "s3_brier_range": [
+        0.091,
+        0.145
+      ],
+      "s3_brier_above_constant_count": 3,
+      "s3_acc_below_constant_count": 6
+    },
+    "Internal validation": {
+      "const_probability": 0.131979695,
+      "const_brier": 0.114561055,
+      "const_majority_accuracy": 0.868020305,
+      "s3_brier_range": [
+        0.132,
+        0.222
+      ],
+      "s3_brier_above_constant_count": 8,
+      "s3_acc_below_constant_count": 3
+    },
+    "External validation": {
+      "const_probability": 0.09352518,
+      "const_brier": 0.084778221,
+      "const_majority_accuracy": 0.90647482,
+      "s3_brier_range": [
+        0.068,
+        0.102
+      ],
+      "s3_brier_above_constant_count": 4,
+      "s3_acc_below_constant_count": 8
+    }
+  },
+  "figure_S3D_approximate_nb_axis_control": {
+    "panel": "Figure S3D, blue internal validation",
+    "fixed_pdf_point_axes_x0_x1_y0_guess_dp_per_unit": [
+      304.629,
+      502.085,
+      404,
+      738.37
+    ],
+    "render_xyz": [
+      825,
+      255,
+      3
+    ],
+    "render_zero_line_y_px": 958,
+    "blue_center_at_t_0_02_local_x_y_pixel_count": [
+      101,
+      680.0,
+      19
+    ],
+    "approximate_nb_at_t_0_02": 0.12550167,
+    "raster_sensitivity_range": [
+      0.11959325,
+      0.13019939
+    ],
+    "bound_if_22_events_of_197": 0.111675127,
+    "bound_if_26_events_of_197": 0.131979695
+  }
+}
