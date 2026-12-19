@@ -5,7 +5,7 @@
 1. **同样的 HR=.70 对应 P=.03 和 P=.14。** [北京大学医学部2024-03-13研究发布页](https://www.bjmu.edu.cn/yjcg/ec2ff1e3f04b4459b691be85f4bd3f12.htm)将仅保留已接受筛查和及时治疗者的亚组，表述成晚期食管癌发病及死亡风险**均显著降低30%**。该报道所称晚期发病，与原表的总体发病口径分开。其所指[JCO原作者补件表S2，p.4](https://ascopubs.org/doi/suppl/10.1200/JCO.23.01284/suppl_file/DS_JCO.23.01284.pdf#page=4)确实两项均为 **aHR .70**；其中发病区间 **.50–.96，P=.03**，食管癌死因别死亡区间 **.43–1.12，P=.14**。表S2发病行标作“Incidence”，对照 **85例/117,231人年＝72.5/十万人年**，与JCO摘要的总体食管癌发病率对应。该组以筛查后的应答及治疗条件筛选，原始分组的死因别死亡ITT是 **aHR .82（.53–1.26）**。
 2. **实际纳入年龄下限45岁；学科报告写40岁。** [中国抗癌协会《学科发展报告（2024）》官方摘编，第3项](https://wap.cacakp.com/appnews/detail/id/22702)所引为同一项33,847人九年试验，年龄写 **40–69岁**；[JCO正式报告](https://ascopubs.org/doi/abs/10.1200/JCO.23.01284)的纳入年龄为 **45–69岁**。ClinicalTrials.gov [初始公开版](https://clinicaltrials.gov/study/NCT01688908?a=1&tab=history)资格下限为40岁，[2015年v2](https://clinicaltrials.gov/study/NCT01688908?tab=history&a=2)已更新为45岁；国内研究发布页也正确使用45岁。抗癌协会摘编的两个ITT点估计和区间则与正式报告一致。
 
-[恒道病理 2025-06-14 指南解读](https://www.medsci.cn/article/show_article.do?id=e2d18818617a)在“基于河南滑县”的段落也将这两项写作显著降低 30%。这条记录归属署名解读，是同一试验的二次传播。
+[恒道病理 2025-06-14 指南解读](https://www.medsci.cn/article/show_article.do?id=e2d18818617a)在“基于河南滑县”的段落也将这两项写作显著降低 30%。[中国抗癌协会食管癌官方指南](https://cacaguidelines.cacakp.com/pdflist/detail?id=421) **V2.0_2025（20250110）** 的[印刷第 984 页](https://image.cacakp.com/cancer_guide_pdf/421/20241220/8_20241220198147.png)（预览第 8 张图，第 2 项筛查建议）也将相同九年随访、排除未应答和未及时治疗的结果复述为两项风险均显著下降 30%。两处二次传播与原试验补表 S2 的死亡结果 **P=.14，95% CI .43–1.12** 对照。
 
 ## 估计对象与分母复算
 

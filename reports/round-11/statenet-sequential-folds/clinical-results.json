@@ -1,0 +1,206 @@
+{
+  "paper_doi": "10.1093/gpbjnl/qzaf123",
+  "paper_reported_total_samples": 3210,
+  "sum_across_cohorts_of_positive_excess_over_case_count": 221,
+  "case_unit_assumptions": "All reported samples map to cases in their corresponding GDC project at the inspected data snapshot; these are not the observed analyzed risk sets.",
+  "Xena_comparator_HiSeqV2_hub": "https://tcga.xenahubs.net/data/",
+  "Xena_comparator_CDR_hub": "https://pancanatlas.xenahubs.net/data/",
+  "Xena_comparator_CDR_dataset": "Survival_SupplementalTable_S1_20171025_xena_sp",
+  "cohorts": {
+    "UCEC": {
+      "paper_clinical_samples": 567,
+      "GDC_project_cases": 560,
+      "paper_samples_minus_project_cases": 7,
+      "GDC_URL": "https://api.gdc.cancer.gov/projects/TCGA-UCEC?expand=summary",
+      "GDC_response_sha256": "5fdeb0275ecc0abe063aa6f36a076e22ac5963abf5c45c05db1ff540a70827fe",
+      "Xena_comparator_matrix": "TCGA.UCEC.sampleMap/HiSeqV2",
+      "Xena_sample_list_response_sha256": "e2e3ba754be5cfa029a23ab5d3f7eace412afe6d4f5180a48627fab03b4be33a",
+      "Xena_all_matrix_columns": {
+        "sample_count": 201,
+        "distinct_case_prefixes": 194,
+        "sample_code_counts": {
+          "01": 176,
+          "02": 1,
+          "11": 24
+        }
+      },
+      "Xena_comparator_after_joint_CDR_status_and_positive_time_filter": {
+        "sample_count": 188,
+        "distinct_case_prefixes": 181,
+        "sample_code_counts": {
+          "01": 174,
+          "02": 1,
+          "11": 13
+        }
+      },
+      "Xena_CDR_response_sha256": "67038143199562e0e738df266ed9d2da50db40ba8daec4de5ee51f61a010d7e0"
+    },
+    "LUSC": {
+      "paper_clinical_samples": 542,
+      "GDC_project_cases": 504,
+      "paper_samples_minus_project_cases": 38,
+      "GDC_URL": "https://api.gdc.cancer.gov/projects/TCGA-LUSC?expand=summary",
+      "GDC_response_sha256": "7367707e772c96d15ef60f0e19f20f3c783b59ae7e7ef9e045e446b9782a195f",
+      "Xena_comparator_matrix": "TCGA.LUSC.sampleMap/HiSeqV2",
+      "Xena_sample_list_response_sha256": "67e628f74667373f14f675158ca31404592361f58843a99cb5f319311f896c77",
+      "Xena_all_matrix_columns": {
+        "sample_count": 553,
+        "distinct_case_prefixes": 502,
+        "sample_code_counts": {
+          "01": 502,
+          "11": 51
+        }
+      },
+      "Xena_comparator_after_joint_CDR_status_and_positive_time_filter": {
+        "sample_count": 545,
+        "distinct_case_prefixes": 494,
+        "sample_code_counts": {
+          "01": 494,
+          "11": 51
+        }
+      },
+      "Xena_CDR_response_sha256": "a623a6c7ed3ee6c91b67e3bc47a5e822a3764070e0ec9f1cdcd92d9a7a699fa5"
+    },
+    "KIRC": {
+      "paper_clinical_samples": 602,
+      "GDC_project_cases": 537,
+      "paper_samples_minus_project_cases": 65,
+      "GDC_URL": "https://api.gdc.cancer.gov/projects/TCGA-KIRC?expand=summary",
+      "GDC_response_sha256": "726cf38def0cb205584e78e786785b8405a4de51415b73317adef9fe4eeab86d",
+      "Xena_comparator_matrix": "TCGA.KIRC.sampleMap/HiSeqV2",
+      "Xena_sample_list_response_sha256": "10bd82e2e61e544a3f92eb530916bdc97ab0b8d8efa1cc0d31a13540ac8fbca5",
+      "Xena_all_matrix_columns": {
+        "sample_count": 606,
+        "distinct_case_prefixes": 533,
+        "sample_code_counts": {
+          "01": 533,
+          "05": 1,
+          "11": 72
+        }
+      },
+      "Xena_comparator_after_joint_CDR_status_and_positive_time_filter": {
+        "sample_count": 604,
+        "distinct_case_prefixes": 531,
+        "sample_code_counts": {
+          "01": 531,
+          "05": 1,
+          "11": 72
+        }
+      },
+      "Xena_CDR_response_sha256": "fb74b19b8a25fa444ad529d1aa1ecc0a167e08078ed1a2fe7404ebc5336acdf4"
+    },
+    "THCA": {
+      "paper_clinical_samples": 567,
+      "GDC_project_cases": 507,
+      "paper_samples_minus_project_cases": 60,
+      "GDC_URL": "https://api.gdc.cancer.gov/projects/TCGA-THCA?expand=summary",
+      "GDC_response_sha256": "cd9a81a4e62a69bac42b975b3a29b2da3dc0eb5656c31218dcf6e723e24b2416",
+      "Xena_comparator_matrix": "TCGA.THCA.sampleMap/HiSeqV2",
+      "Xena_sample_list_response_sha256": "8e62e9ad9c208002bd3cdb4aba90998b47fe1b6b61134a9e79f75dbb453b97fb",
+      "Xena_all_matrix_columns": {
+        "sample_count": 572,
+        "distinct_case_prefixes": 505,
+        "sample_code_counts": {
+          "01": 505,
+          "06": 8,
+          "11": 59
+        }
+      },
+      "Xena_comparator_after_joint_CDR_status_and_positive_time_filter": {
+        "sample_count": 571,
+        "distinct_case_prefixes": 504,
+        "sample_code_counts": {
+          "01": 504,
+          "06": 8,
+          "11": 59
+        }
+      },
+      "Xena_CDR_response_sha256": "0f61f70caeb1cf5cac425752824966ca98fd95311c9bbd8db898f47997f8380d"
+    },
+    "STAD": {
+      "paper_clinical_samples": 381,
+      "GDC_project_cases": 443,
+      "paper_samples_minus_project_cases": -62,
+      "GDC_URL": "https://api.gdc.cancer.gov/projects/TCGA-STAD?expand=summary",
+      "GDC_response_sha256": "88eb2074b96d9b9db96e79454519b706f50a73dea31e262fddbdd737e554728b",
+      "Xena_comparator_matrix": "TCGA.STAD.sampleMap/HiSeqV2",
+      "Xena_sample_list_response_sha256": "2efe2767da4622151e9ddbc25976131b1d8320cd5d4dc66da922c66897263c44",
+      "Xena_all_matrix_columns": {
+        "sample_count": 450,
+        "distinct_case_prefixes": 418,
+        "sample_code_counts": {
+          "01": 415,
+          "11": 35
+        }
+      },
+      "Xena_comparator_after_joint_CDR_status_and_positive_time_filter": {
+        "sample_count": 422,
+        "distinct_case_prefixes": 392,
+        "sample_code_counts": {
+          "01": 389,
+          "11": 33
+        }
+      },
+      "Xena_CDR_response_sha256": "aac12cf50f504222466272e2fb381452eda72bace6d05d5be5e5452192fcdd28"
+    },
+    "PRAD": {
+      "paper_clinical_samples": 551,
+      "GDC_project_cases": 500,
+      "paper_samples_minus_project_cases": 51,
+      "GDC_URL": "https://api.gdc.cancer.gov/projects/TCGA-PRAD?expand=summary",
+      "GDC_response_sha256": "1f0daa06f4b38b282d70b92919cffd4ed5f5c1917a032b5c27ac2d36d2a628c5",
+      "Xena_comparator_matrix": "TCGA.PRAD.sampleMap/HiSeqV2",
+      "Xena_sample_list_response_sha256": "53182e3b26398494ac83b740520db6634ec48e58e621d97e147865cac10b5c5e",
+      "Xena_all_matrix_columns": {
+        "sample_count": 550,
+        "distinct_case_prefixes": 497,
+        "sample_code_counts": {
+          "01": 497,
+          "06": 1,
+          "11": 52
+        }
+      },
+      "Xena_comparator_after_joint_CDR_status_and_positive_time_filter": {
+        "sample_count": 550,
+        "distinct_case_prefixes": 497,
+        "sample_code_counts": {
+          "01": 497,
+          "06": 1,
+          "11": 52
+        }
+      },
+      "Xena_CDR_response_sha256": "210241e73574584c57005e390a54f939fade4e5ceaa5290d4cee702f7fd2b6fc"
+    }
+  },
+  "Cox_S7_control": {
+    "rows": 255,
+    "distinct_numeric_five_tuples": 237,
+    "multi_program_same_cancer_gene_duplicate_memberships": 18,
+    "tuple_fields": [
+      "p",
+      "beta",
+      "HR",
+      "CI95_lower",
+      "CI95_upper"
+    ],
+    "maximum_error_logHR_beta_interval_center_Wald_p": [
+      4.468647674116255e-15,
+      3.858025010572419e-15,
+      1.2247147740396258e-14
+    ],
+    "example_repeat_rows": [
+      [
+        4,
+        "UCEC",
+        "Cell Cycle G1/S",
+        "ATAD2"
+      ],
+      [
+        5,
+        "UCEC",
+        "Chromatin (2)",
+        "ATAD2"
+      ]
+    ]
+  }
+}
