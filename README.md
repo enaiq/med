@@ -85,5 +85,6 @@
 - [第八十三轮核查报告与证据索引](reports/round-83/overview-zh.md)
 - [第八十四轮核查报告与证据索引](reports/round-84/overview-zh.md)
 - [第八十五轮核查报告与证据索引](reports/round-85/overview-zh.md)
+- [第八十六轮核查报告与证据索引](reports/round-86/overview-zh.md)
 
 报告以已核实的问题或筛查结果开头；每项附原始出处和仓库内的复核入口。证据边界与说明统一放在各报告末尾。
