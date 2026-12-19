@@ -1,0 +1,202 @@
+{
+  "flipi2": {
+    "formally_possible_feature_patterns": 32,
+    "original_class_pattern_counts_LMH": {
+      "L": 1,
+      "M": 15,
+      "H": 16
+    },
+    "annex_class_pattern_counts_LMH": {
+      "L": 6,
+      "M": 10,
+      "H": 16
+    },
+    "classification_transitions_same_five_binary_inputs": {
+      "LL": 1,
+      "ML": 5,
+      "MM": 10,
+      "HH": 16
+    },
+    "at_age_exactly_60_transition_original_to_each_guideline": {
+      "china_2020_table1_2022_annex": {
+        "LL": 1,
+        "LM": 0,
+        "LH": 0,
+        "ML": 0,
+        "MM": 4,
+        "MH": 6,
+        "HL": 0,
+        "HM": 0,
+        "HH": 5
+      },
+      "china_elderly_2024": {
+        "LL": 0,
+        "LM": 1,
+        "LH": 0,
+        "ML": 0,
+        "MM": 4,
+        "MH": 6,
+        "HL": 0,
+        "HM": 0,
+        "HH": 5
+      }
+    },
+    "training_sample_from_figure": 832,
+    "min_train_patients_outside_rituximab_group": 273,
+    "min_train_share_outside_rituximab_group_percent": 32.8125,
+    "validation_sample_from_figure": 231,
+    "candidates_treatment_scope_from_table_1": 942,
+    "comparison_same_training_groups_claimed_vs_table_3_5y_pfs_points": [
+      18.5,
+      36.8,
+      58.2
+    ],
+    "china_elderly_2024_three_rates_reproduce_orig_5y_os": true
+  },
+  "gallium": {
+    "chemo_table3_response_compares": [
+      {
+        "endpoint": "CR_or_PR_investigator_2007",
+        "chemo": "bendamustine",
+        "reproduced_pp": 6.15519355,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 6.15
+      },
+      {
+        "endpoint": "CR_or_PR_investigator_2007",
+        "chemo": "CHOP",
+        "reproduced_pp": 0.0,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 0.0
+      },
+      {
+        "endpoint": "CR_or_PR_investigator_2007",
+        "chemo": "CVP",
+        "reproduced_pp": 4.76190476,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 4.75
+      },
+      {
+        "endpoint": "CR_investigator_2007",
+        "chemo": "bendamustine",
+        "reproduced_pp": 2.39971974,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 2.4
+      },
+      {
+        "endpoint": "CR_investigator_2007",
+        "chemo": "CHOP",
+        "reproduced_pp": 4.85436893,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 4.85
+      },
+      {
+        "endpoint": "CR_investigator_2007",
+        "chemo": "CVP",
+        "reproduced_pp": 13.33333333,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 13.35
+      },
+      {
+        "endpoint": "CMR_or_PMR_IRC_Lugano",
+        "chemo": "bendamustine",
+        "reproduced_pp": 3.0968646,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 3.1
+      },
+      {
+        "endpoint": "CMR_or_PMR_IRC_Lugano",
+        "chemo": "CHOP",
+        "reproduced_pp": 4.85436893,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 4.85
+      },
+      {
+        "endpoint": "CMR_or_PMR_IRC_Lugano",
+        "chemo": "CVP",
+        "reproduced_pp": 12.85714286,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 12.9
+      },
+      {
+        "endpoint": "CMR_IRC_Lugano",
+        "chemo": "bendamustine",
+        "reproduced_pp": 6.26729725,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 6.25
+      },
+      {
+        "endpoint": "CMR_IRC_Lugano",
+        "chemo": "CHOP",
+        "reproduced_pp": 4.85436893,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": false,
+        "published_midpoint_pp": 12.85,
+        "wald_unstratified_95ci_pp": [
+          -7.47483672,
+          17.18357458
+        ],
+        "pearson_unstratified_p": 0.44095465,
+        "fisher_unstratified_p": 0.53779274,
+        "candidate_lower_sign_flip_midpoint_pp": 4.85,
+        "interval_minimum_separation_even_with_rounding_pp": 3.0
+      },
+      {
+        "endpoint": "CMR_IRC_Lugano",
+        "chemo": "CVP",
+        "reproduced_pp": 6.66666667,
+        "point_matches_at_printed_decimal": true,
+        "published_point_in_interval": true,
+        "published_midpoint_pp": 6.65
+      }
+    ],
+    "ttnt_backbone_sums_total": [
+      601,
+      601
+    ],
+    "ttnt_backbone_sums_events": [
+      86,
+      120
+    ],
+    "ttnt_3y_km_rates_as_printed": [
+      [
+        87,
+        80
+      ],
+      [
+        87,
+        85
+      ],
+      [
+        87,
+        74
+      ]
+    ],
+    "registry_full_randomization": 1401,
+    "ema_histology_partition_fl_mzl_other": [
+      1202,
+      195,
+      4
+    ],
+    "early_2016_end_induction_mrd_negative_percent": [
+      92.02279202,
+      84.92753623
+    ],
+    "early_2016_end_induction_mrd_fisher_two_sided": 0.00413958,
+    "mature_2024_end_induction_mrd_negative_percent": [
+      93.06358382,
+      86.74351585
+    ],
+    "mature_2024_end_induction_mrd_fisher_two_sided": 0.00774861
+  }
+}
