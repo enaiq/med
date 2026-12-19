@@ -1,0 +1,939 @@
+{
+  "doi": "10.1097/CM9.0000000000002914",
+  "counts_and_printed_values": {
+    "training": [
+      110,
+      55
+    ],
+    "external_main": [
+      79,
+      24
+    ],
+    "external_supp": [
+      74,
+      29
+    ],
+    "external_printed_se_sp_pct": [
+      "60.6",
+      "92.9"
+    ],
+    "s2_printed_bpsd_percent": [
+      "66.7",
+      "71.8"
+    ],
+    "s2_printed_chi2_p": [
+      0.79,
+      0.374
+    ]
+  },
+  "binary_mixture_and_integer_rates": {
+    "external_main": {
+      "chi2_versus_training": 3.070248277,
+      "p_versus_training": 0.079737293,
+      "unweighted_rate_control": [
+        {
+          "denom": 79,
+          "closest_integer": 48,
+          "closest_rate_pct": 60.7594937,
+          "matches_exact_rounded": false
+        },
+        {
+          "denom": 24,
+          "closest_integer": 22,
+          "closest_rate_pct": 91.6666667,
+          "matches_exact_rounded": false
+        }
+      ],
+      "same_n_if_labels_swapped": [
+        {
+          "denom": 24,
+          "closest_integer": 15,
+          "closest_rate_pct": 62.5,
+          "matches_exact_rounded": false
+        },
+        {
+          "denom": 79,
+          "closest_integer": 73,
+          "closest_rate_pct": 92.4050633,
+          "matches_exact_rounded": false
+        }
+      ],
+      "max_compatible_subsample_n": 85,
+      "minimum_total_excluded_to_fit": 18,
+      "largest_compatible_subset_splits": [
+        [
+          71,
+          14
+        ]
+      ]
+    },
+    "external_supp": {
+      "chi2_versus_training": 0.790099633,
+      "p_versus_training": 0.37407,
+      "unweighted_rate_control": [
+        {
+          "denom": 74,
+          "closest_integer": 45,
+          "closest_rate_pct": 60.8108108,
+          "matches_exact_rounded": false
+        },
+        {
+          "denom": 29,
+          "closest_integer": 27,
+          "closest_rate_pct": 93.1034483,
+          "matches_exact_rounded": false
+        }
+      ],
+      "same_n_if_labels_swapped": [
+        {
+          "denom": 29,
+          "closest_integer": 18,
+          "closest_rate_pct": 62.0689655,
+          "matches_exact_rounded": false
+        },
+        {
+          "denom": 74,
+          "closest_integer": 69,
+          "closest_rate_pct": 93.2432432,
+          "matches_exact_rounded": false
+        }
+      ],
+      "max_compatible_subsample_n": 99,
+      "minimum_total_excluded_to_fit": 4,
+      "largest_compatible_subset_splits": [
+        [
+          71,
+          28
+        ]
+      ]
+    },
+    "full_external_n_search": {
+      "scanned_positive_n_range_inclusive": [
+        1,
+        102
+      ],
+      "matching_splits": [
+        [
+          33,
+          70
+        ]
+      ],
+      "confusion_solutions": [
+        [
+          {
+            "denom": 33,
+            "closest_integer": 20,
+            "closest_rate_pct": 60.6060606,
+            "matches_exact_rounded": true
+          },
+          {
+            "denom": 70,
+            "closest_integer": 65,
+            "closest_rate_pct": 92.8571429,
+            "matches_exact_rounded": true
+          }
+        ]
+      ]
+    },
+    "internal_one_round_positive_control": [
+      {
+        "denom": 110,
+        "closest_integer": 98,
+        "closest_rate_pct": 89.0909091,
+        "matches_exact_rounded": true
+      },
+      {
+        "denom": 55,
+        "closest_integer": 46,
+        "closest_rate_pct": 83.6363636,
+        "matches_exact_rounded": true
+      }
+    ]
+  },
+  "table2_ROI_t_statistics": {
+    "rows": {
+      "Left insula": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          5344.2,
+          757.2,
+          4973.2,
+          760.3
+        ],
+        "printed_t_p": [
+          2.96,
+          "0.004"
+        ],
+        "pooled": {
+          "midpoint_t": 2.958767659,
+          "midpoint_p": 0.00354891,
+          "t_possible_after_input_rounding": [
+            2.95777537,
+            2.95976008
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 2.962824624,
+          "midpoint_p": 0.003746557,
+          "t_possible_after_input_rounding": [
+            2.96183071,
+            2.96381867
+          ],
+          "printed_t_can_match": true
+        }
+      },
+      "Right insula": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          5622.2,
+          773.9,
+          5200.6,
+          847.5
+        ],
+        "printed_t_p": [
+          3.1,
+          "0.002"
+        ],
+        "pooled": {
+          "midpoint_t": 3.098777348,
+          "midpoint_p": 0.002289315,
+          "t_possible_after_input_rounding": [
+            3.0978545,
+            3.09970031
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 3.194390533,
+          "midpoint_p": 0.001799995,
+          "t_possible_after_input_rounding": [
+            3.19343325,
+            3.19534794
+          ],
+          "printed_t_can_match": false
+        }
+      },
+      "Brain stem": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          19673.1,
+          2339.5,
+          18494.8,
+          2144.6
+        ],
+        "printed_t_p": [
+          3.23,
+          "0.002"
+        ],
+        "pooled": {
+          "midpoint_t": 3.226923922,
+          "midpoint_p": 0.00151261,
+          "t_possible_after_input_rounding": [
+            3.22657716,
+            3.2272707
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 3.134333958,
+          "midpoint_p": 0.002260146,
+          "t_possible_after_input_rounding": [
+            3.13399917,
+            3.13466876
+          ],
+          "printed_t_can_match": false
+        }
+      },
+      "Left putamen": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          4330.2,
+          615.7,
+          3830.8,
+          769.7
+        ],
+        "printed_t_p": [
+          4.19,
+          "<0.001"
+        ],
+        "pooled": {
+          "midpoint_t": 4.18648974,
+          "midpoint_p": 4.6239e-05,
+          "t_possible_after_input_rounding": [
+            4.18536318,
+            4.18761645
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 4.506918743,
+          "midpoint_p": 1.4378e-05,
+          "t_possible_after_input_rounding": [
+            4.50568249,
+            4.50815518
+          ],
+          "printed_t_can_match": false
+        }
+      },
+      "Right putamen": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          4479.2,
+          668.0,
+          3902.0,
+          839.6
+        ],
+        "printed_t_p": [
+          4.44,
+          "<0.001"
+        ],
+        "pooled": {
+          "midpoint_t": 4.44159216,
+          "midpoint_p": 1.6414e-05,
+          "t_possible_after_input_rounding": [
+            4.44054199,
+            4.44264246
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 4.789818596,
+          "midpoint_p": 4.414e-06,
+          "t_possible_after_input_rounding": [
+            4.78866265,
+            4.79097469
+          ],
+          "printed_t_can_match": false
+        }
+      },
+      "Left amygdala": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          1266.7,
+          333.4,
+          1120.3,
+          263.8
+        ],
+        "printed_t_p": [
+          3.07,
+          "0.003"
+        ],
+        "pooled": {
+          "midpoint_t": 3.070412244,
+          "midpoint_p": 0.002504994,
+          "t_possible_after_input_rounding": [
+            3.06778713,
+            3.07303826
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 2.841968182,
+          "midpoint_p": 0.005561405,
+          "t_possible_after_input_rounding": [
+            2.83957431,
+            2.84436282
+          ],
+          "printed_t_can_match": false
+        }
+      },
+      "Left NAc": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          373.8,
+          123.9,
+          300.6,
+          113.5
+        ],
+        "printed_t_p": [
+          3.79,
+          "<0.001"
+        ],
+        "pooled": {
+          "midpoint_t": 3.786897395,
+          "midpoint_p": 0.000214149,
+          "t_possible_after_input_rounding": [
+            3.78011068,
+            3.79368991
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 3.677397213,
+          "midpoint_p": 0.000381249,
+          "t_possible_after_input_rounding": [
+            3.67085195,
+            3.6839479
+          ],
+          "printed_t_can_match": false
+        }
+      },
+      "Right amygdala": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          1490.8,
+          354.2,
+          1339.5,
+          2734.0
+        ],
+        "printed_t_p": [
+          3.03,
+          "0.003"
+        ],
+        "pooled": {
+          "midpoint_t": 0.408092442,
+          "midpoint_p": 0.683741362,
+          "t_possible_after_input_rounding": [
+            0.40781485,
+            0.40837005
+          ],
+          "printed_t_can_match": false
+        },
+        "welch": {
+          "midpoint_t": 0.570909353,
+          "midpoint_p": 0.569163778,
+          "t_possible_after_input_rounding": [
+            0.57051931,
+            0.57129942
+          ],
+          "printed_t_can_match": false
+        }
+      },
+      "Left anterior superior hypothalamus": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          22.0,
+          3.9,
+          19.2,
+          5.5
+        ],
+        "printed_t_p": [
+          3.39,
+          "0.001"
+        ],
+        "pooled": {
+          "midpoint_t": 3.372976135,
+          "midpoint_p": 0.000928994,
+          "t_possible_after_input_rounding": [
+            3.22083331,
+            3.52813366
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 3.770225934,
+          "midpoint_p": 0.000237273,
+          "t_possible_after_input_rounding": [
+            3.59615163,
+            3.94814529
+          ],
+          "printed_t_can_match": false
+        }
+      },
+      "Right anterior inferior hypothalamus": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          16.5,
+          4.8,
+          14.2,
+          4.1
+        ],
+        "printed_t_p": [
+          3.25,
+          "0.001"
+        ],
+        "pooled": {
+          "midpoint_t": 3.205770461,
+          "midpoint_p": 0.001621103,
+          "t_possible_after_input_rounding": [
+            3.03159771,
+            3.38398472
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 3.041819091,
+          "midpoint_p": 0.003044868,
+          "t_possible_after_input_rounding": [
+            2.87821558,
+            3.20902389
+          ],
+          "printed_t_can_match": false
+        }
+      },
+      "Right anterior superior hypothalamus": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          19.7,
+          3.7,
+          17.8,
+          3.9
+        ],
+        "printed_t_p": [
+          2.93,
+          "0.004"
+        ],
+        "pooled": {
+          "midpoint_t": 3.000098495,
+          "midpoint_p": 0.003123023,
+          "t_possible_after_input_rounding": [
+            2.80562922,
+            3.19970392
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 3.053487338,
+          "midpoint_p": 0.002819268,
+          "t_possible_after_input_rounding": [
+            2.85490409,
+            3.2574099
+          ],
+          "printed_t_can_match": true
+        }
+      },
+      "Right tubular superior hypothalamus": {
+        "summary_control_mean_sd_bpsd_mean_sd": [
+          99.9,
+          14.3,
+          94.5,
+          15.5
+        ],
+        "printed_t_p": [
+          2.15,
+          "0.033"
+        ],
+        "pooled": {
+          "midpoint_t": 2.163607362,
+          "midpoint_p": 0.031950796,
+          "t_possible_after_input_rounding": [
+            2.11654305,
+            2.21098387
+          ],
+          "printed_t_can_match": true
+        },
+        "welch": {
+          "midpoint_t": 2.222750991,
+          "midpoint_p": 0.028167561,
+          "t_possible_after_input_rounding": [
+            2.1742046,
+            2.27162823
+          ],
+          "printed_t_can_match": false
+        }
+      }
+    },
+    "integer_denoms": [
+      55,
+      110
+    ],
+    "number_of_t_rows": 12,
+    "matching_pooled_n": 11,
+    "matching_welch_n": 2,
+    "right_amygdala_SD_decimal_shift_grid": {
+      "0.01": {
+        "bpsd_SD": 27.34,
+        "pooled_t": 4.467114719,
+        "pooled_p": 1.4763e-05
+      },
+      "0.1": {
+        "bpsd_SD": 273.4,
+        "pooled_t": 3.027973477,
+        "pooled_p": 0.002862905
+      },
+      "1": {
+        "bpsd_SD": 2734.0,
+        "pooled_t": 0.408092442,
+        "pooled_p": 0.683741362
+      },
+      "10": {
+        "bpsd_SD": 27340.0,
+        "pooled_t": 0.040976856,
+        "pooled_p": 0.967364495
+      }
+    },
+    "combined_training_brain_stem_mm3_mean_sd": [
+      18887.5666667,
+      2273.6405988
+    ],
+    "same_as_cm3_mean_sd": [
+      18.88756667,
+      2.2736406
+    ]
+  },
+  "table_s2_selected_t_consistency": {
+    "age": {
+      "pooled": {
+        "t_from_reported_means_sds": 0.578751146,
+        "p_from_reported_means_sds": 0.563246821
+      },
+      "welch": {
+        "t_from_reported_means_sds": 0.572313636,
+        "p_from_reported_means_sds": 0.567725476
+      },
+      "printed_t_and_p": [
+        0.57,
+        0.702
+      ],
+      "two_sided_p_range_df_102_to_266_and_2dp_t": [
+        0.565777318,
+        0.573314336
+      ]
+    },
+    "brain_stem": {
+      "pooled": {
+        "t_from_reported_means_sds": 1.508991439,
+        "p_from_reported_means_sds": 0.132487817
+      },
+      "welch": {
+        "t_from_reported_means_sds": 1.330632944,
+        "p_from_reported_means_sds": 0.185462347
+      },
+      "printed_t_and_p": [
+        1.47,
+        0.087
+      ],
+      "two_sided_p_range_df_102_to_266_and_2dp_t": [
+        0.141395156,
+        0.145996544
+      ]
+    }
+  },
+  "decision_curve_all_reference": {
+    "original_jpeg_sha256": "c1abe9dc99588da0d5173e941fbf624c381add9f2404a2013ac8d670f76ca8fa",
+    "panels": {
+      "C": {
+        "published_all_n": 165,
+        "axis_x0_x1_yzero_pix_per_unit": [
+          626.0,
+          870.0,
+          166.0,
+          178.0
+        ],
+        "fixed_threshold_window": [
+          0.29,
+          0.63
+        ],
+        "nominal_geometry": [
+          {
+            "gray_min_max_max_chroma": [
+              165,
+              244,
+              7
+            ],
+            "nearby_gray_columns": 83,
+            "best3_median_resid_pixel_and_event_counts": [
+              [
+                0.245614,
+                110
+              ],
+              [
+                0.2946682,
+                109
+              ],
+              [
+                0.876555,
+                111
+              ]
+            ],
+            "selected_n_median_pixels": {
+              "109": 0.2946682,
+              "110": 0.245614,
+              "111": 0.876555
+            }
+          },
+          {
+            "gray_min_max_max_chroma": [
+              178,
+              247,
+              9
+            ],
+            "nearby_gray_columns": 83,
+            "best3_median_resid_pixel_and_event_counts": [
+              [
+                0.245614,
+                110
+              ],
+              [
+                0.2678882,
+                109
+              ],
+              [
+                0.7402224,
+                111
+              ]
+            ],
+            "selected_n_median_pixels": {
+              "109": 0.2678882,
+              "110": 0.245614,
+              "111": 0.7402224
+            }
+          },
+          {
+            "gray_min_max_max_chroma": [
+              188,
+              250,
+              12
+            ],
+            "nearby_gray_columns": 83,
+            "best3_median_resid_pixel_and_event_counts": [
+              [
+                0.245614,
+                110
+              ],
+              [
+                0.2638695,
+                109
+              ],
+              [
+                0.4909091,
+                111
+              ]
+            ],
+            "selected_n_median_pixels": {
+              "109": 0.2638695,
+              "110": 0.245614,
+              "111": 0.4909091
+            }
+          }
+        ],
+        "perturbations_n": 48,
+        "perturbed_best_integer_events": [
+          109,
+          110,
+          111
+        ]
+      },
+      "F": {
+        "published_all_n": 103,
+        "axis_x0_x1_yzero_pix_per_unit": [
+          626.0,
+          870.0,
+          378.0,
+          126.0
+        ],
+        "fixed_threshold_window": [
+          0.29,
+          0.63
+        ],
+        "nominal_geometry": [
+          {
+            "gray_min_max_max_chroma": [
+              165,
+              244,
+              7
+            ],
+            "nearby_gray_columns": 80,
+            "best3_median_resid_pixel_and_event_counts": [
+              [
+                0.4392233,
+                74
+              ],
+              [
+                1.3150836,
+                73
+              ],
+              [
+                2.0390068,
+                75
+              ]
+            ],
+            "selected_n_median_pixels": {
+              "33": 93.6322102,
+              "70": 8.0814587,
+              "73": 1.3150836,
+              "74": 0.4392233,
+              "75": 2.0390068,
+              "79": 8.8608795
+            }
+          },
+          {
+            "gray_min_max_max_chroma": [
+              178,
+              247,
+              9
+            ],
+            "nearby_gray_columns": 82,
+            "best3_median_resid_pixel_and_event_counts": [
+              [
+                0.3975427,
+                74
+              ],
+              [
+                0.8375993,
+                73
+              ],
+              [
+                1.4365268,
+                75
+              ]
+            ],
+            "selected_n_median_pixels": {
+              "33": 91.2877317,
+              "70": 6.7693801,
+              "73": 0.8375993,
+              "74": 0.3975427,
+              "75": 1.4365268,
+              "79": 5.5399218
+            }
+          },
+          {
+            "gray_min_max_max_chroma": [
+              188,
+              250,
+              12
+            ],
+            "nearby_gray_columns": 83,
+            "best3_median_resid_pixel_and_event_counts": [
+              [
+                0.3743932,
+                74
+              ],
+              [
+                0.4734437,
+                73
+              ],
+              [
+                0.9931292,
+                76
+              ]
+            ],
+            "selected_n_median_pixels": {
+              "33": 86.7702265,
+              "70": 4.9631068,
+              "73": 0.4734437,
+              "74": 0.3743932,
+              "75": 1.1038466,
+              "79": 1.5373918
+            }
+          }
+        ],
+        "perturbations_n": 48,
+        "perturbed_best_integer_events": [
+          73,
+          74,
+          75
+        ]
+      }
+    }
+  },
+  "nomogram_Fig2_points_and_units": {
+    "axis_ticks_y_then_x_in_original_fig2_jpeg": {
+      "points": [
+        30,
+        [
+          177.5,
+          224.5,
+          271.5,
+          318.0,
+          364.5,
+          411.5,
+          458.5,
+          505.5,
+          551.5,
+          598.5,
+          645.5
+        ]
+      ],
+      "MNA": [
+        98,
+        [
+          177.0,
+          217.5,
+          258.0,
+          298.5,
+          339.5,
+          380.0,
+          420.5,
+          461.5,
+          502.0,
+          542.5,
+          583.0,
+          624.0
+        ]
+      ],
+      "CETP": [
+        161,
+        [
+          177.0,
+          246.0
+        ]
+      ],
+      "brain": [
+        231,
+        [
+          175.0,
+          229.5,
+          284.5,
+          339.5,
+          394.5,
+          449.0
+        ]
+      ],
+      "CBI": [
+        296,
+        [
+          178.0,
+          229.5,
+          281.5,
+          333.5,
+          385.5,
+          437.5,
+          489.5,
+          541.5,
+          593.5,
+          645.5
+        ]
+      ],
+      "total": [
+        359,
+        [
+          176.5,
+          218.5,
+          261.5,
+          304.5,
+          346.5,
+          389.5,
+          431.5,
+          474.5,
+          516.5,
+          559.5,
+          601.5,
+          644.5
+        ]
+      ],
+      "prob": [
+        445,
+        [
+          307.5,
+          331.5,
+          355.5,
+          379.5,
+          403.5,
+          455.5
+        ]
+      ]
+    },
+    "probability_labels": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.99
+    ],
+    "probability_ticks_on_total_points": [
+      61.5811966,
+      72.8632479,
+      84.1452991,
+      95.4273504,
+      106.7094017,
+      131.1538462
+    ],
+    "risk_axis_logit_slope_intercept": [
+      0.097597985,
+      -8.211214933
+    ],
+    "fit_to_logit_axis_max_abs_error": 0.0061831,
+    "P_0623_graph_read_total_points": 89.2796736,
+    "CETP_axis_delta_points": 14.74358974,
+    "OR_at_printed_CETP_gain_by_probability_axis": 4.14946174,
+    "brain_13000_28000_axis_delta_points": 58.54700855,
+    "brain_13000_28000_formula_delta_points": 60.0,
+    "brain_term_at_printed_28000": -2.621,
+    "target_18771_6_mm3_term": 34.2926,
+    "same_volume_entered_as_18_7716_term": 109.3039136,
+    "point_change_if_substitute_same_volume_in_cm3_numeric": 75.0113136,
+    "conditional_ODDS_multiplier_by_figure_risk_axis": 1511.6439943
+  }
+}
