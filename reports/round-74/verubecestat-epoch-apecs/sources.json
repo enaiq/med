@@ -1,0 +1,152 @@
+{
+  "checked_utc": "2026-12-19",
+  "snapshot_instructions": "按 machine_verified_source_files 里的 URL 原样保存成对应 file 名称，再运行 python3 verify_sources.py /path/to/raw。PDF需pdftotext。SHA-256 对应本次读取；在线页面可变。安全表 19 行均由 NIH 全文 JATS 核对，NEJM 刊方对照锚另列。",
+  "machine_verified_source_files": [
+    {
+      "file": "pibb.pdf",
+      "title": "PIBB 2024 正式出版 PDF",
+      "url": "https://pibb.alljournals.cn/pibbcn/article/pdf/20240007",
+      "anchor": "PDF第15页左栏 Verubecestat 段；第18页参考文献 [78]；印刷 pp.1524、1527",
+      "sha256": "175d1593485200120efbcf65cce3db0436f0bd5cce43e553e7802d6b1dcd870f"
+    },
+    {
+      "file": "safety.pdf",
+      "title": "Egan 2019；国内 [78] 对应的 EPOCH 安全性原文",
+      "url": "https://alzres.biomedcentral.com/track/pdf/10.1186/s13195-019-0520-1",
+      "anchor": "第1页摘要结果；第2页 Introduction/Design 段",
+      "sha256": "759155fd14ad9249d539acad0fff253cc1ae65ed34ccb40bdd7cd8958eeb8c2e"
+    },
+    {
+      "file": "epoch-reg.json",
+      "title": "ClinicalTrials.gov EPOCH 结构化结果",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01739348",
+      "anchor": "protocolSection.eligibilityModule；resultsSection.participantFlowModule 第1期；outcomeMeasuresModule 功能终点",
+      "sha256": "690b087c9dd10cccedbcac81bb0d57df363eea58eb96ce5793ebf119fd540821"
+    },
+    {
+      "file": "apecs-reg.json",
+      "title": "ClinicalTrials.gov APECS 结构化结果",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01953601",
+      "anchor": "同上；另有 CSF Total Tau Concentration at Week 104 描述",
+      "sha256": "84150b85ea4bea1f4a79f233031b433a97988d757343d483da1d0d9765bbaae1"
+    },
+    {
+      "file": "epoch-pm.xml",
+      "title": "NLM EPOCH 已刊摘要及 DOI",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=29719179&retmode=xml",
+      "anchor": "RESULTS 标记的原刊摘要；正式发表人数与疗效",
+      "sha256": "9df8fa08cdaf3ac03e6d941295df043771825b72d65164604b74311c72a376a9"
+    },
+    {
+      "file": "apecs-pm.xml",
+      "title": "NLM APECS 已刊摘要及 DOI",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30970186&retmode=xml",
+      "anchor": "RESULTS 标记的原刊摘要；随机、完成、CDR-SB 与痴呆发病率",
+      "sha256": "500583472527f2790f5125fd3b1306e3f22d876fbd85ac18420e65011dec1e7e"
+    },
+    {
+      "file": "epoch-eu.html",
+      "title": "EU Clinical Trials Register EPOCH 结果",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003151-20/results",
+      "anchor": "Pre-assignment → Screening details，包括随机 2211、治疗 2210 与主队列剂量规则",
+      "sha256": "c51e0d99a773d46b18626b31702e5ca40e1a65f5ca866ae5c4532bf03edc9de6"
+    },
+    {
+      "file": "epoch-sap.pdf",
+      "title": "官方登记文档 EPOCH 2016-08-01",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/48/NCT01739348/Prot_SAP_000.pdf",
+      "anchor": "扉页 NCT01739348；§8.2.2 延伸安全试验的 97.51% CI 与初始78周区分",
+      "sha256": "2408e2ee3cb7ee0d465ca1a33e70f994d85b6624418e73d62caa0ef53a552eea"
+    },
+    {
+      "file": "apecs-sap.pdf",
+      "title": "官方登记文档 APECS 2017-12-11",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT01953601/Prot_SAP_000.pdf",
+      "anchor": "扉页 NCT01953601；§8.2.10 说明原104周两剂量分别作序贯检验，α=0.02495",
+      "sha256": "11c3efeb71b18df91f8aac6658fe5b7c8f18a56b03c20c6e3fa5762f5f905c4d"
+    },
+    {
+      "file": "epoch-crossref.json",
+      "title": "Crossref EPOCH 记录；校正索引旁证",
+      "url": "https://api.crossref.org/works/10.1056/NEJMoa1706441",
+      "anchor": "message.DOI、relation和更新元数据；当次 snapshot 不等同更正全库",
+      "sha256": "f699aa9c62c9134cdbbe5fbb4adda2ae0544ffc5d724a7cb2bfc89fa3fd21f7a"
+    },
+    {
+      "file": "apecs-crossref.json",
+      "title": "Crossref APECS 记录；校正索引旁证",
+      "url": "https://api.crossref.org/works/10.1056/NEJMoa1812840",
+      "anchor": "message.DOI、relation和更新元数据；同上",
+      "sha256": "4a276ff6a0f042926aa071d39e9f58ffbc32053fb69076d29e5d07c3e5b01b6f"
+    },
+    {
+      "file": "epoch-pmc-efetch.xml",
+      "title": "NLM PMC 作者接受版全文 JATS：EPOCH",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6776074",
+      "anchor": "JATS T3 逐格、T2 功能和 Biomarkers 范围",
+      "sha256": "26c2f00f4eda98abafa661c3a687a5e7b029381f5a2f75332062b503437c6b9a"
+    },
+    {
+      "file": "apecs-pmc-efetch.xml",
+      "title": "NLM PMC 作者接受版全文 JATS：APECS",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6776078",
+      "anchor": "JATS T2 功能、CDR-SB及脚注；Eligibility",
+      "sha256": "1bc643984a5d342b522ae03894763b34deda0a627766cf0effeae89b6e45ca4d"
+    }
+  ],
+  "manual_web_anchors": [
+    {
+      "title": "PIBB 中文正式 HTML",
+      "url": "https://pibb.alljournals.cn/pibbcn/article/html/20240007",
+      "anchor": "定位 NCT01739348；该单段同列 55–85、两指标81%、提高日常活动及参考文献78；与 PDF 同版"
+    },
+    {
+      "title": "EPOCH NEJM 正式全文",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1706441",
+      "anchor": "Figure 1、Trial Population、Table 2、Biomarkers、Table 3；Table 3 最后一列 incident vasogenic edema 点差为正0.30，低剂量为负0.30；MRI邻行复算控制"
+    },
+    {
+      "title": "EPOCH NIH 作者接受版",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776074/",
+      "anchor": "Table 3 搜索 incident vasogenic edema；与刊方网页的两个符号完全相同；Biomarkers 段及 Appendix Table S4 定位"
+    },
+    {
+      "title": "APECS NEJM 正式全文",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1812840",
+      "anchor": "Eligibility、Table 2（功能行和脚注）、Figure 1/2、Clinical Outcomes、CSF段；用网页原文而非自动 PDF 行抽取判断量表正负"
+    },
+    {
+      "title": "APECS NIH 作者接受版",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776078/",
+      "anchor": "Table 2 及其量表方向脚注；原版功能和 CDR-SB 改变量、取整边界、名义检验层级对照"
+    },
+    {
+      "title": "国内引文 78 期刊正文",
+      "url": "https://link.springer.com/article/10.1186/s13195-019-0520-1",
+      "anchor": "标题 EPOCH；Background 首段 63–81%、78周认知和功能；Table 2 安全性"
+    },
+    {
+      "title": "Metascience Observatory EPOCH 书目",
+      "url": "https://explore.metascienceobservatory.org/papers/W2802659348",
+      "anchor": "书目、引用/参考列表和可复核入口，非对当中风险差格的既有质疑索引"
+    },
+    {
+      "title": "CTAD 工作组作者稿",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12280735/",
+      "anchor": "公开已有BACE临床获益及不利结果讨论，本核查将通用结论与特定印刷格及中文转引分列"
+    }
+  ],
+  "novelty_search": {
+    "date": "2026-12-19",
+    "queries": [
+      "\"10.16476/j.pibb.2024.0007\" Verubecestat 勘误",
+      "\"提高患者日常活动能力\" \"NCT01953601\"",
+      "\"10.1056/NEJMoa1706441\" \"vasogenic edema\" correction \"0.30\"",
+      "\"verubecestat\" \"0/341\" \"vasogenic edema\" error",
+      "site:pubpeer.com \"Randomized Trial of Verubecestat\"",
+      "\"verubecestat\" site:blacklight.science OR site:metascienceobservatory.org"
+    ],
+    "matched_specific_prior_flags": [],
+    "boundary": "公开搜索和期刊版本范围内的逐项核对；书目页单列，公开已知的临床结论和广义类别评价不作为本轮原创发现。"
+  }
+}
