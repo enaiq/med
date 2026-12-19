@@ -1,0 +1,2267 @@
+{
+  "GDC_query": "https://api.gdc.cancer.gov/files?filters=%7B%22op%22%3A%22and%22%2C%22content%22%3A%5B%7B%22op%22%3A%22in%22%2C%22content%22%3A%7B%22field%22%3A%22cases.project.project_id%22%2C%22value%22%3A%5B%22TCGA-LUAD%22%2C%22TCGA-LUSC%22%5D%7D%7D%2C%7B%22op%22%3A%22in%22%2C%22content%22%3A%7B%22field%22%3A%22data_type%22%2C%22value%22%3A%5B%22Slide+Image%22%5D%7D%7D%5D%7D&fields=file_name%2Ccases.submitter_id%2Ccases.project.project_id&size=5000&sort=file_name%3Aasc",
+  "GDC_source_registry_records": 3220,
+  "datasets": {
+    "cam": {
+      "settings": {
+        "4": {
+          "folds": [
+            {
+              "fold": 0,
+              "group_count_by_role": {
+                "test": 40,
+                "train": 5,
+                "val": 44
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 50,
+                "train": 5,
+                "val": 54
+              },
+              "test_slides_after_group_purge_train_only": 87,
+              "test_slides_from_training_groups": 3,
+              "test_slides_from_training_or_validation_groups": 23,
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 3,
+                "val/test": 17
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 1,
+              "group_count_by_role": {
+                "test": 42,
+                "train": 2,
+                "val": 38
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 54,
+                "train": 2,
+                "val": 45
+              },
+              "test_slides_after_group_purge_train_only": 90,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 13,
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 12
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 2,
+              "group_count_by_role": {
+                "test": 37,
+                "train": 5,
+                "val": 45
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 45,
+                "train": 5,
+                "val": 58
+              },
+              "test_slides_after_group_purge_train_only": 88,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 20,
+              "within_fold_same_group": {
+                "train/test": 2,
+                "train/val": 2,
+                "val/test": 15
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 3,
+              "group_count_by_role": {
+                "test": 39,
+                "train": 4,
+                "val": 42
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 49,
+                "train": 4,
+                "val": 46
+              },
+              "test_slides_after_group_purge_train_only": 90,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 20,
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 2,
+                "val/test": 16
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 4,
+              "group_count_by_role": {
+                "test": 43,
+                "train": 4,
+                "val": 39
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 48,
+                "train": 4,
+                "val": 51
+              },
+              "test_slides_after_group_purge_train_only": 87,
+              "test_slides_from_training_groups": 3,
+              "test_slides_from_training_or_validation_groups": 19,
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 0,
+                "val/test": 14
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 5,
+              "group_count_by_role": {
+                "test": 33,
+                "train": 5,
+                "val": 37
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 45,
+                "train": 5,
+                "val": 42
+              },
+              "test_slides_after_group_purge_train_only": 88,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 12,
+              "within_fold_same_group": {
+                "train/test": 2,
+                "train/val": 1,
+                "val/test": 9
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 6,
+              "group_count_by_role": {
+                "test": 37,
+                "train": 3,
+                "val": 43
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 44,
+                "train": 3,
+                "val": 50
+              },
+              "test_slides_after_group_purge_train_only": 90,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 21,
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 1,
+                "val/test": 17
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 7,
+              "group_count_by_role": {
+                "test": 46,
+                "train": 4,
+                "val": 46
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 51,
+                "train": 4,
+                "val": 60
+              },
+              "test_slides_after_group_purge_train_only": 88,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 20,
+              "within_fold_same_group": {
+                "train/test": 2,
+                "train/val": 3,
+                "val/test": 19
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 8,
+              "group_count_by_role": {
+                "test": 45,
+                "train": 3,
+                "val": 35
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 52,
+                "train": 3,
+                "val": 45
+              },
+              "test_slides_after_group_purge_train_only": 88,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 17,
+              "within_fold_same_group": {
+                "train/test": 2,
+                "train/val": 0,
+                "val/test": 13
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 9,
+              "group_count_by_role": {
+                "test": 40,
+                "train": 3,
+                "val": 39
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 8,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 51,
+                "train": 3,
+                "val": 52
+              },
+              "test_slides_after_group_purge_train_only": 89,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 14,
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 1,
+                "val/test": 12
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            }
+          ],
+          "folds_with_train_and_test_group_overlap": 7,
+          "test_slide_appearances": 900,
+          "test_slide_appearances_linked_to_train": 15,
+          "test_slide_appearances_linked_to_train_or_val": 179,
+          "train_and_test_group_fold_pairs": 15,
+          "unique_test_slides": 582,
+          "unique_train_and_test_groups_same_fold": 14,
+          "unique_validation_slides": 567,
+          "upper_bound_average_fixed_prediction_balanced_accuracy_change_train_only": null,
+          "upper_bound_average_fixed_prediction_micro_accuracy_change_train_only": 0.016666666666666666
+        },
+        "8": {
+          "folds": [
+            {
+              "fold": 0,
+              "group_count_by_role": {
+                "test": 40,
+                "train": 9,
+                "val": 44
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 50,
+                "train": 9,
+                "val": 54
+              },
+              "test_slides_after_group_purge_train_only": 83,
+              "test_slides_from_training_groups": 7,
+              "test_slides_from_training_or_validation_groups": 26,
+              "within_fold_same_group": {
+                "train/test": 4,
+                "train/val": 2,
+                "val/test": 17
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 1,
+              "group_count_by_role": {
+                "test": 42,
+                "train": 12,
+                "val": 38
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 54,
+                "train": 12,
+                "val": 45
+              },
+              "test_slides_after_group_purge_train_only": 78,
+              "test_slides_from_training_groups": 12,
+              "test_slides_from_training_or_validation_groups": 24,
+              "within_fold_same_group": {
+                "train/test": 8,
+                "train/val": 3,
+                "val/test": 12
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 2,
+              "group_count_by_role": {
+                "test": 37,
+                "train": 8,
+                "val": 45
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 45,
+                "train": 8,
+                "val": 58
+              },
+              "test_slides_after_group_purge_train_only": 87,
+              "test_slides_from_training_groups": 3,
+              "test_slides_from_training_or_validation_groups": 20,
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 4,
+                "val/test": 15
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 3,
+              "group_count_by_role": {
+                "test": 39,
+                "train": 10,
+                "val": 42
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 49,
+                "train": 10,
+                "val": 46
+              },
+              "test_slides_after_group_purge_train_only": 84,
+              "test_slides_from_training_groups": 6,
+              "test_slides_from_training_or_validation_groups": 26,
+              "within_fold_same_group": {
+                "train/test": 4,
+                "train/val": 2,
+                "val/test": 16
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 4,
+              "group_count_by_role": {
+                "test": 43,
+                "train": 6,
+                "val": 39
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 48,
+                "train": 6,
+                "val": 51
+              },
+              "test_slides_after_group_purge_train_only": 88,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 18,
+              "within_fold_same_group": {
+                "train/test": 2,
+                "train/val": 2,
+                "val/test": 14
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 5,
+              "group_count_by_role": {
+                "test": 33,
+                "train": 4,
+                "val": 37
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 45,
+                "train": 4,
+                "val": 42
+              },
+              "test_slides_after_group_purge_train_only": 89,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 10,
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 2,
+                "val/test": 9
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 6,
+              "group_count_by_role": {
+                "test": 37,
+                "train": 9,
+                "val": 43
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 44,
+                "train": 9,
+                "val": 50
+              },
+              "test_slides_after_group_purge_train_only": 86,
+              "test_slides_from_training_groups": 4,
+              "test_slides_from_training_or_validation_groups": 24,
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 4,
+                "val/test": 17
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 7,
+              "group_count_by_role": {
+                "test": 46,
+                "train": 6,
+                "val": 46
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 51,
+                "train": 7,
+                "val": 60
+              },
+              "test_slides_after_group_purge_train_only": 88,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 21,
+              "within_fold_same_group": {
+                "train/test": 2,
+                "train/val": 1,
+                "val/test": 19
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 8,
+              "group_count_by_role": {
+                "test": 45,
+                "train": 12,
+                "val": 35
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 52,
+                "train": 13,
+                "val": 45
+              },
+              "test_slides_after_group_purge_train_only": 87,
+              "test_slides_from_training_groups": 3,
+              "test_slides_from_training_or_validation_groups": 18,
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 1,
+                "val/test": 13
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 9,
+              "group_count_by_role": {
+                "test": 40,
+                "train": 7,
+                "val": 39
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 16,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 51,
+                "train": 7,
+                "val": 52
+              },
+              "test_slides_after_group_purge_train_only": 90,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 13,
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 3,
+                "val/test": 12
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            }
+          ],
+          "folds_with_train_and_test_group_overlap": 9,
+          "test_slide_appearances": 900,
+          "test_slide_appearances_linked_to_train": 40,
+          "test_slide_appearances_linked_to_train_or_val": 200,
+          "train_and_test_group_fold_pairs": 30,
+          "unique_test_slides": 582,
+          "unique_train_and_test_groups_same_fold": 27,
+          "unique_validation_slides": 567,
+          "upper_bound_average_fixed_prediction_balanced_accuracy_change_train_only": null,
+          "upper_bound_average_fixed_prediction_micro_accuracy_change_train_only": 0.044444444444444446
+        },
+        "16": {
+          "folds": [
+            {
+              "fold": 0,
+              "group_count_by_role": {
+                "test": 40,
+                "train": 13,
+                "val": 44
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 50,
+                "train": 13,
+                "val": 54
+              },
+              "test_slides_after_group_purge_train_only": 86,
+              "test_slides_from_training_groups": 4,
+              "test_slides_from_training_or_validation_groups": 25,
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 7,
+                "val/test": 17
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 1,
+              "group_count_by_role": {
+                "test": 42,
+                "train": 19,
+                "val": 38
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 54,
+                "train": 19,
+                "val": 45
+              },
+              "test_slides_after_group_purge_train_only": 77,
+              "test_slides_from_training_groups": 13,
+              "test_slides_from_training_or_validation_groups": 24,
+              "within_fold_same_group": {
+                "train/test": 10,
+                "train/val": 6,
+                "val/test": 12
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 2,
+              "group_count_by_role": {
+                "test": 37,
+                "train": 17,
+                "val": 45
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 45,
+                "train": 20,
+                "val": 58
+              },
+              "test_slides_after_group_purge_train_only": 87,
+              "test_slides_from_training_groups": 3,
+              "test_slides_from_training_or_validation_groups": 21,
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 8,
+                "val/test": 15
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 3,
+              "group_count_by_role": {
+                "test": 39,
+                "train": 13,
+                "val": 42
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 49,
+                "train": 13,
+                "val": 46
+              },
+              "test_slides_after_group_purge_train_only": 85,
+              "test_slides_from_training_groups": 5,
+              "test_slides_from_training_or_validation_groups": 23,
+              "within_fold_same_group": {
+                "train/test": 4,
+                "train/val": 9,
+                "val/test": 16
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 4,
+              "group_count_by_role": {
+                "test": 43,
+                "train": 15,
+                "val": 39
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 48,
+                "train": 17,
+                "val": 51
+              },
+              "test_slides_after_group_purge_train_only": 83,
+              "test_slides_from_training_groups": 7,
+              "test_slides_from_training_or_validation_groups": 20,
+              "within_fold_same_group": {
+                "train/test": 7,
+                "train/val": 7,
+                "val/test": 14
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 5,
+              "group_count_by_role": {
+                "test": 33,
+                "train": 16,
+                "val": 37
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 45,
+                "train": 17,
+                "val": 42
+              },
+              "test_slides_after_group_purge_train_only": 86,
+              "test_slides_from_training_groups": 4,
+              "test_slides_from_training_or_validation_groups": 14,
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 4,
+                "val/test": 9
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 6,
+              "group_count_by_role": {
+                "test": 37,
+                "train": 17,
+                "val": 43
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 44,
+                "train": 17,
+                "val": 50
+              },
+              "test_slides_after_group_purge_train_only": 84,
+              "test_slides_from_training_groups": 6,
+              "test_slides_from_training_or_validation_groups": 25,
+              "within_fold_same_group": {
+                "train/test": 5,
+                "train/val": 5,
+                "val/test": 17
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 7,
+              "group_count_by_role": {
+                "test": 46,
+                "train": 15,
+                "val": 46
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 51,
+                "train": 15,
+                "val": 60
+              },
+              "test_slides_after_group_purge_train_only": 80,
+              "test_slides_from_training_groups": 10,
+              "test_slides_from_training_or_validation_groups": 25,
+              "within_fold_same_group": {
+                "train/test": 7,
+                "train/val": 8,
+                "val/test": 19
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 8,
+              "group_count_by_role": {
+                "test": 45,
+                "train": 20,
+                "val": 35
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 52,
+                "train": 22,
+                "val": 45
+              },
+              "test_slides_after_group_purge_train_only": 81,
+              "test_slides_from_training_groups": 9,
+              "test_slides_from_training_or_validation_groups": 22,
+              "within_fold_same_group": {
+                "train/test": 9,
+                "train/val": 5,
+                "val/test": 13
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 9,
+              "group_count_by_role": {
+                "test": 40,
+                "train": 12,
+                "val": 39
+              },
+              "slide_count_by_role": {
+                "test": 90,
+                "train": 32,
+                "val": 90
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 51,
+                "train": 13,
+                "val": 52
+              },
+              "test_slides_after_group_purge_train_only": 82,
+              "test_slides_from_training_groups": 8,
+              "test_slides_from_training_or_validation_groups": 20,
+              "within_fold_same_group": {
+                "train/test": 6,
+                "train/val": 2,
+                "val/test": 12
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            }
+          ],
+          "folds_with_train_and_test_group_overlap": 10,
+          "test_slide_appearances": 900,
+          "test_slide_appearances_linked_to_train": 69,
+          "test_slide_appearances_linked_to_train_or_val": 219,
+          "train_and_test_group_fold_pairs": 57,
+          "unique_test_slides": 582,
+          "unique_train_and_test_groups_same_fold": 46,
+          "unique_validation_slides": 567,
+          "upper_bound_average_fixed_prediction_balanced_accuracy_change_train_only": null,
+          "upper_bound_average_fixed_prediction_micro_accuracy_change_train_only": 0.07666666666666666
+        }
+      },
+      "test_and_validation_held_fixed_across_all_three_shots_in_matched_folds": true,
+      "unique_slides_in_all_folds": 854,
+      "unique_slides_with_source_group": 476
+    },
+    "lung": {
+      "settings": {
+        "4": {
+          "folds": [
+            {
+              "fold": 0,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 8,
+                "val": 101
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 1,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 1
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 1,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 8,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 2,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 1
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 2,
+              "group_count_by_role": {
+                "test": 103,
+                "train": 8,
+                "val": 105
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 4,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 3
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 3,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 8,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 104,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 1,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 1,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 0,
+                "val/test": 0
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 4,
+              "group_count_by_role": {
+                "test": 101,
+                "train": 8,
+                "val": 99
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 8,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 4
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 5,
+              "group_count_by_role": {
+                "test": 101,
+                "train": 8,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 4,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 1,
+                "val/test": 2
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 6,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 8,
+                "val": 104
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 4,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 3
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 7,
+              "group_count_by_role": {
+                "test": 103,
+                "train": 8,
+                "val": 105
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 103,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 5,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 2,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 0,
+                "val/test": 2
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 8,
+              "group_count_by_role": {
+                "test": 102,
+                "train": 8,
+                "val": 102
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 104,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 5,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 1,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 2,
+                "val/test": 4
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 9,
+              "group_count_by_role": {
+                "test": 102,
+                "train": 8,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 8,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 103,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 4,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 2
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 0,
+                "val/test": 1
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            }
+          ],
+          "folds_with_train_and_test_group_overlap": 4,
+          "test_slide_appearances": 1050,
+          "test_slide_appearances_linked_to_train": 6,
+          "test_slide_appearances_linked_to_train_or_val": 38,
+          "train_and_test_group_fold_pairs": 4,
+          "unique_test_slides": 671,
+          "unique_train_and_test_groups_same_fold": 3,
+          "unique_validation_slides": 668,
+          "upper_bound_average_fixed_prediction_balanced_accuracy_change_train_only": 0.005664488017429194,
+          "upper_bound_average_fixed_prediction_micro_accuracy_change_train_only": 0.005714285714285714
+        },
+        "8": {
+          "folds": [
+            {
+              "fold": 0,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 16,
+                "val": 101
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 1,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 1,
+                "val/test": 1
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 1,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 16,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 2,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 1
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 2,
+              "group_count_by_role": {
+                "test": 103,
+                "train": 16,
+                "val": 105
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 103,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 4,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 2,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 1,
+                "val/test": 3
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 3,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 16,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 103,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 2,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 2,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 2,
+                "train/val": 0,
+                "val/test": 0
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 4,
+              "group_count_by_role": {
+                "test": 101,
+                "train": 16,
+                "val": 99
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 8,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 4
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 5,
+              "group_count_by_role": {
+                "test": 101,
+                "train": 16,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 104,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 5,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 1
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 1,
+                "val/test": 2
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 6,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 15,
+                "val": 104
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 102,
+              "test_slides_from_training_groups": 3,
+              "test_slides_from_training_or_validation_groups": 6,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 2,
+                "TCGA-LUSC": 1
+              },
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 1,
+                "val/test": 3
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 7,
+              "group_count_by_role": {
+                "test": 103,
+                "train": 15,
+                "val": 105
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 104,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 4,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 1,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 0,
+                "val/test": 2
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 8,
+              "group_count_by_role": {
+                "test": 102,
+                "train": 16,
+                "val": 102
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 104,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 6,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 1,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 2,
+                "val/test": 4
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 9,
+              "group_count_by_role": {
+                "test": 102,
+                "train": 16,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 16,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 2,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 1
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            }
+          ],
+          "folds_with_train_and_test_group_overlap": 6,
+          "test_slide_appearances": 1050,
+          "test_slide_appearances_linked_to_train": 10,
+          "test_slide_appearances_linked_to_train_or_val": 40,
+          "train_and_test_group_fold_pairs": 9,
+          "unique_test_slides": 671,
+          "unique_train_and_test_groups_same_fold": 8,
+          "unique_validation_slides": 668,
+          "upper_bound_average_fixed_prediction_balanced_accuracy_change_train_only": 0.009368191721132898,
+          "upper_bound_average_fixed_prediction_micro_accuracy_change_train_only": 0.009523809523809525
+        },
+        "16": {
+          "folds": [
+            {
+              "fold": 0,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 32,
+                "val": 101
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 101,
+              "test_slides_from_training_groups": 4,
+              "test_slides_from_training_or_validation_groups": 5,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 4,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 3,
+                "val/test": 1
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 1,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 32,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 104,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 3,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 1,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 1,
+                "val/test": 1
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 2,
+              "group_count_by_role": {
+                "test": 103,
+                "train": 32,
+                "val": 105
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 104,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 5,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 1,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 1,
+                "val/test": 3
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 3,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 31,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 102,
+              "test_slides_from_training_groups": 3,
+              "test_slides_from_training_or_validation_groups": 3,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 3,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 1,
+                "val/test": 0
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 4,
+              "group_count_by_role": {
+                "test": 101,
+                "train": 32,
+                "val": 99
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 100,
+              "test_slides_from_training_groups": 5,
+              "test_slides_from_training_or_validation_groups": 11,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 3,
+                "TCGA-LUSC": 2
+              },
+              "within_fold_same_group": {
+                "train/test": 5,
+                "train/val": 3,
+                "val/test": 4
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 5,
+              "group_count_by_role": {
+                "test": 101,
+                "train": 31,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 105,
+              "test_slides_from_training_groups": 0,
+              "test_slides_from_training_or_validation_groups": 4,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 0,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 0,
+                "train/val": 2,
+                "val/test": 2
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 6,
+              "group_count_by_role": {
+                "test": 104,
+                "train": 31,
+                "val": 104
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 103,
+              "test_slides_from_training_groups": 2,
+              "test_slides_from_training_or_validation_groups": 5,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 1,
+                "TCGA-LUSC": 1
+              },
+              "within_fold_same_group": {
+                "train/test": 2,
+                "train/val": 1,
+                "val/test": 3
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 7,
+              "group_count_by_role": {
+                "test": 103,
+                "train": 32,
+                "val": 105
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 104,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 4,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 1,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 0,
+                "val/test": 2
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 8,
+              "group_count_by_role": {
+                "test": 102,
+                "train": 32,
+                "val": 102
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 101,
+              "test_slides_from_training_groups": 4,
+              "test_slides_from_training_or_validation_groups": 7,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 4,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 3,
+                "train/val": 3,
+                "val/test": 4
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            },
+            {
+              "fold": 9,
+              "group_count_by_role": {
+                "test": 102,
+                "train": 32,
+                "val": 103
+              },
+              "slide_count_by_role": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "source_owner_resolved_slide_count": {
+                "test": 105,
+                "train": 32,
+                "val": 105
+              },
+              "test_class_denominators": {
+                "TCGA-LUAD": 54,
+                "TCGA-LUSC": 51
+              },
+              "test_slides_after_group_purge_train_only": 104,
+              "test_slides_from_training_groups": 1,
+              "test_slides_from_training_or_validation_groups": 3,
+              "train_linked_test_slides_by_class": {
+                "TCGA-LUAD": 1,
+                "TCGA-LUSC": 0
+              },
+              "within_fold_same_group": {
+                "train/test": 1,
+                "train/val": 0,
+                "val/test": 1
+              },
+              "within_fold_same_slide": {
+                "train/test": 0,
+                "train/val": 0,
+                "val/test": 0
+              }
+            }
+          ],
+          "folds_with_train_and_test_group_overlap": 9,
+          "test_slide_appearances": 1050,
+          "test_slide_appearances_linked_to_train": 22,
+          "test_slide_appearances_linked_to_train_or_val": 50,
+          "train_and_test_group_fold_pairs": 20,
+          "unique_test_slides": 671,
+          "unique_train_and_test_groups_same_fold": 12,
+          "unique_validation_slides": 668,
+          "upper_bound_average_fixed_prediction_balanced_accuracy_change_train_only": 0.02053376906318083,
+          "upper_bound_average_fixed_prediction_micro_accuracy_change_train_only": 0.02095238095238095
+        }
+      },
+      "test_and_validation_held_fixed_across_all_three_shots_in_matched_folds": true,
+      "unique_slides_in_all_folds": 992,
+      "unique_slides_with_source_group": 992
+    }
+  },
+  "published_split_sha256": {
+    "splits/LUAD_LUSC_16shots_10folds/splits_0.csv": "846d22fec9aec37bbb1c30e60a97b3da66b5fb34e3de1db8702293061c223649",
+    "splits/LUAD_LUSC_16shots_10folds/splits_1.csv": "c7602da0db6e95fc23bdfad4bdb6da4d1a11827cb20db9996e19b2af6b6bf1d1",
+    "splits/LUAD_LUSC_16shots_10folds/splits_2.csv": "b786e10fb7f2ef6bc566e562b15cb284bc58b5bb7fa47dbcac848ec9f1fcc35f",
+    "splits/LUAD_LUSC_16shots_10folds/splits_3.csv": "53ca80e5e9da665279b66c4e958d5ad7924816f802b0b849d2d3437101a7ff39",
+    "splits/LUAD_LUSC_16shots_10folds/splits_4.csv": "4050e6a1a7aaaa9e8bb99a11655bfb88a7dcab9509b2a4d89313ce61f0de919f",
+    "splits/LUAD_LUSC_16shots_10folds/splits_5.csv": "ad678f9b7a2831eb5327a34f56e0f06036a4a68c325afa42e1413a2acab1fc87",
+    "splits/LUAD_LUSC_16shots_10folds/splits_6.csv": "8c2bdcb9fb3e695dde29127fc9eefeb3f6b7978545e450ad2517da02b4e5003e",
+    "splits/LUAD_LUSC_16shots_10folds/splits_7.csv": "fd43ab9ffba8d086b7abe198f0bb7021b1275a54abef36aa03b4d6dfc08045b0",
+    "splits/LUAD_LUSC_16shots_10folds/splits_8.csv": "a329d3ceb9c398ede41b4d99cad541425046b911e6c957544a55b27e8007be11",
+    "splits/LUAD_LUSC_16shots_10folds/splits_9.csv": "ecb22fc03befa9b9d430b1670d462834d12722f89e2ae875346f4b8c9e3c289b",
+    "splits/LUAD_LUSC_4shots_10folds/splits_0.csv": "ace856ac5ed5ca1dfec6d7749794de610f211d1f3ef68297bb109eeab80a8397",
+    "splits/LUAD_LUSC_4shots_10folds/splits_1.csv": "ae706a48ec6a40fdb2bc60b3467803138165d9c817c04ffa777fa7eaf3d7ecc0",
+    "splits/LUAD_LUSC_4shots_10folds/splits_2.csv": "5653a9f3ab9d3af88f23270f2618195e9c41c58e4b523deacdeb3eabc8bfe15d",
+    "splits/LUAD_LUSC_4shots_10folds/splits_3.csv": "23e64870cf56270bd663032e3b4cd00a7d8141fb0ab56195aa8f27a187ff6765",
+    "splits/LUAD_LUSC_4shots_10folds/splits_4.csv": "bf35e2b1b590590e3d1c30186fa7562671f89c5b2d10bcc2e691067a2603f2ee",
+    "splits/LUAD_LUSC_4shots_10folds/splits_5.csv": "7cfd1c6b14a12ca02465678179558643df713a2c949e350564411e976247488d",
+    "splits/LUAD_LUSC_4shots_10folds/splits_6.csv": "abb6744b79443d2da65d3bab25faf0eda0998d9b876b8b061019bcc03eacefbb",
+    "splits/LUAD_LUSC_4shots_10folds/splits_7.csv": "e1e8269cdd2c125ccf545d8a4c376ebd3fe4e8388e4561b2d239206e25438dac",
+    "splits/LUAD_LUSC_4shots_10folds/splits_8.csv": "2878f234c427d21c006517d283a2e6b9f6b00e8997b019cacc84f961290334ae",
+    "splits/LUAD_LUSC_4shots_10folds/splits_9.csv": "744f71b2862255bc72fc69fe22ea08b6a332b7d35122c7b6d53687f1f8eb3537",
+    "splits/LUAD_LUSC_8shots_10folds/splits_0.csv": "6eab24fa6e2a8bacb813ee72699b0aea56aff43ee546a44afa7316a83faa8f1a",
+    "splits/LUAD_LUSC_8shots_10folds/splits_1.csv": "a2ab0770c87385fd91693b65d435317871de9604fd867b5258e4b93b3473b833",
+    "splits/LUAD_LUSC_8shots_10folds/splits_2.csv": "f02835f6e6a6a3e49d4b5df1d379bbfb248be944d85d248542e6443e960c7556",
+    "splits/LUAD_LUSC_8shots_10folds/splits_3.csv": "70bcabbb41b26466aa3324940620d641c5a17b8bb331e9e634dd9a4f46c3facb",
+    "splits/LUAD_LUSC_8shots_10folds/splits_4.csv": "f141fcc75d53f237f86123046415ca05a39e21ed65b1956a6d599b70ed0a4dd1",
+    "splits/LUAD_LUSC_8shots_10folds/splits_5.csv": "9e1a50cb19e30d1c8432aa9656cab229483fecbe170f98a4218290c26a058a3b",
+    "splits/LUAD_LUSC_8shots_10folds/splits_6.csv": "e3045b558b45b9e4547672c51fce943e57708dace6fe7b60e4e4993167911c62",
+    "splits/LUAD_LUSC_8shots_10folds/splits_7.csv": "81a3194a25e2e0a1a67a490ce99dc2c7193f61cf78284f8ff7eeaa3395c65117",
+    "splits/LUAD_LUSC_8shots_10folds/splits_8.csv": "64343255856d2b63ab6ae4258d0d5bee76473372a1dfed9b576489fee5f92338",
+    "splits/LUAD_LUSC_8shots_10folds/splits_9.csv": "00f1e53ce7c06112a9168a1d100d656382cbfbda40080f30768e5ab134b27a0d",
+    "splits/camelyon_16shots_10folds/splits_0.csv": "851984608b1abcfd4cb097786cda50d1f3172f303af917a1e126efe90ee17119",
+    "splits/camelyon_16shots_10folds/splits_1.csv": "1c15eacf4ce74955508cb559567d39a1b4b0c0cd482dd7886955bb6c584ad88b",
+    "splits/camelyon_16shots_10folds/splits_2.csv": "3202ba592d7a8a2d4b1de0b46ed6e984da9e59e18ca343fe54e4e3532e85be29",
+    "splits/camelyon_16shots_10folds/splits_3.csv": "33adedacf2b685780e5da5046cb889ae3c0a4301e6379bc11a518e7aff8c0b78",
+    "splits/camelyon_16shots_10folds/splits_4.csv": "97b8502aa4e32d1d3ea0b74870a53dbe6d506608b510c3735af5c1b142ecb181",
+    "splits/camelyon_16shots_10folds/splits_5.csv": "e9eb527da969fa83ad472149cb800116b412ab55458d9824a013101057ee1e00",
+    "splits/camelyon_16shots_10folds/splits_6.csv": "9d0668e4bbd16178e10e053afe88329ee87ff71b90788b5cd4f507a9d618b411",
+    "splits/camelyon_16shots_10folds/splits_7.csv": "c3555625c81e50961e9d7344a58ba1e6335ce731148fe0f4d9489674820542f6",
+    "splits/camelyon_16shots_10folds/splits_8.csv": "d3aecf8b4a9c2f32cb63d18dda413f0fbad54318f0c5a94c1e7afc525c9cc2eb",
+    "splits/camelyon_16shots_10folds/splits_9.csv": "7350365a133da6cfae70eee3b6bdc1d265c06f6eeff874ae6173c355d4dbd456",
+    "splits/camelyon_4shots_10folds/splits_0.csv": "015de1035bb7e62ee2d6e3ebe9bb9e47666bc635ff6850e4d14893fbe07da387",
+    "splits/camelyon_4shots_10folds/splits_1.csv": "2728cc792d3313cb0134a0db7ca2e80b7f170c61b26145f923bd9c9c37bc5053",
+    "splits/camelyon_4shots_10folds/splits_2.csv": "dd32244ddb820c5910e9c24d15bb98b681ef4ef4ddc3be3247b3adb5fbe4f19c",
+    "splits/camelyon_4shots_10folds/splits_3.csv": "be0a46df6c33545cf1d3321fd08544072fa3131a353a036aa39aa7c74062ff62",
+    "splits/camelyon_4shots_10folds/splits_4.csv": "51e22f31bc42bbca8a2f3e31e1067cdb973c8c1608d656b959a26cd99e970776",
+    "splits/camelyon_4shots_10folds/splits_5.csv": "b9e966c2f9d0ea9fc0bf2f9500d55f9eade3d5ac3862621d907ada680f76bd6e",
+    "splits/camelyon_4shots_10folds/splits_6.csv": "c4f5305578463da449aac6fcd2e4ea3ea96ec2fc4865e177c1313c258994bc4d",
+    "splits/camelyon_4shots_10folds/splits_7.csv": "cfb2a11857fef5fd4ac7bce69eb47514e93ce2429e8fd696b25da3ec6203cab9",
+    "splits/camelyon_4shots_10folds/splits_8.csv": "5994d68914d46b96503c95629191e07af54ad9456b57701676fe0c99d3fa03c2",
+    "splits/camelyon_4shots_10folds/splits_9.csv": "13ab1f379abccdf757f4ac753bcbfb6450ea4406d101f662dd497a66eec0a438",
+    "splits/camelyon_8shots_10folds/splits_0.csv": "0231cec3c22dcc36f0e872de4ea0333283ff2317cc9aebc08284ecc9e7f3ee75",
+    "splits/camelyon_8shots_10folds/splits_1.csv": "bc738c6e4e7cc749b5cd1472dbdfa5314a2a24a6276ac8780587a29ffd0e5418",
+    "splits/camelyon_8shots_10folds/splits_2.csv": "ca3d39baddae3f67e81630ca5c636e55e911beba8c64495927a1e70bcb581a33",
+    "splits/camelyon_8shots_10folds/splits_3.csv": "18cb6453b60509f8711fa7caf5b517fdbb9940b00818a92b2764b6074f1b56e9",
+    "splits/camelyon_8shots_10folds/splits_4.csv": "a6858d585faaa4759ec91cfcd5f9ae8fea48eb5868b23be9050259ef1347a4ae",
+    "splits/camelyon_8shots_10folds/splits_5.csv": "3046288e1f081b87b0b8a1a1625d69448cfcce535e56f8e55fccdbdec5f35b31",
+    "splits/camelyon_8shots_10folds/splits_6.csv": "1e3dc26a132f7b66506e91a13c88173c715df8822085e15079bc42e2ad223d2a",
+    "splits/camelyon_8shots_10folds/splits_7.csv": "25c74cd946b04a9e8e3ce8eff20e417692c256dd270e6796e322beeb3d19af67",
+    "splits/camelyon_8shots_10folds/splits_8.csv": "378a5a0f863216fe268bebf24f6634795f0eda837c73bbb37418643ac57695bf",
+    "splits/camelyon_8shots_10folds/splits_9.csv": "0628ebae7766920b2f82d9962ce10165a1f22bbdcc99f14c9e164632dc09b562"
+  },
+  "source_archive": "https://codeload.github.com/dddavid4real/FOCUS/zip/66c4015d5ba09657f4c8183bc06947faecd5b01f"
+}
