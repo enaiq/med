@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中国肝癌筛查指南的对照组与随访](liver-surveillance-evidence/report-zh.md) | 核实彰化两种比较、启东分批年龄及中山年龄表，区分先行披露 |
+| [痴呆护理指南的六月风险与上海生存曲线](dementia-prognosis-evidence/report-zh.md) | 构造汇总反例核分层死亡风险，并核原图编号与临床分母 |
 
 ## 证据边界
 

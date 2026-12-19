@@ -1,0 +1,52 @@
+{
+  "aminoff_2006": {
+    "all":252, "deaths":134, "survived":118,
+    "death_total_time_days_mean":"40.3",
+    "death_msse_mean":"5.56", "death_msse_sd":"2.42",
+    "survivor_msse_mean":"3.61", "survivor_msse_sd":"2.0",
+    "groups":[
+      {"name":"low","limits":[0,3],"deaths":29,"msse_mean":"2.24","time_mean":"57.76"},
+      {"name":"intermediate","limits":[4,6],"deaths":53,"msse_mean":"4.92","time_mean":"44.70"},
+      {"name":"high","limits":[7,10],"deaths":52,"msse_mean":"8.06","time_mean":"27.54"}
+    ],
+    "synthetic_survivor_margins": [
+      [1,0,69,0,0,0,48,0,0,0,0],
+      [0,0,48,40,0,0,0,30,0,0,0]
+    ],
+    "table2":[
+      ["MSSE_high","0.668","1.949","1.169","3.251","0.011"],
+      ["NGT","-0.498","0.608","0.95","0.937","0.024"],
+      ["haemoglobin","-0.121","1.129","1.003","1.270","0.044"],
+      ["cholesterol","-0.005","0.995","0.991","1.000","0.046"],
+      ["total_protein","-0.451","0.637","0.497","0.817","<0.0001"]
+    ],
+    "high_msse_abstract_and_prose_p":"0.013"
+  },
+  "shanghai_2020": {
+    "n":132, "deceased":67, "alive":65,
+    "onset_mean_months":145, "onset_ci_months":[126,164],
+    "figure1_artwork":{"A":"Diabetes","B":"Gender","C":"Total sample"},
+    "figure1_caption":{"A":"Total sample","B":"Gender","C":"Diabetes"},
+    "figure1": {
+      "native_size":[1013,348],
+      "overall_panel_x0_x300":[748,997],
+      "overall_panel_y0_y1":[283,31],
+      "round_y_buffer":2,
+      "nominal_x_scan_buffer":2,
+      "last_reported_month":260,
+      "rectangle_months":10
+    },
+    "table1_diabetes": {"everyone":[26,"19.8"],"deceased":[19,"28.8"],"alive":[7,"10.8"],"pearson_p":"0.010"},
+    "table1_gender": {"everyone":[57,"43.2"],"deceased":[27,"40.3"],"alive":[30,"46.2"],"pearson_p":"0.497"},
+    "table1_hypertension": {"everyone":[47,"35.6"],"deceased":[24,"35.8"],"alive":[23,"35.4"],"pearson_p":"0.958"},
+    "table1_mmse": {"everyone":["17.53","5.44"],"deceased":["16.44","6.11"],"alive":["18.65","4.44"]},
+    "table1_adl": {"everyone":["4.43","4.53"],"deceased":["4.64","4.66"],"alive":["4.22","4.42"]},
+    "table3_mmse": ["0.950","0.912","0.991","0.016"],
+    "table3_diabetes": ["1.845","1.064","3.198","0.029"]
+  },
+  "wu_2024": {
+    "n":499, "deaths":224, "unknown_cause":62,
+    "published_causes_in_order":[[39,"24.1"],[24,"14.8"],[21,"13.0"],[17,"10.5"],[13,"8.0"],[13,"8.0"]],
+    "onset_median_years":"11.8", "diagnosis_median_years":"8.3"
+  }
+}
