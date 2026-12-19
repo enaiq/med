@@ -1,0 +1,79 @@
+{
+  "doi": "10.1093/gpbjnl/qzaf123",
+  "source_commit": "9a94474516a37055877e08e9f0d243fc50b2d26b",
+  "source_provenance": {
+    "Train.py": {
+      "url": "https://raw.githubusercontent.com/ZebinWen/Pan-cancer-Cell-Line/9a94474516a37055877e08e9f0d243fc50b2d26b/StateNet/Train.py",
+      "sha256": "73d3ec213dec1fc26a9abfddd80ea07baeb0e43f5117dba72c2444e9095dce71",
+      "bytes": 6298
+    },
+    "data_loader.py": {
+      "url": "https://raw.githubusercontent.com/ZebinWen/Pan-cancer-Cell-Line/9a94474516a37055877e08e9f0d243fc50b2d26b/StateNet/data_loader.py",
+      "sha256": "540e4ca881be55d06a93bb3babb97024b1938b2d6a548ff098899d5f94d9438d",
+      "bytes": 1766
+    },
+    "StateNet.py": {
+      "url": "https://raw.githubusercontent.com/ZebinWen/Pan-cancer-Cell-Line/9a94474516a37055877e08e9f0d243fc50b2d26b/StateNet/StateNet.py",
+      "sha256": "27761fb58584884a8808d081f82e136d645d08184ec5db6e8a10d4cfa7559476",
+      "bytes": 2390
+    },
+    "Config.py": {
+      "url": "https://raw.githubusercontent.com/ZebinWen/Pan-cancer-Cell-Line/9a94474516a37055877e08e9f0d243fc50b2d26b/StateNet/Config.py",
+      "sha256": "41dc1ace5c75ea5e7df0af9c3865d0e0dd323f19256f6acd4dd59206518fc4be",
+      "bytes": 785
+    }
+  },
+  "static_wiring_lines": {
+    "model_instantiated": 106,
+    "optimizer_instantiated": 114,
+    "fold_loop_entry": 126,
+    "fold_calls_training_with_existing_objects": 145,
+    "fold_zero_grad": 174,
+    "model_forward_signature": "self, data",
+    "model_forward_def": 36,
+    "parameterless_model_call_for_save": 171
+  },
+  "submitted_default_testing_mode_subsample": 1000,
+  "nominal_holdout_count": 100,
+  "nominal_fold_pool_count": 900,
+  "num_folds": 5,
+  "analytical_property": "For any distinct partition, every fold after the first is contained in the first training complement.",
+  "validation_history_counterfactual_if_loop_continues": [
+    {
+      "fold": 1,
+      "validation": 180,
+      "validation_seen_with_reused_model": 0,
+      "validation_seen_under_fresh_model_anti_control": 0
+    },
+    {
+      "fold": 2,
+      "validation": 180,
+      "validation_seen_with_reused_model": 180,
+      "validation_seen_under_fresh_model_anti_control": 0
+    },
+    {
+      "fold": 3,
+      "validation": 180,
+      "validation_seen_with_reused_model": 180,
+      "validation_seen_under_fresh_model_anti_control": 0
+    },
+    {
+      "fold": 4,
+      "validation": 180,
+      "validation_seen_with_reused_model": 180,
+      "validation_seen_under_fresh_model_anti_control": 0
+    },
+    {
+      "fold": 5,
+      "validation": 180,
+      "validation_seen_with_reused_model": 180,
+      "validation_seen_under_fresh_model_anti_control": 0
+    }
+  ],
+  "synthetic_seed_invariance_checked": [
+    0,
+    123,
+    2026
+  ],
+  "secondary_execution_issue": "The parameterless call used for serialization needs the required forward argument and prevents continuation if execution reaches that line."
+}
