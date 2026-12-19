@@ -6,6 +6,7 @@
 | --- | --- |
 | [SYSUCC-001 乳腺癌试验](sysucc001-km-precision-chain/report-zh.md) | 原图两个终点的曲线与 22 个风险人数重复；同篇四组置信区间各需多于刊载数据上限的事件数。 |
 | [胰腺癌高危筛查](pancreatic-high-risk-screening/report-zh.md) | 香港原刊主表 24 项 P 值由同一六倍计数复得；另区分筛查人数指标、输入窗口和共识引用的联合暴露。 |
+| [脑外伤与认知证据](tbi-cognition-citation-chain/report-zh.md) | 所引康复研究测的是认知功能；蓝皮书的 OR 2.54 对应 23 项中的 5 项分层，另核历史发生率的转引。 |
 
 ## 证据边界
 
