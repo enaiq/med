@@ -6,6 +6,7 @@
 | --- | --- |
 | [循环 miRNA 与 MMSE](ludwig-mmse-audit/report-zh.md)；[AUC 附录](ludwig-mmse-audit/auc-addendum-zh.md) | 两种方法的 42 个相关系数复现于包含健康对照及其他疾病的混合人群，相应 42 个原始 P 均改变；按正文限定的 AD＋MCI 人群复算，BH 显著项为 0/21。 |
 | [多领域痴呆预防证据](dementia-multidomain-prevention/report-zh.md) | 综述正文写心血管监测 14/18，主表和原补件同为 11/18；归因比例 39.7% 被转写为干预降幅。中国随机试验的公开登记与发表摘要对认知和素养的主次层级不同。 |
+| [卵巢癌筛查共识](ovarian-screening-evidence/report-zh.md) | UKFOCSS 的 19 例含筛查检出 13 例及预防性手术发现 6 例；UKCTOCS 的 −10.2% 对应晚期人年发病率，原刊表 2 的死亡汇总漏计分期未定一列；CCGA3 的 4,077 人含 1,819 名男性。 |
 
 ## 证据边界
 
