@@ -11,6 +11,7 @@
 | ESECC 国内传播 | 同为 HR=.70 的发病及死因别死亡在原表分别 P=.03 和 .14；机构发布将两项均称显著。学科报告沿用早期登记的 40 岁，而 JCO 报告实际为 45 岁起纳。 | [原刊](https://doi.org/10.1200/JCO.23.01284) · [报告](esecc/report-zh.md) |
 | 胃癌外部验证 | ACRG 两套验证共用全部 300 人，16,402,500 个表达格相同；切换一个 APOA1 探针复得两套分数和六项 AUC。Yonsei 的 357 人验证集完整包含于另一验证集。华中科大原刊把同一批 45 人的 AUC .990 分别标作训练和测试表现。 | [Sci Rep](https://doi.org/10.1038/s41598-026-47456-z) · [国内原刊](https://doi.org/10.3870/j.issn.1672-0741.25.01.008) · [报告](gastric-public-validation/report-zh.md) · [复算](gastric-public-validation/results.json) |
 | 乳腺癌 HER2 | 2022 国家指南正文和附件的 FISH 边界有三种可复现差异；浙江队列复计栏与正文的两例分类分开。全国质评示意图列 14/16 项，最低分与总频数仍能复算。 | [卫健委原件](https://www.nhc.gov.cn/cms-search/downFiles/c001a73dfefc4ace889a1ea6e0230865.pdf) · [报告](breast-her2-provenance/report-zh.md) · [复算](breast-her2-provenance/results.json) |
+| 肾癌 DBT 图版 | 图 1D 至少有 14 条分离连线；两种芯片共享同一批 10 对组织。两个探针重建多数原图轨迹；唯一升高配对在原图预计标记处为空。逐患者复算仍得到整体下降。 | [原刊](https://doi.org/10.1002/cac2.12413) · [报告](renal-dbt-geo/report-zh.md) · [复算](renal-dbt-geo/results.json) |
 
 ## 证据边界
 
