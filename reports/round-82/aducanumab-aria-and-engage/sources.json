@@ -1,0 +1,72 @@
+{
+  "snapshot_day_utc": "2026-12-19",
+  "artifacts": {
+    "engage_US": {
+      "file": "engage.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02477800",
+      "locator": "Results > week-78 CDR-SB; first analysis numeric CI fields; high-dose contrast type in CDR-SB and ADCS-ADL-MCI; flow counts",
+      "sha256": "dbc24cbbfd085e82d95a36befbdccc985a263c23bd7084c14edaecbfe7f33396"
+    },
+    "emerge_US": {
+      "file": "emerge.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02484547",
+      "locator": "Results > week-78 CDR-SB and MMSE, secondary endpoints, and positive controls for complementary phase 3 trial",
+      "sha256": "34c80ebc2e2612beb7d31532033c082da61d778c4cced48fa22d1345d600d286"
+    },
+    "FDA_Krudys": {
+      "file": "fda.pdf",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/761178Orig1s000MedR_Redacted.pdf",
+      "locator": "BLA 761178, file pp.46–47 futility; p.59 MMSE; p.73 Table 15 Study 301 source CSR Table 22",
+      "sha256": "c2fcbfc5ab717eff8fc611a1860b5168f74c4cf85f24b9e2d286944cd14167bc"
+    },
+    "trial_article": {
+      "file": "jppub.pdf",
+      "url": "https://link.springer.com/content/pdf/10.14283/jpad.2022.30.pdf",
+      "locator": "Budd Haeberlein et al., Figure 1, PDF pp.5–6 futility and later cutoff, p.7 Table 2, pp.9–10 biomarkers and Figure 2",
+      "sha256": "2f3844f20444b8da261993ae1522147893d8c1ccac8239eda2f1d15a48a67363"
+    },
+    "ARIA_JAMA": {
+      "file": "aria.pdf",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10140420/1/Barkhof_jamaneurology_salloway_2021_oi_210073_1637252173.40946.pdf",
+      "locator": "Salloway et al., JAMA Neurol 2022; original journal layout deposited at UCL, PDF p.5 Table 1 across MRI subgroups; same-page running text has 109 as one-or-more events; table distinguishes recurrence from any ARIA-E",
+      "sha256": "aba160548e78ac5340e015a5a3ad6afd004e21afacb7e649ee167a65b70486a4"
+    },
+    "cn_internal_medicine": {
+      "file": "cn-neck.pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202505/20250522155054_oatby00b7i.pdf",
+      "locator": "Chinese Journal of Internal Medicine formal pagination 385–395, DOI on p.1; manuscript's pages 3–4 sections and Table 1; p.10 reference [31]",
+      "sha256": "87ded45d9657155e359ee8578cf507950178bee6a2d6d9dcd31f08e6f197bb96"
+    },
+    "cn_internal_medicine_record": {
+      "file": "cnoj.html",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112138-20241028-00709",
+      "locator": "Original journal platform has DOI and reference [31], cross-checks article layout",
+      "sha256": "49afefc9a693f08b9c4d00448449f4c4a0c36561fa7350d5f38209d3976468a9"
+    },
+    "cn_aria_record": {
+      "file": "cn-aria.html",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn113661-20231023-00152",
+      "locator": "Original Chinese psychiatry journal platform metadata and reference [16], DOI 10.1001/jamaneurol.2021.4161",
+      "sha256": "2c0e18ac013de53c9f18a27bc15836b00afdb137af9ae00472696fdca0a54ad2"
+    }
+  },
+  "manual_visible_checks": {
+    "cn_aria_original_body": {
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn113661-20231023-00152",
+      "locator": "Search publisher full-text index, section III(ii), APOE genotype; compare ['43.0%','20.3%','27.5%','6.6%','6.7%','2.5%'] and cited [16].",
+      "status": "Original publisher full-text index visually verified, separate from raw HTML whose serialized metadata carries bibliography rather than body."
+    },
+    "third_party_registry_renders": [
+      {
+        "url": "https://whatcameofit.com/trial/NCT02477800",
+        "locator": "Primary outcome comparisons 1 and 2",
+        "observed": "Republishes exact registry numbers and parameter labels, without calling out discrepancy."
+      },
+      {
+        "url": "https://www.healthtrade.com/drugs/aducanumab",
+        "locator": "NCT02477800 outcomes",
+        "observed": "Republishes same registry numbers and parameter labels as imported registry data."
+      }
+    ]
+  }
+}
