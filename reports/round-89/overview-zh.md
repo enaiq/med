@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [套细胞淋巴瘤伊布替尼队列](mcl-ibrutinib-km-precision/REPORT.md) | 两年区间精度、缓解持续时间和图中台阶。 |
+| [SCA3 影像与自然史](sca3-lineage/report-zh.md) | 随访子组反射计数、诊断阈值方向及小脑图谱坐标。 |
 
 ## 证据边界
 
