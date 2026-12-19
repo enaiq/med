@@ -99,6 +99,8 @@ def summarize(key, rows):
     _, rawinv=comparisons(rows,useabs,"p_raw")
     signed = len(comparisons(rows,False)[1]) if useabs else None
     severe=sorted(inv,key=lambda x:x["p_increase"],reverse=True)
+    sig=[x for x in rows if x["p_fwer"]<THRESHOLD]
+    tested_sig,significant_inversions=comparisons(sig,useabs)
     return dict(
         rows=len(rows), pairwise_checks=comparisons_n, p_fwer_inversions=len(inv), p_raw_inversions=len(rawinv),
         signed_ranking_inversions=signed, p_fwer_gap_at_least_point01=sum(x["p_increase"]>=Decimal(".01") for x in inv),
@@ -109,7 +111,8 @@ def summarize(key, rows):
         significant_p_fwer=sum(x["p_fwer"]<THRESHOLD for x in rows),
         significant_p_raw=sum(x["p_raw"]<THRESHOLD for x in rows), significant_holm_from_raw=holm_count(rows),
         minimum_raw_p=min(x["p_raw"] for x in rows),
-        highest_inversions=severe[:3])
+        highest_inversions=severe[:3],
+        significant_pairwise_checks=tested_sig, significant_subset_inversions=len(significant_inversions))
 
 def s3_control(raw):
     results={}
@@ -151,6 +154,10 @@ def run(src_dir):
         found[key]=dict(summary=summary,families=families)
     assert found["S4"]["summary"]["p_fwer_inversions"]==280
     assert found["S5"]["summary"]["p_fwer_inversions"]==2475
+    assert found["S5"]["families"]["Braak"]["significant_subset_inversions"]==10
+    braak={z["xlsx_row"]:z for z in extract("S5",inputs["S5"])["Braak"]}
+    fig3b_explicit_pair=[braak[141],braak[144]]
+    assert len(comparisons(fig3b_explicit_pair,False)[1])==1
     assert all(x["summary"]["p_raw_inversions"]==0 for x in found.values())
     assert sum(x["summary"]["p_fwer_min_rows_removed_to_restore_order"] for x in found.values())==558
     return dict(
@@ -160,7 +167,11 @@ def run(src_dir):
         sources={k:dict(url=BASE+s[0],sha256=s[1],bytes=len(inputs[k])) for k,s in SOURCES.items()},
         test="Within the same predictor, a single common null distribution of maximum statistics makes P_FWER a non-increasing function of observed test strength; Table S4 ranks by abs(R), also testing the signed ranking separately; Table S5 by F.",
         alpha_strict=THRESHOLD, synthetic_controls=synthetic(), s3_coefficients_control=s3_control(inputs["S3"]),
-        tables=found)
+        tables=found,
+        published_figure_3b_example=dict(
+          figure="https://pmc-oa-opendata.s3.amazonaws.com/PMC13853813.1/40035_2026_603_Fig3_HTML.webp",
+          figure_sha256="51e1ec9919a3902a62b19b1bfe73c5a371999a9184972c421e48fbde9de994e6",
+          matched_S5_rows=fig3b_explicit_pair))
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()

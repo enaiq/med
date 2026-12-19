@@ -1,0 +1,81 @@
+{
+  "audit_utc_dates": [
+    "2026-12-18",
+    "2026-12-19"
+  ],
+  "public_catalogs": [
+    {
+      "url": "https://api.crossref.org/works/10.21037/tcr-2026-2375",
+      "doi": "10.21037/tcr-2026-2375",
+      "rel": {},
+      "updates": null,
+      "updated_by": null,
+      "count": 0,
+      "indexed": "2026-11-26T08:10:47Z"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1186/s12967-025-06680-3",
+      "doi": "10.1186/s12967-025-06680-3",
+      "rel": {},
+      "updates": null,
+      "updated_by": null,
+      "count": 5,
+      "indexed": "2026-12-07T15:08:16Z"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.21037/jtd-22-570",
+      "doi": "10.21037/jtd-22-570",
+      "rel": {},
+      "updates": null,
+      "updated_by": null,
+      "count": 4,
+      "indexed": "2026-08-23T17:34:52Z"
+    },
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "chars": 457812,
+      "exact_hits": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "chars": 1380404,
+      "exact_hits": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "tested_identifiers": [
+    "10.21037/tcr-2026-2375",
+    "10.1186/s12967-025-06680-3",
+    "10.21037/jtd-22-570"
+  ],
+  "searches": [
+    "\"10.21037/tcr-2026-2375\" GSE7477 correction erratum pubpeer",
+    "\"10.1186/s12967-025-06680-3\" PSMD12 GSE11969 GSE13213 overlap OR correction OR PubPeer",
+    "\"10.21037/jtd-22-570\" correction overlap PubPeer GSE11969 GSE13213",
+    "\"10.21037/tcr-2026-2375\" site:blacklight.science OR site:pubpeer.com OR site:metascienceobservatory.org"
+  ],
+  "search_outcome": "Original paper and neighbouring research surfaced; no public indexed matching case-specific audit or journal correction surfaced in reviewed results.",
+  "prior_bases": [
+    {
+      "url": "https://doi.org/10.1186/1471-2407-14-40",
+      "scope": "Explicitly excluded GSE11969 adenocarcinoma records because of potential GSE13213 overlap, without evaluating the downstream articles in this report."
+    },
+    {
+      "url": "https://wangjin93.github.io/CanPAS/news/index.html",
+      "scope": "Already records the 87-patient GSE11969/GSE13213 overlap by title. The specific validation assignments, brain-metastasis event count and numerical recalculations are new parts of this audit."
+    },
+    {
+      "url": "https://arxiv.org/html/2611.18774v1",
+      "scope": "Supplementary Table 2 also flags GSE157009/GSE4573 linked cohorts in a separate benchmark. No numeric same-patient claim for that pair is made in this audit."
+    }
+  ],
+  "method_basis": "https://science.caseyhandmer.com/alzheimers/",
+  "limits": "No claim about unindexed or nonpublic records."
+}
