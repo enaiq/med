@@ -5,6 +5,8 @@
 | 工作线 | 公开记录与复算 | 出处与证据 |
 |---|---|---|
 | 肺腺癌 LC-1000 | LPI 补表把复发列为 Yes 211／No 8，原曲线有 8 次可见复发下降。若图与表采用同一事件口径，其他亚型也超过按印刷计数推导的生存界。另复现治疗图的检验和 Cox 估计边界。 | [原刊](https://doi.org/10.1038/s41421-025-00863-4) · [报告](luad-relapse-labels/report-zh.md) · [原图复算](luad-relapse-labels/results.json) |
+| Deconer 基准 | 同一张 PCC 表下，S7 的 83 项均由 Pearson 复现，S8 的 135 项均由 Spearman 在 .002 容差内复现。按题头的 Pearson 复算，PBMC 共有 27/635 个方法对顺序改变。 | [原刊](https://doi.org/10.1093/gpbjnl/qzaf009) · [报告](deconer-pcc-swap/report-zh.md) · [复算](deconer-pcc-swap/results.json) |
+| 低危甲状腺主动监测 | 年龄均值换回 23/62 的配对可复现总体 48.20±13.81；年龄二元 Cox 标准误 .017 与 23 个事件的条件下界 .417 分离。另核对 Kuma 远期终点和 ATA 推荐措辞。 | [国内原刊](https://doi.org/10.13201/j.issn.2096-7993.2025.09.007) · [报告](thyroid-active-surveillance/report-zh.md) · [复算](thyroid-active-surveillance/results.json) |
 
 ## 证据边界
 
