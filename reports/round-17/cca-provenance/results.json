@@ -1,0 +1,398 @@
+{
+  "Li": {
+    "PDF_print_pages": [
+      2,
+      3,
+      8,
+      9,
+      10
+    ],
+    "S1": {
+      "GEO_rows": [
+        {
+          "control_label_in_sheet": true,
+          "gsm": "GSM4116579",
+          "public_group": "Adjacent",
+          "row": 22
+        },
+        {
+          "control_label_in_sheet": false,
+          "gsm": "GSM4116580",
+          "public_group": "Tumor",
+          "row": 23
+        },
+        {
+          "control_label_in_sheet": false,
+          "gsm": "GSM4116581",
+          "public_group": "Tumor",
+          "row": 24
+        },
+        {
+          "control_label_in_sheet": true,
+          "gsm": "GSM4116582",
+          "public_group": "Adjacent",
+          "row": 25
+        },
+        {
+          "control_label_in_sheet": false,
+          "gsm": "GSM4116583",
+          "public_group": "Tumor",
+          "row": 26
+        },
+        {
+          "control_label_in_sheet": false,
+          "gsm": "GSM4116584",
+          "public_group": "Tumor",
+          "row": 27
+        },
+        {
+          "control_label_in_sheet": false,
+          "gsm": "GSM4116585",
+          "public_group": "Tumor",
+          "row": 28
+        },
+        {
+          "control_label_in_sheet": true,
+          "gsm": "GSM4116586",
+          "public_group": "Adjacent",
+          "row": 29
+        }
+      ],
+      "IHC_rows": 39,
+      "IHC_unique_codes": 35,
+      "duplicate_IHC_code_rows_only": [
+        {
+          "different": [
+            "C: Sex",
+            "D: Age",
+            "E: LN metastasis",
+            "F: liver cirrhosis"
+          ],
+          "rows": [
+            38,
+            48
+          ]
+        },
+        {
+          "different": [
+            "D: Age",
+            "E: LN metastasis"
+          ],
+          "rows": [
+            42,
+            57
+          ]
+        },
+        {
+          "different": [
+            "C: Sex",
+            "D: Age",
+            "E: LN metastasis",
+            "F: liver cirrhosis"
+          ],
+          "rows": [
+            44,
+            58
+          ]
+        },
+        {
+          "different": [
+            "C: Sex",
+            "D: Age"
+          ],
+          "rows": [
+            54,
+            69
+          ]
+        }
+      ],
+      "local_rows": 100,
+      "unique_local_codes": 70
+    },
+    "fig1E": {
+      "Dong_S1A_range": "A3:U264; take only rows with nonempty A; U2=TNM stage",
+      "Dong_source_stage_counts": {
+        "IA": 50,
+        "IB": 33,
+        "II": 81,
+        "IIIA": 5,
+        "IIIB": 80,
+        "IV": 13
+      },
+      "Dong_stage_counts_folded": {
+        "I": 83,
+        "II": 81,
+        "III": 85,
+        "IV": 13
+      },
+      "caption_N_IHC": 39,
+      "caption_stages": [
+        83,
+        81,
+        85,
+        13
+      ],
+      "cropping_bbox": [
+        400,
+        725,
+        733,
+        949
+      ],
+      "graph_LN_metastasis_counts_low_high_yes_no": [
+        [
+          1,
+          18
+        ],
+        [
+          6,
+          14
+        ]
+      ],
+      "graph_stages": [
+        "I",
+        "II",
+        "III"
+      ]
+    },
+    "fig1L": {
+      "alternative_paired_t_on_plot_estimate": {
+        "P": 0.011667761362025802,
+        "df": 4,
+        "t": 4.402577459044313
+      },
+      "cropping_bbox": [
+        1363,
+        2004,
+        1540,
+        2230
+      ],
+      "paired_patient_n": 5,
+      "per_pair_delta_pixel_perturbation_corner_range_p": {
+        "0.5": [
+          0.010965976731825776,
+          0.01240436863372261
+        ],
+        "1.0": [
+          0.010298124407311642,
+          0.013176668000668877
+        ],
+        "2.0": [
+          0.009060563484884656,
+          0.014831704411906472
+        ]
+      },
+      "pixel_pairs": [
+        {
+          "adjacent_y_px": 2134.0,
+          "delta_px": 89.0,
+          "plot_label": "P3",
+          "tumor_y_px": 2045
+        },
+        {
+          "adjacent_y_px": 2137.25,
+          "delta_px": 74.25,
+          "plot_label": "P4",
+          "tumor_y_px": 2063
+        },
+        {
+          "adjacent_y_px": 2149.25,
+          "delta_px": 62.25,
+          "plot_label": "P1",
+          "tumor_y_px": 2087
+        },
+        {
+          "adjacent_y_px": 2137.75,
+          "delta_px": 26.75,
+          "plot_label": "P2",
+          "tumor_y_px": 2111
+        },
+        {
+          "adjacent_y_px": 2143.25,
+          "delta_px": 26.25,
+          "plot_label": "P5",
+          "tumor_y_px": 2117
+        }
+      ],
+      "reported_p": 0.012,
+      "signed_rank_asymptotic_two_sided_global_minimum_any_ties": 0.025347318677468252,
+      "signed_rank_asymptotic_two_sided_minimum_no_tie_no_correction": 0.043114446783075355,
+      "signed_rank_exact_perm_one_sided_minimum": 0.03125,
+      "signed_rank_exact_perm_two_sided_p": 0.0625
+    },
+    "scRNA": {
+      "external_ENA_experiments": 8,
+      "external_GEO_rows": 8,
+      "external_SRA_runs_ena": 45,
+      "external_adjacent_libraries": 3,
+      "external_coded_donor_grouping": {
+        "18": [
+          "Adjacent",
+          "Tumor"
+        ],
+        "20": [
+          "Tumor"
+        ],
+        "23": [
+          "Adjacent",
+          "Tumor"
+        ],
+        "24": [
+          "Tumor",
+          "Tumor"
+        ],
+        "25": [
+          "Adjacent"
+        ]
+      },
+      "external_donors_with_both": 2,
+      "external_tumor_libraries": 5,
+      "external_unique_coded_donors": 5,
+      "labeled_adjacent_only_donors": 1,
+      "labeled_tumor_only_donors": 2,
+      "local_donors": 16,
+      "maximum_donors_disjoint_sources": 21,
+      "maximum_donors_with_both_disjoint_sources": 18,
+      "reconciled_adjacent_records": 19,
+      "reconciled_tumor_records": 21,
+      "reported_methods_10_percent_cutoff_cell_count": 264155,
+      "reported_results_15_percent_cutoff_cell_count": 320143
+    },
+    "source_workbook_member": "25-00088-Supplementary Tables-final.xlsx",
+    "workbook_sha256": "cee7c69249aec8a7df5d47c2063ca2d990d96d3f31e0382c33bbe589e7c52c1f"
+  },
+  "downstream_comparators": {
+    "GSE138709_correct_source_group_control_doi": "10.1038/s41598-025-32764-7",
+    "ICD_source_p11_counts": {
+      "reported_adjacent": 8,
+      "reported_total": 8,
+      "reported_tumor": 5
+    },
+    "Ramachandran_source_healthy_subset_series": {
+      "overall_design": "Single-cell transcriptomic data are presented from 5 healthy livers, 5 cirrhotic livers and 4 PBMC samples from cirrhotic patients. We also present single-cell transcriptomic data on hepatic macrophages from healthy mice or mice following chronic carbon tetrachloride administration.",
+      "sample_count": 26
+    },
+    "Wang_GBC_S1_unique_patient_codes_by_sheet": {
+      "CC patients": 6,
+      "GBC patients": 12
+    },
+    "Wang_GBC_S2_cell_total": 140870,
+    "Wang_GBC_S2_sample_rows": 24,
+    "Xi_Li_source_pages": [
+      2,
+      3
+    ],
+    "mother_GSE107943_tumor_adjacent": {
+      "N": 27,
+      "T": 30
+    },
+    "mother_GSE89747": {
+      "overall_design": "A total of 118 tumors and 2 normals were profiled (46 tumors and 2 normals in this batch 1 of 2)",
+      "sample_count": 48
+    },
+    "mother_GSE89748": {
+      "overall_design": "A total of 118 tumors and 2 normals were profiled (72 tumors in this batch 2 of 2)",
+      "sample_count": 72
+    },
+    "mother_GSE89749_samples": {
+      "overall_design": "Refer to individual Series",
+      "sample_count": 120
+    }
+  },
+  "sources": {
+    "Chen-ICC-review.pdf": {
+      "bytes": 20666783,
+      "sha256": "1f5d0cc2bca569fe2e28ab900001e8cb8ea362b11d6fad8d5d220c278fb828ff",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12857190.1/PMC12857190.1.pdf"
+    },
+    "Dong-mmc2.xlsx": {
+      "bytes": 128166860,
+      "sha256": "edf369d6c4fc618d66cd285fae570f0c4425d563fcf0e862f8eac28b6aaccabd",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1535610821006590-mmc2.xlsx"
+    },
+    "GSE107943-gsm.soft": {
+      "bytes": 180280,
+      "sha256": "c3a65cf5cc7e148e37c12c6008081e1d3c678434817e28aedd83151d6dc31884",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107943&targ=gsm&form=text&view=brief"
+    },
+    "GSE136103.soft": {
+      "bytes": 3797,
+      "sha256": "d56eb3a1a59433b3dcb404553c49bdbaacc93681ad6becda2f9219d98ec3ed4b",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136103&targ=self&form=text&view=full"
+    },
+    "GSE138709-gsm.soft": {
+      "bytes": 27778,
+      "sha256": "ba55f95dc6fb4c73f17257bbdcdc55d5fd0d8cb9d015970317b56008a418cc85",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138709&targ=gsm&form=text&view=brief"
+    },
+    "GSE138709.soft": {
+      "bytes": 2844,
+      "sha256": "b98c3d4c7ef874ab8e7622d111676398e5ae7562f22775c19742b901a5a1ca9b",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138709&targ=self&form=text&view=full"
+    },
+    "GSE89747.soft": {
+      "bytes": 3356,
+      "sha256": "0ab0fd865743e4e0c78a9d5e612fee26667c042586792a21dab01ed70b360ae2",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89747&targ=self&form=text&view=full"
+    },
+    "GSE89748.soft": {
+      "bytes": 4110,
+      "sha256": "d73a72a3e0a62eb3eb1cb8b83dbc9f8fc9fa172c5122bd4c1aeaf5c5321f6e2a",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89748&targ=self&form=text&view=full"
+    },
+    "GSE89749.soft": {
+      "bytes": 5226,
+      "sha256": "d08422159646fa607f20b497088f766061f438d262b746ddc94f85429ab8e715",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89749&targ=self&form=text&view=full"
+    },
+    "ICD-2025.pdf": {
+      "bytes": 3913868,
+      "sha256": "718140f4b9fdbd6a699186537ef18f85863935d9c5a127231c52bcd7347dd116",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12223085.1/PMC12223085.1.pdf"
+    },
+    "ICD-control.pdf": {
+      "bytes": 5055031,
+      "sha256": "56434f7e99ef2fade58dbe45864f2b57ed690fe3a522a92d6e0537e020ba6ad3",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12827478.1/PMC12827478.1.pdf"
+    },
+    "Li-TREM2-sup.zip": {
+      "bytes": 22252497,
+      "sha256": "a22f653f8cd3a037f2e9e2461fba4389ec5059d4e1f08cadd8a3d8b9b0fcafaf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13650241.1/cancomm.0056.f1.zip"
+    },
+    "Li_TREM2-NLMversion.pdf": {
+      "bytes": 19474453,
+      "sha256": "48c06bc347357a9aff077cf60f61c6eb4f9ca12fa120e70af7189a0d0d6eeb3d",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13650241.1/PMC13650241.1.pdf"
+    },
+    "Li_figure001.webp": {
+      "bytes": 521304,
+      "sha256": "a28806824507401cd826738fe8e01a0db004e85e5a470c30c34649bacc2fb13c",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13650241.1/cancomm.0056.fig.001.webp"
+    },
+    "PRJNA576876.tsv": {
+      "bytes": 3982,
+      "sha256": "90ca2dc73f86f9eb79e7e4443d989495fb102d8837a850c8b167edc94cfd8d28",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA576876&result=read_run&fields=run_accession,sample_accession,experiment_accession,sample_title,library_layout,instrument_model&format=tsv"
+    },
+    "Wang_GBC-NLMversion.pdf": {
+      "bytes": 7045777,
+      "sha256": "81816576c40233eeb1279bd489256bb33d81d022511ea3a09eac420406a9c956",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9534837.1/PMC9534837.1.pdf"
+    },
+    "Wang_GBC__41421_2022_445_MOESM2_ESM.xlsx": {
+      "bytes": 17225,
+      "sha256": "5530e5b3eaebc651177095d89a75c839a4b45456d9bd339c25479ec263ebe1cf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9534837.1/41421_2022_445_MOESM2_ESM.xlsx"
+    },
+    "Wang_GBC__41421_2022_445_MOESM3_ESM.xlsx": {
+      "bytes": 15469,
+      "sha256": "fd28e353157cd8e444be768a556a5fb567ca5c09b8dde2dcd8b015f9cf945600",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9534837.1/41421_2022_445_MOESM3_ESM.xlsx"
+    },
+    "Zhang-mmc1.pdf": {
+      "bytes": 6705692,
+      "sha256": "8a52cb713602b617a58bbe0f6b6cf54dd9ec0915e0dba558964fe4d6672096fd",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0168827820303603-mmc1.pdf"
+    }
+  }
+}
