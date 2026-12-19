@@ -8,6 +8,7 @@
 | [丁苯酞与血管性认知障碍](nbp-vascular-cognition/report-zh.md) | 年龄离散度、同号登记及指南转引的 ADL 口径。 |
 | [NIAGARA 围术期膀胱癌](niagara-pathology/report-zh.md) | 国内报告的两试验串列、病理锁库及监管表格。 |
 | [胃镜 AI 与胃癌荟萃](yang-gastric-lnm-metaanalysis-audit/REPORT.md) | 早癌任务的病例分母、图示阈值与荟萃表格。 |
+| [乳腺原位与微浸润癌队列](dcis-lineage/report-zh.md) | 原刊路径图与表分母、条件分层和事件标签。 |
 
 ## 证据边界
 
