@@ -1,0 +1,267 @@
+{
+  "fig2_and_s12_algorithm_sensitivity": {
+    "all_10": {
+      "dropped": [],
+      "n_model_rows": 188,
+      "published_winner_reweighted": {
+        "competition_rank": 1,
+        "mean": 0.6718279257596035,
+        "name": "Enet(alpha=0.1)+Survivalsvm"
+      },
+      "retained": [
+        "TCGA-PAAD",
+        "PACA-AU-Seq",
+        "PACA-CA-Seq",
+        "E-MTAB-6134",
+        "GSE62452",
+        "GSE28735",
+        "GSE78229",
+        "GSE79668",
+        "GSE85916",
+        "CPTAC-PDAC"
+      ],
+      "top6": [
+        {
+          "mean": 0.6718279257596035,
+          "method": "Enet(alpha=0.1)+Survivalsvm",
+          "published_mean": 0.6718279257596035
+        },
+        {
+          "mean": 0.6717433762528813,
+          "method": "Enet(alpha=0.1)+superpc",
+          "published_mean": 0.6717433762528813
+        },
+        {
+          "mean": 0.6711203215917754,
+          "method": "StepCox(both)+superpc",
+          "published_mean": 0.6711203215917754
+        },
+        {
+          "mean": 0.6698056097671984,
+          "method": "RSF+Enet(alpha=0)",
+          "published_mean": 0.6698056097671984
+        },
+        {
+          "mean": 0.6695658564229798,
+          "method": "StepCox(both)+Enet(alpha=0)",
+          "published_mean": 0.6695658564229798
+        },
+        {
+          "mean": 0.6692203746911408,
+          "method": "StepCox(backward)+superpc",
+          "published_mean": 0.6692203746911408
+        }
+      ]
+    },
+    "drop_brussels_child_only": {
+      "dropped": [
+        "GSE85916"
+      ],
+      "n_model_rows": 188,
+      "published_winner_reweighted": {
+        "competition_rank": 4,
+        "mean": 0.6722074096764866,
+        "name": "Enet(alpha=0.1)+Survivalsvm"
+      },
+      "retained": [
+        "TCGA-PAAD",
+        "PACA-AU-Seq",
+        "PACA-CA-Seq",
+        "E-MTAB-6134",
+        "GSE62452",
+        "GSE28735",
+        "GSE78229",
+        "GSE79668",
+        "CPTAC-PDAC"
+      ],
+      "top6": [
+        {
+          "mean": 0.6730775531340256,
+          "method": "StepCox(both)+superpc",
+          "published_mean": 0.6711203215917754
+        },
+        {
+          "mean": 0.6727849672574319,
+          "method": "Enet(alpha=0.1)+superpc",
+          "published_mean": 0.6717433762528813
+        },
+        {
+          "mean": 0.6722457049162127,
+          "method": "StepCox(both)+Enet(alpha=0)",
+          "published_mean": 0.6695658564229798
+        },
+        {
+          "mean": 0.6722074096764866,
+          "method": "Enet(alpha=0.1)+Survivalsvm",
+          "published_mean": 0.6718279257596035
+        },
+        {
+          "mean": 0.6721738654480368,
+          "method": "StepCox(backward)+Survivalsvm",
+          "published_mean": 0.6686953991288576
+        },
+        {
+          "mean": 0.6721738654480368,
+          "method": "StepCox(both)+Survivalsvm",
+          "published_mean": 0.6686953991288576
+        }
+      ]
+    },
+    "drop_nci_child_series": {
+      "dropped": [
+        "GSE28735",
+        "GSE78229"
+      ],
+      "n_model_rows": 188,
+      "published_winner_reweighted": {
+        "competition_rank": 2,
+        "mean": 0.6653027752235581,
+        "name": "Enet(alpha=0.1)+Survivalsvm"
+      },
+      "retained": [
+        "TCGA-PAAD",
+        "PACA-AU-Seq",
+        "PACA-CA-Seq",
+        "E-MTAB-6134",
+        "GSE62452",
+        "GSE79668",
+        "GSE85916",
+        "CPTAC-PDAC"
+      ],
+      "top6": [
+        {
+          "mean": 0.6657035151990084,
+          "method": "StepCox(both)+superpc",
+          "published_mean": 0.6711203215917754
+        },
+        {
+          "mean": 0.6653027752235581,
+          "method": "Enet(alpha=0.1)+Survivalsvm",
+          "published_mean": 0.6718279257596035
+        },
+        {
+          "mean": 0.6637155784772399,
+          "method": "StepCox(backward)+superpc",
+          "published_mean": 0.6692203746911408
+        },
+        {
+          "mean": 0.6633598147679661,
+          "method": "Enet(alpha=0.1)+superpc",
+          "published_mean": 0.6717433762528813
+        },
+        {
+          "mean": 0.6631585989049775,
+          "method": "Enet(alpha=0.2)+Survivalsvm",
+          "published_mean": 0.6687861778209643
+        },
+        {
+          "mean": 0.6628991347062128,
+          "method": "RSF+Enet(alpha=0)",
+          "published_mean": 0.6698056097671984
+        }
+      ]
+    },
+    "drop_three_redundant_views": {
+      "dropped": [
+        "GSE28735",
+        "GSE78229",
+        "GSE85916"
+      ],
+      "n_model_rows": 188,
+      "published_winner_reweighted": {
+        "competition_rank": 5,
+        "mean": 0.6648585187544015,
+        "name": "Enet(alpha=0.1)+Survivalsvm"
+      },
+      "retained": [
+        "TCGA-PAAD",
+        "PACA-AU-Seq",
+        "PACA-CA-Seq",
+        "E-MTAB-6134",
+        "GSE62452",
+        "GSE79668",
+        "CPTAC-PDAC"
+      ],
+      "top6": [
+        {
+          "mean": 0.6674461262686491,
+          "method": "StepCox(both)+superpc",
+          "published_mean": 0.6711203215917754
+        },
+        {
+          "mean": 0.665369342291491,
+          "method": "StepCox(backward)+Survivalsvm",
+          "published_mean": 0.6686953991288576
+        },
+        {
+          "mean": 0.665369342291491,
+          "method": "StepCox(both)+Survivalsvm",
+          "published_mean": 0.6686953991288576
+        },
+        {
+          "mean": 0.6651741985866282,
+          "method": "StepCox(backward)+superpc",
+          "published_mean": 0.6692203746911408
+        },
+        {
+          "mean": 0.6648585187544015,
+          "method": "Enet(alpha=0.1)+Survivalsvm",
+          "published_mean": 0.6718279257596035
+        },
+        {
+          "mean": 0.6635013515616862,
+          "method": "Enet(alpha=0.1)+superpc",
+          "published_mean": 0.6717433762528813
+        }
+      ]
+    }
+  },
+  "jtm_fig4_pooled_bound": {
+    "interpretation": "Conditional on published source cohort scopes and displayed risk units.",
+    "maximum_unique_source_units_under_four_fig4_cohorts": 145,
+    "minimum_repeated_patient_rows_remaining_from_source_sizes": 41,
+    "original_four_fig4_risk_rows": {
+      "GSE28735": 42,
+      "GSE62452": 65,
+      "GSE78229": 49,
+      "GSE85916": 79
+    },
+    "pooled_fig4E_risk_rows": [
+      93,
+      93
+    ],
+    "pooled_fig4J_auc": [
+      0.69,
+      0.681,
+      0.76
+    ]
+  },
+  "original_source_file_sha256": {
+    "jtm_Fig4": "bcc43a2012c412ca437ededad34e84d8ecc40c88bbf27c7f4f734d4d0e3d333b",
+    "theranostics_Fig2": "2115f718c63e051de1c3cf7a737835e9eb02f3bc9c4c6565a6b34e79b4b7e377",
+    "theranostics_S12_inside_zip": "934499b3bfdb172007262d115f009cb52b92cdec0f079d5009f08b650862aeb7",
+    "theranostics_S2_inside_zip": "3e47cfe1c5ce525a595d28865b3c6434f9f59eb18254c46a6300ebbb5726bf7d",
+    "theranostics_supplement_zip": "cb7e2c361ba8b455c6cbdc2791f69a9f7704b0736909bf73d6c33deba8e6fa0a"
+  },
+  "theranostics_semet_meta_cohort_bound": {
+    "maximum_unique_source_units_from_three_confirmed_overlaps": 1246,
+    "minimum_repeated_patient_rows_remaining": 49,
+    "nci_finite_endpoint_roles_sum": 156,
+    "nci_unique_finite_endpoint_parent_keys": 66,
+    "published_meta_n": 1295,
+    "source_constituent_counts": {
+      "CPTAC-PDAC": 135,
+      "E-MTAB-6134": 288,
+      "GSE28735": 42,
+      "GSE62452": 65,
+      "GSE78229": 49,
+      "GSE79668": 51,
+      "GSE85916": 79,
+      "ICGC-AU-Array": 267,
+      "ICGC-AU-Seq": 81,
+      "ICGC-CA-Seq": 182,
+      "TCGA-PAAD": 176
+    },
+    "sum_of_11_published_source_n": 1415
+  }
+}
