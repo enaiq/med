@@ -6,6 +6,7 @@
 | --- | --- |
 | [胃癌围手术期免疫治疗](gastric-perioperative-enrollment-endpoints/README.md) | 复核登记与终刊的评估主体、复合结局转述，以及 MATTERHORN 的亚洲入组人数。 |
 | [MCI 三年痴呆预测](framingham-apoe-mci-regression-audit/report-zh.md) | 按刊载的二元 APOE 口径检验回归精度和拟合风险，另复核量表方向。 |
+| [失牙、牙周炎与痴呆](oral-health-dementia-evidence/report-zh.md) | 上海队列六项粗 OR 与原格复算不同；另核国内共识的刷牙与洁牙分组。 |
 
 ## 证据边界
 

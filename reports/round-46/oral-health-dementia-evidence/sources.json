@@ -1,0 +1,493 @@
+{
+  "cutoff_utc": "2026-12-19",
+  "sources": [
+    {
+      "id": "LUO-SHANGHAI-ORIGINAL-JATS",
+      "filename": "luo.xml",
+      "type": "jats_xml",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0120986&type=manuscript",
+      "checks": [
+        {
+          "name": "Table-2-margins",
+          "tokens": [
+            "Cognitive Normal N = 2389",
+            "MCI N = 554",
+            "Dementia N = 120",
+            "823 (84.8%)",
+            "131 (13.5%)",
+            "17 (1.8%)",
+            "540 (80.2%)",
+            "120 (17.8%)",
+            "13 (1.9%)",
+            "528 (77.3%)",
+            "137 (20.1%)",
+            "18 (2.6%)",
+            "498 (67.7%)",
+            "166 (22.6%)",
+            "72 (9.8%)"
+          ],
+          "scope": "pone.0120986.t002",
+          "node": "table-wrap"
+        },
+        {
+          "name": "Table-3-model-labels-and-values",
+          "tokens": [
+            "Dementia vs Normal",
+            "MCI vs normal",
+            "Model 1: Univariate analysis",
+            "0.61 (0.39–0.95)",
+            "0.86 (0.58–1.29)",
+            "3.65 (2.75–4.86)",
+            "0.94 (0.80–1.12)",
+            "1.10 (0.94–1.30)",
+            "1.42 (1.21–1.66)",
+            "1.56 (1.12–2.18)",
+            "0.95 (0.80–1.14)"
+          ],
+          "scope": "pone.0120986.t003",
+          "node": "table-wrap"
+        },
+        {
+          "name": "methods-and-cohort",
+          "tokens": [
+            "Shanghai Aging Study",
+            "Model 1 was a univariate model",
+            "Sixty percent of participants with dementia had lost more than 16 teeth",
+            "cross-sectional study"
+          ],
+          "path": "./body"
+        }
+      ],
+      "expected_sha256": "8748b235952c48fe76791861487df6dec957d8869edd829591524dd8ea580e25"
+    },
+    {
+      "id": "FANG-META-NATIONAL-LIBRARY-PRINT",
+      "filename": "fang.pdf",
+      "type": "pdf",
+      "url": "https://d-nb.info/1171943687/34",
+      "checks": [
+        {
+          "name": "printed-Table-1-2015-extraction",
+          "tokens": [
+            "Luo et al",
+            "3063",
+            "3.65 (2.75–4.86)",
+            "1.56 (1.12–2.18)"
+          ],
+          "page": 3
+        },
+        {
+          "name": "Table-4-aggregate-confirmation",
+          "tokens": [
+            "Cross-sectional study",
+            "2.62 (1.90–3.61)",
+            "3.76 (2.37–5.98)"
+          ],
+          "page": 7
+        },
+        {
+          "name": "Results-crude-pool",
+          "tokens": [
+            "18 studies",
+            "2.62, 95% CI 1.90–3.61",
+            "90.40%",
+            "random-effects model"
+          ],
+          "page": 8
+        }
+      ],
+      "expected_sha256": "086dc1aa243599a1e81a1b023b278b228a840b930244cfb24e133f498fbc4d44"
+    },
+    {
+      "id": "FANG-FIG2-FULL-FOREST",
+      "type": "manual",
+      "url": "https://link.springer.com/article/10.1186/s12888-018-1927-0/figures/2",
+      "locators": [
+        "原图2，横断面八项取自左第1组；全合并权重列 Luo 6.55%；原排印 p.6。",
+        "以原图各行已印CI反推SE，并与该图亚组印3.76 [2.37,5.98]交叉校验。"
+      ]
+    },
+    {
+      "id": "RUAN-CMA-DOWNSTREAM",
+      "filename": "ruan.html",
+      "type": "html",
+      "url": "https://html.rhhz.net/zhlxbx/20191012.htm",
+      "checks": [
+        {
+          "name": "primary-citation-and-threshold-shift",
+          "tokens": [
+            "3 063",
+            "失牙≥16颗",
+            "痴呆的发生显著相关",
+            "与轻度认知障碍无相关性",
+            "Association between tooth loss and cognitive function among 3063",
+            "Tooth loss as a risk factor for dementia"
+          ]
+        }
+      ],
+      "expected_sha256": "1c7a8042ef0cb8f03e7713b27ccbf16209e4af1ae8341517fba2cf0e3d181d2e"
+    },
+    {
+      "id": "CMA-2026-PUBLISHED-PRINT",
+      "filename": "cn26complete.pdf",
+      "type": "pdf",
+      "url": "https://www.angen23.com/data/upload/2026-09-21/6ab0967376ce5.pdf",
+      "checks": [
+        {
+          "name": "p118-rec17-quantitative-prose",
+          "tokens": [
+            "118",
+            "牙周炎",
+            "1.77",
+            "1.31~2.38",
+            "2.13",
+            "1.25~3.64",
+            "17%",
+            "0.80~",
+            "0.89~0.93",
+            "[146]",
+            "[149]",
+            "推荐意见17",
+            "每日"
+          ],
+          "page": 10
+        },
+        {
+          "name": "p125-bibliography-aligns",
+          "tokens": [
+            "125",
+            "[146] Guo H, Chang S, Pi X",
+            "10.3390/ijerph18136823",
+            "[149] Yoo JE, Huh Y, Park S",
+            "10.1016/j.jamda.2023.08.011"
+          ],
+          "page": 17
+        }
+      ],
+      "role": "公开镜像的原刊排印，正式题录 https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn115354-20251113-00724",
+      "expected_sha256": "e20068511620eebff1985548a452f7e792c4ccd7d837eb4310d96041f117a51e"
+    },
+    {
+      "id": "HEBEI-INTERPRETATION-PUBLISHER-PDF",
+      "filename": "heb.pdf",
+      "type": "pdf",
+      "url": "https://jf2.hep.com.cn/104a9007c9cb4d7ab7da4790fa4d308b.pdf",
+      "checks": [
+        {
+          "name": "5.3-continuation",
+          "tokens": [
+            "5.3 牙周炎",
+            "1.77",
+            "规律口腔护理",
+            "可以有效降低痴呆发病风险",
+            "刷牙≥2次"
+          ],
+          "page": 5
+        },
+        {
+          "name": "explicit-ref-2",
+          "tokens": [
+            "[2]",
+            "2026",
+            "中华神经医学杂志",
+            "109-125"
+          ],
+          "page": 6
+        }
+      ],
+      "expected_sha256": "5082e78a3f9dbd0448f9b51be5c79d0122164ebfdb769003182ac0cbd6d35d30"
+    },
+    {
+      "id": "NLM-PUBMED-PRIMARY-ABSTRACTS",
+      "filename": "pubmed.xml",
+      "type": "pubmed_xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=37709259,34202071,28158261,25803052,34496072,33674815,31658523,38061876&retmode=xml",
+      "checks": [
+        {
+          "name": "Yoo-declared-outcomes-and-combination",
+          "tokens": [
+            "2,555,618",
+            "Retrospective longitudinal cohort study",
+            "self-administered questionnaire",
+            "0.91, 95% CI 0.89-0.93 each",
+            "0.83, 95% CI 0.80-0.86 for both"
+          ],
+          "pmid": "37709259"
+        },
+        {
+          "name": "Guo-declared-endpoint-specific-ORs",
+          "tokens": [
+            "1.77",
+            "1.31–2.38",
+            "1.59",
+            "0.92–2.76",
+            "2.13",
+            "1.25–3.64",
+            "moderate or severe periodontitis"
+          ],
+          "pmid": "34202071"
+        },
+        {
+          "name": "Luo-sampling-and-case-criteria",
+          "tokens": [
+            "3,063",
+            "Shanghai Aging Study",
+            "DSM-IV",
+            "Petersen criteria"
+          ],
+          "pmid": "25803052"
+        },
+        {
+          "name": "Ruan-cognition-cross-section",
+          "tokens": [
+            "Cross-sectional",
+            "verbal fluency",
+            "50 and over"
+          ],
+          "pmid": "31658523"
+        }
+      ],
+      "expected_sha256": "8ff5154eb6cd83cbf9e2facdff68a27806c0a295829f17d6de8f9074638ccd56"
+    },
+    {
+      "id": "YOO-JAMDA-TABLE-1",
+      "type": "manual",
+      "url": "https://www.jamda.com/article/S1525861023007211/pdf#page=3",
+      "locators": [
+        "原排印 p.1926 结果段初行：48,231(1.89%)、22,802(0.86%)、4,166(0.16%)。",
+        "表1缺牙四档总计和牙周病两层与p.1928表3逐项对照。"
+      ]
+    },
+    {
+      "id": "YOO-JAMDA-TABLE-2",
+      "type": "manual",
+      "url": "https://www.jamda.com/article/S1525861023007211/pdf#page=4",
+      "locators": [
+        "原排印 p.1927 全因/AD/VaD 与五组各自的分母、事件、调整HR；洁牙、刷牙两项0.91。"
+      ]
+    },
+    {
+      "id": "YOO-JAMDA-TABLE-3",
+      "type": "manual",
+      "url": "https://www.jamda.com/article/S1525861023007211/pdf#page=5",
+      "locators": [
+        "原排印 p.1928 表3尾部职业洁牙×刷牙：180,540、1,602,812、56,257、716,009 四组。比较 HR 1／.92／.97／.83。"
+      ]
+    },
+    {
+      "id": "CN-BLUEBOOK-ORAL-PORTION",
+      "filename": "blue.pdf",
+      "type": "pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202409/20240911153449_rlkjs8d091.pdf",
+      "checks": [
+        {
+          "name": "printed-2709-oral-disease",
+          "tokens": [
+            "2709",
+            "口腔疾病",
+            "52.8%",
+            "69.3%",
+            "64.6%",
+            "2.13",
+            "1.25~3.64",
+            "1.16",
+            "1.04~1.29",
+            "1.28",
+            "1.17~1.40"
+          ],
+          "page": 9
+        },
+        {
+          "name": "assigned-refs-80-82",
+          "tokens": [
+            "[80] Jiao J, Jing W, Si Y",
+            "10.1111/jcpe.13396",
+            "[81] Guo H, Chang S, Pi X",
+            "10.3390/ijerph18136823",
+            "[82] Xu S, Huang X, Gong Y",
+            "10.18632/"
+          ],
+          "page": 24
+        },
+        {
+          "name": "p2725-continuation-of-reference-82",
+          "tokens": [
+            "aging.203504"
+          ],
+          "page": 25
+        }
+      ],
+      "expected_sha256": "a91a9a73a04386175359df514b8e0231da16ff47f53825838a5d2639a7817908"
+    },
+    {
+      "id": "XU-AGING-ORIGINAL-FULL-JATS",
+      "filename": "xu2.xml",
+      "type": "jats_xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8457613/fullTextXML",
+      "checks": [
+        {
+          "name": "visit-categories-and-education",
+          "tokens": [
+            "6,886",
+            "3,617",
+            "1,608",
+            "526",
+            "29 and 5",
+            "seven times of interview",
+            "11,862",
+            "3,966",
+            "mild cognitive impairment",
+            "primary school: < 21",
+            "middle school or above: < 25",
+            "illiterate: < 18",
+            "unable to assess change in teeth loss"
+          ],
+          "path": "./body"
+        },
+        {
+          "name": "exposure-group-sum",
+          "tokens": [
+            "11,862",
+            "4,705",
+            "2,016",
+            "1,687",
+            "3,454"
+          ],
+          "scope": "t1",
+          "node": "table-wrap"
+        },
+        {
+          "name": "model4-corresponding-odds",
+          "tokens": [
+            "0.94 (0.85-1.03)",
+            "1.16 (1.04-1.29)",
+            "1.28 (1.17-1.40)"
+          ],
+          "scope": "t2",
+          "node": "table-wrap"
+        }
+      ],
+      "expected_sha256": "5daafe6b7623b28fcddf3214d063c4fca34b168a73631c5dc07b821f5f62afd9"
+    },
+    {
+      "id": "XU-PUBLISHER-FIG1-PNG",
+      "filename": "xufig1.png",
+      "type": "image_sha256",
+      "url": "https://cdn.aging-us.com/article/203504/figure/f1/large.png",
+      "checks": [],
+      "visual_checks": [
+        "原版PNG（1020×620）；中央起始 11,862、中间框 6,886/3,617/1,608/526/29/5，底部3,966；首框8波、左右分叉排除及9项排除数字已人工逐一比对。"
+      ],
+      "expected_sha256": "60209e9300e3f1e80b184873507c78b72b6b383b600e6bf68d717c8c21935e34"
+    },
+    {
+      "id": "GUO-PUBLISHER-FIG3",
+      "filename": "meta3.jpg",
+      "type": "image_sha256",
+      "url": "https://mdpi-res.com/ijerph/ijerph-18-06823/article_deploy/html/images/ijerph-18-06823-g003-550.jpg",
+      "checks": [],
+      "visual_checks": [
+        "Zhu et al. 2019 36/48与48/82、总池1.77以及MCI 1.69。"
+      ],
+      "expected_sha256": "004b60b26508c3696918e6eb7650240f72c5e91a9409eee9ad82ed0ae8b21fef"
+    },
+    {
+      "id": "GUO-PUBLISHER-FIG4",
+      "filename": "meta4.jpg",
+      "type": "image_sha256",
+      "url": "https://mdpi-res.com/ijerph/ijerph-18-06823/article_deploy/html/images/ijerph-18-06823-g004-550.jpg",
+      "checks": [],
+      "visual_checks": [
+        "(b) 11行森林图原格及其分组；Zhu et al. 2019 17/30与48/82；2.13与1.59列各自的总体和亚组。"
+      ],
+      "expected_sha256": "3d0ab52d074f2f967ffbb8d73c1a000a440158f234ba5c76f4a1280a7fd5bf0b"
+    },
+    {
+      "id": "ZHU-CONFERENCE-ABSTRACT",
+      "type": "manual",
+      "url": "https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1016/j.jalz.2019.06.3528",
+      "locators": [
+        "AAIC 2019 P3-493，P1157，图 3、图 4 输入与 Guo [59] 同 DOI。"
+      ]
+    },
+    {
+      "id": "GAO-HONG-KONG-PRIMARY-TABLE2",
+      "type": "manual",
+      "url": "https://www.mdpi.com/1660-4601/17/6/1913#table_body_display_ijerph-17-01913-t002",
+      "locators": [
+        "表2临床附着丧失各分级，4–5、6–8、9–11、≥12mm 四格求和对应 Guo 图4的86/99、79/92。"
+      ]
+    },
+    {
+      "id": "TAO-WCJS-TABLES",
+      "type": "manual",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9588862/",
+      "locators": [
+        "§1.2.2临床指标的全口位点分母规则；§2.1 表1正控；§2.2 表2双组100.03%；§2.3 表3 −.167/.563 与 +.167/.151。"
+      ]
+    },
+    {
+      "id": "JIAO-ORIGINAL-FOURTH-SURVEY",
+      "type": "manual",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jcpe.13396",
+      "locators": [
+        "原摘要三年龄组4409、4622、4428；患病频率52.8/69.3/64.6，重症10.6/37.3/43.5。"
+      ]
+    },
+    {
+      "id": "GUO-ORIGINAL-METHOD-AND-RESULTS",
+      "type": "manual",
+      "url": "https://www.mdpi.com/1660-4601/18/13/6823",
+      "locators": [
+        "§2.2排除会议摘要；§3.4及3.5三不同结局、全文[59]为Zhu P1157；敏感性表S3。"
+      ]
+    },
+    {
+      "id": "BLACKLIGHT",
+      "filename": "fresh-black",
+      "type": "catalogue",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "expected_sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    {
+      "id": "HANDMER",
+      "filename": "fresh-handmer",
+      "type": "catalogue",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "expected_sha256": "fd6cef361c0b5ba96abb028384c634f1cdb7e699e9e13ac36a9326de879c9c10"
+    },
+    {
+      "id": "METASCIENCE",
+      "filename": "fresh-metascience",
+      "type": "catalogue",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "expected_sha256": "ea046f3880ad40579abdcff0baa90721a51710f5f936f31b1cf18559f4f5d123"
+    }
+  ],
+  "catalogue_queries": [
+    "10.1371/journal.pone.0120986",
+    "0120986",
+    "Jianfeng Luo",
+    "10.1186/s12888-018-1927-0",
+    "Wen-li Fang",
+    "10.18632/aging.203504",
+    "PMC8457613",
+    "Shuyu Xu",
+    "10.1016/j.jamda.2023.08.011",
+    "37709259",
+    "S1525861023007211",
+    "10.3390/ijerph18136823",
+    "PMC8297088",
+    "10.3760/cma.j.cn115354-20251113-00724",
+    "10.3760/cma.j.issn.0254-6450.2019.10.012",
+    "PMC9588862"
+  ],
+  "local_reproduction": "Place the linked files at their manifest filenames, then python verify_sources.py /path/to/source-dir. image_sha256 verifies the original bytes, not OCR; relationship labels have exact paper/table locators. The HTML at the JATS publisher link with a paywall was used for bibliographic display only. JATS download queries and provenance are explicit. Patients are not individually identified.",
+  "direct_manual_searches": [
+    "Exact DOI/title with correction, erratum, corrigendum, PubPeer, 勘误 and 更正 for Luo, Xu, Guo, Yoo and the Chinese consensus",
+    "Luo model 1 3.65 2.75 4.86 and by-site numeric reproduction",
+    "Xu 6886 3617 526 11862 and 12671",
+    "Yoo 0.83 0.91 both, 22,802 0.86%",
+    "会议摘要 Zhu P3-493 图4 2.13"
+  ]
+}
