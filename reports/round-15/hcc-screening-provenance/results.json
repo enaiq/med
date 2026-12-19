@@ -1,0 +1,286 @@
+{
+  "sex_table_partition_and_yates": {
+    "all": {
+      "cases_male_published": 78,
+      "cases_male_partition_recovered": 78,
+      "noncases_male": 1411,
+      "P_reported": "0.093",
+      "P_yates_with_published": 0.09264977412258235,
+      "P_yates_with_complete_partition": 0.09264977412258235
+    },
+    "discovery": {
+      "cases_male_published": 41,
+      "cases_male_partition_recovered": 41,
+      "noncases_male": 742,
+      "P_reported": "0.314",
+      "P_yates_with_published": 0.31442041031592904,
+      "P_yates_with_complete_partition": 0.31442041031592904
+    },
+    "internal": {
+      "cases_male_published": 0,
+      "cases_male_partition_recovered": 13,
+      "noncases_male": 191,
+      "P_reported": "0.365",
+      "P_yates_with_published": 1.0502123368656017e-14,
+      "P_yates_with_complete_partition": 0.364966973716951
+    },
+    "external": {
+      "cases_male_published": 24,
+      "cases_male_partition_recovered": 24,
+      "noncases_male": 478,
+      "P_reported": "0.579",
+      "P_yates_with_published": 0.5793652269860279,
+      "P_yates_with_complete_partition": 0.5793652269860279
+    }
+  },
+  "six_sensitivity_rows": {
+    "discovery@0.21": {
+      "case_n": 45,
+      "total_n": 924,
+      "point_printed": "0.933",
+      "integers_matching_printed_sensitivity_at_case_n": [
+        42
+      ],
+      "cases_predicted_positive": 42,
+      "derived_sensitivity": 0.9333333333333333,
+      "published_ci": [
+        "0.917",
+        "0.949"
+      ],
+      "wald_using_total_n": [
+        "0.917",
+        "0.949"
+      ],
+      "wald_using_case_n": [
+        "0.860",
+        "1.000"
+      ],
+      "wilson_using_case_n": [
+        "0.821431",
+        "0.977068"
+      ],
+      "integer_n_compatible_with_wald_display_1_to_5000": [
+        915,
+        953
+      ],
+      "confusion_matrices_matching_all_four_reported_points": [
+        [
+          42,
+          590,
+          289,
+          3
+        ]
+      ]
+    },
+    "discovery@0.65": {
+      "case_n": 45,
+      "total_n": 924,
+      "point_printed": "0.600",
+      "integers_matching_printed_sensitivity_at_case_n": [
+        27
+      ],
+      "cases_predicted_positive": 27,
+      "derived_sensitivity": 0.6,
+      "published_ci": [
+        "0.568",
+        "0.632"
+      ],
+      "wald_using_total_n": [
+        "0.568",
+        "0.632"
+      ],
+      "wald_using_case_n": [
+        "0.457",
+        "0.743"
+      ],
+      "wilson_using_case_n": [
+        "0.454516",
+        "0.729753"
+      ],
+      "integer_n_compatible_with_wald_display_1_to_5000": [
+        873,
+        929
+      ],
+      "confusion_matrices_matching_all_four_reported_points": [
+        [
+          27,
+          790,
+          89,
+          18
+        ]
+      ]
+    },
+    "internal@0.21": {
+      "case_n": 13,
+      "total_n": 231,
+      "point_printed": "0.923",
+      "integers_matching_printed_sensitivity_at_case_n": [
+        12
+      ],
+      "cases_predicted_positive": 12,
+      "derived_sensitivity": 0.9230769230769231,
+      "published_ci": [
+        "0.889",
+        "0.957"
+      ],
+      "wald_using_total_n": [
+        "0.889",
+        "0.957"
+      ],
+      "wald_using_case_n": [
+        "0.778",
+        "1.000"
+      ],
+      "wilson_using_case_n": [
+        "0.666855",
+        "0.986290"
+      ],
+      "integer_n_compatible_with_wald_display_1_to_5000": [
+        231,
+        241
+      ],
+      "confusion_matrices_matching_all_four_reported_points": [
+        [
+          12,
+          151,
+          67,
+          1
+        ]
+      ]
+    },
+    "internal@0.65": {
+      "case_n": 13,
+      "total_n": 231,
+      "point_printed": "0.692",
+      "integers_matching_printed_sensitivity_at_case_n": [
+        9
+      ],
+      "cases_predicted_positive": 9,
+      "derived_sensitivity": 0.6923076923076923,
+      "published_ci": [
+        "0.633",
+        "0.752"
+      ],
+      "wald_using_total_n": [
+        "0.633",
+        "0.752"
+      ],
+      "wald_using_case_n": [
+        "0.441",
+        "0.943"
+      ],
+      "wilson_using_case_n": [
+        "0.423689",
+        "0.873195"
+      ],
+      "integer_n_compatible_with_wald_display_1_to_5000": [
+        229,
+        233
+      ],
+      "confusion_matrices_matching_all_four_reported_points": []
+    },
+    "external@0.21": {
+      "case_n": 31,
+      "total_n": 703,
+      "point_printed": "0.944",
+      "integers_matching_printed_sensitivity_at_case_n": [],
+      "cases_predicted_positive": 30,
+      "derived_sensitivity": 0.967741935483871,
+      "published_ci": [
+        "0.955",
+        "0.981"
+      ],
+      "wald_using_total_n": [
+        "0.955",
+        "0.981"
+      ],
+      "wald_using_case_n": [
+        "0.906",
+        "1.000"
+      ],
+      "wilson_using_case_n": [
+        "0.838055",
+        "0.994283"
+      ],
+      "integer_n_compatible_with_wald_display_1_to_5000": [
+        684,
+        736
+      ],
+      "confusion_matrices_matching_all_four_reported_points": []
+    },
+    "external@0.65": {
+      "case_n": 31,
+      "total_n": 703,
+      "point_printed": "0.645",
+      "integers_matching_printed_sensitivity_at_case_n": [
+        20
+      ],
+      "cases_predicted_positive": 20,
+      "derived_sensitivity": 0.6451612903225806,
+      "published_ci": [
+        "0.610",
+        "0.681"
+      ],
+      "wald_using_total_n": [
+        "0.610",
+        "0.681"
+      ],
+      "wald_using_case_n": [
+        "0.477",
+        "0.814"
+      ],
+      "wilson_using_case_n": [
+        "0.469476",
+        "0.788836"
+      ],
+      "integer_n_compatible_with_wald_display_1_to_5000": [
+        692,
+        704
+      ],
+      "confusion_matrices_matching_all_four_reported_points": [
+        [
+          20,
+          622,
+          50,
+          11
+        ]
+      ]
+    }
+  },
+  "sensitivity_CIs_rounding_matches_total_n": 6,
+  "sensitivity_CIs_rounding_matches_outcome_n_Wald": 0,
+  "categorical_fractions": {
+    "n_cases_over_pooled_total": [
+      89,
+      1858
+    ],
+    "pooled_low_threshold_sensitivity": 0.9438202247191011,
+    "literal_rounding_integer_cases_compatible_with_reported_pct_at_printed_n": [
+      [],
+      [],
+      [
+        5
+      ]
+    ],
+    "other_high_med_splits_compatible_at_same_combined_n_and_cases_descriptive_only": [
+      [
+        235,
+        419,
+        57,
+        27
+      ]
+    ]
+  },
+  "figure5b_red_point": {
+    "pixel_y": 93.86666666666666,
+    "percent_from_axis": 25.199430199430203,
+    "pixels_below_point_if_chosen_as_24_3_pct": 4.209333333333362,
+    "axis_pixel_y_per_percentage_point": -4.68
+  },
+  "sources": {
+    "n_and_sex": "Table 1",
+    "metrics": "Table 2",
+    "risk": "Findings (abstract) and “Risk stratification in patients with cirrhosis” and Figure 5",
+    "original_pdf": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11279308.1/PMC11279308.1.pdf"
+  }
+}
