@@ -9,6 +9,7 @@
 | [高级别胶质瘤随机试验](glioma-treatment-trial-chain/report-zh.md) | CSNO2012001 的四级 PFS 图读约 23–25 月，正文 12.0/12.8 月；登记、方案、正文与横轴标出不同计时节点。十中心替莫唑胺试验把标准对照三年 4.4% 写作两年。 |
 | [宫颈癌筛查指南与两项研究](cervical-screening-denominators/report-zh.md) | 指南所称全部筛查的 93%，原研究分母是 HPV 检查。24 月 CIN3+ 的 5 与 8 例共用同一百分比和区间；龙游各策略的敏感度对应不同整数分母。 |
 | [石杉碱甲临床证据](huperzine-clinical-evidence/report-zh.md) | PLOS 正文与自身附表的 12 周组间结果冲突；2002 原摘要同一 CIBIC 端点列 70% 与 59.2%。2025 综述所引徐试验原刊为 103 人、8 周。 |
+| [甲状腺癌公共表达档案](thyroid-cohort-provenance/README.md) | 两条 GSE33630 处理列实际分别对应对方的原始 CEL。JoVE 的外验与训练来源共用 65 条同组织记录；按病例排除后保留 49 条，TMEM139 的公开探针 AUC 从 .93454 到 .89116。 |
 
 ## 证据边界
 

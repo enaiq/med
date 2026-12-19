@@ -1,0 +1,3447 @@
+[
+  {
+    "study": "thca_tcga",
+    "statuses": {
+      "OS_STATUS": {
+        "0:LIVING": 491,
+        "1:DECEASED": 16
+      },
+      "DFS_STATUS": {
+        "0:DiseaseFree": 446,
+        "1:Recurred/Progressed": 47
+      },
+      "PFS_STATUS": {}
+    },
+    "counts": {
+      "raw": 509,
+      "dip": 509,
+      "allref": 509,
+      "mut": 0,
+      "all": 516,
+      "cnaesq": 399,
+      "three": 397,
+      "OS_STATUS": 507,
+      "OS_MONTHS": 507,
+      "DFS_STATUS": 493,
+      "DFS_MONTHS": 493,
+      "PFS_STATUS": 0,
+      "PFS_MONTHS": 0,
+      "HOMDEL": 1,
+      "AMP": 1
+    },
+    "sources": {
+      "raw": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_rna_seq_v2_mrna/molecular-data?sampleListId=thca_tcga_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "afb7ad71f6dd55652a577e5b9e07f653c441575d6ac51d2f01a10ce6f67603f0",
+        "bytes": 138391
+      },
+      "dip": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_rna_seq_v2_mrna_median_Zscores/molecular-data?sampleListId=thca_tcga_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "dfed93eb7231161c1ccfe8f6fe526981f4f38fc303f45c98dffbf16330458843",
+        "bytes": 145949
+      },
+      "allref": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_rna_seq_v2_mrna_median_all_sample_Zscores/molecular-data?sampleListId=thca_tcga_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "4aeded73ffcb743bee1332cf395d4e3356731e3246dd6fabec7a6867e0f7408b",
+        "bytes": 151394
+      },
+      "mut": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_mutations/mutations?sampleListId=thca_tcga_sequenced&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "all": {
+        "source": "https://www.cbioportal.org/api/sample-lists/thca_tcga_all/sample-ids",
+        "sha": "1ce01bb65ebb93def458b81c220bd30d0ca4172c27aed8dd7efdc56c3add1dab",
+        "bytes": 9289
+      },
+      "cnaesq": {
+        "source": "https://www.cbioportal.org/api/sample-lists/thca_tcga_cnaseq/sample-ids",
+        "sha": "fef06b0cc8089d3390a39bd9b01a2d012ce90b74aaaee6e532afaa18b58c09e9",
+        "bytes": 7183
+      },
+      "three": {
+        "source": "https://www.cbioportal.org/api/sample-lists/thca_tcga_3way_complete/sample-ids",
+        "sha": "f7b49bbb78185b77ecbdafc2d45735481dcd0a6ab52de77608a82c029206262a",
+        "bytes": 7147
+      },
+      "OS_STATUS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga/clinical-data?clinicalDataType=PATIENT&attributeId=OS_STATUS&projection=SUMMARY&pageSize=30000",
+        "sha": "eb7661919a655e6ee233c8e7c602e24742a47bf533f73e1899632f5087d1451f",
+        "bytes": 79125
+      },
+      "OS_MONTHS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga/clinical-data?clinicalDataType=PATIENT&attributeId=OS_MONTHS&projection=SUMMARY&pageSize=30000",
+        "sha": "91f2e49a6212a934c08b07658af7c4e94b80e48a7f74cb57c8800d646bbda7b5",
+        "bytes": 77522
+      },
+      "DFS_STATUS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga/clinical-data?clinicalDataType=PATIENT&attributeId=DFS_STATUS&projection=SUMMARY&pageSize=30000",
+        "sha": "d92bbed06cdec2f14c404076c2cab9087296848c91205ed5492a5b045077e22f",
+        "bytes": 80243
+      },
+      "DFS_MONTHS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga/clinical-data?clinicalDataType=PATIENT&attributeId=DFS_MONTHS&projection=SUMMARY&pageSize=30000",
+        "sha": "91497d1d1e392a93dd49bae84e571a26d565c4c4605d0f4dfc40f4e56316cf32",
+        "bytes": 75851
+      },
+      "PFS_STATUS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga/clinical-data?clinicalDataType=PATIENT&attributeId=PFS_STATUS&projection=SUMMARY&pageSize=30000",
+        "sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "PFS_MONTHS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga/clinical-data?clinicalDataType=PATIENT&attributeId=PFS_MONTHS&projection=SUMMARY&pageSize=30000",
+        "sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "HOMDEL": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_gistic/discrete-copy-number/fetch?alterationType=HOMDEL&projection=SUMMARY",
+        "sha": "4a7a8218a0908f8cd7a8153e52b5fe836d69aad075cca2a1be0d31c397466fa0",
+        "bytes": 264
+      },
+      "AMP": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_gistic/discrete-copy-number/fetch?alterationType=AMP&projection=SUMMARY",
+        "sha": "4a7a8218a0908f8cd7a8153e52b5fe836d69aad075cca2a1be0d31c397466fa0",
+        "bytes": 264
+      }
+    },
+    "tests": {
+      "all/raw/gt2": [
+        [
+          400,
+          101,
+          16,
+          0,
+          0.05738253562250713
+        ],
+        [
+          386,
+          101,
+          37,
+          9,
+          0.9225891283682454
+        ],
+        null
+      ],
+      "all/raw/abs2": [
+        [
+          400,
+          101,
+          16,
+          0,
+          0.05738253562250713
+        ],
+        [
+          386,
+          101,
+          37,
+          9,
+          0.9225891283682454
+        ],
+        null
+      ],
+      "all/raw/abs2_dna": [
+        [
+          400,
+          101,
+          16,
+          0,
+          0.05738253562250713
+        ],
+        [
+          386,
+          101,
+          37,
+          9,
+          0.9225891283682454
+        ],
+        null
+      ],
+      "all/raw/median": [
+        [
+          251,
+          250,
+          9,
+          7,
+          0.5269761530280186
+        ],
+        [
+          243,
+          244,
+          20,
+          26,
+          0.3958340000926932
+        ],
+        null
+      ],
+      "all/raw/dna": [
+        null,
+        [
+          1,
+          492,
+          0,
+          47,
+          0.9640041927925764
+        ],
+        null
+      ],
+      "all/dip/gt2": [
+        [
+          11,
+          490,
+          1,
+          15,
+          0.040063694237176435
+        ],
+        [
+          10,
+          477,
+          0,
+          46,
+          0.4442153510982402
+        ],
+        null
+      ],
+      "all/dip/abs2": [
+        [
+          11,
+          490,
+          1,
+          15,
+          0.040063694237176435
+        ],
+        [
+          10,
+          477,
+          0,
+          46,
+          0.4442153510982402
+        ],
+        null
+      ],
+      "all/dip/abs2_dna": [
+        [
+          12,
+          489,
+          1,
+          15,
+          0.040063694237176435
+        ],
+        [
+          11,
+          476,
+          0,
+          46,
+          0.443380441224691
+        ],
+        null
+      ],
+      "all/dip/median": [
+        [
+          250,
+          251,
+          9,
+          7,
+          0.5240457317087712
+        ],
+        [
+          242,
+          245,
+          20,
+          26,
+          0.40652561923903996
+        ],
+        null
+      ],
+      "all/dip/dna": [
+        null,
+        [
+          1,
+          492,
+          0,
+          47,
+          0.9640041927925764
+        ],
+        null
+      ],
+      "all/allref/gt2": [
+        [
+          5,
+          496,
+          0,
+          16,
+          0.910196654980389
+        ],
+        [
+          5,
+          482,
+          0,
+          46,
+          0.7610457610420175
+        ],
+        null
+      ],
+      "all/allref/abs2": [
+        [
+          5,
+          496,
+          0,
+          16,
+          0.910196654980389
+        ],
+        [
+          5,
+          482,
+          0,
+          46,
+          0.7610457610420175
+        ],
+        null
+      ],
+      "all/allref/abs2_dna": [
+        [
+          6,
+          495,
+          0,
+          16,
+          0.910196654980389
+        ],
+        [
+          6,
+          481,
+          0,
+          46,
+          0.7584256972431798
+        ],
+        null
+      ],
+      "all/allref/median": [
+        [
+          251,
+          250,
+          9,
+          7,
+          0.5269761530280186
+        ],
+        [
+          243,
+          244,
+          20,
+          26,
+          0.3958340000926932
+        ],
+        null
+      ],
+      "all/allref/dna": [
+        null,
+        [
+          1,
+          492,
+          0,
+          47,
+          0.9640041927925764
+        ],
+        null
+      ],
+      "rna_only/raw/gt2": [
+        [
+          400,
+          101,
+          16,
+          0,
+          0.05738253562250713
+        ],
+        [
+          386,
+          101,
+          37,
+          9,
+          0.9225891283682454
+        ],
+        null
+      ],
+      "rna_only/raw/abs2": [
+        [
+          400,
+          101,
+          16,
+          0,
+          0.05738253562250713
+        ],
+        [
+          386,
+          101,
+          37,
+          9,
+          0.9225891283682454
+        ],
+        null
+      ],
+      "rna_only/raw/abs2_dna": [
+        [
+          400,
+          101,
+          16,
+          0,
+          0.05738253562250713
+        ],
+        [
+          386,
+          101,
+          37,
+          9,
+          0.9225891283682454
+        ],
+        null
+      ],
+      "rna_only/raw/median": [
+        [
+          251,
+          250,
+          9,
+          7,
+          0.5269761530280186
+        ],
+        [
+          243,
+          244,
+          20,
+          26,
+          0.3958340000926932
+        ],
+        null
+      ],
+      "rna_only/raw/dna": [
+        null,
+        [
+          1,
+          486,
+          0,
+          46,
+          0.9637823747576286
+        ],
+        null
+      ],
+      "rna_only/dip/gt2": [
+        [
+          11,
+          490,
+          1,
+          15,
+          0.040063694237176435
+        ],
+        [
+          10,
+          477,
+          0,
+          46,
+          0.4442153510982402
+        ],
+        null
+      ],
+      "rna_only/dip/abs2": [
+        [
+          11,
+          490,
+          1,
+          15,
+          0.040063694237176435
+        ],
+        [
+          10,
+          477,
+          0,
+          46,
+          0.4442153510982402
+        ],
+        null
+      ],
+      "rna_only/dip/abs2_dna": [
+        [
+          12,
+          489,
+          1,
+          15,
+          0.040063694237176435
+        ],
+        [
+          11,
+          476,
+          0,
+          46,
+          0.443380441224691
+        ],
+        null
+      ],
+      "rna_only/dip/median": [
+        [
+          250,
+          251,
+          9,
+          7,
+          0.5240457317087712
+        ],
+        [
+          242,
+          245,
+          20,
+          26,
+          0.40652561923903996
+        ],
+        null
+      ],
+      "rna_only/dip/dna": [
+        null,
+        [
+          1,
+          486,
+          0,
+          46,
+          0.9637823747576286
+        ],
+        null
+      ],
+      "rna_only/allref/gt2": [
+        [
+          5,
+          496,
+          0,
+          16,
+          0.910196654980389
+        ],
+        [
+          5,
+          482,
+          0,
+          46,
+          0.7610457610420175
+        ],
+        null
+      ],
+      "rna_only/allref/abs2": [
+        [
+          5,
+          496,
+          0,
+          16,
+          0.910196654980389
+        ],
+        [
+          5,
+          482,
+          0,
+          46,
+          0.7610457610420175
+        ],
+        null
+      ],
+      "rna_only/allref/abs2_dna": [
+        [
+          6,
+          495,
+          0,
+          16,
+          0.910196654980389
+        ],
+        [
+          6,
+          481,
+          0,
+          46,
+          0.7584256972431798
+        ],
+        null
+      ],
+      "rna_only/allref/median": [
+        [
+          251,
+          250,
+          9,
+          7,
+          0.5269761530280186
+        ],
+        [
+          243,
+          244,
+          20,
+          26,
+          0.3958340000926932
+        ],
+        null
+      ],
+      "rna_only/allref/dna": [
+        null,
+        [
+          1,
+          486,
+          0,
+          46,
+          0.9637823747576286
+        ],
+        null
+      ],
+      "three/raw/gt2": [
+        [
+          315,
+          82,
+          14,
+          0,
+          0.07600137891464358
+        ],
+        [
+          302,
+          82,
+          28,
+          7,
+          0.8649008319857344
+        ],
+        null
+      ],
+      "three/raw/abs2": [
+        [
+          315,
+          82,
+          14,
+          0,
+          0.07600137891464358
+        ],
+        [
+          302,
+          82,
+          28,
+          7,
+          0.8649008319857344
+        ],
+        null
+      ],
+      "three/raw/abs2_dna": [
+        [
+          315,
+          82,
+          14,
+          0,
+          0.07600137891464358
+        ],
+        [
+          302,
+          82,
+          28,
+          7,
+          0.8649008319857344
+        ],
+        null
+      ],
+      "three/raw/median": [
+        [
+          197,
+          200,
+          8,
+          6,
+          0.5380348537568878
+        ],
+        [
+          189,
+          195,
+          16,
+          19,
+          0.6968198404919881
+        ],
+        null
+      ],
+      "three/raw/dna": [
+        null,
+        [
+          1,
+          383,
+          0,
+          35,
+          0.9591944787097265
+        ],
+        null
+      ],
+      "three/dip/gt2": [
+        [
+          8,
+          389,
+          1,
+          13,
+          0.01716834461023709
+        ],
+        [
+          7,
+          377,
+          0,
+          35,
+          0.569053579328036
+        ],
+        null
+      ],
+      "three/dip/abs2": [
+        [
+          8,
+          389,
+          1,
+          13,
+          0.01716834461023709
+        ],
+        [
+          7,
+          377,
+          0,
+          35,
+          0.569053579328036
+        ],
+        null
+      ],
+      "three/dip/abs2_dna": [
+        [
+          9,
+          388,
+          1,
+          13,
+          0.01716834461023709
+        ],
+        [
+          8,
+          376,
+          0,
+          35,
+          0.5674405054825613
+        ],
+        null
+      ],
+      "three/dip/median": [
+        [
+          196,
+          201,
+          8,
+          6,
+          0.5349981873463776
+        ],
+        [
+          188,
+          196,
+          16,
+          19,
+          0.7127910813677046
+        ],
+        null
+      ],
+      "three/dip/dna": [
+        null,
+        [
+          1,
+          383,
+          0,
+          35,
+          0.9591944787097265
+        ],
+        null
+      ],
+      "three/allref/gt2": [
+        [
+          4,
+          393,
+          0,
+          14,
+          0.9419739857013947
+        ],
+        [
+          4,
+          380,
+          0,
+          35,
+          0.8100343749693404
+        ],
+        null
+      ],
+      "three/allref/abs2": [
+        [
+          4,
+          393,
+          0,
+          14,
+          0.9419739857013947
+        ],
+        [
+          4,
+          380,
+          0,
+          35,
+          0.8100343749693404
+        ],
+        null
+      ],
+      "three/allref/abs2_dna": [
+        [
+          5,
+          392,
+          0,
+          14,
+          0.9419739857013947
+        ],
+        [
+          5,
+          379,
+          0,
+          35,
+          0.8057760803392509
+        ],
+        null
+      ],
+      "three/allref/median": [
+        [
+          197,
+          200,
+          8,
+          6,
+          0.5380348537568878
+        ],
+        [
+          189,
+          195,
+          16,
+          19,
+          0.6968198404919881
+        ],
+        null
+      ],
+      "three/allref/dna": [
+        null,
+        [
+          1,
+          383,
+          0,
+          35,
+          0.9591944787097265
+        ],
+        null
+      ],
+      "cnaesq/raw/gt2": [
+        [
+          315,
+          82,
+          14,
+          0,
+          0.07600137891464358
+        ],
+        [
+          302,
+          82,
+          28,
+          7,
+          0.8649008319857344
+        ],
+        null
+      ],
+      "cnaesq/raw/abs2": [
+        [
+          315,
+          82,
+          14,
+          0,
+          0.07600137891464358
+        ],
+        [
+          302,
+          82,
+          28,
+          7,
+          0.8649008319857344
+        ],
+        null
+      ],
+      "cnaesq/raw/abs2_dna": [
+        [
+          315,
+          82,
+          14,
+          0,
+          0.07600137891464358
+        ],
+        [
+          302,
+          82,
+          28,
+          7,
+          0.8649008319857344
+        ],
+        null
+      ],
+      "cnaesq/raw/median": [
+        [
+          197,
+          200,
+          8,
+          6,
+          0.5380348537568878
+        ],
+        [
+          189,
+          195,
+          16,
+          19,
+          0.6968198404919881
+        ],
+        null
+      ],
+      "cnaesq/raw/dna": [
+        null,
+        [
+          1,
+          385,
+          0,
+          35,
+          0.9593007893622097
+        ],
+        null
+      ],
+      "cnaesq/dip/gt2": [
+        [
+          8,
+          389,
+          1,
+          13,
+          0.01716834461023709
+        ],
+        [
+          7,
+          377,
+          0,
+          35,
+          0.569053579328036
+        ],
+        null
+      ],
+      "cnaesq/dip/abs2": [
+        [
+          8,
+          389,
+          1,
+          13,
+          0.01716834461023709
+        ],
+        [
+          7,
+          377,
+          0,
+          35,
+          0.569053579328036
+        ],
+        null
+      ],
+      "cnaesq/dip/abs2_dna": [
+        [
+          9,
+          388,
+          1,
+          13,
+          0.01716834461023709
+        ],
+        [
+          8,
+          376,
+          0,
+          35,
+          0.5674405054825613
+        ],
+        null
+      ],
+      "cnaesq/dip/median": [
+        [
+          196,
+          201,
+          8,
+          6,
+          0.5349981873463776
+        ],
+        [
+          188,
+          196,
+          16,
+          19,
+          0.7127910813677046
+        ],
+        null
+      ],
+      "cnaesq/dip/dna": [
+        null,
+        [
+          1,
+          385,
+          0,
+          35,
+          0.9593007893622097
+        ],
+        null
+      ],
+      "cnaesq/allref/gt2": [
+        [
+          4,
+          393,
+          0,
+          14,
+          0.9419739857013947
+        ],
+        [
+          4,
+          380,
+          0,
+          35,
+          0.8100343749693404
+        ],
+        null
+      ],
+      "cnaesq/allref/abs2": [
+        [
+          4,
+          393,
+          0,
+          14,
+          0.9419739857013947
+        ],
+        [
+          4,
+          380,
+          0,
+          35,
+          0.8100343749693404
+        ],
+        null
+      ],
+      "cnaesq/allref/abs2_dna": [
+        [
+          5,
+          392,
+          0,
+          14,
+          0.9419739857013947
+        ],
+        [
+          5,
+          379,
+          0,
+          35,
+          0.8057760803392509
+        ],
+        null
+      ],
+      "cnaesq/allref/median": [
+        [
+          197,
+          200,
+          8,
+          6,
+          0.5380348537568878
+        ],
+        [
+          189,
+          195,
+          16,
+          19,
+          0.6968198404919881
+        ],
+        null
+      ],
+      "cnaesq/allref/dna": [
+        null,
+        [
+          1,
+          385,
+          0,
+          35,
+          0.9593007893622097
+        ],
+        null
+      ]
+    }
+  },
+  {
+    "study": "thca_tcga_pub",
+    "statuses": {
+      "OS_STATUS": {
+        "0:LIVING": 397,
+        "1:DECEASED": 14
+      },
+      "DFS_STATUS": {
+        "0:DiseaseFree": 397,
+        "1:Recurred/Progressed": 28
+      },
+      "PFS_STATUS": {}
+    },
+    "counts": {
+      "raw": 482,
+      "dip": 482,
+      "allref": 482,
+      "mut": 0,
+      "all": 496,
+      "cnaesq": 399,
+      "three": 388,
+      "OS_STATUS": 411,
+      "OS_MONTHS": 411,
+      "DFS_STATUS": 425,
+      "DFS_MONTHS": 425,
+      "PFS_STATUS": 0,
+      "PFS_MONTHS": 0,
+      "HOMDEL": 1,
+      "AMP": 1
+    },
+    "sources": {
+      "raw": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pub_rna_seq_v2_mrna/molecular-data?sampleListId=thca_tcga_pub_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "949ccb18f8eb5ea9275182432b7c4ef99c79ab3d837538c34399833682c73570",
+        "bytes": 139720
+      },
+      "dip": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pub_rna_seq_v2_mrna_median_Zscores/molecular-data?sampleListId=thca_tcga_pub_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "5aa6ac2257343b3fe7532c979ee6430948667e190b32f048bbb3ee69b500d79e",
+        "bytes": 146882
+      },
+      "allref": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pub_rna_seq_v2_mrna_median_all_sample_Zscores/molecular-data?sampleListId=thca_tcga_pub_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "f9af3e7bf8c40d2b17e176d3888eb24087927558ff64676bd69d405d435c2cc5",
+        "bytes": 152029
+      },
+      "mut": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pub_mutations/mutations?sampleListId=thca_tcga_pub_sequenced&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "all": {
+        "source": "https://www.cbioportal.org/api/sample-lists/thca_tcga_pub_all/sample-ids",
+        "sha": "f82c0dad8f2ca22558da4f07ee3712295bb2bd9cd2a1728d8a7e7e56467ebade",
+        "bytes": 8929
+      },
+      "cnaesq": {
+        "source": "https://www.cbioportal.org/api/sample-lists/thca_tcga_pub_cnaseq/sample-ids",
+        "sha": "151cb639d30d561ef39f122e6786d1b8d93e8ce4b046141d0ccaa8f4d98b4522",
+        "bytes": 7183
+      },
+      "three": {
+        "source": "https://www.cbioportal.org/api/sample-lists/thca_tcga_pub_3way_complete/sample-ids",
+        "sha": "5403013c9447005d11b8501b864ce958aa8abbb87e7d89301332d263e05c855a",
+        "bytes": 6985
+      },
+      "OS_STATUS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pub/clinical-data?clinicalDataType=PATIENT&attributeId=OS_STATUS&projection=SUMMARY&pageSize=30000",
+        "sha": "4b738970aed4d6def4400db9ee42923b9d2fabc65bdcd831fd19fc11b9fe1c77",
+        "bytes": 67844
+      },
+      "OS_MONTHS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pub/clinical-data?clinicalDataType=PATIENT&attributeId=OS_MONTHS&projection=SUMMARY&pageSize=30000",
+        "sha": "97f9d6f17a02f3b6ac0788d6201075fdba8a65c04652ca717283412f7c0ca6c7",
+        "bytes": 66404
+      },
+      "DFS_STATUS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pub/clinical-data?clinicalDataType=PATIENT&attributeId=DFS_STATUS&projection=SUMMARY&pageSize=30000",
+        "sha": "0c3d6d929a443ba668a468ac076c3374f796891c64d0518977dc6ff0e22a0c34",
+        "bytes": 72900
+      },
+      "DFS_MONTHS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pub/clinical-data?clinicalDataType=PATIENT&attributeId=DFS_MONTHS&projection=SUMMARY&pageSize=30000",
+        "sha": "33b737c31cb63f8881ade34dd3d7bc575b8389f9a8b0ed049325973db37fd139",
+        "bytes": 69092
+      },
+      "PFS_STATUS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pub/clinical-data?clinicalDataType=PATIENT&attributeId=PFS_STATUS&projection=SUMMARY&pageSize=30000",
+        "sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "PFS_MONTHS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pub/clinical-data?clinicalDataType=PATIENT&attributeId=PFS_MONTHS&projection=SUMMARY&pageSize=30000",
+        "sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "HOMDEL": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pub_gistic/discrete-copy-number/fetch?alterationType=HOMDEL&projection=SUMMARY",
+        "sha": "03ad9ce41e7c774a62c8f4cefcd5bc5c9e0589a715da54a611c638efab19e19c",
+        "bytes": 282
+      },
+      "AMP": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pub_gistic/discrete-copy-number/fetch?alterationType=AMP&projection=SUMMARY",
+        "sha": "03ad9ce41e7c774a62c8f4cefcd5bc5c9e0589a715da54a611c638efab19e19c",
+        "bytes": 282
+      }
+    },
+    "tests": {
+      "all/raw/gt2": [
+        [
+          322,
+          78,
+          14,
+          0,
+          0.08145137910130602
+        ],
+        [
+          329,
+          84,
+          21,
+          6,
+          0.7688826291536711
+        ],
+        null
+      ],
+      "all/raw/abs2": [
+        [
+          322,
+          78,
+          14,
+          0,
+          0.08145137910130602
+        ],
+        [
+          329,
+          84,
+          21,
+          6,
+          0.7688826291536711
+        ],
+        null
+      ],
+      "all/raw/abs2_dna": [
+        [
+          322,
+          78,
+          14,
+          0,
+          0.08145137910130602
+        ],
+        [
+          329,
+          84,
+          21,
+          6,
+          0.7688826291536711
+        ],
+        null
+      ],
+      "all/raw/median": [
+        [
+          207,
+          193,
+          9,
+          5,
+          0.224796980838799
+        ],
+        [
+          209,
+          204,
+          11,
+          16,
+          0.5167911710726129
+        ],
+        null
+      ],
+      "all/dip/gt2": [
+        [
+          12,
+          388,
+          1,
+          13,
+          0.0362485619970102
+        ],
+        [
+          12,
+          401,
+          1,
+          26,
+          0.05248497039046754
+        ],
+        null
+      ],
+      "all/dip/abs2": [
+        [
+          12,
+          388,
+          1,
+          13,
+          0.0362485619970102
+        ],
+        [
+          12,
+          401,
+          1,
+          26,
+          0.05248497039046754
+        ],
+        null
+      ],
+      "all/dip/abs2_dna": [
+        [
+          13,
+          387,
+          1,
+          13,
+          0.0362485619970102
+        ],
+        [
+          13,
+          400,
+          1,
+          26,
+          0.05248497039046754
+        ],
+        null
+      ],
+      "all/dip/median": [
+        [
+          207,
+          193,
+          9,
+          5,
+          0.224796980838799
+        ],
+        [
+          209,
+          204,
+          11,
+          16,
+          0.5167911710726129
+        ],
+        null
+      ],
+      "all/allref/gt2": [
+        null,
+        [
+          4,
+          409,
+          0,
+          27,
+          0.9571878765251012
+        ],
+        null
+      ],
+      "all/allref/abs2": [
+        null,
+        [
+          4,
+          409,
+          0,
+          27,
+          0.9571878765251012
+        ],
+        null
+      ],
+      "all/allref/abs2_dna": [
+        null,
+        [
+          5,
+          408,
+          0,
+          27,
+          0.9571878765251012
+        ],
+        null
+      ],
+      "all/allref/median": [
+        [
+          207,
+          193,
+          9,
+          5,
+          0.224796980838799
+        ],
+        [
+          209,
+          204,
+          11,
+          16,
+          0.5167911710726129
+        ],
+        null
+      ],
+      "rna_only/raw/gt2": [
+        [
+          322,
+          78,
+          14,
+          0,
+          0.08145137910130602
+        ],
+        [
+          329,
+          84,
+          21,
+          6,
+          0.7688826291536711
+        ],
+        null
+      ],
+      "rna_only/raw/abs2": [
+        [
+          322,
+          78,
+          14,
+          0,
+          0.08145137910130602
+        ],
+        [
+          329,
+          84,
+          21,
+          6,
+          0.7688826291536711
+        ],
+        null
+      ],
+      "rna_only/raw/abs2_dna": [
+        [
+          322,
+          78,
+          14,
+          0,
+          0.08145137910130602
+        ],
+        [
+          329,
+          84,
+          21,
+          6,
+          0.7688826291536711
+        ],
+        null
+      ],
+      "rna_only/raw/median": [
+        [
+          207,
+          193,
+          9,
+          5,
+          0.224796980838799
+        ],
+        [
+          209,
+          204,
+          11,
+          16,
+          0.5167911710726129
+        ],
+        null
+      ],
+      "rna_only/dip/gt2": [
+        [
+          12,
+          388,
+          1,
+          13,
+          0.0362485619970102
+        ],
+        [
+          12,
+          401,
+          1,
+          26,
+          0.05248497039046754
+        ],
+        null
+      ],
+      "rna_only/dip/abs2": [
+        [
+          12,
+          388,
+          1,
+          13,
+          0.0362485619970102
+        ],
+        [
+          12,
+          401,
+          1,
+          26,
+          0.05248497039046754
+        ],
+        null
+      ],
+      "rna_only/dip/abs2_dna": [
+        [
+          13,
+          387,
+          1,
+          13,
+          0.0362485619970102
+        ],
+        [
+          13,
+          400,
+          1,
+          26,
+          0.05248497039046754
+        ],
+        null
+      ],
+      "rna_only/dip/median": [
+        [
+          207,
+          193,
+          9,
+          5,
+          0.224796980838799
+        ],
+        [
+          209,
+          204,
+          11,
+          16,
+          0.5167911710726129
+        ],
+        null
+      ],
+      "rna_only/allref/gt2": [
+        null,
+        [
+          4,
+          409,
+          0,
+          27,
+          0.9571878765251012
+        ],
+        null
+      ],
+      "rna_only/allref/abs2": [
+        null,
+        [
+          4,
+          409,
+          0,
+          27,
+          0.9571878765251012
+        ],
+        null
+      ],
+      "rna_only/allref/abs2_dna": [
+        null,
+        [
+          5,
+          408,
+          0,
+          27,
+          0.9571878765251012
+        ],
+        null
+      ],
+      "rna_only/allref/median": [
+        [
+          207,
+          193,
+          9,
+          5,
+          0.224796980838799
+        ],
+        [
+          209,
+          204,
+          11,
+          16,
+          0.5167911710726129
+        ],
+        null
+      ],
+      "three/raw/gt2": [
+        [
+          249,
+          65,
+          13,
+          0,
+          0.09672751751914888
+        ],
+        [
+          253,
+          70,
+          17,
+          5,
+          0.8927809256586645
+        ],
+        null
+      ],
+      "three/raw/abs2": [
+        [
+          249,
+          65,
+          13,
+          0,
+          0.09672751751914888
+        ],
+        [
+          253,
+          70,
+          17,
+          5,
+          0.8927809256586645
+        ],
+        null
+      ],
+      "three/raw/abs2_dna": [
+        [
+          249,
+          65,
+          13,
+          0,
+          0.09672751751914888
+        ],
+        [
+          253,
+          70,
+          17,
+          5,
+          0.8927809256586645
+        ],
+        null
+      ],
+      "three/raw/median": [
+        [
+          159,
+          155,
+          8,
+          5,
+          0.34513436466444136
+        ],
+        [
+          160,
+          163,
+          9,
+          13,
+          0.6310456790044587
+        ],
+        null
+      ],
+      "three/dip/gt2": [
+        [
+          9,
+          305,
+          1,
+          12,
+          0.036201024565043344
+        ],
+        [
+          8,
+          315,
+          0,
+          22,
+          0.7752012873295397
+        ],
+        null
+      ],
+      "three/dip/abs2": [
+        [
+          9,
+          305,
+          1,
+          12,
+          0.036201024565043344
+        ],
+        [
+          8,
+          315,
+          0,
+          22,
+          0.7752012873295397
+        ],
+        null
+      ],
+      "three/dip/abs2_dna": [
+        [
+          10,
+          304,
+          1,
+          12,
+          0.036201024565043344
+        ],
+        [
+          9,
+          314,
+          0,
+          22,
+          0.7752012873295397
+        ],
+        null
+      ],
+      "three/dip/median": [
+        [
+          159,
+          155,
+          8,
+          5,
+          0.34513436466444136
+        ],
+        [
+          160,
+          163,
+          9,
+          13,
+          0.6310456790044587
+        ],
+        null
+      ],
+      "three/allref/gt2": [
+        null,
+        [
+          4,
+          319,
+          0,
+          22,
+          0.9515617562893122
+        ],
+        null
+      ],
+      "three/allref/abs2": [
+        null,
+        [
+          4,
+          319,
+          0,
+          22,
+          0.9515617562893122
+        ],
+        null
+      ],
+      "three/allref/abs2_dna": [
+        null,
+        [
+          5,
+          318,
+          0,
+          22,
+          0.9515617562893122
+        ],
+        null
+      ],
+      "three/allref/median": [
+        [
+          159,
+          155,
+          8,
+          5,
+          0.34513436466444136
+        ],
+        [
+          160,
+          163,
+          9,
+          13,
+          0.6310456790044587
+        ],
+        null
+      ],
+      "cnaesq/raw/gt2": [
+        [
+          249,
+          65,
+          13,
+          0,
+          0.09672751751914888
+        ],
+        [
+          253,
+          70,
+          17,
+          5,
+          0.8927809256586645
+        ],
+        null
+      ],
+      "cnaesq/raw/abs2": [
+        [
+          249,
+          65,
+          13,
+          0,
+          0.09672751751914888
+        ],
+        [
+          253,
+          70,
+          17,
+          5,
+          0.8927809256586645
+        ],
+        null
+      ],
+      "cnaesq/raw/abs2_dna": [
+        [
+          249,
+          65,
+          13,
+          0,
+          0.09672751751914888
+        ],
+        [
+          253,
+          70,
+          17,
+          5,
+          0.8927809256586645
+        ],
+        null
+      ],
+      "cnaesq/raw/median": [
+        [
+          159,
+          155,
+          8,
+          5,
+          0.34513436466444136
+        ],
+        [
+          160,
+          163,
+          9,
+          13,
+          0.6310456790044587
+        ],
+        null
+      ],
+      "cnaesq/dip/gt2": [
+        [
+          9,
+          305,
+          1,
+          12,
+          0.036201024565043344
+        ],
+        [
+          8,
+          315,
+          0,
+          22,
+          0.7752012873295397
+        ],
+        null
+      ],
+      "cnaesq/dip/abs2": [
+        [
+          9,
+          305,
+          1,
+          12,
+          0.036201024565043344
+        ],
+        [
+          8,
+          315,
+          0,
+          22,
+          0.7752012873295397
+        ],
+        null
+      ],
+      "cnaesq/dip/abs2_dna": [
+        [
+          10,
+          304,
+          1,
+          12,
+          0.036201024565043344
+        ],
+        [
+          9,
+          314,
+          0,
+          22,
+          0.7752012873295397
+        ],
+        null
+      ],
+      "cnaesq/dip/median": [
+        [
+          159,
+          155,
+          8,
+          5,
+          0.34513436466444136
+        ],
+        [
+          160,
+          163,
+          9,
+          13,
+          0.6310456790044587
+        ],
+        null
+      ],
+      "cnaesq/allref/gt2": [
+        null,
+        [
+          4,
+          319,
+          0,
+          22,
+          0.9515617562893122
+        ],
+        null
+      ],
+      "cnaesq/allref/abs2": [
+        null,
+        [
+          4,
+          319,
+          0,
+          22,
+          0.9515617562893122
+        ],
+        null
+      ],
+      "cnaesq/allref/abs2_dna": [
+        null,
+        [
+          5,
+          318,
+          0,
+          22,
+          0.9515617562893122
+        ],
+        null
+      ],
+      "cnaesq/allref/median": [
+        [
+          159,
+          155,
+          8,
+          5,
+          0.34513436466444136
+        ],
+        [
+          160,
+          163,
+          9,
+          13,
+          0.6310456790044587
+        ],
+        null
+      ]
+    }
+  },
+  {
+    "study": "thca_tcga_pan_can_atlas_2018",
+    "statuses": {
+      "OS_STATUS": {
+        "0:LIVING": 483,
+        "1:DECEASED": 16
+      },
+      "DFS_STATUS": {
+        "0:DiseaseFree": 329,
+        "1:Recurred/Progressed": 25
+      },
+      "PFS_STATUS": {
+        "0:CENSORED": 448,
+        "1:PROGRESSION": 51
+      }
+    },
+    "counts": {
+      "raw": 498,
+      "dip": 498,
+      "allref": 498,
+      "normal": 498,
+      "mut": 0,
+      "all": 500,
+      "cnaesq": 482,
+      "three": 480,
+      "OS_STATUS": 499,
+      "OS_MONTHS": 499,
+      "DFS_STATUS": 354,
+      "DFS_MONTHS": 354,
+      "PFS_STATUS": 499,
+      "PFS_MONTHS": 499,
+      "HOMDEL": 0,
+      "AMP": 0
+    },
+    "sources": {
+      "raw": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna/molecular-data?sampleListId=thca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "d0f1f4eda3810c3447e1723e2bd22efd3262b1087f6c8d948892d172f9d1a82e",
+        "bytes": 178947
+      },
+      "dip": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna_median_Zscores/molecular-data?sampleListId=thca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "0304df512b828de86fa13ce26176f411a522b9989cdcf57334734fbdcc36eb67",
+        "bytes": 186593
+      },
+      "allref": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna_median_all_sample_Zscores/molecular-data?sampleListId=thca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "74d8e9dd4bd882b0fe055a2fa05106d8f78fde9a08ec9aebfb1e4d109a88d858",
+        "bytes": 191948
+      },
+      "normal": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna_median_all_sample_ref_normal_Zscores/molecular-data?sampleListId=thca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "58e15de1ee3f9d192e054847d8b10a2272d83a29428ddfd35cba50e1cb12396d",
+        "bytes": 197630
+      },
+      "mut": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pan_can_atlas_2018_mutations/mutations?sampleListId=thca_tcga_pan_can_atlas_2018_sequenced&entrezGeneId=6366&projection=SUMMARY",
+        "sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "all": {
+        "source": "https://www.cbioportal.org/api/sample-lists/thca_tcga_pan_can_atlas_2018_all/sample-ids",
+        "sha": "7b6b6ccd3f1a31952e2c5404beb595f9e78f7ca6a5a7d061f7802f5022bc9582",
+        "bytes": 9001
+      },
+      "cnaesq": {
+        "source": "https://www.cbioportal.org/api/sample-lists/thca_tcga_pan_can_atlas_2018_cnaseq/sample-ids",
+        "sha": "4ce984a660805962d34046a1498c1f2198a1adbc15eaff168fc78096f5fcacc9",
+        "bytes": 8677
+      },
+      "three": {
+        "source": "https://www.cbioportal.org/api/sample-lists/thca_tcga_pan_can_atlas_2018_3way_complete/sample-ids",
+        "sha": "e21ea643856354e3ddede7fd9f7f2364cb9320c0978a8fcb322fe8db6daf8ae2",
+        "bytes": 8641
+      },
+      "OS_STATUS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=PATIENT&attributeId=OS_STATUS&projection=SUMMARY&pageSize=30000",
+        "sha": "d1cd1c1f2d46bf8c1a3afc48abfc9f7be497f9bf21053284a95b35b10946272a",
+        "bytes": 99833
+      },
+      "OS_MONTHS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=PATIENT&attributeId=OS_MONTHS&projection=SUMMARY&pageSize=30000",
+        "sha": "b97fc2ec63339fb2e4f3e596bba0719620828ac39e5277d8a791296b7bb7de73",
+        "bytes": 101240
+      },
+      "DFS_STATUS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=PATIENT&attributeId=DFS_STATUS&projection=SUMMARY&pageSize=30000",
+        "sha": "d66b5f4cc650357b5c45e714b95861ee1b64c15fc89f1ec341368591426ea086",
+        "bytes": 73125
+      },
+      "DFS_MONTHS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=PATIENT&attributeId=DFS_MONTHS&projection=SUMMARY&pageSize=30000",
+        "sha": "541393e62ef2795e8439c27d0eaddfd9624b35644a7a5cff96e7d936671ec2ff",
+        "bytes": 72173
+      },
+      "PFS_STATUS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=PATIENT&attributeId=PFS_STATUS&projection=SUMMARY&pageSize=30000",
+        "sha": "106937959796070743fc84bfb4ccedf4d5e538f8a30e060ef34e1222fa13b40c",
+        "bytes": 101451
+      },
+      "PFS_MONTHS": {
+        "source": "https://www.cbioportal.org/api/studies/thca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=PATIENT&attributeId=PFS_MONTHS&projection=SUMMARY&pageSize=30000",
+        "sha": "249e984b9df2ea358c59590becefa36a179a044dd4b83d53c5736e2a4def65c1",
+        "bytes": 101741
+      },
+      "HOMDEL": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pan_can_atlas_2018_gistic/discrete-copy-number/fetch?alterationType=HOMDEL&projection=SUMMARY",
+        "sha": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "bytes": 3
+      },
+      "AMP": {
+        "source": "https://www.cbioportal.org/api/molecular-profiles/thca_tcga_pan_can_atlas_2018_gistic/discrete-copy-number/fetch?alterationType=AMP&projection=SUMMARY",
+        "sha": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "bytes": 3
+      }
+    },
+    "tests": {
+      "all/raw/gt2": [
+        [
+          396,
+          101,
+          16,
+          0,
+          0.05558068601789644
+        ],
+        [
+          289,
+          63,
+          21,
+          4,
+          0.8298739646180129
+        ],
+        [
+          396,
+          101,
+          42,
+          9,
+          0.7081320099146793
+        ]
+      ],
+      "all/raw/abs2": [
+        [
+          396,
+          101,
+          16,
+          0,
+          0.05558068601789644
+        ],
+        [
+          289,
+          63,
+          21,
+          4,
+          0.8298739646180129
+        ],
+        [
+          396,
+          101,
+          42,
+          9,
+          0.7081320099146793
+        ]
+      ],
+      "all/raw/abs2_dna": [
+        [
+          396,
+          101,
+          16,
+          0,
+          0.05558068601789644
+        ],
+        [
+          289,
+          63,
+          21,
+          4,
+          0.8298739646180129
+        ],
+        [
+          396,
+          101,
+          42,
+          9,
+          0.7081320099146793
+        ]
+      ],
+      "all/raw/median": [
+        [
+          249,
+          248,
+          10,
+          6,
+          0.2763824777999567
+        ],
+        [
+          184,
+          168,
+          13,
+          12,
+          0.8970973244497662
+        ],
+        [
+          249,
+          248,
+          23,
+          28,
+          0.43579761284349594
+        ]
+      ],
+      "all/dip/gt2": [
+        [
+          10,
+          487,
+          1,
+          15,
+          0.0386585700057789
+        ],
+        [
+          6,
+          346,
+          0,
+          25,
+          0.5379480691986277
+        ],
+        [
+          10,
+          487,
+          0,
+          51,
+          0.3747677546775352
+        ]
+      ],
+      "all/dip/abs2": [
+        [
+          10,
+          487,
+          1,
+          15,
+          0.0386585700057789
+        ],
+        [
+          6,
+          346,
+          0,
+          25,
+          0.5379480691986277
+        ],
+        [
+          10,
+          487,
+          0,
+          51,
+          0.3747677546775352
+        ]
+      ],
+      "all/dip/abs2_dna": [
+        [
+          10,
+          487,
+          1,
+          15,
+          0.0386585700057789
+        ],
+        [
+          6,
+          346,
+          0,
+          25,
+          0.5379480691986277
+        ],
+        [
+          10,
+          487,
+          0,
+          51,
+          0.3747677546775352
+        ]
+      ],
+      "all/dip/median": [
+        [
+          249,
+          248,
+          10,
+          6,
+          0.2763824777999567
+        ],
+        [
+          184,
+          168,
+          13,
+          12,
+          0.8970973244497662
+        ],
+        [
+          249,
+          248,
+          23,
+          28,
+          0.43579761284349594
+        ]
+      ],
+      "all/allref/gt2": [
+        [
+          6,
+          491,
+          1,
+          15,
+          0.002196017564282171
+        ],
+        [
+          4,
+          348,
+          0,
+          25,
+          0.6406238958043564
+        ],
+        [
+          6,
+          491,
+          0,
+          51,
+          0.5408101665232805
+        ]
+      ],
+      "all/allref/abs2": [
+        [
+          6,
+          491,
+          1,
+          15,
+          0.002196017564282171
+        ],
+        [
+          4,
+          348,
+          0,
+          25,
+          0.6406238958043564
+        ],
+        [
+          6,
+          491,
+          0,
+          51,
+          0.5408101665232805
+        ]
+      ],
+      "all/allref/abs2_dna": [
+        [
+          6,
+          491,
+          1,
+          15,
+          0.002196017564282171
+        ],
+        [
+          4,
+          348,
+          0,
+          25,
+          0.6406238958043564
+        ],
+        [
+          6,
+          491,
+          0,
+          51,
+          0.5408101665232805
+        ]
+      ],
+      "all/allref/median": [
+        [
+          249,
+          248,
+          10,
+          6,
+          0.2763824777999567
+        ],
+        [
+          184,
+          168,
+          13,
+          12,
+          0.8970973244497662
+        ],
+        [
+          249,
+          248,
+          23,
+          28,
+          0.43579761284349594
+        ]
+      ],
+      "all/normal/gt2": [
+        [
+          1,
+          496,
+          0,
+          16,
+          0.936229452737135
+        ],
+        null,
+        [
+          1,
+          496,
+          0,
+          51,
+          0.8433439659944082
+        ]
+      ],
+      "all/normal/abs2": [
+        [
+          376,
+          121,
+          12,
+          4,
+          0.8480734354723573
+        ],
+        [
+          263,
+          89,
+          19,
+          6,
+          0.710997908626599
+        ],
+        [
+          376,
+          121,
+          41,
+          10,
+          0.34016970506298677
+        ]
+      ],
+      "all/normal/abs2_dna": [
+        [
+          376,
+          121,
+          12,
+          4,
+          0.8480734354723573
+        ],
+        [
+          263,
+          89,
+          19,
+          6,
+          0.710997908626599
+        ],
+        [
+          376,
+          121,
+          41,
+          10,
+          0.34016970506298677
+        ]
+      ],
+      "all/normal/median": [
+        [
+          249,
+          248,
+          10,
+          6,
+          0.2763824777999567
+        ],
+        [
+          184,
+          168,
+          13,
+          12,
+          0.8970973244497662
+        ],
+        [
+          249,
+          248,
+          23,
+          28,
+          0.43579761284349594
+        ]
+      ],
+      "rna_only/raw/gt2": [
+        [
+          396,
+          101,
+          16,
+          0,
+          0.05558068601789644
+        ],
+        [
+          289,
+          63,
+          21,
+          4,
+          0.8298739646180129
+        ],
+        [
+          396,
+          101,
+          42,
+          9,
+          0.7081320099146793
+        ]
+      ],
+      "rna_only/raw/abs2": [
+        [
+          396,
+          101,
+          16,
+          0,
+          0.05558068601789644
+        ],
+        [
+          289,
+          63,
+          21,
+          4,
+          0.8298739646180129
+        ],
+        [
+          396,
+          101,
+          42,
+          9,
+          0.7081320099146793
+        ]
+      ],
+      "rna_only/raw/abs2_dna": [
+        [
+          396,
+          101,
+          16,
+          0,
+          0.05558068601789644
+        ],
+        [
+          289,
+          63,
+          21,
+          4,
+          0.8298739646180129
+        ],
+        [
+          396,
+          101,
+          42,
+          9,
+          0.7081320099146793
+        ]
+      ],
+      "rna_only/raw/median": [
+        [
+          249,
+          248,
+          10,
+          6,
+          0.2763824777999567
+        ],
+        [
+          184,
+          168,
+          13,
+          12,
+          0.8970973244497662
+        ],
+        [
+          249,
+          248,
+          23,
+          28,
+          0.43579761284349594
+        ]
+      ],
+      "rna_only/dip/gt2": [
+        [
+          10,
+          487,
+          1,
+          15,
+          0.0386585700057789
+        ],
+        [
+          6,
+          346,
+          0,
+          25,
+          0.5379480691986277
+        ],
+        [
+          10,
+          487,
+          0,
+          51,
+          0.3747677546775352
+        ]
+      ],
+      "rna_only/dip/abs2": [
+        [
+          10,
+          487,
+          1,
+          15,
+          0.0386585700057789
+        ],
+        [
+          6,
+          346,
+          0,
+          25,
+          0.5379480691986277
+        ],
+        [
+          10,
+          487,
+          0,
+          51,
+          0.3747677546775352
+        ]
+      ],
+      "rna_only/dip/abs2_dna": [
+        [
+          10,
+          487,
+          1,
+          15,
+          0.0386585700057789
+        ],
+        [
+          6,
+          346,
+          0,
+          25,
+          0.5379480691986277
+        ],
+        [
+          10,
+          487,
+          0,
+          51,
+          0.3747677546775352
+        ]
+      ],
+      "rna_only/dip/median": [
+        [
+          249,
+          248,
+          10,
+          6,
+          0.2763824777999567
+        ],
+        [
+          184,
+          168,
+          13,
+          12,
+          0.8970973244497662
+        ],
+        [
+          249,
+          248,
+          23,
+          28,
+          0.43579761284349594
+        ]
+      ],
+      "rna_only/allref/gt2": [
+        [
+          6,
+          491,
+          1,
+          15,
+          0.002196017564282171
+        ],
+        [
+          4,
+          348,
+          0,
+          25,
+          0.6406238958043564
+        ],
+        [
+          6,
+          491,
+          0,
+          51,
+          0.5408101665232805
+        ]
+      ],
+      "rna_only/allref/abs2": [
+        [
+          6,
+          491,
+          1,
+          15,
+          0.002196017564282171
+        ],
+        [
+          4,
+          348,
+          0,
+          25,
+          0.6406238958043564
+        ],
+        [
+          6,
+          491,
+          0,
+          51,
+          0.5408101665232805
+        ]
+      ],
+      "rna_only/allref/abs2_dna": [
+        [
+          6,
+          491,
+          1,
+          15,
+          0.002196017564282171
+        ],
+        [
+          4,
+          348,
+          0,
+          25,
+          0.6406238958043564
+        ],
+        [
+          6,
+          491,
+          0,
+          51,
+          0.5408101665232805
+        ]
+      ],
+      "rna_only/allref/median": [
+        [
+          249,
+          248,
+          10,
+          6,
+          0.2763824777999567
+        ],
+        [
+          184,
+          168,
+          13,
+          12,
+          0.8970973244497662
+        ],
+        [
+          249,
+          248,
+          23,
+          28,
+          0.43579761284349594
+        ]
+      ],
+      "rna_only/normal/gt2": [
+        [
+          1,
+          496,
+          0,
+          16,
+          0.936229452737135
+        ],
+        null,
+        [
+          1,
+          496,
+          0,
+          51,
+          0.8433439659944082
+        ]
+      ],
+      "rna_only/normal/abs2": [
+        [
+          376,
+          121,
+          12,
+          4,
+          0.8480734354723573
+        ],
+        [
+          263,
+          89,
+          19,
+          6,
+          0.710997908626599
+        ],
+        [
+          376,
+          121,
+          41,
+          10,
+          0.34016970506298677
+        ]
+      ],
+      "rna_only/normal/abs2_dna": [
+        [
+          376,
+          121,
+          12,
+          4,
+          0.8480734354723573
+        ],
+        [
+          263,
+          89,
+          19,
+          6,
+          0.710997908626599
+        ],
+        [
+          376,
+          121,
+          41,
+          10,
+          0.34016970506298677
+        ]
+      ],
+      "rna_only/normal/median": [
+        [
+          249,
+          248,
+          10,
+          6,
+          0.2763824777999567
+        ],
+        [
+          184,
+          168,
+          13,
+          12,
+          0.8970973244497662
+        ],
+        [
+          249,
+          248,
+          23,
+          28,
+          0.43579761284349594
+        ]
+      ],
+      "three/raw/gt2": [
+        [
+          382,
+          98,
+          14,
+          0,
+          0.07098233431105715
+        ],
+        [
+          282,
+          61,
+          19,
+          4,
+          0.9589337428135699
+        ],
+        [
+          382,
+          98,
+          39,
+          9,
+          0.8262253737917793
+        ]
+      ],
+      "three/raw/abs2": [
+        [
+          382,
+          98,
+          14,
+          0,
+          0.07098233431105715
+        ],
+        [
+          282,
+          61,
+          19,
+          4,
+          0.9589337428135699
+        ],
+        [
+          382,
+          98,
+          39,
+          9,
+          0.8262253737917793
+        ]
+      ],
+      "three/raw/abs2_dna": [
+        [
+          382,
+          98,
+          14,
+          0,
+          0.07098233431105715
+        ],
+        [
+          282,
+          61,
+          19,
+          4,
+          0.9589337428135699
+        ],
+        [
+          382,
+          98,
+          39,
+          9,
+          0.8262253737917793
+        ]
+      ],
+      "three/raw/median": [
+        [
+          242,
+          238,
+          9,
+          5,
+          0.26512394295822217
+        ],
+        [
+          181,
+          162,
+          12,
+          11,
+          0.8867553217817765
+        ],
+        [
+          242,
+          238,
+          22,
+          26,
+          0.4778129796590437
+        ]
+      ],
+      "three/dip/gt2": [
+        [
+          9,
+          471,
+          1,
+          13,
+          0.01725952472119709
+        ],
+        [
+          6,
+          337,
+          0,
+          23,
+          0.5503136470111144
+        ],
+        [
+          9,
+          471,
+          0,
+          48,
+          0.39547068717007083
+        ]
+      ],
+      "three/dip/abs2": [
+        [
+          9,
+          471,
+          1,
+          13,
+          0.01725952472119709
+        ],
+        [
+          6,
+          337,
+          0,
+          23,
+          0.5503136470111144
+        ],
+        [
+          9,
+          471,
+          0,
+          48,
+          0.39547068717007083
+        ]
+      ],
+      "three/dip/abs2_dna": [
+        [
+          9,
+          471,
+          1,
+          13,
+          0.01725952472119709
+        ],
+        [
+          6,
+          337,
+          0,
+          23,
+          0.5503136470111144
+        ],
+        [
+          9,
+          471,
+          0,
+          48,
+          0.39547068717007083
+        ]
+      ],
+      "three/dip/median": [
+        [
+          242,
+          238,
+          9,
+          5,
+          0.26512394295822217
+        ],
+        [
+          181,
+          162,
+          12,
+          11,
+          0.8867553217817765
+        ],
+        [
+          242,
+          238,
+          22,
+          26,
+          0.4778129796590437
+        ]
+      ],
+      "three/allref/gt2": [
+        [
+          5,
+          475,
+          1,
+          13,
+          0.0006193711844454675
+        ],
+        [
+          4,
+          339,
+          0,
+          23,
+          0.6511365717833951
+        ],
+        [
+          5,
+          475,
+          0,
+          48,
+          0.5690654001275048
+        ]
+      ],
+      "three/allref/abs2": [
+        [
+          5,
+          475,
+          1,
+          13,
+          0.0006193711844454675
+        ],
+        [
+          4,
+          339,
+          0,
+          23,
+          0.6511365717833951
+        ],
+        [
+          5,
+          475,
+          0,
+          48,
+          0.5690654001275048
+        ]
+      ],
+      "three/allref/abs2_dna": [
+        [
+          5,
+          475,
+          1,
+          13,
+          0.0006193711844454675
+        ],
+        [
+          4,
+          339,
+          0,
+          23,
+          0.6511365717833951
+        ],
+        [
+          5,
+          475,
+          0,
+          48,
+          0.5690654001275048
+        ]
+      ],
+      "three/allref/median": [
+        [
+          242,
+          238,
+          9,
+          5,
+          0.26512394295822217
+        ],
+        [
+          181,
+          162,
+          12,
+          11,
+          0.8867553217817765
+        ],
+        [
+          242,
+          238,
+          22,
+          26,
+          0.4778129796590437
+        ]
+      ],
+      "three/normal/abs2": [
+        [
+          361,
+          119,
+          11,
+          3,
+          0.8924057004437276
+        ],
+        [
+          255,
+          88,
+          18,
+          5,
+          0.5334520376569482
+        ],
+        [
+          361,
+          119,
+          39,
+          9,
+          0.2703262960619818
+        ]
+      ],
+      "three/normal/abs2_dna": [
+        [
+          361,
+          119,
+          11,
+          3,
+          0.8924057004437276
+        ],
+        [
+          255,
+          88,
+          18,
+          5,
+          0.5334520376569482
+        ],
+        [
+          361,
+          119,
+          39,
+          9,
+          0.2703262960619818
+        ]
+      ],
+      "three/normal/median": [
+        [
+          242,
+          238,
+          9,
+          5,
+          0.26512394295822217
+        ],
+        [
+          181,
+          162,
+          12,
+          11,
+          0.8867553217817765
+        ],
+        [
+          242,
+          238,
+          22,
+          26,
+          0.4778129796590437
+        ]
+      ],
+      "cnaesq/raw/gt2": [
+        [
+          382,
+          98,
+          14,
+          0,
+          0.07098233431105715
+        ],
+        [
+          282,
+          61,
+          19,
+          4,
+          0.9589337428135699
+        ],
+        [
+          382,
+          98,
+          39,
+          9,
+          0.8262253737917793
+        ]
+      ],
+      "cnaesq/raw/abs2": [
+        [
+          382,
+          98,
+          14,
+          0,
+          0.07098233431105715
+        ],
+        [
+          282,
+          61,
+          19,
+          4,
+          0.9589337428135699
+        ],
+        [
+          382,
+          98,
+          39,
+          9,
+          0.8262253737917793
+        ]
+      ],
+      "cnaesq/raw/abs2_dna": [
+        [
+          382,
+          98,
+          14,
+          0,
+          0.07098233431105715
+        ],
+        [
+          282,
+          61,
+          19,
+          4,
+          0.9589337428135699
+        ],
+        [
+          382,
+          98,
+          39,
+          9,
+          0.8262253737917793
+        ]
+      ],
+      "cnaesq/raw/median": [
+        [
+          242,
+          238,
+          9,
+          5,
+          0.26512394295822217
+        ],
+        [
+          181,
+          162,
+          12,
+          11,
+          0.8867553217817765
+        ],
+        [
+          242,
+          238,
+          22,
+          26,
+          0.4778129796590437
+        ]
+      ],
+      "cnaesq/dip/gt2": [
+        [
+          9,
+          471,
+          1,
+          13,
+          0.01725952472119709
+        ],
+        [
+          6,
+          337,
+          0,
+          23,
+          0.5503136470111144
+        ],
+        [
+          9,
+          471,
+          0,
+          48,
+          0.39547068717007083
+        ]
+      ],
+      "cnaesq/dip/abs2": [
+        [
+          9,
+          471,
+          1,
+          13,
+          0.01725952472119709
+        ],
+        [
+          6,
+          337,
+          0,
+          23,
+          0.5503136470111144
+        ],
+        [
+          9,
+          471,
+          0,
+          48,
+          0.39547068717007083
+        ]
+      ],
+      "cnaesq/dip/abs2_dna": [
+        [
+          9,
+          471,
+          1,
+          13,
+          0.01725952472119709
+        ],
+        [
+          6,
+          337,
+          0,
+          23,
+          0.5503136470111144
+        ],
+        [
+          9,
+          471,
+          0,
+          48,
+          0.39547068717007083
+        ]
+      ],
+      "cnaesq/dip/median": [
+        [
+          242,
+          238,
+          9,
+          5,
+          0.26512394295822217
+        ],
+        [
+          181,
+          162,
+          12,
+          11,
+          0.8867553217817765
+        ],
+        [
+          242,
+          238,
+          22,
+          26,
+          0.4778129796590437
+        ]
+      ],
+      "cnaesq/allref/gt2": [
+        [
+          5,
+          475,
+          1,
+          13,
+          0.0006193711844454675
+        ],
+        [
+          4,
+          339,
+          0,
+          23,
+          0.6511365717833951
+        ],
+        [
+          5,
+          475,
+          0,
+          48,
+          0.5690654001275048
+        ]
+      ],
+      "cnaesq/allref/abs2": [
+        [
+          5,
+          475,
+          1,
+          13,
+          0.0006193711844454675
+        ],
+        [
+          4,
+          339,
+          0,
+          23,
+          0.6511365717833951
+        ],
+        [
+          5,
+          475,
+          0,
+          48,
+          0.5690654001275048
+        ]
+      ],
+      "cnaesq/allref/abs2_dna": [
+        [
+          5,
+          475,
+          1,
+          13,
+          0.0006193711844454675
+        ],
+        [
+          4,
+          339,
+          0,
+          23,
+          0.6511365717833951
+        ],
+        [
+          5,
+          475,
+          0,
+          48,
+          0.5690654001275048
+        ]
+      ],
+      "cnaesq/allref/median": [
+        [
+          242,
+          238,
+          9,
+          5,
+          0.26512394295822217
+        ],
+        [
+          181,
+          162,
+          12,
+          11,
+          0.8867553217817765
+        ],
+        [
+          242,
+          238,
+          22,
+          26,
+          0.4778129796590437
+        ]
+      ],
+      "cnaesq/normal/abs2": [
+        [
+          361,
+          119,
+          11,
+          3,
+          0.8924057004437276
+        ],
+        [
+          255,
+          88,
+          18,
+          5,
+          0.5334520376569482
+        ],
+        [
+          361,
+          119,
+          39,
+          9,
+          0.2703262960619818
+        ]
+      ],
+      "cnaesq/normal/abs2_dna": [
+        [
+          361,
+          119,
+          11,
+          3,
+          0.8924057004437276
+        ],
+        [
+          255,
+          88,
+          18,
+          5,
+          0.5334520376569482
+        ],
+        [
+          361,
+          119,
+          39,
+          9,
+          0.2703262960619818
+        ]
+      ],
+      "cnaesq/normal/median": [
+        [
+          242,
+          238,
+          9,
+          5,
+          0.26512394295822217
+        ],
+        [
+          181,
+          162,
+          12,
+          11,
+          0.8867553217817765
+        ],
+        [
+          242,
+          238,
+          22,
+          26,
+          0.4778129796590437
+        ]
+      ]
+    }
+  }
+]

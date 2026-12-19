@@ -1,0 +1,512 @@
+{
+  "GSE33630": {
+    "probe_source": {
+      "url": "https://raw.githubusercontent.com/lorainelab/affyprobesetsforigb/master/data/HG-U133_Plus_2.probe_tab.gz",
+      "compressed_bytes": 10362366,
+      "sha256": "2554bd43ceeccde930d82da60a8346f4f8944affcf73120e2e36d751e5049304",
+      "sets": 54613,
+      "cells_used": 603158
+    },
+    "matrix_source": {
+      "source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE33nnn/GSE33630/matrix/GSE33630_series_matrix.txt.gz",
+      "bytes": 31398276,
+      "sha256": "5934e01a1c2a600d8ce7f318c6d75954161b7d58ad37777314408968787c3537",
+      "series": [
+        [
+          "!Series_title",
+          "Normal thyrocytes vs papillary vs anaplastic thyroid carcinomas"
+        ],
+        [
+          "!Series_pubmed_id",
+          "22266856"
+        ],
+        [
+          "!Series_pubmed_id",
+          "22828612"
+        ],
+        [
+          "!Series_summary",
+          "We profiled the gene expression of 11 anaplastic thyroid carcinomas (ATC), 49 papillary thyroid carcinomas (PTC) and 45 normal thyroids (N)"
+        ],
+        [
+          "!Series_overall_design",
+          "We hibridized a series of anaplastic thyroid carcinomas (ATC) and papillary thyroid carcinomas (PTC) onto Affymetrix U133 Plus 2.0 arrays. ATCs were obtained from different hospitals in France and Belgium. Paired RNA samples of PTCs and non-tumoral thyroid tissues were obtained from Ukraine via the Chernobyl Tissue Bank (www.chernobyltissuebank.com). Diagnoses were confirmed by the members of the International Pathology Panel of the Chernobyl Tissue Bank."
+        ]
+      ]
+    },
+    "samples": [
+      {
+        "gsm": "GSM831760",
+        "name": "103T",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM831nnn/GSM831760/suppl/GSM831760_130T_Plus.CEL.gz",
+        "file_sha": "be368036835382cb7e07e9658e6e8670289d2eff1f1fe5e6e0cd52c7c2e6512e",
+        "header_name": "130T Plus"
+      },
+      {
+        "gsm": "GSM831769",
+        "name": "130T",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM831nnn/GSM831769/suppl/GSM831769_103T_Plus.CEL.gz",
+        "file_sha": "549c68b74ffe30de33040f758a5469993181ec2b1ce7b8aacb884e78f2bd7d22",
+        "header_name": "103T Plus"
+      },
+      {
+        "gsm": "GSM831776",
+        "name": "145T",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM831nnn/GSM831776/suppl/GSM831776_145T_Plus.CEL.gz",
+        "file_sha": "bfc27210c24f1d90700638429303f7580e58bbb9443ae52795a83064d91ad110",
+        "header_name": "145T Plus"
+      },
+      {
+        "gsm": "GSM831777",
+        "name": "147T",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM831nnn/GSM831777/suppl/GSM831777_147T_Plus.CEL.gz",
+        "file_sha": "576d0418c8d39ddf0c33d953130e8aeb40b5a4abe71e00e2397fae8aa2f09bf9",
+        "header_name": "147T Plus"
+      },
+      {
+        "gsm": "GSM831790",
+        "name": "501T",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM831nnn/GSM831790/suppl/GSM831790_501T_48_Plus.CEL.gz",
+        "file_sha": "4ff2a462b543e87eef722cfa3b75c3e64cf1e04ca974d248c54e4d70d19d113f",
+        "header_name": "501T 48 Plus"
+      },
+      {
+        "gsm": "GSM831846",
+        "name": "758N",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM831nnn/GSM831846/suppl/GSM831846_758N_33_Plus.CEL.gz",
+        "file_sha": "3028e74ce2e61e70f61bc1d78ffdfd724d6ec1b47b70565696ab31152fdd9981",
+        "header_name": "758N 33 Plus"
+      },
+      {
+        "gsm": "GSM831848",
+        "name": "886N",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM831nnn/GSM831848/suppl/GSM831848_886N_37_Plus.CEL.gz",
+        "file_sha": "49a0b243738c6b664364234f1d489a3c7a05deaebab3abcba9f27abc125db9e1",
+        "header_name": "886N 37 Plus"
+      },
+      {
+        "gsm": "GSM831849",
+        "name": "905N",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM831nnn/GSM831849/suppl/GSM831849_905N_39_Plus.CEL.gz",
+        "file_sha": "a73d799bb0765d9d91d651e36b19df564378355106e003ab1bbe665c81f558eb",
+        "header_name": "905N 39 Plus"
+      }
+    ],
+    "registered_matrix_by_linked_cel": [
+      [
+        0.005688627191188752,
+        0.9282290786453306,
+        0.24475750946064906,
+        0.15026990323264278,
+        -0.17056370911952148,
+        -0.2271840276892473,
+        -0.3254300210590019,
+        -0.26468585294453184
+      ],
+      [
+        0.8755844821791892,
+        0.11786364389049567,
+        0.1084347852241036,
+        -0.2980914704495613,
+        0.4310402667328974,
+        -0.4402089990279398,
+        -0.503685301548502,
+        -0.40215387889301146
+      ],
+      [
+        -0.007875055154832142,
+        0.18634997151611557,
+        0.9065291110346121,
+        -0.06691561590954975,
+        -0.15063806424580894,
+        -0.1312620250812506,
+        -0.2659001293037976,
+        -0.16750781591699274
+      ],
+      [
+        -0.3249714770918448,
+        0.13741837487529174,
+        -0.04819724159706082,
+        0.9356527357385136,
+        0.03452602283841652,
+        -0.28398704177964,
+        0.027989145439362317,
+        -0.37040781164388237
+      ],
+      [
+        0.499057865541922,
+        -0.09565120090194955,
+        -0.08527944763622053,
+        0.0948379009135884,
+        0.8964361541579192,
+        -0.5707464322770082,
+        -0.40244206903794266,
+        -0.5851636648276018
+      ],
+      [
+        -0.4561048179944417,
+        -0.29140017579507416,
+        -0.196242909961444,
+        -0.3008544861407596,
+        -0.5222217390628169,
+        0.9349863687594924,
+        0.20905876754744465,
+        0.7039721545751528
+      ],
+      [
+        -0.44265494327286714,
+        -0.40860251459097646,
+        -0.3807552428594794,
+        -0.03580945424045251,
+        -0.3201009585977141,
+        0.17970138617395373,
+        0.9129822965544165,
+        0.23811696450571992
+      ],
+      [
+        -0.4026707471194533,
+        -0.29576852063266934,
+        -0.20985729305167883,
+        -0.3706025339847954,
+        -0.527935896786768,
+        0.6804585583918272,
+        0.24406256216038724,
+        0.9508988849858055
+      ]
+    ],
+    "matrix_831760_minus_831769_vs_linked_cel_same_order": {
+      "pearson": -0.8845415614939381,
+      "spearman": -0.8575053938538914,
+      "direction_agreement": 0.15772801347664475
+    },
+    "aligned_probeset_log2_scale_median": 5.5520476599999995
+  },
+  "GSE29265": {
+    "probe_source": {
+      "url": "https://raw.githubusercontent.com/lorainelab/affyprobesetsforigb/master/data/HG-U133_Plus_2.probe_tab.gz",
+      "compressed_bytes": 10362366,
+      "sha256": "2554bd43ceeccde930d82da60a8346f4f8944affcf73120e2e36d751e5049304",
+      "sets": 54613,
+      "cells_used": 603158
+    },
+    "matrix_source": {
+      "source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29265/matrix/GSE29265_series_matrix.txt.gz",
+      "bytes": 14810448,
+      "sha256": "7d831f66432b98a426c733e0243e723d4ef2e58a995da4486c28c2c61cd880fd",
+      "series": [
+        [
+          "!Series_title",
+          "Sporadic vs. Post-Chernobyl Papillary vs. Anaplastic Thyroid Cancers"
+        ],
+        [
+          "!Series_summary",
+          "We profiled the gene expression of anaplastic thyroid cancers of Belgian patients."
+        ],
+        [
+          "!Series_summary",
+          "We compared these with the expression profile of a cohort of papillary thyroid tumors both from the Chernobyl Tissues Bank (CTB) and French patients with no history of exposure to radiations, along with their patient-matched healthy adjacent thyroid."
+        ],
+        [
+          "!Series_overall_design",
+          "A group of nine anaplastic thyroid carcinomas (ATCs), together with twenty papillary thyroid carcinomas (PTCs) paired with their respective adjacent tissues (N), were hybridized onto Affymetrix U133 Plus 2.0 arrays. PTCs were obtained from the Ambroise Paré Hospital (Boulogne, France; sporadic PTC, n=10) and from the Chernobyl Tissue Bank (CTB, www.chernobyltissuebank.com) (post-Chernobyl PTC, n=10). ATCs were obtained from the Jules Bordet Institute (Brussels) and the Ambroise Paré Hospital (France)."
+        ]
+      ]
+    },
+    "samples": [
+      {
+        "gsm": "GSM723320",
+        "name": "Anaplastic thyroid carcinoma ATC1",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723320/suppl/GSM723320_ATC1_Plus.CEL.gz",
+        "file_sha": "0cd534fd0a1938111d25698b41a8fa834b8c02532483d4a5e03f3e0d28b1a420",
+        "header_name": "ATC1 Plus"
+      },
+      {
+        "gsm": "GSM723321",
+        "name": "Anaplastic thyroid carcinoma ATC2",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723321/suppl/GSM723321_ATC10_Plus.CEL.gz",
+        "file_sha": "5f5fdd9bebf59bd617e735ef53e2aa205ba13c15159d91ad6f398f3d4f86b36e",
+        "header_name": "ATC10 Plus"
+      },
+      {
+        "gsm": "GSM723322",
+        "name": "Anaplastic thyroid carcinoma ATC3",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723322/suppl/GSM723322_ATC2_Plus.CEL.gz",
+        "file_sha": "e4635fbbcf7d9a0424c5e00342d4c5fea74bd794879cf662705af1d8aeb8f28c",
+        "header_name": "ATC2 Plus"
+      },
+      {
+        "gsm": "GSM723323",
+        "name": "Anaplastic thyroid carcinoma ATC4",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723323/suppl/GSM723323_ATC3_Plus.CEL.gz",
+        "file_sha": "89e0e5d559236bfd10f01e68d45362a71717147c905bd1433945988d2a59863f",
+        "header_name": "ATC3 Plus"
+      },
+      {
+        "gsm": "GSM723324",
+        "name": "Anaplastic thyroid carcinoma ATC5",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723324/suppl/GSM723324_ATC4_Plus.CEL.gz",
+        "file_sha": "d66360f53951b4180148e30b4fc3f40efbd367ab4218a32fc89265825b5f00df",
+        "header_name": "ATC4 Plus"
+      },
+      {
+        "gsm": "GSM723325",
+        "name": "Anaplastic thyroid carcinoma ATC6",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723325/suppl/GSM723325_ATC5_Plus.CEL.gz",
+        "file_sha": "096cd194acd4db98ac853462a819f5cc61a72938ae3facee0a1ffd6de1e9a03c",
+        "header_name": "ATC5 Plus"
+      },
+      {
+        "gsm": "GSM723326",
+        "name": "Anaplastic thyroid carcinoma ATC7",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723326/suppl/GSM723326_ATC6_Plus.CEL.gz",
+        "file_sha": "8a2f5230bf3c8ccb896df4241be7dd9e9d37f313ee246f3c25c04db72746afe5",
+        "header_name": "ATC6 Plus"
+      },
+      {
+        "gsm": "GSM723327",
+        "name": "Anaplastic thyroid carcinoma ATC8",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723327/suppl/GSM723327_ATC7_Plus.CEL.gz",
+        "file_sha": "e3a728371efc34d878c4b3a16e80cabaf48704b279bbc3d7072271205fa62e5e",
+        "header_name": "ATC7 Plus"
+      },
+      {
+        "gsm": "GSM723328",
+        "name": "Anaplastic thyroid carcinoma ATC10",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723328/suppl/GSM723328_ATC8_Plus.CEL.gz",
+        "file_sha": "8c5c6ba3663fab552303bf78c3a7d90988523b24d2d9dd3fbcfe792541dea4fc",
+        "header_name": "ATC8 Plus"
+      },
+      {
+        "gsm": "GSM723329",
+        "name": "Patient-matched non-tumor control NPTC6",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723329/suppl/GSM723329_NPTC6_Plus.CEL.gz",
+        "file_sha": "4a6d851c6395c5eff5e4b9e06d0fa15b43ed9bcd5e3a57fa22b0f7218cbc6dbd",
+        "header_name": "NPTC6 Plus"
+      },
+      {
+        "gsm": "GSM723342",
+        "name": "Papillary thyroid carcinoma PTC9",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723342/suppl/GSM723342_PTC9_Plus.CEL.gz",
+        "file_sha": "abbfa57d64ead50b548fc35d33568b109efe33163fb515ec3f8397e4647f4edc",
+        "header_name": "PTC9 Plus"
+      },
+      {
+        "gsm": "GSM723362",
+        "name": "Papillary thyroid carcinoma S423T",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723362/suppl/GSM723362_S423T_Plus.CEL.gz",
+        "file_sha": "1e653e5e861810b958523cd3127793436704e7360448ce6f372bdafdb319453e",
+        "header_name": "S423T Plus"
+      },
+      {
+        "gsm": "GSM723363",
+        "name": "Patient-matched non-tumor control S425N",
+        "file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM723nnn/GSM723363/suppl/GSM723363_S425N_Plus.CEL.gz",
+        "file_sha": "7d323a71ea0974d5fd09d9ddeb58172a56172f67fa15d81121e9eb5a9045f02b",
+        "header_name": "S425N Plus"
+      }
+    ],
+    "registered_matrix_by_linked_cel": [
+      [
+        0.9477104939028438,
+        -0.051836724908166446,
+        -0.1413464766562889,
+        -0.1437885755542944,
+        0.04598005405091954,
+        -0.15148541581077252,
+        -0.14021867671296784,
+        0.04731059776014957,
+        -0.02240529999222953,
+        -0.16480712030801153,
+        -0.12457526099169539,
+        -0.08529790572186685,
+        -0.24126781053057192
+      ],
+      [
+        -0.0644003813284619,
+        0.9434244003426747,
+        -0.3100450962062201,
+        -0.37146483435223954,
+        0.09870270341628767,
+        0.03908858776947419,
+        -0.20750925297863923,
+        0.3764741349163019,
+        0.43574957594179664,
+        -0.2716664100970506,
+        -0.3239143293900528,
+        -0.33432512748368665,
+        -0.3558209754708003
+      ],
+      [
+        -0.1490309250781631,
+        -0.30135446325885956,
+        0.8752406964584019,
+        0.019752078843184383,
+        0.19495788422006713,
+        0.02027762475648259,
+        0.0460430480047091,
+        -0.2623424231681976,
+        -0.3007528323231635,
+        0.03129585323501078,
+        0.05955601357562773,
+        0.03463814824696891,
+        0.03008972902721957
+      ],
+      [
+        -0.1425137281033351,
+        -0.45912977487256473,
+        0.08764554500428003,
+        0.8524109951906621,
+        -0.2888241730941478,
+        0.19030154332721008,
+        0.04251489038763937,
+        -0.5431128932994839,
+        -0.48373553767823907,
+        0.2639008850179323,
+        0.18270458633854883,
+        0.08393594308395798,
+        0.5056918727693887
+      ],
+      [
+        0.0353340177630868,
+        0.12188937680459627,
+        0.15188881714989133,
+        -0.27081684544894497,
+        0.9116670143234792,
+        0.09205437535645614,
+        -0.33151709057606343,
+        0.18445348520874086,
+        0.13346068087886515,
+        -0.33068577857574494,
+        -0.27567782683904374,
+        -0.2939465047574237,
+        -0.37306482273018376
+      ],
+      [
+        -0.14313772063163926,
+        0.054288875489272866,
+        -0.00880602053037062,
+        0.17775201781986494,
+        0.06308558828129483,
+        0.9449200929404887,
+        -0.33857595197981977,
+        -0.23983819237131423,
+        -0.1549963990580748,
+        -0.11507740359150273,
+        -0.1675463509899261,
+        -0.34311689543064094,
+        0.1299114411688133
+      ],
+      [
+        -0.1400459190003964,
+        -0.19470229501621714,
+        0.03216264383755799,
+        0.008399322032486375,
+        -0.3109181484417753,
+        -0.36458462454773,
+        0.9158551241342762,
+        -0.12851629017043215,
+        -0.13490603480257576,
+        0.09425398362550357,
+        0.0915116137166891,
+        0.25975314393963445,
+        0.10250377084435303
+      ],
+      [
+        0.03469406808849773,
+        0.38593807173358824,
+        -0.2979780142549954,
+        -0.45806687985038624,
+        0.1641953068533181,
+        -0.24115324407211505,
+        -0.1624336129628359,
+        0.9341843758682911,
+        0.6337639158783176,
+        -0.36338858640904964,
+        -0.32960063328908495,
+        -0.253446423516504,
+        -0.5537283406931254
+      ],
+      [
+        -0.03789348547688223,
+        0.4524980851818021,
+        -0.34809657764912155,
+        -0.38980904937136274,
+        0.1041194314176191,
+        -0.16103473316858688,
+        -0.1826781596550876,
+        0.6319430320542855,
+        0.9432112833629117,
+        -0.3707104436269298,
+        -0.4150269716023684,
+        -0.3087994192674456,
+        -0.4552647453170688
+      ],
+      [
+        -0.16268478200429282,
+        -0.3067511679274615,
+        0.12943896124013482,
+        0.18529390236286214,
+        -0.28596133630028103,
+        -0.1745380107263354,
+        0.14969449025264267,
+        -0.35566422564948924,
+        -0.4018253325471603,
+        0.8670935975078323,
+        0.3187592608450879,
+        0.08636962701331763,
+        0.4219305831786515
+      ],
+      [
+        -0.12066439910082419,
+        -0.32714891918308714,
+        0.1510827459263159,
+        0.07847811951865544,
+        -0.1936247487796839,
+        -0.20301111380270068,
+        0.13966670872819048,
+        -0.29266729184175727,
+        -0.40768492227271286,
+        0.25015941900953964,
+        0.9204093513353975,
+        0.4626020188445008,
+        0.04270818516069859
+      ],
+      [
+        -0.0685743517074495,
+        -0.327456716091594,
+        0.06549137173953105,
+        0.014446440604952135,
+        -0.23986096152333047,
+        -0.3672024092131366,
+        0.27343400606436985,
+        -0.20766994481042264,
+        -0.2661633391741769,
+        0.029492639418925794,
+        0.4180754348309127,
+        0.9470768280903175,
+        0.09629027227644527
+      ],
+      [
+        -0.23258303038320288,
+        -0.37222853013664653,
+        0.10541552424345045,
+        0.42291342114041736,
+        -0.33759092071536867,
+        0.1237815750620276,
+        0.1483659048039406,
+        -0.5717458404966894,
+        -0.47541891700218925,
+        0.43039275033895613,
+        0.09287695155392232,
+        0.15288727316147535,
+        0.9114660010566809
+      ]
+    ],
+    "matrix_723321_minus_723322_vs_linked_cel_same_order": {
+      "pearson": 0.9302911801297995,
+      "spearman": 0.9102253098681463,
+      "direction_agreement": 0.7452804277369857
+    },
+    "aligned_probeset_log2_scale_median": 4.285056824
+  }
+}
