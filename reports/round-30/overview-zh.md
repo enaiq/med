@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [TransCell 交叉验证](transcell-cross-validation-audit/report-zh.md) | 突变基准先用全样本标签筛特征，再切测试折；六类基准公开脚本在各折继续训练同一编码器。 |
+| [脑淀粉样血管病诊断](caa-boston2-reference/report-zh.md) | 同文 CT 高风险分级由全样本重建 21 人，112 人子集图反推 28 人；另复得随访分母及尸检区间。 |
 
 ## 证据边界
 

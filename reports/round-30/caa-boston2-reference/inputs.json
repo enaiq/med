@@ -1,0 +1,35 @@
+{
+  "china2025": {
+    "all_ct": 212,
+    "swi_subset": 112,
+    "swi_possible_or_no": 71,
+    "swi_probable": 41,
+    "ct_low": {"n": 118, "sah": 0, "flp": 0},
+    "ct_mid_high": {"n": 94, "sah": 61, "flp": 54},
+    "table1_hypertension_nonprobable": {"n": 71, "count": 43, "published": "60.0", "other_count": 15, "other_n": 41, "quoted_p": 0.014},
+    "roc_a": {"threshold":"CT high vs intermediate/low","reference":"MRI probable vs possible/no","sensitivity":"58.54","specificity":"94.37","lr_plus":10.39,"lr_minus":0.44,"auc":"0.735"},
+    "roc_b": {"threshold":"CT high/intermediate vs low","reference":"MRI probable/possible vs no","sensitivity":"46.55","specificity":"98.15","lr_plus":25.14,"lr_minus":0.54,"auc":"0.739"},
+    "followup_90d_score_0_to_6_percent": {
+      "low": ["29.17","28.13","17.71","10.42","7.29","6.25","1.04"],
+      "medium": ["30.51","22.03","16.95","10.17","5.08","8.47","6.78"],
+      "high": ["23.81","4.76","4.76","19.05","9.52","23.81","14.29"]
+    },
+    "high_outcome_text_two_values": ["47.26","47.62"],
+    "unadjusted_high_outcome_or": {"or":4.510,"ci":[1.737,11.714],"p":0.002},
+    "adjusted_high_outcome_or": {"or":3.578,"ci":[1.099,11.656],"p":0.034}
+  },
+  "boston2022": {
+    "full_sample":341,"full_sample_caa":243,"autopsy_sample":150,
+    "printed_derived_probable_v2": ["74.8","84.6"],
+    "printed_derived_positive_denominator":107,
+    "printed_autopsy_v1_probable": ["64.5","95.0"],
+    "printed_autopsy_v2_probable": ["74.5","95.0"],
+    "printed_autopsy_v2_possible_or_probable": ["88.2","70.0"],
+    "printed_autopsy_ich_v2_probable": ["90.2","92.9"],
+    "printed_autopsy_non_ich_v2_probable": ["55.1","96.2"],
+    "autopsy_ich_n":75,"autopsy_non_ich_n":75,
+    "autopsy_probable_sens_int":[65.4,82.4],
+    "derivation_probable_sens_int":[65.4,82.7],
+    "china_consensus_cited_autopsy":[64.5,74.5,95.0]
+  }
+}
