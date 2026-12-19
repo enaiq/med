@@ -46,6 +46,10 @@ OPENBLAS_NUM_THREADS=1 python verify.py | cmp - results.json
 OPENBLAS_NUM_THREADS=1 python verify.py --source-dir /path/to/frozen-sources | cmp - results.json
 ```
 
+## 补件
+
+[图 S22 图像对象核对](image-addendum-zh.md)定位两个不同算法在同一分辨率共用一幅原图。
+
 ## 证据边界
 
 两个发布包足以确认公开实现与发表方法的差异，但无法确认历史运行所用的内部代码或发布代码对图中 ARI 的影响。BioCode 示例输出 151676 的完整参数评分表，未显示自动依据最大 ARI 选择参数；该网格是否、怎样用于主图，尚需作者提供最终配置与留出规则，不能仅因标签列被载入就认定其进入梯度。图 4E 图例或正文均可能是错误来源，像素复核只定位矛盾；0.028 的 log-rank P 本身不提供关联方向，也未重估原 TCGA 模型、危险比、阈值或个体结局。本报告不推断动机。
