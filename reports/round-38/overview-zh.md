@@ -7,6 +7,7 @@
 | [强化降压与痴呆](bp-dementia-endpoint-trace/report-zh.md) | 核对 SPRINT-MIND 独立终点、CRHCP 图 3b 标签、补表 Wald 口径与疾控转载周/月。 |
 | [全国儿童肿瘤监测](pediatric-cancer-surveillance/report-zh.md) | 核对模型估计、质控样本、地区缺口及生存率差值。 |
 | [鼻咽癌免疫联合治疗](npc-jupiter-captain-provenance/report-zh.md) | 复核 CACA 挂引、JUPITER-02 人群分层、截止时点和登记描述。 |
+| [鼻咽癌预后图表](npc-forest-and-covariate-audit/report-zh.md) | 复核 S8 协变量印刷块、pDC 置信线和条件事件数下限。 |
 
 ## 证据边界
 
