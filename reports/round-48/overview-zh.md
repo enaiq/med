@@ -9,6 +9,7 @@
 | [胃癌 PCIF1 生存分析](pcif1-acrg-survival-cutpoint-audit/report-zh.md) | 公开队列复现多变量图 15/16 项；把择点放回置换后，P 由约 .009 变为 .077。 |
 | [免疫治疗表达证据](melanoma-immunotherapy-provenance/REPORT.md) | 同一 590 例联合行与来源各队列同时加权；复核原码筛选列与治疗前后受试者重合。 |
 | [叶酸、同型半胱氨酸与认知](vitamins-homocysteine-cognition/report-zh.md) | 核对发表的暴露组可行性、认知变化标准差及同一试验的重复计权。 |
+| [尤文肉瘤表达谱系](ewing-lineage/report-zh.md) | 外验母档包含全部 62 个训练登录项；追溯转移芯片复用与普通肌肉对照。 |
 
 ## 证据边界
 
