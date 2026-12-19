@@ -1,0 +1,42 @@
+{
+  "scope": "Publication versions, public aggregate data, and same-GBD and downstream controls.",
+  "raw_snapshots": {
+    "modprev2024.html": {
+      "url": "https://castjournals.cast.org.cn/joweb/xdyfyx/CN/1240375275251356120",
+      "sha256": "020977c8c213918cfba8e46cb120755fb1fcdafe737988e56f4180cfc5415905",
+      "loci": ["bilingual abstract", "§1.2.1", "§1.2.3", "§2.1", "§2.4", "§2.5", "Tables 1–2", "Figures 1, 3–5"]
+    },
+    "modprev2024.pdf": {
+      "url": "https://castjournals.cast.org.cn/joweb/xdyfyx/CN/PDF/1240375275251356120",
+      "alternate": "https://castjournals.cast.org.cn/joweb/xdyfyx/CN/PDF/10.20043/j.cnki.MPM.202401015",
+      "sha256": "607456e35daf2a276f3299e5bb35f591ec7e1bb641bd81560b1b402a77e222e3",
+      "bytes": 1594407,
+      "loci": ["p1345 abstracts", "p1346 Methods and §2.1", "p1347 Table 1 and Figure 1", "p1348 text §2.4 and Figure 3", "p1349 Figures 4A–D, Table 2 and §2.5", "p1350 Figure 5"]
+    },
+    "li2026.xml": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12973736/fullTextXML",
+      "sha256": "5877826f08b32139480bcb1ba4e8406e6ebc0aac4ee36dea004c8cef880c843f",
+      "loci": ["Background and reference 18"]
+    }
+  },
+  "comparators": {
+    "Wang_2023": {
+      "doi": "10.1002/cncr.34850",
+      "url": "https://acsjournals.onlinelibrary.wiley.com/doi/10.1002/cncr.34850",
+      "locus": "Table 1 Tobacco row, columns Death/DALY Number and Rate, not Smoking or Secondhand smoke rows",
+      "use": "Same GBD 2019 inputs; independent publication of near-identical statistics including 2019 all-sex mortality lower count"
+    },
+    "Li_2026": {
+      "doi": "10.1186/s13690-026-01848-9",
+      "url": "https://link.springer.com/article/10.1186/s13690-026-01848-9",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1186/s13690-026-01848-9.pdf",
+      "locus": "Background [18]",
+      "use": "Downstream standardized national rates; distinct local outcome in own analyses"
+    },
+    "GBD_2019_risk_basis": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33069327/",
+      "doi": "10.1016/S0140-6736(20)30752-2",
+      "use": "Underlying GBD paper; this package recomputes publication figures, not original GBD individual draws"
+    }
+  }
+}
