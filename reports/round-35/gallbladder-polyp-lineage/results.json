@@ -1,0 +1,290 @@
+{
+  "zhang2020": {
+    "marker_counts": {
+      "table2": [
+        99,
+        111
+      ],
+      "table3": [
+        135,
+        111
+      ]
+    },
+    "n_complete_case_upper": 111,
+    "ml_se_lower_bound": 0.3796631983009996,
+    "table4_rowwise": {
+      "CEA-high": {
+        "display": [
+          2.131,
+          0.864,
+          6.077,
+          8.423,
+          1.547,
+          45.843
+        ],
+        "exp_beta": 8.423285887087802,
+        "Wald": 6.083302522719478,
+        "CI_using_positive_se": [
+          1.548923231240001,
+          45.807141183370106
+        ],
+        "minimum_n_given_largest_rounded_SE": 22,
+        "below_bound": false
+      },
+      "CA19-9-high": {
+        "display": [
+          -2.505,
+          -0.863,
+          8.431,
+          0.082,
+          0.015,
+          0.443
+        ],
+        "exp_beta": 0.08167559798529346,
+        "Wald": 8.425464808551375,
+        "CI_using_positive_se": [
+          0.015048454260582675,
+          0.4432949185836832
+        ],
+        "minimum_n_given_largest_rounded_SE": 22,
+        "below_bound": false
+      },
+      "single": {
+        "display": [
+          -1.087,
+          0.272,
+          15.975,
+          0.337,
+          0.198,
+          0.575
+        ],
+        "exp_beta": 0.33722665767618487,
+        "Wald": 15.970601751730102,
+        "CI_using_positive_se": [
+          0.19787495266453828,
+          0.5747155823215576
+        ],
+        "minimum_n_given_largest_rounded_SE": 216,
+        "below_bound": true
+      },
+      "diameter-11": {
+        "display": [
+          1.307,
+          0.316,
+          17.056,
+          3.694,
+          1.987,
+          6.866
+        ],
+        "exp_beta": 3.695071852189992,
+        "Wald": 17.10712425893286,
+        "CI_using_positive_se": [
+          1.98901591231857,
+          6.864478010601235
+        ],
+        "minimum_n_given_largest_rounded_SE": 160,
+        "below_bound": true
+      },
+      "diameter-12": {
+        "display": [
+          0.52,
+          0.335,
+          2.409,
+          1.682,
+          0.872,
+          3.242
+        ],
+        "exp_beta": 1.6820276496988864,
+        "Wald": 2.4094453107596348,
+        "CI_using_positive_se": [
+          0.8723190839894822,
+          3.2433281195825265
+        ],
+        "minimum_n_given_largest_rounded_SE": 143,
+        "below_bound": true
+      },
+      "broad-base": {
+        "display": [
+          0.841,
+          0.268,
+          9.87,
+          2.318,
+          1.372,
+          3.916
+        ],
+        "exp_beta": 2.318684502327519,
+        "Wald": 9.84741869013143,
+        "CI_using_positive_se": [
+          1.3712462529173555,
+          3.920738386628679
+        ],
+        "minimum_n_given_largest_rounded_SE": 222,
+        "below_bound": true
+      }
+    },
+    "fig1_scores_digitized": {
+      "CEA-high": 25.128205128205128,
+      "CA19-9-high": 26.153846153846153,
+      "single": 100.25641025641026,
+      "diameter-10": 0.0,
+      "diameter-11": 27.17948717948718,
+      "diameter-12": 70.25641025641026,
+      "broad-base": 99.48717948717949
+    },
+    "logit_fit": [
+      -3.1691402686194876,
+      0.014601857697334937
+    ],
+    "fit_predicted_risks_using_text_scores": {
+      "multiple_pedunculated_low_markers": [
+        0.04034368769631989,
+        0.05789465854869369,
+        0.10737813085169426
+      ],
+      "single_broad_base": [
+        0.43095092822514547,
+        0.5253970881165401,
+        0.6842475635709204
+      ]
+    },
+    "table4_odds_ratio_12_vs_11": 0.4552083740136159,
+    "pathology_confirmed_malignancy_n_and_rate": {
+      "7-9": [
+        0,
+        706,
+        0.0
+      ],
+      "10-12": [
+        7,
+        459,
+        0.015250544662309368
+      ],
+      ">=13": [
+        21,
+        205,
+        0.1024390243902439
+      ]
+    },
+    "non_neoplastic_pct_among_ge10_by_source_size": {
+      "preop": [
+        538,
+        749,
+        71.82910547396529
+      ],
+      "path": [
+        481,
+        662,
+        72.65861027190333
+      ]
+    }
+  },
+  "li2025": {
+    "same_diameter_denominator_old_new_positive": {
+      "10": [
+        243,
+        28,
+        15
+      ],
+      "11": [
+        113,
+        27,
+        16
+      ],
+      "12": [
+        103,
+        31,
+        17
+      ]
+    },
+    "old_and_new_shown_n_training_10_15": [
+      588,
+      588
+    ],
+    "classification_risk_counts": {
+      "train": {
+        "n": 588,
+        "sensitivity": 0.7368421052631579,
+        "specificity": 0.75,
+        "accuracy": 0.7482993197278912,
+        "ppv": 0.30434782608695654,
+        "n_neoplasia": 76
+      },
+      "test": {
+        "n": 157,
+        "sensitivity": 0.631578947368421,
+        "specificity": 0.6811594202898551,
+        "accuracy": 0.6751592356687898,
+        "ppv": 0.21428571428571427,
+        "n_neoplasia": 19
+      }
+    },
+    "diagnosed_neoplasia_2020_2025_by_single_multiple": {
+      "2020": {
+        "single": 27.804878048780488,
+        "multiple": 11.417322834645669
+      },
+      "2025": {
+        "single": 7.0287539936102235,
+        "multiple": 19.636363636363637
+      }
+    },
+    "multiplicity_chi2_p": [
+      20.67456171560909,
+      5.443439703470934e-06
+    ],
+    "base_chi2_p": [
+      3.9352463246643,
+      0.04728421523402244
+    ],
+    "base_if_Z_p": 8.319669614068026e-05
+  },
+  "independent_reads": {
+    "bayes_accuracy_witness": [
+      81.875,
+      82.3529411764706
+    ],
+    "bayes_abstract_and_graphical_abstract_cutoff_months": [
+      8,
+      12
+    ],
+    "chattopadhyay_size_threshold": {
+      "gt10": {
+        "count": [
+          3,
+          4
+        ],
+        "pct": 75.0,
+        "sensitivity": 1.0,
+        "specificity": 0.95
+      },
+      "ge10": {
+        "count": [
+          3,
+          6
+        ],
+        "pct": 50.0,
+        "sensitivity": 1.0,
+        "specificity": 0.85
+      },
+      "gt15": {
+        "count": [
+          2,
+          2
+        ],
+        "pct": 100.0,
+        "sensitivity": 0.6666666666666666,
+        "specificity": 1.0
+      }
+    },
+    "sun_blood_flow_pct": 5.97667638483965,
+    "kaiser_polyps_cancer_cumulative_pct": [
+      0.05296905492054642,
+      0.05389208280961939
+    ],
+    "kaiser_zero_event_followup_context": [
+      507,
+      1549,
+      0
+    ]
+  }
+}
