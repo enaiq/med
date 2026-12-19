@@ -44,6 +44,8 @@ Fang、Xu 等 2025 年发表于 *Alzheimer’s & Dementia*（DOI `10.1002/alz.14
 - **P 值与分组。** 主表1的 `EI>0.3` 且无继发因素性别比较印 `P=.003`。同表列 `134/960` 与 `31/531` 的未调整 Pearson `P=1.7007×10⁻⁶`、Fisher 双侧 `P=7.2697×10⁻⁷`；若改以影像 EI>0.3 人群为分母，`134/195` 与 `31/47` 得 `P=.7153`、`.7293`。原刊 Highlights 用各年龄组男性显著较高概括；原表4在 ≥85 岁两定义的未调整 Fisher 分别 `1.000、.800`，≥90 岁均 `1.000`。主表3合并年龄的六个性别比较则均可复现 `P<.001`，例如 DESH≥6 的 `40/960` 对 `6/531` 为 `.0008342`。[原刊 Highlights、§2.5、表1、表3–4](https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/alz.14525)。
 - **共识使用了原表的三组数。** 原刊主表5中 `134,152/5,187,254` 是约 13.4 万和 2.59% 的共同来源，`110,961/5,187,254` 对应另一影像分界的 2.14%；两者是不同定义下的估计。共识写作“临床可疑或临床诊断特征”。同一段 ≥90 岁的 7.99% 来自 DESH≥6 `11,708/146,569`。横断面比例的分子为检查中符合研究定义的人，发病率的分子则是指定风险期内新出现的病例。附件 S5 另有同为 **2.14%** 的 `110,931/5,187,254`，是改用 1,838 人分母背景后的 **DESH≥6** 估计，和主表 **Radscale≥7** 的 2.14% 保持区分。[原刊表5及 §3.4–3.5](https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/alz.14525)；[共识第2797页](https://medtion-image.medtion.com/uploads/1/file/public/202608/20260811151633_sod4o5a78a.pdf#page=3)。
 
+**后续查证：**[公开转引的地域口径与 2020 年普查权重](population-followthrough-zh.md)。
+
 ## 4. 复现与资料定位
 
 [inputs.json](inputs.json) 保留原表数字及明示层级；[results.json](results.json) 逐项给出印刷率指纹、年龄分层、整数分母范围、正控和 P 值；[sources.json](sources.json) 给出可下载原文、版本 SHA-256、精确页/表定位与公开检索式。原件按 `sources.json` 的文件名下载至同一目录。运行 `python verify.py` 可重算；`python verify_sources.py 原件目录` 与 `python extract_inputs.py 原件目录` 可校验原件并重提输入，PDF 字段校验需 Poppler `pdftotext`。
