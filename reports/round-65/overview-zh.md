@@ -9,6 +9,7 @@
 | [耳迷走神经刺激基线表补证](dementia-tavns-baseline/addendum-zh.md) | 12 个 P1 与 Welch 较小单尾相容；健康对照性别的 P2 显示值与卡方统计量吻合。 |
 | [膀胱癌二次电切指南证据](nmibc-resection-evidence/report-zh.md) | 两个时间点转写为治疗组，随机试验率进入回顾队列段；国内病例数、基线检验与回归系数独立核算。 |
 | [额颞叶痴呆验证疾病标签与补图](dementia-diagnosis-source-labels/report-zh.md) | 出版原稿与专利将 204 个 AD 样本写作 FTD；原矢量每幅重绘两串相同三角路径，图层与受试者计数分开。 |
+| [痴呆诊断图 7 的整数网格补证](dementia-roc-grid/report-zh.md) | 六条 FTD 标签基因 ROC 共同网格为 388 对照、343 阳性；未将其外推至总体模型曲线。 |
 
 ## 证据边界
 
