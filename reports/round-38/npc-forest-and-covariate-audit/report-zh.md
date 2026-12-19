@@ -30,6 +30,10 @@
 
 [原件和哈希](sources.json) · [聚合输出](results.json) · [复算](verify.py) · [查重](prior-checks.json)。Python 3.9+、PyMuPDF、openpyxl 和 Poppler `pdftotext`；`python verify.py | cmp - results.json`。也可加 `--source-dir` 指向按清单保存的冻结原件。
 
+### 图 7b 阈值补证
+
+见[原刊散点图阈值的条件复算](figure-addendum-zh.md)：按图注及坐标，阈值两侧分别至少有 12 和 22 个可分离点。
+
 ## 核查边界
 
 S8 的可证事实是印刷块复用；原始 EBV 定量、实际分组和运行脚本并未从公开附件取得，因此这不能证明生存模型误用分期作为 EBV。S7b 的几何和数字相同定位在发表图；未公开的原 366 人名单、历史数据版本和确切事件编码可能不同。80 是默认无权重二分类 Cox、Breslow/Efron、模型方差和 Wald 区间的条件下限；加权、其他区间估计或重复事件需另核。公开 GEO 未含年龄、性别、吸烟等原文调整字段，因而这里不定性原队列 A 的多变量结果。表 S5 若作为标准集合读取，重复条目本身不改变基因集合。证据不涉及作者意图。
