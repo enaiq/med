@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [膀胱镜 CystoDS 与 Lazo 外验](cystods-lazo/report.md) | 外验四行分成两组不相交的真实 ROI 比例，核对官方元数据和公开代码范围。 |
+| [CAIDS 膀胱镜初版与国内视频后续](caids-static-video/report.md) | 南京外验 NPV、追加队列区间及 101 人与 1,091 帧的分母分开。 |
 
 ## 证据边界
 
