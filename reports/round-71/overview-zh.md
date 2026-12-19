@@ -7,6 +7,7 @@
 | [UBC-OCEAN 卵巢肿瘤评估口径](ubc-ocean-focus/report.md) | 公开十次测试名单及每轮增加的透明细胞癌切片可复核；按片准确率与宏平均定义分开。 |
 | [中国加兰他敏试验与后续综述](dementia-galantamine-source-trial/report-zh.md) | 六认知领域的跨药物错归、两份原始报告阈值和方向差异、后续随机综述人数分别核对。 |
 | [FOCUS 肺癌供者分组补证](focus-lung-camelyon/report.md) | 用 NCI 官方数据确认同轮肺切片的供者分组；与 CAMELYON 人工分期组严格区别。 |
+| [面部基底细胞癌 Mohs 证据](facial-bcc-mohs/report-zh.md) | 国内指南引用分母、荟萃森林图的末期在险数、原始随机亚组与时间窗分别复核。 |
 
 ## 证据边界
 
