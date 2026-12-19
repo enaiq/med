@@ -6,6 +6,7 @@
 | --- | --- |
 | [PORT-C 与 Lung ART](port-c-populations-ene-cardiopulmonary/README.md) | 长期报告 16 个 P 值有 15 个对应依方案人群；核对国内引文的死亡分母。 |
 | [阿尔茨海默病血浆模块](addneuromed-phenotype-denominator-audit/report-zh.md) | 185 格临床相关检验与全组分母相符；用公开表型分母上限重算，均高于原校正阈值。 |
+| [MIND 膳食与认知证据](mind-diet-cognition-citations/report-zh.md) | 对照两份国内共识与原随机试验的人群、结局和组间估计，并复算中国队列表格。 |
 
 ## 证据边界
 
