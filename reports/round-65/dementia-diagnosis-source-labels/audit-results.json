@@ -1,0 +1,263 @@
+{
+  "CN_patent_public_texts": {
+    "CN121148677A": {
+      "GSE140829": {
+        "NC": 249,
+        "stated_FTD": 204
+      },
+      "figure_3c_FTD_AUC": 0.603,
+      "publication_date": "2025-12-16"
+    },
+    "CN121148677B": {
+      "GSE140829": {
+        "NC": 249,
+        "stated_FTD": 204
+      },
+      "figure_3c_FTD_AUC": 0.603,
+      "publication_date": "2026-10-23"
+    }
+  },
+  "R_pd_ftd_ob_section": {
+    "fit": {
+      "code": "logit = glm(y ~ ., family=binomial(link='logit'), data=rt)",
+      "line": 810
+    },
+    "label": {
+      "code": "y = ifelse(y == \"Control\", 0, 1)",
+      "line": 781
+    },
+    "read": {
+      "code": "expFile=\"5fd.normalize.txt\"",
+      "line": 772
+    },
+    "roc": {
+      "code": "roc1 = roc(y, as.numeric(pred))",
+      "line": 814
+    },
+    "score": {
+      "code": "pred = predict(logit, newx=rt)",
+      "line": 811
+    },
+    "section": {
+      "code": "######pd-ftd-ob###########",
+      "line": 766
+    }
+  },
+  "SF11_vector_paths": {
+    "FTD": {
+      "after": {
+        "GSE140829": {
+          "distinct_centres_at_0_0001pt": 453,
+          "plotted_paths_excluding_legend": 453,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE140830": {
+          "distinct_centres_at_0_0001pt": 139,
+          "plotted_paths_excluding_legend": 278,
+          "second_half_equals_first_path_for_path": true
+        }
+      },
+      "before": {
+        "GSE140829": {
+          "distinct_centres_at_0_0001pt": 453,
+          "plotted_paths_excluding_legend": 453,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE140830": {
+          "distinct_centres_at_0_0001pt": 139,
+          "plotted_paths_excluding_legend": 278,
+          "second_half_equals_first_path_for_path": true
+        }
+      }
+    },
+    "OB": {
+      "after": {
+        "GSE109597": {
+          "distinct_centres_at_0_0001pt": 84,
+          "plotted_paths_excluding_legend": 84,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE110551": {
+          "distinct_centres_at_0_0001pt": 156,
+          "plotted_paths_excluding_legend": 156,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE181339": {
+          "distinct_centres_at_0_0001pt": 72,
+          "plotted_paths_excluding_legend": 72,
+          "second_half_equals_first_path_for_path": false
+        }
+      },
+      "before": {
+        "GSE109597": {
+          "distinct_centres_at_0_0001pt": 84,
+          "plotted_paths_excluding_legend": 84,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE110551": {
+          "distinct_centres_at_0_0001pt": 156,
+          "plotted_paths_excluding_legend": 156,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE181339": {
+          "distinct_centres_at_0_0001pt": 72,
+          "plotted_paths_excluding_legend": 72,
+          "second_half_equals_first_path_for_path": false
+        }
+      }
+    },
+    "PD": {
+      "after": {
+        "GSE140830": {
+          "distinct_centres_at_0_0001pt": 105,
+          "plotted_paths_excluding_legend": 105,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE5747": {
+          "distinct_centres_at_0_0001pt": 142,
+          "plotted_paths_excluding_legend": 142,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE72267": {
+          "distinct_centres_at_0_0001pt": 59,
+          "plotted_paths_excluding_legend": 59,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE99039": {
+          "distinct_centres_at_0_0001pt": 221,
+          "plotted_paths_excluding_legend": 221,
+          "second_half_equals_first_path_for_path": false
+        }
+      },
+      "before": {
+        "GSE140830": {
+          "distinct_centres_at_0_0001pt": 105,
+          "plotted_paths_excluding_legend": 105,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE5747": {
+          "distinct_centres_at_0_0001pt": 142,
+          "plotted_paths_excluding_legend": 142,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE72267": {
+          "distinct_centres_at_0_0001pt": 59,
+          "plotted_paths_excluding_legend": 59,
+          "second_half_equals_first_path_for_path": false
+        },
+        "GSE99039": {
+          "distinct_centres_at_0_0001pt": 221,
+          "plotted_paths_excluding_legend": 221,
+          "second_half_equals_first_path_for_path": false
+        }
+      }
+    },
+    "methods_PD_series_sample_totals": {
+      "GSE57475": 142,
+      "GSE6613": 105,
+      "GSE72267": 59,
+      "GSE99039": 221
+    }
+  },
+  "domestic_journal_abstract_inventory": {
+    "doi": "10.3969/j.issn.1006-1959.2026.09.001",
+    "explicit_GEO_train_sources": 2,
+    "remaining_within_stated_inventory_all_types": 14,
+    "remaining_within_stated_inventory_transcriptome_only": 13,
+    "stated_other_external_sources": 15,
+    "stated_sources_all_types": 16,
+    "stated_transcriptomic_sources": 15
+  },
+  "geo_series_matrix": {
+    "GSE140829": {
+      "cellwise_diagnosis_matches_title": 587,
+      "diagnosis_counts": {
+        "AD": 204,
+        "Control": 249,
+        "MCI": 134
+      },
+      "distinct_sample_signatures_first_16_finite_variable_probes": 587,
+      "platform_counts": {
+        "GPL15988": 587
+      },
+      "sample_columns": 587,
+      "series_title": "Systems-level analysis of peripheral blood gene expression in dementia patients reveals an innate immune response shared across multiple disorders [ad_mci]"
+    },
+    "GSE140829_FTD_spectrum_columns": 0,
+    "GSE140830": {
+      "cellwise_diagnosis_matches_title": 542,
+      "diagnosis_counts": {
+        "CBS": 36,
+        "Control": 281,
+        "PSP": 54,
+        "bvFTD": 80,
+        "nfvPPA": 47,
+        "svPPA": 44
+      },
+      "distinct_sample_signatures_first_16_finite_variable_probes": 542,
+      "platform_counts": {
+        "GPL15988": 542
+      },
+      "sample_columns": 542,
+      "series_title": "Systems-level analysis of peripheral blood gene expression in dementia patients reveals an innate immune response shared across multiple disorders [ftd]"
+    },
+    "GSE140830_FTD_spectrum_columns": 261,
+    "shared_GSM_accessions": 0
+  },
+  "if_stated_positive_counts_all_entered_fig7c": {
+    "AD_AUC_against_pooled_controls_if_FTD_AUC_one": 0.2887794117647058,
+    "AD_AUC_against_pooled_controls_if_FTD_AUC_zero": 0.9701519607843136,
+    "GSE140829_AD_fraction_of_positive_labels": 0.5947521865889213,
+    "GSE140829_AD_source_columns": 204,
+    "source_FTD_spectrum_positive_columns_in_listed_subset": 139,
+    "target_AUC_range_under_unrestricted_score_subgroup_mixture": [
+      0.0,
+      1.0
+    ],
+    "total_listed_control_columns": 388,
+    "total_positive_labels": 343
+  },
+  "input_urls": {
+    "140829.gz": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE140nnn/GSE140829/matrix/GSE140829_series_matrix.txt.gz",
+    "140830.gz": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE140nnn/GSE140830/matrix/GSE140830_series_matrix.txt.gz",
+    "wu-ml.R": "https://raw.githubusercontent.com/jiwu96/Multimodal-analysis-has-revealed-new-individual-prediction-patterns-for-AD/061a9ef319e6c8e78218ceaabb08521e3e936e81/4.ML-EN.R",
+    "wu-patent-b-zh.html": "https://patents.google.com/patent/CN121148677B/zh",
+    "wu-patent-zh.html": "https://patents.google.com/patent/CN121148677A/zh",
+    "wu-supp.pdf": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41746-025-02265-y/MediaObjects/41746_2025_2265_MOESM1_ESM.pdf",
+    "wu.xml": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12847898.1/PMC12847898.1.xml",
+    "zh-ml.html": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120260601815275"
+  },
+  "publisher_original": {
+    "doi": "10.1038/s41746-025-02265-y",
+    "figure_7c": {
+      "AUC": 0.577,
+      "CI_95": [
+        0.539,
+        0.617
+      ],
+      "described_group": "FTD"
+    },
+    "legend_counts_in_FTD_SF11b": {
+      "GSE140829": 2,
+      "GSE140830": 2
+    },
+    "methods": {
+      "GSE140829": {
+        "NC": 249,
+        "stated_FTD": 204
+      },
+      "GSE140830": {
+        "NC": 139,
+        "stated_FTD": 139
+      }
+    },
+    "supplement_PDF_physical_page_SF11": 15
+  },
+  "stable_original_input_sha256": {
+    "140829.gz": "be4f08a2cb01fe912a764df66fd654dec70d9e1ecd36bded00b675b27e7f83f3",
+    "140830.gz": "0503d3565d517949f7191595c82bc3a8d8a0b11ee56736986d98f94b18fe5735",
+    "wu-ml.R": "253f3905a750e3319b9d7a9d843f1d399600d5022924648a0f3e3c07a3bcec25",
+    "wu-supp.pdf": "8a9b8c986426527ebf87d7aea4788e0f403730e91dcc97cca17489ca99a776fc",
+    "wu.xml": "1cc1e6861c5a3ce31abe56b6d9d6af73d304674bcd7c8175be907eb9f97e780d"
+  }
+}

@@ -7,6 +7,8 @@
 | [耳迷走神经刺激原刊和登记](dementia-tavns-registration/report-zh.md) | 中位数比较列名与尾概率对照；同一脑区三版标签，同登记样本分母和相关功效分开核查。 |
 | [CIBL 行为症状模型验证](cmj-bpsd-validation-provenance/REPORT.md) | 外验正文、补表与整数格点三组分母；杏仁核 SD 小数点指纹和脑干计分单位。 |
 | [耳迷走神经刺激基线表补证](dementia-tavns-baseline/addendum-zh.md) | 12 个 P1 与 Welch 较小单尾相容；健康对照性别的 P2 显示值与卡方统计量吻合。 |
+| [膀胱癌二次电切指南证据](nmibc-resection-evidence/report-zh.md) | 两个时间点转写为治疗组，随机试验率进入回顾队列段；国内病例数、基线检验与回归系数独立核算。 |
+| [额颞叶痴呆验证疾病标签与补图](dementia-diagnosis-source-labels/report-zh.md) | 出版原稿与专利将 204 个 AD 样本写作 FTD；原矢量每幅重绘两串相同三角路径，图层与受试者计数分开。 |
 
 ## 证据边界
 
