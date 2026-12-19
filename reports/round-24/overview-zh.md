@@ -8,6 +8,7 @@
 | [2022 中国癌症登记](national-cancer-register-2022/report-zh.md) | 国内摘要列女性乳腺第五，表内胃癌多 1,511 例；中英全国表 8 格差异集中于「其他」的男性及总体，另有城乡总数与中美摘要标签差异。 |
 | [肺结节 CT 与 LUNGx](lung-ct-lungx-validation/README.md) | 一刊外验列 45 个良性结节，官方测试与校准合计 42；另一刊入组 56，两个原图与三联模型指标均对应 55。 |
 | [Degeneration Directory](degeneration-directory-audit/report-zh.md) | 帕金森病和黄斑变性榜首由参考样本时距或年龄比较重现；签名 CSV 表头 670 格，3,564 个数据行各 666 格。 |
+| [DUO-E 子宫内膜癌试验](duo-e-endometrial-chain/report-zh.md) | 国内述评的 43% 对应 C/A，直接 C/B 为 24%；申办方公告 699 与正式随机 718 有别；大会 pMMR 摘要 545 与附表 575 不同。 |
 
 ## 证据边界
 
