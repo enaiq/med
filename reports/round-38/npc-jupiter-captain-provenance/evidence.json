@@ -1,0 +1,516 @@
+{
+  "version": "2026-12-19/R38",
+  "case": "JUPITER-02 / CAPTAIN / CAPTAIN-1st",
+  "sources": {
+    "caca_2023": {
+      "url": "https://link.springer.com/article/10.1007/s44178-023-00040-1",
+      "doi": "10.1007/s44178-023-00040-1",
+      "title": "CACA guidelines for holistic integrative management of nasopharyngeal carcinoma",
+      "publication_date": "2023-07-24",
+      "version_pdf": "https://link.springer.com/content/pdf/10.1007/s44178-023-00040-1.pdf",
+      "pdf_sha256": "71e70ebe8a443d3e8fba29d035474818d93795ef89a94be469e571e235e3ae99",
+      "publisher_html_sha256": "2d25d59a081e337ba5f68912505bfe83c3680b91a552fbd036b58573dfddcd3e",
+      "pdf_pages": 35,
+      "target_pdf_page": 16,
+      "target_section": "Immunotherapy and immunotherapy plus chemotherapy",
+      "target_claim_trial_tokens": [
+        "JUPITER-02",
+        "CAPTAIN"
+      ],
+      "target_claim_endpoints": [
+        "median PFS",
+        "median OS"
+      ],
+      "attached_references": [
+        107,
+        108
+      ],
+      "reference_scheme_other_passage": "Systematic drug therapy, first-line randomized trials (correct references 97 and 98); subsequent paragraph correctly uses 107 for salvage irinotecan and 108 for previously treated CAPTAIN.",
+      "first_line_positive_control_refs": [
+        97,
+        98
+      ]
+    },
+    "reference_map": [
+      {
+        "caca_id": 97,
+        "study": "CAPTAIN-1st",
+        "doi": "10.1016/S1470-2045(21)00302-8",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1470204521003028",
+        "registration": "NCT03707509",
+        "phase": 3,
+        "population": "first-line recurrent/metastatic NPC",
+        "comparison": "camrelizumab+GP vs placebo+GP",
+        "randomized": [
+          134,
+          129
+        ]
+      },
+      {
+        "caca_id": 98,
+        "study": "JUPITER-02",
+        "doi": "10.1038/s41591-021-01444-0",
+        "url": "https://www.nature.com/articles/s41591-021-01444-0",
+        "registration": "NCT03581786",
+        "phase": 3,
+        "population": "first-line recurrent/metastatic NPC",
+        "comparison": "toripalimab+GP vs placebo+GP",
+        "randomized": [
+          146,
+          143
+        ]
+      },
+      {
+        "caca_id": 107,
+        "study": "Irinotecan salvage phase II",
+        "doi": "10.1002/cncr.20802",
+        "url": "https://doi.org/10.1002/cncr.20802",
+        "phase": 2,
+        "population": "previously treated advanced NPC",
+        "comparison": "salvage irinotecan, one arm"
+      },
+      {
+        "caca_id": 108,
+        "study": "CAPTAIN",
+        "doi": "10.1136/jitc-2021-003790",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8693086/",
+        "registration": "NCT03558191",
+        "phase": 2,
+        "population": "recurrent/metastatic NPC after at least two lines of chemotherapy",
+        "single_arm_n": 156,
+        "comparison": "camrelizumab monotherapy",
+        "published_tumor_response_count": 44,
+        "published_tumor_response_percent": 28.2
+      }
+    ],
+    "jupiter_registry": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03581786",
+      "sha256": "430d255d33c6ee9a093737682959f8f88ba49317178e609acf491e032b302d6c",
+      "id": "NCT03581786",
+      "first_posted": "2018-07-10",
+      "latest_public_update": "2025-09-02",
+      "results_first_posted": "2022-04-18",
+      "primary_completion": "2020-05-30",
+      "study_completion": "2022-11-18",
+      "target_name": "IRC-assessed ORR According to RECIST v1.1",
+      "described_measures": "health related quality of life (HRQoL); EORTC QLQ-H&N35",
+      "fields": [
+        "protocolSection.outcomesModule.secondaryOutcomes[measure='IRC-assessed ORR According to RECIST v1.1'].description",
+        "resultsSection.outcomeMeasuresModule.outcomeMeasures[title='IRC-assessed ORR According to RECIST v1.1'].description",
+        "resultsSection.outcomeMeasuresModule.outcomeMeasures[title='IRC-assessed ORR According to RECIST v1.1'].classes[].categories[].measurements[]"
+      ],
+      "result_table_arm_keys": [
+        "OG001",
+        "OG000"
+      ],
+      "result_percent": [
+        78.8,
+        67.1
+      ],
+      "result_ci95_percent": [
+        [
+          71.24,
+          85.09
+        ],
+        [
+          58.79,
+          74.75
+        ]
+      ],
+      "context_distinct_irc_orrr_irRECIST_percent": [
+        78.8,
+        67.8
+      ]
+    },
+    "captain1st_registry": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03707509",
+      "sha256": "c3b84cda1a50ce7604cdb6006de628af8cae28e04d6e4bf8859079bee55f71cc",
+      "id": "NCT03707509",
+      "first_posted": "2018-10-16",
+      "public_update": "2022-07-01"
+    },
+    "captain_registry": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03558191",
+      "sha256": "77355a302e086aaf9dd38f57ceb0ad445f26124b9aadc68b14517720ef23d58e",
+      "id": "NCT03558191",
+      "first_posted": "2018-06-15",
+      "public_update": "2024-03-15"
+    },
+    "jupiter_jama": {
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2812324",
+      "full_public_text": "https://cdn.jamanetwork.com/article-minimal/2812324",
+      "full_public_text_sha256": "177dedb56d9838a24d6490215845745714157c1f0993c9333319db331043eea5",
+      "doi": "10.1001/jama.2023.20181",
+      "locators": "Figure 1(c); Figure 3; Table 2 and footnotes; Statistical Analysis and Discussion",
+      "orr_birc_recipients": [
+        115,
+        96
+      ],
+      "itt_denominators": [
+        146,
+        143
+      ],
+      "adjusted_orr_difference_pp": 11.4,
+      "pfs_interim_unblinding_placebo_discontinuation_n": 31,
+      "final_os_events": [
+        57,
+        76
+      ],
+      "initial_metastatic_2022_subgroup_n": 124,
+      "initial_metastatic_2022_hr": {
+        "estimate": 1.23,
+        "ci95": [
+          0.7,
+          2.18
+        ]
+      },
+      "asco_final_for_caca_timing": "https://ascopubs.org/doi/10.1200/JCO.2023.41.16_suppl.6009"
+    },
+    "fdareview": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761240Orig1s000MultidisciplineR.pdf#page=154",
+      "locators": "PDF pp. 154–155; applicant Table 19 / Efficacy Results – Primary Endpoint and FDA assessment in the section; FDA table 20 exploratory subgroups on PDF p. 156",
+      "interim_birc_pfs_events": [
+        49,
+        79
+      ],
+      "fda_censoring_sensitivity": {
+        "hr": 0.51,
+        "ci95": [
+          0.36,
+          0.73
+        ]
+      },
+      "event_fraction": {
+        "actual": 128,
+        "expected": 130
+      },
+      "official_label": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761240s000lbl.pdf#page=20",
+      "label_locator": "Table 7, PDF p. 20: footnotes 1–2 distinguish cutoff of PFS+ORR from final OS"
+    },
+    "esmo669_abstract": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2825%2906056-9/fulltext",
+      "doi": "10.1016/j.annonc.2025.10.1107",
+      "cutoff": "2025-06-24",
+      "population": "ITT recurrent/metastatic NPC",
+      "overall_n": 289,
+      "deaths_n": 156,
+      "median_os_months": [
+        64.8,
+        33.7
+      ],
+      "hr": 0.62,
+      "ci95": [
+        0.45,
+        0.85
+      ],
+      "nominal_p": 0.0027
+    },
+    "esmo669_forest": {
+      "url": "https://pharmcube-bydrug.oss-cn-beijing.aliyuncs.com/info/message_cn_img/36397e7febd63c3a64920646d3563631.png",
+      "sha256": "6991033c3c0e72fd0766f72f319afd3ac5b82122160d757232e5d03aa07f6fe5",
+      "bytes": 113620,
+      "resolution": [
+        900,
+        516
+      ],
+      "title": "Overall Survival in Key Subgroups",
+      "credit_in_slide": "Qiu-Yan Chen, ESMO presentation",
+      "public_reprint_url": "https://bydrug.pharmcube.com/news/detail/cb170c37ad5b1e92340a6e58275f1bd1",
+      "public_reprint_locator": "Figure 3; paragraph above figure cites improvement across recurrence or primary-metastatic status",
+      "row": "Baseline disease stage per CRF",
+      "overall": {
+        "n": 289,
+        "hr": 0.62,
+        "ci95": [
+          0.45,
+          0.85
+        ],
+        "p": 0.0027
+      },
+      "recurrent": {
+        "n": 172,
+        "hr": 0.44,
+        "ci95": [
+          0.29,
+          0.67
+        ],
+        "p_display": "<0.0001"
+      },
+      "metastatic": {
+        "n": 117,
+        "hr": 1.13,
+        "ci95": [
+          0.68,
+          1.87
+        ],
+        "p": 0.6373
+      },
+      "p_interaction_display": 0.0029,
+      "scope_note": "The source figure calls the 172/117 stratification baseline disease stage per CRF. JAMA's 2022 subgroup counts were separately reported; no equivalence of the two sets is assumed."
+    },
+    "chinese_de_novo_article": {
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn113030-20260603-00197",
+      "parallel_publisher_url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn113030-20260603-00197",
+      "publisher_index": "https://cs.medjournals.cn/cn/zhfszlxzz/online-first",
+      "doi": "10.3760/cma.j.cn113030-20260603-00197",
+      "journal": "中华放射肿瘤学杂志",
+      "date": "2026-08-06",
+      "title": "初诊转移性鼻咽癌综合治疗研究进展",
+      "locator": "二 初诊转移性鼻咽癌一线系统治疗进展，第1段，末接参考文献［24］",
+      "stated_median_os_difference_months": 31.1,
+      "stated_relative_death_risk_reduction_percent": 39
+    },
+    "csco_2021": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8626602/",
+      "doi": "10.1002/cac2.12218",
+      "journal": "Cancer Communications",
+      "jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8626602.1/PMC8626602.1.xml",
+      "jats_sha256": "f105b7b26396575d5b5e2a68a7269a9eab052d427b32e2aa76143f281567c87a",
+      "locator": "Systemic treatment for recurrent/metastatic NPC, 1st-line; two separate named RCTs",
+      "captain1st_early_os_hr": 0.67,
+      "captain1st_early_os_ci95": [
+        0.41,
+        1.11
+      ]
+    },
+    "captain1st_five_year": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12856745/",
+      "jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12856745.1/PMC12856745.1.xml",
+      "jats_sha256": "6cd3ba1ce9ef8325f6162ac9cb6ef51e5b3e4fdd09701ecbd864769ea21c9c21",
+      "doi": "10.1001/jamaoncol.2025.6245",
+      "publication_year": 2026,
+      "cutoff": "2024-12-05",
+      "method": "post hoc open-label extended OS secondary analysis: P values nominal, no prespecified hierarchical or multiplicity adjustment for OS",
+      "medians_months": [
+        34.5,
+        26.6
+      ],
+      "hr": 0.74,
+      "ci95": [
+        0.55,
+        0.99
+      ],
+      "p_nominal": 0.047
+    },
+    "csco_asco_2026": {
+      "url": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO-26-02650#page=32",
+      "doi": "10.1200/JCO-26-02650",
+      "locator": "1st-line clinical interpretation; differentiates JUPITER-02 refs 15/28 vs CAPTAIN-1st refs 29/37 with distinct OS study versions"
+    },
+    "nhsa_enterprise": {
+      "url": "https://www.nhsa.gov.cn/attach/Ypsn2023/YPSN202300094/YPSN202300094-N2%28PPT%29.pdf#page=6",
+      "locator": "2023 company public presentation hosted by NHSA, PDF p. 6",
+      "median_pfs_months": [
+        21.4,
+        8.2
+      ],
+      "os_at_3y_percent": [
+        64.5,
+        49.2
+      ],
+      "copy_of_main_form": "https://www.nhsa.gov.cn/attach/Ypsn2023/YPSN202300094/YPSN202300094-N2.pdf",
+      "main_form_sha256": "d2d8d47041a5a7005a17e047e4df1cec2ddabcd0f1f3657f893ef21d381707cc"
+    },
+    "jupIter_asco_2023": {
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.2023.41.16_suppl.6009",
+      "doi": "10.1200/JCO.2023.41.16_suppl.6009",
+      "published": "2023-05-31",
+      "cutoff": "2022-11-18",
+      "os_hr": 0.63,
+      "os_ci95": [
+        0.45,
+        0.89
+      ],
+      "os_p": 0.0083
+    }
+  },
+  "jupiter_version_table": [
+    {
+      "cutoff": "2020-05-30",
+      "endpoint": "confirmatory interim PFS, BIRC",
+      "medians_months": [
+        11.7,
+        8
+      ],
+      "hr": 0.52,
+      "ci95": [
+        0.36,
+        0.74
+      ],
+      "p": 0.0003,
+      "events": [
+        49,
+        79
+      ]
+    },
+    {
+      "cutoff": "2021-06-08",
+      "endpoint": "descriptive final PFS, BICR",
+      "medians_months": [
+        21.4,
+        8.2
+      ],
+      "hr": 0.52,
+      "ci95": [
+        0.37,
+        0.73
+      ],
+      "p_nominal": "<0.001"
+    },
+    {
+      "cutoff": "2022-11-18",
+      "endpoint": "prespecified final OS",
+      "medians_months": [
+        null,
+        33.7
+      ],
+      "hr": 0.63,
+      "ci95": [
+        0.45,
+        0.89
+      ],
+      "p": 0.008,
+      "events": [
+        57,
+        76
+      ]
+    },
+    {
+      "cutoff": "2025-06-24",
+      "endpoint": "long-term OS conference update",
+      "medians_months": [
+        64.8,
+        33.7
+      ],
+      "hr": 0.62,
+      "ci95": [
+        0.45,
+        0.85
+      ],
+      "p_nominal": 0.0027,
+      "events_total": 156
+    }
+  ],
+  "captain1st_version_anchors": {
+    "first_interim_pfs": {
+      "cutoff": "2020-06-15",
+      "medians_months": [
+        9.7,
+        6.9
+      ],
+      "hr": 0.54,
+      "ci95": [
+        0.39,
+        0.76
+      ],
+      "one_sided_p": 0.0002
+    },
+    "later_pfs_and_early_os": {
+      "cutoff": "2020-12-31",
+      "pfs_hr": 0.51,
+      "pfs_ci95": [
+        0.37,
+        0.69
+      ],
+      "os_hr": 0.67,
+      "os_ci95": [
+        0.41,
+        1.11
+      ]
+    },
+    "latest_five_year_os": {
+      "cutoff": "2024-12-05",
+      "medians_months": [
+        34.5,
+        26.6
+      ],
+      "hr": 0.74,
+      "ci95": [
+        0.55,
+        0.99
+      ],
+      "p_nominal": 0.047
+    }
+  },
+  "derived_checks": {
+    "overall_median_os_difference_months": 31.1,
+    "overall_hazard_reduction_percent_at_displayed_precision": 38,
+    "metastatic_vs_recurrent_ratio_of_hr_approximation": 2.568181818181818,
+    "metastatic_vs_recurrent_ratio_of_hr_ci95_approximation": [
+      1.331869777419202,
+      4.952104149416205
+    ],
+    "jupiter_covid_scope": "FDA PDF pp. 154–155 treatment/controls with missed scans; supports original PFS BIRC sensitivity, not the later postunblinding estimand."
+  },
+  "novelty": {
+    "date_utc": "2026-12-19",
+    "indexed_search": [
+      "\"10.1007/s44178-023-00040-1\" \"CAPTAIN\" erratum correction retraction PubPeer Blacklight",
+      "\"10.1001/jama.2023.20181\" \"NCT03581786\" \"QLQ-H&N35\" ORR error correction PubPeer",
+      "\"10.3760/cma.j.cn113030-20260603-00197\" JUPITER 勘误 更正 撤稿 PubPeer",
+      "JUPITER-02 ESMO Asia 2025 subgroup \"1.13\" \"0.0029\" 第39% 31.1 更正 错误 冲突"
+    ],
+    "known_preexisting_public_accounts": [
+      "2023 JAMA authors already identified hazard directions for their 2022 cutoff and discussed crossover as a possibility, not disclosed misconduct.",
+      "EMJ ESMO Asia symposium reporting already printed the 2025 CRF subgroup HR 1.13 and recognized it as an exception; original audit claim is the explicit mismatch in the identified Chinese transfer sentence against its own image, and the clinical journal's subgroup context against the source population, not discovery of the HR."
+    ],
+    "preexisting_emj_url": "https://www.emjreviews.com/en-us/amj/oncology/symposium/toripalimab-plus-chemotherapy-in-nasopharyngeal-carcinoma-and-oesophageal-squamous-cell-carcinoma-phase-iii-data-from-the-jupiter-02-and-06-trials/",
+    "catalogs": {
+      "blacklight": {
+        "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+        "field": "paper_link",
+        "n": 500,
+        "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+      },
+      "mo_rng": {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+        "field": "doi",
+        "n": 418,
+        "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"
+      },
+      "mo_supp": {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+        "field": "doi",
+        "n": 26,
+        "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"
+      }
+    },
+    "exact_doi_catalog_match_counts": {
+      "blacklight": {
+        "10.1007/s44178-023-00040-1": 0,
+        "10.1001/jama.2023.20181": 0,
+        "10.3760/cma.j.cn113030-20260603-00197": 0,
+        "10.1016/j.annonc.2025.10.1107": 0,
+        "10.1016/s1470-2045(21)00302-8": 0,
+        "10.1136/jitc-2021-003790": 0,
+        "10.1001/jamaoncol.2025.6245": 0,
+        "10.1038/s41591-021-01444-0": 0
+      },
+      "mo_rng": {
+        "10.1007/s44178-023-00040-1": 0,
+        "10.1001/jama.2023.20181": 0,
+        "10.3760/cma.j.cn113030-20260603-00197": 0,
+        "10.1016/j.annonc.2025.10.1107": 0,
+        "10.1016/s1470-2045(21)00302-8": 0,
+        "10.1136/jitc-2021-003790": 0,
+        "10.1001/jamaoncol.2025.6245": 0,
+        "10.1038/s41591-021-01444-0": 0
+      },
+      "mo_supp": {
+        "10.1007/s44178-023-00040-1": 0,
+        "10.1001/jama.2023.20181": 0,
+        "10.3760/cma.j.cn113030-20260603-00197": 0,
+        "10.1016/j.annonc.2025.10.1107": 0,
+        "10.1016/s1470-2045(21)00302-8": 0,
+        "10.1136/jitc-2021-003790": 0,
+        "10.1001/jamaoncol.2025.6245": 0,
+        "10.1038/s41591-021-01444-0": 0
+      }
+    },
+    "crossref_current": {
+      "caca": "https://api.crossref.org/works/10.1007%2Fs44178-023-00040-1",
+      "jama": "https://api.crossref.org/works/10.1001%2Fjama.2023.20181",
+      "relation_or_update_filed_for_these_dois": "none shown"
+    }
+  }
+}
