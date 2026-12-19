@@ -9,6 +9,7 @@
 | [肝细胞癌病理判别评估](rb1-frmil-metric-audit/REPORT.md) | 阈值指标与曲线面积在同标签同权口径下有差异；复核外验分母和两条 Cox 区间。 |
 | [Wilms 肿瘤外验与复发标签](wilms-validation/README.md) | 核对国内生存统计、外验脚本重拟合；71 对芯片逐字节相同，其中四对复发标签不同。 |
 | [腹膜假黏液瘤图像与生存](pmp-provenance/report-zh.md) | 标为腹膜与阑尾的两幅面板具有重叠纹理；复核国内外同队列分组、原表及生存原图。 |
+| [肝癌判别加权口径补证](rb1-frmil-weighted-control/WEIGHTED-CONTROL.md) | 合成表可同时重现四个阈值指标；分母和 Cox 核查独立。 |
 
 ## 证据边界
 
