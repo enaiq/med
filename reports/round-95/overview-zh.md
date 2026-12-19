@@ -6,6 +6,7 @@
 | --- | --- |
 | [步态识别 aMCI 与 AD：交叉验证分母](gait-ad-fold-fingerprint/REPORT.md) | 原刊写十折；30 格准确率中，29 格与均衡等权单轮五折相容、1 格与十折相容，重复十折另有可行解。 |
 | [全身 AutoPET：综述纳入数、受试者与分割指标](autopet-lineage/report-zh.md) | 国内综述三表去重为54篇，流程写53篇；Fang 的369次检查对应253名受试者。 |
+| [利伐斯的明贴剂：指南术语与试验原表](rivastigmine-ad-patch/report-zh.md) | 两版国内指南把 IDEAL 的恶心率写成胃肠反应；OPTIMA 表2的一项95%区间跨零而 P=.035。 |
 
 ## 证据边界
 

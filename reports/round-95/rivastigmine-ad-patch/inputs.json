@@ -1,0 +1,405 @@
+{
+  "guidelines": {
+    "2018": {
+      "doi": "10.3760/cma.j.issn.0376-2491.2018.13.004",
+      "IDEAL_ref": 34,
+      "preference_ref": 35,
+      "OPTIMA_ref": 36,
+      "ACTION_ref": 37
+    },
+    "2025": {
+      "doi": "10.3969/j.issn.2096-5516.2025.01.002",
+      "physical_claim_page": 3,
+      "physical_reference_page": 8,
+      "IDEAL_ref": 20,
+      "preference_ref": 21
+    },
+    "both_guidelines_GI_label_pct": [
+      "7.2",
+      "23.1"
+    ]
+  },
+  "IDEAL": {
+    "doi": "10.1002/gps.1788",
+    "arms": [
+      "10 cm² patch",
+      "20 cm² patch",
+      "capsule",
+      "placebo"
+    ],
+    "randomized": [
+      293,
+      303,
+      297,
+      302
+    ],
+    "safety": [
+      291,
+      303,
+      294,
+      302
+    ],
+    "completed": [
+      229,
+      241,
+      234,
+      266
+    ],
+    "preferred_terms": {
+      "any_adverse_event": [
+        147,
+        200,
+        186,
+        139
+      ],
+      "nausea": [
+        21,
+        64,
+        68,
+        15
+      ],
+      "vomiting": [
+        18,
+        57,
+        50,
+        10
+      ],
+      "diarrhoea": [
+        18,
+        31,
+        16,
+        10
+      ]
+    },
+    "paper_abstract_nausea_pct_patch_and_capsule": [
+      "7.2",
+      "23.1"
+    ],
+    "paper_abstract_vomiting_pct_patch_and_capsule": [
+      "6.2",
+      "17.0"
+    ],
+    "fixed_sequence": [
+      {
+        "id": 1,
+        "comparison": "20 cm² patch vs placebo; ADAS-cog AND ADCS-CGIC",
+        "nominal_P_values": [
+          "<0.001",
+          "0.054"
+        ]
+      },
+      {
+        "id": 2,
+        "comparison": "20 cm² patch vs capsule; ADAS-cog noninferiority",
+        "CI": [
+          -2.06,
+          0.17
+        ],
+        "upper_margin": 1.25
+      },
+      {
+        "id": 3,
+        "comparison": "10 cm² patch vs placebo; ADAS-cog AND ADCS-CGIC",
+        "nominal_P_values": [
+          "0.005",
+          "0.01"
+        ]
+      },
+      {
+        "id": 4,
+        "comparison": "20 cm² patch vs placebo; ADCS-ADL",
+        "nominal_P_values": [
+          "0.02"
+        ]
+      }
+    ]
+  },
+  "OPTIMA": {
+    "doi": "10.1159/000340056",
+    "nct": "NCT00506415",
+    "registry_sponsor_protocol": "CENA713D2340",
+    "arms": [
+      "higher patch",
+      "standard patch"
+    ],
+    "open_label_enrolled": 1584,
+    "open_label_exposed": 1582,
+    "randomized_paper_figure1": [
+      280,
+      287
+    ],
+    "double_blind_started_registry": [
+      280,
+      286
+    ],
+    "double_blind_completed": [
+      207,
+      203
+    ],
+    "table2_p348": [
+      {
+        "outcome": "ADCS-IADL",
+        "analysis": "LOCF",
+        "week": 24,
+        "n": [
+          265,
+          271
+        ],
+        "mean_change": [
+          -1.5,
+          -2.8
+        ],
+        "difference": 1.7,
+        "ci": [
+          0.5,
+          2.9
+        ],
+        "p": "0.005"
+      },
+      {
+        "outcome": "ADCS-IADL",
+        "analysis": "LOCF",
+        "week": 48,
+        "n": [
+          265,
+          271
+        ],
+        "mean_change": [
+          -4.4,
+          -6.2
+        ],
+        "difference": 2.2,
+        "ci": [
+          0.8,
+          3.6
+        ],
+        "p": "0.002"
+      },
+      {
+        "outcome": "ADCS-IADL",
+        "analysis": "OC",
+        "week": 24,
+        "n": [
+          232,
+          243
+        ],
+        "mean_change": [
+          -1.0,
+          -3.0
+        ],
+        "difference": 2.3,
+        "ci": [
+          1.0,
+          3.6
+        ],
+        "p": "<0.001"
+      },
+      {
+        "outcome": "ADCS-IADL",
+        "analysis": "OC",
+        "week": 48,
+        "n": [
+          209,
+          198
+        ],
+        "mean_change": [
+          -4.6,
+          -6.9
+        ],
+        "difference": 2.5,
+        "ci": [
+          0.8,
+          4.1
+        ],
+        "p": "0.004"
+      },
+      {
+        "outcome": "ADAS-Cog",
+        "analysis": "LOCF",
+        "week": 24,
+        "n": [
+          264,
+          268
+        ],
+        "mean_change": [
+          1.0,
+          2.2
+        ],
+        "difference": -1.3,
+        "ci": [
+          -2.5,
+          -0.2
+        ],
+        "p": "0.027"
+      },
+      {
+        "outcome": "ADAS-Cog",
+        "analysis": "LOCF",
+        "week": 48,
+        "n": [
+          264,
+          268
+        ],
+        "mean_change": [
+          4.1,
+          4.9
+        ],
+        "difference": -0.8,
+        "ci": [
+          -2.1,
+          0.5
+        ],
+        "p": "0.227"
+      },
+      {
+        "outcome": "ADAS-Cog",
+        "analysis": "OC",
+        "week": 24,
+        "n": [
+          238,
+          238
+        ],
+        "mean_change": [
+          0.9,
+          2.1
+        ],
+        "difference": -1.3,
+        "ci": [
+          -2.5,
+          0.1
+        ],
+        "p": "0.035"
+      },
+      {
+        "outcome": "ADAS-Cog",
+        "analysis": "OC",
+        "week": 48,
+        "n": [
+          211,
+          193
+        ],
+        "mean_change": [
+          4.3,
+          5.3
+        ],
+        "difference": -1.2,
+        "ci": [
+          -2.7,
+          0.4
+        ],
+        "p": "0.141"
+      }
+    ],
+    "safety_full_period": [
+      280,
+      283
+    ],
+    "safety_any_ae": [
+      210,
+      193
+    ],
+    "table3_p349": [
+      {
+        "outcome": "TMT-A",
+        "week": 24,
+        "difference": -7.8,
+        "ci": [
+          -17.3,
+          1.7
+        ],
+        "p": 0.105
+      },
+      {
+        "outcome": "TMT-A",
+        "week": 48,
+        "difference": -3.8,
+        "ci": [
+          -14.3,
+          6.6
+        ],
+        "p": 0.473
+      },
+      {
+        "outcome": "TMT-B",
+        "week": 24,
+        "difference": 1.6,
+        "ci": [
+          -9.9,
+          13.1
+        ],
+        "p": 0.784
+      },
+      {
+        "outcome": "TMT-B",
+        "week": 48,
+        "difference": 0.8,
+        "ci": [
+          -10.1,
+          11.8
+        ],
+        "p": 0.881
+      },
+      {
+        "outcome": "NPI-10",
+        "week": 48,
+        "difference": -0.1,
+        "ci": [
+          -1.9,
+          1.7
+        ],
+        "p": 0.927
+      },
+      {
+        "outcome": "NPI-D",
+        "week": 48,
+        "difference": 0.2,
+        "ci": [
+          -0.7,
+          1.2
+        ],
+        "p": 0.647
+      }
+    ],
+    "FDA_2012_p101_ADAS_OC24_repeated": {
+      "difference": -1.3,
+      "ci": [
+        -2.5,
+        0.1
+      ],
+      "p": "0.035"
+    }
+  },
+  "Zhang_China": {
+    "doi": "10.1111/cns.12521",
+    "pmid": 27012596,
+    "arms_in_author_abstract": [
+      248,
+      253
+    ],
+    "ADAS_LS_difference": 0.1,
+    "ADAS_95CI": [
+      -1.2,
+      1.5
+    ],
+    "author_GI_pct": [
+      15.8,
+      28.7
+    ],
+    "predefined_margin": 1.25
+  },
+  "ACTION": {
+    "doi": "10.1111/cns.12158",
+    "nct": "NCT00948766",
+    "registry_sponsor_protocol": "CENA713DUS44",
+    "core_started": [
+      356,
+      360
+    ],
+    "core_completed": [
+      229,
+      234
+    ],
+    "open_extension_started": 397,
+    "open_extension_exposed": 396
+  }
+}
