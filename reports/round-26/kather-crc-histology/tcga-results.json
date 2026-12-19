@@ -1,0 +1,70 @@
+{
+  "github_tag_archive_sha256": "569b11892e4b229ac99c0b968e69dc8c8fb5e4d1e2212ad974ca6a4d8a62f786",
+  "archive_analysis_inputs": [
+    "SCORE_APPLY_v1.R",
+    "SCORE_DEVELOP_v1.R",
+    "TCGA_MEASUREMENTS.xlsx"
+  ],
+  "input_sha256": {
+    "SCORE_APPLY_v1.R": "4fb2bf9c2b404c226a41bf29c09cb2c339a50b2185f9a233f681c20703b25733",
+    "TCGA_MEASUREMENTS.xlsx": "fef5a563a2cc616ae577eea316b6ea7b3f48345aba18da78fff6b8027afa924a"
+  },
+  "dachs_required_in_apply_script": true,
+  "n_xlsx": 500,
+  "complete_n": 483,
+  "events": 99,
+  "features": [
+    "ADI",
+    "DEB",
+    "LYM",
+    "MUS",
+    "STR"
+  ],
+  "bound": 8.347,
+  "frozen_median_recalculated": 8.347,
+  "score_ge_bound_n": 276,
+  "score_eq_bound_n": 62,
+  "score_gt_bound_n": 214,
+  "as_code_adjusted_linear_stage": {
+    "HR": 1.985441091007497,
+    "CI95": [
+      1.2654515144659992,
+      3.115074960042616
+    ],
+    "wald_p": 0.0028410631110470743
+  },
+  "stage_as_factor_sensitivity": {
+    "HR": 2.0295795645055796,
+    "CI95": [
+      1.2918789719699073,
+      3.1885287229170958
+    ],
+    "wald_p": 0.00213259362113856
+  },
+  "all_endpoint_complete_unadjusted": {
+    "HR": 2.1158061416269747,
+    "CI95": [
+      1.3845480170705449,
+      3.233283045262803
+    ],
+    "wald_p": 0.0005325981905727133
+  },
+  "all_endpoint_complete_n": 500,
+  "all_endpoint_complete_events": 106,
+  "adjusted_complete_subset_unadjusted": {
+    "HR": 2.249933162702131,
+    "CI95": [
+      1.4436388818044399,
+      3.5065550674968278
+    ],
+    "wald_p": 0.00034132083160368066
+  },
+  "strict_greater_sensitivity": {
+    "HR": 2.1888619652597647,
+    "CI95": [
+      1.4363630465084734,
+      3.3355889477991907
+    ],
+    "wald_p": 0.0002676881521331008
+  }
+}

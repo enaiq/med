@@ -9,6 +9,7 @@
 | [HCCDB v2.0 肝癌数据资源](hccdb-cohort-and-sorafenib-audit/report-zh.md) | 两幅生存图复用同一批 107 人和 18 事件；42 个预测“响应”记录中 21 个来自安慰剂，合并两臂才重现全部图示星号。 |
 | [中国五癌初诊分期与下游引用](cancer-stage-diagnosis/report-zh.md) | 乳腺四亚型百分比的原分母含未知分期；指南的初诊转移引文取自复发队列；招股模型采用 52.8%，多个版本的中间量有别。 |
 | [局灶性皮质发育不良](fcd-tables-and-histology/report-zh.md) | 两张不同结局表 8 格逐格重复，另表支持 FCDⅢ 结局至少 3 例；另一研究的 SE 低于所列样本和模型的下界。 |
+| [Kather 结直肠数字病理基准](kather-crc-histology/README.md) | 国内切块实验的结果顺位反转，四项消融指标各差 1.00 个百分点；同一验证集的原论文与原仓库分别给出 25 和 50 人。 |
 
 ## 证据边界
 

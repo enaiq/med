@@ -1,0 +1,167 @@
+{
+  "archives": {
+    "external": {
+      "archive_bytes": 800276929,
+      "categories": {
+        "ADI": 1338,
+        "BACK": 847,
+        "DEB": 339,
+        "LYM": 634,
+        "MUC": 1035,
+        "MUS": 592,
+        "NORM": 741,
+        "STR": 421,
+        "TUM": 1233
+      },
+      "n": 7180,
+      "within_crc_size_keys_with_multiple_entries": 0
+    },
+    "nonorm": {
+      "archive_bytes": 11726652899,
+      "categories": {
+        "ADI": 10407,
+        "BACK": 10566,
+        "DEB": 11512,
+        "LYM": 11557,
+        "MUC": 8896,
+        "MUS": 13536,
+        "NORM": 8763,
+        "STR": 10446,
+        "TUM": 14317
+      },
+      "n": 100000,
+      "within_crc_size_keys_with_multiple_entries": 1
+    },
+    "norm": {
+      "archive_bytes": 11690284003,
+      "categories": {
+        "ADI": 10407,
+        "BACK": 10566,
+        "DEB": 11512,
+        "LYM": 11557,
+        "MUC": 8896,
+        "MUS": 13536,
+        "NORM": 8763,
+        "STR": 10446,
+        "TUM": 14317
+      },
+      "n": 100000,
+      "within_crc_size_keys_with_multiple_entries": 0
+    },
+    "old2016": {
+      "archive_bytes": 258098431,
+      "categories": {
+        "01_TUMOR": 625,
+        "02_STROMA": 625,
+        "03_COMPLEX": 625,
+        "04_LYMPHO": 625,
+        "05_DEBRIS": 625,
+        "06_MUCOSA": 625,
+        "07_ADIPOSE": 625,
+        "08_EMPTY": 625
+      },
+      "n": 5000,
+      "within_crc_size_keys_with_multiple_entries": 0
+    }
+  },
+  "crc_size_candidates_verified": [
+    {
+      "archive_pair": [
+        "nonorm",
+        "nonorm"
+      ],
+      "crc32_size": [
+        1723930162,
+        152228
+      ],
+      "distinct_decoded_pixel_hashes": 2,
+      "distinct_native_hashes": 2,
+      "members": [
+        {
+          "archive": "nonorm",
+          "category": "DEB",
+          "mode": "RGB",
+          "native_sha256": "4b32c9ba0bb5494bf394b2b2e6f3164d1d3d94f57508fd6f6de64118152a3188",
+          "pixel_sha256": "297348b3247abe8dffc3df28e945abce6f37fe84731125040bd33b4acfa78611",
+          "shape": [
+            224,
+            224
+          ]
+        },
+        {
+          "archive": "nonorm",
+          "category": "LYM",
+          "mode": "RGB",
+          "native_sha256": "b2cef357dcc307d92b0b064d91397cfb400c5a2d66a4315230335cb488908487",
+          "pixel_sha256": "7c3eaa3f932caf4e8e24b3450422a2fc8dca14cdcc22179371240b77451eb27f",
+          "shape": [
+            224,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "archive_pair": [
+        "norm",
+        "nonorm"
+      ],
+      "crc32_size": [
+        2053334831,
+        152228
+      ],
+      "distinct_decoded_pixel_hashes": 2,
+      "distinct_native_hashes": 2,
+      "members": [
+        {
+          "archive": "norm",
+          "category": "DEB",
+          "mode": "RGB",
+          "native_sha256": "824c83470e119f4903fe46b17734edd6851b99fd5ac82435a2c3911434762065",
+          "pixel_sha256": "4db35a13fbf6c61c20ca49a1a34c1377487ff21db90ab3c551e4ffbb9d198053",
+          "shape": [
+            224,
+            224
+          ]
+        },
+        {
+          "archive": "nonorm",
+          "category": "TUM",
+          "mode": "RGB",
+          "native_sha256": "68e2329f52b1bad1704c324fdfce4e6ec9ef331d7642ec1f1bcb349b5114f71f",
+          "pixel_sha256": "33156a502abd05025c328ef6f2106822c4485df8d9078cb4d079fd5d71495acb",
+          "shape": [
+            224,
+            224
+          ]
+        }
+      ]
+    }
+  ],
+  "cross": {
+    "external:old2016": {
+      "crc_size_candidates": 0,
+      "same_basenames": 0
+    },
+    "nonorm:external": {
+      "crc_size_candidates": 0,
+      "same_basenames": 0
+    },
+    "nonorm:old2016": {
+      "crc_size_candidates": 0,
+      "same_basenames": 0
+    },
+    "norm:external": {
+      "crc_size_candidates": 0,
+      "same_basenames": 0
+    },
+    "norm:nonorm": {
+      "crc_size_candidates": 1,
+      "same_basenames": 0
+    },
+    "norm:old2016": {
+      "crc_size_candidates": 0,
+      "same_basenames": 0
+    }
+  }
+}
