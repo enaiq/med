@@ -1,0 +1,34 @@
+{
+  "checked_utc": "2026-12-19",
+  "doi": "10.1093/gpbjnl/qzae011",
+  "claims_checked": [
+    "The published Figure 6D uses overlapping HCCDB17/HCCDB24 records with exact common specimen lineage and outcomes.",
+    "The Figure 6B immune-score significance annotations are reproduced by pooling randomized active and placebo arms under the upstream expression-signature label."
+  ],
+  "searches": [
+    {
+      "query": "site:pubpeer.com \"10.1093/gpbjnl/qzae011\" OR \"HCCDB v2.0\"",
+      "result": "No indexed corresponding audit."
+    },
+    {
+      "query": "site:blacklight.science \"qzae011\" OR \"HCCDB v2\"",
+      "result": "No indexed corresponding audit."
+    },
+    {
+      "query": "\"HCCDB17\" \"HCCDB24\" GSE76427 overlap duplicate qzae011 6D discrepancy integrity",
+      "result": "Primary papers include the source accession and dated download; no corresponding public reanalysis of the two 107-person panels surfaced."
+    },
+    {
+      "query": "\"HCCDB28\" \"Fig\" \"placebo\" qzae011 sorafenib response signature oversight",
+      "result": "Original study and its source GEO records report the 146-gene label and randomized arms. The HCCDB plotted-pooling audit did not surface."
+    },
+    {
+      "query": "site:metascienceobservatory.org \"10.1093/gpbjnl/qzae011\" HCCDB",
+      "result": "No corresponding audit in returned results."
+    },
+    {
+      "query": "\"10.1093/gpbjnl/qzae011\" \"corrigendum\" OR \"erratum\" OR \"correction\" HCCDB",
+      "result": "No corresponding publisher correction in returned results. The frozen Crossref target record has no linked update-to or updated-by entry."
+    }
+  ]
+}
