@@ -1,0 +1,60 @@
+{
+  "checked_utc": "2026-12-19",
+  "method": "读取三个原始 CSV，去 DOI 链接前缀及外部空格后统一小写，逐字匹配。覆盖所列 15 个 DOI。",
+  "scope": "只核对该日期的公开目录。各报告另列原刊、更正及讨论索引；目录交集为零并不能证明绝对首发。",
+  "works": {
+    "Fenton / Warburg": [
+      "10.1093/jmcb/mjy039",
+      "10.1016/j.gpb.2018.12.006"
+    ],
+    "烟草归因肺癌": [
+      "10.20043/j.cnki.mpm.202401015",
+      "10.1002/cncr.34850"
+    ],
+    "胰腺癌参考组织": [
+      "10.1038/s41392-025-02265-0",
+      "10.1038/s41422-019-0195-y"
+    ],
+    "路易体痴呆指南": [
+      "10.3760/cma.j.issn.0254-9026.2021.12.001",
+      "10.3760/cma.j.cn113694-20241028-00699",
+      "10.3969/j.issn.1672-6731.2026.08.002",
+      "10.3760/cma.j.issn.0376-2491.2018.13.003"
+    ],
+    "NOTABLE": [
+      "10.1200/jco.22.02630",
+      "10.1038/s41598-025-90960-x"
+    ],
+    "前列腺 MRI": [
+      "10.21037/qims-21-1089",
+      "10.11938/cjmr20192717",
+      "10.1007/s00261-025-04858-3"
+    ]
+  },
+  "catalogs": [
+    {
+      "name": "Blacklight",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "column": "paper_link",
+      "rows": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "matched_dois": []
+    },
+    {
+      "name": "Metascience Observatory RNG",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "column": "doi",
+      "rows": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "matched_dois": []
+    },
+    {
+      "name": "Metascience Observatory 补件",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "column": "doi",
+      "rows": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "matched_dois": []
+    }
+  ]
+}

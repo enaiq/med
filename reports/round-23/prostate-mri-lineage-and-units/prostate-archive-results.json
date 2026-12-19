@@ -1,0 +1,297 @@
+{
+  "image_manifests": {
+    "prostatex2_image_train_test_subject_intersection": 0,
+    "prostatex2_test_manifest": {
+      "matched_PI_CAI_exam_keys_in_published_crosswalk": 59,
+      "matched_TCIA_series": 252,
+      "same_subject_mapped_to_PI_CAI": 59,
+      "series_UID_in_manifest": 252,
+      "study_UUIDs": 63,
+      "subjects": 63,
+      "subjects_within_same_named_lesion_table": 63
+    },
+    "prostatex2_train_manifest": {
+      "matched_PI_CAI_exam_keys_in_published_crosswalk": 93,
+      "matched_TCIA_series": 396,
+      "same_subject_mapped_to_PI_CAI": 93,
+      "series_UID_in_manifest": 396,
+      "study_UUIDs": 99,
+      "subjects": 99,
+      "subjects_within_same_named_lesion_table": 99
+    },
+    "prostatex_image_train_test_subject_intersection": 0,
+    "prostatex_test_manifest": {
+      "matched_PI_CAI_exam_keys_in_published_crosswalk": 134,
+      "matched_TCIA_series": 1909,
+      "same_subject_mapped_to_PI_CAI": 134,
+      "series_UID_in_manifest": 1909,
+      "study_UUIDs": 142,
+      "subjects": 142,
+      "subjects_within_same_named_lesion_table": 140
+    },
+    "prostatex_train_manifest": {
+      "matched_PI_CAI_exam_keys_in_published_crosswalk": 194,
+      "matched_TCIA_series": 1977,
+      "same_subject_mapped_to_PI_CAI": 193,
+      "series_UID_in_manifest": 1977,
+      "study_UUIDs": 205,
+      "subjects": 204,
+      "subjects_within_same_named_lesion_table": 204
+    },
+    "tcia_digest_patients": 346,
+    "tcia_digest_series": 18321,
+    "tcia_digest_study_UIDs": 349
+  },
+  "lesion_lists": {
+    "prostatex2_test_zip/ProstateX-2-Findings-Test.csv": {
+      "clinical_grade_aggregate": {},
+      "distinct_patients": 63,
+      "lesions": 70,
+      "mapped_lesions": 66,
+      "mapped_new_case_endpoint_comparison": {},
+      "mapped_patient_count": 59,
+      "old_lesion_ClinSig": {
+        "": 70
+      },
+      "old_lesion_GGG": {
+        "": 70
+      },
+      "patient_lesion_histogram": {
+        "1": 57,
+        "2": 5,
+        "3": 1
+      },
+      "unmapped_patient_count": 4
+    },
+    "prostatex2_train_zip/ProstateX-2-Findings-Train.csv": {
+      "clinical_grade_aggregate": {},
+      "distinct_patients": 99,
+      "lesions": 112,
+      "mapped_lesions": 105,
+      "mapped_new_case_endpoint_comparison": {},
+      "mapped_patient_count": 93,
+      "old_lesion_ClinSig": {
+        "": 112
+      },
+      "old_lesion_GGG": {
+        "1": 36,
+        "2": 41,
+        "3": 20,
+        "4": 8,
+        "5": 7
+      },
+      "patient_lesion_histogram": {
+        "1": 87,
+        "2": 11,
+        "3": 1
+      },
+      "unmapped_patient_count": 6
+    },
+    "prostatex_test_csv/prostatex_test_csv": {
+      "clinical_grade_aggregate": {
+        "old_case_any_positive=False_new_case_ISUP=0": 79,
+        "old_case_any_positive=False_new_case_ISUP=1": 11,
+        "old_case_any_positive=True_new_case_ISUP=2": 22,
+        "old_case_any_positive=True_new_case_ISUP=3": 9,
+        "old_case_any_positive=True_new_case_ISUP=4": 6,
+        "old_case_any_positive=True_new_case_ISUP=5": 6
+      },
+      "distinct_patients": 140,
+      "lesions": 208,
+      "mapped_lesions": 198,
+      "mapped_new_case_endpoint_comparison": {
+        "old_case_any_positive=False_new_exam_positive=False": 90,
+        "old_case_any_positive=True_new_exam_positive=True": 43
+      },
+      "mapped_patient_count": 133,
+      "old_lesion_ClinSig": {
+        "FALSE": 160,
+        "TRUE": 48
+      },
+      "old_lesion_GGG": {
+        "": 208
+      },
+      "patient_lesion_histogram": {
+        "1": 86,
+        "2": 42,
+        "3": 10,
+        "4": 2
+      },
+      "unmapped_patient_count": 7
+    },
+    "prostatex_test_orig_zip/ProstateX-TestLesionInformation/ProstateX-Findings-Test.csv": {
+      "clinical_grade_aggregate": {},
+      "distinct_patients": 140,
+      "lesions": 208,
+      "mapped_lesions": 198,
+      "mapped_new_case_endpoint_comparison": {},
+      "mapped_patient_count": 133,
+      "old_lesion_ClinSig": {
+        "": 208
+      },
+      "old_lesion_GGG": {
+        "": 208
+      },
+      "patient_lesion_histogram": {
+        "1": 86,
+        "2": 42,
+        "3": 10,
+        "4": 2
+      },
+      "unmapped_patient_count": 7
+    },
+    "prostatex_train_zip/ProstateX-TrainingLesionInformationv2/ProstateX-Findings-Train.csv": {
+      "clinical_grade_aggregate": {
+        "old_case_any_positive=False_new_case_ISUP=0": 97,
+        "old_case_any_positive=False_new_case_ISUP=1": 27,
+        "old_case_any_positive=False_new_case_ISUP=2": 2,
+        "old_case_any_positive=True_new_case_ISUP=1": 2,
+        "old_case_any_positive=True_new_case_ISUP=2": 33,
+        "old_case_any_positive=True_new_case_ISUP=3": 20,
+        "old_case_any_positive=True_new_case_ISUP=4": 6,
+        "old_case_any_positive=True_new_case_ISUP=5": 6
+      },
+      "distinct_patients": 204,
+      "lesions": 330,
+      "mapped_lesions": 312,
+      "mapped_new_case_endpoint_comparison": {
+        "old_case_any_positive=False_new_exam_positive=False": 124,
+        "old_case_any_positive=False_new_exam_positive=True": 2,
+        "old_case_any_positive=True_new_exam_positive=False": 2,
+        "old_case_any_positive=True_new_exam_positive=True": 65
+      },
+      "mapped_patient_count": 193,
+      "old_lesion_ClinSig": {
+        "FALSE": 254,
+        "TRUE": 76
+      },
+      "old_lesion_GGG": {
+        "": 330
+      },
+      "patient_lesion_histogram": {
+        "1": 111,
+        "2": 64,
+        "3": 26,
+        "4": 2,
+        "5": 1
+      },
+      "unmapped_patient_count": 11
+    }
+  },
+  "mapping": {
+    "centres_of_mapped_studies": {
+      "RUMC": 328
+    },
+    "csPCa_outcome": {
+      "NO": 217,
+      "YES": 111
+    },
+    "known_train_test_lesion_subject_sets_intersect": 0,
+    "mapped_old_cases_in_neither_original_lesion_list": 1,
+    "n_published_old_exam_links": 328,
+    "number_of_linked_patients_with_multiple_linked_exams": 1,
+    "old_mapping_linked_patients_with_later_or_other_public_exam": 3,
+    "raw_exam_keys_matching_TciA_TechnicalDigest": 328,
+    "unique_new_patients": 327,
+    "unique_new_studies": 328,
+    "unique_old_patient_ids": 327
+  },
+  "pi_cai": {
+    "case_ISUP": {
+      "0": 847,
+      "1": 228,
+      "2": 234,
+      "3": 99,
+      "4": 40,
+      "5": 52
+    },
+    "case_ISUP0_with_no_histology_record": 468,
+    "case_csPCa": {
+      "NO": 1075,
+      "YES": 425
+    },
+    "center": {
+      "PCNN": 350,
+      "RUMC": 800,
+      "ZGT": 350
+    },
+    "histology_type_counts": {
+      "-": 468,
+      "MRBx": 580,
+      "RP": 25,
+      "SysBx": 217,
+      "SysBx+MRBx": 210
+    },
+    "multiple_exam_patients_differing_csPCa_outcome_count": 6,
+    "number_of_patients_with_multiple_exams": 23,
+    "patient_count": 1476,
+    "studies_per_patient_histogram": {
+      "1": 1453,
+      "2": 22,
+      "3": 1
+    },
+    "study_count": 1500
+  },
+  "sources": {
+    "mapping": {
+      "bytes": 16402,
+      "sha256": "91bfc8b020f3c75999eca63a0ac92e79f15330f1bb13c94e493f0b5cebf3f4a5",
+      "url": "https://raw.githubusercontent.com/DIAGNijmegen/picai_labels/ce4a4723d7c46d882a6cbaacb40ed6c4be86282f/additional_resources/ProstateX-mapping.json"
+    },
+    "marksheet": {
+      "bytes": 97708,
+      "sha256": "23eab23790886258440b4af2842733332003f2c59f0a007b1e7b6b44572cf0ae",
+      "url": "https://raw.githubusercontent.com/DIAGNijmegen/picai_labels/ce4a4723d7c46d882a6cbaacb40ed6c4be86282f/clinical_information/marksheet.csv"
+    },
+    "prostatex2_test_manifest": {
+      "bytes": 16610,
+      "sha256": "cbb10d319dbdb849375501d9f1456f2195732a2b713e8ae10f8d186f09c4d386",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/PROSTATEx2-test.tcia"
+    },
+    "prostatex2_test_zip": {
+      "bytes": 1325491,
+      "sha256": "075845e5d18f7032d391bef48c2cb9c0a3f4db9a3e6943f1ae3644aa719f797b",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/ProstateX2-DataInfo-Test.zip"
+    },
+    "prostatex2_train_manifest": {
+      "bytes": 25970,
+      "sha256": "8b4a7a97caae4365c7c55011508ee8567565d4a73928091b52975679bc55388e",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/PROSTATExChallenge2-v2-doiJNLP.tcia"
+    },
+    "prostatex2_train_zip": {
+      "bytes": 1333723,
+      "sha256": "6573260a8732aaa62a041d0e175889d02f40a87ba928db8045b7f368620accd5",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/ProstateX2-DataInfo-Train.zip"
+    },
+    "prostatex_test_csv": {
+      "bytes": 11157,
+      "sha256": "a7a03172275918a489819895d38a8a822d04fc4a99f0c8d7a3829ae21d4740b7",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/ProstateX-Findings-Test.csv"
+    },
+    "prostatex_test_manifest": {
+      "bytes": 124315,
+      "sha256": "a0482a867b2f9ad727e5286c8a6abe2fb561549ef75f7addc61b081dde3be56b",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/PROSTATEx-test.tcia"
+    },
+    "prostatex_test_orig_zip": {
+      "bytes": 241889,
+      "sha256": "a10804d23a3f2919f77c441b1718376d8fea7a05b6fd1a0aab0bcfd8f6fcf9e4",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/ProstateX-TestLesionInformation.zip"
+    },
+    "prostatex_train_manifest": {
+      "bytes": 128735,
+      "sha256": "b5d2df21823598a01b30c3f319250b7e481c9254f6634dec21dcd3a1057d1422",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/PROSTATEx-train.tcia"
+    },
+    "prostatex_train_zip": {
+      "bytes": 287527,
+      "sha256": "fe862406213c058d7d714439f86a8df15efea7507aa7da3732a10fd9347c7c5e",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/ProstateX-TrainingLesionInformationv2.zip"
+    },
+    "tcia_public_digest": {
+      "bytes": 3020679,
+      "sha256": "bdc19c6b93f5fbaf8d9165fb5d5bf9a601e4da942554bea8fdb47eb71690f0a0",
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/PROSTATEx-v1-doiJNLP-nbia-digest.xlsx"
+    }
+  }
+}

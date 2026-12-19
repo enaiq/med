@@ -1,0 +1,156 @@
+{
+  "source": {
+    "url": "https://html.rhhz.net/bpxzz/html/2019-2717.htm?view=1",
+    "bytes": 76813,
+    "sha256": "10c3127c2c0386ad5e60607ca5dc34598e13f6d620262f432625245efdcb0210"
+  },
+  "metrics": [
+    {
+      "recall_pair_candidates": 2,
+      "specificity_pair_candidates": 1,
+      "all_four_metric_matches": [],
+      "name": "Inception-V4",
+      "as_published": {
+        "precision": "0.8669",
+        "sensitivity": "0.8909",
+        "specificity": "0.8919",
+        "F1": "0.8786",
+        "AUC": "0.9395"
+      },
+      "max_same_weights_harmonic_F1_after_rounding": 0.8787861681551852,
+      "minimum_display_F1_after_rounding": 0.87855
+    },
+    {
+      "recall_pair_candidates": 0,
+      "specificity_pair_candidates": 0,
+      "all_four_metric_matches": [],
+      "name": "ResNet50",
+      "as_published": {
+        "precision": "0.8950",
+        "sensitivity": "0.8050",
+        "specificity": "0.8809",
+        "F1": "0.8727",
+        "AUC": "0.9343"
+      },
+      "max_same_weights_harmonic_F1_after_rounding": 0.8476677871889888,
+      "minimum_display_F1_after_rounding": 0.87265
+    },
+    {
+      "recall_pair_candidates": 1,
+      "specificity_pair_candidates": 1,
+      "all_four_metric_matches": [
+        {
+          "TP45": 37,
+          "TN45": 40,
+          "TP55": 49,
+          "TN55": 50,
+          "mean_precision": 0.8941798941798942,
+          "mean_sensitivity": 0.8565656565656565,
+          "mean_specificity": 0.898989898989899,
+          "mean_F1": 0.8748286407255088
+        }
+      ],
+      "name": "CNN40 Inception",
+      "as_published": {
+        "precision": "0.8942",
+        "sensitivity": "0.8566",
+        "specificity": "0.8990",
+        "F1": "0.8748",
+        "AUC": "0.9278"
+      },
+      "max_same_weights_harmonic_F1_after_rounding": 0.875046276200811,
+      "minimum_display_F1_after_rounding": 0.87475
+    },
+    {
+      "recall_pair_candidates": 3,
+      "specificity_pair_candidates": 1,
+      "all_four_metric_matches": [
+        {
+          "TP45": 33,
+          "TN45": 42,
+          "TP55": 43,
+          "TN55": 51,
+          "mean_precision": 0.9157801418439716,
+          "mean_sensitivity": 0.7575757575757576,
+          "mean_specificity": 0.9303030303030303,
+          "mean_F1": 0.8289760348583878
+        }
+      ],
+      "name": "CNN40 bottleneck_fc",
+      "as_published": {
+        "precision": "0.9158",
+        "sensitivity": "0.7576",
+        "specificity": "0.9303",
+        "F1": "0.8290",
+        "AUC": "0.9485"
+      },
+      "max_same_weights_harmonic_F1_after_rounding": 0.8292724858081865,
+      "minimum_display_F1_after_rounding": 0.82895
+    },
+    {
+      "recall_pair_candidates": 1,
+      "specificity_pair_candidates": 1,
+      "all_four_metric_matches": [
+        {
+          "TP45": 40,
+          "TN45": 39,
+          "TP55": 52,
+          "TN55": 52,
+          "mean_precision": 0.9075098814229249,
+          "mean_sensitivity": 0.9171717171717172,
+          "mean_specificity": 0.906060606060606,
+          "mean_F1": 0.9122877122877123
+        }
+      ],
+      "name": "CNN40 bottleneck_nobn",
+      "as_published": {
+        "precision": "0.9075",
+        "sensitivity": "0.9172",
+        "specificity": "0.9061",
+        "F1": "0.9123",
+        "AUC": "0.9644"
+      },
+      "max_same_weights_harmonic_F1_after_rounding": 0.9123742190925033,
+      "minimum_display_F1_after_rounding": 0.91225
+    },
+    {
+      "recall_pair_candidates": 1,
+      "specificity_pair_candidates": 1,
+      "all_four_metric_matches": [
+        {
+          "TP45": 39,
+          "TN45": 43,
+          "TP55": 49,
+          "TN55": 54,
+          "mean_precision": 0.965609756097561,
+          "mean_sensitivity": 0.8787878787878788,
+          "mean_specificity": 0.9686868686868687,
+          "mean_F1": 0.92015503875969
+        }
+      ],
+      "name": "CNN40 bottleneck",
+      "as_published": {
+        "precision": "0.9656",
+        "sensitivity": "0.8788",
+        "specificity": "0.9687",
+        "F1": "0.9202",
+        "AUC": "0.9726"
+      },
+      "max_same_weights_harmonic_F1_after_rounding": 0.9202076470588235,
+      "minimum_display_F1_after_rounding": 0.92015
+    }
+  ],
+  "conditional_within_class_uniform_slice_split_local_site_counts": {
+    "malignant": {
+      "scans": 22,
+      "slices": 116,
+      "probability_lower": 0.8103448275862069
+    },
+    "benign": {
+      "scans": 14,
+      "slices": 148,
+      "probability_lower": 0.9054054054054054
+    },
+    "test_expected_share_lower": 0.8458509993943065
+  }
+}
