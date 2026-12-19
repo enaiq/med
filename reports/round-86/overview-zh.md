@@ -7,6 +7,7 @@
 | [布瑞哌唑与阿尔茨海默病激越](brexpiprazole-ad-agitation/report-zh.md) | 登记变化值与基线四格一致；核对国内指南引文与随机端点。 |
 | [子宫内膜癌术后随访 TOTEM](endometrial-totem-surveillance/report-zh.md) | 两版指南的比较对象、三种随机人数标签与下游远处复发计数。 |
 | [乳腺叶状肿瘤风险集和病理图版](phyllodes-lineage/report-zh.md) | 五年KM上界、原刊病理分层及下游PDF整版复用。 |
+| [食管癌三县评分 ROC](rses-three-county-roc/REPORT.md) | 两条原图与表格工作点交叉；[原开发系数复核](rses-three-county-roc/coefficient-roc-addendum.md)。 |
 
 ## 证据边界
 

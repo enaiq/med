@@ -1,0 +1,82 @@
+{
+  "checked_utc": "2026-12-19",
+  "main_doi": "10.1002/cac2.12186",
+  "main_pmc": "PMC8360639",
+  "publications": {
+    "Li_main": "https://onlinelibrary.wiley.com/doi/10.1002/cac2.12186",
+    "Chen_derivation": "https://onlinelibrary.wiley.com/doi/10.1002/ijc.33208",
+    "Chen_derivation_sites": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ijc.33208#page=3",
+    "Zeng_same_trial": "https://doi.org/10.1186/s12876-020-01517-3",
+    "Jiang_external": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11062607/"
+  },
+  "reproduction": {
+    "requirements": [
+      "Python 3.10+",
+      "numpy",
+      "scipy",
+      "openpyxl",
+      "PyMuPDF",
+      "Pillow"
+    ],
+    "online": "python verify.py > rerun.json",
+    "offline": "python verify.py --source-dir DIRECTORY > rerun.json"
+  },
+  "sources": [
+    {
+      "file": "PMC8360639.1.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8360639.1/PMC8360639.1.xml",
+      "bytes": 105368,
+      "sha256": "e32eb44adb732912573a722418fea1a4da6292104d87b74bcd875781318dba5e",
+      "where": "Article; Methods 2.1–2.4, Results 3.1–3.3, Discussion, Table 3 id cac212186-tbl-0003 and references 10, 21, 23."
+    },
+    {
+      "file": "PMC8360639.1.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8360639.1/PMC8360639.1.pdf",
+      "bytes": 886448,
+      "sha256": "728cd40497273acf2c44c0eb518221ca9ae7d41fa58d1ad8d4e752c1d97abfcb",
+      "where": "Physical p.4 Figure 1; p.6 Figure 2A/B xref43 (image 1500×688 SHA-256 b66024753a341327cb9f20960c3e6cd4599bf335b3667745afd23489e19bb6e9); p.7 Figure 3 xref57 (image 2076×1876 SHA-256 d6398e0d1911c2ba30c81c50328b4f072de637f83787c5637ca190a32b9b9c13); p.9 Table 3."
+    },
+    {
+      "file": "CAC2-41-715-s001.docx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8360639.1/CAC2-41-715-s001.docx",
+      "bytes": 118317,
+      "sha256": "1943b42935388cd8b8cdbf8adacf872af11db12c8d737f5ec04bc98da662240e",
+      "where": "Supplementary Figure S1: ZIP member word/media/image1.tiff, 1052×920 pixels, SHA-256 91a2b1304f595a6539b3375a6932adb6d73d949ae0616d7cb8f1669aa509dbb2."
+    },
+    {
+      "file": "CAC2-41-715-s002.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8360639.1/CAC2-41-715-s002.xlsx",
+      "bytes": 22739,
+      "sha256": "8b0a1919db46fedd2d9bc76953a512c2c5e41540fd9f7c5b2a463fa6c768f4a1",
+      "where": "Sheet1 unit costs and exclusion footnote; Sheet2 H–L by county; Sheets3–6 complete aggregate thresholds, pooled and Cixian, Linzhou, Wuwei."
+    },
+    {
+      "file": "PMC7686770.1.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7686770.1/PMC7686770.1.xml",
+      "bytes": 111938,
+      "sha256": "bc940264fb767e4eb9b83ac9fde5634e53de9e9f1a1653c5a8b2f3ccb3a772b2",
+      "where": "Zeng et al. 2020 initial same-parent trial report, Results; Table 2 id Tab2 high-risk screened lesions."
+    },
+    {
+      "file": "PMC11062607.1.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11062607.1/PMC11062607.1.pdf",
+      "bytes": 459015,
+      "sha256": "a4dbcc18e468a1a187d724acf92810fee16252420c4f1cf912661923cb75bb96",
+      "where": "Jiang et al. 2024, physical p.3 Outcomes and Predictors, p.6 Table 3 Chen et al. (19) and p.7 Discussion citation (34)."
+    },
+    {
+      "file": "who-16008577.html",
+      "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR-EOR-16008577",
+      "bytes_in_observed_snapshot": 63953,
+      "observed_sha256": "c9bd402b80717adcc37ec78db656e81cd099b4b4d88910ee7b312e1fe94093be",
+      "where": "Public mirrored trial fields for first enrolment, date registered and primary/secondary outcomes. HTML request variables are dynamic; verification compares displayed fields."
+    }
+  ],
+  "support_inspected": [
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11062607.1/acg-119-814-s001.pdf",
+      "sha256": "907cb56cb10431ff800eca74d172cf608e342b643cc6b88fd65db0d26fdf33a8",
+      "where": "Jiang S5/S6 baseline eligibility and predictor matching."
+    }
+  ]
+}
