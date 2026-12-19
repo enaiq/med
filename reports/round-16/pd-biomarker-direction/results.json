@@ -1,0 +1,293 @@
+{
+  "sources": {
+    "Ba PDF": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6174574.1/PMC6174574.1.pdf",
+      "sha256": "6548347be65a6956c815898f6b79a0dab3123775b953ec665f353f630e027d44"
+    },
+    "Ba JATS": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6174574.1/PMC6174574.1.xml",
+      "sha256": "9ff7f4348357d7f18bbfc36718eb305ad1b168107fbb74fc7b6ff2a1dbf79034"
+    },
+    "Guan PDF": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9532252.1/PMC9532252.1.pdf",
+      "sha256": "bb9c73b405dcbe47558cf517c2ee9219fff3b44031e20536b9afb8888ee228ec"
+    },
+    "Guan JATS": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9532252.1/PMC9532252.1.xml",
+      "sha256": "3c0f5fc299556a371a370d2274f49f3223c19496fcde11c1ba6edd49a2795b2b"
+    },
+    "GEO sample metadata only": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141578&targ=gsm&form=text&view=brief",
+      "sha256": null
+    }
+  },
+  "Ba": {
+    "publisher_url": "https://translationalneurodegeneration.biomedcentral.com/track/pdf/10.1186/s40035-018-0129-5",
+    "pages": [
+      2,
+      4,
+      5,
+      7
+    ],
+    "formula_tex": "\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$ \\Delta \\%\\mathrm{MoCA}=\\left(\\frac{\\mathrm{MoCA}\\ \\mathrm{follow}-\\mathrm{up}-\\mathrm{MoCA}\\ \\mathrm{baseline}}{\\mathrm{MoCA}\\ \\mathrm{baseline}}\\right)\\mathrm{x}\\ 100 $$\\end{document}",
+    "figure1": {
+      "page": 5,
+      "xref": 99,
+      "sha256": "ad13723853491f5b75ca838ceb12f23929a3b0ce2e7887e0767dddf520cb6811",
+      "negative_bars": [
+        {
+          "column": 1046,
+          "dark_y_range": [
+            333,
+            388
+          ]
+        },
+        {
+          "column": 1287,
+          "dark_y_range": [
+            334,
+            345
+          ]
+        }
+      ]
+    },
+    "published_regression_and_example": {
+      "predictor_contrast_pg_per_ml": [
+        354,
+        384
+      ],
+      "beta": -0.03,
+      "fitted_endpoint_pp_difference": 0.9,
+      "illustrative_baseline_moca": 26.98,
+      "three_year_raw_points_if_3y_endpoint": 0.24282,
+      "three_year_raw_points_if_annualized_linear": 0.72846,
+      "printed_example_extra_decline_in_raw_points": 2.7,
+      "table4": {
+        "Aβ 1–42 (RBD group)": [
+          "−0.03 ± 0.01",
+          "0.003*"
+        ],
+        "Aβ 1–42 (non-RBD group)": [
+          "−0.001 ± 0.007",
+          "0.944"
+        ],
+        "Group (categorical RBD and non-RBD)": [
+          "2.95 ± 1.18",
+          "0.013*"
+        ],
+        "Aβ 1–42 *Group": [
+          "−2.85 ± 1.15",
+          "0.014*"
+        ]
+      },
+      "equation": "100*(follow-up MoCA - baseline MoCA)/baseline MoCA",
+      "scaling_report_note": "interaction from common model with potentially different adjustment or unstated scaling; comparison not forced by group coefficients"
+    },
+    "baseline_tests": {
+      "Geriatric_Depression_Scale": {
+        "row": [
+          "Geriatric Depression Scale",
+          "5.39 ± 1.94",
+          "5.10 ± 1.37",
+          "0.065"
+        ],
+        "student_p": 0.10247889185466776,
+        "welch_p": 0.1301740320638928,
+        "p_bounds_with_rounding_full_counts": [
+          0.09023107594399873,
+          0.11593396675652891
+        ],
+        "student_p_lower_bound_all_counts_to_printed_caps": 0.09023107594399873
+      },
+      "CSF_Abeta42": {
+        "row": [
+          "Aβ 1–42 (pg/ml)",
+          "354.70 ± 103.45",
+          "384.73 ± 90.77",
+          "0.005*"
+        ],
+        "student_p": 0.004550091725738761,
+        "welch_p": 0.005938427620241512,
+        "p_bounds_with_rounding_full_counts": [
+          0.004534723691060826,
+          0.00456550551952693
+        ],
+        "student_p_lower_bound_all_counts_to_printed_caps": 0.004534723691060826
+      },
+      "males": {
+        "printed_p": 0.564,
+        "counts": [
+          [
+            92,
+            44
+          ],
+          [
+            137,
+            77
+          ]
+        ],
+        "pearson": 0.48662759258301647,
+        "yates": 0.5616487257761738,
+        "fisher_two_sided": 0.5644145032539901
+      },
+      "UPDRS_item_1_1": {
+        "printed_p": 0.159,
+        "counts": [
+          [
+            39,
+            97
+          ],
+          [
+            46,
+            168
+          ]
+        ],
+        "pearson": 0.12673257095583618,
+        "yates": 0.16173924046584492,
+        "fisher_two_sided": 0.15926829012769708
+      }
+    }
+  },
+  "Guan": {
+    "publisher_url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2022.992505/pdf",
+    "figure2": {
+      "page": 5,
+      "xref": 82,
+      "sha256": "df65e16b81342930040263aac9b9095dcce67af5c982d0537f4ad58853a60a29",
+      "width": 3528,
+      "height": 2805,
+      "row_origin": "native image upper left",
+      "readouts": {
+        "Mac": {
+          "columns": [
+            2704,
+            2864
+          ],
+          "native_y_dark_runs_HC_and_PD": [
+            [
+              2179,
+              2181
+            ],
+            [
+              1998,
+              2001
+            ]
+          ],
+          "median_pixel_separation": 180.5
+        },
+        "NK": {
+          "columns": [
+            3125,
+            3294
+          ],
+          "native_y_dark_runs_HC_and_PD": [
+            [
+              2170,
+              2172
+            ],
+            [
+              2009,
+              2011
+            ]
+          ],
+          "median_pixel_separation": 161.0
+        }
+      }
+    },
+    "full_GEO_CSF_sample_counts": {
+      "Parkinson's Disease": 9,
+      "healthy control": 11,
+      "Dementia with Lewy Bodies": 2
+    },
+    "replication_selected": [
+      {
+        "accession": "GSM4208772",
+        "Guan_group": "HC",
+        "cells": 1320,
+        "GEO_diagnosis": "healthy control"
+      },
+      {
+        "accession": "GSM4208773",
+        "Guan_group": "HC",
+        "cells": 1530,
+        "GEO_diagnosis": "healthy control"
+      },
+      {
+        "accession": "GSM4208774",
+        "Guan_group": "HC",
+        "cells": 1836,
+        "GEO_diagnosis": "healthy control"
+      },
+      {
+        "accession": "GSM4208775",
+        "Guan_group": "HC",
+        "cells": 2000,
+        "GEO_diagnosis": "healthy control"
+      },
+      {
+        "accession": "GSM4208778",
+        "Guan_group": "HC",
+        "cells": 1305,
+        "GEO_diagnosis": "healthy control"
+      },
+      {
+        "accession": "GSM4208779",
+        "Guan_group": "HC",
+        "cells": 1423,
+        "GEO_diagnosis": "healthy control"
+      },
+      {
+        "accession": "GSM4404055",
+        "Guan_group": "HC",
+        "cells": 820,
+        "GEO_diagnosis": "healthy control"
+      },
+      {
+        "accession": "GSM4208766",
+        "Guan_group": "PD",
+        "cells": 1433,
+        "GEO_diagnosis": "Parkinson's Disease"
+      },
+      {
+        "accession": "GSM4208768",
+        "Guan_group": "PD",
+        "cells": 524,
+        "GEO_diagnosis": "Parkinson's Disease"
+      },
+      {
+        "accession": "GSM4208769",
+        "Guan_group": "PD",
+        "cells": 1195,
+        "GEO_diagnosis": "Parkinson's Disease"
+      },
+      {
+        "accession": "GSM4208770",
+        "Guan_group": "PD",
+        "cells": 1068,
+        "GEO_diagnosis": "Parkinson's Disease"
+      },
+      {
+        "accession": "GSM4404054",
+        "Guan_group": "PD",
+        "cells": 769,
+        "GEO_diagnosis": "Parkinson's Disease"
+      },
+      {
+        "accession": "GSM4404056",
+        "Guan_group": "PD",
+        "cells": 1474,
+        "GEO_diagnosis": "Parkinson's Disease"
+      },
+      {
+        "accession": "GSM4404057",
+        "Guan_group": "PD",
+        "cells": 1856,
+        "GEO_diagnosis": "Parkinson's Disease"
+      }
+    ],
+    "selected_cell_totals": {
+      "PD": 8319,
+      "HC": 10234
+    }
+  }
+}
