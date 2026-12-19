@@ -6,6 +6,7 @@
 | --- | --- |
 | [肝癌围手术期试验](hcc-perioperative-endpoint-and-tail/README.md) | 区分指南的 RFS/PFS 标签、DFS 登记时钟和决定中位 EFS 的尾部事件。 |
 | [小型肺癌切除试验](lung-segmentectomy-endpoints/report-zh.md) | 原图区分 RFS 事件与术后复发计数；复核国内指南的终点和随机设计。 |
+| [胃癌 PCIF1 生存分析](pcif1-acrg-survival-cutpoint-audit/report-zh.md) | 公开队列复现多变量图 15/16 项；把择点放回置换后，P 由约 .009 变为 .077。 |
 
 ## 证据边界
 
