@@ -8,6 +8,7 @@
 | [帕金森病列线图：输入尺度与验证队列](parkinson-nomogram-units-validation/REPORT.md) | 瑞金报告的 CER 阈值按同量纲及样本标准差最多容纳2人，所列普通 OR 至少需要63人；所谓外验来自同源随机留出。 |
 | [骨髓瘤全国共识：PFS、TTNT 与 MRD](mm-mrd-endpoint-lineage/report-zh.md) | 全国共识将 POLLUX、CASTOR 的至下一次治疗时间列为无进展生存，并将一项维持期测序结果标为流式。 |
 | [SYMBAD 补证：卡马西平分支](symbad-dementia-agitation/carbamazepine-addendum-zh.md) | NIHR 同一章两处更换药物标签；52周未调整区间逆序，26周两项印刷百分比与计数有差。 |
+| [LC25000：测试母视野及肺癌评估口径](lc25000-lineage/report-zh.md) | 正式归档中3000个测试图块均与无标签训练共享母视野；国内原刊两种模型的少样本结果9格相同。 |
 
 ## 证据边界
 
