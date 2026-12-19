@@ -1,0 +1,180 @@
+{
+  "bio_public_plotting": {
+    "lines": {
+      "183": "== \"StackedEnsemble\"){next}",
+      "217": "gsub(\"StackedEnsemble\",\"DeepLearning\"",
+      "228": "base_model_info",
+      "253": "AUC <= lowest_value",
+      "256": "set.seed(1234)",
+      "259": "all_base_model_AUC_selected",
+      "262": "runif(175",
+      "263": "range() %>% .[1]",
+      "264": "range() %>% .[2]",
+      "270": "runif(119",
+      "271": "range() %>% .[1]",
+      "272": "range() %>% .[2]",
+      "278": "runif(159",
+      "279": "range() %>% .[1]",
+      "280": "range() %>% .[2]",
+      "293": "all_base_model_simplified",
+      "294": "geom_boxplot",
+      "298": "position_jitterdodge(jitter.width = 0.2, dodge.width = 0.75)",
+      "308": "Figure S9.pdf",
+      "877": "aml_restack_run_200.RData",
+      "878": "cfMeth_frag_model_0615.Rdata",
+      "882": "Train_list",
+      "891": "tmp$Both",
+      "892": "tmp$automl_1"
+    },
+    "runif_counts": {
+      "CNV": 175,
+      "FSD": 119,
+      "FSR": 159
+    },
+    "seed_literal": 1234,
+    "source_lines": 923,
+    "statplot_point_jitter_height_default": 0,
+    "total_uniform_draws": 453
+  },
+  "doi": "10.1093/gpbjnl/qzaf028",
+  "positive_control_nac": {
+    "BC_response_groups_n": [
+      9,
+      24
+    ],
+    "U": 178,
+    "auc": 0.824074074,
+    "wilcoxon_two_sided_exact": 0.003555466
+  },
+  "positive_tables_confusion_matrices": {
+    "Table 1": [
+      {
+        "FN": 9,
+        "FP": 49,
+        "TN": 53,
+        "TP": 82
+      },
+      {
+        "FN": 15,
+        "FP": 32,
+        "TN": 34,
+        "TP": 128
+      }
+    ],
+    "Table 2": [
+      {
+        "FN": 9,
+        "FP": 15,
+        "TN": 87,
+        "TP": 82
+      },
+      {
+        "FN": 14,
+        "FP": 13,
+        "TN": 53,
+        "TP": 129
+      }
+    ]
+  },
+  "published_39_subcohort": {
+    "figure_1": [
+      14,
+      25
+    ],
+    "figure_3e_thresholds": [
+      {
+        "approx_asymptotic_spearman_p": 0.00106366,
+        "approx_spearman_r": 0.50425101,
+        "cfFrag": {
+          "auc": 0.880555556,
+          "comparison_n": 360,
+          "guaranteed_concordant_2px": 314,
+          "potentially_concordant_2px": 318
+        },
+        "cfMeth": {
+          "auc": 0.863888889,
+          "comparison_n": 360,
+          "guaranteed_concordant_2px": 310,
+          "potentially_concordant_2px": 311
+        },
+        "pixel_color_difference_threshold": 34,
+        "visible_benign_points_after_deblend": 24,
+        "visible_case_points_after_deblend": 15
+      },
+      {
+        "approx_asymptotic_spearman_p": 0.00111653,
+        "approx_spearman_r": 0.50242915,
+        "cfFrag": {
+          "auc": 0.880555556,
+          "comparison_n": 360,
+          "guaranteed_concordant_2px": 316,
+          "potentially_concordant_2px": 318
+        },
+        "cfMeth": {
+          "auc": 0.861111111,
+          "comparison_n": 360,
+          "guaranteed_concordant_2px": 310,
+          "potentially_concordant_2px": 311
+        },
+        "pixel_color_difference_threshold": 40,
+        "visible_benign_points_after_deblend": 24,
+        "visible_case_points_after_deblend": 15
+      }
+    ],
+    "figure_3f": {
+      "cfFrag_purple_path_grid_fit": {
+        "14_cases_25_benign": {
+          "x_px_RMSE": 13.1863,
+          "y_px_RMSE": 21.4176
+        },
+        "15_cases_24_benign": {
+          "x_px_RMSE": 1.1391,
+          "y_px_RMSE": 1.0201
+        }
+      },
+      "panel_origin_baseline_spans_px": [
+        1228,
+        1228
+      ]
+    },
+    "results_text": [
+      15,
+      24
+    ]
+  },
+  "s3_selected_and_seed_fit": {
+    "CNV": {
+      "comparison_matches_median": 15.5,
+      "comparison_seeds_1_to_64_match_range": [
+        10,
+        22
+      ],
+      "heldout_pixel_centers": 39,
+      "seed1234_matches_at_1px": 17,
+      "selected_red_disks": 8,
+      "selected_red_disks_within_0_0015_of_table_s2": 8
+    },
+    "FSD": {
+      "comparison_matches_median": 11.0,
+      "comparison_seeds_1_to_64_match_range": [
+        5,
+        16
+      ],
+      "heldout_pixel_centers": 32,
+      "seed1234_matches_at_1px": 13,
+      "selected_red_disks": 8,
+      "selected_red_disks_within_0_0015_of_table_s2": 8
+    },
+    "FSR": {
+      "comparison_matches_median": 17.0,
+      "comparison_seeds_1_to_64_match_range": [
+        9,
+        23
+      ],
+      "heldout_pixel_centers": 44,
+      "seed1234_matches_at_1px": 16,
+      "selected_red_disks": 7,
+      "selected_red_disks_within_0_0015_of_table_s2": 7
+    }
+  }
+}
