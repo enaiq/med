@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [黑色素细胞全切片外验与弃判](melanocytic-wsi-patient-metrics/report-zh.md) | 从 43 人分母穷举准确率和宏 F1，区分强制三分类与允许弃判的条件。 |
+| [SOPHIE 全切片的数据划分补证](sophie-slide-vs-patient-splits/report-zh.md) | 官方归档核实同人多切片；逐片且不按人分组的随机划分存在条件训练测试交集。 |
 
 ## 证据边界
 
