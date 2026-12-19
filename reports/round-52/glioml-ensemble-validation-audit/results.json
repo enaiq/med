@@ -1,0 +1,330 @@
+{
+  "pinned_implementation": {
+    "trainer_train_row_path": [
+      408,
+      409,
+      520,
+      525,
+      526
+    ],
+    "trainer_explicit_valid_row_alternative": 412,
+    "trainer_oof_eval": 1143,
+    "base_oof_eval_lines": [
+      309,
+      316
+    ],
+    "remove_zero_weight": 64,
+    "greedy_uses_labels_for_weight_selection": 113,
+    "aggregates_nonnegative_selection_weights": [
+      195,
+      205
+    ],
+    "feature_importance_default_original": 1859
+  },
+  "S5_scores": {
+    "N_paper_compounds": 481,
+    "min_displayed_equal_to_a_base": 2,
+    "maximum_strict_wins_under_documented_all_481_scope": 479,
+    "image_dimensions_native_px": [
+      [
+        188,
+        155
+      ],
+      [
+        189,
+        155
+      ],
+      [
+        602,
+        155
+      ],
+      [
+        744,
+        155
+      ],
+      [
+        821,
+        155
+      ],
+      [
+        1376,
+        155
+      ]
+    ],
+    "boxes": [
+      {
+        "compound": "RSL",
+        "visible_best_contributing_model": "LightGBMXT_BAG_L1",
+        "ensemble_validation_score": -6.2489,
+        "best_visible_contributor_score": -6.6279,
+        "arrows_into_ensemble": 7,
+        "ensemble_minus_contributor": 0.379
+      },
+      {
+        "compound": "dasatinib",
+        "visible_best_contributing_model": "NeuralNetTorch_BAG_L1",
+        "ensemble_validation_score": -4.5637,
+        "best_visible_contributor_score": -4.5839,
+        "arrows_into_ensemble": 4,
+        "ensemble_minus_contributor": 0.0202
+      },
+      {
+        "compound": "lovastatin",
+        "visible_best_contributing_model": "NeuralNetTorch_BAG_L1",
+        "ensemble_validation_score": -2.0365,
+        "best_visible_contributor_score": -2.06,
+        "arrows_into_ensemble": 3,
+        "ensemble_minus_contributor": 0.0235
+      },
+      {
+        "compound": "TMZ",
+        "visible_best_contributing_model": "LightGBMXT_BAG_L1",
+        "ensemble_validation_score": -0.4755,
+        "best_visible_contributor_score": -0.4769,
+        "arrows_into_ensemble": 4,
+        "ensemble_minus_contributor": 0.0014
+      },
+      {
+        "compound": "momelotinib",
+        "visible_best_contributing_model": "NeuralNetTorch_BAG_L1",
+        "ensemble_validation_score": -1.1449,
+        "best_visible_contributor_score": -1.1449,
+        "arrows_into_ensemble": 1,
+        "ensemble_minus_contributor": 0.0
+      },
+      {
+        "compound": "BRD-K27986637",
+        "visible_best_contributing_model": "LightGBMLarge_BAG_L1",
+        "ensemble_validation_score": -0.6634,
+        "best_visible_contributor_score": -0.6634,
+        "arrows_into_ensemble": 1,
+        "ensemble_minus_contributor": 0.0
+      }
+    ],
+    "3b_Original_vs_S5_four_abs_differences": {
+      "RSL": 0.0308,
+      "dasatinib": 0.01614,
+      "lovastatin": 0.00526,
+      "TMZ": 0.01146
+    }
+  },
+  "figure_3_and_S7_analysis": {
+    "3c_one_line_four_reads": {
+      "Original": {
+        "visible_points": 9,
+        "published_R2": 0.87,
+        "plot_read_R2": 0.8665970030316749,
+        "leave_out_lowest_outcome_R2": 0.689597223420356,
+        "leave_one_extremes": [
+          0.689597223420356,
+          0.9555548887100919
+        ],
+        "reader_error_2px_full_R2_interval": [
+          0.8109221746750678,
+          0.9138280919426032
+        ],
+        "reader_error_2px_delete_low_R2_interval": [
+          0.5815682952934669,
+          0.7880634306811682
+        ]
+      },
+      "RF20": {
+        "visible_points": 9,
+        "published_R2": 0.83,
+        "plot_read_R2": 0.8322539217824957,
+        "leave_out_lowest_outcome_R2": 0.6051348695246154,
+        "leave_one_extremes": [
+          0.6051348695246154,
+          0.9313252164946111
+        ],
+        "reader_error_2px_full_R2_interval": [
+          0.7751763374507399,
+          0.8824491648695159
+        ],
+        "reader_error_2px_delete_low_R2_interval": [
+          0.49664254690602,
+          0.7086247545844883
+        ]
+      },
+      "RF10": {
+        "visible_points": 9,
+        "published_R2": 0.86,
+        "plot_read_R2": 0.8626314863703296,
+        "leave_out_lowest_outcome_R2": 0.6793622718372119,
+        "leave_one_extremes": [
+          0.6793622718372119,
+          0.9472203127204138
+        ],
+        "reader_error_2px_full_R2_interval": [
+          0.8085735531767454,
+          0.9089411277809268
+        ],
+        "reader_error_2px_delete_low_R2_interval": [
+          0.5637207048149954,
+          0.7847976312756701
+        ]
+      },
+      "RF3": {
+        "visible_points": 9,
+        "published_R2": 0.88,
+        "plot_read_R2": 0.883058415954529,
+        "leave_out_lowest_outcome_R2": 0.7346116876575074,
+        "leave_one_extremes": [
+          0.7346116876575074,
+          0.9366011507956459
+        ],
+        "reader_error_2px_full_R2_interval": [
+          0.8324714001636864,
+          0.9255658271145896
+        ],
+        "reader_error_2px_delete_low_R2_interval": [
+          0.6240375306516079,
+          0.8319902427461758
+        ]
+      }
+    },
+    "3c_lowest_visible_outcome_log2_units": -14.042030286530078,
+    "3c_lowest_legend_name": "docetaxel",
+    "S7d": {
+      "native_image_wh": [
+        501,
+        412
+      ],
+      "visible_gray_components": 7,
+      "gray_component_sizes": [
+        89,
+        176,
+        176,
+        177,
+        177,
+        178,
+        179
+      ],
+      "printed_R2": 0.68,
+      "unweighted_marker_centroid_R2": 0.678667959263958,
+      "reader_error_4px_R2_interval": [
+        0.5068842181367479,
+        0.8285853713381364
+      ],
+      "visible_y_range_log2_units": [
+        -8.069947562084465,
+        8.52523571965709
+      ],
+      "best_visible_y_alignments": [
+        {
+          "max_abs_y_difference": 0.1172218708529158,
+          "rmse_y_difference": 0.06924818407848105,
+          "omitted_original_legend_items": [
+            "docetaxel",
+            "JW-55"
+          ],
+          "original_subset_R2": 0.6619230220727961
+        },
+        {
+          "max_abs_y_difference": 0.5075465024270756,
+          "rmse_y_difference": 0.20374844601231257,
+          "omitted_original_legend_items": [
+            "docetaxel",
+            "temozolomide"
+          ],
+          "original_subset_R2": 0.6488634518672324
+        }
+      ],
+      "alignment_threshold_sensitivity": {
+        "0.35": [
+          {
+            "max_abs_y_difference": 0.1172218708529158,
+            "rmse_y_difference": 0.06924818407848105,
+            "omitted_original_legend_items": [
+              "docetaxel",
+              "JW-55"
+            ],
+            "original_subset_R2": 0.6619230220727961
+          }
+        ],
+        "0.5": [
+          {
+            "max_abs_y_difference": 0.1172218708529158,
+            "rmse_y_difference": 0.06924818407848105,
+            "omitted_original_legend_items": [
+              "docetaxel",
+              "JW-55"
+            ],
+            "original_subset_R2": 0.6619230220727961
+          }
+        ],
+        "0.65": [
+          {
+            "max_abs_y_difference": 0.1172218708529158,
+            "rmse_y_difference": 0.06924818407848105,
+            "omitted_original_legend_items": [
+              "docetaxel",
+              "JW-55"
+            ],
+            "original_subset_R2": 0.6619230220727961
+          },
+          {
+            "max_abs_y_difference": 0.5075465024270756,
+            "rmse_y_difference": 0.20374844601231257,
+            "omitted_original_legend_items": [
+              "docetaxel",
+              "temozolomide"
+            ],
+            "original_subset_R2": 0.6488634518672324
+          }
+        ]
+      }
+    },
+    "3b_3c_compound_labels": {
+      "3b_count": 9,
+      "3c_count": 9,
+      "intersection_count": 7,
+      "3b_only": [
+        "selumetinib",
+        "trametinib"
+      ],
+      "3c_only": [
+        "JW-55",
+        "TGX-221"
+      ]
+    },
+    "3a_vs_S7b_base_winners_denominators": [
+      481,
+      466
+    ]
+  },
+  "synthetic_controls": {
+    "one_contributor_identity": {
+      "weights": [
+        1.0,
+        0.0
+      ],
+      "same_rows_base_MSE": [
+        1.0,
+        4.0
+      ],
+      "same_rows_ensemble_MSE": 1.0,
+      "fresh_rows_base_MSE": [
+        1.0,
+        4.0
+      ],
+      "fresh_rows_ensemble_MSE": 1.0
+    },
+    "optimized_on_and_scored_same_labels_control": {
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "same_rows_base_MSE": [
+        1.0,
+        1.0
+      ],
+      "same_rows_ensemble_MSE": 0.0,
+      "fresh_rows_base_MSE": [
+        1.0,
+        9.0
+      ],
+      "fresh_rows_ensemble_MSE": 4.0
+    }
+  }
+}
