@@ -9,6 +9,7 @@
 | [Crenezumab Ⅲ期登记与国内综述](crenezumab-cread-results/report-zh.md) | 欧盟 CREAD2 结果换列比较组，保留点估计和区间；国内综述归并两试验的停试原因。 |
 | [脑肿瘤甲基化分类的训练与测试档案](dkfz-methylation/report-zh.md) | 按发表分集，1,200 项独立测试至少 132 项与训练占同一物理阵列位点；验证附表 79 个类别组合合计 143 项误分。 |
 | [上尿路尿路上皮癌原刊图表与 CD47 组织来源](upper-tract-urothelial/report-zh.md) | 原刊图 3 两个 P 值次序互换，病理分期死亡数与总数差 1；10 对 CD47 配对均来自肾盂。 |
+| [补证：脑肿瘤分类附图 S3 与测试表 2](dkfz-methylation-s3/report-zh.md) | 两个真类的图中误分框均高约 32 像素，表 2 对应计数为 2 和 17。 |
 
 ## 证据边界
 
