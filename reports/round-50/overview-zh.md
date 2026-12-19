@@ -9,6 +9,8 @@
 | [PACA-AU 胰腺癌表达谱系](paca-au/REPORT.md) | 训练对象含两种表达测量共有的 77 位供者；限定癌种母档和测试规模给出重合边界，再现单列去除对选模的影响。 |
 | [带状疱疹疫苗与痴呆](zoster-dementia-estimands/report-zh.md) | 两部国内共识混用资格、接种和延迟时间；公开模型复现 9.75 天队列差及 164 天重标；原疫苗表四行效应复算不闭合。 |
 | [慢性髓系白血病平台与 ROC](cml-lineage/report-zh.md) | 原刊所列 Affymetrix 工作流与 GEO 的 Rosetta 双通道不合；源分期有四份缓解记录，国内原刊 FOS 的 AUC 按源秩为 .861。 |
+| [胰腺癌甲基化诊断 FDR 与验证](jgo-methylation/REPORT.md) | TCGA 补表 7,628 行在 .05 调整门槛下为零；验证分区所在源档先参加候选筛选。 |
+| [补证：PACA-AU 测序标本口径](paca-rna-assay/REPORT.md) | 当前原发且生存完整的 80 位供者中 72 位见于训练对象；与文章的 81 人测试名册分开。 |
 
 ## 证据边界
 
