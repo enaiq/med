@@ -9,6 +9,7 @@
 | [FOCUS 肺癌供者分组补证](focus-lung-camelyon/report.md) | 用 NCI 官方数据确认同轮肺切片的供者分组；与 CAMELYON 人工分期组严格区别。 |
 | [面部基底细胞癌 Mohs 证据](facial-bcc-mohs/report-zh.md) | 国内指南引用分母、荟萃森林图的末期在险数、原始随机亚组与时间窗分别复核。 |
 | [胆管癌胆汁评分的验证口径](sttt-cca-bile-ers-validation/REPORT.md) | 验证曲线 74 与验证胆汁 25 的风险集，匹配 ROC 阶梯与表格，以及诊断准确率各自复算。 |
+| [Rosai–Dorfman 病理与复发数据](rdd-pathology/report-zh.md) | 原刊基因标记、结局总数、图注和会议统计四项核对；复算 15 事件／51 删失。 |
 
 ## 证据边界
 
