@@ -1,0 +1,268 @@
+{
+  "sources": {
+    "FigS4I": {
+      "url": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12979737.1/41467_2026_70715_MOESM22_ESM.xlsx",
+      "size": 11884231,
+      "sha256": "f433023d06848d5b252785a977b07ad6596a33ec4e4f37fa5d1f737cc14a1c8a"
+    },
+    "Discovery": {
+      "url": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12979737.1/41467_2026_70715_MOESM3_ESM.xlsx",
+      "size": 10954,
+      "sha256": "c1436ee451dd701710486618137a7c3c6eff0f6ecb062de68984bf663e8f90a1"
+    },
+    "Validation": {
+      "url": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12979737.1/41467_2026_70715_MOESM6_ESM.xlsx",
+      "size": 12284,
+      "sha256": "057ba8ea1134995ebec4f90c0b7f59a624630010cf0dbf0298307defce801e00"
+    },
+    "SuppFig": {
+      "url": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12979737.1/41467_2026_70715_MOESM1_ESM.pdf",
+      "size": 8095045,
+      "sha256": "3bb38c38e7c56b2fe646a093b5ced6b5efd82485fbbef2f42f9170cb9887c37e"
+    },
+    "GEO_Feature": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/suppl/GSE131907_Lung_Cancer_Feature_Summary.xlsx",
+      "size": 19500,
+      "sha256": "27bec6d22d2658e5cccab2bdd463e7b4e4ba342f795bdeb07fdb3f68084ff8e4"
+    },
+    "GEO_Matrix": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/matrix/GSE131907_series_matrix.txt.gz",
+      "size": 6300,
+      "sha256": "2d12f710c96054a75e53344b70b1b0708c9ef43b12868c837212386b1c7ff23f"
+    }
+  },
+  "design": {
+    "counts_source_table": {
+      "GSE131907": {
+        "Primary Tumor": 6,
+        "Brain metastases": 10
+      },
+      "GSE148071": {
+        "Primary Tumor": 5
+      },
+      "GSE179994": {
+        "Primary Tumor": 10
+      },
+      "HRA006468": {
+        "Brain metastases": 24
+      }
+    },
+    "counts_by_source_minus_bridge": {
+      "GSE131907": {
+        "Primary Tumor": 6
+      },
+      "GSE148071": {
+        "Primary Tumor": 5
+      },
+      "GSE179994": {
+        "Primary Tumor": 10
+      },
+      "HRA006468": {
+        "Brain metastases": 24
+      }
+    },
+    "all_source_rows": 55,
+    "actual_rows_minus_bridge": 45,
+    "source_effect_rank_only": 4,
+    "source_and_tissue_rank": 4,
+    "with_bridge_source_only_rank": 4,
+    "with_bridge_source_and_tissue_rank": 5
+  },
+  "crosswalk": {
+    "unique_via_variant_smoking_and_count": 1,
+    "matched_geo_gsm_accessions": [
+      "GSM3827162",
+      "GSM3827163",
+      "GSM3827166",
+      "GSM3827167",
+      "GSM3827168",
+      "GSM3827170",
+      "GSM3827171"
+    ],
+    "n_discovery_rows_also_in_bridge": 7,
+    "smallest_listed_discovery_cells_and_source": [
+      1705,
+      2313
+    ],
+    "n_source_stage_differences": 1
+  },
+  "figure_source": {
+    "clusters": {
+      "CD4_CCR7": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.0220959595959596,
+          0.00445431207937279
+        ],
+        "U": 288.5,
+        "p_wilcoxon_asympt": 0.3972787177237578,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "CD4_IL7R": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.0147814910025707,
+          0
+        ],
+        "U": 357,
+        "p_wilcoxon_asympt": 0.012138909156879636,
+        "p_wilcoxon_exact_if_no_ties": null,
+        "if_only_19_primary": {
+          "combinations": 210,
+          "p_range": [
+            0.0036900890981080544,
+            0.03185385280903141
+          ],
+          "matches_rounding_0.012": 36
+        },
+        "source_positions_have_sample_names": false
+      },
+      "CD4_CXCL13": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.037593984962406,
+          0.02517909818794775
+        ],
+        "U": 271,
+        "p_wilcoxon_asympt": 0.6726140556338622,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "CD4_FOXP3": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.158536585365854,
+          0.2604458450046685
+        ],
+        "U": 191,
+        "p_wilcoxon_asympt": 0.16867678836198952,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "CD8_GZMA": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.00378787878787879,
+          0
+        ],
+        "U": 346,
+        "p_wilcoxon_asympt": 0.025947674121078693,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "CD8_GZMK": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.0300751879699248,
+          0
+        ],
+        "U": 344,
+        "p_wilcoxon_asympt": 0.025345132173854697,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "CD8_CXCL13": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.00844277673545966,
+          0.019246784491533248
+        ],
+        "U": 232,
+        "p_wilcoxon_asympt": 0.6567093618513089,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "CD8_HAVCR2": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.00281425891181989,
+          0
+        ],
+        "U": 330.5,
+        "p_wilcoxon_asympt": 0.05901034458642271,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "T_ISG": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.0121278941565601,
+          0.018245786287023398
+        ],
+        "U": 206.5,
+        "p_wilcoxon_asympt": 0.30329396880054404,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "T_Proliferating": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.00256191289496157,
+          0.00468647585754861
+        ],
+        "U": 250,
+        "p_wilcoxon_asympt": 0.9724442776484513,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "NK": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.148989898989899,
+          0.10820367751060819
+        ],
+        "U": 246.5,
+        "p_wilcoxon_asympt": 0.9094031357591034,
+        "p_wilcoxon_exact_if_no_ties": null
+      },
+      "gdT": {
+        "n": [
+          21,
+          24
+        ],
+        "median": [
+          0.0374862183020948,
+          0.168048446398962
+        ],
+        "U": 81.5,
+        "p_wilcoxon_asympt": 0.00010920937627253699,
+        "p_wilcoxon_exact_if_no_ties": null
+      }
+    },
+    "format_columns": {
+      "A": "cluster",
+      "B": "sample_group",
+      "C": "Freq"
+    },
+    "total_data_rows": 540,
+    "figure_s2g_tissues": {
+      "Brain": 26,
+      "Lung": 10
+    }
+  }
+}

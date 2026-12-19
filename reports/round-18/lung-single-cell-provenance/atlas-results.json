@@ -1,0 +1,3104 @@
+{
+  "sources": {
+    "annotation": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/suppl/GSE131907_Lung_Cancer_cell_annotation.txt.gz",
+      "size": 1886187,
+      "sha256": "9d017652a31a489c1f62cacc436936d48a5b07bb554fc0dbe602da7474532205"
+    },
+    "feature": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/suppl/GSE131907_Lung_Cancer_Feature_Summary.xlsx",
+      "size": 19500,
+      "sha256": "27bec6d22d2658e5cccab2bdd463e7b4e4ba342f795bdeb07fdb3f68084ff8e4"
+    },
+    "matrix_metadata": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/matrix/GSE131907_series_matrix.txt.gz",
+      "size": 6300,
+      "sha256": "2d12f710c96054a75e53344b70b1b0708c9ef43b12868c837212386b1c7ff23f"
+    },
+    "external": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE203nnn/GSE203360/suppl/GSE203360_RAW.tar",
+      "size": 44410880,
+      "sha256": "3b9895b764f62af834e65b949a3fc32a3c5fb062665645a083678fe62119ea84"
+    },
+    "matrix_umi": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/suppl/GSE131907_Lung_Cancer_raw_UMI_matrix.txt.gz",
+      "bytes": 408736818,
+      "sha256": "b44a9c6635d0b59ec66b5eb6b40b40e7292c3a75aaf8afc4f933eb0550a26372",
+      "rows": 29634,
+      "included_row_sums": {
+        "ACTB": 5805275,
+        "BIRC5": 24387,
+        "CCNB1": 18272,
+        "CD3D": 229355,
+        "CD40LG": 15055,
+        "CDC20": 14847,
+        "CENPF": 19307,
+        "E2F7": 864,
+        "EPCAM": 284111,
+        "FOXM1": 6295,
+        "GAPDH": 3563027,
+        "HMGA1": 214198,
+        "HMGB2": 196257,
+        "HMGB3": 159906,
+        "HSPA1A": 489113,
+        "HSPA1B": 141256,
+        "IL7R": 146707,
+        "KRT18": 655603,
+        "KRT19": 812794,
+        "KRT6A": 52373,
+        "KRT7": 432268,
+        "KRT8": 420575,
+        "LST1": 325820,
+        "MKI67": 17996,
+        "NDRG1": 144712,
+        "NKG7": 471763,
+        "NUSAP1": 19619,
+        "OAZ1": 1947861,
+        "PDK4": 21016,
+        "PPIA": 1254868,
+        "PSMB4": 131907,
+        "PTPRC": 214689,
+        "RPL13A": 9130414,
+        "RPLP0": 2504993,
+        "RPS18": 9342412,
+        "SFTPA1": 856607,
+        "SFTPA2": 939151,
+        "SFTPB": 893782,
+        "SFTPC": 5159628,
+        "SFTPD": 131340,
+        "TBP": 8466,
+        "TMPRSS11E": 7331,
+        "TOP2A": 24625,
+        "UBE2C": 48553
+      },
+      "row_hashes": {
+        "ACTB": "b688dd5853b5a7e3617ba595f8591e28c1a8f16dc33f5e0ad2c7480fc084520d",
+        "BIRC5": "9df2284ccae37a2c5c07156f61307c517458483c972b0ad1c81e36773c4b4ab5",
+        "CCNB1": "0b5601b6973711344a1381e5f09d61ba618bb9495824117e436f433e2984b439",
+        "CD3D": "ecd721f08d0ab90bff02074b112049a7e18589b90865901795610b56c703b813",
+        "CD40LG": "895a79547d7217ea6022c6fe46eb0dd044a05b95adea356dfb822d2564253d8e",
+        "CDC20": "7509d1679832deda133dd3c5934a5d2900e8f84744f636c4164c580f986b1a08",
+        "CENPF": "b3b70ceec645f23303f59914ac1c9a79bc401487fc7c172a3b19c49557d40072",
+        "E2F7": "305fb59fb5b43ae9ae9702f9240dab072d2303b93b0f52a1d9154d104fa7ff3b",
+        "EPCAM": "4373b11bc35f3c85915c30458d96946e7043990fa8f97c96dd5e8c9c4e9843d2",
+        "FOXM1": "d9a39655faa88c1696862b199570a5d5343fcc5b520a0dd2a9f80b65d85bc832",
+        "GAPDH": "bdc28aa175e2233ce6980b138db7e80186122e665f61602f48634d49a39c2509",
+        "HMGA1": "382fb4699643a202ac43648a36739ab0562eed580078c405da585fe7c85d91b6",
+        "HMGB2": "1c8370ede37930f7fd46fce2c54a0b12b837ca663caed362313054df36de50fb",
+        "HMGB3": "9a1a3c6e92e2c7f8465d7524b594d82c8485820a39aaf55c8cee5df36fef869e",
+        "HSPA1A": "ce24d37a0ff1d606b5fbbf8f7cb0ce4c80494ca978285c5c19260a59d0ddc8f3",
+        "HSPA1B": "218cddd1632dc7ba580a9f23ba876f000312b964c4346d5189c4794ee1f06a34",
+        "IL7R": "69271c6a23b85543ff24988f5d4af940aae4222c26f4e61394b22ec88264a5ab",
+        "KRT18": "67a1ad8198f62b1af9143c18ee4768d1b9c56d0350490cbb23f7764d162c303d",
+        "KRT19": "a313e10666c77e6d1877b9cd6dcf478e900b480f93aa0811536ef49667caf619",
+        "KRT6A": "6904c30c3b26486d8eec7e245003b7167b4ea860370e975249038045d3bb133e",
+        "KRT7": "6256a2ccafb4d0ac21b83e77bc9a19541f2a16b5d2a8c0966bc6e25f573a43e8",
+        "KRT8": "9eea3fdd0203841e24a7f967dfac1af3462f54ae60fe1139631487363d50b5c7",
+        "LST1": "f460392a4a066d1e6729060070009f771a721f2330d009bf4e6c52580179a53d",
+        "MKI67": "f398f89b69b414f83220ecea2a25ea14928a966c09dd6a3218f7b9abe251aa3f",
+        "NDRG1": "9f5b590fdc098288e5ebbe579797ff9608aee7c68338e4249812270582e21485",
+        "NKG7": "07f0fc30951842fa2395c72b8831f3e12aa06549db28da6404b8f78f30c503ed",
+        "NUSAP1": "4ede91116c6047de102f043b983f5550f1c3beffe9feaa22b31762519a317c06",
+        "OAZ1": "e27f2617807c8128f7d73b87fa4b908762b2488fd37df0f8304ca12590e34bf8",
+        "PDK4": "ecd2e969f1dddcd5ee0aa748fcc1f36b32231aea08195f9c1706643df62be7dd",
+        "PPIA": "d276f34a0856174fe32bb40ee6b0ecad8428369ea8c234ab68e58a82ca98516f",
+        "PSMB4": "226a0bd459d7fe2c5b2bbcc2d424b75ab643bafc112e2e115d0b6d04d5a4ccb0",
+        "PTPRC": "d0ee40da1ac42ce552e9524c333d7372a5bf36a47826e2d419ef91e7dd10e516",
+        "RPL13A": "f5b4696b626a2fbb9f938dcf6f7f7755de8c47e2bdb4fe285c472b9715b9ca4a",
+        "RPLP0": "a91e53a9fbc407edd7a86a37f50268bb57f0dd391b1dbaf89172f6df0a736cc3",
+        "RPS18": "f345a0d9962ffd34d37adace89322ff17d81d501c3fee4ac0471c819ee05c818",
+        "SFTPA1": "f90b009a5e6dc96bde1c7c5dc78ca23f262ea2e0f036dfa16911fecaaeeb8186",
+        "SFTPA2": "77ba0e3537ef2db95534a5c3dee49b5ab5abd67aa89569ad847e7f4ea9448636",
+        "SFTPB": "bb3637ab6b152a9abb66a069f3b08b42099c0ed27a56a8e7bc4fdb11d81d62ce",
+        "SFTPC": "e55ee4ef578bfb7fce668a350dff7551b657299ddbd7ba4f7945dbe01e141641",
+        "SFTPD": "8fd7daed4b68f50d848474f77fe5afe442d53fe4f0a6936521ac9fd22f4c7651",
+        "TBP": "4eabee7ff40125c6944ba5439375d9c7cde9768e1bb1dd2a59c546af9905357f",
+        "TMPRSS11E": "0eab399c1b14308b3f65969e76afa5e77b1d55caa273d35f2d7fc97e2011c4ab",
+        "TOP2A": "34e028993048d7ad8ed8b455607078d5134bf3c0940342de1f0703c4ac202773",
+        "UBE2C": "cfc89c357cbe864a9a56de28e2f10b768ae6293d47be161253ffb4cfc3e68523"
+      }
+    }
+  },
+  "n_people": 44,
+  "atlas_groups": {
+    "nLung": {
+      "n_libraries": 11,
+      "n_people": 11,
+      "cells": 42995,
+      "mean": {
+        "epithelial": 0.08701209862768908,
+        "t_or_nk": 0.4217053907567532,
+        "t_only": 0.2682468416825638,
+        "myeloid": 0.38191521614855406,
+        "Treg": 0.004717729785634336,
+        "malignant": 0
+      },
+      "pooled": {
+        "epithelial": 0.0861262937550878,
+        "t_or_nk": 0.41623444586579833,
+        "t_only": 0.2575183160832655,
+        "myeloid": 0.3877660193045703,
+        "Treg": 0.004558669612745668,
+        "malignant": 0
+      }
+    },
+    "tLung": {
+      "n_libraries": 11,
+      "n_people": 11,
+      "cells": 45149,
+      "mean": {
+        "epithelial": 0.1727272615085691,
+        "t_or_nk": 0.4230231868988296,
+        "t_only": 0.40130651136756357,
+        "myeloid": 0.19708570552999358,
+        "Treg": 0.0357625828376607,
+        "malignant": 0
+      },
+      "pooled": {
+        "epithelial": 0.1610223925225365,
+        "t_or_nk": 0.4339188021883098,
+        "t_only": 0.4116813218454451,
+        "myeloid": 0.1947772929632993,
+        "Treg": 0.03561540676426942,
+        "malignant": 0
+      }
+    },
+    "tL/B": {
+      "n_libraries": 4,
+      "n_people": 4,
+      "cells": 12073,
+      "mean": {
+        "epithelial": 0.4212227624179752,
+        "t_or_nk": 0.3735084655891002,
+        "t_only": 0.3025068093969256,
+        "myeloid": 0.13351596271965427,
+        "Treg": 0.030435950307164082,
+        "malignant": 0.4095348688144912
+      },
+      "pooled": {
+        "epithelial": 0.5451834672409509,
+        "t_or_nk": 0.2911455313509484,
+        "t_only": 0.24285595957922637,
+        "myeloid": 0.11008034457052929,
+        "Treg": 0.028658991137248405,
+        "malignant": 0.5301085065849416
+      }
+    },
+    "mLN": {
+      "n_libraries": 7,
+      "n_people": 7,
+      "cells": 21479,
+      "mean": {
+        "epithelial": 0.1544107455264336,
+        "t_or_nk": 0.3484845441514169,
+        "t_only": 0.2869706147816667,
+        "myeloid": 0.2657451818109807,
+        "Treg": 0.027210057982345763,
+        "malignant": 0.15006117812437259
+      },
+      "pooled": {
+        "epithelial": 0.14213883327901672,
+        "t_or_nk": 0.31966106429535823,
+        "t_only": 0.2738488756459798,
+        "myeloid": 0.25336375064016015,
+        "Treg": 0.029470645747008705,
+        "malignant": 0.13785557986870897
+      }
+    },
+    "nLN": {
+      "n_libraries": 10,
+      "n_people": 10,
+      "cells": 37446,
+      "mean": {
+        "epithelial": 0,
+        "t_or_nk": 0.682415870344256,
+        "t_only": 0.682415870344256,
+        "myeloid": 0.03269651015698477,
+        "Treg": 0.040103507510647354,
+        "malignant": 0
+      },
+      "pooled": {
+        "epithelial": 0,
+        "t_or_nk": 0.6761469849917214,
+        "t_only": 0.6761469849917214,
+        "myeloid": 0.03439619719062116,
+        "Treg": 0.04048496501629013,
+        "malignant": 0
+      }
+    },
+    "PE": {
+      "n_libraries": 5,
+      "n_people": 5,
+      "cells": 20304,
+      "mean": {
+        "epithelial": 0.01892853746759452,
+        "t_or_nk": 0.654320365089017,
+        "t_only": 0.5935640446959974,
+        "myeloid": 0.15375002037976176,
+        "Treg": 0.023792477585063608,
+        "malignant": 0
+      },
+      "pooled": {
+        "epithelial": 0.01950354609929078,
+        "t_or_nk": 0.6536150512214342,
+        "t_only": 0.5897360126083531,
+        "myeloid": 0.15085697399527187,
+        "Treg": 0.025561465721040188,
+        "malignant": 0
+      }
+    },
+    "mBrain": {
+      "n_libraries": 10,
+      "n_people": 10,
+      "cells": 29060,
+      "mean": {
+        "epithelial": 0.45269697442532514,
+        "t_or_nk": 0.18755572396859932,
+        "t_only": 0.14732919671119676,
+        "myeloid": 0.22486413606780387,
+        "Treg": 0.015040351411021299,
+        "malignant": 0.45129452609202636
+      },
+      "pooled": {
+        "epithelial": 0.5321059876118376,
+        "t_or_nk": 0.16410874053682037,
+        "t_only": 0.13454920853406746,
+        "myeloid": 0.19466620784583621,
+        "Treg": 0.011975223675154852,
+        "malignant": 0.5307295251204405
+      }
+    }
+  },
+  "atlas_composition_tests": {
+    "tLung": {
+      "comparison": {
+        "epithelial": {
+          "brain_total": [
+            15463,
+            29060
+          ],
+          "primary_total": [
+            7270,
+            45149
+          ],
+          "brain_donor_avg": 0.45269697442532514,
+          "primary_donor_avg": 0.1727272615085691,
+          "cell_p_fisher": 0,
+          "donor_p_exact_MWU": 0.019664545980335457,
+          "mean_difference": 0.27996971291675604,
+          "brain_donor_range": [
+            0.06150341685649203,
+            0.9096989966555183
+          ],
+          "primary_donor_range": [
+            0.011155378486055778,
+            0.7579268292682927
+          ]
+        },
+        "malignant": {
+          "brain_total": [
+            15423,
+            29060
+          ],
+          "primary_total": [
+            0,
+            45149
+          ],
+          "brain_donor_avg": 0.45129452609202636,
+          "primary_donor_avg": 0,
+          "cell_p_fisher": 0,
+          "donor_p_exact_MWU": 0.000005670284308055206,
+          "mean_difference": 0.45129452609202636,
+          "brain_donor_range": [
+            0.05998481397114654,
+            0.9073578595317726
+          ],
+          "primary_donor_range": [
+            0,
+            0
+          ]
+        },
+        "t_or_nk": {
+          "brain_total": [
+            4769,
+            29060
+          ],
+          "primary_total": [
+            19591,
+            45149
+          ],
+          "brain_donor_avg": 0.18755572396859932,
+          "primary_donor_avg": 0.4230231868988296,
+          "cell_p_fisher": 0,
+          "donor_p_exact_MWU": 0.007949738599893398,
+          "mean_difference": -0.2354674629302303,
+          "brain_donor_range": [
+            0.0069138906348208675,
+            0.4223951578037181
+          ],
+          "primary_donor_range": [
+            0.11158536585365854,
+            0.6656507708856221
+          ]
+        },
+        "myeloid": {
+          "brain_total": [
+            5657,
+            29060
+          ],
+          "primary_total": [
+            8794,
+            45149
+          ],
+          "brain_donor_avg": 0.22486413606780387,
+          "primary_donor_avg": 0.19708570552999358,
+          "cell_p_fisher": 0.9772733056861309,
+          "donor_p_exact_MWU": 0.9725388130960885,
+          "mean_difference": 0.02777843053781029,
+          "brain_donor_range": [
+            0.03311036789297659,
+            0.5790909090909091
+          ],
+          "primary_donor_range": [
+            0.07171314741035857,
+            0.38567708333333334
+          ]
+        },
+        "Treg": {
+          "brain_total": [
+            348,
+            4769
+          ],
+          "primary_total": [
+            1608,
+            19591
+          ],
+          "brain_donor_avg": 0.08622553435466981,
+          "primary_donor_avg": 0.09091382170246494,
+          "cell_p_fisher": 0.0375730044274321,
+          "donor_p_exact_MWU": 0.9725388130960885,
+          "mean_difference": -0.004688287347795125,
+          "brain_donor_range": [
+            0,
+            0.17557251908396945
+          ],
+          "primary_donor_range": [
+            0.034742795583086454,
+            0.1963302752293578
+          ]
+        }
+      },
+      "people_overlap": 0
+    },
+    "tL/B": {
+      "comparison": {
+        "epithelial": {
+          "brain_total": [
+            15463,
+            29060
+          ],
+          "primary_total": [
+            6582,
+            12073
+          ],
+          "brain_donor_avg": 0.45269697442532514,
+          "primary_donor_avg": 0.4212227624179752,
+          "cell_p_fisher": 0.015486690978401836,
+          "donor_p_exact_MWU": 1,
+          "mean_difference": 0.031474212007349955,
+          "brain_donor_range": [
+            0.06150341685649203,
+            0.9096989966555183
+          ],
+          "primary_donor_range": [
+            0.06873239436619719,
+            0.9197221150135083
+          ]
+        },
+        "malignant": {
+          "brain_total": [
+            15423,
+            29060
+          ],
+          "primary_total": [
+            6400,
+            12073
+          ],
+          "brain_donor_avg": 0.45129452609202636,
+          "primary_donor_avg": 0.4095348688144912,
+          "cell_p_fisher": 0.9136155703857454,
+          "donor_p_exact_MWU": 0.945054945054945,
+          "mean_difference": 0.04175965727753517,
+          "brain_donor_range": [
+            0.05998481397114654,
+            0.9073578595317726
+          ],
+          "primary_donor_range": [
+            0.06422535211267606,
+            0.8954071786954844
+          ]
+        },
+        "t_or_nk": {
+          "brain_total": [
+            4769,
+            29060
+          ],
+          "primary_total": [
+            3515,
+            12073
+          ],
+          "brain_donor_avg": 0.18755572396859932,
+          "primary_donor_avg": 0.3735084655891002,
+          "cell_p_fisher": 4.935562916383031e-179,
+          "donor_p_exact_MWU": 0.30369630369630374,
+          "mean_difference": -0.1859527416205009,
+          "brain_donor_range": [
+            0.0069138906348208675,
+            0.4223951578037181
+          ],
+          "primary_donor_range": [
+            0.04477035893477422,
+            0.6343661971830986
+          ]
+        },
+        "myeloid": {
+          "brain_total": [
+            5657,
+            29060
+          ],
+          "primary_total": [
+            1329,
+            12073
+          ],
+          "brain_donor_avg": 0.22486413606780387,
+          "primary_donor_avg": 0.13351596271965427,
+          "cell_p_fisher": 1.0342458470831624e-102,
+          "donor_p_exact_MWU": 0.6353646353646354,
+          "mean_difference": 0.0913481733481496,
+          "brain_donor_range": [
+            0.03311036789297659,
+            0.5790909090909091
+          ],
+          "primary_donor_range": [
+            0.03049015824006175,
+            0.18307856381087806
+          ]
+        },
+        "Treg": {
+          "brain_total": [
+            348,
+            4769
+          ],
+          "primary_total": [
+            346,
+            3515
+          ],
+          "brain_donor_avg": 0.08622553435466981,
+          "primary_donor_avg": 0.08649875841880439,
+          "cell_p_fisher": 0.00004167436426877524,
+          "donor_p_exact_MWU": 1,
+          "mean_difference": -0.0002732240641345751,
+          "brain_donor_range": [
+            0,
+            0.17557251908396945
+          ],
+          "primary_donor_range": [
+            0.012433392539964476,
+            0.18952134540750323
+          ]
+        }
+      },
+      "people_overlap": 0
+    }
+  },
+  "groups_with_people_overlap": {
+    "nLung/tLung": 10,
+    "tL/B/PE": 1,
+    "mLN/PE": 3
+  },
+  "stage_group": {
+    "nLung": {
+      "IA": 6,
+      "IB": 1,
+      "IIA": 1,
+      "IIIA": 2,
+      "IA3": 1
+    },
+    "tLung": {
+      "IA": 6,
+      "IB": 1,
+      "IIA": 1,
+      "IIIA": 2,
+      "IA3": 1
+    },
+    "tL/B": {
+      "IV": 4
+    },
+    "mLN": {
+      "IV": 6,
+      "IIIA": 1
+    },
+    "nLN": {
+      "IIB": 2,
+      "IB": 3,
+      "IA2": 1,
+      "IA3": 2,
+      "IA": 2
+    },
+    "PE": {
+      "IV": 5
+    },
+    "mBrain": {
+      "IV": 9,
+      "IIIA": 1
+    }
+  },
+  "marker_panel": {
+    "epithelial": [
+      "EPCAM",
+      "KRT8",
+      "KRT18",
+      "KRT19",
+      "KRT7"
+    ],
+    "immune": [
+      "PTPRC",
+      "LST1",
+      "CD3D",
+      "NKG7"
+    ],
+    "proliferation": [
+      "MKI67",
+      "TOP2A",
+      "UBE2C",
+      "CCNB1",
+      "CENPF",
+      "CDC20",
+      "BIRC5",
+      "NUSAP1"
+    ],
+    "housekeeping": [
+      "GAPDH",
+      "ACTB",
+      "RPLP0",
+      "RPS18",
+      "PPIA",
+      "TBP",
+      "PSMB4",
+      "OAZ1",
+      "RPL13A"
+    ],
+    "additional": [
+      "HMGB2",
+      "FOXM1",
+      "E2F7",
+      "HMGA1",
+      "HSPA1A",
+      "HSPA1B",
+      "IL7R",
+      "CD40LG",
+      "NDRG1",
+      "SFTPA1",
+      "SFTPA2",
+      "SFTPB",
+      "SFTPC",
+      "SFTPD",
+      "HMGB3",
+      "KRT6A",
+      "TMPRSS11E",
+      "PDK4"
+    ]
+  },
+  "donor_comparisons": {
+    "atlas_surgical_primary / epithelial_2_excl / prol_ge_one": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        194,
+        5960
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.520618556701031,
+        0.24681208053691275
+      ],
+      "equal_donor_average": [
+        0.36933356117566646,
+        0.1755126708288204
+      ],
+      "donor_mean_delta": 0.19382089034684605,
+      "p_exact_patient_permutation": 0.03273809523809524,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        0.12990428064076262,
+        0.2611542806407626
+      ]
+    },
+    "atlas_surgical_primary / epithelial_2_excl / prol_ge_two": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        194,
+        5960
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.34536082474226804,
+        0.07634228187919463
+      ],
+      "equal_donor_average": [
+        0.24982489646576336,
+        0.05415349020538957
+      ],
+      "donor_mean_delta": 0.1956714062603738,
+      "p_exact_patient_permutation": 0.003891941391941392,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        0.15098477323395745,
+        0.23540035764954187
+      ]
+    },
+    "atlas_surgical_primary / epithelial_2_excl / MKI67_detected": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        194,
+        5960
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.08762886597938144,
+        0.02953020134228188
+      ],
+      "equal_donor_average": [
+        0.1220274617023843,
+        0.021901786448639958
+      ],
+      "donor_mean_delta": 0.10012567525374433,
+      "p_exact_patient_permutation": 0.0009157509157509158,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        0.059203969250769005,
+        0.11747464594249832
+      ]
+    },
+    "atlas_surgical_primary / epithelial_2_excl / TOP2A_detected": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        194,
+        5960
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.14432989690721648,
+        0.07583892617449664
+      ],
+      "equal_donor_average": [
+        0.11068513529813839,
+        0.0536288415472613
+      ],
+      "donor_mean_delta": 0.05705629375087709,
+      "p_exact_patient_permutation": 0.07532051282051282,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        0.04428640110482346,
+        0.08472757757541169
+      ]
+    },
+    "atlas_surgical_primary / epithelial_2_excl / ratio_per_100_hk": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        194,
+        5960
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        2.6956796169252697,
+        0.35452834350417045
+      ],
+      "equal_donor_average": [
+        1.6834029824361025,
+        0.28786072111959793
+      ],
+      "donor_mean_delta": 1.3955422613165047,
+      "p_exact_patient_permutation": 0.0025183150183150185,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        0.9753169529385558,
+        1.7752868783754554
+      ]
+    },
+    "atlas_surgical_primary / epithelial_3_excl / prol_ge_one": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        157,
+        5408
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.5923566878980892,
+        0.26534763313609466
+      ],
+      "equal_donor_average": [
+        0.48650793650793644,
+        0.1952482893676712
+      ],
+      "donor_mean_delta": 0.29125964714026525,
+      "p_exact_patient_permutation": 0.023351648351648352,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        0.16288663126724945,
+        0.3851088534894716
+      ]
+    },
+    "atlas_surgical_primary / epithelial_3_excl / prol_ge_two": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        157,
+        5408
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4140127388535032,
+        0.08339497041420119
+      ],
+      "equal_donor_average": [
+        0.3412698412698413,
+        0.06217727108937918
+      ],
+      "donor_mean_delta": 0.2790925701804621,
+      "p_exact_patient_permutation": 0.003663003663003663,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        0.1977433638312557,
+        0.3406005066883986
+      ]
+    },
+    "atlas_surgical_primary / epithelial_3_excl / MKI67_detected": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        157,
+        5408
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.10191082802547771,
+        0.03143491124260355
+      ],
+      "equal_donor_average": [
+        0.14424603174603173,
+        0.024103856565109962
+      ],
+      "donor_mean_delta": 0.12014217518092177,
+      "p_exact_patient_permutation": 0.00022893772893772894,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        0.07287034978409637,
+        0.13537034978409637
+      ]
+    },
+    "atlas_surgical_primary / epithelial_3_excl / TOP2A_detected": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        157,
+        5408
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.17197452229299362,
+        0.08302514792899408
+      ],
+      "equal_donor_average": [
+        0.10833333333333332,
+        0.06026169133588839
+      ],
+      "donor_mean_delta": 0.04807164199744493,
+      "p_exact_patient_permutation": 0.25892857142857145,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        0.012654975330778265,
+        0.07515497533077826
+      ]
+    },
+    "atlas_surgical_primary / epithelial_3_excl / ratio_per_100_hk": {
+      "n_people": [
+        5,
+        11
+      ],
+      "cells": [
+        157,
+        5408
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        2.9830632639827264,
+        0.3697522207173384
+      ],
+      "equal_donor_average": [
+        2.37241391389355,
+        0.3080342569295764
+      ],
+      "donor_mean_delta": 2.0643796569639736,
+      "p_exact_patient_permutation": 0.0020604395604395605,
+      "perm_n": 4368,
+      "leave_one_patient_out_deltas": [
+        1.3489449428411966,
+        2.611809659270611
+      ]
+    },
+    "atlas_advanced_primary / epithelial_2_excl / prol_ge_one": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        194,
+        5739
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        0.520618556701031,
+        0.36783411744206307
+      ],
+      "equal_donor_average": [
+        0.36933356117566646,
+        0.3136572523317181
+      ],
+      "donor_mean_delta": 0.05567630884394836,
+      "p_exact_patient_permutation": 0.6285714285714286,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        0.005152556280722087,
+        0.12300969913786497
+      ]
+    },
+    "atlas_advanced_primary / epithelial_2_excl / prol_ge_two": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        194,
+        5739
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        0.34536082474226804,
+        0.18487541383516293
+      ],
+      "equal_donor_average": [
+        0.24982489646576336,
+        0.17017592096350387
+      ],
+      "donor_mean_delta": 0.0796489755022595,
+      "p_exact_patient_permutation": 0.4142857142857143,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        0.03496234247584315,
+        0.11937792689142757
+      ]
+    },
+    "atlas_advanced_primary / epithelial_2_excl / MKI67_detected": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        194,
+        5739
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        0.08762886597938144,
+        0.1120404251611779
+      ],
+      "equal_donor_average": [
+        0.1220274617023843,
+        0.08567877559679327
+      ],
+      "donor_mean_delta": 0.03634868610559103,
+      "p_exact_patient_permutation": 0.6857142857142857,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        -0.004573019897384303,
+        0.05369765679434502
+      ]
+    },
+    "atlas_advanced_primary / epithelial_2_excl / TOP2A_detected": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        194,
+        5739
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        0.14432989690721648,
+        0.10820700470465237
+      ],
+      "equal_donor_average": [
+        0.11068513529813839,
+        0.09002576427502736
+      ],
+      "donor_mean_delta": 0.020659371023111037,
+      "p_exact_patient_permutation": 0.6,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        0.007064924345576665,
+        0.048330654847645635
+      ]
+    },
+    "atlas_advanced_primary / epithelial_2_excl / ratio_per_100_hk": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        194,
+        5739
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        2.6956796169252697,
+        0.7944379865914662
+      ],
+      "equal_donor_average": [
+        1.6834029824361025,
+        1.2293390232979247
+      ],
+      "donor_mean_delta": 0.4540639591381779,
+      "p_exact_patient_permutation": 0.5285714285714286,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        0.17015155550935734,
+        0.8338085761971288
+      ]
+    },
+    "atlas_advanced_primary / epithelial_3_excl / prol_ge_one": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        157,
+        5490
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        0.5923566878980892,
+        0.3766848816029144
+      ],
+      "equal_donor_average": [
+        0.48650793650793644,
+        0.32862837962479874
+      ],
+      "donor_mean_delta": 0.1578795568831377,
+      "p_exact_patient_permutation": 0.5285714285714286,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        0.0295065410101219,
+        0.25172876323234405
+      ]
+    },
+    "atlas_advanced_primary / epithelial_3_excl / prol_ge_two": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        157,
+        5490
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        0.4140127388535032,
+        0.18979963570127503
+      ],
+      "equal_donor_average": [
+        0.3412698412698413,
+        0.17264948854486842
+      ],
+      "donor_mean_delta": 0.16862035272497286,
+      "p_exact_patient_permutation": 0.2714285714285714,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        0.08727114637576647,
+        0.23012828923290932
+      ]
+    },
+    "atlas_advanced_primary / epithelial_3_excl / MKI67_detected": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        157,
+        5490
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        0.10191082802547771,
+        0.11639344262295082
+      ],
+      "equal_donor_average": [
+        0.14424603174603173,
+        0.09310751039301317
+      ],
+      "donor_mean_delta": 0.051138521353018565,
+      "p_exact_patient_permutation": 0.5285714285714286,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        0.0038666959561931696,
+        0.06636669595619317
+      ]
+    },
+    "atlas_advanced_primary / epithelial_3_excl / TOP2A_detected": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        157,
+        5490
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        0.17197452229299362,
+        0.11147540983606559
+      ],
+      "equal_donor_average": [
+        0.10833333333333332,
+        0.0939949243713628
+      ],
+      "donor_mean_delta": 0.014338408961970528,
+      "p_exact_patient_permutation": 0.8571428571428571,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        -0.021078257704696138,
+        0.04142174229530386
+      ]
+    },
+    "atlas_advanced_primary / epithelial_3_excl / ratio_per_100_hk": {
+      "n_people": [
+        5,
+        4
+      ],
+      "cells": [
+        157,
+        5490
+      ],
+      "shared_people": 1,
+      "cell_weighted_average": [
+        2.9830632639827264,
+        0.771133623052826
+      ],
+      "equal_donor_average": [
+        2.37241391389355,
+        1.2059273224122904
+      ],
+      "donor_mean_delta": 1.1664865914812597,
+      "p_exact_patient_permutation": 0.35714285714285715,
+      "perm_n": 70,
+      "leave_one_patient_out_deltas": [
+        0.4510518773584826,
+        1.713916593787897
+      ]
+    },
+    "external_all / epithelial_2_excl / prol_ge_one": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        4371
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.520618556701031,
+        0.2104781514527568
+      ],
+      "equal_donor_average": [
+        0.36933356117566646,
+        0.22284403487132876
+      ],
+      "donor_mean_delta": 0.1464895263043377,
+      "p_exact_patient_permutation": 0.3392857142857143,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.08257291659825428,
+        0.2138229165982543
+      ]
+    },
+    "external_all / epithelial_2_excl / prol_ge_two": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        4371
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.34536082474226804,
+        0.03271562571493937
+      ],
+      "equal_donor_average": [
+        0.24982489646576336,
+        0.03224459534634543
+      ],
+      "donor_mean_delta": 0.21758030111941792,
+      "p_exact_patient_permutation": 0.07142857142857142,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.17289366809300158,
+        0.257309252508586
+      ]
+    },
+    "external_all / epithelial_2_excl / MKI67_detected": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        4371
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.08762886597938144,
+        0.02333562113932738
+      ],
+      "equal_donor_average": [
+        0.1220274617023843,
+        0.02400771872193419
+      ],
+      "donor_mean_delta": 0.0980197429804501,
+      "p_exact_patient_permutation": 0.07142857142857142,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.05709803697747477,
+        0.11536871366920409
+      ]
+    },
+    "external_all / epithelial_2_excl / TOP2A_detected": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        4371
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.14432989690721648,
+        0.11827956989247312
+      ],
+      "equal_donor_average": [
+        0.11068513529813839,
+        0.11496150449625786
+      ],
+      "donor_mean_delta": -0.004276369198119467,
+      "p_exact_patient_permutation": 0.9642857142857143,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        -0.0170462618441731,
+        0.02339491462641513
+      ]
+    },
+    "external_all / epithelial_2_excl / ratio_per_100_hk": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        4371
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        2.6956796169252697,
+        2.094828611706642
+      ],
+      "equal_donor_average": [
+        1.6834029824361025,
+        1.7551971537863
+      ],
+      "donor_mean_delta": -0.0717941713501975,
+      "p_exact_patient_permutation": 0.9285714285714286,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        -0.5727325482494361,
+        0.7173322112413618
+      ]
+    },
+    "external_all / epithelial_3_excl / prol_ge_one": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3919
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.5923566878980892,
+        0.22020923705026793
+      ],
+      "equal_donor_average": [
+        0.48650793650793644,
+        0.2365668687165028
+      ],
+      "donor_mean_delta": 0.24994106779143366,
+      "p_exact_patient_permutation": 0.32142857142857145,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.12156805191841785,
+        0.34379027414064
+      ]
+    },
+    "external_all / epithelial_3_excl / prol_ge_two": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3919
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4140127388535032,
+        0.033937228884919624
+      ],
+      "equal_donor_average": [
+        0.3412698412698413,
+        0.034349230269533876
+      ],
+      "donor_mean_delta": 0.30692061100030743,
+      "p_exact_patient_permutation": 0.07142857142857142,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.225571404651101,
+        0.36842854750824383
+      ]
+    },
+    "external_all / epithelial_3_excl / MKI67_detected": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3919
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.10191082802547771,
+        0.024240877774942587
+      ],
+      "equal_donor_average": [
+        0.14424603174603173,
+        0.025584132117067875
+      ],
+      "donor_mean_delta": 0.11866189962896385,
+      "p_exact_patient_permutation": 0.08928571428571429,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.07139007423213846,
+        0.13389007423213847
+      ]
+    },
+    "external_all / epithelial_3_excl / TOP2A_detected": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3919
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.17197452229299362,
+        0.12477672875733606
+      ],
+      "equal_donor_average": [
+        0.10833333333333332,
+        0.12080070442770363
+      ],
+      "donor_mean_delta": -0.012467371094370308,
+      "p_exact_patient_permutation": 0.8392857142857143,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        -0.047884037761036974,
+        0.014615962238963026
+      ]
+    },
+    "external_all / epithelial_3_excl / ratio_per_100_hk": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3919
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        2.9830632639827264,
+        1.8430841965767022
+      ],
+      "equal_donor_average": [
+        2.37241391389355,
+        1.5752099255766827
+      ],
+      "donor_mean_delta": 0.7972039883168673,
+      "p_exact_patient_permutation": 0.5178571428571429,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.0817692741940903,
+        1.465488621051784
+      ]
+    },
+    "external_solid_only / epithelial_2_excl / prol_ge_one": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        3457
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.520618556701031,
+        0.2126120914087359
+      ],
+      "equal_donor_average": [
+        0.36933356117566646,
+        0.2221190551795682
+      ],
+      "donor_mean_delta": 0.14721450599609825,
+      "p_exact_patient_permutation": 0.3392857142857143,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.08329789629001483,
+        0.21454789629001486
+      ]
+    },
+    "external_solid_only / epithelial_2_excl / prol_ge_two": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        3457
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.34536082474226804,
+        0.03008388776395719
+      ],
+      "equal_donor_average": [
+        0.24982489646576336,
+        0.0299361707799447
+      ],
+      "donor_mean_delta": 0.21988872568581866,
+      "p_exact_patient_permutation": 0.07142857142857142,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.17520209265940231,
+        0.25961767707498673
+      ]
+    },
+    "external_solid_only / epithelial_2_excl / MKI67_detected": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        3457
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.08762886597938144,
+        0.0202487706103558
+      ],
+      "equal_donor_average": [
+        0.1220274617023843,
+        0.020675431504698215
+      ],
+      "donor_mean_delta": 0.10135203019768607,
+      "p_exact_patient_permutation": 0.07142857142857142,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.06043032419471075,
+        0.11870100088644006
+      ]
+    },
+    "external_solid_only / epithelial_2_excl / TOP2A_detected": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        3457
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.14432989690721648,
+        0.1191784784495227
+      ],
+      "equal_donor_average": [
+        0.11068513529813839,
+        0.11313655692696767
+      ],
+      "donor_mean_delta": -0.0024514216288292756,
+      "p_exact_patient_permutation": 0.9464285714285714,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        -0.015221314274882908,
+        0.025219862195705323
+      ]
+    },
+    "external_solid_only / epithelial_2_excl / ratio_per_100_hk": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        194,
+        3457
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        2.6956796169252697,
+        1.6189669214020386
+      ],
+      "equal_donor_average": [
+        1.6834029824361025,
+        1.377215094027959
+      ],
+      "donor_mean_delta": 0.3061878884081435,
+      "p_exact_patient_permutation": 0.6785714285714286,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        -0.11403741996980532,
+        0.8594977929252905
+      ]
+    },
+    "external_solid_only / epithelial_3_excl / prol_ge_one": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3163
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.5923566878980892,
+        0.22194119506797344
+      ],
+      "equal_donor_average": [
+        0.48650793650793644,
+        0.23559377642338375
+      ],
+      "donor_mean_delta": 0.2509141600845527,
+      "p_exact_patient_permutation": 0.32142857142857145,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.12254114421153689,
+        0.34476336643375904
+      ]
+    },
+    "external_solid_only / epithelial_3_excl / prol_ge_two": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3163
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4140127388535032,
+        0.03161555485298767
+      ],
+      "equal_donor_average": [
+        0.3412698412698413,
+        0.03192931563352485
+      ],
+      "donor_mean_delta": 0.3093405256363164,
+      "p_exact_patient_permutation": 0.07142857142857142,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.22799131928711003,
+        0.3708484621442529
+      ]
+    },
+    "external_solid_only / epithelial_3_excl / MKI67_detected": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3163
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.10191082802547771,
+        0.02118242175150174
+      ],
+      "equal_donor_average": [
+        0.14424603174603173,
+        0.02182355722349211
+      ],
+      "donor_mean_delta": 0.12242247452253963,
+      "p_exact_patient_permutation": 0.08928571428571429,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.07515064912571423,
+        0.13765064912571423
+      ]
+    },
+    "external_solid_only / epithelial_3_excl / TOP2A_detected": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3163
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.17197452229299362,
+        0.12456528612077142
+      ],
+      "equal_donor_average": [
+        0.10833333333333332,
+        0.11707017272304077
+      ],
+      "donor_mean_delta": -0.008736839389707443,
+      "p_exact_patient_permutation": 0.8571428571428571,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        -0.04415350605637411,
+        0.01834649394362589
+      ]
+    },
+    "external_solid_only / epithelial_3_excl / ratio_per_100_hk": {
+      "n_people": [
+        5,
+        3
+      ],
+      "cells": [
+        157,
+        3163
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        2.9830632639827264,
+        1.6238291126833486
+      ],
+      "equal_donor_average": [
+        2.37241391389355,
+        1.3343245831860109
+      ],
+      "donor_mean_delta": 1.0380893307075392,
+      "p_exact_patient_permutation": 0.4642857142857143,
+      "perm_n": 56,
+      "leave_one_patient_out_deltas": [
+        0.32265461658476213,
+        1.6480297917547642
+      ]
+    },
+    "brain_vs_surgical / author_T_or_NK / HSPA1A_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        4769,
+        19591
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.41811700566156423,
+        0.17564187637180337
+      ],
+      "equal_donor_average": [
+        0.3884974968402354,
+        0.17870017282787945
+      ],
+      "donor_mean_delta": 0.20979732401235593,
+      "p_exact_patient_permutation": 0.004306580931967929,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        0.17493148184617333,
+        0.23781219739864465
+      ]
+    },
+    "brain_vs_surgical / author_T_or_NK / HSPA1B_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        4769,
+        19591
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.21492975466554834,
+        0.13383696595375427
+      ],
+      "equal_donor_average": [
+        0.1943708007728877,
+        0.13678390816279906
+      ],
+      "donor_mean_delta": 0.05758689261008865,
+      "p_exact_patient_permutation": 0.29402692250989465,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        0.022355828064921757,
+        0.0791836482515206
+      ]
+    },
+    "brain_vs_surgical / author_T_or_NK / HSP70_any": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        4769,
+        19591
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4728454602642063,
+        0.2506252871216375
+      ],
+      "equal_donor_average": [
+        0.4345691107165228,
+        0.25397572685169617
+      ],
+      "donor_mean_delta": 0.18059338386482665,
+      "p_exact_patient_permutation": 0.024977602376983182,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        0.14151666927947004,
+        0.21372732545959178
+      ]
+    },
+    "brain_vs_surgical / author_T_or_NK / IL7R_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        4769,
+        19591
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.35038792199622565,
+        0.44015108978612627
+      ],
+      "equal_donor_average": [
+        0.2989294293266008,
+        0.4380667238533807
+      ],
+      "donor_mean_delta": -0.13913729452677986,
+      "p_exact_patient_permutation": 0.06228807312398644,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        -0.17048747805505543,
+        -0.10916577142339623
+      ]
+    },
+    "brain_vs_surgical / author_T_or_NK / HMGB3_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        4769,
+        19591
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.037534074229398195,
+        0.026798019498749426
+      ],
+      "equal_donor_average": [
+        0.06963517866605892,
+        0.024804078267970053
+      ],
+      "donor_mean_delta": 0.044831100398088866,
+      "p_exact_patient_permutation": 0.05627190147313986,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        0.013746387987490307,
+        0.05141394131769425
+      ]
+    },
+    "brain_vs_surgical / author_T_or_NK / HMGB2_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        4769,
+        19591
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.37534074229398195,
+        0.40013271400132716
+      ],
+      "equal_donor_average": [
+        0.3833618979562331,
+        0.3824350973039126
+      ],
+      "donor_mean_delta": 0.0009268006523204808,
+      "p_exact_patient_permutation": 0.9860936277344946,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        -0.024331546563738427,
+        0.02611962197811346
+      ]
+    },
+    "brain_vs_surgical / author_T_or_NK / SFTP_umi": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        4769,
+        19591
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        6.623401132312853,
+        0.8920933081517023
+      ],
+      "equal_donor_average": [
+        1.8878057004724198,
+        1.0400953785014666
+      ],
+      "donor_mean_delta": 0.8477103219709532,
+      "p_exact_patient_permutation": 0.996396534322231,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        -0.9039567100614492,
+        1.0574665109123331
+      ]
+    },
+    "brain_vs_surgical / author_T / HSPA1A_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        3910,
+        18587
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4340153452685422,
+        0.177274439124119
+      ],
+      "equal_donor_average": [
+        0.3785306992378305,
+        0.18143451914947814
+      ],
+      "donor_mean_delta": 0.19709618008835236,
+      "p_exact_patient_permutation": 0.007053833679220676,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        0.16107706859225537,
+        0.23060813812332495
+      ]
+    },
+    "brain_vs_surgical / author_T / HSPA1B_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        3910,
+        18587
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.21687979539641944,
+        0.1368160542314521
+      ],
+      "equal_donor_average": [
+        0.19489103060212165,
+        0.1403237977733496
+      ],
+      "donor_mean_delta": 0.054567232828772044,
+      "p_exact_patient_permutation": 0.3207056101792944,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        0.01916473472750624,
+        0.07622179178456334
+      ]
+    },
+    "brain_vs_surgical / author_T / HSP70_any": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        3910,
+        18587
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4854219948849105,
+        0.2537257222790122
+      ],
+      "equal_donor_average": [
+        0.4253750370339069,
+        0.2583987717323221
+      ],
+      "donor_mean_delta": 0.16697626530158477,
+      "p_exact_patient_permutation": 0.03956724390160923,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        0.12515106921626312,
+        0.20569314975834369
+      ]
+    },
+    "brain_vs_surgical / author_T / IL7R_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        3910,
+        18587
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4219948849104859,
+        0.4623661699036961
+      ],
+      "equal_donor_average": [
+        0.37797359637486844,
+        0.4631859333461815
+      ],
+      "donor_mean_delta": -0.08521233697131309,
+      "p_exact_patient_permutation": 0.29374907857879995,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        -0.11832971099041839,
+        -0.05176227925444732
+      ]
+    },
+    "brain_vs_surgical / author_T / HMGB3_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        3910,
+        18587
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.0360613810741688,
+        0.027599935438747513
+      ],
+      "equal_donor_average": [
+        0.06365605256823893,
+        0.02547943231011512
+      ],
+      "donor_mean_delta": 0.03817662025812381,
+      "p_exact_patient_permutation": 0.16269179736671996,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        0.010253889441121492,
+        0.04524951498792813
+      ]
+    },
+    "brain_vs_surgical / author_T / HMGB2_detected": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        3910,
+        18587
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.380306905370844,
+        0.40420724162048743
+      ],
+      "equal_donor_average": [
+        0.38953353238967625,
+        0.3854328038069727
+      ],
+      "donor_mean_delta": 0.00410072858270355,
+      "p_exact_patient_permutation": 0.9376949160230894,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        -0.02168683688751266,
+        0.029009528769482984
+      ]
+    },
+    "brain_vs_surgical / author_T / SFTP_umi": {
+      "n_people": [
+        10,
+        11
+      ],
+      "cells": [
+        3910,
+        18587
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        7.80383631713555,
+        0.8818529079464141
+      ],
+      "equal_donor_average": [
+        1.8588439133292975,
+        1.0402089522958555
+      ],
+      "donor_mean_delta": 0.818634961033442,
+      "p_exact_patient_permutation": 0.9976269860170789,
+      "perm_n": 352716,
+      "leave_one_patient_out_deltas": [
+        -0.935554239800608,
+        1.0251731736255862
+      ]
+    },
+    "brain_vs_advanced / author_T_or_NK / HSPA1A_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        4769,
+        3515
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.41811700566156423,
+        0.15021337126600284
+      ],
+      "equal_donor_average": [
+        0.3884974968402354,
+        0.14681877895204953
+      ],
+      "donor_mean_delta": 0.24167871788818585,
+      "p_exact_patient_permutation": 0.024975024975024976,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.20681287572200324,
+        0.26969359127447456
+      ]
+    },
+    "brain_vs_advanced / author_T_or_NK / HSPA1B_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        4769,
+        3515
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.21492975466554834,
+        0.13001422475106686
+      ],
+      "equal_donor_average": [
+        0.1943708007728877,
+        0.11586429647318354
+      ],
+      "donor_mean_delta": 0.07850650429970417,
+      "p_exact_patient_permutation": 0.3726273726273726,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.04327543975453728,
+        0.14112841139597276
+      ]
+    },
+    "brain_vs_advanced / author_T_or_NK / HSP70_any": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        4769,
+        3515
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4728454602642063,
+        0.24011379800853486
+      ],
+      "equal_donor_average": [
+        0.4345691107165228,
+        0.22382752518287413
+      ],
+      "donor_mean_delta": 0.2107415855336487,
+      "p_exact_patient_permutation": 0.08391608391608392,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.17166487094829208,
+        0.272307662100873
+      ]
+    },
+    "brain_vs_advanced / author_T_or_NK / IL7R_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        4769,
+        3515
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.35038792199622565,
+        0.3368421052631579
+      ],
+      "equal_donor_average": [
+        0.2989294293266008,
+        0.3349535450670663
+      ],
+      "donor_mean_delta": -0.03602411574046549,
+      "p_exact_patient_permutation": 0.7022977022977023,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        -0.06737429926874106,
+        0.0045341952055369394
+      ]
+    },
+    "brain_vs_advanced / author_T_or_NK / HMGB3_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        4769,
+        3515
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.037534074229398195,
+        0.021621621621621623
+      ],
+      "equal_donor_average": [
+        0.06963517866605892,
+        0.02220089978065633
+      ],
+      "donor_mean_delta": 0.047434278885402595,
+      "p_exact_patient_permutation": 0.3726273726273726,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.01634956647480403,
+        0.05401711980500798
+      ]
+    },
+    "brain_vs_advanced / author_T_or_NK / HMGB2_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        4769,
+        3515
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.37534074229398195,
+        0.3923186344238976
+      ],
+      "equal_donor_average": [
+        0.3833618979562331,
+        0.3662996384560937
+      ],
+      "donor_mean_delta": 0.0170622595001394,
+      "p_exact_patient_permutation": 0.8641358641358642,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        -0.008196087715919509,
+        0.05215598569861141
+      ]
+    },
+    "brain_vs_advanced / author_T_or_NK / SFTP_umi": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        4769,
+        3515
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        6.623401132312853,
+        0.2964438122332859
+      ],
+      "equal_donor_average": [
+        1.8878057004724198,
+        0.19949635010412597
+      ],
+      "donor_mean_delta": 1.6883093503682938,
+      "p_exact_patient_permutation": 0.7682317682317682,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        -0.06335768166410854,
+        1.8980655393096737
+      ]
+    },
+    "brain_vs_advanced / author_T / HSPA1A_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        3910,
+        2932
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4340153452685422,
+        0.1469986357435198
+      ],
+      "equal_donor_average": [
+        0.3785306992378305,
+        0.14536685305037472
+      ],
+      "donor_mean_delta": 0.23316384618745578,
+      "p_exact_patient_permutation": 0.03596403596403597,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.1971447346913588,
+        0.26667580422242837
+      ]
+    },
+    "brain_vs_advanced / author_T / HSPA1B_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        3910,
+        2932
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.21687979539641944,
+        0.1251705320600273
+      ],
+      "equal_donor_average": [
+        0.19489103060212165,
+        0.12429890115355662
+      ],
+      "donor_mean_delta": 0.07059212944856504,
+      "p_exact_patient_permutation": 0.41058941058941056,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.03518963134729923,
+        0.13702718270194802
+      ]
+    },
+    "brain_vs_advanced / author_T / HSP70_any": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        3910,
+        2932
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4854219948849105,
+        0.23499317871759892
+      ],
+      "equal_donor_average": [
+        0.4253750370339069,
+        0.22936684662694767
+      ],
+      "donor_mean_delta": 0.19600819040695922,
+      "p_exact_patient_permutation": 0.11488511488511488,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.15418299432163757,
+        0.25956949533841656
+      ]
+    },
+    "brain_vs_advanced / author_T / IL7R_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        3910,
+        2932
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4219948849104859,
+        0.39972714870395637
+      ],
+      "equal_donor_average": [
+        0.37797359637486844,
+        0.4000937361245305
+      ],
+      "donor_mean_delta": -0.022120139749662038,
+      "p_exact_patient_permutation": 0.8451548451548452,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        -0.07177769304677756,
+        0.026868222718631762
+      ]
+    },
+    "brain_vs_advanced / author_T / HMGB3_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        3910,
+        2932
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.0360613810741688,
+        0.02455661664392906
+      ],
+      "equal_donor_average": [
+        0.06365605256823893,
+        0.02428253311064234
+      ],
+      "donor_mean_delta": 0.039373519457596595,
+      "p_exact_patient_permutation": 0.4945054945054945,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.011450788640594272,
+        0.04644641418740092
+      ]
+    },
+    "brain_vs_advanced / author_T / HMGB2_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        3910,
+        2932
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.380306905370844,
+        0.4000682128240109
+      ],
+      "equal_donor_average": [
+        0.38953353238967625,
+        0.37810764224450666
+      ],
+      "donor_mean_delta": 0.011425890145169593,
+      "p_exact_patient_permutation": 0.8921078921078921,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        -0.017450050393731653,
+        0.05078764053067242
+      ]
+    },
+    "brain_vs_advanced / author_T / SFTP_umi": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        3910,
+        2932
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        7.80383631713555,
+        0.3321964529331514
+      ],
+      "equal_donor_average": [
+        1.8588439133292975,
+        0.20477511940838994
+      ],
+      "donor_mean_delta": 1.6540687939209076,
+      "p_exact_patient_permutation": 0.8371628371628371,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        -0.10012040691314246,
+        1.8606070065130518
+      ]
+    },
+    "brain_vs_advanced / author_malignant / HSPA1A_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        15423,
+        6400
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.753031187187966,
+        0.68484375
+      ],
+      "equal_donor_average": [
+        0.7426774781420293,
+        0.5490526681969435
+      ],
+      "donor_mean_delta": 0.1936248099450858,
+      "p_exact_patient_permutation": 0.04995004995004995,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.13341427142329765,
+        0.26283426537369087
+      ]
+    },
+    "brain_vs_advanced / author_malignant / HSPA1B_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        15423,
+        6400
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.4028399144135382,
+        0.27796875
+      ],
+      "equal_donor_average": [
+        0.4428649829729875,
+        0.3103327960975135
+      ],
+      "donor_mean_delta": 0.13253218687547397,
+      "p_exact_patient_permutation": 0.13686313686313686,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.1078762845225043,
+        0.16545243678214488
+      ]
+    },
+    "brain_vs_advanced / author_malignant / HSP70_any": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        15423,
+        6400
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.7816896842378266,
+        0.714375
+      ],
+      "equal_donor_average": [
+        0.7670903819909268,
+        0.6056848332207598
+      ],
+      "donor_mean_delta": 0.161405548770167,
+      "p_exact_patient_permutation": 0.06393606393606394,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.1232532944217265,
+        0.2194962365471551
+      ]
+    },
+    "brain_vs_advanced / author_malignant / IL7R_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        15423,
+        6400
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.024314335732347793,
+        0.01140625
+      ],
+      "equal_donor_average": [
+        0.02800497467738237,
+        0.037906975039927446
+      ],
+      "donor_mean_delta": -0.009902000362545075,
+      "p_exact_patient_permutation": 0.6013986013986014,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        -0.021316394341371465,
+        0.0021000224502327296
+      ]
+    },
+    "brain_vs_advanced / author_malignant / HMGB3_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        15423,
+        6400
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.6924074434286456,
+        0.2890625
+      ],
+      "equal_donor_average": [
+        0.5709100127629162,
+        0.3972559783140958
+      ],
+      "donor_mean_delta": 0.17365403444882038,
+      "p_exact_patient_permutation": 0.2897102897102897,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        0.1026388837827183,
+        0.25935131703977393
+      ]
+    },
+    "brain_vs_advanced / author_malignant / HMGB2_detected": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        15423,
+        6400
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        0.3146599234908902,
+        0.4125
+      ],
+      "equal_donor_average": [
+        0.36376269605144856,
+        0.4474182438713189
+      ],
+      "donor_mean_delta": -0.08365554781987034,
+      "p_exact_patient_permutation": 0.3856143856143856,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        -0.12168385133253229,
+        -0.04223847003217629
+      ]
+    },
+    "brain_vs_advanced / author_malignant / SFTP_umi": {
+      "n_people": [
+        10,
+        4
+      ],
+      "cells": [
+        15423,
+        6400
+      ],
+      "shared_people": 0,
+      "cell_weighted_average": [
+        82.22226544770797,
+        26.1809375
+      ],
+      "equal_donor_average": [
+        96.1764591353215,
+        53.619180339076266
+      ],
+      "donor_mean_delta": 42.55727879624523,
+      "p_exact_patient_permutation": 0.8441558441558441,
+      "perm_n": 1001,
+      "leave_one_patient_out_deltas": [
+        -41.37364060292023,
+        90.55668245133575
+      ]
+    }
+  },
+  "external_libraries": [
+    {
+      "gsm": "GSM6167515",
+      "type": "GGO",
+      "member_sha256": "9130f72596f545041bae94424ce56e21a9a92902915a4d5150e09c2093940c5c",
+      "raw_cells": 2828,
+      "gene_rows": 31789,
+      "stats": {
+        "all": {
+          "n": 2828,
+          "cell_mean": {
+            "prol_ge_one": 0.19908062234794907,
+            "prol_ge_two": 0.04809052333804809,
+            "prol_umi": 1.3783592644978784,
+            "housekeeping_umi": 67.93352192362093,
+            "MKI67_detected": 0.04172560113154172,
+            "TOP2A_detected": 0.06612446958981612,
+            "IL7R_detected": 0.14391796322489392,
+            "HSP70_any": 0.887906647807638
+          },
+          "sum": {
+            "prol_ge_one": 563,
+            "prol_ge_two": 136,
+            "prol_umi": 3898,
+            "housekeeping_umi": 192116,
+            "MKI67_detected": 118,
+            "TOP2A_detected": 187,
+            "IL7R_detected": 407,
+            "HSP70_any": 2511
+          }
+        },
+        "epithelial_2_excl": {
+          "n": 370,
+          "cell_mean": {
+            "prol_ge_one": 0.2,
+            "prol_ge_two": 0.021621621621621623,
+            "prol_umi": 0.37567567567567567,
+            "housekeeping_umi": 52.25405405405405,
+            "MKI67_detected": 0.016216216216216217,
+            "TOP2A_detected": 0.13243243243243244,
+            "IL7R_detected": 0.032432432432432434,
+            "HSP70_any": 0.8405405405405405
+          },
+          "sum": {
+            "prol_ge_one": 74,
+            "prol_ge_two": 8,
+            "prol_umi": 139,
+            "housekeeping_umi": 19334,
+            "MKI67_detected": 6,
+            "TOP2A_detected": 49,
+            "IL7R_detected": 12,
+            "HSP70_any": 311
+          }
+        },
+        "epithelial_3_excl": {
+          "n": 340,
+          "cell_mean": {
+            "prol_ge_one": 0.20294117647058824,
+            "prol_ge_two": 0.023529411764705882,
+            "prol_umi": 0.3911764705882353,
+            "housekeeping_umi": 55.279411764705884,
+            "MKI67_detected": 0.01764705882352941,
+            "TOP2A_detected": 0.13529411764705881,
+            "IL7R_detected": 0.026470588235294117,
+            "HSP70_any": 0.8529411764705882
+          },
+          "sum": {
+            "prol_ge_one": 69,
+            "prol_ge_two": 8,
+            "prol_umi": 133,
+            "housekeeping_umi": 18795,
+            "MKI67_detected": 6,
+            "TOP2A_detected": 46,
+            "IL7R_detected": 9,
+            "HSP70_any": 290
+          }
+        }
+      }
+    },
+    {
+      "gsm": "GSM6167516",
+      "type": "Solid",
+      "member_sha256": "351a867cd2acb96b499396408f73d1f577a20a6ed040faacd40dd235c12580b8",
+      "raw_cells": 4121,
+      "gene_rows": 33187,
+      "stats": {
+        "all": {
+          "n": 4121,
+          "cell_mean": {
+            "prol_ge_one": 0.2205775297257947,
+            "prol_ge_two": 0.055569036641591844,
+            "prol_umi": 1.4331472943460326,
+            "housekeeping_umi": 61.28463965057025,
+            "MKI67_detected": 0.04295074011162339,
+            "TOP2A_detected": 0.08493084202863382,
+            "IL7R_detected": 0.21111380732831836,
+            "HSP70_any": 0.9174957534578986
+          },
+          "sum": {
+            "prol_ge_one": 909,
+            "prol_ge_two": 229,
+            "prol_umi": 5906,
+            "housekeeping_umi": 252554,
+            "MKI67_detected": 177,
+            "TOP2A_detected": 350,
+            "IL7R_detected": 870,
+            "HSP70_any": 3781
+          }
+        },
+        "epithelial_2_excl": {
+          "n": 1244,
+          "cell_mean": {
+            "prol_ge_one": 0.1527331189710611,
+            "prol_ge_two": 0.01607717041800643,
+            "prol_umi": 0.2427652733118971,
+            "housekeeping_umi": 38.89389067524116,
+            "MKI67_detected": 0.007234726688102894,
+            "TOP2A_detected": 0.09967845659163987,
+            "IL7R_detected": 0.016881028938906754,
+            "HSP70_any": 0.867363344051447
+          },
+          "sum": {
+            "prol_ge_one": 190,
+            "prol_ge_two": 20,
+            "prol_umi": 302,
+            "housekeeping_umi": 48384,
+            "MKI67_detected": 9,
+            "TOP2A_detected": 124,
+            "IL7R_detected": 21,
+            "HSP70_any": 1079
+          }
+        },
+        "epithelial_3_excl": {
+          "n": 1179,
+          "cell_mean": {
+            "prol_ge_one": 0.15606446140797287,
+            "prol_ge_two": 0.016963528413910092,
+            "prol_umi": 0.24851569126378287,
+            "housekeeping_umi": 40.27905004240882,
+            "MKI67_detected": 0.007633587786259542,
+            "TOP2A_detected": 0.10093299406276506,
+            "IL7R_detected": 0.01441899915182358,
+            "HSP70_any": 0.8821034775233249
+          },
+          "sum": {
+            "prol_ge_one": 184,
+            "prol_ge_two": 20,
+            "prol_umi": 293,
+            "housekeeping_umi": 47489,
+            "MKI67_detected": 9,
+            "TOP2A_detected": 119,
+            "IL7R_detected": 17,
+            "HSP70_any": 1040
+          }
+        }
+      }
+    },
+    {
+      "gsm": "GSM6167517",
+      "type": "GGO",
+      "member_sha256": "a7e4c4a5468935d88046eac9265c09b2aa4cfdf89ee773c39baec8eea86c6d00",
+      "raw_cells": 3343,
+      "gene_rows": 27276,
+      "stats": {
+        "all": {
+          "n": 3343,
+          "cell_mean": {
+            "prol_ge_one": 0.215973676338618,
+            "prol_ge_two": 0.0717918037690697,
+            "prol_umi": 1.8947053544720311,
+            "housekeeping_umi": 87.10020939276099,
+            "MKI67_detected": 0.0550403828896201,
+            "TOP2A_detected": 0.06371522584504935,
+            "IL7R_detected": 0.2075979658988932,
+            "HSP70_any": 0.48938079569249177
+          },
+          "sum": {
+            "prol_ge_one": 722,
+            "prol_ge_two": 240,
+            "prol_umi": 6334,
+            "housekeeping_umi": 291176,
+            "MKI67_detected": 184,
+            "TOP2A_detected": 213,
+            "IL7R_detected": 694,
+            "HSP70_any": 1636
+          }
+        },
+        "epithelial_2_excl": {
+          "n": 63,
+          "cell_mean": {
+            "prol_ge_one": 0.2857142857142857,
+            "prol_ge_two": 0.047619047619047616,
+            "prol_umi": 1.5396825396825398,
+            "housekeeping_umi": 73.73015873015873,
+            "MKI67_detected": 0.06349206349206349,
+            "TOP2A_detected": 0.1746031746031746,
+            "IL7R_detected": 0,
+            "HSP70_any": 0.7619047619047619
+          },
+          "sum": {
+            "prol_ge_one": 18,
+            "prol_ge_two": 3,
+            "prol_umi": 97,
+            "housekeeping_umi": 4645,
+            "MKI67_detected": 4,
+            "TOP2A_detected": 11,
+            "IL7R_detected": 0,
+            "HSP70_any": 48
+          }
+        },
+        "epithelial_3_excl": {
+          "n": 53,
+          "cell_mean": {
+            "prol_ge_one": 0.3018867924528302,
+            "prol_ge_two": 0.05660377358490566,
+            "prol_umi": 1.7924528301886793,
+            "housekeeping_umi": 81.79245283018868,
+            "MKI67_detected": 0.07547169811320754,
+            "TOP2A_detected": 0.20754716981132076,
+            "IL7R_detected": 0,
+            "HSP70_any": 0.7547169811320755
+          },
+          "sum": {
+            "prol_ge_one": 16,
+            "prol_ge_two": 3,
+            "prol_umi": 95,
+            "housekeeping_umi": 4335,
+            "MKI67_detected": 4,
+            "TOP2A_detected": 11,
+            "IL7R_detected": 0,
+            "HSP70_any": 40
+          }
+        }
+      }
+    },
+    {
+      "gsm": "GSM6167518",
+      "type": "Solid",
+      "member_sha256": "aae47c1d994003a52caa6bcab2eb29bb5300b2a674bb66efb104c9e0d1671c33",
+      "raw_cells": 3793,
+      "gene_rows": 30250,
+      "stats": {
+        "all": {
+          "n": 3793,
+          "cell_mean": {
+            "prol_ge_one": 0.31347218560506196,
+            "prol_ge_two": 0.1563406274716583,
+            "prol_umi": 3.9240706564724492,
+            "housekeeping_umi": 69.83390456103348,
+            "MKI67_detected": 0.13788557869760085,
+            "TOP2A_detected": 0.15765884524123386,
+            "IL7R_detected": 0.18824149749538624,
+            "HSP70_any": 0.7527023464276299
+          },
+          "sum": {
+            "prol_ge_one": 1189,
+            "prol_ge_two": 593,
+            "prol_umi": 14884,
+            "housekeeping_umi": 264880,
+            "MKI67_detected": 523,
+            "TOP2A_detected": 598,
+            "IL7R_detected": 714,
+            "HSP70_any": 2855
+          }
+        },
+        "epithelial_2_excl": {
+          "n": 517,
+          "cell_mean": {
+            "prol_ge_one": 0.2765957446808511,
+            "prol_ge_two": 0.03481624758220503,
+            "prol_umi": 0.562862669245648,
+            "housekeeping_umi": 75.4642166344294,
+            "MKI67_detected": 0.027079303675048357,
+            "TOP2A_detected": 0.10058027079303675,
+            "IL7R_detected": 0.06576402321083172,
+            "HSP70_any": 0.7678916827852998
+          },
+          "sum": {
+            "prol_ge_one": 143,
+            "prol_ge_two": 18,
+            "prol_umi": 291,
+            "housekeeping_umi": 39015,
+            "MKI67_detected": 14,
+            "TOP2A_detected": 52,
+            "IL7R_detected": 34,
+            "HSP70_any": 397
+          }
+        },
+        "epithelial_3_excl": {
+          "n": 423,
+          "cell_mean": {
+            "prol_ge_one": 0.30023640661938533,
+            "prol_ge_two": 0.037825059101654845,
+            "prol_umi": 0.5957446808510638,
+            "housekeeping_umi": 84.89598108747045,
+            "MKI67_detected": 0.028368794326241134,
+            "TOP2A_detected": 0.1016548463356974,
+            "IL7R_detected": 0.06382978723404255,
+            "HSP70_any": 0.7990543735224587
+          },
+          "sum": {
+            "prol_ge_one": 127,
+            "prol_ge_two": 16,
+            "prol_umi": 252,
+            "housekeeping_umi": 35911,
+            "MKI67_detected": 12,
+            "TOP2A_detected": 43,
+            "IL7R_detected": 27,
+            "HSP70_any": 338
+          }
+        }
+      }
+    },
+    {
+      "gsm": "GSM6167519",
+      "type": "GGO",
+      "member_sha256": "c6a9376fefebe2ab0faeaa27df591b1bf3358c2187c1e64c816aae867a7408b6",
+      "raw_cells": 2584,
+      "gene_rows": 30394,
+      "stats": {
+        "all": {
+          "n": 2584,
+          "cell_mean": {
+            "prol_ge_one": 0.19775541795665635,
+            "prol_ge_two": 0.07507739938080496,
+            "prol_umi": 1.7051083591331269,
+            "housekeeping_umi": 31.55843653250774,
+            "MKI67_detected": 0.07198142414860681,
+            "TOP2A_detected": 0.07469040247678019,
+            "IL7R_detected": 0.22910216718266255,
+            "HSP70_any": 0.6745356037151703
+          },
+          "sum": {
+            "prol_ge_one": 511,
+            "prol_ge_two": 194,
+            "prol_umi": 4406,
+            "housekeeping_umi": 81547,
+            "MKI67_detected": 186,
+            "TOP2A_detected": 193,
+            "IL7R_detected": 592,
+            "HSP70_any": 1743
+          }
+        },
+        "epithelial_2_excl": {
+          "n": 481,
+          "cell_mean": {
+            "prol_ge_one": 0.19334719334719336,
+            "prol_ge_two": 0.058212058212058215,
+            "prol_umi": 1.20997920997921,
+            "housekeeping_umi": 25.347193347193347,
+            "MKI67_detected": 0.04573804573804574,
+            "TOP2A_detected": 0.09355509355509356,
+            "IL7R_detected": 0.033264033264033266,
+            "HSP70_any": 0.45322245322245325
+          },
+          "sum": {
+            "prol_ge_one": 93,
+            "prol_ge_two": 28,
+            "prol_umi": 582,
+            "housekeeping_umi": 12192,
+            "MKI67_detected": 22,
+            "TOP2A_detected": 45,
+            "IL7R_detected": 16,
+            "HSP70_any": 218
+          }
+        },
+        "epithelial_3_excl": {
+          "n": 363,
+          "cell_mean": {
+            "prol_ge_one": 0.209366391184573,
+            "prol_ge_two": 0.06060606060606061,
+            "prol_umi": 1.278236914600551,
+            "housekeeping_umi": 28.66115702479339,
+            "MKI67_detected": 0.049586776859504134,
+            "TOP2A_detected": 0.1046831955922865,
+            "IL7R_detected": 0.03305785123966942,
+            "HSP70_any": 0.49586776859504134
+          },
+          "sum": {
+            "prol_ge_one": 76,
+            "prol_ge_two": 22,
+            "prol_umi": 464,
+            "housekeeping_umi": 10404,
+            "MKI67_detected": 18,
+            "TOP2A_detected": 38,
+            "IL7R_detected": 12,
+            "HSP70_any": 180
+          }
+        }
+      }
+    },
+    {
+      "gsm": "GSM6167520",
+      "type": "Solid",
+      "member_sha256": "a5409c6bbd1aed0628188f8221fb15825a71d3688dfe3675f86456676aaeb862",
+      "raw_cells": 2722,
+      "gene_rows": 31652,
+      "stats": {
+        "all": {
+          "n": 2722,
+          "cell_mean": {
+            "prol_ge_one": 0.22079353416605438,
+            "prol_ge_two": 0.04224834680382072,
+            "prol_umi": 0.5940484937545922,
+            "housekeeping_umi": 29.06906686260103,
+            "MKI67_detected": 0.03232916972814107,
+            "TOP2A_detected": 0.11498897869213813,
+            "IL7R_detected": 0.09772226304188097,
+            "HSP70_any": 0.7711241734019103
+          },
+          "sum": {
+            "prol_ge_one": 601,
+            "prol_ge_two": 115,
+            "prol_umi": 1617,
+            "housekeeping_umi": 79126,
+            "MKI67_detected": 88,
+            "TOP2A_detected": 313,
+            "IL7R_detected": 266,
+            "HSP70_any": 2099
+          }
+        },
+        "epithelial_2_excl": {
+          "n": 1696,
+          "cell_mean": {
+            "prol_ge_one": 0.23702830188679244,
+            "prol_ge_two": 0.03891509433962264,
+            "prol_umi": 0.5336084905660378,
+            "housekeeping_umi": 30.764150943396228,
+            "MKI67_detected": 0.027712264150943397,
+            "TOP2A_detected": 0.1391509433962264,
+            "IL7R_detected": 0.03125,
+            "HSP70_any": 0.7246462264150944
+          },
+          "sum": {
+            "prol_ge_one": 402,
+            "prol_ge_two": 66,
+            "prol_umi": 905,
+            "housekeeping_umi": 52176,
+            "MKI67_detected": 47,
+            "TOP2A_detected": 236,
+            "IL7R_detected": 53,
+            "HSP70_any": 1229
+          }
+        },
+        "epithelial_3_excl": {
+          "n": 1561,
+          "cell_mean": {
+            "prol_ge_one": 0.2504804612427931,
+            "prol_ge_two": 0.04099935938500961,
+            "prol_umi": 0.5707879564381807,
+            "housekeeping_umi": 32.61050608584241,
+            "MKI67_detected": 0.029468289557975657,
+            "TOP2A_detected": 0.14862267777065982,
+            "IL7R_detected": 0.028827674567584883,
+            "HSP70_any": 0.7488789237668162
+          },
+          "sum": {
+            "prol_ge_one": 391,
+            "prol_ge_two": 64,
+            "prol_umi": 891,
+            "housekeeping_umi": 50905,
+            "MKI67_detected": 46,
+            "TOP2A_detected": 232,
+            "IL7R_detected": 45,
+            "HSP70_any": 1169
+          }
+        }
+      }
+    }
+  ],
+  "strict_iv_composition": {
+    "epithelial": {
+      "n_donors": [
+        9,
+        4
+      ],
+      "means": [
+        0.4961629252663066,
+        0.4212227624179752
+      ],
+      "U": 20,
+      "p": 0.8251748251748252,
+      "n": 715,
+      "raw_cells": [
+        27743,
+        12073
+      ]
+    },
+    "t_or_nk": {
+      "n_donors": [
+        9,
+        4
+      ],
+      "means": [
+        0.17591402047299864,
+        0.3735084655891002
+      ],
+      "U": 10,
+      "p": 0.2601398601398601,
+      "n": 715,
+      "raw_cells": [
+        27743,
+        12073
+      ]
+    },
+    "myeloid": {
+      "n_donors": [
+        9,
+        4
+      ],
+      "means": [
+        0.2344942775679556,
+        0.13351596271965427
+      ],
+      "U": 23,
+      "p": 0.5034965034965035,
+      "n": 715,
+      "raw_cells": [
+        27743,
+        12073
+      ]
+    },
+    "Treg": {
+      "n_donors": [
+        9,
+        4
+      ],
+      "means": [
+        0.08599373947055663,
+        0.08649875841880439
+      ],
+      "U": 18,
+      "p": 1,
+      "n": 715,
+      "raw_cells": [
+        27743,
+        12073
+      ]
+    }
+  }
+}
