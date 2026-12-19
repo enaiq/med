@@ -1,0 +1,163 @@
+{
+  "project": "PRJNA597654",
+  "sources": {
+    "ncbi": {
+      "url": "https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=PRJNA597654",
+      "sha256": "731cd5b0065e3a4e8a804b3d0021b71fef30c43b712eda597a400b51f081caea"
+    },
+    "ena": {
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA597654&result=read_run&fields=run_accession%2Cstudy_accession%2Cexperiment_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_title%2Cstudy_title%2Cscientific_name%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Cfirst_public%2Cread_count%2Cbase_count&format=tsv",
+      "sha256": "933a7e0e4ba87c3f9f6dc63bdfe39d0173d4c6de952b16135226180beb07e8f9"
+    }
+  },
+  "article_and_figures": {
+    "original_article_pdf": {
+      "loc": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8169837.1/PMC8169837.1.pdf",
+      "sha256": "e1bd02de3c67b969cfabdbf09c0b1aed66e0da207e59c5a991485e2be889b287"
+    },
+    "publisher_fig2": {
+      "loc": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41422-020-00451-z/MediaObjects/41422_2020_451_Fig2_HTML.png",
+      "sha256": "55530f676bbc404371b2c6e0b4151700b49e82866ee8eac4e9b21b23d1a02bfe"
+    },
+    "publisher_s2_pdf": {
+      "loc": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41422-020-00451-z/MediaObjects/41422_2020_451_MOESM2_ESM.pdf",
+      "sha256": "7903c6d84acbb7bc716643caf49586f507a3486a42f55434495ffde9f8a6a116"
+    }
+  },
+  "run_accessions_numeric_and_names_match_both_archives": 80,
+  "eligibility_rule_RNA_fate_time_series_sample_alias": "(?:TNP|TN|V|WT)-(?:M[012]|End)(?:-\\d+)?",
+  "all_RNA_Seq_runs": {
+    "n": 54,
+    "mean_spots": 21440088.814814813,
+    "sample_std_spots": 16221419.108663818,
+    "mean_mate_reads": 42880177.62962963,
+    "sample_std_mate_reads": 32442838.217327636,
+    "min_spots": 223482,
+    "max_spots": 75976329,
+    "total_spots": 1157764796,
+    "paired_model_counts": {
+      "Illumina HiSeq 2500": 54
+    },
+    "spots_with_mates_count_equals_spots_and_300_bases_per_spot": 54
+  },
+  "fate_RNA_Seq_runs": {
+    "n": 38,
+    "mean_spots": 22802739.684210528,
+    "sample_std_spots": 18690676.392148342,
+    "mean_mate_reads": 45605479.368421055,
+    "sample_std_mate_reads": 37381352.784296684,
+    "min_spots": 580574,
+    "max_spots": 75976329,
+    "total_spots": 866504108,
+    "paired_model_counts": {
+      "Illumina HiSeq 2500": 38
+    },
+    "spots_with_mates_count_equals_spots_and_300_bases_per_spot": 38
+  },
+  "fate_RNA_Seq_with_no_M0": {
+    "n": 34,
+    "mean_spots": 17815246.411764707,
+    "sample_std_spots": 11787181.25405092,
+    "mean_mate_reads": 35630492.823529415,
+    "sample_std_mate_reads": 23574362.50810184,
+    "min_spots": 580574,
+    "max_spots": 47092913,
+    "total_spots": 605718378,
+    "paired_model_counts": {
+      "Illumina HiSeq 2500": 34
+    },
+    "spots_with_mates_count_equals_spots_and_300_bases_per_spot": 34
+  },
+  "WXS_runs": {
+    "n": 26,
+    "mean_spots": 160786155.46153846,
+    "sample_std_spots": 20373579.413203754,
+    "mean_mate_reads": 321572310.9230769,
+    "sample_std_mate_reads": 40747158.82640751,
+    "min_spots": 95368219,
+    "max_spots": 192942073,
+    "total_spots": 4180440042,
+    "paired_model_counts": {
+      "Illumina NovaSeq 6000": 6,
+      "HiSeq X Ten": 20
+    },
+    "spots_with_mates_count_equals_spots_and_300_bases_per_spot": 26
+  },
+  "End_label_breakdown": [
+    {
+      "group": "TN",
+      "n": 6,
+      "samples": [
+        "TN-End-1",
+        "TN-End-2",
+        "TN-End-3",
+        "TN-End-4",
+        "TN-End-5",
+        "TN-End-6"
+      ],
+      "mean_spots": 7756407.666666667
+    },
+    {
+      "group": "TNP",
+      "n": 7,
+      "samples": [
+        "TNP-End-1",
+        "TNP-End-2",
+        "TNP-End-3",
+        "TNP-End-4",
+        "TNP-End-5",
+        "TNP-End-6",
+        "TNP-End-7"
+      ],
+      "mean_spots": 33328009.285714287
+    },
+    {
+      "group": "V",
+      "n": 3,
+      "samples": [
+        "V-End-1",
+        "V-End-2",
+        "V-End-3"
+      ],
+      "mean_spots": 2344957
+    }
+  ],
+  "archive_examples": {
+    "SRR10801890": {
+      "Run": "SRR10801890",
+      "Experiment": "SRX7475782",
+      "SampleName": "V-End-2",
+      "spots": "580574",
+      "bases": "174172200",
+      "Model": "Illumina HiSeq 2500",
+      "LibraryStrategy": "RNA-Seq"
+    },
+    "SRR10801889": {
+      "Run": "SRR10801889",
+      "Experiment": "SRX7475783",
+      "SampleName": "V-End-3",
+      "spots": "2726729",
+      "bases": "818018700",
+      "Model": "Illumina HiSeq 2500",
+      "LibraryStrategy": "RNA-Seq"
+    },
+    "SRR10829311": {
+      "Run": "SRR10829311",
+      "Experiment": "SRX7502702",
+      "SampleName": "WES_TNP-M2-4",
+      "spots": "140609871",
+      "bases": "42182961300",
+      "Model": "HiSeq X Ten",
+      "LibraryStrategy": "WXS"
+    },
+    "SRR11149094": {
+      "Run": "SRR11149094",
+      "Experiment": "SRX7785169",
+      "SampleName": "WES_TN-End-1",
+      "spots": "153281639",
+      "bases": "45984491700",
+      "Model": "Illumina NovaSeq 6000",
+      "LibraryStrategy": "WXS"
+    }
+  }
+}
