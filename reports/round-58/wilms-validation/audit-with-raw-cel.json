@@ -1,0 +1,595 @@
+{
+  "CUPRO_external_refit": {
+    "author_companion_zip": {
+      "20.model.txt_sha256": "775a68c26e3b9f08ffeb40802412102aefc6415e4a5283656f54aa0b3d708177",
+      "22.testROC.txt_sha256": "1ea4a1a584b5b56c3490479ec0ae9f2a7eace4baf17e104d1e003553f00d4298",
+      "default_feature_file": "importanceGene.XGB.txt",
+      "default_fit_algorithm": "xgbDART",
+      "fits_train_from_external_matrix": true,
+      "predicts_test_from_same_external_matrix": true
+    },
+    "figure_10d_axis_origin_and_end": [
+      [
+        609,
+        649.5
+      ],
+      [
+        790,
+        468
+      ]
+    ],
+    "figure_10d_horizontal_CountCoordinates": [
+      [
+        0,
+        1,
+        17
+      ],
+      [
+        1,
+        3,
+        25
+      ],
+      [
+        3,
+        4,
+        28
+      ],
+      [
+        4,
+        6,
+        31
+      ],
+      [
+        6,
+        11,
+        34
+      ],
+      [
+        11,
+        12,
+        35
+      ],
+      [
+        12,
+        15,
+        36
+      ]
+    ],
+    "from_external_label_stratification": {
+      "fit_n": [
+        87,
+        36
+      ],
+      "test_n": [
+        37,
+        15
+      ],
+      "train_fraction": 0.7
+    },
+    "from_trace": {
+      "AUC": 0.8468468468468469,
+      "MannWhitney_U": 470,
+      "held_out_n": [
+        37,
+        15
+      ],
+      "held_out_samples_total": 52
+    },
+    "published_points": {
+      "AUC": 0.847,
+      "bootstrapped_interval": [
+        0.732,
+        0.942
+      ]
+    },
+    "source_only_conditional_baseline": {
+      "conditional_on_15_negatives_min_max": [
+        0.8,
+        1.0
+      ],
+      "full_175": 0.9411764705882353
+    }
+  },
+  "GDC_open_inventory": {
+    "GDC_release": "Data Release 46.0 - August 10, 2026",
+    "case_level_specimen_type_combinations": {
+      "Metastatic": 1,
+      "Primary Tumor": 113,
+      "Primary Tumor|Recurrent Tumor": 5,
+      "Primary Tumor|Solid Tissue Normal": 6
+    },
+    "distinct_cases": 125,
+    "distinct_specimens": 136,
+    "source_file_count": 272,
+    "types": {
+      "Metastatic": {
+        "source_cases": 1,
+        "source_specimens": 1
+      },
+      "Primary Tumor": {
+        "source_cases": 124,
+        "source_specimens": 124
+      },
+      "Recurrent Tumor": {
+        "source_cases": 5,
+        "source_specimens": 5
+      },
+      "Solid Tissue Normal": {
+        "source_cases": 6,
+        "source_specimens": 6
+      }
+    }
+  },
+  "Scissor_cross_archive_title_and_endpoint": {
+    "GSE10320_rows": 144,
+    "GSE14767_rows": 39,
+    "GSE31403_rows": 224,
+    "among_shared_GSE31403_stages": {
+      "Stage: III": 64,
+      "Stage: IV": 12
+    },
+    "distinct_title_keys_in_two_accessions": 292,
+    "duplicate_series_GSMs": 0,
+    "geometry_2018_flags_for_the_matching_keys": {
+      "Duplicate__Duplicate": 5,
+      "Duplicate__Original": 71
+    },
+    "geometry_2018_prior_archive_flags": {
+      "GSE10320_Duplicate": 76,
+      "GSE10320_Original": 68,
+      "GSE11482_Original": 15,
+      "GSE14767_Duplicate": 13,
+      "GSE14767_Original": 26,
+      "GSE31403_Duplicate": 27,
+      "GSE31403_Original": 197
+    },
+    "joint_GEO_title_keys": 76,
+    "relapse_label_joint_counts": {
+      "10320_no__31403_no": 52,
+      "10320_relapse__31403_no": 4,
+      "10320_relapse__31403_relapse": 20
+    },
+    "reported_gene_positive_direction_single_probe_sensitivity": {
+      "GSE10320": {
+        "all": {
+          "205015_s_at": {
+            "auc": 0.6311424424631972,
+            "difference_of_means": 0.039973875181423146,
+            "false_label": 91,
+            "true_label": 53,
+            "two_times_mann_whitney_u": 6088
+          },
+          "205016_at": {
+            "auc": 0.6614140576404728,
+            "difference_of_means": 0.21029628861704364,
+            "false_label": 91,
+            "true_label": 53,
+            "two_times_mann_whitney_u": 6380
+          },
+          "211258_s_at": {
+            "auc": 0.5001036699149907,
+            "difference_of_means": 0.0015515239477501552,
+            "false_label": 91,
+            "true_label": 53,
+            "two_times_mann_whitney_u": 4824
+          }
+        },
+        "exclude_all_shared_registry_keys": {
+          "205015_s_at": {
+            "auc": 0.6312997347480106,
+            "difference_of_means": 0.04092838196286408,
+            "false_label": 39,
+            "true_label": 29,
+            "two_times_mann_whitney_u": 1428
+          },
+          "205016_at": {
+            "auc": 0.6246684350132626,
+            "difference_of_means": 0.20263483642794,
+            "false_label": 39,
+            "true_label": 29,
+            "two_times_mann_whitney_u": 1413
+          },
+          "211258_s_at": {
+            "auc": 0.47833775419982316,
+            "difference_of_means": -0.00416268788682661,
+            "false_label": 39,
+            "true_label": 29,
+            "two_times_mann_whitney_u": 1082
+          }
+        },
+        "shared_registry_keys": {
+          "205015_s_at": {
+            "auc": 0.6346153846153846,
+            "difference_of_means": 0.0331794871794866,
+            "false_label": 52,
+            "true_label": 24,
+            "two_times_mann_whitney_u": 1584
+          },
+          "205016_at": {
+            "auc": 0.6999198717948718,
+            "difference_of_means": 0.19516987179487089,
+            "false_label": 52,
+            "true_label": 24,
+            "two_times_mann_whitney_u": 1747
+          },
+          "211258_s_at": {
+            "auc": 0.5296474358974359,
+            "difference_of_means": 0.010583333333333833,
+            "false_label": 52,
+            "true_label": 24,
+            "two_times_mann_whitney_u": 1322
+          }
+        }
+      },
+      "GSE31403": {
+        "all": {
+          "205015_s_at": {
+            "auc": 0.5580810620537061,
+            "difference_of_means": 0.019481409031479657,
+            "false_label": 163,
+            "true_label": 61,
+            "two_times_mann_whitney_u": 11098
+          },
+          "205016_at": {
+            "auc": 0.5815146334104395,
+            "difference_of_means": 0.17282954239163129,
+            "false_label": 163,
+            "true_label": 61,
+            "two_times_mann_whitney_u": 11564
+          },
+          "211258_s_at": {
+            "auc": 0.5445036709242683,
+            "difference_of_means": 0.027502829126018646,
+            "false_label": 163,
+            "true_label": 61,
+            "two_times_mann_whitney_u": 10828
+          }
+        },
+        "exclude_all_shared_registry_keys": {
+          "205015_s_at": {
+            "auc": 0.5700934579439252,
+            "difference_of_means": 0.03252843173011222,
+            "false_label": 107,
+            "true_label": 41,
+            "two_times_mann_whitney_u": 5002
+          },
+          "205016_at": {
+            "auc": 0.5689537269204468,
+            "difference_of_means": 0.14569453612947303,
+            "false_label": 107,
+            "true_label": 41,
+            "two_times_mann_whitney_u": 4992
+          },
+          "211258_s_at": {
+            "auc": 0.5698655117392295,
+            "difference_of_means": 0.04447645999544125,
+            "false_label": 107,
+            "true_label": 41,
+            "two_times_mann_whitney_u": 5000
+          }
+        },
+        "shared_registry_keys": {
+          "205015_s_at": {
+            "auc": 0.5473214285714286,
+            "difference_of_means": -0.005596964285714101,
+            "false_label": 56,
+            "true_label": 20,
+            "two_times_mann_whitney_u": 1226
+          },
+          "205016_at": {
+            "auc": 0.6089285714285714,
+            "difference_of_means": 0.23083917857142922,
+            "false_label": 56,
+            "true_label": 20,
+            "two_times_mann_whitney_u": 1364
+          },
+          "211258_s_at": {
+            "auc": 0.48392857142857143,
+            "difference_of_means": -0.006184535714285566,
+            "false_label": 56,
+            "true_label": 20,
+            "two_times_mann_whitney_u": 1084
+          }
+        }
+      }
+    },
+    "same_keys_GSE14767_GSE10320": 0,
+    "same_keys_GSE14767_GSE31403": 28
+  },
+  "Sichuan_2018_source_confounding": {
+    "AUC_using_source_only_for_stated_53vs5": 1.0,
+    "GSE11151_WT": 4,
+    "GSE11151_normal_types": {
+      "adult normal kidney": 3,
+      "fetal normal kidney": 2
+    },
+    "GSE53224_WT": 53,
+    "fixed_higher_expression_sensitivity": {
+      "CCR5": {
+        "cross_accession": {
+          "auc": 0.4641509433962264,
+          "difference_of_means": -0.6788664366710835,
+          "false_label": 5,
+          "true_label": 53,
+          "two_times_mann_whitney_u": 246
+        },
+        "probes_used": [
+          "206991_s_at"
+        ],
+        "same_series_adult_controls": {
+          "auc": 0.75,
+          "difference_of_means": 0.5104132879706569,
+          "false_label": 3,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 18
+        },
+        "same_series_all": {
+          "auc": 0.75,
+          "difference_of_means": 0.9059948695235924,
+          "false_label": 5,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 30
+        },
+        "same_series_all_exact_permutation_p": 0.2857142857142857
+      },
+      "CCR7": {
+        "cross_accession": {
+          "auc": 0.27169811320754716,
+          "difference_of_means": -1.3290648761012496,
+          "false_label": 5,
+          "true_label": 53,
+          "two_times_mann_whitney_u": 144
+        },
+        "probes_used": [
+          "206337_at"
+        ],
+        "same_series_adult_controls": {
+          "auc": 0.0,
+          "difference_of_means": -1.4718422891009535,
+          "false_label": 3,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 0
+        },
+        "same_series_all": {
+          "auc": 0.35,
+          "difference_of_means": -0.5409004894955922,
+          "false_label": 5,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 14
+        },
+        "same_series_all_exact_permutation_p": 0.5555555555555556
+      },
+      "KNG1": {
+        "cross_accession": {
+          "auc": 0.01509433962264151,
+          "difference_of_means": -9.097470350625851,
+          "false_label": 5,
+          "true_label": 53,
+          "two_times_mann_whitney_u": 8
+        },
+        "probes_used": [
+          "206054_at",
+          "217512_at",
+          "243562_at"
+        ],
+        "same_series_adult_controls": {
+          "auc": 0.0,
+          "difference_of_means": -7.479286553736521,
+          "false_label": 3,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 0
+        },
+        "same_series_all": {
+          "auc": 0.1,
+          "difference_of_means": -6.060653943724666,
+          "false_label": 5,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 4
+        },
+        "same_series_all_exact_permutation_p": 0.06349206349206349
+      },
+      "PMCH": {
+        "cross_accession": {
+          "auc": 0.39245283018867927,
+          "difference_of_means": -0.48081718329085144,
+          "false_label": 5,
+          "true_label": 53,
+          "two_times_mann_whitney_u": 208
+        },
+        "probes_used": [
+          "206942_s_at"
+        ],
+        "same_series_adult_controls": {
+          "auc": 0.8333333333333334,
+          "difference_of_means": 1.8560921364683036,
+          "false_label": 3,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 20
+        },
+        "same_series_all": {
+          "auc": 0.85,
+          "difference_of_means": 1.7267007174867448,
+          "false_label": 5,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 34
+        },
+        "same_series_all_exact_permutation_p": 0.1111111111111111
+      },
+      "RGS1": {
+        "cross_accession": {
+          "auc": 0.6415094339622641,
+          "difference_of_means": 1.3845324073613412,
+          "false_label": 5,
+          "true_label": 53,
+          "two_times_mann_whitney_u": 340
+        },
+        "probes_used": [
+          "202988_s_at",
+          "202989_at",
+          "216834_at"
+        ],
+        "same_series_adult_controls": {
+          "auc": 0.5833333333333334,
+          "difference_of_means": 0.658771043704399,
+          "false_label": 3,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 14
+        },
+        "same_series_all": {
+          "auc": 0.75,
+          "difference_of_means": 2.3613983724118075,
+          "false_label": 5,
+          "true_label": 4,
+          "two_times_mann_whitney_u": 30
+        },
+        "same_series_all_exact_permutation_p": 0.2857142857142857
+      }
+    },
+    "minimum_number_of_53_WT_from_GSE53224_given_original_source_labels": 49,
+    "source_only_AUC_bounds_for_any_53_WT_and_5_normals_from_these_archives": [
+      0.9622641509433962,
+      1.0
+    ]
+  },
+  "Training_GSE2712_measurement_units": {
+    "CCSK_measurements": 14,
+    "WT_distinct_source_prefixes": 15,
+    "WT_measurements": 18,
+    "WT_prefix_multiplicity": {
+      "1": 12,
+      "2": 3
+    },
+    "fetal_kidney_measurements": 3,
+    "repeated_WT_prefixes": 3
+  },
+  "decoded_raw_CEL_comparison": {
+    "aggregate_CEL_comparisons": {
+      "byte_identical": 71,
+      "checked": 76,
+      "discordant_relapse_and_byte_identical": 4
+    },
+    "decoded_CEL_files_by_series": [
+      144,
+      224
+    ],
+    "registry_title_linked": 76,
+    "unrestricted_unique_cross_archive_CEL_fingerprints": 71
+  },
+  "figure_5_domestic_Gao": {
+    "abstract_HR_and_logrank_p": [
+      1.814,
+      0.002
+    ],
+    "approx_wald_p_using_figure_HR_and_CI": 0.0033882231820789007,
+    "figure_3D_to_G_n": [
+      136,
+      127,
+      127,
+      136
+    ],
+    "p735_figure_5D_OS": {
+      "95ci": [
+        1.207,
+        2.585
+      ],
+      "hr": 1.767,
+      "logrank_p": 0.00338,
+      "n_high": 68,
+      "n_low": 68
+    },
+    "p735_figure_5E_AUC_CI_3_5_7_years": [
+      [
+        0.718,
+        0.628,
+        0.808
+      ],
+      [
+        0.804,
+        0.712,
+        0.896
+      ],
+      [
+        0.817,
+        0.708,
+        0.925
+      ]
+    ],
+    "p735_figure_5_print_panel_actual": [
+      "A_LASSO_path",
+      "B_cross_validation",
+      "C_risk_score",
+      "D_KM_OS",
+      "E_time_ROC"
+    ]
+  },
+  "source_inputs": {
+    "12911_2024_2716_MOESM3_ESM.zip": {
+      "sha256": "7d54ce147b28e09e7ca697ebc13366ce388e72ef92a307478a86ab980b709847",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11536559.1/12911_2024_2716_MOESM3_ESM.zip"
+    },
+    "GPL570.annot.gz": {
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz"
+    },
+    "GPL96.annot.gz": {
+      "sha256": "88e0b22362bac779eb220b3b185c80faa6510a92b9358eaad159a561ab4351c4",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL96/annot/GPL96.annot.gz"
+    },
+    "GSE10320.matrix.gz": {
+      "sha256": "9cea8085c74de93fa758ad5c6dffef24ff7e23361d4aecfc69d6c695a776f60e",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE10nnn/GSE10320/matrix/GSE10320_series_matrix.txt.gz"
+    },
+    "GSE10320.raw.tar": {
+      "sha256": "2ba235f84aace8e5efa04fad385269a3ea0d0b7ace037d674d744147114e1755",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE10nnn/GSE10320/suppl/GSE10320_RAW.tar"
+    },
+    "GSE11151.matrix.gz": {
+      "sha256": "58089758434bec859f8c01ad0c987fb1af48826f75e8796570ecee18a1598c9f",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE11nnn/GSE11151/matrix/GSE11151_series_matrix.txt.gz"
+    },
+    "GSE14767.matrix.gz": {
+      "sha256": "f3d09568cfc82253c97733d0fd5c108f5ee592df0dbaa1afc03649edbd1b809d",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE14nnn/GSE14767/matrix/GSE14767_series_matrix.txt.gz"
+    },
+    "GSE2712.matrix.gz": {
+      "sha256": "9d94c91935af187935d5339051f725ac1edeaad209d1d3547fe5aff353abf12f",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE2nnn/GSE2712/matrix/GSE2712_series_matrix.txt.gz"
+    },
+    "GSE31403.matrix.gz": {
+      "sha256": "caa03a186a1e8b5a8f8601b03d74b155a903f132d1192b3e71fc309e754586fb",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE31nnn/GSE31403/matrix/GSE31403_series_matrix.txt.gz"
+    },
+    "GSE31403.raw.tar": {
+      "sha256": "92b7dba85525dcbc3acafbf0421f6d9bcc3ad1a846522f81edb2e3231c99440a",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE31nnn/GSE31403/suppl/GSE31403_RAW.tar"
+    },
+    "GSE53224.matrix.gz": {
+      "sha256": "3fc206b1984bf4e11deb19505b9d3a90a61731a4c7a1b3ca5459b8d99ce0c06f",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE53nnn/GSE53224/matrix/GSE53224_series_matrix.txt.gz"
+    },
+    "cupro-Fig10.jpg": {
+      "sha256": "58ea8a6fa33ed489e2d2d397ace182463a1f250fe0edcfcd528dce7e488dd35f",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11536559.1/12911_2024_2716_Fig10_HTML.jpg"
+    },
+    "domestic2.pdf": {
+      "sha256": "333c9713fdf0dc15c3dc605bc446ee9fe139323d0337f65dc7ba7709f365cfb2",
+      "url": "https://www.j-smu.com/CN/article/downloadArticleFile.do?attachType=PDF&id=19090"
+    },
+    "gdc-open-wt-rna.json": {
+      "hash_status": "live_reference",
+      "url": "https://api.gdc.cancer.gov/files?size=999&fields=file_id%2Cfile_name%2Ccases.submitter_id%2Ccases.samples.submitter_id%2Ccases.samples.sample_type&filters=%7B%22op%22%3A%22and%22%2C%22content%22%3A%5B%7B%22op%22%3A%22in%22%2C%22content%22%3A%7B%22field%22%3A%22cases.project.project_id%22%2C%22value%22%3A%5B%22TARGET-WT%22%5D%7D%7D%2C%7B%22op%22%3A%22in%22%2C%22content%22%3A%7B%22field%22%3A%22analysis.workflow_type%22%2C%22value%22%3A%5B%22STAR+-+Counts%22%5D%7D%7D%5D%7D"
+    },
+    "gdc-version.json": {
+      "hash_status": "live_reference",
+      "url": "https://api.gdc.cancer.gov/status"
+    },
+    "geometry-code.zip": {
+      "sha256": "a26942bc349770f7fe8768b7146e5bd493b035fac418cd645e4e94544c4bf4c7",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6076422.1/mmc4.zip"
+    },
+    "sichuan-article.html": {
+      "hash_status": "live_reference",
+      "url": "https://journal.scu.edu.cn/info/1104/7214.htm"
+    }
+  }
+}

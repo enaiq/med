@@ -7,6 +7,7 @@
 | [胰腺癌高危监测与国内共识](pdac-high-risk-surveillance/report-zh.md) | 复核 CAPS5 的人年、分期和死亡风险组，区分合并队列生存及两版共识原引的比较对象。 |
 | [痴呆音乐治疗荟萃分析](dementia-music-meta/report-zh.md) | 两篇发表物把基线记忆分层和同人前后测量列成随机两臂；另核网络图中的结局节点。 |
 | [肝细胞癌病理判别评估](rb1-frmil-metric-audit/REPORT.md) | 阈值指标与曲线面积在同标签同权口径下有差异；复核外验分母和两条 Cox 区间。 |
+| [Wilms 肿瘤外验与复发标签](wilms-validation/README.md) | 核对国内生存统计、外验脚本重拟合；71 对芯片逐字节相同，其中四对复发标签不同。 |
 
 ## 证据边界
 
