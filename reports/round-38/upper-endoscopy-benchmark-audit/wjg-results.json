@@ -1,0 +1,1100 @@
+{
+  "challenge_native_train_and_test_annotations": [
+    749,
+    68
+  ],
+  "challenge_native_train_and_test_images": [
+    386,
+    43
+  ],
+  "edd_archive": {
+    "annotations": {
+      "BE": 160,
+      "BE_bbox": 286,
+      "HGD": 74,
+      "HGD_bbox": 80,
+      "cancer": 53,
+      "cancer_bbox": 57,
+      "polyp": 127,
+      "polyp_bbox": 228,
+      "suspicious": 88,
+      "suspicious_bbox": 98
+    },
+    "duplicate_groups": 1,
+    "duplicate_groups_with_different_mask_class_sets": 0,
+    "duplicate_pair_bytes_sha256": "b0d416ebcf134f4bdc5f65e1c7bfd16cd44821e269fb636c245c126d16956be2",
+    "duplicate_pair_mask_agreement": {
+      "BE": {
+        "dice": 0.9901571881705148,
+        "xor_pixels": 3913
+      },
+      "cancer": {
+        "dice": 0.9647804528957726,
+        "xor_pixels": 1378
+      }
+    },
+    "image_records": 386,
+    "images_in_duplicate_groups": 2,
+    "per_image_mask_class_count": {
+      "1": 280,
+      "2": 96,
+      "3": 10
+    },
+    "per_record_prefix_aggregate_not_patient": {
+      "ACB": {
+        "BE": 3,
+        "HGD": 2,
+        "cancer": 12,
+        "frames": 16,
+        "suspicious": 2
+      },
+      "AJ": {
+        "BE": 65,
+        "HGD": 36,
+        "cancer": 16,
+        "frames": 89,
+        "suspicious": 23
+      },
+      "B": {
+        "BE": 92,
+        "HGD": 9,
+        "cancer": 11,
+        "frames": 98,
+        "suspicious": 39
+      },
+      "F": {
+        "frames": 8,
+        "polyp": 8
+      },
+      "INAB": {
+        "HGD": 26,
+        "cancer": 13,
+        "frames": 80,
+        "polyp": 30,
+        "suspicious": 16
+      },
+      "NAF": {
+        "HGD": 1,
+        "cancer": 1,
+        "frames": 95,
+        "polyp": 89,
+        "suspicious": 8
+      }
+    },
+    "pixel_payloads": 385
+  },
+  "grr_exact_after_print_round": 10,
+  "grr_within_displayed_input_rounding_bounds": 17,
+  "pair_duplicate_counts_in_house_edd_internal_edd_external": [
+    0,
+    0,
+    17
+  ],
+  "sources": {
+    "edd-mirror.tar": {
+      "bytes": 65228800,
+      "sha256": "f14735a7e0b3921c4256b1a1f3d41d5fb0b575150edeb69df39d1b7bc7a86a7e"
+    },
+    "edd-org.pdf": {
+      "bytes": 8588485,
+      "sha256": "03877844f4e52c748cf2fcae407b99763fc6662c8794b9fc6a1c16429204196b"
+    },
+    "wjg-tables.htm": {
+      "bytes": 108326,
+      "sha256": "09ac39ae073adb107ab68d7139f8b118f9c1dc7ad356783e33ba971ecd461e13"
+    },
+    "wjg.pdf": {
+      "bytes": 65007282,
+      "sha256": "9fdcc9f1b43c11831036c379708c941e043969a0cec03ad6a646b4ffe45c80d6"
+    }
+  },
+  "table2_masks": {
+    "Barrett’s esophagus": "160",
+    "cancer": "53",
+    "high-grade dysplasia": "74",
+    "polyps": "127",
+    "suspicious precancerous lesions": "88"
+  },
+  "table3_column_sums_from_rows": [
+    405,
+    47,
+    50,
+    513
+  ],
+  "table3_printed": {
+    "BE": [
+      130,
+      14,
+      16,
+      160
+    ],
+    "Cancer": [
+      43,
+      5,
+      5,
+      53
+    ],
+    "HGD": [
+      61,
+      6,
+      7,
+      74
+    ],
+    "Polyp": [
+      103,
+      11,
+      13,
+      127
+    ],
+    "Suspicious": [
+      68,
+      11,
+      9,
+      99
+    ],
+    "Total": [
+      405,
+      47,
+      50,
+      502
+    ]
+  },
+  "table3_suspicious_row_total_recomputed": 88,
+  "table9_rows": [
+    {
+      "cross_edd": [
+        [
+          "67.77",
+          "1.17"
+        ],
+        [
+          "53.72",
+          "1.28"
+        ],
+        [
+          "67.77",
+          "1.17"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "69.8933",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "65.40",
+      "grr_printed": "65.41",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "89.22",
+          "0.16"
+        ],
+        [
+          "82.14",
+          "0.21"
+        ],
+        [
+          "88.47",
+          "0.17"
+        ]
+      ],
+      "model": "U-Net",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "93.41",
+          "0.07"
+        ],
+        [
+          "67.63",
+          "0.48"
+        ],
+        [
+          "79.37",
+          "0.44"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "71.62",
+          "1.09"
+        ],
+        [
+          "58.52",
+          "1.49"
+        ],
+        [
+          "71.62",
+          "1.09"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "73.8330",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "67.03",
+      "grr_printed": "67.03",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "92.20",
+          "0.14"
+        ],
+        [
+          "87.30",
+          "0.30"
+        ],
+        [
+          "91.95",
+          "0.19"
+        ]
+      ],
+      "model": "ResNet + U-net",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "94.52",
+          "0.31"
+        ],
+        [
+          "73.97",
+          "1.29"
+        ],
+        [
+          "83.59",
+          "1.05"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "73.60",
+          "0.42"
+        ],
+        [
+          "60.87",
+          "0.72"
+        ],
+        [
+          "73.60",
+          "0.42"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "75.6760",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "68.80",
+      "grr_printed": "68.79",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "93.05",
+          "0.14"
+        ],
+        [
+          "88.48",
+          "0.09"
+        ],
+        [
+          "92.76",
+          "0.10"
+        ]
+      ],
+      "model": "ConvNeXt + UPerNet",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "95.17",
+          "0.13"
+        ],
+        [
+          "76.90",
+          "0.61"
+        ],
+        [
+          "85.65",
+          "0.48"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "71.98",
+          "0.24"
+        ],
+        [
+          "58.80",
+          "0.23"
+        ],
+        [
+          "71.98",
+          "0.24"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "74.0554",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "67.64",
+      "grr_printed": "67.64",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "92.17",
+          "0.17"
+        ],
+        [
+          "86.93",
+          "0.32"
+        ],
+        [
+          "91.72",
+          "0.26"
+        ]
+      ],
+      "model": "M2SNet",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "94.80",
+          "0.22"
+        ],
+        [
+          "74.81",
+          "1.01"
+        ],
+        [
+          "84.24",
+          "0.79"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "72.26",
+          "0.38"
+        ],
+        [
+          "59.54",
+          "0.52"
+        ],
+        [
+          "72.26",
+          "0.38"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "74.6396",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "68.07",
+      "grr_printed": "68.08",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "92.43",
+          "0.35"
+        ],
+        [
+          "87.47",
+          "0.51"
+        ],
+        [
+          "92.04",
+          "0.32"
+        ]
+      ],
+      "model": "Dilated SegNet",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "94.46",
+          "0.24"
+        ],
+        [
+          "73.64",
+          "0.88"
+        ],
+        [
+          "83.35",
+          "0.78"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "70.17",
+          "1.45"
+        ],
+        [
+          "56.81",
+          "1.82"
+        ],
+        [
+          "70.17",
+          "1.45"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "72.4571",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "65.79",
+      "grr_printed": "65.79",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "92.38",
+          "0.29"
+        ],
+        [
+          "86.35",
+          "0.43"
+        ],
+        [
+          "91.31",
+          "0.31"
+        ]
+      ],
+      "model": "PraNet",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "94.48",
+          "0.07"
+        ],
+        [
+          "61.12",
+          "0.41"
+        ],
+        [
+          "74.15",
+          "0.34"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "72.96",
+          "0.71"
+        ],
+        [
+          "60.29",
+          "0.62"
+        ],
+        [
+          "72.96",
+          "0.71"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "75.2262",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "68.12",
+      "grr_printed": "68.12",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "93.15",
+          "0.11"
+        ],
+        [
+          "88.50",
+          "0.18"
+        ],
+        [
+          "92.84",
+          "0.12"
+        ]
+      ],
+      "model": "SwinV2 + UPerNet",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "95.18",
+          "0.23"
+        ],
+        [
+          "76.97",
+          "0.89"
+        ],
+        [
+          "85.59",
+          "0.65"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "74.36",
+          "1.12"
+        ],
+        [
+          "62.36",
+          "1.06"
+        ],
+        [
+          "74.36",
+          "1.12"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "76.8169",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "70.11",
+      "grr_printed": "70.11",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "93.39",
+          "0.23"
+        ],
+        [
+          "88.94",
+          "0.38"
+        ],
+        [
+          "93.14",
+          "0.27"
+        ]
+      ],
+      "model": "SegFormer",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "95.25",
+          "0.31"
+        ],
+        [
+          "77.20",
+          "0.98"
+        ],
+        [
+          "85.90",
+          "0.76"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "71.78",
+          "2.48"
+        ],
+        [
+          "58.08",
+          "2.76"
+        ],
+        [
+          "71.78",
+          "2.48"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "73.4818",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "69.67",
+      "grr_printed": "69.67",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "90.09",
+          "0.43"
+        ],
+        [
+          "83.37",
+          "0.24"
+        ],
+        [
+          "89.19",
+          "0.37"
+        ]
+      ],
+      "model": "SETR-MLA",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "94.17",
+          "0.36"
+        ],
+        [
+          "71.48",
+          "1.43"
+        ],
+        [
+          "82.14",
+          "1.23"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "70.25",
+          "1.24"
+        ],
+        [
+          "56.77",
+          "1.43"
+        ],
+        [
+          "70.25",
+          "1.24"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "72.4246",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "67.14",
+      "grr_printed": "67.14",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "90.67",
+          "0.35"
+        ],
+        [
+          "84.55",
+          "0.55"
+        ],
+        [
+          "90.02",
+          "0.40"
+        ]
+      ],
+      "model": "TransUNet",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "92.74",
+          "0.18"
+        ],
+        [
+          "65.06",
+          "1.33"
+        ],
+        [
+          "77.35",
+          "1.16"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "75.24",
+          "1.31"
+        ],
+        [
+          "63.35",
+          "1.44"
+        ],
+        [
+          "75.24",
+          "1.31"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "77.5635",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "71.39",
+      "grr_printed": "71.38",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "93.33",
+          "0.19"
+        ],
+        [
+          "88.74",
+          "0.22"
+        ],
+        [
+          "93.01",
+          "0.16"
+        ]
+      ],
+      "model": "PVTV2 + EMCAD",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "95.22",
+          "0.22"
+        ],
+        [
+          "77.07",
+          "0.91"
+        ],
+        [
+          "85.81",
+          "0.67"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "75.32",
+          "0.55"
+        ],
+        [
+          "62.91",
+          "0.63"
+        ],
+        [
+          "75.32",
+          "0.55"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "77.2328",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "71.52",
+      "grr_printed": "71.52",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "93.04",
+          "0.21"
+        ],
+        [
+          "87.96",
+          "0.34"
+        ],
+        [
+          "92.48",
+          "0.28"
+        ]
+      ],
+      "model": "FCBFormer",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "95.04",
+          "0.15"
+        ],
+        [
+          "76.03",
+          "0.70"
+        ],
+        [
+          "85.18",
+          "0.45"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "74.43",
+          "1.23"
+        ],
+        [
+          "62.26",
+          "1.72"
+        ],
+        [
+          "74.43",
+          "1.23"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "76.7410",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "70.93",
+      "grr_printed": "70.93",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "92.57",
+          "0.10"
+        ],
+        [
+          "87.78",
+          "0.10"
+        ],
+        [
+          "92.20",
+          "0.06"
+        ]
+      ],
+      "model": "Swin-UMamba",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "93.81",
+          "0.30"
+        ],
+        [
+          "71.12",
+          "1.26"
+        ],
+        [
+          "81.23",
+          "0.86"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "73.83",
+          "1.68"
+        ],
+        [
+          "61.77",
+          "1.48"
+        ],
+        [
+          "73.83",
+          "1.68"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "76.3677",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "69.36",
+      "grr_printed": "69.36",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "93.39",
+          "0.19"
+        ],
+        [
+          "89.06",
+          "0.20"
+        ],
+        [
+          "93.19",
+          "0.14"
+        ]
+      ],
+      "model": "Swin-UMamba-D",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "95.37",
+          "0.09"
+        ],
+        [
+          "77.53",
+          "0.32"
+        ],
+        [
+          "86.15",
+          "0.22"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "67.03",
+          "2.52"
+        ],
+        [
+          "52.76",
+          "2.86"
+        ],
+        [
+          "67.03",
+          "2.52"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "69.0757",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "64.79",
+      "grr_printed": "64.78",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "88.47",
+          "0.20"
+        ],
+        [
+          "81.43",
+          "0.14"
+        ],
+        [
+          "87.38",
+          "0.22"
+        ]
+      ],
+      "model": "UMamba-Bot",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "92.04",
+          "0.14"
+        ],
+        [
+          "61.79",
+          "0.86"
+        ],
+        [
+          "75.03",
+          "0.80"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "66.35",
+          "1.96"
+        ],
+        [
+          "52.74",
+          "2.31"
+        ],
+        [
+          "66.35",
+          "1.96"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "69.0585",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "65.32",
+      "grr_printed": "65.33",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "87.72",
+          "0.11"
+        ],
+        [
+          "80.74",
+          "0.13"
+        ],
+        [
+          "86.64",
+          "0.16"
+        ]
+      ],
+      "model": "UMamba-Enc",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "92.12",
+          "0.29"
+        ],
+        [
+          "61.82",
+          "0.56"
+        ],
+        [
+          "75.24",
+          "0.60"
+        ]
+      ]
+    },
+    {
+      "cross_edd": [
+        [
+          "73.82",
+          "1.73"
+        ],
+        [
+          "61.41",
+          "2.09"
+        ],
+        [
+          "73.82",
+          "1.73"
+        ]
+      ],
+      "cross_max_dice_same_per_image_weights": "76.0919",
+      "cross_mean_iou_le_dice_le_max": true,
+      "grr_calc": "69.48",
+      "grr_printed": "69.49",
+      "grr_rounding_feasible": true,
+      "in_house": [
+        [
+          "93.09",
+          "0.29"
+        ],
+        [
+          "88.38",
+          "0.34"
+        ],
+        [
+          "92.76",
+          "0.33"
+        ]
+      ],
+      "model": "VM-UNETV2",
+      "same_accuracy_dice_pair": [
+        false,
+        false,
+        true
+      ],
+      "within_edd": [
+        [
+          "94.89",
+          "0.14"
+        ],
+        [
+          "74.89",
+          "0.47"
+        ],
+        [
+          "84.36",
+          "0.42"
+        ]
+      ]
+    }
+  ]
+}
