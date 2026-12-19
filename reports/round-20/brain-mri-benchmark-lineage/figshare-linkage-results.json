@@ -1,0 +1,480 @@
+{
+  "archive": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/ashkhagan/figshare-brain-tumor-dataset",
+    "bytes": 879658472,
+    "sha256": "c53065cc3ea5b10135cb58d7862831b191593dca6cf195b1e0323a37c97964a7",
+    "nested_zip_objects": [],
+    "listed_outer_members_types": {
+      "txt": 1,
+      "mat": 3065
+    },
+    "README_sha256": "1d051ca7d72ef025250a3d2a909b83629cf11aa914fca7f8e569fa47f3957de8",
+    "README_rows": 34,
+    "cvind_sha256": "b4310122ee77e08cab74332c11d77ee4c34754fbcd9d5376cbbb88f7debbd5e8"
+  },
+  "n_slices": 3064,
+  "n_patient_tokens": 233,
+  "slice_sizes": [
+    [
+      [
+        512,
+        512
+      ],
+      3049
+    ],
+    [
+      [
+        256,
+        256
+      ],
+      15
+    ]
+  ],
+  "distinct_label_patient_pairs": 233,
+  "label_class": {
+    "meningioma": {
+      "slices": 708,
+      "people": 82
+    },
+    "glioma": {
+      "slices": 1426,
+      "people": 89
+    },
+    "pituitary": {
+      "slices": 930,
+      "people": 62
+    }
+  },
+  "n_people_with_slices_assigned_to_multiple_original_folds": 0,
+  "test_slices_linked_to_fit_under_uniform_80_10_10_declared_counts": {
+    "meningioma": {
+      "n_source_slices": 708,
+      "n_test": 70,
+      "n_training": 567,
+      "expected_test_slices_with_patient_also_in_fit": 69.01109738765057
+    },
+    "glioma": {
+      "n_source_slices": 1426,
+      "n_test": 142,
+      "n_training": 1141,
+      "expected_test_slices_with_patient_also_in_fit": 141.84168903706257
+    },
+    "pituitary": {
+      "n_source_slices": 930,
+      "n_test": 92,
+      "n_training": 745,
+      "expected_test_slices_with_patient_also_in_fit": 91.88939362050772
+    }
+  },
+  "official_cvind_patient_fold_results": [
+    {
+      "fold": 1,
+      "accuracy": 0.7140221402214022,
+      "balanced_accuracy": 0.6657152050009193,
+      "nearest_training_image_same_patient": 0,
+      "test_images_with_any_same_patient_in_fit": 0,
+      "test_images": 542,
+      "test_donors": 45,
+      "test_patients_also_in_fit": 0
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.6671575846833578,
+      "balanced_accuracy": 0.6389241512893413,
+      "nearest_training_image_same_patient": 0,
+      "test_images_with_any_same_patient_in_fit": 0,
+      "test_images": 679,
+      "test_donors": 46,
+      "test_patients_also_in_fit": 0
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.7185314685314685,
+      "balanced_accuracy": 0.686010533221873,
+      "nearest_training_image_same_patient": 0,
+      "test_images_with_any_same_patient_in_fit": 0,
+      "test_images": 572,
+      "test_donors": 48,
+      "test_patients_also_in_fit": 0
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.7213375796178344,
+      "balanced_accuracy": 0.6748879215936343,
+      "nearest_training_image_same_patient": 0,
+      "test_images_with_any_same_patient_in_fit": 0,
+      "test_images": 628,
+      "test_donors": 47,
+      "test_patients_also_in_fit": 0
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.6780715396578538,
+      "balanced_accuracy": 0.6594270719407982,
+      "nearest_training_image_same_patient": 0,
+      "test_images_with_any_same_patient_in_fit": 0,
+      "test_images": 643,
+      "test_donors": 47,
+      "test_patients_also_in_fit": 0
+    }
+  ],
+  "official_cvind_patient_fold_summary": {
+    "accuracy": {
+      "mean": 0.6998240625423835,
+      "min": 0.6671575846833578,
+      "max": 0.7213375796178344
+    },
+    "balanced_accuracy": {
+      "mean": 0.6649929766093132,
+      "min": 0.6389241512893413,
+      "max": 0.686010533221873
+    },
+    "nearest_training_image_same_patient": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    "test_images_with_any_same_patient_in_fit": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    "test_images": {
+      "mean": 612.8,
+      "min": 542,
+      "max": 679
+    },
+    "test_donors": {
+      "mean": 46.6,
+      "min": 45,
+      "max": 48
+    },
+    "test_patients_also_in_fit": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "slicewise_split_seeds_0_19_summary": {
+    "accuracy": {
+      "mean": 0.9421052631578947,
+      "min": 0.9210526315789473,
+      "max": 0.9605263157894737
+    },
+    "balanced_accuracy": {
+      "mean": 0.9349459802292014,
+      "min": 0.9096579476861167,
+      "max": 0.9598926894701543
+    },
+    "nearest_training_image_same_patient": {
+      "mean": 0.8465460526315791,
+      "min": 0.8125,
+      "max": 0.8881578947368421
+    },
+    "test_images_with_any_same_patient_in_fit": {
+      "mean": 0.9958881578947372,
+      "min": 0.9868421052631579,
+      "max": 1
+    },
+    "test_images": {
+      "mean": 304,
+      "min": 304,
+      "max": 304
+    },
+    "test_donors": {
+      "mean": 153.55,
+      "min": 145,
+      "max": 164
+    },
+    "test_patients_also_in_fit": {
+      "mean": 152.55,
+      "min": 143,
+      "max": 164
+    }
+  },
+  "patientwise_split_seeds_0_19_summary": {
+    "accuracy": {
+      "mean": 0.720616938122975,
+      "min": 0.5853658536585366,
+      "max": 0.8884892086330936
+    },
+    "balanced_accuracy": {
+      "mean": 0.6897964821749369,
+      "min": 0.5665235943013721,
+      "max": 0.8325422903736156
+    },
+    "nearest_training_image_same_patient": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    "test_images_with_any_same_patient_in_fit": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    },
+    "test_images": {
+      "mean": 295.3,
+      "min": 218,
+      "max": 367
+    },
+    "test_donors": {
+      "mean": 23,
+      "min": 23,
+      "max": 23
+    },
+    "test_patients_also_in_fit": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "external_whole_pool_candidate_provenance": {
+    "1": {
+      "external_source": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/masoudnickparvar/brain-tumor-mri-dataset?datasetVersionNumber=1",
+        "bytes": 155791278,
+        "sha256": "048b7413ce05bb52627046cfa5cde097b12e865aa80f6110959f547fd6fe4ef1"
+      },
+      "pool_counts": {
+        "testing_2": 300,
+        "testing_1": 306,
+        "testing_0": 405,
+        "testing_3": 300,
+        "training_2": 1321,
+        "training_1": 1339,
+        "training_0": 1595,
+        "training_3": 1457
+      },
+      "strict_links_lower_bound_given_100_per_tumor_class": {
+        "whole_public_archive": {
+          "classes": {
+            "meningioma": {
+              "pool": 1645,
+              "candidate_links": 1386,
+              "lower_bound_for_100": 0
+            },
+            "glioma": {
+              "pool": 1621,
+              "candidate_links": 1618,
+              "lower_bound_for_100": 97
+            },
+            "pituitary": {
+              "pool": 1757,
+              "candidate_links": 1741,
+              "lower_bound_for_100": 84
+            }
+          },
+          "total_lower_bound": 181
+        },
+        "official_testing_folder_only": {
+          "classes": {
+            "meningioma": {
+              "pool": 306,
+              "candidate_links": 188,
+              "lower_bound_for_100": 0
+            },
+            "glioma": {
+              "pool": 300,
+              "candidate_links": 300,
+              "lower_bound_for_100": 100
+            },
+            "pituitary": {
+              "pool": 300,
+              "candidate_links": 299,
+              "lower_bound_for_100": 99
+            }
+          },
+          "total_lower_bound": 199
+        }
+      },
+      "equal_native_size_and_exported_grayscale_pixels": {
+        "n_with_unique_source": 0,
+        "n_equal_with_compatible_class": 0,
+        "class_split_rows_with_unique_source": {}
+      },
+      "registered_similarity_tiers": {
+        "conservative": {
+          "threshold_32": 0.999,
+          "threshold_96": 0.998,
+          "runner_up_32_min_gap": 0.002,
+          "matched_external": 4750,
+          "distinct_source_slices": 3064,
+          "distinct_source_people": 233,
+          "matched_labels_consistent": 4746,
+          "nominal_no_tumor_control_matching": 0,
+          "matching_class_split_rows": {
+            "testing_2": 300,
+            "testing_1": 188,
+            "testing_3": 300,
+            "training_2": 1321,
+            "training_1": 1199,
+            "training_3": 1442
+          },
+          "least_fine_similarity": 0.9992564916610718
+        },
+        "strict": {
+          "threshold_32": 0.9997,
+          "threshold_96": 0.999,
+          "runner_up_32_min_gap": 0.003,
+          "matched_external": 4745,
+          "distinct_source_slices": 3061,
+          "distinct_source_people": 233,
+          "matched_labels_consistent": 4741,
+          "nominal_no_tumor_control_matching": 0,
+          "matching_class_split_rows": {
+            "testing_2": 300,
+            "testing_1": 188,
+            "testing_3": 299,
+            "training_2": 1318,
+            "training_1": 1198,
+            "training_3": 1442
+          },
+          "least_fine_similarity": 0.9992564916610718
+        },
+        "very_strict": {
+          "threshold_32": 0.9999,
+          "threshold_96": 0.9995,
+          "runner_up_32_min_gap": 0.003,
+          "matched_external": 3625,
+          "distinct_source_slices": 2438,
+          "distinct_source_people": 228,
+          "matched_labels_consistent": 3621,
+          "nominal_no_tumor_control_matching": 0,
+          "matching_class_split_rows": {
+            "testing_2": 217,
+            "testing_1": 167,
+            "testing_3": 189,
+            "training_2": 838,
+            "training_1": 1136,
+            "training_3": 1078
+          },
+          "least_fine_similarity": 0.9995436668395996
+        }
+      }
+    },
+    "2": {
+      "external_source": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/masoudnickparvar/brain-tumor-mri-dataset?datasetVersionNumber=2",
+        "bytes": 164670110,
+        "sha256": "882817250048c78ef7a759cf23e540d7b581f2327b16663c9d3db12f5d2ffdb4"
+      },
+      "pool_counts": {
+        "testing_2": 400,
+        "testing_1": 400,
+        "testing_0": 400,
+        "testing_3": 400,
+        "training_2": 1400,
+        "training_1": 1400,
+        "training_0": 1400,
+        "training_3": 1400
+      },
+      "strict_links_lower_bound_given_100_per_tumor_class": {
+        "whole_public_archive": {
+          "classes": {
+            "meningioma": {
+              "pool": 1800,
+              "candidate_links": 1358,
+              "lower_bound_for_100": 0
+            },
+            "glioma": {
+              "pool": 1800,
+              "candidate_links": 1721,
+              "lower_bound_for_100": 21
+            },
+            "pituitary": {
+              "pool": 1800,
+              "candidate_links": 1743,
+              "lower_bound_for_100": 43
+            }
+          },
+          "total_lower_bound": 64
+        },
+        "official_testing_folder_only": {
+          "classes": {
+            "meningioma": {
+              "pool": 400,
+              "candidate_links": 180,
+              "lower_bound_for_100": 0
+            },
+            "glioma": {
+              "pool": 400,
+              "candidate_links": 324,
+              "lower_bound_for_100": 24
+            },
+            "pituitary": {
+              "pool": 400,
+              "candidate_links": 399,
+              "lower_bound_for_100": 99
+            }
+          },
+          "total_lower_bound": 123
+        }
+      },
+      "equal_native_size_and_exported_grayscale_pixels": {
+        "n_with_unique_source": 0,
+        "n_equal_with_compatible_class": 0,
+        "class_split_rows_with_unique_source": {}
+      },
+      "registered_similarity_tiers": {
+        "conservative": {
+          "threshold_32": 0.999,
+          "threshold_96": 0.998,
+          "runner_up_32_min_gap": 0.002,
+          "matched_external": 4827,
+          "distinct_source_slices": 3038,
+          "distinct_source_people": 233,
+          "matched_labels_consistent": 4814,
+          "nominal_no_tumor_control_matching": 0,
+          "matching_class_split_rows": {
+            "testing_2": 324,
+            "testing_1": 180,
+            "testing_3": 400,
+            "training_2": 1400,
+            "training_1": 1179,
+            "training_3": 1344
+          },
+          "least_fine_similarity": 0.9992564916610718
+        },
+        "strict": {
+          "threshold_32": 0.9997,
+          "threshold_96": 0.999,
+          "runner_up_32_min_gap": 0.003,
+          "matched_external": 4822,
+          "distinct_source_slices": 3035,
+          "distinct_source_people": 233,
+          "matched_labels_consistent": 4809,
+          "nominal_no_tumor_control_matching": 0,
+          "matching_class_split_rows": {
+            "testing_2": 324,
+            "testing_1": 180,
+            "testing_3": 399,
+            "training_2": 1397,
+            "training_1": 1178,
+            "training_3": 1344
+          },
+          "least_fine_similarity": 0.9992564916610718
+        },
+        "very_strict": {
+          "threshold_32": 0.9999,
+          "threshold_96": 0.9995,
+          "runner_up_32_min_gap": 0.003,
+          "matched_external": 3702,
+          "distinct_source_slices": 2454,
+          "distinct_source_people": 228,
+          "matched_labels_consistent": 3689,
+          "nominal_no_tumor_control_matching": 0,
+          "matching_class_split_rows": {
+            "testing_2": 241,
+            "testing_1": 159,
+            "testing_3": 246,
+            "training_2": 920,
+            "training_1": 1113,
+            "training_3": 1023
+          },
+          "least_fine_similarity": 0.9995436668395996
+        }
+      }
+    }
+  }
+}

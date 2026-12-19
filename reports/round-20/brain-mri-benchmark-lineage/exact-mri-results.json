@@ -1,0 +1,1384 @@
+{
+  "published_chart": {
+    "roles": [
+      "glioma",
+      "meningioma",
+      "notumor",
+      "pituitary"
+    ],
+    "figure8_matrix_predicted_rows": [
+      [
+        141,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        68,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        46,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        92
+      ]
+    ],
+    "counts_actual_classes": [
+      142,
+      70,
+      48,
+      92
+    ],
+    "correct": 347,
+    "n": 352,
+    "observed_multiclass_accuracy": 0.9857954545454546,
+    "per_class_metrics": {
+      "glioma": {
+        "precision": 0.986013986013986,
+        "recall": 0.9929577464788732,
+        "F1": 0.9894736842105263,
+        "one_vs_rest_accuracy": 0.9914772727272727
+      },
+      "meningioma": {
+        "precision": 0.9855072463768116,
+        "recall": 0.9714285714285714,
+        "F1": 0.9784172661870504,
+        "one_vs_rest_accuracy": 0.9914772727272727
+      },
+      "notumor": {
+        "precision": 1,
+        "recall": 0.9583333333333334,
+        "F1": 0.9787234042553191,
+        "one_vs_rest_accuracy": 0.9943181818181818
+      },
+      "pituitary": {
+        "precision": 0.9787234042553191,
+        "recall": 1,
+        "F1": 0.989247311827957,
+        "one_vs_rest_accuracy": 0.9943181818181818
+      }
+    },
+    "sources": {
+      "figure8": {
+        "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202301/images/1674-8034-14-01-022-F008.png",
+        "bytes": 331933,
+        "sha256": "b4d0a9e1de1000e5a1b4987a0b142b90e36bbc6aec99c41f369463e17c15952b"
+      },
+      "table1": {
+        "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202301/images/1674-8034-14-01-022-T001.png",
+        "bytes": 63431,
+        "sha256": "f21da6d04caec42018891c034965b1bf15ff7acce56a149df86bf01182b60ccf"
+      },
+      "table5": {
+        "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202301/images/1674-8034-14-01-022-T005.png",
+        "bytes": 121536,
+        "sha256": "822dc658928e04272fa79ea51ca0c33b5d9efdf78a5ffb7624dda3028608f42a"
+      },
+      "table6": {
+        "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202301/images/1674-8034-14-01-022-T006.png",
+        "bytes": 192278,
+        "sha256": "dc644d1f5e3dc72bfb7b17483aacf9515b059133ba84fa1852dbee5f43c81cd4"
+      },
+      "table7": {
+        "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202301/images/1674-8034-14-01-022-T007.png",
+        "bytes": 82868,
+        "sha256": "6a01f0c15fee0e4c93cdbb7f19ad5908ff0d0b5a2083e5b4185a5539afd9559e"
+      }
+    }
+  },
+  "archives": {
+    "sartaj-github": {
+      "source": {
+        "url": "https://codeload.github.com/SartajBhuvaji/Brain-Tumor-Classification-DataSet/zip/refs/heads/master",
+        "bytes": 91198591,
+        "sha256": "036a7526ab755cfea015e5e51ba687729eeb8fb3dddb4b80dda2e7b3d1c0654b"
+      },
+      "classes": {
+        "glioma": {
+          "records": 926,
+          "folders": {
+            "testing": 100,
+            "training": 826
+          },
+          "byte": {
+            "unique": 902,
+            "duplicate_records": 24,
+            "multiplicity": {
+              "1": 880,
+              "2": 20,
+              "3": 2
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 886,
+            "duplicate_records": 40,
+            "multiplicity": {
+              "1": 850,
+              "2": 32,
+              "3": 4
+            },
+            "train_test_distinct_overlap": 16,
+            "test_files_with_train_match": 18,
+            "conflicting_label_groups": 0
+          }
+        },
+        "meningioma": {
+          "records": 937,
+          "folders": {
+            "testing": 115,
+            "training": 822
+          },
+          "byte": {
+            "unique": 927,
+            "duplicate_records": 10,
+            "multiplicity": {
+              "1": 918,
+              "2": 8,
+              "3": 1
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 823,
+            "duplicate_records": 114,
+            "multiplicity": {
+              "1": 716,
+              "2": 103,
+              "3": 2,
+              "4": 1,
+              "5": 1
+            },
+            "train_test_distinct_overlap": 104,
+            "test_files_with_train_match": 106,
+            "conflicting_label_groups": 0
+          }
+        },
+        "notumor": {
+          "records": 500,
+          "folders": {
+            "testing": 105,
+            "training": 395
+          },
+          "byte": {
+            "unique": 352,
+            "duplicate_records": 148,
+            "multiplicity": {
+              "1": 256,
+              "2": 73,
+              "3": 9,
+              "4": 8,
+              "5": 2,
+              "6": 1,
+              "7": 2,
+              "9": 1
+            },
+            "train_test_distinct_overlap": 64,
+            "test_files_with_train_match": 88,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 327,
+            "duplicate_records": 173,
+            "multiplicity": {
+              "1": 215,
+              "2": 89,
+              "3": 5,
+              "4": 11,
+              "5": 2,
+              "6": 2,
+              "8": 2,
+              "10": 1
+            },
+            "train_test_distinct_overlap": 81,
+            "test_files_with_train_match": 105,
+            "conflicting_label_groups": 0
+          }
+        },
+        "pituitary": {
+          "records": 901,
+          "folders": {
+            "testing": 74,
+            "training": 827
+          },
+          "byte": {
+            "unique": 846,
+            "duplicate_records": 55,
+            "multiplicity": {
+              "1": 807,
+              "2": 25,
+              "3": 12,
+              "4": 2
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 834,
+            "duplicate_records": 67,
+            "multiplicity": {
+              "1": 789,
+              "2": 29,
+              "3": 10,
+              "4": 6
+            },
+            "train_test_distinct_overlap": 12,
+            "test_files_with_train_match": 22,
+            "conflicting_label_groups": 0
+          }
+        }
+      },
+      "all": {
+        "records": 3264,
+        "folders": {
+          "testing": 394,
+          "training": 2870
+        },
+        "byte": {
+          "unique": 3027,
+          "duplicate_records": 237,
+          "multiplicity": {
+            "1": 2861,
+            "2": 126,
+            "3": 24,
+            "4": 10,
+            "5": 2,
+            "6": 1,
+            "7": 2,
+            "9": 1
+          },
+          "train_test_distinct_overlap": 64,
+          "test_files_with_train_match": 88,
+          "conflicting_label_groups": 0
+        },
+        "grayscale_raster": {
+          "unique": 2870,
+          "duplicate_records": 394,
+          "multiplicity": {
+            "1": 2570,
+            "2": 253,
+            "3": 21,
+            "4": 18,
+            "5": 3,
+            "6": 2,
+            "8": 2,
+            "10": 1
+          },
+          "train_test_distinct_overlap": 213,
+          "test_files_with_train_match": 251,
+          "conflicting_label_groups": 0
+        }
+      }
+    },
+    "sartaj-v3": {
+      "source": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/sartajbhuvaji/brain-tumor-classification-mri?datasetVersionNumber=3",
+        "bytes": 91002358,
+        "sha256": "b97a99ee09daf073bfa3e49a5a09002a582b4ee8478a26d3af3a2c67be62c79c"
+      },
+      "classes": {
+        "glioma": {
+          "records": 926,
+          "folders": {
+            "testing": 100,
+            "training": 826
+          },
+          "byte": {
+            "unique": 902,
+            "duplicate_records": 24,
+            "multiplicity": {
+              "1": 880,
+              "2": 20,
+              "3": 2
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 886,
+            "duplicate_records": 40,
+            "multiplicity": {
+              "1": 850,
+              "2": 32,
+              "3": 4
+            },
+            "train_test_distinct_overlap": 16,
+            "test_files_with_train_match": 18,
+            "conflicting_label_groups": 0
+          }
+        },
+        "meningioma": {
+          "records": 937,
+          "folders": {
+            "testing": 115,
+            "training": 822
+          },
+          "byte": {
+            "unique": 927,
+            "duplicate_records": 10,
+            "multiplicity": {
+              "1": 918,
+              "2": 8,
+              "3": 1
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 823,
+            "duplicate_records": 114,
+            "multiplicity": {
+              "1": 716,
+              "2": 103,
+              "3": 2,
+              "4": 1,
+              "5": 1
+            },
+            "train_test_distinct_overlap": 104,
+            "test_files_with_train_match": 106,
+            "conflicting_label_groups": 0
+          }
+        },
+        "notumor": {
+          "records": 500,
+          "folders": {
+            "testing": 105,
+            "training": 395
+          },
+          "byte": {
+            "unique": 352,
+            "duplicate_records": 148,
+            "multiplicity": {
+              "1": 256,
+              "2": 73,
+              "3": 9,
+              "4": 8,
+              "5": 2,
+              "6": 1,
+              "7": 2,
+              "9": 1
+            },
+            "train_test_distinct_overlap": 64,
+            "test_files_with_train_match": 88,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 327,
+            "duplicate_records": 173,
+            "multiplicity": {
+              "1": 215,
+              "2": 89,
+              "3": 5,
+              "4": 11,
+              "5": 2,
+              "6": 2,
+              "8": 2,
+              "10": 1
+            },
+            "train_test_distinct_overlap": 81,
+            "test_files_with_train_match": 105,
+            "conflicting_label_groups": 0
+          }
+        },
+        "pituitary": {
+          "records": 901,
+          "folders": {
+            "testing": 74,
+            "training": 827
+          },
+          "byte": {
+            "unique": 846,
+            "duplicate_records": 55,
+            "multiplicity": {
+              "1": 807,
+              "2": 25,
+              "3": 12,
+              "4": 2
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 834,
+            "duplicate_records": 67,
+            "multiplicity": {
+              "1": 789,
+              "2": 29,
+              "3": 10,
+              "4": 6
+            },
+            "train_test_distinct_overlap": 12,
+            "test_files_with_train_match": 22,
+            "conflicting_label_groups": 0
+          }
+        }
+      },
+      "all": {
+        "records": 3264,
+        "folders": {
+          "testing": 394,
+          "training": 2870
+        },
+        "byte": {
+          "unique": 3027,
+          "duplicate_records": 237,
+          "multiplicity": {
+            "1": 2861,
+            "2": 126,
+            "3": 24,
+            "4": 10,
+            "5": 2,
+            "6": 1,
+            "7": 2,
+            "9": 1
+          },
+          "train_test_distinct_overlap": 64,
+          "test_files_with_train_match": 88,
+          "conflicting_label_groups": 0
+        },
+        "grayscale_raster": {
+          "unique": 2870,
+          "duplicate_records": 394,
+          "multiplicity": {
+            "1": 2570,
+            "2": 253,
+            "3": 21,
+            "4": 18,
+            "5": 3,
+            "6": 2,
+            "8": 2,
+            "10": 1
+          },
+          "train_test_distinct_overlap": 213,
+          "test_files_with_train_match": 251,
+          "conflicting_label_groups": 0
+        }
+      }
+    },
+    "nickparvar-v1": {
+      "source": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/masoudnickparvar/brain-tumor-mri-dataset?datasetVersionNumber=1",
+        "bytes": 155791278,
+        "sha256": "048b7413ce05bb52627046cfa5cde097b12e865aa80f6110959f547fd6fe4ef1"
+      },
+      "classes": {
+        "glioma": {
+          "records": 1621,
+          "folders": {
+            "testing": 300,
+            "training": 1321
+          },
+          "byte": {
+            "unique": 1620,
+            "duplicate_records": 1,
+            "multiplicity": {
+              "1": 1619,
+              "2": 1
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 1620,
+            "duplicate_records": 1,
+            "multiplicity": {
+              "1": 1619,
+              "2": 1
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          }
+        },
+        "meningioma": {
+          "records": 1645,
+          "folders": {
+            "testing": 306,
+            "training": 1339
+          },
+          "byte": {
+            "unique": 1635,
+            "duplicate_records": 10,
+            "multiplicity": {
+              "1": 1626,
+              "2": 8,
+              "3": 1
+            },
+            "train_test_distinct_overlap": 2,
+            "test_files_with_train_match": 2,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 1531,
+            "duplicate_records": 114,
+            "multiplicity": {
+              "1": 1424,
+              "2": 103,
+              "3": 2,
+              "4": 1,
+              "5": 1
+            },
+            "train_test_distinct_overlap": 103,
+            "test_files_with_train_match": 106,
+            "conflicting_label_groups": 0
+          }
+        },
+        "notumor": {
+          "records": 2000,
+          "folders": {
+            "testing": 405,
+            "training": 1595
+          },
+          "byte": {
+            "unique": 1731,
+            "duplicate_records": 269,
+            "multiplicity": {
+              "1": 1561,
+              "2": 116,
+              "3": 36,
+              "4": 5,
+              "5": 7,
+              "6": 3,
+              "8": 2,
+              "10": 1
+            },
+            "train_test_distinct_overlap": 72,
+            "test_files_with_train_match": 96,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 1706,
+            "duplicate_records": 294,
+            "multiplicity": {
+              "1": 1528,
+              "2": 117,
+              "3": 42,
+              "4": 2,
+              "5": 10,
+              "6": 3,
+              "7": 1,
+              "9": 2,
+              "11": 1
+            },
+            "train_test_distinct_overlap": 81,
+            "test_files_with_train_match": 105,
+            "conflicting_label_groups": 0
+          }
+        },
+        "pituitary": {
+          "records": 1757,
+          "folders": {
+            "testing": 300,
+            "training": 1457
+          },
+          "byte": {
+            "unique": 1740,
+            "duplicate_records": 17,
+            "multiplicity": {
+              "1": 1726,
+              "2": 12,
+              "3": 1,
+              "4": 1
+            },
+            "train_test_distinct_overlap": 5,
+            "test_files_with_train_match": 5,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 1740,
+            "duplicate_records": 17,
+            "multiplicity": {
+              "1": 1726,
+              "2": 12,
+              "3": 1,
+              "4": 1
+            },
+            "train_test_distinct_overlap": 5,
+            "test_files_with_train_match": 5,
+            "conflicting_label_groups": 0
+          }
+        }
+      },
+      "all": {
+        "records": 7023,
+        "folders": {
+          "testing": 1311,
+          "training": 5712
+        },
+        "byte": {
+          "unique": 6726,
+          "duplicate_records": 297,
+          "multiplicity": {
+            "1": 6532,
+            "2": 137,
+            "3": 38,
+            "4": 6,
+            "5": 7,
+            "6": 3,
+            "8": 2,
+            "10": 1
+          },
+          "train_test_distinct_overlap": 79,
+          "test_files_with_train_match": 103,
+          "conflicting_label_groups": 0
+        },
+        "grayscale_raster": {
+          "unique": 6597,
+          "duplicate_records": 426,
+          "multiplicity": {
+            "1": 6297,
+            "2": 233,
+            "3": 45,
+            "4": 4,
+            "5": 11,
+            "6": 3,
+            "7": 1,
+            "9": 2,
+            "11": 1
+          },
+          "train_test_distinct_overlap": 189,
+          "test_files_with_train_match": 216,
+          "conflicting_label_groups": 0
+        }
+      }
+    },
+    "nickparvar-v2": {
+      "source": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/masoudnickparvar/brain-tumor-mri-dataset?datasetVersionNumber=2",
+        "bytes": 164670110,
+        "sha256": "882817250048c78ef7a759cf23e540d7b581f2327b16663c9d3db12f5d2ffdb4"
+      },
+      "classes": {
+        "glioma": {
+          "records": 1800,
+          "folders": {
+            "testing": 400,
+            "training": 1400
+          },
+          "byte": {
+            "unique": 1786,
+            "duplicate_records": 14,
+            "multiplicity": {
+              "1": 1773,
+              "2": 12,
+              "3": 1
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 1779,
+            "duplicate_records": 21,
+            "multiplicity": {
+              "1": 1760,
+              "2": 17,
+              "3": 2
+            },
+            "train_test_distinct_overlap": 4,
+            "test_files_with_train_match": 5,
+            "conflicting_label_groups": 0
+          }
+        },
+        "meningioma": {
+          "records": 1800,
+          "folders": {
+            "testing": 400,
+            "training": 1400
+          },
+          "byte": {
+            "unique": 1784,
+            "duplicate_records": 16,
+            "multiplicity": {
+              "1": 1769,
+              "2": 14,
+              "3": 1
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 1684,
+            "duplicate_records": 116,
+            "multiplicity": {
+              "1": 1574,
+              "2": 107,
+              "3": 1,
+              "4": 1,
+              "5": 1
+            },
+            "train_test_distinct_overlap": 98,
+            "test_files_with_train_match": 100,
+            "conflicting_label_groups": 0
+          }
+        },
+        "notumor": {
+          "records": 1800,
+          "folders": {
+            "testing": 400,
+            "training": 1400
+          },
+          "byte": {
+            "unique": 1681,
+            "duplicate_records": 119,
+            "multiplicity": {
+              "1": 1584,
+              "2": 79,
+              "3": 15,
+              "4": 2,
+              "5": 1
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 1657,
+            "duplicate_records": 143,
+            "multiplicity": {
+              "1": 1538,
+              "2": 102,
+              "3": 13,
+              "4": 2,
+              "5": 1,
+              "6": 1
+            },
+            "train_test_distinct_overlap": 9,
+            "test_files_with_train_match": 9,
+            "conflicting_label_groups": 0
+          }
+        },
+        "pituitary": {
+          "records": 1800,
+          "folders": {
+            "testing": 400,
+            "training": 1400
+          },
+          "byte": {
+            "unique": 1762,
+            "duplicate_records": 38,
+            "multiplicity": {
+              "1": 1734,
+              "2": 19,
+              "3": 8,
+              "4": 1
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 1758,
+            "duplicate_records": 42,
+            "multiplicity": {
+              "1": 1729,
+              "2": 19,
+              "3": 7,
+              "4": 3
+            },
+            "train_test_distinct_overlap": 0,
+            "test_files_with_train_match": 0,
+            "conflicting_label_groups": 0
+          }
+        }
+      },
+      "all": {
+        "records": 7200,
+        "folders": {
+          "testing": 1600,
+          "training": 5600
+        },
+        "byte": {
+          "unique": 7013,
+          "duplicate_records": 187,
+          "multiplicity": {
+            "1": 6860,
+            "2": 124,
+            "3": 25,
+            "4": 3,
+            "5": 1
+          },
+          "train_test_distinct_overlap": 0,
+          "test_files_with_train_match": 0,
+          "conflicting_label_groups": 0
+        },
+        "grayscale_raster": {
+          "unique": 6878,
+          "duplicate_records": 322,
+          "multiplicity": {
+            "1": 6601,
+            "2": 245,
+            "3": 23,
+            "4": 6,
+            "5": 2,
+            "6": 1
+          },
+          "train_test_distinct_overlap": 111,
+          "test_files_with_train_match": 114,
+          "conflicting_label_groups": 0
+        }
+      }
+    },
+    "crystal-clean": {
+      "source": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/mohammadhossein77/brain-tumors-dataset",
+        "bytes": 231999018,
+        "sha256": "682fde6ae562b2bf15fea1d46e08e8459a9d5b29bb6aafd97d5c969c51317c4b"
+      },
+      "classes": {
+        "glioma": {
+          "records": 6307,
+          "folders": {
+            "tumor": 6307
+          },
+          "byte": {
+            "unique": 6227,
+            "duplicate_records": 80,
+            "multiplicity": {
+              "1": 6147,
+              "2": 80
+            },
+            "train_test_distinct_overlap": null,
+            "test_files_with_train_match": null,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 6211,
+            "duplicate_records": 96,
+            "multiplicity": {
+              "1": 6115,
+              "2": 96
+            },
+            "train_test_distinct_overlap": null,
+            "test_files_with_train_match": null,
+            "conflicting_label_groups": 0
+          }
+        },
+        "meningioma": {
+          "records": 6391,
+          "folders": {
+            "tumor": 6391
+          },
+          "byte": {
+            "unique": 5906,
+            "duplicate_records": 485,
+            "multiplicity": {
+              "1": 5421,
+              "2": 485
+            },
+            "train_test_distinct_overlap": null,
+            "test_files_with_train_match": null,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 5809,
+            "duplicate_records": 582,
+            "multiplicity": {
+              "1": 5227,
+              "2": 582
+            },
+            "train_test_distinct_overlap": null,
+            "test_files_with_train_match": null,
+            "conflicting_label_groups": 0
+          }
+        },
+        "notumor": {
+          "records": 3066,
+          "folders": {
+            "data": 3066
+          },
+          "byte": {
+            "unique": 2298,
+            "duplicate_records": 768,
+            "multiplicity": {
+              "1": 1734,
+              "2": 444,
+              "3": 66,
+              "4": 30,
+              "5": 18,
+              "6": 6
+            },
+            "train_test_distinct_overlap": null,
+            "test_files_with_train_match": null,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 2298,
+            "duplicate_records": 768,
+            "multiplicity": {
+              "1": 1734,
+              "2": 444,
+              "3": 66,
+              "4": 30,
+              "5": 18,
+              "6": 6
+            },
+            "train_test_distinct_overlap": null,
+            "test_files_with_train_match": null,
+            "conflicting_label_groups": 0
+          }
+        },
+        "pituitary": {
+          "records": 5908,
+          "folders": {
+            "tumor": 5908
+          },
+          "byte": {
+            "unique": 5858,
+            "duplicate_records": 50,
+            "multiplicity": {
+              "1": 5808,
+              "2": 50
+            },
+            "train_test_distinct_overlap": null,
+            "test_files_with_train_match": null,
+            "conflicting_label_groups": 0
+          },
+          "grayscale_raster": {
+            "unique": 5848,
+            "duplicate_records": 60,
+            "multiplicity": {
+              "1": 5788,
+              "2": 60
+            },
+            "train_test_distinct_overlap": null,
+            "test_files_with_train_match": null,
+            "conflicting_label_groups": 0
+          }
+        }
+      },
+      "all": {
+        "records": 21672,
+        "folders": {
+          "data": 3066,
+          "tumor": 18606
+        },
+        "byte": {
+          "unique": 20289,
+          "duplicate_records": 1383,
+          "multiplicity": {
+            "1": 19110,
+            "2": 1059,
+            "3": 66,
+            "4": 30,
+            "5": 18,
+            "6": 6
+          },
+          "train_test_distinct_overlap": null,
+          "test_files_with_train_match": null,
+          "conflicting_label_groups": 0
+        },
+        "grayscale_raster": {
+          "unique": 20166,
+          "duplicate_records": 1506,
+          "multiplicity": {
+            "1": 18864,
+            "2": 1182,
+            "3": 66,
+            "4": 30,
+            "5": 18,
+            "6": 6
+          },
+          "train_test_distinct_overlap": null,
+          "test_files_with_train_match": null,
+          "conflicting_label_groups": 0
+        }
+      }
+    }
+  },
+  "cross_archives": {
+    "sartaj-github/sartaj-v3": {
+      "byte": {
+        "common_distinct": 3027,
+        "rows_in_a": 3264,
+        "rows_in_b": 3264,
+        "class_rows_a": {
+          "glioma": 926,
+          "meningioma": 937,
+          "notumor": 500,
+          "pituitary": 901
+        },
+        "class_rows_b": {
+          "glioma": 926,
+          "meningioma": 937,
+          "notumor": 500,
+          "pituitary": 901
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 2870,
+        "rows_in_a": 3264,
+        "rows_in_b": 3264,
+        "class_rows_a": {
+          "glioma": 926,
+          "meningioma": 937,
+          "notumor": 500,
+          "pituitary": 901
+        },
+        "class_rows_b": {
+          "glioma": 926,
+          "meningioma": 937,
+          "notumor": 500,
+          "pituitary": 901
+        },
+        "different_labels": 0
+      }
+    },
+    "sartaj-github/nickparvar-v1": {
+      "byte": {
+        "common_distinct": 2283,
+        "rows_in_a": 2462,
+        "rows_in_b": 2579,
+        "class_rows_a": {
+          "glioma": 198,
+          "meningioma": 937,
+          "notumor": 500,
+          "pituitary": 827
+        },
+        "class_rows_b": {
+          "glioma": 195,
+          "meningioma": 937,
+          "notumor": 620,
+          "pituitary": 827
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 2154,
+        "rows_in_a": 2489,
+        "rows_in_b": 2579,
+        "class_rows_a": {
+          "glioma": 203,
+          "meningioma": 937,
+          "notumor": 500,
+          "pituitary": 849
+        },
+        "class_rows_b": {
+          "glioma": 195,
+          "meningioma": 937,
+          "notumor": 620,
+          "pituitary": 827
+        },
+        "different_labels": 0
+      }
+    },
+    "sartaj-github/nickparvar-v2": {
+      "byte": {
+        "common_distinct": 2455,
+        "rows_in_a": 2670,
+        "rows_in_b": 2633,
+        "class_rows_a": {
+          "glioma": 408,
+          "meningioma": 902,
+          "notumor": 481,
+          "pituitary": 879
+        },
+        "class_rows_b": {
+          "glioma": 401,
+          "meningioma": 900,
+          "notumor": 462,
+          "pituitary": 870
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 2320,
+        "rows_in_a": 2704,
+        "rows_in_b": 2633,
+        "class_rows_a": {
+          "glioma": 417,
+          "meningioma": 906,
+          "notumor": 490,
+          "pituitary": 891
+        },
+        "class_rows_b": {
+          "glioma": 401,
+          "meningioma": 900,
+          "notumor": 462,
+          "pituitary": 870
+        },
+        "different_labels": 0
+      }
+    },
+    "sartaj-github/crystal-clean": {
+      "byte": {
+        "common_distinct": 2658,
+        "rows_in_a": 2747,
+        "rows_in_b": 2658,
+        "class_rows_a": {
+          "glioma": 925,
+          "meningioma": 923,
+          "pituitary": 899
+        },
+        "class_rows_b": {
+          "glioma": 901,
+          "meningioma": 913,
+          "pituitary": 844
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 2535,
+        "rows_in_a": 2751,
+        "rows_in_b": 2658,
+        "class_rows_a": {
+          "glioma": 925,
+          "meningioma": 925,
+          "pituitary": 901
+        },
+        "class_rows_b": {
+          "glioma": 901,
+          "meningioma": 913,
+          "pituitary": 844
+        },
+        "different_labels": 0
+      }
+    },
+    "sartaj-v3/nickparvar-v1": {
+      "byte": {
+        "common_distinct": 2283,
+        "rows_in_a": 2462,
+        "rows_in_b": 2579,
+        "class_rows_a": {
+          "glioma": 198,
+          "meningioma": 937,
+          "notumor": 500,
+          "pituitary": 827
+        },
+        "class_rows_b": {
+          "glioma": 195,
+          "meningioma": 937,
+          "notumor": 620,
+          "pituitary": 827
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 2154,
+        "rows_in_a": 2489,
+        "rows_in_b": 2579,
+        "class_rows_a": {
+          "glioma": 203,
+          "meningioma": 937,
+          "notumor": 500,
+          "pituitary": 849
+        },
+        "class_rows_b": {
+          "glioma": 195,
+          "meningioma": 937,
+          "notumor": 620,
+          "pituitary": 827
+        },
+        "different_labels": 0
+      }
+    },
+    "sartaj-v3/nickparvar-v2": {
+      "byte": {
+        "common_distinct": 2455,
+        "rows_in_a": 2670,
+        "rows_in_b": 2633,
+        "class_rows_a": {
+          "glioma": 408,
+          "meningioma": 902,
+          "notumor": 481,
+          "pituitary": 879
+        },
+        "class_rows_b": {
+          "glioma": 401,
+          "meningioma": 900,
+          "notumor": 462,
+          "pituitary": 870
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 2320,
+        "rows_in_a": 2704,
+        "rows_in_b": 2633,
+        "class_rows_a": {
+          "glioma": 417,
+          "meningioma": 906,
+          "notumor": 490,
+          "pituitary": 891
+        },
+        "class_rows_b": {
+          "glioma": 401,
+          "meningioma": 900,
+          "notumor": 462,
+          "pituitary": 870
+        },
+        "different_labels": 0
+      }
+    },
+    "sartaj-v3/crystal-clean": {
+      "byte": {
+        "common_distinct": 2658,
+        "rows_in_a": 2747,
+        "rows_in_b": 2658,
+        "class_rows_a": {
+          "glioma": 925,
+          "meningioma": 923,
+          "pituitary": 899
+        },
+        "class_rows_b": {
+          "glioma": 901,
+          "meningioma": 913,
+          "pituitary": 844
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 2535,
+        "rows_in_a": 2751,
+        "rows_in_b": 2658,
+        "class_rows_a": {
+          "glioma": 925,
+          "meningioma": 925,
+          "pituitary": 901
+        },
+        "class_rows_b": {
+          "glioma": 901,
+          "meningioma": 913,
+          "pituitary": 844
+        },
+        "different_labels": 0
+      }
+    },
+    "nickparvar-v1/nickparvar-v2": {
+      "byte": {
+        "common_distinct": 6606,
+        "rows_in_a": 6889,
+        "rows_in_b": 6752,
+        "class_rows_a": {
+          "glioma": 1593,
+          "meningioma": 1603,
+          "notumor": 1936,
+          "pituitary": 1757
+        },
+        "class_rows_b": {
+          "glioma": 1593,
+          "meningioma": 1609,
+          "notumor": 1800,
+          "pituitary": 1750
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 6482,
+        "rows_in_a": 6903,
+        "rows_in_b": 6766,
+        "class_rows_a": {
+          "glioma": 1593,
+          "meningioma": 1607,
+          "notumor": 1946,
+          "pituitary": 1757
+        },
+        "class_rows_b": {
+          "glioma": 1598,
+          "meningioma": 1609,
+          "notumor": 1800,
+          "pituitary": 1759
+        },
+        "different_labels": 0
+      }
+    },
+    "nickparvar-v1/crystal-clean": {
+      "byte": {
+        "common_distinct": 1916,
+        "rows_in_a": 1944,
+        "rows_in_b": 1916,
+        "class_rows_a": {
+          "glioma": 195,
+          "meningioma": 923,
+          "pituitary": 826
+        },
+        "class_rows_b": {
+          "glioma": 194,
+          "meningioma": 913,
+          "pituitary": 809
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 1820,
+        "rows_in_a": 1947,
+        "rows_in_b": 1932,
+        "class_rows_a": {
+          "glioma": 195,
+          "meningioma": 925,
+          "pituitary": 827
+        },
+        "class_rows_b": {
+          "glioma": 199,
+          "meningioma": 913,
+          "pituitary": 820
+        },
+        "different_labels": 0
+      }
+    },
+    "nickparvar-v2/crystal-clean": {
+      "byte": {
+        "common_distinct": 2095,
+        "rows_in_a": 2155,
+        "rows_in_b": 2095,
+        "class_rows_a": {
+          "glioma": 400,
+          "meningioma": 886,
+          "pituitary": 869
+        },
+        "class_rows_b": {
+          "glioma": 386,
+          "meningioma": 878,
+          "pituitary": 831
+        },
+        "different_labels": 0
+      },
+      "grayscale_raster": {
+        "common_distinct": 1992,
+        "rows_in_a": 2158,
+        "rows_in_b": 2115,
+        "class_rows_a": {
+          "glioma": 400,
+          "meningioma": 888,
+          "pituitary": 870
+        },
+        "class_rows_b": {
+          "glioma": 395,
+          "meningioma": 882,
+          "pituitary": 838
+        },
+        "different_labels": 0
+      }
+    }
+  },
+  "sartaj_null_random_paper_negative_test_files_with_train_match": {
+    "partition_counts": [
+      402,
+      50,
+      48
+    ],
+    "expected": 23.95245791846798,
+    "n_test": 48,
+    "input": "uniform reshuffle of the 500 cited negative files; grayscale raster groups"
+  }
+}
