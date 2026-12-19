@@ -9,6 +9,7 @@
 | [痴呆脑组织分析复核](ftld-regions-biomarkers/report-zh.md) | 热图档号及分母、跨脑区供者重叠与供者层复算。 |
 | [肾嫌色癌与嗜酸细胞瘤系列](chromophobe-lineage/report-zh.md) | 三套档案原始芯片重合，并复查成人、胎肾及合池对照。 |
 | [肝细胞癌分型生存合池](hcc-pea15-overlapping-survival/REPORT.md) | 生存组标签重叠，合池的 113 人归档来源及随访起点复核。 |
+| [肾癌 44 基因训练集补证](chromophobe-44-gene/addendum-44-zh.md) | 六档重建吻合 295 列；按该纳入条件，独特原测量至多 275。 |
 
 ## 证据边界
 
