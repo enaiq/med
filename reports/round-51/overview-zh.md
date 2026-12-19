@@ -8,6 +8,7 @@
 | [阿司匹林、抗血小板药与痴呆](aspirin-antiplatelet-cognition/report-zh.md) | 两原队列重复计权；国内原刊的 Logistic 标准误低于原样本信息下界，ADAPT 三列复合人数超过分项和。 |
 | [多区域口咽癌 CT 模型](wang-radonc-02889/REPORT.md) | Toronto 母子档在公开入选条件下不足合并所列独立人数；补表亚组外验的五项结果指向 132 人。 |
 | [口咽癌放疗外验队列](wang-pro-70056/REPORT.md) | 对照入选规则与原临床字段；原文以两外验队列的表现选择同一阈值。 |
+| [壶腹腺癌分型与生存](ampullary-lineage/report-zh.md) | 两份期刊图中生存下降至少 20 阶，正文为 13 例死亡；核对多重校正反序和变异分母。 |
 
 ## 证据边界
 
