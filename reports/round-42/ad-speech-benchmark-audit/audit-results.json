@@ -1,0 +1,396 @@
+{
+  "Shao2026_metrics": {
+    "Pitt_accuracy_pct": 90.2,
+    "Pitt_difference_pp": 0.41,
+    "Pitt_smallest_difference_with_print_rounding_pp": 0.4,
+    "Pitt_weighted_recall_pct": 90.61,
+    "SD_for_diagnostic_support_of_35_and_35": {
+      "population_SD": {
+        "count_values_rounding_to_printed": 0,
+        "largest_at_or_below": 0.9035079029,
+        "smallest_at_or_above": 1.27775313
+      },
+      "sample_SD": {
+        "count_values_rounding_to_printed": 0,
+        "largest_at_or_below": 1.0101525446,
+        "smallest_at_or_above": 1.4285714286
+      }
+    },
+    "checks": {
+      "official": {
+        "candidate_counts_across_runs": {
+          "full": {
+            "correct_AD_candidates": [
+              160
+            ],
+            "correct_CN_candidates": [],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": []
+          },
+          "gate_only": {
+            "correct_AD_candidates": [],
+            "correct_CN_candidates": [],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": []
+          },
+          "no_query_or_gate": {
+            "correct_AD_candidates": [
+              160
+            ],
+            "correct_CN_candidates": [],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": []
+          },
+          "query_only": {
+            "correct_AD_candidates": [
+              161
+            ],
+            "correct_CN_candidates": [],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": []
+          }
+        },
+        "per_run_true_ad": 35,
+        "per_run_true_cn": 36
+      },
+      "one_fewer_CN": {
+        "candidate_counts_across_runs": {
+          "full": {
+            "correct_AD_candidates": [
+              160
+            ],
+            "correct_CN_candidates": [
+              145
+            ],
+            "joint_matching_integer_pairs": [
+              [
+                160,
+                145
+              ]
+            ],
+            "total_correct_candidates": [
+              305
+            ]
+          },
+          "gate_only": {
+            "correct_AD_candidates": [],
+            "correct_CN_candidates": [
+              129
+            ],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": [
+              292
+            ]
+          },
+          "no_query_or_gate": {
+            "correct_AD_candidates": [
+              160
+            ],
+            "correct_CN_candidates": [],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": [
+              288
+            ]
+          },
+          "query_only": {
+            "correct_AD_candidates": [
+              161
+            ],
+            "correct_CN_candidates": [
+              132
+            ],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": []
+          }
+        },
+        "per_run_true_ad": 35,
+        "per_run_true_cn": 35
+      },
+      "remove_both_confirmed_overlap_test_rows": {
+        "candidate_counts_across_runs": {
+          "full": {
+            "correct_AD_candidates": [
+              160
+            ],
+            "correct_CN_candidates": [],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": []
+          },
+          "gate_only": {
+            "correct_AD_candidates": [],
+            "correct_CN_candidates": [],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": []
+          },
+          "no_query_or_gate": {
+            "correct_AD_candidates": [
+              160
+            ],
+            "correct_CN_candidates": [],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": []
+          },
+          "query_only": {
+            "correct_AD_candidates": [
+              161
+            ],
+            "correct_CN_candidates": [],
+            "joint_matching_integer_pairs": [],
+            "total_correct_candidates": []
+          }
+        },
+        "per_run_true_ad": 35,
+        "per_run_true_cn": 34
+      }
+    },
+    "positive_control_paper_macro_f1_pct_matches_avg_class_F1": 87.05,
+    "printed_five_runs": 5
+  },
+  "challenge_metadata": {
+    "Pitt_subject_overlap_by_class": {
+      "Control": 2,
+      "ProbableAD": 0
+    },
+    "Pitt_test_rows_from_overlapping_speakers": 2,
+    "Pitt_unique_speakers_both_roles_union": 209,
+    "Pitt_unique_speakers_by_role": {
+      "test": {
+        "Control": 30,
+        "ProbableAD": 35
+      },
+      "train": {
+        "Control": 59,
+        "ProbableAD": 87
+      }
+    },
+    "Pitt_visit_overlap_in_namespaced_keys": 0,
+    "diagnosis_age_aggregate_order_AD_then_CN": {
+      "full": {
+        "age_unweighted_SMD_pooled_SD": 0.5022039295094258,
+        "age_unweighted_means": [
+          69.37704918032787,
+          66.06086956521739
+        ],
+        "age_unweighted_sample_sd": [
+          6.884319071044098,
+          6.30967922075302
+        ],
+        "age_weighted_SMD_at_same_scale": -0.0062065782458820724,
+        "age_weighted_means_by_supplied_weights": [
+          69.37704918032787,
+          69.41803278688525
+        ],
+        "n": [
+          122,
+          115
+        ]
+      },
+      "test": {
+        "age_unweighted_SMD_pooled_SD": 0.35188027797056026,
+        "age_unweighted_means": [
+          68.51428571428572,
+          66.11111111111111
+        ],
+        "age_unweighted_sample_sd": [
+          7.118209575660527,
+          6.528083410609351
+        ],
+        "age_weighted_SMD_at_same_scale": -0.07535093238147028,
+        "age_weighted_means_by_supplied_weights": [
+          68.51428571428572,
+          69.02889667250437
+        ],
+        "n": [
+          35,
+          36
+        ]
+      },
+      "train": {
+        "age_unweighted_SMD_pooled_SD": 0.5644762073175584,
+        "age_unweighted_means": [
+          69.72413793103448,
+          66.0379746835443
+        ],
+        "age_unweighted_sample_sd": [
+          6.798922033525837,
+          6.250011359937745
+        ],
+        "age_weighted_SMD_at_same_scale": 0.0198489698036106,
+        "age_weighted_means_by_supplied_weights": [
+          69.72413793103448,
+          69.5945194598888
+        ],
+        "n": [
+          87,
+          79
+        ]
+      }
+    },
+    "distinct_metadata_files": 237,
+    "fixed_Pitt_vs_other_source_only_binary_signal": {
+      "test": {
+        "balanced_accuracy_equals_binary_score_AUC": 0.5833333333333334,
+        "source_only_TN": 6,
+        "source_only_TP": 35
+      },
+      "train": {
+        "balanced_accuracy_equals_binary_score_AUC": 0.6012658227848101,
+        "source_only_TN": 16,
+        "source_only_TP": 87
+      }
+    },
+    "ground_truth_counts": {
+      "Control": 36,
+      "ProbableAD": 35
+    },
+    "inputs": {
+      "independent_blinded_test_truth": {
+        "bytes": 1597,
+        "sha256": "42ac99644eaec0fbd458837f926ac8d3633d9f36d19cf04657592644d4d80958",
+        "url": "https://talkbank.org/dementia/ADReSSo-2021/groundtruth/task1.csv"
+      },
+      "source_metadata": {
+        "bytes": 47616,
+        "sha256": "b247c3206110439d7a957d47dabac84a90fa3e726e378d9aeda43b14095e428a",
+        "url": "https://talkbank.org/dementia/ADReSSo-2021/demographics/dx-mmse.csv"
+      }
+    },
+    "max_total_unique_speakers_assuming_every_nonPitt_record_unique": 231,
+    "official_role_class_counts": {
+      "test": {
+        "Control": 36,
+        "ProbableAD": 35
+      },
+      "train": {
+        "Control": 79,
+        "ProbableAD": 87
+      }
+    },
+    "source_by_record_role": {
+      "ChialFlahive": {
+        "test": {
+          "Control": 5,
+          "ProbableAD": 0
+        },
+        "train": {
+          "Control": 8,
+          "ProbableAD": 0
+        }
+      },
+      "Olness": {
+        "test": {
+          "Control": 1,
+          "ProbableAD": 0
+        },
+        "train": {
+          "Control": 5,
+          "ProbableAD": 0
+        }
+      },
+      "Pitt": {
+        "test": {
+          "Control": 30,
+          "ProbableAD": 35
+        },
+        "train": {
+          "Control": 63,
+          "ProbableAD": 87
+        }
+      },
+      "RHD": {
+        "test": {
+          "Control": 0,
+          "ProbableAD": 0
+        },
+        "train": {
+          "Control": 3,
+          "ProbableAD": 0
+        }
+      }
+    },
+    "subject_key_verified_by_numeric_filename_tokens": 215
+  },
+  "comparison_and_deletion_controls": {
+    "HEP_Niemela_2026_fixed_training_cutoff_against_exploratory_test_best": {
+      "EMLM": {
+        "exact_accuracy_delta_pp": 4.166666666666667,
+        "exploratory_correct": 38,
+        "training_cutoff_correct": 36
+      },
+      "L_SVM": {
+        "exact_accuracy_delta_pp": 20.833333333333332,
+        "exploratory_correct": 38,
+        "training_cutoff_correct": 28
+      },
+      "Ridge": {
+        "exact_accuracy_delta_pp": 10.416666666666666,
+        "exploratory_correct": 36,
+        "training_cutoff_correct": 31
+      }
+    },
+    "challenge_fig2_record_unit": {
+      "AD_correct": 28,
+      "CN_correct": 28,
+      "accuracy_pct": 78.87323943661971,
+      "accuracy_pct_deleting_known_overlap_rows_without_refitting_bounds": [
+        78.26086956521739,
+        81.15942028985508
+      ]
+    },
+    "domestic_ejournal_2024_n71_accuracy_controls": {
+      "baseline": [
+        46
+      ],
+      "dVAE_BERT": [
+        50
+      ],
+      "dVAE_BERT_HuBERT": [
+        51
+      ],
+      "dVAE_BERT_Wav2Vec": [
+        54
+      ]
+    }
+  },
+  "conditional_same_source_bounds": {
+    "ADReSS20_vs_ADReSSo21_all_CN_overlap_min_if_same_source_definition": {
+      "ADReSS_2020_control_speakers": 78,
+      "ADReSSo_2021_Pitt_unique_control_speakers": 87,
+      "Pitt_control_cap": 104,
+      "minimum": 61
+    },
+    "Agbavor_Liang_reported_external_bounds_if_same_source_participants_and_labels": {
+      "external_share_pct_min": 35.907335907335906,
+      "overlap_if_same_labels": [
+        93,
+        146
+      ],
+      "overlap_lower_if_only_total_subject_cap": 8,
+      "per_class": {
+        "AD": {
+          "ADReSSo_Pitt_train": 87,
+          "intersection_max": 87,
+          "intersection_min": 39,
+          "paper_external": 160,
+          "same_definition_pool_size": 208
+        },
+        "CN": {
+          "ADReSSo_Pitt_train": 59,
+          "intersection_max": 59,
+          "intersection_min": 54,
+          "paper_external": 99,
+          "same_definition_pool_size": 104
+        }
+      }
+    },
+    "Shao_Pitt_table1_records_exceed_subject_cap": {
+      "excess_of_reported_total_over_any_source_person_count": 154,
+      "mother_total_cap_including_unknown": 397,
+      "quoted_table1": {
+        "AD": 309,
+        "CN": 242,
+        "total": 551
+      }
+    }
+  }
+}

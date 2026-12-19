@@ -1,0 +1,109 @@
+{
+  "Pitt_subject_cap": {
+    "source": "https://talkbank.org/dementia/access/English/Pitt.html",
+    "locator": "Participants / Project Description",
+    "AD": 208,
+    "CN": 104,
+    "unknown": 85,
+    "all_including_unknown": 397
+  },
+  "ADReSS20": {
+    "source": "https://talkbank.org/dementia/ADReSS-2020/index.html",
+    "case_source": "https://journal.hep.com.cn/aci/EN/10.3934/aci.2026006",
+    "locator": "Official roster summary (78 controls) and Niemelä et al. §3.2 (Pitt origin)",
+    "whole_control_speakers": 78
+  },
+  "ADReSSo2021": {
+    "source": "https://www.isca-archive.org/interspeech_2021/luz21_interspeech.pdf",
+    "locator": "Figure 2, Task 1; second entry from §3 and Table 1",
+    "sha256_source_pdf": "8af7c26dd1ebdca077fb6ee09d71e00505aad2550a9ad45abe45f65b440479a0",
+    "figure2_correct_AD": 28,
+    "figure2_correct_CN": 28
+  },
+  "Shao_2026": {
+    "source": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1913697/pdf",
+    "doi": "10.3389/fnagi.2026.1913697",
+    "sha256_source_pdf": "be72423fd398336cb2c64e824aae76b58b133fe40f59200202cca44482e889a1",
+    "locator": "Tables 1/3/4/5/6, §§2.3 and 3.1",
+    "runs": 5,
+    "test_rows": {
+      "full": {
+        "accuracy_pct": "87.14",
+        "AD_recall_pct": "91.43",
+        "CN_recall_pct": "82.86"
+      },
+      "no_query_or_gate": {
+        "accuracy_pct": "82.29",
+        "AD_recall_pct": "91.43",
+        "CN_recall_pct": "73.15"
+      },
+      "gate_only": {
+        "accuracy_pct": "83.43",
+        "AD_recall_pct": "93.15",
+        "CN_recall_pct": "73.71"
+      },
+      "query_only": {
+        "accuracy_pct": "83.72",
+        "AD_recall_pct": "92.00",
+        "CN_recall_pct": "75.43"
+      }
+    },
+    "table5_test_accuracy_sd_pct": "1.20",
+    "Pitt_accuracy_pct": "90.20",
+    "Pitt_weighted_recall_pct": "90.61",
+    "class_F1_pct": [
+      "87.61",
+      "86.49"
+    ],
+    "Pitt_table1_counts": {
+      "AD": 309,
+      "CN": 242,
+      "total": 551
+    }
+  },
+  "Agbavor_Liang_2023": {
+    "source": "https://www.mdpi.com/2076-3425/13/1/28",
+    "doi": "10.3390/brainsci13010028",
+    "locator": "§§2.1.2, 2.3.2, 3.3, Tables 1–2, Figure 5",
+    "external_subjects": {
+      "AD": 160,
+      "CN": 99
+    },
+    "AUC_internal": 0.846,
+    "AUC_external": 0.835
+  },
+  "Chen_2024": {
+    "source": "https://www.ejournal.org.cn/cn/issue/2024/9",
+    "source_author": "https://web.ee.tsinghua.edu.cn/wqzhang/zh_CN/article/2720/content/1536.htm",
+    "doi": "10.12263/DZXB.20230050",
+    "locator": "Official abstract, author laboratory results table",
+    "reported_accuracy_pct": {
+      "baseline": "64.79",
+      "dVAE_BERT": "70.42",
+      "dVAE_BERT_Wav2Vec": "76.06",
+      "dVAE_BERT_HuBERT": "71.83"
+    }
+  },
+  "Niemela_2026": {
+    "source": "https://journal.hep.com.cn/aci/EN/10.3934/aci.2026006",
+    "pdf": "https://jf2.hep.com.cn/5806909ff84741678e92161c8df466e3.pdf",
+    "sha256_source_pdf": "a9fce95159e29fc0ff998344ee5fad57f52507acffc1313d9eab754f5a672d2f",
+    "doi": "10.3934/aci.2026006",
+    "locator": "§§3.6, 4.1, 4.2 and Tables 2–3 separate ADReSS20 test set",
+    "ADReSS20_test_n": 48,
+    "exploratory_best_vs_training_cutoff_test_accuracy_pct": {
+      "EMLM": [
+        "79.2",
+        "75.0"
+      ],
+      "L_SVM": [
+        "79.2",
+        "58.3"
+      ],
+      "Ridge": [
+        "75.0",
+        "64.6"
+      ]
+    }
+  }
+}
