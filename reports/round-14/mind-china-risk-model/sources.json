@@ -1,0 +1,34 @@
+{
+  "checked_date_utc":"2026-12-19",
+  "records":[
+    {"id":"Liu2025", "title":"Development and internal validation of a risk prediction model for dementia in a rural older population in China","doi":"10.1002/alz.14617","issue":"Alzheimer's & Dementia 2025;21(2):e14617","publication_date":"2025-02-23","links":["https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/alz.14617","https://pmc.ncbi.nlm.nih.gov/articles/PMC11847627/","https://pubmed.ncbi.nlm.nih.gov/39988567/"],"locator":"Methods §2.1–2.4, figure 1, Table 1 PDF p7, Table 2 and 3 p8, §3.4 and figure 5 p10"},
+    {"id":"CN114242252A","title":"一种预测痴呆发生风险的模型及其应用","publication_date":"2022-03-25","links":["https://patents.google.com/patent/CN114242252A/zh","https://patentimages.storage.googleapis.com/d5/59/8a/75581a8aa4f356/CN114242252A.pdf"],"locator":"中国国家知识产权局发明专利申请公开文本 PDF p1；实施例1 [0052]–[0056], pp6–7；表1原生图 p8；[0061]–[0066], pp10–11；附图4 p13（2/3年无痴呆概率），附图5 p14（应用截图）"},
+    {"id":"SPH2025","title":"我院杜怡峰教授团队在国际高水平期刊Alzheimer's & Dementia发表痴呆风险预测研究最新成果","publication_date":"2025-03-06","links":["https://www.sph.com.cn/Html/News/Articles/33842.html","https://www.sph.com.cn/Html/News/Articles/33838.html"],"locator":"山东第一医科大学附属省立医院神经内科及科研部同文，第2内容段；链接直接指向 10.1002/alz.14617"},
+    {"id":"MIND-China2022","doi":"10.1002/trc2.12254","links":["https://pmc.ncbi.nlm.nih.gov/articles/PMC9009233/"],"locator":"项目与 2018 年结合衔接、基线队列地理背景；非本模型端点输入"},
+    {"id":"TRIPODplusAI2024","doi":"10.1136/bmj-2023-078378","links":["https://www.bmj.com/content/385/bmj-2023-078378"],"locator":"条目21每个分析的人数及事件数与条目22完整预测模型"}
+  ],
+  "artifacts":[
+    {"filename":"paper.pdf","url":"https://pmc-oa-opendata.s3.amazonaws.com/PMC11847627.1/PMC11847627.1.pdf","sha256":"fe1196d7081810bcc04f20de40e7fee9ba0aebf6b2a6bb4942c57599b7f4e881"},
+    {"filename":"tables.docx","url":"https://pmc-oa-opendata.s3.amazonaws.com/PMC11847627.1/ALZ-21-e14617-s002.docx","sha256":"d79ccc97ded306b2dfe401f9e5b6e92fe2329bd2e9e4d1fa4998e89b9d3f2b9c"},
+    {"filename":"S2.tif","url":"https://pmc-oa-opendata.s3.amazonaws.com/PMC11847627.1/ALZ-21-e14617-s006.tif","pub_alt":"https://alz-journals.onlinelibrary.wiley.com/doi/suppl/10.1002/alz.14617/supinfo/alz14617-sup-0002-figureS2.tif","sha256":"a28a1d559f96f4463cb042d4ad50ebf42212355ecaeb5afcbbdb275717763b12"},
+    {"filename":"online-fig5.jpg","url":"https://pmc-oa-opendata.s3.amazonaws.com/PMC11847627.1/ALZ-21-e14617-g005.jpg","sha256":"705d6b05eaff2f86960a1b7e9c86f0d536eb5c727df836c7b3ea25c4297b274f","notes":"PMC 独立网页呈现版，560×349；不作为坐标主来源"},
+    {"filename":"patent.pdf","url":"https://patentimages.storage.googleapis.com/d5/59/8a/75581a8aa4f356/CN114242252A.pdf","sha256":"89c907060683099c64844f51c35e9f56d552bd2a16be4e380bb7bd028a9cb63a"},
+    {"filename":"hospital.html","url":"https://www.sph.com.cn/Html/News/Articles/33842.html","sha256":"ee05231a8eae568e5ff0f8fd618be55301c3d9f0f4072c5c80247e7f7959b8f2","notes":"HTML 包含动态内容；文字定位以页面内容段和 DOI 为准"}
+  ],
+  "pdf_extraction":[
+    {"filename":"F5-000.jpg","command":"pdfimages -j -f 10 -l 10 paper.pdf F5","sha256":"1037b883d061acb51a2c4418a943201ae810cc17b8665321841698737c94a0f6"},
+    {"filename":"T1pat-000.jpg","command":"pdfimages -j -f 8 -l 8 patent.pdf T1pat","sha256":"bcbfcd51aac22eecdcc9d27e84b8bab68573479f23581519815e0de72b4e0e3a"},
+    {"filename":"Fpat-001.jpg","command":"pdfimages -j -f 13 -l 14 patent.pdf Fpat","sha256":"c3b3c14e7b277ccd7ee16544386562071b28e254f6e785c5cf6039511b4f169f"},
+    {"filename":"Fpat-004.jpg","command":"pdfimages -j -f 13 -l 14 patent.pdf Fpat","sha256":"35eda6576a7d498f2c2dfe6aa0618a8b67318343c81b025273b30968e0b918f7"}
+  ],
+  "novelty_process":{
+    "exact_identifiers":["10.1002/alz.14617","Development and internal validation of a risk prediction model for dementia in a rural older population in China","CN114242252A"],
+    "indexed_queries":["exact DOI/title + correction/erratum/corrigendum/retraction","exact DOI – site:pubpeer.com, site:blacklight.science, site:metascienceobservatory.org, site:science.caseyhandmer.com","patent publication number + 图4/婚姻/89%"],
+    "local_public_snapshots":[
+      {"page":"https://blacklight.science/posts/papers-report-rng-data/","sha256":"881ae7176cd65bd6a35f87903e0f42fa63bbe93cda2d1995ea144f9fd96b154b","exact_hits":0},
+      {"page":"https://blacklight.science/posts/papers-report-rng-data/","artifact":"linked public CSV","sha256":"5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d","exact_hits":0},
+      {"page":"https://science.caseyhandmer.com/alzheimers/","sha256":"ff165e7cd8e96822d208cd2d8ee2608e6bd76288196fdb1f319be042fd31a414","exact_hits":0},
+      {"page":"https://metascienceobservatory.org/scaling-forensic-metascience/findings","sha256":"f29d63549987828a5f0b2e8082d798e3d1b1d2fd11e98e497136a29f41fcc529","exact_hits":0}
+    ]
+  }
+}

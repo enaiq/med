@@ -1,0 +1,50 @@
+{
+  "audit_date_utc": "2026-12-19",
+  "main_cohort":{"baseline":3193,"prevalent":201,"other_baseline":109,"dead":215,"not_examined":448,"analyzed":2220,"incident":134},
+  "patent_cohort":{"paragraph_0053_final_label":2883,"reported_lost":659,"reported_loss_pct":22.9,"table1_total":2224,"table1_noncases":2090,"table1_cases":134,"female_total":1321,"female_total_printed_pct":40.60,"female_noncases":1224,"female_cases":97},
+  "cross_version_counts": [
+    ["female",1224,1222,97,97],["illiteracy",769,768,93,93],["literacy",1321,1318,41,41],
+    ["farmer",1881,1877,128,128],["nonfarmer",205,205,6,6],["married",1590,1588,72,72],["single_widowed",491,489,62,62],
+    ["ad8_ge_2",955,952,100,100],["smoking",719,716,33,33],["alcohol",716,714,35,35],["tooth_brushing",1004,1001,47,47],
+    ["balanced_diet",375,374,14,14],["meat_based_diet",100,100,5,5],["vegetable_based_diet",1566,1563,112,112],
+    ["exercise",1174,1172,82,82],["traumatic_brain_injury",126,125,8,8],["hypertension",1534,1533,105,105],
+    ["hyperlipidemia",575,576,43,43],["diabetes",289,289,16,16],["thyroid",15,15,2,2],["cancer",31,31,2,2],
+    ["chronic_kidney_disease",17,17,2,2],["visual_impairment",266,266,23,23],["hearing",133,133,15,15],
+    ["coronary_heart_disease",378,378,29,29],["copd",160,158,8,8],["stroke",174,173,22,22],["apoe_e4",304,304,21,21]
+  ],
+  "pixels":{
+    "fig5":{"size":[2100,1310],"uncertainty_each":2,"age":{"65":349.5,"95":2067.5,"line_y":193,"ticks_y":196},"points":{"0":349.5,"100":2067.5,"ticks_y":53},"contrasts":{"literacy":[900.5,320],"single_widowed":[669,448],"ad8_ge_2":[876.5,580],"stroke":[1021,710]},"total":{"0":349.5,"220":2067.5,"ticks_y":852},"four_year_event":{"line_y":1243,"ticks_y":1249,"marks":[[0.05,875],[0.1,1082.5],[0.2,1299],[0.3,1434],[0.4,1537],[0.5,1625],[0.6,1706],[0.7,1784.5],[0.8,1868]]}},
+    "sup_fig_s2":{"size":[2005,1629],"survival_0_x":771.5,"survival_1_x":1808.5,"survival_ticks_y":850,"survival_point_x":1217.5,"survival_CI_x":[1063,1466],"point_visible_y":793,"age":80,"time_years":4},
+    "patent_fig4":{"size":[688,457],"uncertainty_each":2,"age":{"65":117.5,"95":672,"line_y":60,"ticks_y":61},"points":{"0":117.5,"100":672,"ticks_y":19},"contrasts":{"illiteracy":[272,94],"single_widowed":[221,131],"ad8_ge_2":[262,169],"stroke":[314,205],"unbalanced_diet":[209.5,241],"hearing_problem":[203,278],"exercise_1":[175,316]},"total":{"0":117.5,"220":672,"ticks_y":358},"three_year_survival":{"line_y":430,"ticks_y":431,"marks":[[0.9,471],[0.8,534],[0.7,574],[0.6,604],[0.5,629]]}},
+    "patent_fig5":{"size":[1160,854],"survival_0_x":459.5,"survival_1_x":1114,"survival_ticks_y":642,"survival_point_x":1042,"point_visible_y":593,"printed_marriage_input":0}
+  },
+  "scores":{
+    "table2_main":[[0.10,1.11],[-0.71,0.49],[0.53,1.69],[0.80,2.21],[1.12,3.08]],
+    "S3_imputed":[[0.09,1.09],[-0.81,0.44],[0.46,1.59],[0.94,2.25],[1.03,2.81]],
+    "S5_ordinary_cox":[[0.09,1.09],[-0.86,0.42],[0.50,1.66],[0.83,2.29],[1.06,2.88]],
+    "S5_competing_risk":[[0.06,1.07],[-0.86,0.42],[0.51,1.67],[0.87,2.38],[0.88,2.42]]
+  },
+  "cox_cols":["row","beta","HR","lo95","hi95","p_string"],
+  "table2_univariable":[
+    ["age",0.13,1.14,1.11,1.17,"<.001"],["female",0.60,1.82,1.25,2.66,".002"],["literacy",-1.32,0.27,0.19,0.39,"<.001"],
+    ["nonfarmer",-1.15,0.32,0.12,0.86,".023"],["single_widowed",0.99,2.69,1.91,3.78,"<.001"],["ad8_ge_2",1.21,3.37,2.28,4.97,"<.001"],
+    ["smoking",-0.47,0.63,0.42,0.93,".021"],["alcohol",-0.38,0.68,0.47,1.01,".054"],["tooth_brushing",-0.53,0.59,0.42,0.85,".004"],
+    ["balanced_diet",-0.60,0.55,0.32,0.96,".036"],["vegetable_based_diet",0.63,1.88,1.14,3.09,".013"],["exercise",-0.06,0.94,0.89,1.01,".074"],
+    ["hearing",0.58,1.79,1.05,3.07,".033"],["stroke",0.75,2.12,1.34,3.35,".001"]
+  ],
+  "table2_adjusted":[
+    ["age",0.10,1.11,1.07,1.15,"<.001"],["literacy",-0.71,0.49,0.30,0.80,".004"],["single_widowed",0.53,1.69,1.13,2.53,"<.001"],
+    ["ad8_ge_2",0.80,2.21,1.42,3.45,"<.001"],["stroke",1.12,3.08,1.79,5.28,".001"]
+  ],
+  "s3_univariable":[
+    ["age",0.13,1.14,1.11,1.17,"<.001"],["female",0.59,1.82,1.24,2.66,".019"],["literacy",-1.31,0.27,0.18,0.38,"<.001"],
+    ["nonfarmer",-0.83,0.43,0.19,0.99,".046"],["single_widowed",0.98,2.69,1.91,3.77,"<.001"],["ad8_ge_2",1.21,3.26,2.28,4.97,"<.001"],
+    ["smoking",-0.47,0.62,0.42,0.92,".018"],["alcohol",-0.39,0.68,0.46,0.99,".048"],["tooth_brushing",-0.54,0.58,0.41,0.83,".002"],
+    ["balanced_diet",-0.61,0.54,0.31,0.94,".582"],["vegetable_based_diet",0.62,1.86,1.14,3.02,".012"],["exercise",0.34,1.41,0.98,2.02,".057"],
+    ["hearing",0.58,1.79,1.04,3.06,".033"],["stroke",0.74,2.10,1.33,3.32,".001"]
+  ],
+  "s3_adjusted":[
+    ["age",0.09,1.09,1.06,1.13,"<.001"],["literacy",-0.81,0.44,0.28,0.69,"<.001"],["single_widowed",0.46,1.59,1.10,2.32,".012"],
+    ["ad8_ge_2",0.94,2.25,1.50,3.37,"<.001"],["stroke",1.03,2.81,1.73,4.55,"<.001"]
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "peer": {
+    "url": "https://pubpeer.com/v3/publications?devkey=PubMedChrome",
+    "queried_dois": [
+      "10.1038/s41368-021-00111-x",
+      "10.1038/cddis.2017.433",
+      "10.1038/s41368-020-00092-3",
+      "10.1038/s41392-022-00939-7",
+      "10.1038/s41392-022-01154-0",
+      "10.1038/nature04533"
+    ],
+    "response": {
+      "status": "good",
+      "feedbacks": [
+        {
+          "id": "10.1038/nature04533",
+          "title": "RETRACTED ARTICLE: A specific amyloid-β protein assembly in the brain impairs memory",
+          "total_comments": 30,
+          "url": "https://pubpeer.com/publications/8FF7E6996524B73ACB4A9EF5C0AACF",
+          "updates": [
+            {
+              "type": "EXPRESSION OF CONCERN",
+              "content": {
+                "timestamp": null,
+                "identifier": {
+                  "doi": "10.1038/nature04533"
+                },
+                "type": "Expression of concern"
+              }
+            },
+            {
+              "type": "RETRACTED",
+              "content": {
+                "timestamp": 1719187200000,
+                "identifier": {
+                  "doi": "10.1038/s41586-024-07691-8"
+                },
+                "type": "Retracted"
+              }
+            },
+            {
+              "type": "RETRACTED",
+              "content": {
+                "timestamp": 1142467200,
+                "identifier": {
+                  "pubmed": "16541054"
+                },
+                "type": "Retracted"
+              }
+            },
+            {
+              "type": "RETRACTED",
+              "content": {
+                "timestamp": 1719792000,
+                "identifier": {
+                  "pubmed": "38914864"
+                },
+                "type": "Retracted"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "cross": {
+    "10.1038/s41368-021-00111-x": {
+      "url": "https://api.crossref.org/works/10.1038/s41368-021-00111-x",
+      "title": [
+        "FGF8 induces epithelial-mesenchymal transition and promotes metastasis in oral squamous cell carcinoma"
+      ],
+      "update": [],
+      "relation": {}
+    },
+    "10.1038/cddis.2017.433": {
+      "url": "https://api.crossref.org/works/10.1038/cddis.2017.433",
+      "title": [
+        "LRP6 is identified as a potential prognostic marker for oral squamous cell carcinoma via MALDI-IMS"
+      ],
+      "update": [],
+      "relation": {}
+    },
+    "10.1038/s41368-020-00092-3": {
+      "url": "https://api.crossref.org/works/10.1038/s41368-020-00092-3",
+      "title": [
+        "Prognostic value of tertiary lymphoid structure and tumour infiltrating lymphocytes in oral squamous cell carcinoma"
+      ],
+      "update": [],
+      "relation": {}
+    },
+    "10.1038/s41392-022-00939-7": {
+      "url": "https://api.crossref.org/works/10.1038/s41392-022-00939-7",
+      "title": [
+        "NUPR1 promotes the proliferation and metastasis of oral squamous cell carcinoma cells by activating TFE3-dependent autophagy"
+      ],
+      "update": [],
+      "relation": {
+        "correction": [
+          {
+            "id-type": "doi",
+            "id": "10.1038/s41392-022-01154-0",
+            "asserted-by": "object"
+          }
+        ]
+      }
+    },
+    "10.1038/s41392-022-01154-0": {
+      "url": "https://api.crossref.org/works/10.1038/s41392-022-01154-0",
+      "title": [
+        "Correction to: NUPR1 promotes the proliferation and metastasis of oral squamous cell carcinoma cells by activating TFE3-dependent autophagy"
+      ],
+      "update": [
+        {
+          "DOI": "10.1038/s41392-022-00939-7",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2022,
+                9,
+                16
+              ]
+            ],
+            "date-time": "2022-09-16T00:00:00Z",
+            "timestamp": 1663286400000
+          }
+        }
+      ],
+      "relation": {}
+    },
+    "10.1038/nature04533": {
+      "url": "https://api.crossref.org/works/10.1038/nature04533",
+      "title": [
+        "RETRACTED ARTICLE: A specific amyloid-β protein assembly in the brain impairs memory"
+      ],
+      "update": [
+        {
+          "DOI": "10.1038/nature04533",
+          "type": "expression_of_concern",
+          "label": "Expression of concern",
+          "source": "retraction-watch",
+          "updated": {
+            "date-parts": [
+              [
+                2022,
+                7,
+                14
+              ]
+            ],
+            "date-time": "2022-07-14T00:00:00Z",
+            "timestamp": 1657756800000
+          },
+          "record-id": "54372"
+        }
+      ],
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.14028.368788",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.14028.371713",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.14028.368908",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.14028.471426",
+            "asserted-by": "object"
+          }
+        ]
+      }
+    }
+  },
+  "rw": {
+    "url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv",
+    "rows": 74813,
+    "matches": [
+      {
+        "Record ID": "54372",
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory",
+        "RetractionNature": "Expression of concern",
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "RetractionDOI": "10.1038/nature04533",
+        "RetractionDate": "7/14/2022 0:00"
+      },
+      {
+        "Record ID": "54364",
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory",
+        "RetractionNature": "Retraction",
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "RetractionDOI": "10.1038/s41586-024-07691-8",
+        "RetractionDate": "6/24/2024 0:00"
+      }
+    ],
+    "queried_dois": [
+      "10.1038/s41368-021-00111-x",
+      "10.1038/cddis.2017.433",
+      "10.1038/s41368-020-00092-3",
+      "10.1038/s41392-022-00939-7",
+      "10.1038/s41392-022-01154-0",
+      "10.1038/nature04533"
+    ]
+  },
+  "checked_utc": "2026-12-19T02:45:28.718664+00:00",
+  "public_checks": {
+    "blacklight": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "target_doi_count": 0,
+      "rows": 500,
+      "positive_controls": {
+        "10.1371/journal.pone.0344573": 1
+      }
+    },
+    "observatory_supp": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "target_doi_count": 0,
+      "rows": 26,
+      "positive_controls": {
+        "10.1038/s41586-022-05374-w": 1
+      }
+    },
+    "observatory_rng": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "target_doi_count": 0,
+      "rows": 418,
+      "positive_controls": {
+        "10.1038/s41467-024-50072-y": 1
+      }
+    },
+    "handmer": {
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "sha256": "ff165e7cd8e96822d208cd2d8ee2608e6bd76288196fdb1f319be042fd31a414",
+      "target_doi_count": 0,
+      "positive_controls": {}
+    },
+    "pubmed": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33649301,28880263,16541076&retmode=xml",
+      "sha256": "0a198e292ffb985dae592fc0fcb477f0a1be7f56119afd311ef9ed5c4ae5ea35",
+      "records": {
+        "33649301": [],
+        "28880263": [],
+        "16541076": [
+          {
+            "type": "RetractionIn",
+            "pmid": "16541054"
+          },
+          {
+            "type": "RetractionIn",
+            "pmid": "38914864"
+          }
+        ]
+      }
+    }
+  },
+  "web_search_terms": [
+    "\"s41368-021-00111-x\" \"0.0282\" \"0.00282\" correction figure PubPeer Hao FGF8",
+    "site:pubpeer.com \"FGF8 induces epithelial-mesenchymal transition and promotes metastasis in oral squamous cell carcinoma\"",
+    "\"s41368-021-00111-x\" site:blacklight.science OR site:metascienceobservatory.org OR site:audit.science"
+  ],
+  "preregistered_index_queries": {
+    "main": {
+      "query": "TITLE_ABS:(\"oral squamous cell carcinoma\" OR \"oral tongue squamous cell carcinoma\" OR \"oral leukoplakia\" OR OSCC) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2010-01-01 TO 2025-12-31] NOT PUB_TYPE:review AND JOURNAL:\"Int J Oral Sci\"",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22oral+squamous+cell+carcinoma%22+OR+%22oral+tongue+squamous+cell+carcinoma%22+OR+%22oral+leukoplakia%22+OR+OSCC%29+AND+OPEN_ACCESS%3AY+AND+FIRST_PDATE%3A%5B2010-01-01+TO+2025-12-31%5D+NOT+PUB_TYPE%3Areview+AND+JOURNAL%3A%22Int+J+Oral+Sci%22&format=json&pageSize=70&sort=CITED+desc",
+      "found": 32
+    },
+    "with_other": {
+      "query": "TITLE_ABS:(\"oral squamous cell carcinoma\" OR \"oral tongue squamous cell carcinoma\" OR \"oral leukoplakia\" OR OSCC) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2010-01-01 TO 2025-12-31] NOT PUB_TYPE:review AND (JOURNAL:\"Signal Transduct Target Ther\" OR JOURNAL:\"Cancer Commun (Lond)\" OR JOURNAL:\"Cancer Biol Med\")",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22oral+squamous+cell+carcinoma%22+OR+%22oral+tongue+squamous+cell+carcinoma%22+OR+%22oral+leukoplakia%22+OR+OSCC%29+AND+OPEN_ACCESS%3AY+AND+FIRST_PDATE%3A%5B2010-01-01+TO+2025-12-31%5D+NOT+PUB_TYPE%3Areview+AND+%28JOURNAL%3A%22Signal+Transduct+Target+Ther%22+OR+JOURNAL%3A%22Cancer+Commun+%28Lond%29%22+OR+JOURNAL%3A%22Cancer+Biol+Med%22%29&format=json&pageSize=70&sort=CITED+desc",
+      "found": 6
+    },
+    "tissue_groups": {
+      "query": "TITLE_ABS:(\"oral squamous cell carcinoma\" OR \"oral tongue squamous cell carcinoma\" OR \"oral leukoplakia\" OR OSCC) AND OPEN_ACCESS:Y AND FIRST_PDATE:[2010-01-01 TO 2025-12-31] NOT PUB_TYPE:review AND (AUTH:\"Cheng B\" OR AUTH:\"Wang Z\" OR AUTH:\"Chen Q\" OR AUTH:\"Zhang P\" OR AUTH:\"Dai J\") AND (AFF:\"Sichuan University\" OR AFF:\"Sun Yat-sen University\")",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22oral+squamous+cell+carcinoma%22+OR+%22oral+tongue+squamous+cell+carcinoma%22+OR+%22oral+leukoplakia%22+OR+OSCC%29+AND+OPEN_ACCESS%3AY+AND+FIRST_PDATE%3A%5B2010-01-01+TO+2025-12-31%5D+NOT+PUB_TYPE%3Areview+AND+%28AUTH%3A%22Cheng+B%22+OR+AUTH%3A%22Wang+Z%22+OR+AUTH%3A%22Chen+Q%22+OR+AUTH%3A%22Zhang+P%22+OR+AUTH%3A%22Dai+J%22%29+AND+%28AFF%3A%22Sichuan+University%22+OR+AFF%3A%22Sun+Yat-sen+University%22%29&format=json&pageSize=70&sort=CITED+desc",
+      "found": 94
+    },
+    "anchors": {
+      "query": "DOI:\"10.1038/s41368-020-00092-3\" OR DOI:\"10.1038/s41368-023-00221-8\" OR DOI:\"10.1038/s41368-023-00216-5\" OR DOI:\"10.1038/s41368-021-00111-x\" OR DOI:\"10.1038/s41368-021-00112-w\" OR DOI:\"10.1038/ijos20155\" OR DOI:\"10.1038/s41368-020-00109-x\" OR DOI:\"10.1038/s41368-021-00118-4\" OR DOI:\"10.1038/s41368-024-00308-w\" OR DOI:\"10.1038/s41368-024-00292-1\" OR DOI:\"10.1038/ijos201310\" OR DOI:\"10.1038/s41368-021-00132-6\" OR DOI:\"10.1038/s41368-022-00162-8\"",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41368-020-00092-3%22+OR+DOI%3A%2210.1038%2Fs41368-023-00221-8%22+OR+DOI%3A%2210.1038%2Fs41368-023-00216-5%22+OR+DOI%3A%2210.1038%2Fs41368-021-00111-x%22+OR+DOI%3A%2210.1038%2Fs41368-021-00112-w%22+OR+DOI%3A%2210.1038%2Fijos20155%22+OR+DOI%3A%2210.1038%2Fs41368-020-00109-x%22+OR+DOI%3A%2210.1038%2Fs41368-021-00118-4%22+OR+DOI%3A%2210.1038%2Fs41368-024-00308-w%22+OR+DOI%3A%2210.1038%2Fs41368-024-00292-1%22+OR+DOI%3A%2210.1038%2Fijos201310%22+OR+DOI%3A%2210.1038%2Fs41368-021-00132-6%22+OR+DOI%3A%2210.1038%2Fs41368-022-00162-8%22&format=json&pageSize=70&sort=CITED+desc",
+      "found": 11
+    }
+  },
+  "limited_image_triage": {
+    "cross": {
+      "source_count": 20,
+      "pairs": 75,
+      "automated_hits": 2
+    },
+    "within": {
+      "source_count": 20,
+      "pairs": 15,
+      "automated_hits": 12
+    }
+  },
+  "known_image_positive_separate_case": "10.1038/s41392-022-01154-0: previously published correction for 10.1038/s41392-022-00939-7, unrelated to the focused FGF8 numerical finding.",
+  "limits": "Public indexed DOI/title pages and downloadable registers only."
+}
