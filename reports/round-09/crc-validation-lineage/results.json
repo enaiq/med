@@ -1,0 +1,544 @@
+{
+  "matrices": {
+    "GSE17536": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE17nnn/GSE17536/matrix/GSE17536_series_matrix.txt.gz",
+      "compressed_sha256": "803a797b0af96f14cb7d068ad902902f0ce75482afe84fb4839bd8297ad6f39f",
+      "n_geo_columns": 177,
+      "probe_rows_read": 54675
+    },
+    "GSE17537": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE17nnn/GSE17537/matrix/GSE17537_series_matrix.txt.gz",
+      "compressed_sha256": "b78ffa60f99fad04f0b7aa8712885c873d984628e61482f6525bbc39b8027223",
+      "n_geo_columns": 55,
+      "probe_rows_read": 54675
+    },
+    "GSE17538-GPL570": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE17nnn/GSE17538/matrix/GSE17538-GPL570_series_matrix.txt.gz",
+      "compressed_sha256": "3ddb2fc7cc9b918c86a08f568e89a6c43f62c3e16350137516e4de69e4ac80c8",
+      "n_geo_columns": 238,
+      "probe_rows_read": 54675
+    },
+    "GSE17538-GPL1261": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE17nnn/GSE17538/matrix/GSE17538-GPL1261_series_matrix.txt.gz",
+      "compressed_sha256": "142070ee9bd4e672aeaba76c354ae86f670e9a4619fa8faf6b1301a0e797a184",
+      "n_geo_columns": 6,
+      "probe_rows_read": 0
+    },
+    "GSE29621": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29621/matrix/GSE29621_series_matrix.txt.gz",
+      "compressed_sha256": "d900596fa83b90a39f005f83c790b7d35aa9af3a32808c480fdb5d10f7134968",
+      "n_geo_columns": 65,
+      "probe_rows_read": 54675
+    },
+    "GSE16125-GPL5175": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE16nnn/GSE16125/matrix/GSE16125-GPL5175_series_matrix.txt.gz",
+      "compressed_sha256": "821acb750f124113e01748c5e1a909cfcf9ad27a3f28d43d48b9dbd97f8c45c0",
+      "n_geo_columns": 36,
+      "probe_rows_read": 0
+    }
+  },
+  "GSE17538_structure": {
+    "all_platforms": 244,
+    "human_GPL570": 238,
+    "mouse_GPL1261": 6,
+    "human_carcinoma_with_OS": 232,
+    "human_adenomas_without_OS": 6,
+    "GSE17536_CRC": 177,
+    "GSE17537_CRC": 55,
+    "pairwise_same_GSM_Moffitt_Vanderbilt": 0,
+    "same_GSM_and_entire_profiles_in_parent": 232,
+    "probe_values_each": 54675,
+    "total_identical_processed_values": 12684600,
+    "public_OS_events": {
+      "moffitt": 73,
+      "vanderbilt": 20,
+      "parent": 93
+    }
+  },
+  "GSE29621_linkage": {
+    "registered_rows": 65,
+    "explicit_1to1_links_in_GSE17536": 63,
+    "no_public_link_label_NA": 2,
+    "GSM_intersection_GSE17536": 0,
+    "shared_OS_time_death_stage_sex": 63,
+    "mutual_nearest_full_probe_profiles": 63,
+    "Pearson_matched_min_max": [
+      0.9986453965204389,
+      0.999077292434082
+    ],
+    "Pearson_max_nonmatched_in_linked_63_column_screen": 0.9872649988390807
+  },
+  "hLife_validation_source_bounds": {
+    "reported_n_by_label": {
+      "GSE16125": 32,
+      "GSE17536": 172,
+      "GSE17537": 55,
+      "GSE17538": 227,
+      "GSE29621": 65,
+      "GSE39582": 528
+    },
+    "reported_all_six_rows": 1079,
+    "reported_family_four_rows": 519,
+    "family_unique_upper_bound_using_public_OS_fields": 234,
+    "family_repeated_row_lower_bound_using_public_OS_fields": 285,
+    "all_six_unique_upper_bound_using_public_OS_fields": 794,
+    "all_six_conservative_unique_upper_even_if_human_adenomas_counted": 800,
+    "count_GSE29621_matching_Moffitt_after_at_most_5_published_exclusions_lower_bound": 58,
+    "parent_and_merged_child_final_absent_actual_rosters_analytic_intersection_lower_bound": 222,
+    "source_valid_records_under_reported_positive_OS_for_GSE16125": 32
+  },
+  "JUSTC_figure_1c": {
+    "figure_group_counts": [
+      219,
+      196
+    ],
+    "figure_n": 415,
+    "figure_logrank_P": 0.0472,
+    "methods_GSE17538_n_including_mouse": 244,
+    "human_concatenation_equals_figure_n": 415,
+    "max_concatenated_rows_with_GEO_OS_fields": 409,
+    "difference_figure_vs_source_OS_ceiling": 6,
+    "naive_source_rows_deaths_if_all_carcinomas_concatenated": 166,
+    "unique_source_deaths": 93,
+    "figure_2h_TCGA_source_text_P": 0.00024,
+    "figure_2h_TCGA_figure_and_caption_P": 0.0007
+  },
+  "hLife_figure2a_ranking": {
+    "printed_green": {
+      "top_models": [
+        {
+          "figure_row": 1,
+          "model": "RSF + Lasso",
+          "C": 0.5643,
+          "competition_rank": 1
+        }
+      ],
+      "first_published_model": {
+        "figure_row": 1,
+        "model": "RSF + Lasso",
+        "C": 0.5643,
+        "competition_rank": 1
+      },
+      "last_published_model": {
+        "figure_row": 63,
+        "model": "Lasso + GBM",
+        "C": 0.5325,
+        "competition_rank": 63
+      }
+    },
+    "all_seven_including_TCGA": {
+      "top_models": [
+        {
+          "figure_row": 1,
+          "model": "RSF + Lasso",
+          "C": 0.5640857142857143,
+          "competition_rank": 1
+        }
+      ],
+      "first_published_model": {
+        "figure_row": 1,
+        "model": "RSF + Lasso",
+        "C": 0.5640857142857143,
+        "competition_rank": 1
+      },
+      "last_published_model": {
+        "figure_row": 63,
+        "model": "Lasso + GBM",
+        "C": 0.5085428571428572,
+        "competition_rank": 63
+      },
+      "rows_outside_four_decimal_both_sides_error": 13
+    },
+    "six_external_only": {
+      "top_models": [
+        {
+          "figure_row": 12,
+          "model": "Enet [alpha = 0.3]",
+          "C": 0.5580666666666667,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 13,
+          "model": "CoxBoost + Enet [alpha = 0.3]",
+          "C": 0.5580666666666667,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 14,
+          "model": "StepCox [both] + Enet [alpha = 0.3]",
+          "C": 0.5580666666666667,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 15,
+          "model": "StepCox [backward] + Enet [alpha = 0.3]",
+          "C": 0.5580666666666667,
+          "competition_rank": 1
+        }
+      ],
+      "first_published_model": {
+        "figure_row": 1,
+        "model": "RSF + Lasso",
+        "C": 0.5576833333333333,
+        "competition_rank": 6
+      },
+      "last_published_model": {
+        "figure_row": 63,
+        "model": "Lasso + GBM",
+        "C": 0.49928333333333336,
+        "competition_rank": 63
+      },
+      "rows_outside_four_decimal_both_sides_error": 63
+    },
+    "three_external_retaining_human_parent": {
+      "top_models": [
+        {
+          "figure_row": 12,
+          "model": "Enet [alpha = 0.3]",
+          "C": 0.5492,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 13,
+          "model": "CoxBoost + Enet [alpha = 0.3]",
+          "C": 0.5492,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 14,
+          "model": "StepCox [both] + Enet [alpha = 0.3]",
+          "C": 0.5492,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 15,
+          "model": "StepCox [backward] + Enet [alpha = 0.3]",
+          "C": 0.5492,
+          "competition_rank": 1
+        }
+      ],
+      "first_published_model": {
+        "figure_row": 1,
+        "model": "RSF + Lasso",
+        "C": 0.5486333333333333,
+        "competition_rank": 5
+      },
+      "last_published_model": {
+        "figure_row": 63,
+        "model": "Lasso + GBM",
+        "C": 0.49856666666666666,
+        "competition_rank": 63
+      },
+      "rows_outside_four_decimal_both_sides_error": 63
+    },
+    "four_external_retaining_two_cancer_children": {
+      "top_models": [
+        {
+          "figure_row": 1,
+          "model": "RSF + Lasso",
+          "C": 0.571125,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 3,
+          "model": "RSF + StepCox [both]",
+          "C": 0.571125,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 4,
+          "model": "RSF + StepCox [backward]",
+          "C": 0.571125,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 5,
+          "model": "StepCox [both]",
+          "C": 0.571125,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 6,
+          "model": "StepCox [backward]",
+          "C": 0.571125,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 7,
+          "model": "CoxBoost + StepCox [both]",
+          "C": 0.571125,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 8,
+          "model": "CoxBoost + StepCox [backward]",
+          "C": 0.571125,
+          "competition_rank": 1
+        }
+      ],
+      "first_published_model": {
+        "figure_row": 1,
+        "model": "RSF + Lasso",
+        "C": 0.571125,
+        "competition_rank": 1
+      },
+      "last_published_model": {
+        "figure_row": 63,
+        "model": "Lasso + GBM",
+        "C": 0.498925,
+        "competition_rank": 63
+      },
+      "rows_outside_four_decimal_both_sides_error": 63
+    },
+    "two_external_excluding_whole_family": {
+      "top_models": [
+        {
+          "figure_row": 12,
+          "model": "Enet [alpha = 0.3]",
+          "C": 0.54645,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 13,
+          "model": "CoxBoost + Enet [alpha = 0.3]",
+          "C": 0.54645,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 14,
+          "model": "StepCox [both] + Enet [alpha = 0.3]",
+          "C": 0.54645,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 15,
+          "model": "StepCox [backward] + Enet [alpha = 0.3]",
+          "C": 0.54645,
+          "competition_rank": 1
+        }
+      ],
+      "first_published_model": {
+        "figure_row": 1,
+        "model": "RSF + Lasso",
+        "C": 0.5431,
+        "competition_rank": 12
+      },
+      "last_published_model": {
+        "figure_row": 63,
+        "model": "Lasso + GBM",
+        "C": 0.49785,
+        "competition_rank": 62
+      },
+      "rows_outside_four_decimal_both_sides_error": 63
+    },
+    "four_with_TCGA_and_parent": {
+      "top_models": [
+        {
+          "figure_row": 1,
+          "model": "RSF + Lasso",
+          "C": 0.5621,
+          "competition_rank": 1
+        }
+      ],
+      "first_published_model": {
+        "figure_row": 1,
+        "model": "RSF + Lasso",
+        "C": 0.5621,
+        "competition_rank": 1
+      },
+      "last_published_model": {
+        "figure_row": 63,
+        "model": "Lasso + GBM",
+        "C": 0.51495,
+        "competition_rank": 63
+      },
+      "rows_outside_four_decimal_both_sides_error": 63
+    },
+    "five_with_TCGA_and_two_children": {
+      "top_models": [
+        {
+          "figure_row": 3,
+          "model": "RSF + StepCox [both]",
+          "C": 0.57878,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 4,
+          "model": "RSF + StepCox [backward]",
+          "C": 0.57878,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 5,
+          "model": "StepCox [both]",
+          "C": 0.57878,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 6,
+          "model": "StepCox [backward]",
+          "C": 0.57878,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 7,
+          "model": "CoxBoost + StepCox [both]",
+          "C": 0.57878,
+          "competition_rank": 1
+        },
+        {
+          "figure_row": 8,
+          "model": "CoxBoost + StepCox [backward]",
+          "C": 0.57878,
+          "competition_rank": 1
+        }
+      ],
+      "first_published_model": {
+        "figure_row": 1,
+        "model": "RSF + Lasso",
+        "C": 0.5774,
+        "competition_rank": 7
+      },
+      "last_published_model": {
+        "figure_row": 63,
+        "model": "Lasso + GBM",
+        "C": 0.51196,
+        "competition_rank": 63
+      },
+      "rows_outside_four_decimal_both_sides_error": 62
+    },
+    "fixed_nonnegative_seven": {
+      "best_max_abs_error": 0.005032644250901795,
+      "weights_at_minimax": [
+        0.5527229206016776,
+        0,
+        0.08920012760089967,
+        0,
+        0.10896252263418248,
+        0.21785628585310843,
+        0.0312581433101318
+      ],
+      "reading_rounding_both_sides_bound": 0.0001
+    },
+    "fixed_nonnegative_six_external": {
+      "best_max_abs_error": 0.03249999999999992,
+      "weights_at_minimax": [
+        0,
+        0,
+        0.26379542395693134,
+        0,
+        0.7362045760430687,
+        0
+      ],
+      "reading_rounding_both_sides_bound": 0.0001
+    },
+    "input_named_scores": {
+      "RSF + Lasso": {
+        "TCGA": 0.6025,
+        "GSE16125": 0.5634,
+        "GSE17536": 0.5324,
+        "GSE17537": 0.6659,
+        "GSE17538": 0.5597,
+        "GSE29621": 0.5019,
+        "GSE39582": 0.5228,
+        "printed_green_score": 0.5643
+      },
+      "Enet [alpha = 0.3]": {
+        "TCGA": 0.5936,
+        "GSE16125": 0.5728,
+        "GSE17536": 0.5293,
+        "GSE17537": 0.6534,
+        "GSE17538": 0.5547,
+        "GSE29621": 0.5181,
+        "GSE39582": 0.5201,
+        "printed_green_score": 0.5631
+      },
+      "Lasso + GBM": {
+        "TCGA": 0.5641,
+        "GSE16125": 0.5,
+        "GSE17536": 0.5,
+        "GSE17537": 0.5,
+        "GSE17538": 0.5,
+        "GSE29621": 0.5,
+        "GSE39582": 0.4957,
+        "printed_green_score": 0.5325
+      }
+    }
+  },
+  "fully_decoded_CEL_checks": [
+    {
+      "gse29621": "GSM734111",
+      "gse17536": "GSM437213",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM734nnn/GSM734111/suppl/GSM734111.CEL.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM437nnn/GSM437213/suppl/GSM437213.CEL.gz"
+      ],
+      "compressed_bytes": [
+        9000923,
+        9000923
+      ],
+      "compressed_sha256": [
+        "2e60f7943ffe1d4f29eab8759d05328f40614c43bac88fd7416a2df6518ec8cf",
+        "b7327cd0a364a68e30e7c805a0e135a5ee003c30c812b20d156b7fc63659dca6"
+      ],
+      "raw_bytes": 32849543,
+      "raw_sha256": "5da6556186d4f9825aa850b8f794bd82454bfa85cd27021268a2d6f9a1332b0d",
+      "raw_bytes_equal": true
+    },
+    {
+      "gse29621": "GSM734143",
+      "gse17536": "GSM437126",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM734nnn/GSM734143/suppl/GSM734143.CEL.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM437nnn/GSM437126/suppl/GSM437126.CEL.gz"
+      ],
+      "compressed_bytes": [
+        9145691,
+        9145691
+      ],
+      "compressed_sha256": [
+        "8128fe4a0cdcc51a24fddadb48ca5b36869a233f6549f4bf5faca36b9c81e320",
+        "17496c0b2a595b269c99110d07011ebc90c4b5091d88c688dd584e0c9becd3db"
+      ],
+      "raw_bytes": 32981899,
+      "raw_sha256": "9e6701ffc6441067048ec0af3e4c26b73985fff5cc0229862772c01dfb1ef230",
+      "raw_bytes_equal": true
+    },
+    {
+      "gse29621": "GSM734175",
+      "gse17536": "GSM437176",
+      "urls": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM734nnn/GSM734175/suppl/GSM734175.CEL.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM437nnn/GSM437176/suppl/GSM437176.CEL.gz"
+      ],
+      "compressed_bytes": [
+        9141640,
+        9141640
+      ],
+      "compressed_sha256": [
+        "786cd6187f6685c99e6db5fa21eac944171704de4111a9d0252cf2e026781f7a",
+        "4dd928bca90efd7baf43ff53ad4ca9a520743130c65ac3b5c50966e671874cd1"
+      ],
+      "raw_bytes": 32972640,
+      "raw_sha256": "50dd5c40a09b4767a3dfe3c1efe434977b792766bd25e74ee7c77ce4b8fb4a4b",
+      "raw_bytes_equal": true
+    }
+  ],
+  "publication_hashes_verified": {
+    "hlife_figure2_publisher_hi": {
+      "bytes": 3215456,
+      "sha256": "1ce0611890e9e3c260a00a38445626aae28f381b52100732b62aa3d9ef13eb18",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2949928325000100-gr2_lrg.jpg"
+    },
+    "hlife_xml": {
+      "bytes": 139321,
+      "sha256": "153331def9304eac4c816b5423f260b32e550e72c98bd4abb3dfb10aac5a565f",
+      "url": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13681501.1/PMC13681501.1.xml"
+    },
+    "justc_version_of_record_pdf": {
+      "bytes": 11876927,
+      "sha256": "8441b2162aefd1ab5e6f7fb9a732875d3bdba8c49a92536c8d16d63b7c0e9792",
+      "url": "https://justc.ustc.edu.cn/en/article/pdf/preview/10.52396/JUSTC-2022-0185.pdf"
+    }
+  }
+}

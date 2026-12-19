@@ -1,0 +1,96 @@
+{
+  "audit_utc_date": "2026-12-19",
+  "tested_doi_order": [
+    "10.1016/j.hlife.2025.02.001",
+    "10.52396/justc-2022-0185"
+  ],
+  "catalogs": [
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "bytes": 466414,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "doi_match": [
+        0,
+        0
+      ],
+      "header": "journal,year,title,citation_count,paper_link,source_data_link,summary,note",
+      "control_pone0344573": 1,
+      "native_doi_examples": []
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1016/j.hlife.2025.02.001",
+      "bytes": 23140,
+      "sha256": "58d6a4d26ee5a882ad41a57c37d4c2acb35db60748566cced7281541cc2d1c63",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2026-12-02T20:37:34Z",
+      "title": [
+        "Machine learning approach to predict prognosis and immunotherapy responses in colorectal cancer patients"
+      ]
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "bytes": 1420552,
+      "sha256": "275752579a228a68af31119d84f7b4aa50467e2e5deb25e3150a1178a9fc9152",
+      "doi_match": [
+        0,
+        0
+      ],
+      "header": "minor,doi,finding_url,authors,title,journal,volume,issue,pages,year,citations,badges,severity,review,reviewed_by,reviewed_on,ai_model,source,added,pubpeer_date,email_dates,repo_url,finding,card_markdown",
+      "control_pone0344573": 0,
+      "native_doi_examples": [
+        "10.64898/2026.04.06.716785",
+        "10.1038/s41598-026-43967-x",
+        "10.3390/s26082319"
+      ]
+    },
+    {
+      "url": "https://api.crossref.org/works/10.52396/JUSTC-2022-0185",
+      "bytes": 24756,
+      "sha256": "37a10e15d0c7bb33f85edf8e4022825f18871f1ff702de38a7ba96117eee4192",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2026-12-04T11:06:11Z",
+      "title": [
+        "Construction of an M1 macrophage-related lncRNA signature for predicting the tumor immune microenvironment"
+      ]
+    }
+  ],
+  "search_strings": [
+    "\"10.1016/j.hlife.2025.02.001\" retraction correction PubPeer duplicate GSE17538 GSE29621",
+    "\"10.52396/JUSTC-2022-0185\" PubPeer correction overlap GSE17536 GSE17538 p0.0472",
+    "\"Machine learning approach to predict prognosis and immunotherapy responses in colorectal cancer patients\" overlapping data GSE17538 GSE17536 PubPeer",
+    "\"Construction of an M1 macrophage-related lncRNA signature\" \"GSE17538\" duplication overlap PubPeer 10.52396/JUSTC-2022-0185",
+    "\"GSE29621\" \"GSE17536\" overlap Moffitt GEO study prior diagnostics PRTS sample no independent"
+  ],
+  "source_and_prior_exclusions": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17538",
+      "scope": "Public source openly gives the parent-child structure; it is not a novel finding of this audit."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM734163",
+      "scope": "One clearly pre-disclosed cross-series GSE29621/GSE17536 match (the mapping is carried in the public GSE29621 annotation)."
+    },
+    {
+      "url": "https://doi.org/10.3390/biomedinformatics6060134",
+      "scope": "Section 4.3 discusses the parent/child problem in other colorectal signatures. This report confines originality to the two specified downstream papers and figure-/publication-level results, not the underlying provenance."
+    },
+    {
+      "url": "https://assets-eu.researchsquare.com/files/rs-11109967/v1_covered_5ec8d09a-3edc-4cc3-86dc-105fa186af3f.pdf#page=11",
+      "scope": "Research Square manuscript notes GSE17536/GSE29621 correspondence is already disclosed, a separate application. It also disputes older GSE14333/17536 overlap claims using its own method. This audit makes no GSE14333/17536 identity claim."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4951352/",
+      "scope": "Prior CRC overlap work on GSE14333/GSE17538 alleged technical replicates. Avoided as an identity claim in this dossier."
+    },
+    {
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "scope": "Method precedent for opening primary sources, direct data comparisons, and archivable evidence rather than drawing inferences from aggregate claims alone."
+    }
+  ],
+  "controls": "Blacklight recognized the known 10.1371/journal.pone.0344573 hit (1). For Metascience, DOI and finding columns and native first record IDs checked. Searches tied scope to the exact DOI, figure, overlap and numbers where possible.",
+  "scope_limit": "Exact DOI matches and indexed targeted searches did not surface an existing allegation covering these two specific papers' figure scores and sample counts; this does not cover private, unindexed or future records."
+}
