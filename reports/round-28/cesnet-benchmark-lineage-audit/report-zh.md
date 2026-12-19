@@ -25,6 +25,10 @@
 
 原方法段以 PubChem ID 选择来控制同义词重复。按公开 ID 审计后，S12 的 97 个名称行处于重复 ID 组；待重定位的 1,213 个名称为 1,210 个 ID。S6 的重复候选为 PubChem **118984454**（甘精胰岛素），两个写法各见于 KIRC、PRAD。PubChem **2083**（沙丁胺醇的两种表内写法）为完整方向对照：公开 TC、原始 P、校正 P 均 17/17 相同。表 S12 中 Eflornithine 归在皮肤科／整形，同时 FDA 已于 2023 年 12 月批准其一个产品用于高风险神经母细胞瘤；Rapamycin 对应 Sirolimus，FDA 于 2021 年批准了一个特定白蛋白结合制剂用于恶性 PEComa。这两项用来核对“已获批非癌药物”的药名和监管时间口径，适应证与具体制剂由[各自 FDA 记录](https://www.fda.gov/drugs/cancer-approvals/fda-approves-eflornithine-adult-and-pediatric-patients-high-risk-neuroblastoma)、[FDA FYARRO 记录](https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=616217)区分。
 
+## 补件
+
+[图 S25 单项敏感性](s25-tail-addendum-zh.md)：同一校正家族下，把该项输入改为图示经验 P 后，校正值保守下界为 .067973。
+
 ## 复算
 
 [verify.py](verify.py)、[results.json](results.json)、[sources.json](sources.json)固定了坐标、计数、统计和公开来源 SHA-256。用 Python 3、NumPy、pandas、SciPy、openpyxl、PyMuPDF，执行 `python verify.py`；如来源有新版本，可下载清单所列快照后使用 `--source-dir`。输出为公共细胞系、已发表图表和聚合比较。

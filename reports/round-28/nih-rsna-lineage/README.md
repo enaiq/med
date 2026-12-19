@@ -48,6 +48,10 @@
 
 两种测试分配对受试者层面的实际隔离问题均有量化价值：肿块阳性测试片的同人比例中位数超过 73%，肺结节约 65%；完整模拟与诊断正例条件见 JSON。表1的十四项自己的 AUC 算术平均值为 0.843；正文肺炎与表1项目单列，不用该均值替换。
 
+## 补件
+
+[多框标注复算](mask-addendum-zh.md)：公开转换对 997 张多框测试影像仅留一框。
+
 ## 重跑
 
 来源链接、原始文件摘要、公开先例及检索记录集中见 [sources.md](sources.md)。`python3 verify-lineage.py` 使用 Python 标准库联网，输出 [lineage-results.json](lineage-results.json)；`python3 verify-nju.py` 另需 NumPy、Poppler 的 `pdftotext`，输出 [nju-results.json](nju-results.json)；`python3 verify-prior.py` 输出 [prior-results.json](prior-results.json) 中的索引查询。结果文件只保存聚合与输入摘要。
