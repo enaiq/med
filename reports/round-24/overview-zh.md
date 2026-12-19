@@ -9,6 +9,7 @@
 | [肺结节 CT 与 LUNGx](lung-ct-lungx-validation/README.md) | 一刊外验列 45 个良性结节，官方测试与校准合计 42；另一刊入组 56，两个原图与三联模型指标均对应 55。 |
 | [Degeneration Directory](degeneration-directory-audit/report-zh.md) | 帕金森病和黄斑变性榜首由参考样本时距或年龄比较重现；签名 CSV 表头 670 格，3,564 个数据行各 666 格。 |
 | [DUO-E 子宫内膜癌试验](duo-e-endometrial-chain/report-zh.md) | 国内述评的 43% 对应 C/A，直接 C/B 为 24%；申办方公告 699 与正式随机 718 有别；大会 pMMR 摘要 545 与附表 575 不同。 |
+| [前列腺癌组织图谱](prostate-tissue-lineage/report-zh.md) | 补表两株模型的取材部位与建系记录有别；临床状态与来源完全重合，另一图谱的治疗时点也与取样方法重合。 |
 
 ## 证据边界
 

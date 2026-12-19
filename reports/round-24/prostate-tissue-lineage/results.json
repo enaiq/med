@@ -1,0 +1,110 @@
+{
+  "cell_line_material_sources": {
+    "22Rv1": {
+      "journal_sample_site": "Bone",
+      "provenance": "Prostate via CWR22/CWR22R",
+      "registry": "CVCL_1045",
+      "field_comparison": "different"
+    },
+    "VCaP": {
+      "journal_sample_site": "Lymph node",
+      "provenance": "Vertebral bone metastasis",
+      "registry": "CVCL_2235",
+      "field_comparison": "different"
+    },
+    "PC-3": {
+      "journal_sample_site": "Bone",
+      "provenance": "Bone metastasis",
+      "registry": "CVCL_0035",
+      "field_comparison": "agrees"
+    },
+    "LNCaP-Clone-FGC": {
+      "journal_sample_site": "Lymph node",
+      "provenance": "Left supraclavicular lymph node",
+      "registry": "CVCL_1379",
+      "field_comparison": "agrees"
+    }
+  },
+  "ding": {
+    "external_bulk_comparators": {
+      "GSE70768_CRPC": 13,
+      "GSE70768_primary": 113,
+      "GSE70768_benign": 73,
+      "GSE6811_HRPC_tissues": 25,
+      "GSE6811_HRPC_donors": 18
+    },
+    "D4": {
+      "libraries": 16,
+      "donors": 3,
+      "libraries_per_donor": [
+        2,
+        6,
+        8
+      ],
+      "viable_mixed_cell_libraries": 6,
+      "target_enriched_libraries": 10,
+      "region_library_counts": {
+        "Pz": 7,
+        "Tz": 9
+      }
+    },
+    "design": {
+      "rows": 21,
+      "columns": 6,
+      "rank": 4,
+      "rank_if_one_synthetic_within_source_crossover": 5,
+      "tumor_only_rows": 18,
+      "tumor_only_columns": 4,
+      "tumor_only_rank": 3,
+      "aliases": [
+        "untreated = D2 + D3",
+        "normal = D4"
+      ]
+    },
+    "local_QC": {
+      "total": 57802,
+      "doublets": 4104,
+      "largest_three_cells": 37065,
+      "largest_three_fraction": 0.6412407875160029
+    }
+  },
+  "li": {
+    "worksheet": "Sheet1!Q4:Q9",
+    "patients": 6,
+    "pretreatment_specimens": 4,
+    "posttreatment_specimens": 5,
+    "paired_patients": 2,
+    "largest_number_of_posttreatment_specimens_in_one_patient": 2,
+    "clinical_design": {
+      "donor_effect_columns": 6,
+      "time_and_collection_columns": 2,
+      "rank": 7
+    },
+    "visual_controls": {
+      "page": 4,
+      "image_xref": 192,
+      "boxes_xyxy": {
+        "top": [
+          834,
+          45,
+          952,
+          150
+        ],
+        "lower": [
+          834,
+          326,
+          952,
+          431
+        ],
+        "other": [
+          975,
+          45,
+          1093,
+          150
+        ]
+      },
+      "merge_to_DAPI_same_field_luma_pcc": 0.9103412877187681,
+      "cross_label_merge_fields_luma_pcc": 0.025590901193441425
+    }
+  }
+}
