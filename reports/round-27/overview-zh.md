@@ -6,6 +6,7 @@
 | --- | --- |
 | [ASTRUM-005 小细胞肺癌试验](astrum-005-sclc-chain/report-zh.md) | 15 蛋白分析的方法列 168 人，图示两个零时点各列 88 人；PD-L1 例外分组的方向和国内述评试验状态另有差异。 |
 | [MIMIC-CRC 筛查模拟](mimic-crc-validation/report-zh.md) | 全国 QALY 有两整组互换、18 格肠镜负担以检出病例为分母；奠基模型英国验证死亡数 515/200 与原试验核定 637/127 不同。 |
+| [子宫内膜癌组织与分期](endometrial-pathology-and-staging/report-zh.md) | 同批组织两幅图的野生型计数分别为 9 和 5；转移柱文字 7/13、色块 6/13，后者复得正文 P 值。 |
 
 ## 证据边界
 
