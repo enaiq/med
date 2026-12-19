@@ -1,0 +1,123 @@
+{
+  "checked_utc": "2026-12-19",
+  "doi_order": [
+    "10.1038/s41598-026-47456-z",
+    "10.1186/s40246-026-00979-y",
+    "10.3389/fgene.2023.1074900",
+    "10.3870/j.issn.1672-0741.25.01.008"
+  ],
+  "audited_public_indexes": [
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "bytes": 1420552,
+      "sha256": "275752579a228a68af31119d84f7b4aa50467e2e5deb25e3150a1178a9fc9152",
+      "exact_doi_matches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "header": "minor,doi,finding_url,authors,title,journal,volume,issue,pages,year,citations,badges,severity,review,reviewed_by,reviewed_on,ai_model,source,added,pubpeer_date,email_dates,repo_url,finding,card_markdown",
+      "known_control_pone": 0,
+      "native_doi_examples": [
+        "10.64898/2026.04.06.716785",
+        "10.1038/s41598-026-43967-x",
+        "10.3390/s26082319"
+      ]
+    },
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "bytes": 466414,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "exact_doi_matches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "header": "journal,year,title,citation_count,paper_link,source_data_link,summary,note",
+      "known_control_pone": 1
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3870/j.issn.1672-0741.25.01.008",
+      "error": "CalledProcessError(22, ['curl', '-fLsS', '--max-time', '22', '--retry', '1', 'https://api.crossref.org/works/10.3870/j.issn.1672-0741.25.01.008'])"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1186/s40246-026-00979-y",
+      "bytes": 16474,
+      "sha256": "ee8e26431ad819d76ee4a6b615ace9de8125fd7fcb76ea0a04ba70d671fa21cc",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2026-08-23T16:57:51Z",
+      "title": [
+        "Exploring the prognostic role of senescence-related genes in gastric cancer through multi-omics integration and machine learning"
+      ]
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3389/fgene.2023.1074900",
+      "bytes": 21016,
+      "sha256": "f189617bfe5aa35abbb74e662289acaa4ef0b4e52bde238f70bc447148adc7c1",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2026-03-17T21:39:06Z",
+      "title": [
+        "Identification of a novel reactive oxygen species (ROS)-related genes model combined with RT-qPCR experiments for prognosis and immunotherapy in gastric cancer"
+      ]
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41598-026-47456-z",
+      "bytes": 30767,
+      "sha256": "ece3bcf22d759880ee7238016fbf3bc4fc6a402f2f6026682bc64d9aac29a6b9",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2026-10-29T18:14:56Z",
+      "title": [
+        "Exploration of m7G-related immune genes and construction of a prognostic risk model in gastric cancer"
+      ]
+    }
+  ],
+  "web_query_examples": [
+    {
+      "query": "\"10.1038/s41598-026-47456-z\" PubPeer retraction correction overlapping GSE66229 GSE62254 APOA1 probes",
+      "index_findings": "Original article; exact published-score duplication, APOA1 probe switching, and AUC reconstruction were not located in indexed prior alerts."
+    },
+    {
+      "query": "\"10.1186/s40246-026-00979-y\" PubPeer correction \"GSE84433\" \"GSE84437\" overlap",
+      "index_findings": "Publisher article and archive; no matching indexed correction or PubPeer thread surfaced."
+    },
+    {
+      "query": "\"10.3389/fgene.2023.1074900\" PubPeer correction GSE84437 GSE84433 overlap",
+      "index_findings": "The 2023 article itself openly describes the relationship, a positive source, not a newly discovered relationship."
+    },
+    {
+      "query": "\"10.3870/j.issn.1672-0741.25.01.008\" 更正 撤稿 TIDE PubPeer GSE62254",
+      "index_findings": "Journal article and issue matched. No matching correction surfaced in indexed searches; Crossref did not return a usable work record."
+    }
+  ],
+  "known_sources": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66229",
+      "note": "Explicitly contains both GSE62254 and GSE66222."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1533033820971670",
+      "note": "2020 gastric prediction paper correctly describes the tumor series plus 100 non-tumor samples."
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0261728",
+      "note": "2021 independent paper correctly describes the ACRG parent and both source subseries."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84437",
+      "note": "GEO correctly lists the three present child Series."
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1074900/full",
+      "note": "Methods 2.1 describes the first two children and the 433 legacy sample count."
+    }
+  ],
+  "limits": "Novelty pertains to actual downstream score/probe and risk/validation reanalysis, not the prior-known series lineage. Searches are a coverage check and cannot rule out unindexed analyses."
+}

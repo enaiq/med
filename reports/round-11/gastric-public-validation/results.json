@@ -1,0 +1,693 @@
+{
+  "original_ACRG": {
+    "n": 300,
+    "deaths": 152,
+    "patient_keys_in_both_tumor_and_adjacent_normal": 98
+  },
+  "acrg_parent_child": {
+    "GSE62254": {
+      "geo_samples": 300,
+      "probes": 54675,
+      "value_cells": 16402500,
+      "exact_value_cells": 16402500,
+      "complete_os_rows": 0,
+      "published_os_fields_exact_at_shared_gsm": null
+    },
+    "GSE66222": {
+      "geo_samples": 100,
+      "probes": 54675,
+      "value_cells": 5467500,
+      "exact_value_cells": 5467500,
+      "complete_os_rows": 0,
+      "published_os_fields_exact_at_shared_gsm": null
+    }
+  },
+  "m7G": {
+    "source": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13237151.1/41598_2026_47456_MOESM1_ESM.zip",
+    "coefficients": {
+      "GRP": 0.21581671009974,
+      "CD36": 0.194053058353721,
+      "MUC15": 0.163048172879568,
+      "ELANE": 0.134385812045779,
+      "APOA1": 0.0725231159848461,
+      "ASCL2": -0.0607909887795409
+    },
+    "cutoffs_reported": {
+      "GSE62254": 0.9172028,
+      "GSE66229": 0.915334,
+      "GSE84426": 4.388249
+    },
+    "cohort_nominal_rows": 676,
+    "unique_people_upper_bound": 376,
+    "cohorts": {
+      "GSE62254": {
+        "pdf": {
+          "risk_score_plot": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/1.riskScore_GSE62254_risk_score_plot.pdf",
+            "sha256": "cca080c6a2ceda7df7511079b97369d894e9b523aff0dda3c03956d84bf8195e",
+            "axis": {
+              "tick_pairs": [
+                [
+                  106.16000366210938,
+                  1.2
+                ],
+                [
+                  170.94000244140625,
+                  1
+                ],
+                [
+                  235.73001098632812,
+                  0.8
+                ],
+                [
+                  300.5199890136719,
+                  0.6
+                ]
+              ],
+              "n": 300,
+              "slope": -0.0030870392307553725
+            }
+          },
+          "survival_status_plot": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/1.riskScore_GSE62254_survival_status_plot.pdf",
+            "sha256": "11eea1fbe05d4975bcf90edc216c954930950c50cbc365546461071c92de22a9",
+            "axis": {
+              "tick_pairs": [
+                [
+                  71.98001098632812,
+                  8
+                ],
+                [
+                  127.75999450683594,
+                  6
+                ],
+                [
+                  183.5399932861328,
+                  4
+                ],
+                [
+                  239.30999755859375,
+                  2
+                ],
+                [
+                  295.0899963378906,
+                  0
+                ]
+              ],
+              "n": 300,
+              "slope": -0.03585707535695274
+            }
+          },
+          "roc": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/1.riskScore_GSE62254_roc.pdf",
+            "sha256": "fe665bfbae6c822c022f697f9db368ca29b36e4ce1faacd547fb48a8565d3a2a",
+            "legends": {
+              "1": 0.639,
+              "3": 0.63,
+              "5": 0.646
+            }
+          },
+          "KM": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/1.riskScore_GSE62254_KM.pdf",
+            "sha256": "08ce06336adda43720f8d7de802605aff9ed6fbaf5301ea30051d321fe279667",
+            "p_label": "p < 0.0001",
+            "risk_table_and_tail": "180 126 85 5 120 57 35 2 High Low 0 1000 2000 3000"
+          }
+        },
+        "n": 300,
+        "deaths": 152,
+        "high": 120,
+        "low": 180,
+        "last_low_score_from_vector": 0.917187082438424,
+        "first_high_score_from_vector": 0.9177118970073549,
+        "logrank_from_rendered_vector": {
+          "chisq": 23.1986244501656,
+          "p": 0.0000014610179649297595
+        },
+        "harrell_c_from_rendered_vector": {
+          "C": 0.6062565641410352,
+          "pairs": 33325,
+          "concordant_pairs": 20203,
+          "score_ties": 1
+        },
+        "year_factors_against_2015_OS_months": {
+          "0.08333333333333333": {
+            "mean_residual_years": 0.05769447715675797,
+            "max_residual_years": 0.12052289141888295,
+            "matches_within_0_001_year": 0,
+            "source_tied_time_event_patients": 37
+          },
+          "0.0821917808219178": {
+            "mean_residual_years": 0.0002233044348378769,
+            "max_residual_years": 0.0005514181607679802,
+            "matches_within_0_001_year": 300,
+            "source_tied_time_event_patients": 37
+          },
+          "0.08213552361396304": {
+            "mean_residual_years": 0.002910524363116011,
+            "max_residual_years": 0.0064227712139146576,
+            "matches_within_0_001_year": 71,
+            "source_tied_time_event_patients": 37
+          }
+        },
+        "best_factor_prediction": 0.0821917808219178,
+        "logrank_using_2015_source_times_and_figure_groups": {
+          "chisq": 23.1986244501656,
+          "p": 0.0000014610179649297595
+        },
+        "harrell_c_using_2015_source_times": {
+          "C": 0.6062565641410352,
+          "pairs": 33325,
+          "concordant_pairs": 20203,
+          "score_ties": 1
+        }
+      },
+      "GSE66229": {
+        "pdf": {
+          "risk_score_plot": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/2.riskScore_GSE66229_risk_score_plot.pdf",
+            "sha256": "cc2b85d93572233a9b7e8d4df6fb2981ba383a490c0d5ae8e26093f22ef7311d",
+            "axis": {
+              "tick_pairs": [
+                [
+                  105.91000366210938,
+                  1.2
+                ],
+                [
+                  171.1199951171875,
+                  1
+                ],
+                [
+                  236.3300018310547,
+                  0.8
+                ],
+                [
+                  301.5400085449219,
+                  0.6
+                ]
+              ],
+              "n": 300,
+              "slope": -0.0030670141611432345
+            }
+          },
+          "survival_status_plot": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/2.riskScore_GSE66229_survival_status_plot.pdf",
+            "sha256": "1f3506820b44ce8ab3dce6018e30bb3efc02dfb23b4b86081353ebf1c44d022c",
+            "axis": {
+              "tick_pairs": [
+                [
+                  71.98001098632812,
+                  8
+                ],
+                [
+                  127.75999450683594,
+                  6
+                ],
+                [
+                  183.5399932861328,
+                  4
+                ],
+                [
+                  239.30999755859375,
+                  2
+                ],
+                [
+                  295.0899963378906,
+                  0
+                ]
+              ],
+              "n": 300,
+              "slope": -0.03585707535695274
+            }
+          },
+          "roc": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/2.riskScore_GSE66229_roc.pdf",
+            "sha256": "b89a7e8695861bccd46e7260683226fc2894f53fe6a830baff1ef4e7c5486aa1",
+            "legends": {
+              "1": 0.64,
+              "3": 0.632,
+              "5": 0.646
+            }
+          },
+          "KM": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/2.riskScore_GSE66229_KM.pdf",
+            "sha256": "1f8bbdf392c966b02f3417fee28461dcb4619e05f3936079efb0c6539a28fbda",
+            "p_label": "p < 0.0001",
+            "risk_table_and_tail": "180 126 85 5 120 57 35 2 High Low 0 1000 2000 3000"
+          }
+        },
+        "n": 300,
+        "deaths": 152,
+        "high": 120,
+        "low": 180,
+        "last_low_score_from_vector": 0.9153197558584466,
+        "first_high_score_from_vector": 0.9159638026248903,
+        "logrank_from_rendered_vector": {
+          "chisq": 24.025863435982547,
+          "p": 9.505031026952301e-7
+        },
+        "harrell_c_from_rendered_vector": {
+          "C": 0.6058064516129033,
+          "pairs": 33325,
+          "concordant_pairs": 20187,
+          "score_ties": 3
+        },
+        "year_factors_against_2015_OS_months": {
+          "0.08333333333333333": {
+            "mean_residual_years": 0.05769447715675797,
+            "max_residual_years": 0.12052289141888295,
+            "matches_within_0_001_year": 0,
+            "source_tied_time_event_patients": 37
+          },
+          "0.0821917808219178": {
+            "mean_residual_years": 0.0002233044348378769,
+            "max_residual_years": 0.0005514181607679802,
+            "matches_within_0_001_year": 300,
+            "source_tied_time_event_patients": 37
+          },
+          "0.08213552361396304": {
+            "mean_residual_years": 0.002910524363116011,
+            "max_residual_years": 0.0064227712139146576,
+            "matches_within_0_001_year": 71,
+            "source_tied_time_event_patients": 37
+          }
+        },
+        "best_factor_prediction": 0.0821917808219178,
+        "logrank_using_2015_source_times_and_figure_groups": {
+          "chisq": 24.025863435982547,
+          "p": 9.505031026952301e-7
+        },
+        "harrell_c_using_2015_source_times": {
+          "C": 0.6058064516129033,
+          "pairs": 33325,
+          "concordant_pairs": 20187,
+          "score_ties": 3
+        }
+      },
+      "GSE84426": {
+        "pdf": {
+          "risk_score_plot": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/3.riskScore_GSE84426_risk_score_plot.pdf",
+            "sha256": "5a96eee0763c5fdfcc2e3af7549cbef9b354ccdde9633ec951c18a86f10bbee4",
+            "axis": {
+              "tick_pairs": [
+                [
+                  88.01998901367188,
+                  5.5
+                ],
+                [
+                  148.35000610351562,
+                  5
+                ],
+                [
+                  208.67999267578125,
+                  4.5
+                ],
+                [
+                  269.010009765625,
+                  4
+                ]
+              ],
+              "n": 76,
+              "slope": -0.008287750033689131
+            }
+          },
+          "survival_status_plot": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/3.riskScore_GSE84426_survival_status_plot.pdf",
+            "sha256": "3ee6e8c20f8f393afd06b6ad8aa1e2ad53a5587d32fee5382d9bbcbb4be99447",
+            "axis": {
+              "tick_pairs": [
+                [
+                  55.149993896484375,
+                  7
+                ],
+                [
+                  89.510009765625,
+                  6
+                ],
+                [
+                  123.86000061035156,
+                  5
+                ],
+                [
+                  158.2100067138672,
+                  4
+                ],
+                [
+                  192.55999755859375,
+                  3
+                ],
+                [
+                  226.9199981689453,
+                  2
+                ],
+                [
+                  261.2699890136719,
+                  1
+                ],
+                [
+                  295.6199951171875,
+                  0
+                ]
+              ],
+              "n": 76,
+              "slope": -0.029109863095733973
+            }
+          },
+          "roc": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/3.riskScore_GSE84426_roc.pdf",
+            "sha256": "0021702fa2a265e656811c401811d61d454714cd73e16ba3ea1c90d700b703df",
+            "legends": {
+              "1": 0.686,
+              "3": 0.657,
+              "5": 0.697
+            }
+          },
+          "KM": {
+            "zip_member": "Supplementary Materials/Figure/Figure S3/3.riskScore_GSE84426_KM.pdf",
+            "sha256": "a32ef9d593e97aa7587f38944ce5cb4a9376f56f68ed6799d3aa875565724b8b",
+            "p_label": "p = 0.0019",
+            "risk_table_and_tail": "34 32 27 27 26 3 42 33 23 21 17 2 High Low 0 500 1000 1500 2000 2500"
+          }
+        },
+        "n": 76,
+        "deaths": 35,
+        "high": 42,
+        "low": 34,
+        "last_low_score_from_vector": 4.388281114370548,
+        "first_high_score_from_vector": 4.398640801912659,
+        "logrank_from_rendered_vector": {
+          "chisq": 9.62396204975825,
+          "p": 0.0019205495959274995
+        },
+        "harrell_c_from_rendered_vector": {
+          "C": 0.6489308801591248,
+          "pairs": 2011,
+          "concordant_pairs": 1305,
+          "score_ties": 0
+        }
+      }
+    },
+    "status_coordinates_crosscheck": {
+      "matched_timings_and_events_multiset": 300,
+      "matched_with_same_sort_rank": 51,
+      "distinct_time_event_pairs_unique_in_both": 263,
+      "rank_shift_among_unique": 217,
+      "minimum_group_membership_changes": 6,
+      "group_membership_changes_uniquely_identified_by_time_event": 6,
+      "source_id_map_among_unique_crossers": [
+        {
+          "tumor_GSM": "GSM1523985",
+          "tumor_key": 209,
+          "rank_GSE62254": 175,
+          "rank_GSE66229": 182,
+          "two_panel_match_same_2015_ID": true
+        },
+        {
+          "tumor_GSM": "GSM1523797",
+          "tumor_key": 361,
+          "rank_GSE62254": 176,
+          "rank_GSE66229": 181,
+          "two_panel_match_same_2015_ID": true
+        },
+        {
+          "tumor_GSM": "GSM1524013",
+          "tumor_key": 311,
+          "rank_GSE62254": 177,
+          "rank_GSE66229": 187,
+          "two_panel_match_same_2015_ID": true
+        },
+        {
+          "tumor_GSM": "GSM1523799",
+          "tumor_key": 369,
+          "rank_GSE62254": 182,
+          "rank_GSE66229": 178,
+          "two_panel_match_same_2015_ID": true
+        },
+        {
+          "tumor_GSM": "GSM1523866",
+          "tumor_key": 503,
+          "rank_GSE62254": 189,
+          "rank_GSE66229": 175,
+          "two_panel_match_same_2015_ID": true
+        },
+        {
+          "tumor_GSM": "GSM1523779",
+          "tumor_key": 323,
+          "rank_GSE62254": 190,
+          "rank_GSE66229": 176,
+          "two_panel_match_same_2015_ID": true
+        }
+      ]
+    },
+    "equal_cohort_weights_mean_auc_sensitivity": {
+      "nominal_three_panels": {
+        "1": 0.655,
+        "3": 0.6396666666666667,
+        "5": 0.6629999999999999
+      },
+      "two_distinct_cohorts_using_GSE62254": {
+        "1": 0.6625000000000001,
+        "3": 0.6435,
+        "5": 0.6715
+      },
+      "two_distinct_cohorts_using_GSE66229": {
+        "1": 0.663,
+        "3": 0.6445000000000001,
+        "5": 0.6715
+      }
+    },
+    "direct_reconstructed_score": {
+      "GSE62254": {
+        "high": 120,
+        "threshold_last_low_at_rank_180": 0.9172028015329443,
+        "first_high_at_rank_181": 0.9177198478313648,
+        "published_cutoff": 0.9172028,
+        "number_strictly_above_published_rounded_cutoff": 121,
+        "max_abs_sorted_score_vs_rendered_300": 0.000022566781098798394,
+        "direct_logrank_p": 0.0000014610179649297595,
+        "direct_harrell_c": {
+          "C": 0.6062415603900976,
+          "pairs": 33325,
+          "concordant_pairs": 20203,
+          "score_ties": 0
+        },
+        "direct_cumulative_dynamic_KM_AUC": {
+          "1": 0.6385071957069692,
+          "3": 0.6301805120648387,
+          "5": 0.6464360113740707
+        },
+        "full_plot_event_order_matches": 300,
+        "full_plot_time_order_within_0_001_year": 300,
+        "same_rank_from_source_time_matching_or_tied_time_event": 300
+      },
+      "GSE66229": {
+        "high": 120,
+        "threshold_last_low_at_rank_180": 0.915333971052771,
+        "first_high_at_rank_181": 0.9159580299699638,
+        "published_cutoff": 0.915334,
+        "number_strictly_above_published_rounded_cutoff": 120,
+        "max_abs_sorted_score_vs_rendered_300": 0.000027045445273765623,
+        "direct_logrank_p": 9.505031026952301e-7,
+        "direct_harrell_c": {
+          "C": 0.6058514628657165,
+          "pairs": 33325,
+          "concordant_pairs": 20190,
+          "score_ties": 0
+        },
+        "direct_cumulative_dynamic_KM_AUC": {
+          "1": 0.6402146515976923,
+          "3": 0.6315159329526637,
+          "5": 0.6463380066269213
+        },
+        "full_plot_event_order_matches": 300,
+        "full_plot_time_order_within_0_001_year": 300,
+        "same_rank_from_source_time_matching_or_tied_time_event": 300
+      }
+    },
+    "direct_high_low_changed_GSMs": [
+      "GSM1523779",
+      "GSM1523797",
+      "GSM1523799",
+      "GSM1523866",
+      "GSM1523985",
+      "GSM1524013"
+    ],
+    "ACRG_two_panel_probe_selection_difference": {
+      "APOA1": [
+        [
+          "217073_x_at"
+        ],
+        [
+          "204450_x_at"
+        ]
+      ]
+    }
+  },
+  "experimental_probe_aggregation_checks": {
+    "all_available_GPL570_probes": {
+      "GRP": [
+        "206326_at"
+      ],
+      "CD36": [
+        "206488_s_at",
+        "209554_at",
+        "209555_s_at",
+        "228766_at",
+        "242197_x_at"
+      ],
+      "MUC15": [
+        "227238_at",
+        "227241_at"
+      ],
+      "ELANE": [
+        "206871_at"
+      ],
+      "APOA1": [
+        "204450_x_at",
+        "217073_x_at",
+        "231694_at"
+      ],
+      "ASCL2": [
+        "207607_at",
+        "229215_at"
+      ]
+    },
+    "methods": {
+      "mean_probes": {
+        "probe_ids": {
+          "GRP": [
+            "206326_at"
+          ],
+          "CD36": [
+            "206488_s_at",
+            "209554_at",
+            "209555_s_at",
+            "228766_at",
+            "242197_x_at"
+          ],
+          "MUC15": [
+            "227238_at",
+            "227241_at"
+          ],
+          "ELANE": [
+            "206871_at"
+          ],
+          "APOA1": [
+            "204450_x_at",
+            "217073_x_at",
+            "231694_at"
+          ],
+          "ASCL2": [
+            "207607_at",
+            "229215_at"
+          ]
+        },
+        "against_figure": {
+          "GSE62254": {
+            "pearson_unique_time_event": 0.9680799187411014,
+            "mean_absolute_score_difference": 0.06473988688735488,
+            "max_absolute_score_difference": 0.16556190214141586
+          },
+          "GSE66229": {
+            "pearson_unique_time_event": 0.968724504743009,
+            "mean_absolute_score_difference": 0.06437073131309594,
+            "max_absolute_score_difference": 0.1619349982028846
+          }
+        }
+      },
+      "max_mean_per_tumor": {
+        "probe_ids": {
+          "GRP": [
+            "206326_at"
+          ],
+          "CD36": [
+            "206488_s_at"
+          ],
+          "MUC15": [
+            "227238_at"
+          ],
+          "ELANE": [
+            "206871_at"
+          ],
+          "APOA1": [
+            "217073_x_at"
+          ],
+          "ASCL2": [
+            "229215_at"
+          ]
+        },
+        "against_figure": {
+          "GSE62254": {
+            "pearson_unique_time_event": 0.9999999971795311,
+            "mean_absolute_score_difference": 0.000008281200233640326,
+            "max_absolute_score_difference": 0.000022566781098798394
+          },
+          "GSE66229": {
+            "pearson_unique_time_event": 0.9989987467098566,
+            "mean_absolute_score_difference": 0.003982645271621483,
+            "max_absolute_score_difference": 0.019384926717067263
+          }
+        }
+      },
+      "max_mean_all_parent_samples": {
+        "probe_ids": {
+          "GRP": [
+            "206326_at"
+          ],
+          "CD36": [
+            "206488_s_at"
+          ],
+          "MUC15": [
+            "227238_at"
+          ],
+          "ELANE": [
+            "206871_at"
+          ],
+          "APOA1": [
+            "204450_x_at"
+          ],
+          "ASCL2": [
+            "229215_at"
+          ]
+        },
+        "against_figure": {
+          "GSE62254": {
+            "pearson_unique_time_event": 0.9989990123693298,
+            "mean_absolute_score_difference": 0.0039812773253997385,
+            "max_absolute_score_difference": 0.019379152929546617
+          },
+          "GSE66229": {
+            "pearson_unique_time_event": 0.9999999976845653,
+            "mean_absolute_score_difference": 0.000007752483796753896,
+            "max_absolute_score_difference": 0.000027045445273765623
+          }
+        }
+      }
+    }
+  },
+  "yonsei_parent_child": {
+    "parent_GEO_samples": 483,
+    "two_legacy_children": {
+      "GSE84426": {
+        "geo_samples": 76,
+        "probes": 48708,
+        "value_cells": 3701808,
+        "exact_value_cells": 3701808,
+        "complete_os_rows": 76,
+        "published_os_fields_exact_at_shared_gsm": 76
+      },
+      "GSE84433": {
+        "geo_samples": 357,
+        "probes": 48708,
+        "value_cells": 17388756,
+        "exact_value_cells": 17388756,
+        "complete_os_rows": 357,
+        "published_os_fields_exact_at_shared_gsm": 357
+      }
+    },
+    "remaining_third_series_samples": 50,
+    "remaining_third_series_public_usable_OS": 0,
+    "retained_PFS_vs_OS_label_note": "Fields inspected are death and duration overall survival."
+  }
+}
