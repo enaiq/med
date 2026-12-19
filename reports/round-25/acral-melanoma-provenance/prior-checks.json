@@ -1,0 +1,130 @@
+{
+  "pr": {
+    "url": "https://pubpeer.com/v3/publications?devkey=PubMedChrome",
+    "dois": [
+      "10.21147/j.issn.1000-9604.2025.04.09",
+      "10.1038/s41467-022-34877-3",
+      "10.1158/1078-0432.CCR-24-3164",
+      "10.1038/nature04533"
+    ],
+    "result": {
+      "status": "good",
+      "feedbacks": [
+        {
+          "id": "10.1038/nature04533",
+          "title": "RETRACTED ARTICLE: A specific amyloid-β protein assembly in the brain impairs memory",
+          "total_comments": 30,
+          "url": "https://pubpeer.com/publications/8FF7E6996524B73ACB4A9EF5C0AACF"
+        }
+      ]
+    }
+  },
+  "co": {
+    "error": "<HTTPError 429: 'Too Many Requests'>"
+  },
+  "rw": {
+    "url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv",
+    "rows": 74813,
+    "sha256": "42d1e52935f03ad6a6ffba7873a50587d25f0c9809dc7b5cb71ccef369741fee",
+    "hits": [
+      {
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory",
+        "Record ID": "54372",
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "RetractionDOI": "10.1038/nature04533",
+        "RetractionNature": "Expression of concern"
+      },
+      {
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory",
+        "Record ID": "54364",
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "RetractionDOI": "10.1038/s41586-024-07691-8",
+        "RetractionNature": "Retraction"
+      }
+    ]
+  },
+  "pm": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40979667,36433984,40192737,35247927&retmode=xml",
+    "rows": [
+      {
+        "pmid": "40979667",
+        "corrections": []
+      },
+      {
+        "pmid": "36433984",
+        "corrections": []
+      },
+      {
+        "pmid": "40192737",
+        "corrections": []
+      },
+      {
+        "pmid": "35247927",
+        "corrections": []
+      }
+    ]
+  },
+  "audits": {
+    "blacklight": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "rows": 500,
+      "direct_hits": {
+        "10.21147/j.issn.1000-9604.2025.04.09": 0,
+        "10.1038/s41467-022-34877-3": 0,
+        "10.1158/1078-0432.CCR-24-3164": 0,
+        "GSE215120": 0,
+        "GSE189889": 0,
+        "PMC12444355": 0,
+        "EGAD00001009291": 0
+      },
+      "positive_control": {
+        "10.1371/journal.pone.0344573": 1
+      },
+      "cached_public_snapshot": false
+    },
+    "observatory_supp": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "rows": 26,
+      "direct_hits": {
+        "10.21147/j.issn.1000-9604.2025.04.09": 0,
+        "10.1038/s41467-022-34877-3": 0,
+        "10.1158/1078-0432.CCR-24-3164": 0,
+        "GSE215120": 0,
+        "GSE189889": 0,
+        "PMC12444355": 0,
+        "EGAD00001009291": 0
+      },
+      "positive_control": {
+        "10.1038/s41586-022-05374-w": 1
+      },
+      "cached_public_snapshot": true
+    },
+    "observatory_rng": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "rows": 418,
+      "direct_hits": {
+        "10.21147/j.issn.1000-9604.2025.04.09": 0,
+        "10.1038/s41467-022-34877-3": 0,
+        "10.1158/1078-0432.CCR-24-3164": 0,
+        "GSE215120": 0,
+        "GSE189889": 0,
+        "PMC12444355": 0,
+        "EGAD00001009291": 0
+      },
+      "positive_control": {
+        "10.1038/s41467-024-50072-y": 1
+      },
+      "cached_public_snapshot": true
+    }
+  },
+  "checked_utc": "2026-12-19T05:35:40.631194+00:00",
+  "search_terms": [
+    "10.21147/j.issn.1000-9604.2025.04.09 EGAD00001009291 Li Pozniak Table S2 author correction PubPeer",
+    "10.21147/j.issn.1000-9604.2025.04.09 39 acral patients GSE215120 GSE189889 correction",
+    "10.1158/1078-0432.CCR-24-3164 17 patients clinical correction PubPeer",
+    "10.1038/s41467-022-34877-3 Figure 3F Wilcoxon patient field PubPeer correction"
+  ]
+}
