@@ -9,6 +9,7 @@
 | [乳腺癌模型预后终点](breast-pcd-endpoint-validation/README.md) | DMFS 和 DFS 复得多个 OS 图风险数；另核建模与外验角色、单事件 AUC 和风险阈值。 |
 | [胰腺神经内分泌肿瘤分型](pannet-provenance/report-zh.md) | 同一 DNMT1 比较有两个 P；复算合并直径、切缘小计与回归区间。 |
 | [卵巢癌类器官模型公开统计](cmj-ovarian-organoid-event-coding/REPORT.md) | ROC 阶梯与净获益图对应互补事件分母；复核前瞻 Brier 与刊表 Z/P。 |
+| [乳腺癌高危阈值敏感性补核](breast-pcd-cutpoint-sensitivity/README.md) | 固定分值复得13/104分组；枚举切点与置换检验分开报告。 |
 
 ## 证据边界
 
