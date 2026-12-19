@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [ALK 肺癌颅内疗效](alk-brain-ascertainment-and-provenance/README.md) | 国内指南将不同报告截点的比例和检验放在同格，并混用全体与脑转移亚组。 |
+| [抑郁、日常生活能力与痴呆](depression-adl-dementia/report-zh.md) | 国内原刊正文 18 项交互统计与粗模型相符，与所列调整结果不同；另核国内引文。 |
 
 ## 证据边界
 
