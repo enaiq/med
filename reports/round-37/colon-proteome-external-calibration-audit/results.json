@@ -1,0 +1,334 @@
+{
+  "S1_S3_exact_sample_header_matches": 288,
+  "S1_data_summary": {
+    "SAHZU": {
+      "N": 230,
+      "Y_label_no": 49,
+      "Y_label_yes": 181,
+      "Y_no_but_days_at_least_1825": 0,
+      "Y_yes_but_days_less_than_1825": 12,
+      "chemotherapy_raw_no": 51,
+      "chemotherapy_raw_yes": 179
+    },
+    "XJH": {
+      "N": 58,
+      "Y_label_no": 11,
+      "Y_label_yes": 47,
+      "Y_no_but_days_at_least_1825": 0,
+      "Y_yes_but_days_less_than_1825": 0,
+      "chemotherapy_raw_no": 35,
+      "chemotherapy_raw_yes": 23
+    }
+  },
+  "S3_exact_full_profile_duplicate_pairs": 0,
+  "S3_profile_count": 288,
+  "S7_chemotherapy": {
+    "S1_groups_Yates_p": {
+      "SAHZU": 0.061310434,
+      "XJH": 6.7331e-05
+    },
+    "S1_groups_at_Figure1e_counts": {
+      "SAHZU": [
+        [
+          42,
+          121
+        ],
+        [
+          9,
+          58
+        ]
+      ],
+      "XJH": [
+        [
+          32,
+          9
+        ],
+        [
+          3,
+          14
+        ]
+      ]
+    },
+    "S7_printed_Yates_p": {
+      "SAHZU": 0.061310434,
+      "XJH": 0.059255861
+    },
+    "S7_printed_groups": {
+      "SAHZU": [
+        [
+          42,
+          121
+        ],
+        [
+          9,
+          58
+        ]
+      ],
+      "XJH": [
+        [
+          17,
+          24
+        ],
+        [
+          2,
+          15
+        ]
+      ]
+    },
+    "XJH_aggregate_minimum_chemotherapy_status_disagreement_if_same_roster": 16
+  },
+  "day_based_endpoint_sensitivity_clinical": {
+    "SAHZU": [
+      0.654913183,
+      0.579944919,
+      0.729881446
+    ],
+    "XJH": [
+      0.795938104,
+      0.671278471,
+      0.920597738
+    ]
+  },
+  "external_covariate_context_intervention": {
+    "changed_by_over_1e-6": 3304,
+    "classification_flips_at_member_count_calibrating_cutoff": 61,
+    "largest_absolute_probability_change": 0.344168794,
+    "pairwise_remaining_predictions": 3306
+  },
+  "external_proteins_with_lower_min_than_training_of_nine": 3,
+  "figure_replay_AUC_DeLong95_train_model_only": {
+    "clinical": {
+      "SAHZU": [
+        0.707125944,
+        0.63019713,
+        0.784054759
+      ],
+      "XJH": [
+        0.786266925,
+        0.660939399,
+        0.91159445
+      ],
+      "train_coefficients": [
+        2.6265135,
+        0.5464338,
+        -0.3129875,
+        -0.7170852,
+        0.2350109,
+        0.8794628,
+        0.2533931,
+        -0.6348461,
+        -1.1154329
+      ]
+    },
+    "combined": {
+      "SAHZU": [
+        0.926260007,
+        0.887852666,
+        0.964667347
+      ],
+      "XJH": [
+        0.872340426,
+        0.759870216,
+        0.984810635
+      ],
+      "train_coefficients": [
+        6.0414197,
+        -0.7521757,
+        -0.7632243,
+        -1.0882013,
+        -0.6565831,
+        -0.1740297,
+        -0.7534223,
+        -0.3871262,
+        -0.5928506,
+        1.2433744,
+        -0.0973459,
+        -1.8920592,
+        -2.3934333,
+        -1.5170676,
+        0.9223713,
+        -1.1745046,
+        -1.1103706,
+        -1.6660301
+      ]
+    },
+    "protein": {
+      "SAHZU": [
+        0.872477168,
+        0.81933655,
+        0.925617785
+      ],
+      "XJH": [
+        0.789168279,
+        0.646666393,
+        0.931670164
+      ],
+      "train_coefficients": [
+        2.1606592,
+        -0.7625121,
+        -0.4644907,
+        -0.839828,
+        -0.3976197,
+        -0.3184469,
+        -0.5411829,
+        -0.3242009,
+        -0.684976,
+        1.0038973
+      ]
+    }
+  },
+  "fixed_SAHZU_calibration": {
+    "combined": {
+      "XJH": [
+        0.765957447,
+        0.602466115,
+        0.929448778
+      ],
+      "XJH_batch_preprocessing_same_literal_coefficients": [
+        0.872340426,
+        0.759870216,
+        0.984810635
+      ],
+      "XJH_using_literal_printed_coefficients": [
+        0.765957447,
+        0.602466115,
+        0.929448778
+      ],
+      "replay_coefficient_max_absolute_distance_from_printed": 0.0214197
+    },
+    "protein": {
+      "XJH": [
+        0.69245648,
+        0.510150691,
+        0.874762269
+      ],
+      "XJH_batch_preprocessing_same_literal_coefficients": [
+        0.787234043,
+        0.644321876,
+        0.930146209
+      ],
+      "XJH_using_literal_printed_coefficients": [
+        0.69245648,
+        0.508922274,
+        0.875990686
+      ],
+      "replay_coefficient_max_absolute_distance_from_printed": 0.0111829
+    }
+  },
+  "risks_sets": {
+    "common_cutoff_interval_open_low_closed_high": [
+      0.24656793,
+      0.2499994
+    ],
+    "first_LR_positive_gt_5_heldout_high_count": 20,
+    "first_LR_positive_gt_5_train_confusion": {
+      "FN": 7,
+      "FP": 31,
+      "TN": 150,
+      "TP": 42
+    },
+    "high_risk_SAHZU": 67,
+    "high_risk_XJH": 17,
+    "replayed_first_training_LR_positive_gt_5_cutoff": 0.2035701
+  },
+  "table_S6_binary_metric_grid_by_data_column": {
+    "1": {
+      "counts": {
+        "minority_positive_all_five": 0,
+        "minority_positive_sens_spec": 1,
+        "minority_sens_spec_majority_ppv_npv_all_five": 0,
+        "ordinary_consistent_positive_all_five": 0,
+        "ordinary_consistent_positive_sens_spec": 0
+      },
+      "printed": {
+        "Accuracy": "0.642",
+        "NPV": "0.332",
+        "PPV": "0.878",
+        "Sensitivity": "0.633",
+        "Specificity": "0.674"
+      }
+    },
+    "2": {
+      "counts": {
+        "minority_positive_all_five": 0,
+        "minority_positive_sens_spec": 1,
+        "minority_sens_spec_majority_ppv_npv_all_five": 0,
+        "ordinary_consistent_positive_all_five": 0,
+        "ordinary_consistent_positive_sens_spec": 0
+      },
+      "printed": {
+        "Accuracy": "0.718",
+        "NPV": "0.369",
+        "PPV": "0.907",
+        "Sensitivity": "0.727",
+        "Specificity": "0.681"
+      }
+    },
+    "3": {
+      "counts": {
+        "minority_positive_all_five": 0,
+        "minority_positive_sens_spec": 1,
+        "minority_sens_spec_majority_ppv_npv_all_five": 0,
+        "ordinary_consistent_positive_all_five": 0,
+        "ordinary_consistent_positive_sens_spec": 0
+      },
+      "printed": {
+        "Accuracy": "0.791",
+        "NPV": "0.506",
+        "PPV": "0.928",
+        "Sensitivity": "0.796",
+        "Specificity": "0.773"
+      }
+    },
+    "4": {
+      "counts": {
+        "minority_positive_all_five": 0,
+        "minority_positive_sens_spec": 1,
+        "minority_sens_spec_majority_ppv_npv_all_five": 0,
+        "ordinary_consistent_positive_all_five": 0,
+        "ordinary_consistent_positive_sens_spec": 0
+      },
+      "printed": {
+        "Accuracy": "0.866",
+        "NPV": "0.637",
+        "PPV": "0.924",
+        "Sensitivity": "0.909",
+        "Specificity": "0.681"
+      }
+    },
+    "5": {
+      "counts": {
+        "minority_positive_all_five": 0,
+        "minority_positive_sens_spec": 1,
+        "minority_sens_spec_majority_ppv_npv_all_five": 0,
+        "ordinary_consistent_positive_all_five": 0,
+        "ordinary_consistent_positive_sens_spec": 0
+      },
+      "printed": {
+        "Accuracy": "0.857",
+        "NPV": "0.618",
+        "PPV": "0.956",
+        "Sensitivity": "0.857",
+        "Specificity": "0.856"
+      }
+    },
+    "6": {
+      "counts": {
+        "minority_positive_all_five": 0,
+        "minority_positive_sens_spec": 1,
+        "minority_sens_spec_majority_ppv_npv_all_five": 0,
+        "ordinary_consistent_positive_all_five": 0,
+        "ordinary_consistent_positive_sens_spec": 0
+      },
+      "printed": {
+        "Accuracy": "0.89",
+        "NPV": "0.675",
+        "PPV": "0.953",
+        "Sensitivity": "0.909",
+        "Specificity": "0.809"
+      }
+    }
+  },
+  "training_protein_values_altered_by_including_heldout_minimum": 355,
+  "training_records_affected_by_including_heldout_minimum": 210
+}

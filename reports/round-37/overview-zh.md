@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [房颤、消融与认知](af-cognition-citation-audit/report-zh.md) | 国内共识中三个 DOI 连续指向下一条；358 人队列实际仅 44 人有房颤，另有筛阳比例与新发结局之别。 |
+| [结肠癌蛋白预后](colon-proteome-external-calibration-audit/report-zh.md) | 同一外院队列的化疗人数为 23 或 39；联合模型整批校准与训练院冻结时 AUC 为 0.872340 和 0.765957。 |
 
 ## 证据边界
 
