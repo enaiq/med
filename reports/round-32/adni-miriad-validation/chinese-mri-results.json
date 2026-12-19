@@ -1,0 +1,210 @@
+{
+  "external_McNemar_compatible_pairs": [
+    {
+      "chi_square_p": 0.0068408584358289745,
+      "continuity_corrected_chi_square": 7.314285714285714,
+      "holm_if_smallest_of_two": 0.013681716871657949,
+      "junior_only_correct": 9,
+      "model_only_correct": 26
+    }
+  ],
+  "figure3": {
+    "3A_training": {
+      "confusion_TN_FP_FN_TP": [
+        242,
+        37,
+        19,
+        198
+      ],
+      "n": 496,
+      "percent_rates": [
+        88.70967741935483,
+        91.2442396313364,
+        86.73835125448029,
+        87.61061946902655
+      ]
+    },
+    "3B_validation": {
+      "confusion_TN_FP_FN_TP": [
+        57,
+        10,
+        5,
+        53
+      ],
+      "n": 125,
+      "percent_rates": [
+        88,
+        91.37931034482759,
+        85.07462686567165,
+        87.60330578512396
+      ]
+    },
+    "3C_test_model": {
+      "confusion_TN_FP_FN_TP": [
+        23,
+        7,
+        3,
+        57
+      ],
+      "n": 90,
+      "percent_rates": [
+        88.88888888888889,
+        95,
+        76.66666666666667,
+        91.93548387096774
+      ]
+    },
+    "3D_test_senior": {
+      "confusion_TN_FP_FN_TP": [
+        22,
+        8,
+        3,
+        57
+      ],
+      "n": 90,
+      "percent_rates": [
+        87.77777777777777,
+        95,
+        73.33333333333333,
+        91.2
+      ]
+    },
+    "3E_test_junior": {
+      "confusion_TN_FP_FN_TP": [
+        25,
+        5,
+        22,
+        38
+      ],
+      "n": 90,
+      "percent_rates": [
+        70,
+        63.333333333333336,
+        83.33333333333333,
+        73.7864077669903
+      ]
+    }
+  },
+  "source_assets": {
+    "F003.png": {
+      "bytes": 350698,
+      "sha256": "11ce7ecf35aedd97726a35e48f0119d2388c15ccbd5e965de671c0579a6fadc9",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202605/images/1674-8034-17-05-007-F003.png"
+    },
+    "T002.png": {
+      "bytes": 191156,
+      "sha256": "9a02ed6530f050da037334fec81a7ce5623e08dd75c60508db556fa48a4c6164",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202605/images/1674-8034-17-05-007-T002.png"
+    },
+    "T003.png": {
+      "bytes": 248542,
+      "sha256": "6251a72c544864282c6849f5533732bdc965f6f9e0df2b77851b20396484a15e",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202605/images/1674-8034-17-05-007-T003.png"
+    }
+  },
+  "table2_fixed_validation": {
+    "models": {
+      "DenseNet-121": {
+        "TN_compatible_with_specificity": [],
+        "TP_compatible_with_sensitivity": [],
+        "confusion_matrices_satisfying_first_three": [],
+        "correct_counts_compatible_with_accuracy": [],
+        "matrices_matching_at_least_two_of_accuracy_sensitivity_specificity": [],
+        "published_auc": "0.832",
+        "published_rates": [
+          "78.5",
+          "79.2",
+          "77.8",
+          "78.4"
+        ]
+      },
+      "DenseNet121-DirAtt3D": {
+        "TN_compatible_with_specificity": [
+          57
+        ],
+        "TP_compatible_with_sensitivity": [
+          53
+        ],
+        "confusion_matrices_satisfying_first_three": [
+          [
+            57,
+            10,
+            5,
+            53
+          ]
+        ],
+        "correct_counts_compatible_with_accuracy": [
+          110
+        ],
+        "matrices_matching_at_least_two_of_accuracy_sensitivity_specificity": [
+          [
+            [
+              57,
+              10,
+              5,
+              53
+            ],
+            [
+              true,
+              true,
+              true,
+              true
+            ]
+          ]
+        ],
+        "published_auc": "0.924",
+        "published_rates": [
+          "88.0",
+          "91.4",
+          "85.1",
+          "87.6"
+        ]
+      },
+      "channel": {
+        "TN_compatible_with_specificity": [],
+        "TP_compatible_with_sensitivity": [],
+        "confusion_matrices_satisfying_first_three": [],
+        "correct_counts_compatible_with_accuracy": [],
+        "matrices_matching_at_least_two_of_accuracy_sensitivity_specificity": [],
+        "published_auc": "0.861",
+        "published_rates": [
+          "81.2",
+          "82.4",
+          "80.0",
+          "81.5"
+        ]
+      },
+      "directional": {
+        "TN_compatible_with_specificity": [],
+        "TP_compatible_with_sensitivity": [],
+        "confusion_matrices_satisfying_first_three": [],
+        "correct_counts_compatible_with_accuracy": [],
+        "matrices_matching_at_least_two_of_accuracy_sensitivity_specificity": [],
+        "published_auc": "0.905",
+        "published_rates": [
+          "85.8",
+          "87.6",
+          "83.9",
+          "86.0"
+        ]
+      },
+      "spatial": {
+        "TN_compatible_with_specificity": [],
+        "TP_compatible_with_sensitivity": [],
+        "confusion_matrices_satisfying_first_three": [],
+        "correct_counts_compatible_with_accuracy": [],
+        "matrices_matching_at_least_two_of_accuracy_sensitivity_specificity": [],
+        "published_auc": "0.854",
+        "published_rates": [
+          "80.6",
+          "81.5",
+          "79.6",
+          "80.8"
+        ]
+      }
+    },
+    "n": 125,
+    "nAD": 58,
+    "nCN": 67
+  }
+}
