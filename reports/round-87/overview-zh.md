@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [痴呆抗精神病药与撤药](antipsychotic-withdrawal-npi/report-zh.md) | 国内指南安慰剂措辞、量表范围约束及两时点食欲和睡眠标签互换。 |
+| [早期低危宫颈癌 SHAPE](shape-cervical-surgery/report-zh.md) | 两版指南组序反向，登记主次结局互补数交叉；重读原图与分析集。 |
 
 ## 证据边界
 
