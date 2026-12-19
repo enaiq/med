@@ -1,0 +1,217 @@
+{
+  "cohort_entries": {
+    "Fu-iCCA": 255,
+    "HRA004766": 116,
+    "OEP002768 cohort": 84,
+    "GSE89749 cohort": 81
+  },
+  "published_four_cohorts_n": 536,
+  "known_source_overlap_in_both_S4A_columns_n": 8,
+  "upper_bound_distinct_lineages_across_536_after_only_known_overlap": 528,
+  "known_overlap_five_class_label_agreement_n": 5,
+  "known_overlap_SI_vs_rest_label_agreement_n": 8,
+  "matching_serum_scores": {
+    "CEA": {
+      "matched_rows_finite_both_sides_n": 7,
+      "matched_score_numerically_equal_n": 7
+    },
+    "CA19-9": {
+      "matched_rows_finite_both_sides_n": 7,
+      "matched_score_numerically_equal_n": 7
+    }
+  },
+  "serum_ROC_aggregate": {
+    "Fu-iCCA": {
+      "CEA": {
+        "printed_AUC": 0.773,
+        "printed_cutoff_and_rates": {
+          "cutoff": 3.35,
+          "sensitivity": 72.86,
+          "specificity": 74.05,
+          "sensitivity_CI": "61.46% to 81.88%",
+          "specificity_CI": "67.29% to 79.84%"
+        },
+        "full_observed_min_bound_encoding": {
+          "positive_n": 70,
+          "negative_n": 185,
+          "true_pos": 51,
+          "true_neg": 137,
+          "sensitivity_percent_rounded": 72.86,
+          "specificity_percent_rounded": 74.05,
+          "sensitivity_wilson95": [
+            0.6145568826371893,
+            0.8188040031181171
+          ],
+          "specificity_wilson95": [
+            0.6729377073531784,
+            0.7983571055327248
+          ],
+          "AUC": 0.7729343629343629
+        },
+        "alternate_limit_encoding_full_AUC": 0.7729343629343629,
+        "shared_case_rows_with_finite_measurement_n": 8,
+        "within_cohort_excluding_all_loci_overlap_sensitivity": {
+          "positive_n": 68,
+          "negative_n": 179,
+          "true_pos": 49,
+          "true_neg": 131,
+          "sensitivity_percent_rounded": 72.06,
+          "specificity_percent_rounded": 73.18,
+          "sensitivity_wilson95": [
+            0.604365654302676,
+            0.8132205207619988
+          ],
+          "specificity_wilson95": [
+            0.6625764325862294,
+            0.7913687532339898
+          ],
+          "AUC": 0.7649112717712784
+        },
+        "ties_as_half_and_threshold_strictly_above": true
+      },
+      "CA19-9": {
+        "printed_AUC": 0.797,
+        "printed_cutoff_and_rates": {
+          "cutoff": 99.9,
+          "sensitivity": 77.14,
+          "specificity": 77.84,
+          "sensitivity_CI": "66.05% to 85.41%",
+          "specificity_CI": "71.32% to 83.22%"
+        },
+        "full_observed_min_bound_encoding": {
+          "positive_n": 70,
+          "negative_n": 185,
+          "true_pos": 54,
+          "true_neg": 144,
+          "sensitivity_percent_rounded": 77.14,
+          "specificity_percent_rounded": 77.84,
+          "sensitivity_wilson95": [
+            0.6604966840601509,
+            0.8541193677742756
+          ],
+          "specificity_wilson95": [
+            0.7132074198274231,
+            0.8322236557596333
+          ],
+          "AUC": 0.7971428571428572
+        },
+        "alternate_limit_encoding_full_AUC": 0.7971428571428572,
+        "shared_case_rows_with_finite_measurement_n": 8,
+        "within_cohort_excluding_all_loci_overlap_sensitivity": {
+          "positive_n": 68,
+          "negative_n": 179,
+          "true_pos": 53,
+          "true_neg": 140,
+          "sensitivity_percent_rounded": 77.94,
+          "specificity_percent_rounded": 78.21,
+          "sensitivity_wilson95": [
+            0.6674326122885067,
+            0.861509876126748
+          ],
+          "specificity_wilson95": [
+            0.7160678679999125,
+            0.8363232617331254
+          ],
+          "AUC": 0.8116579033848176
+        },
+        "ties_as_half_and_threshold_strictly_above": true
+      }
+    },
+    "HRA004766": {
+      "CEA": {
+        "printed_AUC": 0.836,
+        "printed_cutoff_and_rates": {
+          "cutoff": 3.15,
+          "sensitivity": 78.13,
+          "specificity": 80,
+          "sensitivity_CI": "61.25% to 88.98%",
+          "specificity_CI": "69.95% to 87.30%"
+        },
+        "full_observed_min_bound_encoding": {
+          "positive_n": 32,
+          "negative_n": 80,
+          "true_pos": 25,
+          "true_neg": 64,
+          "sensitivity_percent_rounded": 78.13,
+          "specificity_percent_rounded": 80.0,
+          "sensitivity_wilson95": [
+            0.6124500635075647,
+            0.8897616374739581
+          ],
+          "specificity_wilson95": [
+            0.6995375627182917,
+            0.8729715595603921
+          ],
+          "AUC": 0.83671875
+        },
+        "alternate_limit_encoding_full_AUC": 0.83671875,
+        "shared_case_rows_with_finite_measurement_n": 7,
+        "within_cohort_excluding_all_loci_overlap_sensitivity": {
+          "positive_n": 31,
+          "negative_n": 74,
+          "true_pos": 24,
+          "true_neg": 59,
+          "sensitivity_percent_rounded": 77.42,
+          "specificity_percent_rounded": 79.73,
+          "sensitivity_wilson95": [
+            0.6018758161665794,
+            0.886048644387375
+          ],
+          "specificity_wilson95": [
+            0.6921222305619936,
+            0.8731292519590741
+          ],
+          "AUC": 0.8265039232781168
+        },
+        "ties_as_half_and_threshold_strictly_above": true
+      },
+      "CA19-9": {
+        "printed_AUC": 0.7,
+        "printed_cutoff_and_rates": {
+          "cutoff": 138.2,
+          "sensitivity": 62.5,
+          "specificity": 80,
+          "sensitivity_CI": "45.25% to 77.07%",
+          "specificity_CI": "69.95% to 87.30%"
+        },
+        "full_observed_min_bound_encoding": {
+          "positive_n": 32,
+          "negative_n": 80,
+          "true_pos": 20,
+          "true_neg": 64,
+          "sensitivity_percent_rounded": 62.5,
+          "specificity_percent_rounded": 80.0,
+          "sensitivity_wilson95": [
+            0.4525440735307745,
+            0.7706611269054578
+          ],
+          "specificity_wilson95": [
+            0.6995375627182917,
+            0.8729715595603921
+          ],
+          "AUC": 0.7
+        },
+        "alternate_limit_encoding_full_AUC": 0.699609375,
+        "shared_case_rows_with_finite_measurement_n": 7,
+        "within_cohort_excluding_all_loci_overlap_sensitivity": {
+          "positive_n": 31,
+          "negative_n": 74,
+          "true_pos": 20,
+          "true_neg": 60,
+          "sensitivity_percent_rounded": 64.52,
+          "specificity_percent_rounded": 81.08,
+          "sensitivity_wilson95": [
+            0.46947954064368874,
+            0.788833409061346
+          ],
+          "specificity_wilson95": [
+            0.7071244273939165,
+            0.8838203043326546
+          ],
+          "AUC": 0.7288578901482128
+        },
+        "ties_as_half_and_threshold_strictly_above": true
+      }
+    }
+  }
+}
