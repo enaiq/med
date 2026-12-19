@@ -9,6 +9,7 @@
 | [黏膜黑色素瘤试验登记](mucosal-melanoma-trial-identity/README.md) | 同一 NCT 的登记与论文列不同方案号和入组数；另复核研究设计与严重毒性。 |
 | [前列腺癌 PSA 筛查证据](psa-screening-evidence/report-zh.md) | 鄞州队列两个结局的 12 项模型值原样重复；复核国内引文的随访、分母与随机化对象。 |
 | [癌症联用药敏基准](drug-synergy-fold-audit/REPORT.md) | 逐折复现同标签反序行跨拆分；AZ-DREAM 有 150 条同三元组且分数完全相同。 |
+| [多发性骨髓瘤验证谱系](mm-lineage/report-zh.md) | 病例／对照分母与原库随机标签相同；核实重复原始芯片、外验谱及共享供者。 |
 
 ## 证据边界
 

@@ -1,0 +1,282 @@
+{
+  "CEL_cross_archive_raw_deterministic_subsample": {
+    "common_normalized_CEL_names": 136,
+    "exact_decoded_sha256_pair_count": 12,
+    "sampling_rule_zero_based": [
+      0,
+      12,
+      25,
+      37,
+      49,
+      61,
+      74,
+      86,
+      98,
+      110,
+      123,
+      135
+    ],
+    "shifted_negative_pair_count": 0
+  },
+  "accession_ancestry": {
+    "GSE24080_GSE136337_common_P_alias_sex_equal": 138,
+    "GSE24080_GSE136337_complete_normalized_CEL_names": 136,
+    "library_counts": {
+      "2658": 559,
+      "4204": 538,
+      "4581": 414,
+      "24080": 559,
+      "136324": 867,
+      "136337": 426
+    },
+    "new_vs_old_baseline_GSM_intersections": {
+      "2658": 0,
+      "4204": 0,
+      "4581": 0
+    },
+    "new_vs_old_normalized_P_alias_intersections": {
+      "2658": 553,
+      "4204": 532,
+      "4581": 408,
+      "136337": 138
+    },
+    "older_GSM_intersections": {
+      "2658_4204": 538,
+      "2658_4581": 414,
+      "4204_4581": 411
+    }
+  },
+  "articles": {
+    "csu_figure_source": {
+      "archive_member": "word/media/image1.tiff",
+      "caption_reports_GSE4581_log_rank_p": 0.0015,
+      "source_image_tiff_sha256": "d2f370e3521ec9a6c45103d627477f31ae69f9524f3f569d0f222ae3b29d3df7"
+    },
+    "csu_supplement_Fig1C_manual_risk_table_at_time_zero": {
+      "high": 207,
+      "low": 207
+    },
+    "ju_supplement_Fig_S3E_manual_risk_table_at_time_zero": {
+      "EFS": [
+        173,
+        39
+      ],
+      "OS": [
+        166,
+        48
+      ]
+    },
+    "publisher_abstract_325_234": true
+  },
+  "matrix_comparison": {
+    "GSE4581_columns_equal_to_old_GSE2658_for_every_probe_same_GSM": 414,
+    "comparisons_24080_log2_vs_old_transformed": {
+      "2658": {
+        "common_p_aliases": 553,
+        "cutoffs_and_counts_for_matched_pairs": {
+          "0.03": 551,
+          "0.05": 551,
+          "0.1": 551,
+          "0.2": 551,
+          "0.5": 551
+        },
+        "one_column_rotated_negative_min_rms": 0.97690005,
+        "one_column_rotated_negative_pairs_at_rms_le_0.05": 0,
+        "rms_log2_difference_min_median_max": [
+          0.00760136,
+          0.01256802,
+          2.04168064
+        ],
+        "usable_probes_min": 54674
+      },
+      "4581": {
+        "common_p_aliases": 408,
+        "cutoffs_and_counts_for_matched_pairs": {
+          "0.03": 407,
+          "0.05": 407,
+          "0.1": 407,
+          "0.2": 407,
+          "0.5": 407
+        },
+        "one_column_rotated_negative_min_rms": 1.06655477,
+        "one_column_rotated_negative_pairs_at_rms_le_0.05": 0,
+        "rms_log2_difference_min_median_max": [
+          0.00793102,
+          0.01261317,
+          2.04168064
+        ],
+        "usable_probes_min": 54674
+      }
+    },
+    "full_common_GPL570_probes": 54675
+  },
+  "official_age_blind_TT_protocol_source": {
+    "expression_columns_with_exact_normalized_CEL_match": 559,
+    "official_cohort_files_all_records": 565,
+    "protocol_strata_for_expression_columns": {
+      "TT2": {
+        "outcomes": {
+          "EFS": {
+            "risk_counts_at_0_10_20_25_30_40_50_75_100_months": [
+              345,
+              311,
+              274,
+              257,
+              246,
+              210,
+              183,
+              48,
+              0
+            ],
+            "valid": 345
+          },
+          "OS": {
+            "risk_counts_at_0_10_20_25_30_40_50_75_100_months": [
+              345,
+              322,
+              302,
+              291,
+              280,
+              260,
+              247,
+              73,
+              0
+            ],
+            "valid": 345
+          }
+        },
+        "records": 345
+      },
+      "TT3": {
+        "outcomes": {
+          "EFS": {
+            "risk_counts_at_0_10_20_25_30_40_50_75_100_months": [
+              214,
+              198,
+              186,
+              180,
+              169,
+              90,
+              15,
+              0,
+              0
+            ],
+            "valid": 214
+          },
+          "OS": {
+            "risk_counts_at_0_10_20_25_30_40_50_75_100_months": [
+              214,
+              200,
+              191,
+              186,
+              179,
+              99,
+              16,
+              0,
+              0
+            ],
+            "valid": 214
+          }
+        },
+        "records": 214
+      }
+    },
+    "source": "ClinInfo, CELfilename, PROT"
+  },
+  "random_negative_control": {
+    "clinical_24_month_labels": {
+      "efs milestone outcome": {
+        "0": 441,
+        "1": 118
+      },
+      "os milestone outcome": {
+        "0": 481,
+        "1": 78
+      }
+    },
+    "negative_label_case_counts_by_collection_partition": {
+      "MAQC_Remove": {
+        "0": 2,
+        "1": 3
+      },
+      "Training": {
+        "0": 140,
+        "1": 200
+      },
+      "Validation": {
+        "0": 92,
+        "1": 122
+      }
+    },
+    "probes": 54675,
+    "source_tissues": {
+      "pre-treatment bone marrow": 559
+    },
+    "tests": {
+      "official_random_all": {
+        "maximum_absolute_mean_diff_log2": 0.7553834,
+        "minimum_BH_q": 0.50663546,
+        "n_group_1_0": [
+          325,
+          234
+        ],
+        "significant_BH_q_lt_0.05": 0
+      },
+      "official_random_training_only": {
+        "maximum_absolute_mean_diff_log2": 0.88707021,
+        "minimum_BH_q": 0.43508174,
+        "n_group_1_0": [
+          200,
+          140
+        ],
+        "significant_BH_q_lt_0.05": 0
+      },
+      "official_random_validation_only": {
+        "maximum_absolute_mean_diff_log2": 1.12655887,
+        "minimum_BH_q": 0.40837584,
+        "n_group_1_0": [
+          122,
+          92
+        ],
+        "significant_BH_q_lt_0.05": 0
+      },
+      "official_sex_positive_control": {
+        "maximum_absolute_mean_diff_log2": 5.65925251,
+        "minimum_BH_q": 0.0,
+        "n_group_1_0": [
+          337,
+          222
+        ],
+        "significant_BH_q_lt_0.05": 96
+      }
+    }
+  },
+  "whole_marrow_CD138_pairing": {
+    "WBM_phase_counts": {
+      "A_BeforeTreatment": 354,
+      "B_PostTreatmentPreTransplant": 245,
+      "C_PostTransplantPreConsolidation": 62,
+      "D_PostTransplantPreMaintenance": 7,
+      "E_PostTransplantNoMaintenance": 14,
+      "F_PostConsolidationPreMaintenance": 41,
+      "G_PostConsolidationNoMaintenance": 10,
+      "H_PostStartMaintenance": 134
+    },
+    "WBM_records_with_matching_Cd138_CEL_alias": 794,
+    "WBM_subject_library_multiplicity": {
+      "1": 138,
+      "2": 188,
+      "3": 88,
+      "4": 21,
+      "5": 1
+    },
+    "all_licenced_WBM_records": 867,
+    "individuals": 436,
+    "matched_WBM_records_with_all_same_OS_PFS_censor_date_fields": 794,
+    "repeat_sample_subjects": 298,
+    "same_reference_biopsy_date_from_metadata_among_matched_WBM_records": 794,
+    "shared_Cd138_WBM_subjects": 401,
+    "shared_WBM_baseline_columns": 326,
+    "shared_subject_WBM_columns": 794
+  }
+}
