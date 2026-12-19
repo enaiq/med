@@ -12,6 +12,7 @@
 | [Cog-Free 基线检验补证](general-psychiatry-cog-free/baseline-stats.md) | 20 行完整病例统计与缺失另列后 P 的对应。 |
 | [Jia 宫颈癌外验补证](jia-hallmark-technical-arrays/report.md) | 三张技术附加测量，与固定阈值下的外验重算。 |
 | [多奈单抗森林图补证](donanemab-hta-meta-audit/forest-addendum/addendum-zh.md) | 功能量表的相邻图取值、优势轴方向、DL 与 REML 区分。 |
+| [Merkel 细胞癌：组织图、比例尺及来源](merkel-pathology/report-zh.md) | 国内患例两组同区图、天津原图比例尺与早期大陆 22 例位置。 |
 
 ## 证据边界
 
