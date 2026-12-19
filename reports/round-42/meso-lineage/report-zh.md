@@ -61,6 +61,8 @@ Results 在比较 RFS、PFS、DFI 时引用 [Liu 等 2018 的 TCGA-CDR](https://
     python verify.py --cache ./cache --out rerun.json
     cmp results.json rerun.json
 
+[补核：从图 1K–L 重建 GSE2549 的图 1I 检验](figure-linkage/report-zh.md)。
+
 ## 解释边界
 
 - GSE2549 与 GSE51024 的标注冲突、公开芯片缺项是可查事实。第五项的替代探针、外部测量、缺失补值或另一实际输入需原作者澄清；公开数据不支持把图 1I–L 直接当作五项按原公式的复现。DFI 的 82 与 15 按同一所引 CDR 的端点定义比较；不同自定义随访、缺值处理或图签需独立说明。
