@@ -60,11 +60,13 @@ CMU－病理和 SCU－病理提供刊表对照，按突变为正代入的误差�
 
 论文表 2 将包括 CTransPath 在内的五个病理编码器用于 TCGA 比较，最终 MPM 的病理分支采用 H-optimus-0。[CTransPath 原论文](https://doi.org/10.1016/j.media.2022.102559)与[作者发布](https://github.com/Xiyue-Wang/TransPath)给出无监督预训练和 TCGA 图像来源。[H-optimus-0 原始发布](https://github.com/bioptimus/releases/tree/main/models/h-optimus/v0)中，TCGA-BRCA 约 1,087 张切片的描述位于独立评估任务附录的下游训练段落。影像预训练、下游编码器评估和本文 *PIK3CA* 监督训练为三种数据用途。
 
-[PMC v1 原始 XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/PMC13059889.1.xml)含表 1–4；[PMC v1 PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/PMC13059889.1.pdf)和[期刊 PDF](https://castjournals.cast.org.cn/joweb/cbm/EN/PDF/10.20892/j.issn.2095-3941.2025.0771)提供版式复核入口。图 3、4 的后半段和图 5 后半段可按转录表的文件名在 [PMC v1 文件清单](https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13059889.1%2F)定位。[复算脚本](verify_metrics.py)校验 XML 和七张图的 SHA-256，解析表 1/4，核对人工转录的两类图示数字，按精确分数判定舍入容差。[输出](results.json)逐图列出刊表点值、两种正类口径、图示复算和折次区间比对。脚本含共用 26/26 病例的五模型线性平均对照及人为平移 0.010 的反例。
+[PMC v1 原始 XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/PMC13059889.1.xml)含表 1–4；[PMC v1 PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13059889.1/PMC13059889.1.pdf)和[期刊 PDF](https://castjournals.cast.org.cn/joweb/cbm/EN/PDF/10.20892/j.issn.2095-3941.2025.0771)提供版式复核入口。图 3、4 的后半段和图 5 后半段可按转录表的文件名在 [PMC v1 文件清单](https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13059889.1%2F)定位。[复算脚本](verify_metrics.py)校验 XML 和七张图的 SHA-256，解析表 1/4，读取两类图示数字的人工转录，按精确分数判定舍入容差。[输出](results.json)逐图列出刊表点值、两种正类口径、图示复算和折次区间比对。脚本含共用 26/26 病例的五模型线性平均对照及人为平移 0.010 的反例。
 
 ```sh
 python3 verify_metrics.py --verify-figures > recomputed.json
 ```
+
+原版 ROC 的独立像素核查看 [图 5 台阶与图例附录](roc-raster-addendum-zh.md)。
 
 ## 边界、公开先例与解释
 
