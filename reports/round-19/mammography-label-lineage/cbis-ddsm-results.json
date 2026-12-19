@@ -1,0 +1,629 @@
+{
+  "official_CSV_sources": {
+    "mass_train": {
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/mass_case_description_train_set.csv",
+      "bytes": 772727,
+      "sha256": "a4bcc1c32bfd040212737e6e8c304819334abe717cfefff56431dc50ae6db723"
+    },
+    "mass_test": {
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/mass_case_description_test_set.csv",
+      "bytes": 217038,
+      "sha256": "60f0b4504ec024106bbdd1555030d220163ea9da0ea4688473a4c9c3e8ab0457"
+    },
+    "calc_train": {
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/calc_case_description_train_set.csv",
+      "bytes": 925310,
+      "sha256": "3c7b07e8202f66709f446b9695e96c5d17484a65fda6a24d0170a0c1b81d56e3"
+    },
+    "calc_test": {
+      "url": "https://www.cancerimagingarchive.net/wp-content/uploads/calc_case_description_test_set.csv",
+      "bytes": 190388,
+      "sha256": "03a2f72efb6ed29f417e07f4598950e6a1e02e6b11250ff516ebe7924ace3689"
+    }
+  },
+  "partitions": {
+    "mass_train": {
+      "annotation_rows": 1318,
+      "people": 691,
+      "full_image_paths": 1231,
+      "person_side_view_keys": 1231,
+      "pathology_by_annotation": {
+        "BENIGN": 577,
+        "BENIGN_WITHOUT_CALLBACK": 104,
+        "MALIGNANT": 637
+      },
+      "pathology_combinations_by_full_image": {
+        "BENIGN": 544,
+        "BENIGN + MALIGNANT": 6,
+        "BENIGN_WITHOUT_CALLBACK": 85,
+        "MALIGNANT": 596
+      }
+    },
+    "mass_test": {
+      "annotation_rows": 378,
+      "people": 201,
+      "full_image_paths": 361,
+      "person_side_view_keys": 361,
+      "pathology_by_annotation": {
+        "BENIGN": 194,
+        "BENIGN_WITHOUT_CALLBACK": 37,
+        "MALIGNANT": 147
+      },
+      "pathology_combinations_by_full_image": {
+        "BENIGN": 182,
+        "BENIGN + MALIGNANT": 2,
+        "BENIGN_WITHOUT_CALLBACK": 34,
+        "MALIGNANT": 143
+      }
+    },
+    "calc_train": {
+      "annotation_rows": 1546,
+      "people": 602,
+      "full_image_paths": 1227,
+      "person_side_view_keys": 1227,
+      "pathology_by_annotation": {
+        "BENIGN": 528,
+        "BENIGN_WITHOUT_CALLBACK": 474,
+        "MALIGNANT": 544
+      },
+      "pathology_combinations_by_full_image": {
+        "BENIGN": 481,
+        "BENIGN + BENIGN_WITHOUT_CALLBACK": 2,
+        "BENIGN + MALIGNANT": 5,
+        "BENIGN_WITHOUT_CALLBACK": 235,
+        "BENIGN_WITHOUT_CALLBACK + MALIGNANT": 2,
+        "MALIGNANT": 502
+      }
+    },
+    "calc_test": {
+      "annotation_rows": 326,
+      "people": 151,
+      "full_image_paths": 284,
+      "person_side_view_keys": 284,
+      "pathology_by_annotation": {
+        "BENIGN": 130,
+        "BENIGN_WITHOUT_CALLBACK": 67,
+        "MALIGNANT": 129
+      },
+      "pathology_combinations_by_full_image": {
+        "BENIGN": 120,
+        "BENIGN + MALIGNANT": 2,
+        "BENIGN_WITHOUT_CALLBACK": 45,
+        "MALIGNANT": 117
+      }
+    },
+    "mass": {
+      "annotation_rows": 1696,
+      "people": 892,
+      "full_image_paths": 1592,
+      "person_side_view_keys": 1592,
+      "pathology_by_annotation": {
+        "BENIGN": 771,
+        "BENIGN_WITHOUT_CALLBACK": 141,
+        "MALIGNANT": 784
+      },
+      "pathology_combinations_by_full_image": {
+        "BENIGN": 726,
+        "BENIGN + MALIGNANT": 8,
+        "BENIGN_WITHOUT_CALLBACK": 119,
+        "MALIGNANT": 739
+      }
+    },
+    "calc": {
+      "annotation_rows": 1872,
+      "people": 753,
+      "full_image_paths": 1511,
+      "person_side_view_keys": 1511,
+      "pathology_by_annotation": {
+        "BENIGN": 658,
+        "BENIGN_WITHOUT_CALLBACK": 541,
+        "MALIGNANT": 673
+      },
+      "pathology_combinations_by_full_image": {
+        "BENIGN": 601,
+        "BENIGN + BENIGN_WITHOUT_CALLBACK": 2,
+        "BENIGN + MALIGNANT": 7,
+        "BENIGN_WITHOUT_CALLBACK": 280,
+        "BENIGN_WITHOUT_CALLBACK + MALIGNANT": 2,
+        "MALIGNANT": 619
+      }
+    },
+    "total": {
+      "annotation_rows": 3568,
+      "people": 1566,
+      "full_image_paths": 3103,
+      "person_side_view_keys": 3032,
+      "pathology_by_annotation": {
+        "BENIGN": 1429,
+        "BENIGN_WITHOUT_CALLBACK": 682,
+        "MALIGNANT": 1457
+      },
+      "pathology_combinations_by_full_image": {
+        "BENIGN": 1327,
+        "BENIGN + BENIGN_WITHOUT_CALLBACK": 2,
+        "BENIGN + MALIGNANT": 15,
+        "BENIGN_WITHOUT_CALLBACK": 399,
+        "BENIGN_WITHOUT_CALLBACK + MALIGNANT": 2,
+        "MALIGNANT": 1358
+      }
+    },
+    "train": {
+      "annotation_rows": 2864,
+      "people": 1248,
+      "full_image_paths": 2458,
+      "person_side_view_keys": 2420,
+      "pathology_by_annotation": {
+        "BENIGN": 1105,
+        "BENIGN_WITHOUT_CALLBACK": 578,
+        "MALIGNANT": 1181
+      },
+      "pathology_combinations_by_full_image": {
+        "BENIGN": 1025,
+        "BENIGN + BENIGN_WITHOUT_CALLBACK": 2,
+        "BENIGN + MALIGNANT": 11,
+        "BENIGN_WITHOUT_CALLBACK": 320,
+        "BENIGN_WITHOUT_CALLBACK + MALIGNANT": 2,
+        "MALIGNANT": 1098
+      }
+    },
+    "test": {
+      "annotation_rows": 704,
+      "people": 349,
+      "full_image_paths": 645,
+      "person_side_view_keys": 641,
+      "pathology_by_annotation": {
+        "BENIGN": 324,
+        "BENIGN_WITHOUT_CALLBACK": 104,
+        "MALIGNANT": 276
+      },
+      "pathology_combinations_by_full_image": {
+        "BENIGN": 302,
+        "BENIGN + MALIGNANT": 4,
+        "BENIGN_WITHOUT_CALLBACK": 79,
+        "MALIGNANT": 260
+      }
+    }
+  },
+  "mass_competing_label_definitions": {
+    "entire_mass": {
+      "assess_frequency": {
+        "0": 162,
+        "1": 3,
+        "2": 62,
+        "3": 325,
+        "4": 679,
+        "5": 361
+      },
+      "max_assessment_thresholds": {
+        "1": {
+          "positive": 1430,
+          "negative": 162,
+          "pathology_confusion": {
+            "TP": 725,
+            "FP": 705,
+            "FN": 22,
+            "TN": 140
+          }
+        },
+        "2": {
+          "positive": 1427,
+          "negative": 165,
+          "pathology_confusion": {
+            "TP": 722,
+            "FP": 705,
+            "FN": 25,
+            "TN": 140
+          }
+        },
+        "3": {
+          "positive": 1365,
+          "negative": 227,
+          "pathology_confusion": {
+            "TP": 721,
+            "FP": 644,
+            "FN": 26,
+            "TN": 201
+          }
+        },
+        "4": {
+          "positive": 1040,
+          "negative": 552,
+          "pathology_confusion": {
+            "TP": 676,
+            "FP": 364,
+            "FN": 71,
+            "TN": 481
+          }
+        },
+        "5": {
+          "positive": 361,
+          "negative": 1231,
+          "pathology_confusion": {
+            "TP": 350,
+            "FP": 11,
+            "FN": 397,
+            "TN": 834
+          }
+        }
+      },
+      "ordinal_max_assessment_AUC_vs_pathology": 0.832751914957661,
+      "any_malignant_pathology": 747,
+      "negative_for_malignant_pathology": 845
+    },
+    "mass_views_other_than_no_callback_only": {
+      "assess_frequency": {
+        "0": 162,
+        "1": 3,
+        "2": 20,
+        "3": 262,
+        "4": 667,
+        "5": 359
+      },
+      "max_assessment_thresholds": {
+        "1": {
+          "positive": 1311,
+          "negative": 162,
+          "pathology_confusion": {
+            "TP": 725,
+            "FP": 586,
+            "FN": 22,
+            "TN": 140
+          }
+        },
+        "2": {
+          "positive": 1308,
+          "negative": 165,
+          "pathology_confusion": {
+            "TP": 722,
+            "FP": 586,
+            "FN": 25,
+            "TN": 140
+          }
+        },
+        "3": {
+          "positive": 1288,
+          "negative": 185,
+          "pathology_confusion": {
+            "TP": 721,
+            "FP": 567,
+            "FN": 26,
+            "TN": 159
+          }
+        },
+        "4": {
+          "positive": 1026,
+          "negative": 447,
+          "pathology_confusion": {
+            "TP": 676,
+            "FP": 350,
+            "FN": 71,
+            "TN": 376
+          }
+        },
+        "5": {
+          "positive": 359,
+          "negative": 1114,
+          "pathology_confusion": {
+            "TP": 350,
+            "FP": 9,
+            "FN": 397,
+            "TN": 717
+          }
+        }
+      },
+      "ordinal_max_assessment_AUC_vs_pathology": 0.8202341044619248,
+      "any_malignant_pathology": 747,
+      "negative_for_malignant_pathology": 726
+    },
+    "mass_views_other_than_mixed_benign_malignant": {
+      "assess_frequency": {
+        "0": 162,
+        "1": 3,
+        "2": 62,
+        "3": 325,
+        "4": 675,
+        "5": 357
+      },
+      "max_assessment_thresholds": {
+        "1": {
+          "positive": 1422,
+          "negative": 162,
+          "pathology_confusion": {
+            "TP": 717,
+            "FP": 705,
+            "FN": 22,
+            "TN": 140
+          }
+        },
+        "2": {
+          "positive": 1419,
+          "negative": 165,
+          "pathology_confusion": {
+            "TP": 714,
+            "FP": 705,
+            "FN": 25,
+            "TN": 140
+          }
+        },
+        "3": {
+          "positive": 1357,
+          "negative": 227,
+          "pathology_confusion": {
+            "TP": 713,
+            "FP": 644,
+            "FN": 26,
+            "TN": 201
+          }
+        },
+        "4": {
+          "positive": 1032,
+          "negative": 552,
+          "pathology_confusion": {
+            "TP": 668,
+            "FP": 364,
+            "FN": 71,
+            "TN": 481
+          }
+        },
+        "5": {
+          "positive": 357,
+          "negative": 1227,
+          "pathology_confusion": {
+            "TP": 346,
+            "FP": 11,
+            "FN": 393,
+            "TN": 834
+          }
+        }
+      },
+      "ordinal_max_assessment_AUC_vs_pathology": 0.832177658918577,
+      "any_malignant_pathology": 739,
+      "negative_for_malignant_pathology": 845
+    }
+  },
+  "aggregate_checks": {
+    "published_mass_counts_benign_malignant": [
+      227,
+      1365
+    ],
+    "published_counts_match_full_mammograms": true,
+    "thresholds_recreating_both_published_counts": [
+      "3"
+    ],
+    "reported_minus_any_malignant_pathology": 618,
+    "candidate_assessment_3_vs_pathology_disagreement": [
+      670,
+      1592,
+      0.42085427135678394
+    ],
+    "positive_fraction": {
+      "reported": 0.8574120603015075,
+      "any_malignant_pathology": 0.4692211055276382,
+      "reported_augmentation_arithmetic": 0.5005500550055005,
+      "hypothetical_same_augmentation_with_archive_targets": 0.12841670964414648
+    }
+  },
+  "mass_full_images_positive_if_other_pathology_rollups": {
+    "mass_only": {
+      "same_view": 747,
+      "same_breast": 748,
+      "same_person": 775
+    },
+    "all_mass_and_calc": {
+      "same_view": 761,
+      "same_breast": 762,
+      "same_person": 812
+    }
+  },
+  "split_overlap_counts": {
+    "mass_train/mass_test": {
+      "people": 0,
+      "person_side_view_keys": 0
+    },
+    "calc_train/calc_test": {
+      "people": 0,
+      "person_side_view_keys": 0
+    },
+    "mass_train/calc_test": {
+      "people": 13,
+      "person_side_view_keys": 15
+    },
+    "calc_train/mass_test": {
+      "people": 18,
+      "person_side_view_keys": 14
+    },
+    "train/test": {
+      "people": 31,
+      "person_side_view_keys": 29
+    },
+    "mass/calc": {
+      "people": 79,
+      "person_side_view_keys": 71
+    }
+  },
+  "published_performance": {
+    "article_HTML": {
+      "url": "https://castjournals.cast.org.cn/joweb/ljjydxxb/CN/1322934488413646862",
+      "bytes": 402697,
+      "sha256": "9a2ed6d52131f39be03a9735563fda908bc755d9bd36f627ade8e7c19f2a5665"
+    },
+    "Table1": {
+      "1": {
+        "dataset": "CBIS-DSM",
+        "model": "模型一",
+        "accuracy": "0.92",
+        "precision": "0.91",
+        "sensitivity": "0.91",
+        "F1": "0.91",
+        "AUC": "0.98"
+      },
+      "2": {
+        "dataset": "DW-CBMD",
+        "model": "模型一",
+        "accuracy": "0.50",
+        "precision": "0.54",
+        "sensitivity": "0.52",
+        "F1": "0.52",
+        "AUC": "0.51"
+      },
+      "3": {
+        "dataset": "WL-CBMD",
+        "model": "模型一",
+        "accuracy": "0.51",
+        "precision": "0.53",
+        "sensitivity": "0.52",
+        "F1": "0.52",
+        "AUC": "0.52"
+      },
+      "4": {
+        "dataset": "DW-CBMD",
+        "model": "模型二",
+        "accuracy": "0.77",
+        "precision": "0.79",
+        "sensitivity": "0.77",
+        "F1": "0.76",
+        "AUC": "0.75"
+      },
+      "5": {
+        "dataset": "WL-CBMD",
+        "model": "模型三",
+        "accuracy": "0.80",
+        "precision": "0.82",
+        "sensitivity": "0.80",
+        "F1": "0.80",
+        "AUC": "0.89"
+      }
+    },
+    "Table2": {
+      "1": {
+        "method": "公开数据集组图像训练",
+        "accuracy": "0.8486",
+        "F1": "0.8473"
+      },
+      "2": {
+        "method": "公开数据集组图像增强",
+        "accuracy": "0.8881",
+        "F1": "0.8864"
+      },
+      "3": {
+        "method": "二阶段迁移学习",
+        "accuracy": "0.9202",
+        "F1": "0.9197"
+      },
+      "4": {
+        "method": "DW-CBMD组图像训练",
+        "accuracy": "0.7541",
+        "F1": "0.7520"
+      },
+      "5": {
+        "method": "DW-CBMD组图像增强",
+        "accuracy": "0.7564",
+        "F1": "0.7531"
+      },
+      "6": {
+        "method": "二阶段迁移学习",
+        "accuracy": "0.7701",
+        "F1": "0.7664"
+      },
+      "7": {
+        "method": "WL-CBMD组图像训练",
+        "accuracy": "0.7912",
+        "F1": "0.7833"
+      },
+      "8": {
+        "method": "WL-CBMD组图像增强",
+        "accuracy": "0.8045",
+        "F1": "0.8008"
+      },
+      "9": {
+        "method": "二阶段迁移学习",
+        "accuracy": "0.8090",
+        "F1": "0.8073"
+      }
+    },
+    "AUC_displayed_deltas": {
+      "fixed_model_one_WL_minus_DW": "0.01",
+      "DW_model_two_minus_one": "0.24",
+      "model_three_WL_minus_model_two_DW": "0.14",
+      "model_three_WL_minus_model_one_DW": "0.38"
+    },
+    "single_raw_accuracy_compatible_results_n_at_most_214": {
+      "4": [
+        [
+          46,
+          61
+        ],
+        [
+          92,
+          122
+        ],
+        [
+          138,
+          183
+        ]
+      ],
+      "5": [
+        [
+          59,
+          78
+        ],
+        [
+          118,
+          156
+        ]
+      ],
+      "6": [
+        [
+          67,
+          87
+        ],
+        [
+          134,
+          174
+        ],
+        [
+          144,
+          187
+        ]
+      ],
+      "7": [
+        [
+          72,
+          91
+        ],
+        [
+          144,
+          182
+        ]
+      ],
+      "8": [
+        [
+          107,
+          133
+        ],
+        [
+          144,
+          179
+        ]
+      ],
+      "9": [
+        [
+          72,
+          89
+        ],
+        [
+          144,
+          178
+        ],
+        [
+          161,
+          199
+        ]
+      ]
+    },
+    "common_raw_accuracy_denominator_capacity": {
+      "DW": [],
+      "WL": []
+    }
+  }
+}
