@@ -8,6 +8,7 @@
 | [中国多癌种早检验证](mced-validation/report-zh.md) | PanSeer 正文与随刊程序阈值造成两个留出分类不同；THUNDER 置信区间和女性分母按原表复算。 |
 | [多系统萎缩补表与脑库](msa-provenance/report-zh.md) | 补表均值超出印刷范围；由脑库复算年龄差及单项 AUC，区分诊断阈值与抽样。 |
 | [髓样甲状腺癌 TNXB 生存](mtc-srfs-tnxb-audit/REPORT.md) | 公开时长重建图 6d 的曲线但检验 P 不同；原表分型中两格沿用相邻分型计数。 |
+| [子宫内膜癌公共表达谱系](endometrial-sources/README.md) | 国内原刊对照范围纳入一例癌、漏一对照；混池单位与病例人数分开，另核癌患者增生及提交批次。 |
 
 ## 证据边界
 
