@@ -1,0 +1,1236 @@
+{
+  "doi": "10.1186/s40035-026-00603-y",
+  "main_text": "https://link.springer.com/article/10.1186/s40035-026-00603-y",
+  "method_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853813/#Sec22",
+  "sources": {
+    "S3": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853813.1/40035_2026_603_MOESM2_ESM.csv",
+      "sha256": "bbba906ed7150f24d01c65fc2ef1ecbb07d9e76dba097729e1f83405221989c1",
+      "bytes": 1797
+    },
+    "S4": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853813.1/40035_2026_603_MOESM3_ESM.xlsx",
+      "sha256": "1b99c64f74c17490328d9c8338c251d93c398269f055782697174626caa93775",
+      "bytes": 17662
+    },
+    "S5": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853813.1/40035_2026_603_MOESM4_ESM.xlsx",
+      "sha256": "df4cc1db91440d395a72dfa3b380620eb3c485bdeaaf29f9c1ffd414aa521d98",
+      "bytes": 85046
+    }
+  },
+  "test": "Within the same predictor, a single common null distribution of maximum statistics makes P_FWER a non-increasing function of observed test strength; Table S4 ranks by abs(R), also testing the signed ranking separately; Table S5 by F.",
+  "alpha_strict": "0.05",
+  "synthetic_controls": {
+    "shared_maxima_count": 1000,
+    "negative_control_pairs": 21,
+    "negative_control_inversions": 0,
+    "swapped_neighboring_labels_inversions": 1
+  },
+  "s3_coefficients_control": {
+    "GC": {
+      "regions": 6,
+      "paired": 15,
+      "inversions": 0
+    },
+    "EP": {
+      "regions": 4,
+      "paired": 6,
+      "inversions": 0
+    },
+    "VS": {
+      "regions": 2,
+      "paired": 0,
+      "inversions": 0
+    },
+    "PS": {
+      "regions": 13,
+      "paired": 78,
+      "inversions": 0
+    },
+    "SE": {
+      "regions": 2,
+      "paired": 1,
+      "inversions": 0
+    },
+    "WO": {
+      "regions": 5,
+      "paired": 10,
+      "inversions": 0
+    },
+    "Slope GC": {
+      "regions": 2,
+      "paired": 1,
+      "inversions": 0
+    },
+    "Slope EP": {
+      "regions": 4,
+      "paired": 6,
+      "inversions": 0
+    },
+    "Slope VS": {
+      "regions": 0,
+      "paired": 0,
+      "inversions": 0
+    },
+    "Slope PS": {
+      "regions": 17,
+      "paired": 128,
+      "inversions": 0
+    },
+    "Slope SE": {
+      "regions": 6,
+      "paired": 15,
+      "inversions": 0
+    },
+    "Slope WO": {
+      "regions": 2,
+      "paired": 1,
+      "inversions": 0
+    }
+  },
+  "tables": {
+    "S4": {
+      "summary": {
+        "rows": 312,
+        "pairwise_checks": 16068,
+        "p_fwer_inversions": 280,
+        "p_raw_inversions": 0,
+        "p_fwer_gap_at_least_point01": 24,
+        "p_fwer_min_rows_removed_to_restore_order": 89,
+        "p_fwer_below_raw": 193,
+        "p_fwer_outside_permutation_grid": 0,
+        "crossing_significance_threshold": 0,
+        "significant_p_fwer": 22,
+        "significant_p_raw": 22,
+        "significant_holm_from_raw": 0,
+        "families_with_inversions": 3
+      },
+      "families": {
+        "Global AD": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 78,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": 5257,
+          "p_fwer_gap_at_least_point01": 0,
+          "p_fwer_min_rows_removed_to_restore_order": 27,
+          "p_fwer_below_raw": 1,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 7,
+          "significant_p_raw": 8,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.031180224100742487",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus1_R",
+                "xlsx_row": 89,
+                "statistic": "-0.14575313679527344",
+                "p_raw": "0.073179088655345226",
+                "p_fwer": "0.078"
+              },
+              "more_extreme": {
+                "region": "L.entorhinal",
+                "xlsx_row": 5,
+                "statistic": "-0.147364588918065",
+                "p_raw": "0.070026482981047744",
+                "p_fwer": "0.087999999999999995"
+              },
+              "p_increase": "0.009999999999999995"
+            },
+            {
+              "less_extreme": {
+                "region": "L.thalamus",
+                "xlsx_row": 40,
+                "statistic": "-0.13213729641017",
+                "p_raw": "0.10463779387358263",
+                "p_fwer": "0.106"
+              },
+              "more_extreme": {
+                "region": "R.cuneus",
+                "xlsx_row": 43,
+                "statistic": "-0.13224306443468495",
+                "p_raw": "0.10435785180768686",
+                "p_fwer": "0.115"
+              },
+              "p_increase": "0.009"
+            },
+            {
+              "less_extreme": {
+                "region": "L.cMidFront",
+                "xlsx_row": 3,
+                "statistic": "-0.076475925047492746",
+                "p_raw": "0.34904280572419499",
+                "p_fwer": "0.35499999999999998"
+              },
+              "more_extreme": {
+                "region": "L.IsthmusCingulate",
+                "xlsx_row": 9,
+                "statistic": "-0.077466536284179238",
+                "p_raw": "0.34281699509243646",
+                "p_fwer": "0.36299999999999999"
+              },
+              "p_increase": "0.00800000000000001"
+            }
+          ]
+        },
+        "Amyloid level": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 132,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": 5192,
+          "p_fwer_gap_at_least_point01": 7,
+          "p_fwer_min_rows_removed_to_restore_order": 35,
+          "p_fwer_below_raw": 103,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 0,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.08384603430737822",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "Cerebelum_3_R",
+                "xlsx_row": 197,
+                "statistic": "-0.11372356869622055",
+                "p_raw": "0.16300549021505262",
+                "p_fwer": "0.13700000000000001"
+              },
+              "more_extreme": {
+                "region": "L.putamen",
+                "xlsx_row": 143,
+                "statistic": "-0.11391169819956937",
+                "p_raw": "0.1623061779101187",
+                "p_fwer": "0.159"
+              },
+              "p_increase": "0.02199999999999999"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_3_R",
+                "xlsx_row": 197,
+                "statistic": "-0.11372356869622055",
+                "p_raw": "0.16300549021505262",
+                "p_fwer": "0.13700000000000001"
+              },
+              "more_extreme": {
+                "region": "R.putamen",
+                "xlsx_row": 182,
+                "statistic": "-0.11401343672418371",
+                "p_raw": "0.16192893184064705",
+                "p_fwer": "0.156"
+              },
+              "p_increase": "0.01899999999999999"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus1_R",
+                "xlsx_row": 193,
+                "statistic": "-0.10302100134293213",
+                "p_raw": "0.20658674602362714",
+                "p_fwer": "0.182"
+              },
+              "more_extreme": {
+                "region": "R.Hippo",
+                "xlsx_row": 180,
+                "statistic": "-0.10512704952542595",
+                "p_raw": "0.19740889332988232",
+                "p_fwer": "0.20000000000000001"
+              },
+              "p_increase": "0.01800000000000001"
+            }
+          ]
+        },
+        "Tangle density": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 70,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": 5265,
+          "p_fwer_gap_at_least_point01": 17,
+          "p_fwer_min_rows_removed_to_restore_order": 27,
+          "p_fwer_below_raw": 89,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 15,
+          "significant_p_raw": 14,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.026776903339088273",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "R.cACC",
+                "xlsx_row": 249,
+                "statistic": "-0.10109519133413818",
+                "p_raw": "0.21524404874500525",
+                "p_fwer": "0.17699999999999999"
+              },
+              "more_extreme": {
+                "region": "R.transTemporal",
+                "xlsx_row": 278,
+                "statistic": "-0.10192843168316493",
+                "p_raw": "0.21146705371058405",
+                "p_fwer": "0.20799999999999999"
+              },
+              "p_increase": "0.03100000000000000"
+            },
+            {
+              "less_extreme": {
+                "region": "L.pars-orbitalis",
+                "xlsx_row": 226,
+                "statistic": "-0.095229561010155533",
+                "p_raw": "0.24319773015903401",
+                "p_fwer": "0.20000000000000001"
+              },
+              "more_extreme": {
+                "region": "R_STN",
+                "xlsx_row": 289,
+                "statistic": "-0.097322317263842759",
+                "p_raw": "0.23294808829369984",
+                "p_fwer": "0.223"
+              },
+              "p_increase": "0.02299999999999999"
+            },
+            {
+              "less_extreme": {
+                "region": "L.pars-orbitalis",
+                "xlsx_row": 226,
+                "statistic": "-0.095229561010155533",
+                "p_raw": "0.24319773015903401",
+                "p_fwer": "0.20000000000000001"
+              },
+              "more_extreme": {
+                "region": "R.rACC",
+                "xlsx_row": 272,
+                "statistic": "-0.097840109818580143",
+                "p_raw": "0.23045961702272033",
+                "p_fwer": "0.223"
+              },
+              "p_increase": "0.02299999999999999"
+            }
+          ]
+        }
+      }
+    },
+    "S5": {
+      "summary": {
+        "rows": 1352,
+        "pairwise_checks": 69628,
+        "p_fwer_inversions": 2475,
+        "p_raw_inversions": 0,
+        "p_fwer_gap_at_least_point01": 1166,
+        "p_fwer_min_rows_removed_to_restore_order": 469,
+        "p_fwer_below_raw": 782,
+        "p_fwer_outside_permutation_grid": 0,
+        "crossing_significance_threshold": 0,
+        "significant_p_fwer": 168,
+        "significant_p_raw": 174,
+        "significant_holm_from_raw": 32,
+        "families_with_inversions": 13
+      },
+      "families": {
+        "CERAD": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 37,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 5,
+          "p_fwer_min_rows_removed_to_restore_order": 25,
+          "p_fwer_below_raw": 86,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 0,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.066758528832390474",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "L.SupTemp",
+                "xlsx_row": 29,
+                "statistic": "0.8652764937448455",
+                "p_raw": "0.46132124628528026",
+                "p_fwer": "0.45900000000000002"
+              },
+              "more_extreme": {
+                "region": "L.insula",
+                "xlsx_row": 32,
+                "statistic": "0.87156999628796017",
+                "p_raw": "0.45805758278217723",
+                "p_fwer": "0.47599999999999998"
+              },
+              "p_increase": "0.01699999999999996"
+            },
+            {
+              "less_extreme": {
+                "region": "L.cACC",
+                "xlsx_row": 2,
+                "statistic": "0.64157555298165048",
+                "p_raw": "0.58978553272075251",
+                "p_fwer": "0.57899999999999996"
+              },
+              "more_extreme": {
+                "region": "R.precuneus",
+                "xlsx_row": 63,
+                "statistic": "0.65159516444025622",
+                "p_raw": "0.58351919904885485",
+                "p_fwer": "0.59399999999999997"
+              },
+              "p_increase": "0.01500000000000001"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus1_L",
+                "xlsx_row": 88,
+                "statistic": "0.5923372606176569",
+                "p_raw": "0.62124339453043553",
+                "p_fwer": "0.61699999999999999"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_7b_L",
+                "xlsx_row": 98,
+                "statistic": "0.59621692814544403",
+                "p_raw": "0.61872545917791988",
+                "p_fwer": "0.628"
+              },
+              "p_increase": "0.01100000000000001"
+            }
+          ]
+        },
+        "Braak": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 201,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 66,
+          "p_fwer_min_rows_removed_to_restore_order": 42,
+          "p_fwer_below_raw": 75,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 14,
+          "significant_p_raw": 14,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.0064016235381688753",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "R.precuneus",
+                "xlsx_row": 167,
+                "statistic": "2.6287665747847426",
+                "p_raw": "0.076464016657797368",
+                "p_fwer": "0.050999999999999997"
+              },
+              "more_extreme": {
+                "region": "R.pars-triangularis",
+                "xlsx_row": 162,
+                "statistic": "2.6624496677279779",
+                "p_raw": "0.074040079351773008",
+                "p_fwer": "0.078"
+              },
+              "p_increase": "0.027000000000000003"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus1_R",
+                "xlsx_row": 193,
+                "statistic": "2.3726627632119444",
+                "p_raw": "0.097742721478310049",
+                "p_fwer": "0.079000000000000001"
+              },
+              "more_extreme": {
+                "region": "R.MedOFC",
+                "xlsx_row": 156,
+                "statistic": "2.394094475017511",
+                "p_raw": "0.095751179806062958",
+                "p_fwer": "0.10100000000000001"
+              },
+              "p_increase": "0.022000000000000009"
+            },
+            {
+              "less_extreme": {
+                "region": "L.ParaHipp",
+                "xlsx_row": 119,
+                "statistic": "2.5066890458171902",
+                "p_raw": "0.085946278636335707",
+                "p_fwer": "0.063"
+              },
+              "more_extreme": {
+                "region": "R.InfTemp",
+                "xlsx_row": 151,
+                "statistic": "2.5420333027019306",
+                "p_raw": "0.083084014684784921",
+                "p_fwer": "0.085000000000000006"
+              },
+              "p_increase": "0.022000000000000006"
+            }
+          ]
+        },
+        "Lewy bodies": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 727,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 497,
+          "p_fwer_min_rows_removed_to_restore_order": 53,
+          "p_fwer_below_raw": 71,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 0,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.61630610678349251",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus2_L",
+                "xlsx_row": 298,
+                "statistic": "0.20840458430117803",
+                "p_raw": "0.89040644384228629",
+                "p_fwer": "0.76700000000000002"
+              },
+              "more_extreme": {
+                "region": "R.lingual",
+                "xlsx_row": 259,
+                "statistic": "0.21005652410877063",
+                "p_raw": "0.88926293244520171",
+                "p_fwer": "0.89400000000000002"
+              },
+              "p_increase": "0.12700000000000000"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus2_L",
+                "xlsx_row": 298,
+                "statistic": "0.20840458430117803",
+                "p_raw": "0.89040644384228629",
+                "p_fwer": "0.76700000000000002"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_4_5_R",
+                "xlsx_row": 303,
+                "statistic": "0.23623826570823225",
+                "p_raw": "0.87094560792696585",
+                "p_fwer": "0.872"
+              },
+              "p_increase": "0.10499999999999998"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus1_R",
+                "xlsx_row": 297,
+                "statistic": "0.20705092421951449",
+                "p_raw": "0.89134225818834945",
+                "p_fwer": "0.79100000000000004"
+              },
+              "more_extreme": {
+                "region": "R.lingual",
+                "xlsx_row": 259,
+                "statistic": "0.21005652410877063",
+                "p_raw": "0.88926293244520171",
+                "p_fwer": "0.89400000000000002"
+              },
+              "p_increase": "0.10299999999999998"
+            }
+          ]
+        },
+        "TDP-43": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 76,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 13,
+          "p_fwer_min_rows_removed_to_restore_order": 27,
+          "p_fwer_below_raw": 79,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 0,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.058972860485557943",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "R.transTemporal",
+                "xlsx_row": 382,
+                "statistic": "0.61644827276523317",
+                "p_raw": "0.60570289905632224",
+                "p_fwer": "0.59399999999999997"
+              },
+              "more_extreme": {
+                "region": "L_RedNucleus",
+                "xlsx_row": 394,
+                "statistic": "0.62283572242376251",
+                "p_raw": "0.60162943349805931",
+                "p_fwer": "0.61499999999999999"
+              },
+              "p_increase": "0.02100000000000002"
+            },
+            {
+              "less_extreme": {
+                "region": "L.transTemp",
+                "xlsx_row": 343,
+                "statistic": "0.68694135703374704",
+                "p_raw": "0.56178831918326533",
+                "p_fwer": "0.54900000000000004"
+              },
+              "more_extreme": {
+                "region": "L.MidTemp",
+                "xlsx_row": 326,
+                "statistic": "0.70268008184511022",
+                "p_raw": "0.55230254150612779",
+                "p_fwer": "0.56999999999999995"
+              },
+              "p_increase": "0.02099999999999991"
+            },
+            {
+              "less_extreme": {
+                "region": "L.pars-orbitalis",
+                "xlsx_row": 330,
+                "statistic": "0.42087518845474825",
+                "p_raw": "0.73836836907385872",
+                "p_fwer": "0.72799999999999998"
+              },
+              "more_extreme": {
+                "region": "R.MidTrmp",
+                "xlsx_row": 365,
+                "statistic": "0.42164024712801046",
+                "p_raw": "0.73782467707577581",
+                "p_fwer": "0.745"
+              },
+              "p_increase": "0.01700000000000002"
+            }
+          ]
+        },
+        "Hipp. sclerosis": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 283,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 221,
+          "p_fwer_min_rows_removed_to_restore_order": 52,
+          "p_fwer_below_raw": 70,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 11,
+          "significant_p_raw": 12,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.033951948904421249",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus2_L",
+                "xlsx_row": 506,
+                "statistic": "0.62007630780557088",
+                "p_raw": "0.43262495195720541",
+                "p_fwer": "0.224"
+              },
+              "more_extreme": {
+                "region": "L.rACC",
+                "xlsx_row": 441,
+                "statistic": "0.64639043014399633",
+                "p_raw": "0.42305070613786466",
+                "p_fwer": "0.439"
+              },
+              "p_increase": "0.215"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus2_L",
+                "xlsx_row": 506,
+                "statistic": "0.62007630780557088",
+                "p_raw": "0.43262495195720541",
+                "p_fwer": "0.224"
+              },
+              "more_extreme": {
+                "region": "L.paracentral",
+                "xlsx_row": 432,
+                "statistic": "0.65866136817235188",
+                "p_raw": "0.41869513271160441",
+                "p_fwer": "0.435"
+              },
+              "p_increase": "0.211"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus2_L",
+                "xlsx_row": 506,
+                "statistic": "0.62007630780557088",
+                "p_raw": "0.43262495195720541",
+                "p_fwer": "0.224"
+              },
+              "more_extreme": {
+                "region": "L.Hippo",
+                "xlsx_row": 453,
+                "statistic": "0.63284351117579574",
+                "p_raw": "0.4279390369916497",
+                "p_fwer": "0.42299999999999999"
+              },
+              "p_increase": "0.19899999999999999"
+            }
+          ]
+        },
+        "Arteriolosclerosis": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 107,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 57,
+          "p_fwer_min_rows_removed_to_restore_order": 37,
+          "p_fwer_below_raw": 88,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 0,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.32391261353269596",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "R.SupPar",
+                "xlsx_row": 587,
+                "statistic": "0.94917995397645505",
+                "p_raw": "0.41936687456068422",
+                "p_fwer": "0.34300000000000003"
+              },
+              "more_extreme": {
+                "region": "R.thalamus",
+                "xlsx_row": 599,
+                "statistic": "0.96146866613239823",
+                "p_raw": "0.41350153679284984",
+                "p_fwer": "0.40500000000000003"
+              },
+              "p_increase": "0.06200000000000000"
+            },
+            {
+              "less_extreme": {
+                "region": "R.precuneus",
+                "xlsx_row": 583,
+                "statistic": "0.89822411860291473",
+                "p_raw": "0.44444638785882051",
+                "p_fwer": "0.375"
+              },
+              "more_extreme": {
+                "region": "L.thalamus",
+                "xlsx_row": 560,
+                "statistic": "0.89978619420133998",
+                "p_raw": "0.44365925269149753",
+                "p_fwer": "0.42799999999999999"
+              },
+              "p_increase": "0.05299999999999999"
+            },
+            {
+              "less_extreme": {
+                "region": "R.SupPar",
+                "xlsx_row": 587,
+                "statistic": "0.94917995397645505",
+                "p_raw": "0.41936687456068422",
+                "p_fwer": "0.34300000000000003"
+              },
+              "more_extreme": {
+                "region": "L.caudate",
+                "xlsx_row": 556,
+                "statistic": "0.96415273067945906",
+                "p_raw": "0.41222981678235349",
+                "p_fwer": "0.39300000000000002"
+              },
+              "p_increase": "0.04999999999999999"
+            }
+          ]
+        },
+        "Amyloid Angiopathy": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 247,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 43,
+          "p_fwer_min_rows_removed_to_restore_order": 43,
+          "p_fwer_below_raw": 41,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 0,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.44136249625454493",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "L.transTemp",
+                "xlsx_row": 655,
+                "statistic": "0.67570221521548013",
+                "p_raw": "0.56863432095104982",
+                "p_fwer": "0.54500000000000004"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_Crus1_R",
+                "xlsx_row": 713,
+                "statistic": "0.68192028524473869",
+                "p_raw": "0.56483936021804015",
+                "p_fwer": "0.60699999999999998"
+              },
+              "p_increase": "0.06199999999999994"
+            },
+            {
+              "less_extreme": {
+                "region": "R.transTemporal",
+                "xlsx_row": 694,
+                "statistic": "0.66817341173333811",
+                "p_raw": "0.57325368377422414",
+                "p_fwer": "0.54700000000000004"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_Crus1_R",
+                "xlsx_row": 713,
+                "statistic": "0.68192028524473869",
+                "p_raw": "0.56483936021804015",
+                "p_fwer": "0.60699999999999998"
+              },
+              "p_increase": "0.05999999999999994"
+            },
+            {
+              "less_extreme": {
+                "region": "R.rACC",
+                "xlsx_row": 688,
+                "statistic": "0.67470420243783169",
+                "p_raw": "0.56924512307704478",
+                "p_fwer": "0.55500000000000005"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_Crus1_R",
+                "xlsx_row": 713,
+                "statistic": "0.68192028524473869",
+                "p_raw": "0.56483936021804015",
+                "p_fwer": "0.60699999999999998"
+              },
+              "p_increase": "0.05199999999999993"
+            }
+          ]
+        },
+        "Atherosclerosis": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 175,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 1,
+          "p_fwer_min_rows_removed_to_restore_order": 30,
+          "p_fwer_below_raw": 68,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 45,
+          "significant_p_raw": 48,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.0058246867897976109",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "L.amygdala",
+                "xlsx_row": 762,
+                "statistic": "1.9221219425544016",
+                "p_raw": "0.12984194925350451",
+                "p_fwer": "0.126"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_9_L",
+                "xlsx_row": 830,
+                "statistic": "1.9406427571876645",
+                "p_raw": "0.1268875786922293",
+                "p_fwer": "0.13600000000000001"
+              },
+              "p_increase": "0.01000000000000001"
+            },
+            {
+              "less_extreme": {
+                "region": "L.lingual",
+                "xlsx_row": 740,
+                "statistic": "1.6274932426895563",
+                "p_raw": "0.18680464401732377",
+                "p_fwer": "0.17799999999999999"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_6_L",
+                "xlsx_row": 824,
+                "statistic": "1.6371660852773524",
+                "p_raw": "0.18460236168583999",
+                "p_fwer": "0.186"
+              },
+              "p_increase": "0.00800000000000001"
+            },
+            {
+              "less_extreme": {
+                "region": "R.entorhinal",
+                "xlsx_row": 772,
+                "statistic": "1.844496542721068",
+                "p_raw": "0.14296665397276739",
+                "p_fwer": "0.14399999999999999"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_6_R",
+                "xlsx_row": 825,
+                "statistic": "1.8628146990456655",
+                "p_raw": "0.13975826591382848",
+                "p_fwer": "0.151"
+              },
+              "p_increase": "0.00700000000000001"
+            }
+          ]
+        },
+        "Infarcts": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 90,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 2,
+          "p_fwer_min_rows_removed_to_restore_order": 34,
+          "p_fwer_below_raw": 10,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 0,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.05131224754056761",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "L.transTemp",
+                "xlsx_row": 863,
+                "statistic": "1.9882441826003208",
+                "p_raw": "0.16120029038723516",
+                "p_fwer": "0.157"
+              },
+              "more_extreme": {
+                "region": "R.parahippocampal",
+                "xlsx_row": 886,
+                "statistic": "2.0071845211450268",
+                "p_raw": "0.15923563376004346",
+                "p_fwer": "0.16800000000000001"
+              },
+              "p_increase": "0.01100000000000001"
+            },
+            {
+              "less_extreme": {
+                "region": "L.entorhinal",
+                "xlsx_row": 837,
+                "statistic": "1.6620716799351107",
+                "p_raw": "0.19988868731336507",
+                "p_fwer": "0.20999999999999999"
+              },
+              "more_extreme": {
+                "region": "R.amygdala",
+                "xlsx_row": 905,
+                "statistic": "1.669403982492458",
+                "p_raw": "0.19890653689444715",
+                "p_fwer": "0.22"
+              },
+              "p_increase": "0.01000000000000001"
+            },
+            {
+              "less_extreme": {
+                "region": "R.pars-orbitalis",
+                "xlsx_row": 889,
+                "statistic": "2.2849641182099418",
+                "p_raw": "0.13335267500042736",
+                "p_fwer": "0.13600000000000001"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_7b_R",
+                "xlsx_row": 931,
+                "statistic": "2.3199411443294538",
+                "p_raw": "0.1304464241011617",
+                "p_fwer": "0.14499999999999999"
+              },
+              "p_increase": "0.00899999999999998"
+            }
+          ]
+        },
+        "sex": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 100,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 21,
+          "p_fwer_min_rows_removed_to_restore_order": 29,
+          "p_fwer_below_raw": 59,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 0,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.06914488893617067",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "L.putamen",
+                "xlsx_row": 975,
+                "statistic": "2.1659358690572805",
+                "p_raw": "0.14380649943185686",
+                "p_fwer": "0.13100000000000001"
+              },
+              "more_extreme": {
+                "region": "L.thalamus",
+                "xlsx_row": 976,
+                "statistic": "2.2297995143345792",
+                "p_raw": "0.1380864231886435",
+                "p_fwer": "0.152"
+              },
+              "p_increase": "0.02099999999999999"
+            },
+            {
+              "less_extreme": {
+                "region": "R.precuneus",
+                "xlsx_row": 999,
+                "statistic": "0.68995462032802879",
+                "p_raw": "0.40788617582548026",
+                "p_fwer": "0.39900000000000002"
+              },
+              "more_extreme": {
+                "region": "L.transTemp",
+                "xlsx_row": 967,
+                "statistic": "0.70988828088907474",
+                "p_raw": "0.40121474644719146",
+                "p_fwer": "0.41899999999999998"
+              },
+              "p_increase": "0.01999999999999996"
+            },
+            {
+              "less_extreme": {
+                "region": "L.SupPar",
+                "xlsx_row": 964,
+                "statistic": "1.0345248872547363",
+                "p_raw": "0.31121498249235835",
+                "p_fwer": "0.28499999999999998"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_4_5_L",
+                "xlsx_row": 1030,
+                "statistic": "1.0565580599937416",
+                "p_raw": "0.30614010993956131",
+                "p_fwer": "0.30399999999999999"
+              },
+              "p_increase": "0.01900000000000001"
+            }
+          ]
+        },
+        "age": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 91,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 0,
+          "p_fwer_min_rows_removed_to_restore_order": 19,
+          "p_fwer_below_raw": 20,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 98,
+          "significant_p_raw": 98,
+          "significant_holm_from_raw": 32,
+          "minimum_raw_p": "0.0001720403581271179",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "R.caudate",
+                "xlsx_row": 1115,
+                "statistic": "4.6232248984552946",
+                "p_raw": "0.033617809729510867",
+                "p_fwer": "0.029000000000000001"
+              },
+              "more_extreme": {
+                "region": "R.precuneus",
+                "xlsx_row": 1103,
+                "statistic": "4.9600478733292235",
+                "p_raw": "0.027869583046044158",
+                "p_fwer": "0.035999999999999997"
+              },
+              "p_increase": "0.006999999999999996"
+            },
+            {
+              "less_extreme": {
+                "region": "L.insula",
+                "xlsx_row": 1072,
+                "statistic": "5.0120517442502166",
+                "p_raw": "0.027079037669947546",
+                "p_fwer": "0.027"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_7b_L",
+                "xlsx_row": 1138,
+                "statistic": "5.028402531090145",
+                "p_raw": "0.026835394453739603",
+                "p_fwer": "0.033000000000000002"
+              },
+              "p_increase": "0.006000000000000002"
+            },
+            {
+              "less_extreme": {
+                "region": "L.SupFront",
+                "xlsx_row": 1067,
+                "statistic": "4.4894768708881569",
+                "p_raw": "0.036237491111695559",
+                "p_fwer": "0.029999999999999999"
+              },
+              "more_extreme": {
+                "region": "R.precuneus",
+                "xlsx_row": 1103,
+                "statistic": "4.9600478733292235",
+                "p_raw": "0.027869583046044158",
+                "p_fwer": "0.035999999999999997"
+              },
+              "p_increase": "0.005999999999999998"
+            }
+          ]
+        },
+        "education": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 282,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 224,
+          "p_fwer_min_rows_removed_to_restore_order": 51,
+          "p_fwer_below_raw": 47,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 2,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.048152664178223503",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "Cerebelum_Crus1_R",
+                "xlsx_row": 1233,
+                "statistic": "0.72482542032795472",
+                "p_raw": "0.74576746404373839",
+                "p_fwer": "0.496"
+              },
+              "more_extreme": {
+                "region": "R.pars-orbitalis",
+                "xlsx_row": 1201,
+                "statistic": "0.72670191231528092",
+                "p_raw": "0.74387139578794614",
+                "p_fwer": "0.78200000000000003"
+              },
+              "p_increase": "0.28600000000000003"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_8_L",
+                "xlsx_row": 1244,
+                "statistic": "0.69014982942688474",
+                "p_raw": "0.78005794565799258",
+                "p_fwer": "0.54000000000000004"
+              },
+              "more_extreme": {
+                "region": "L.transTemp",
+                "xlsx_row": 1175,
+                "statistic": "0.69946557710547508",
+                "p_raw": "0.77099507762035679",
+                "p_fwer": "0.82499999999999996"
+              },
+              "p_increase": "0.28499999999999992"
+            },
+            {
+              "less_extreme": {
+                "region": "Cerebelum_8_L",
+                "xlsx_row": 1244,
+                "statistic": "0.69014982942688474",
+                "p_raw": "0.78005794565799258",
+                "p_fwer": "0.54000000000000004"
+              },
+              "more_extreme": {
+                "region": "R.transTemporal",
+                "xlsx_row": 1214,
+                "statistic": "0.69818669465156125",
+                "p_raw": "0.77224617737987578",
+                "p_fwer": "0.81999999999999995"
+              },
+              "p_increase": "0.27999999999999991"
+            }
+          ]
+        },
+        "MRI protocol": {
+          "rows": 104,
+          "pairwise_checks": 5356,
+          "p_fwer_inversions": 59,
+          "p_raw_inversions": 0,
+          "signed_ranking_inversions": null,
+          "p_fwer_gap_at_least_point01": 16,
+          "p_fwer_min_rows_removed_to_restore_order": 27,
+          "p_fwer_below_raw": 68,
+          "p_fwer_outside_permutation_grid": 0,
+          "crossing_significance_threshold": 0,
+          "significant_p_fwer": 0,
+          "significant_p_raw": 0,
+          "significant_holm_from_raw": 0,
+          "minimum_raw_p": "0.071708369562006616",
+          "highest_inversions": [
+            {
+              "less_extreme": {
+                "region": "R.SupFront",
+                "xlsx_row": 1314,
+                "statistic": "1.4805261489715049",
+                "p_raw": "0.22616208231032153",
+                "p_fwer": "0.20200000000000001"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_8_L",
+                "xlsx_row": 1348,
+                "statistic": "1.5058482452126627",
+                "p_raw": "0.22225837161856987",
+                "p_fwer": "0.23000000000000001"
+              },
+              "p_increase": "0.02800000000000000"
+            },
+            {
+              "less_extreme": {
+                "region": "R.SupTemp",
+                "xlsx_row": 1316,
+                "statistic": "1.4776492756157025",
+                "p_raw": "0.22661082492546569",
+                "p_fwer": "0.20999999999999999"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_8_L",
+                "xlsx_row": 1348,
+                "statistic": "1.5058482452126627",
+                "p_raw": "0.22225837161856987",
+                "p_fwer": "0.23000000000000001"
+              },
+              "p_increase": "0.02000000000000002"
+            },
+            {
+              "less_extreme": {
+                "region": "R.pericalcarine",
+                "xlsx_row": 1307,
+                "statistic": "1.4827050056363014",
+                "p_raw": "0.22582293553306809",
+                "p_fwer": "0.21099999999999999"
+              },
+              "more_extreme": {
+                "region": "Cerebelum_8_L",
+                "xlsx_row": 1348,
+                "statistic": "1.5058482452126627",
+                "p_raw": "0.22225837161856987",
+                "p_fwer": "0.23000000000000001"
+              },
+              "p_increase": "0.01900000000000002"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

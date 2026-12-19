@@ -1,0 +1,658 @@
+{
+  "doi": "10.1186/s40035-026-00603-y",
+  "paper_n": 156,
+  "raw_correlation_effective_covariates": 4,
+  "note": "Degrees of freedom constrain published conventional parametric P values, not the identities of participants or the permutation pipeline.",
+  "observations_inferred_if_full_rank_anova_with_intercept": 156,
+  "anova_predictor_df_sum": 39,
+  "analyses": {
+    "S4": {
+      "families": {
+        "Global AD": {
+          "raw_formula": {
+            "df": 150,
+            "max_abs_p_error": 1.51684220739412e-14,
+            "implied_n_with_four_effective_adjustors": 156,
+            "all_integer_df_tested": [
+              1,
+              155
+            ],
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 36
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 42
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 20
+          }
+        },
+        "Amyloid level": {
+          "raw_formula": {
+            "df": 150,
+            "max_abs_p_error": 1.5015766408055242e-14,
+            "implied_n_with_four_effective_adjustors": 156,
+            "all_integer_df_tested": [
+              1,
+              155
+            ],
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 74
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 76
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 48
+          }
+        },
+        "Tangle density": {
+          "raw_formula": {
+            "df": 150,
+            "max_abs_p_error": 1.4557799410397365e-14,
+            "implied_n_with_four_effective_adjustors": 156,
+            "all_integer_df_tested": [
+              1,
+              155
+            ],
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 39
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 64
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 35
+          }
+        }
+      },
+      "subgroup_totals": {
+        "hemisphere": {
+          "compared": 7956,
+          "inversions": 149
+        },
+        "cerebellum_prefix": {
+          "compared": 11424,
+          "inversions": 182
+        },
+        "side_and_prefix": {
+          "compared": 5634,
+          "inversions": 103
+        }
+      }
+    },
+    "S5": {
+      "families": {
+        "CERAD": {
+          "raw_formula": {
+            "df_num": 3,
+            "df_resid": 116,
+            "max_abs_p_error": 5.717648576819556e-15,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 14
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 27
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 12
+          }
+        },
+        "Braak": {
+          "raw_formula": {
+            "df_num": 2,
+            "df_resid": 116,
+            "max_abs_p_error": 1.50712775592865e-14,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 89
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 116
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 53
+          }
+        },
+        "Lewy bodies": {
+          "raw_formula": {
+            "df_num": 3,
+            "df_resid": 116,
+            "max_abs_p_error": 3.1086244689504383e-15,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 364
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 412
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 207
+          }
+        },
+        "TDP-43": {
+          "raw_formula": {
+            "df_num": 3,
+            "df_resid": 116,
+            "max_abs_p_error": 5.745404152435185e-15,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 41
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 59
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 33
+          }
+        },
+        "Hipp. sclerosis": {
+          "raw_formula": {
+            "df_num": 1,
+            "df_resid": 116,
+            "max_abs_p_error": 1.812439087700568e-14,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 131
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 158
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 71
+          }
+        },
+        "Arteriolosclerosis": {
+          "raw_formula": {
+            "df_num": 3,
+            "df_resid": 116,
+            "max_abs_p_error": 4.773959005888173e-15,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 46
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 88
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 37
+          }
+        },
+        "Amyloid Angiopathy": {
+          "raw_formula": {
+            "df_num": 3,
+            "df_resid": 116,
+            "max_abs_p_error": 4.3298697960381105e-15,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 123
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 149
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 75
+          }
+        },
+        "Atherosclerosis": {
+          "raw_formula": {
+            "df_num": 3,
+            "df_resid": 116,
+            "max_abs_p_error": 5.051514762044462e-15,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 84
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 128
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 55
+          }
+        },
+        "Infarcts": {
+          "raw_formula": {
+            "df_num": 1,
+            "df_resid": 116,
+            "max_abs_p_error": 1.8235413179468196e-14,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 46
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 63
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 31
+          }
+        },
+        "sex": {
+          "raw_formula": {
+            "df_num": 1,
+            "df_resid": 116,
+            "max_abs_p_error": 1.777744618181032e-14,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 55
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 79
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 47
+          }
+        },
+        "age": {
+          "raw_formula": {
+            "df_num": 1,
+            "df_resid": 116,
+            "max_abs_p_error": 1.7805201757425948e-14,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 48
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 66
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 33
+          }
+        },
+        "education": {
+          "raw_formula": {
+            "df_num": 14,
+            "df_resid": 116,
+            "max_abs_p_error": 1.3322676295501878e-14,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 137
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 153
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 73
+          }
+        },
+        "MRI protocol": {
+          "raw_formula": {
+            "df_num": 1,
+            "df_resid": 116,
+            "max_abs_p_error": 1.7208456881689926e-14,
+            "all_integer_df_pair_constraints": "df_num >= 1, df_resid >= 1, sum <= 155",
+            "tolerance": 1e-11
+          },
+          "same_order_for_negative_log_p_raw": true,
+          "hemisphere": {
+            "region_counts": {
+              "L": 52,
+              "R": 52
+            },
+            "compared": 2652,
+            "inversions": 32
+          },
+          "cerebellum_prefix": {
+            "region_counts": {
+              "False": 86,
+              "True": 18
+            },
+            "compared": 3808,
+            "inversions": 38
+          },
+          "side_and_prefix": {
+            "region_counts": {
+              "('L', False)": 43,
+              "('R', False)": 43,
+              "('L', True)": 9,
+              "('R', True)": 9
+            },
+            "compared": 1878,
+            "inversions": 20
+          }
+        }
+      },
+      "subgroup_totals": {
+        "hemisphere": {
+          "compared": 34476,
+          "inversions": 1210
+        },
+        "cerebellum_prefix": {
+          "compared": 49504,
+          "inversions": 1536
+        },
+        "side_and_prefix": {
+          "compared": 24414,
+          "inversions": 747
+        }
+      }
+    }
+  },
+  "arbitrary_studentization_example": {
+    "scope": "Illustration only; synthetic maximum values and arbitrary region-specific scales.",
+    "first_row": 167,
+    "second_row": 162,
+    "same_offset": "1",
+    "regional_scales": [
+      "0.5",
+      "1"
+    ],
+    "displayed_F": [
+      "2.6287665747847426",
+      "2.6624496677279779"
+    ],
+    "latent_scores": [
+      "3.2575331495694852",
+      "1.6624496677279779"
+    ],
+    "synthetic_maxima_frequency": {
+      "1": 922,
+      "2": 27,
+      "4": 51
+    },
+    "resulting_tail_p_values": [
+      "0.051",
+      "0.078"
+    ]
+  }
+}
