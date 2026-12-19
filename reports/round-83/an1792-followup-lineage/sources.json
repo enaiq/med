@@ -1,0 +1,75 @@
+{
+  "snapshot_day_utc": "2026-12-19",
+  "artifacts": {
+    "holmes_print": {
+      "file": "holmes-print.pdf",
+      "url": "https://toxcenter.org/artikel/Alzheimer-Amyloid-Hypothese-war-falsch.pdf",
+      "locator": "Public mirror of the printed Lancet original, DOI 10.1016/S0140-6736(08)61075-2; PDF p.5 Figure 4/Table 2 and printed IQR, pp.2–3 first enrollment and censor, p.6 endpoints",
+      "sha256": "c9c59d933ad590f14f7b8b3f51ace77e68a77e4da17208b140b20988d9b36ede"
+    },
+    "holmes_pubmed": {
+      "file": "holmes-pubmed.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18640458&retmode=xml",
+      "locator": "Official record: unadjusted hazard ratios/CIs, severe dementia count, citation metadata for correspondence",
+      "sha256": "b37f4ccae9861fffa4e47ed21a3fb4c82c9f1582930eb06d9003079daae143c6"
+    },
+    "orgogozo": {
+      "file": "orgogozo.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12847155&retmode=xml",
+      "locator": "Official 2003 abstract: 298/74 and 18/0 in a still-blinded study",
+      "sha256": "4091d01bef103a437a72d744a44120f0e858e75c9ec3db40493ba8d73e5a8413"
+    },
+    "gilman": {
+      "file": "pubmed-gilman.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15883316&retmode=xml",
+      "locator": "Official 2005 abstract: 300/72, 18 events, 1–3 actual exposure counts",
+      "sha256": "0c6a7f5e40ec87bbaa549577a390da234edc9676115fbd421353273883a3a864"
+    },
+    "vellas": {
+      "file": "vellas-bioc.json",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC2825665/ascii",
+      "locator": "NLM text of original follow-up, Results: participation, antibody-response analyses, DAD change and p-value",
+      "sha256": "9868b2c7e82d5f0ee6d442c255b1d1103b87c09b0cc31a69f8ee44ce4477fe2c"
+    },
+    "register": {
+      "file": "trials.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT00021723",
+      "locator": "US registry AN-1792-201 enrollment field and study identity",
+      "sha256": "04ae9e35ab4d30cb8e7d55ffd89981cb988db594718ecce7f51c2676740e5dfa"
+    },
+    "pibb_cn": {
+      "file": "cn-pibb.html",
+      "url": "https://pibb.alljournals.cn/pibbcn/article/html/20220402",
+      "locator": "Chinese publisher full article: clinical-trial table AN1792 row, chronology listed as intervention, and reference 83",
+      "sha256": "764b8ef81f9fd18a0b72e858c63cb86fd646c209049ef4c20cb315a76a318543"
+    },
+    "sun_cn_ref_catalog": {
+      "file": "cn-review.html",
+      "url": "https://www.alzcn.com/EN/10.3969/j.issn.2096-5516.2023.02.012",
+      "locator": "Chinese journal bibliography [69],[70], source abstract displayed alongside reference",
+      "sha256": "76a4c26c6624713e5cfd186edb6ab98c5a31119026156617e726247893482ae6"
+    }
+  },
+  "manual_visible_checks": {
+    "sun_original_section6_1": {
+      "url": "https://www.cjalz.com.cn/qkzz/2023/2023NDEQ/art/2023/art_5d873b33a5874b32bfa55bcd706d2006.html",
+      "locator": "6.1 AN-1792; [69] 八名; [70] 159名 and 功能有所改善. Publisher-indexed direct full text separate from formal Europe/China references on alzcn."
+    },
+    "lancet_original_version": {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0140673608610752",
+      "locator": "Results and Table 2 identify the original publication and exact values. Digestible publisher HTML independently checked against figure-bearing mirror."
+    },
+    "mixed_denominator_propagation": {
+      "url": "https://www.nature.com/articles/mp2008115",
+      "locator": "Clinical trials of AD, paragraph on Gilman et al.; 300 active and 74 placebo simultaneously stated."
+    },
+    "external_CI_propagation": {
+      "url": "https://link.springer.com/article/10.1186/1742-2094-5-51",
+      "locator": "Contemporary review main text citing Holmes [168]; expresses both endpoints with upper 3.11."
+    },
+    "existing_published_discussion": {
+      "url": "https://www.thelancet.com/article/S0140673608615809/pdf",
+      "locator": "McGeer, Holtzman and authors' reply; interpretive discussion, not a numeric correction located here."
+    }
+  }
+}
