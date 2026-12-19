@@ -6,6 +6,7 @@
 |---|---|---|
 | ICONS 卒中转归及 MoCA 界值 | 3 月表、图列 1,054 人的频数，六项粗 OR 共同重建 1,675 人的分析分母。改善组门槛跨版从 ≤22 变为 ≤2，正文仍为 ≤22。上游 MoCA 验证 22/23 可复现，四个相邻点的诊断指标有算术冲突。 | [原刊](https://doi.org/10.1186/s12877-022-03609-z) · [报告](icons-stroke-followup/report-zh.md) · [复算](icons-stroke-followup/results.json) |
 | eTumorMetastasis | S11 两组公布的 17 个签名各类命中数均可由合并 495 例验证病例、用其余病例真实标签构造中心复现。固定训练中心的基准结果不同。S10 列 17 个基因组，S11 列 18 个组件。 | [原刊](https://doi.org/10.1016/j.gpb.2020.06.009) · [报告](etumor-validation/report-zh.md) · [复算](etumor-validation/centroids-results.json) |
+| 全国癌症五年生存率 | 原文与病例流转补表相差 986 人，补表复得分析分母。综述同列三套可定位来源，统一权重和登记处后宫颈期首及期末差值改变；另查工作簿单位与媒体转述的生存率对象。 | [全国原刊](https://doi.org/10.1016/j.jncc.2024.06.005) · [报告](national-survival-lineage/report-zh.md) · [复算](national-survival-lineage/results.json) |
 
 ## 证据边界
 
