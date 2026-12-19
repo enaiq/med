@@ -1,0 +1,532 @@
+{
+  "target_doi": "10.20892/j.issn.2095-3941.2023.0303",
+  "published_target": {
+    "s5_bor": {
+      "CR": 1,
+      "PR": 2,
+      "SD": 1,
+      "PD": 11,
+      "NE": 7
+    },
+    "s6_aucs_dria_ddir9_ddir44": [
+      0.806,
+      0.833,
+      0.694
+    ],
+    "figure4_AUC": 0.806,
+    "figure4_ORR_fisher": 0.077,
+    "figure4_PFS_logrank": 0.006,
+    "figure4_OS_logrank": 0.072
+  },
+  "same_source_independent_positive_control": {
+    "original_trial_source_treatment_counts": {
+      "No": 21,
+      "XRT": 44
+    },
+    "primary_sources_n_each": 65,
+    "histology_checks_n_libraries": 52,
+    "histology_checks_distinct_linked_n": 24,
+    "histology_discordance_count": 2,
+    "histology_discordance_by_stage": {
+      "Pre-Tx": 1,
+      "Pre-xRT": 1
+    },
+    "pretreatment_no_XRT_conservative_min_after_excluding_all_histology_conflicts": 5
+  },
+  "parikh_public_geo_counts": {
+    "Pre-Tx": {
+      "matrix_columns": 23,
+      "unique_participants": 23,
+      "linked_both": 22,
+      "radiotherapy": {
+        "XRT": 16,
+        "No": 6,
+        "unknown_link": 1
+      },
+      "responses": {
+        "PD": 11,
+        "PR": 2,
+        "NE": 7,
+        "CR": 1,
+        "SD": 1,
+        "unknown_link": 1
+      }
+    },
+    "Pre-xRT": {
+      "matrix_columns": 20,
+      "unique_participants": 20,
+      "linked_both": 20,
+      "radiotherapy": {
+        "XRT": 16,
+        "No": 4
+      },
+      "responses": {
+        "PD": 11,
+        "PR": 2,
+        "SD": 2,
+        "NE": 5
+      }
+    },
+    "Post-xRT": {
+      "matrix_columns": 11,
+      "unique_participants": 11,
+      "linked_both": 11,
+      "radiotherapy": {
+        "XRT": 11
+      },
+      "responses": {
+        "PR": 2,
+        "PD": 7,
+        "CR": 1,
+        "SD": 1
+      }
+    },
+    "any_public_timepoint": {
+      "matrix_columns": 54,
+      "unique_participants": 26,
+      "linked_both": 25,
+      "radiotherapy": {
+        "XRT": 18,
+        "No": 7,
+        "unknown_link": 1
+      },
+      "responses": {
+        "PD": 11,
+        "PR": 2,
+        "SD": 3,
+        "NE": 8,
+        "CR": 1,
+        "unknown_link": 1
+      }
+    }
+  },
+  "public_independent_reproduction": {
+    "explicit_linked_baseline_n": 22,
+    "baseline_response_counts": {
+      "NE": 7,
+      "PD": 11,
+      "PR": 2,
+      "CR": 1,
+      "SD": 1
+    },
+    "risk_endpoints_event_counts_os_pfs": [
+      22,
+      22
+    ],
+    "classifications_by_actual_treatment": {
+      "actual_XRT": {
+        "n": 16,
+        "n_evaluable_ORR": 15,
+        "PFS_KM_median_months": 2.529774127,
+        "OS_KM_median_months": 7.556468172
+      },
+      "no_XRT": {
+        "n": 6,
+        "n_evaluable_ORR": 0,
+        "PFS_KM_median_months": 0.558521561,
+        "OS_KM_median_months": 1.117043121
+      },
+      "all": {
+        "n": 22,
+        "n_evaluable_ORR": 15,
+        "PFS_KM_median_months": 2.496919918,
+        "OS_KM_median_months": 6.373716632
+      }
+    },
+    "score_variants": {
+      "DESeq2_normalized_counts_geometric_mean": {
+        "ORR_AUC_complete_cases": 0.833333333,
+        "optimal_groups": [
+          {
+            "j_exact": "2/3",
+            "counts_assessed_high_low": [
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "score_group_totals_high_low": [
+              7,
+              15
+            ],
+            "unassessed_high_low": [
+              0,
+              7
+            ],
+            "high_low_by_radiation": {
+              "actual_XRT": [
+                7,
+                9
+              ],
+              "no_XRT": [
+                0,
+                6
+              ]
+            },
+            "logrank_all_linked": {
+              "PFS": 0.005596165,
+              "OS": 0.07173688
+            },
+            "logrank_actual_XRT_fixed_groups": {
+              "PFS": 0.037537066,
+              "OS": 0.335074834
+            }
+          }
+        ]
+      },
+      "DESeq2_normalized_counts_geometric_mean_of_log2_plus_one": {
+        "ORR_AUC_complete_cases": 0.861111111,
+        "optimal_groups": [
+          {
+            "j_exact": "2/3",
+            "counts_assessed_high_low": [
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "score_group_totals_high_low": [
+              7,
+              15
+            ],
+            "unassessed_high_low": [
+              0,
+              7
+            ],
+            "high_low_by_radiation": {
+              "actual_XRT": [
+                7,
+                9
+              ],
+              "no_XRT": [
+                0,
+                6
+              ]
+            },
+            "logrank_all_linked": {
+              "PFS": 0.005596165,
+              "OS": 0.07173688
+            },
+            "logrank_actual_XRT_fixed_groups": {
+              "PFS": 0.037537066,
+              "OS": 0.335074834
+            }
+          }
+        ]
+      },
+      "DESeq2_normalized_counts_mean_log2_plus_one": {
+        "ORR_AUC_complete_cases": 0.805555556,
+        "optimal_groups": [
+          {
+            "j_exact": "2/3",
+            "counts_assessed_high_low": [
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "score_group_totals_high_low": [
+              7,
+              15
+            ],
+            "unassessed_high_low": [
+              0,
+              7
+            ],
+            "high_low_by_radiation": {
+              "actual_XRT": [
+                7,
+                9
+              ],
+              "no_XRT": [
+                0,
+                6
+              ]
+            },
+            "logrank_all_linked": {
+              "PFS": 0.005596165,
+              "OS": 0.07173688
+            },
+            "logrank_actual_XRT_fixed_groups": {
+              "PFS": 0.037537066,
+              "OS": 0.335074834
+            }
+          }
+        ]
+      },
+      "length_library_rescaled_counts_geometric_mean": {
+        "ORR_AUC_complete_cases": 0.833333333,
+        "optimal_groups": [
+          {
+            "j_exact": "2/3",
+            "counts_assessed_high_low": [
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "score_group_totals_high_low": [
+              8,
+              14
+            ],
+            "unassessed_high_low": [
+              1,
+              6
+            ],
+            "high_low_by_radiation": {
+              "actual_XRT": [
+                7,
+                9
+              ],
+              "no_XRT": [
+                1,
+                5
+              ]
+            },
+            "logrank_all_linked": {
+              "PFS": 0.017612021,
+              "OS": 0.132342694
+            },
+            "logrank_actual_XRT_fixed_groups": {
+              "PFS": 0.037537066,
+              "OS": 0.335074834
+            }
+          }
+        ]
+      },
+      "length_library_rescaled_counts_geometric_mean_of_log2_plus_one": {
+        "ORR_AUC_complete_cases": 0.833333333,
+        "optimal_groups": [
+          {
+            "j_exact": "2/3",
+            "counts_assessed_high_low": [
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "score_group_totals_high_low": [
+              8,
+              14
+            ],
+            "unassessed_high_low": [
+              1,
+              6
+            ],
+            "high_low_by_radiation": {
+              "actual_XRT": [
+                7,
+                9
+              ],
+              "no_XRT": [
+                1,
+                5
+              ]
+            },
+            "logrank_all_linked": {
+              "PFS": 0.017612021,
+              "OS": 0.132342694
+            },
+            "logrank_actual_XRT_fixed_groups": {
+              "PFS": 0.037537066,
+              "OS": 0.335074834
+            }
+          }
+        ]
+      },
+      "length_library_rescaled_counts_mean_log2_plus_one": {
+        "ORR_AUC_complete_cases": 0.805555556,
+        "optimal_groups": [
+          {
+            "j_exact": "2/3",
+            "counts_assessed_high_low": [
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "score_group_totals_high_low": [
+              8,
+              14
+            ],
+            "unassessed_high_low": [
+              1,
+              6
+            ],
+            "high_low_by_radiation": {
+              "actual_XRT": [
+                7,
+                9
+              ],
+              "no_XRT": [
+                1,
+                5
+              ]
+            },
+            "logrank_all_linked": {
+              "PFS": 0.017612021,
+              "OS": 0.132342694
+            },
+            "logrank_actual_XRT_fixed_groups": {
+              "PFS": 0.037537066,
+              "OS": 0.335074834
+            }
+          }
+        ]
+      }
+    },
+    "fisher_exact_reported_ORR_counts": 0.076923077
+  },
+  "parikh_geo_public_title_matrix_link": {
+    "exact_key_count": 53,
+    "matrix_only_timepoints": {
+      "Pre-xRT": 1
+    },
+    "soft_only_timepoints": {
+      "Pre-xRT": 1
+    },
+    "soft_counts": {
+      "Pre-Tx": {
+        "matrix_columns": 23,
+        "unique_participants": 23,
+        "linked_both": 22,
+        "radiotherapy": {
+          "XRT": 16,
+          "No": 6,
+          "unknown_link": 1
+        },
+        "responses": {
+          "PD": 11,
+          "PR": 2,
+          "NE": 7,
+          "CR": 1,
+          "SD": 1,
+          "unknown_link": 1
+        }
+      },
+      "Pre-xRT": {
+        "matrix_columns": 20,
+        "unique_participants": 20,
+        "linked_both": 20,
+        "radiotherapy": {
+          "XRT": 16,
+          "No": 4
+        },
+        "responses": {
+          "PD": 11,
+          "PR": 2,
+          "SD": 2,
+          "NE": 5
+        }
+      },
+      "Post-xRT": {
+        "matrix_columns": 11,
+        "unique_participants": 11,
+        "linked_both": 11,
+        "radiotherapy": {
+          "XRT": 11
+        },
+        "responses": {
+          "PR": 2,
+          "PD": 7,
+          "CR": 1,
+          "SD": 1
+        }
+      },
+      "any_public_timepoint": {
+        "matrix_columns": 54,
+        "unique_participants": 26,
+        "linked_both": 25,
+        "radiotherapy": {
+          "XRT": 18,
+          "No": 7,
+          "unknown_link": 1
+        },
+        "responses": {
+          "PD": 11,
+          "PR": 2,
+          "SD": 3,
+          "NE": 8,
+          "CR": 1,
+          "unknown_link": 1
+        }
+      }
+    }
+  },
+  "auc_rounding_grids": {
+    "assessed_3_12": {
+      "1": {
+        "grid_denominator": 36,
+        "compatible_numerators": {
+          "0.806": [
+            29
+          ],
+          "0.833": [
+            30
+          ],
+          "0.694": [
+            25
+          ]
+        }
+      },
+      "2": {
+        "grid_denominator": 72,
+        "compatible_numerators": {
+          "0.806": [
+            58
+          ],
+          "0.833": [
+            60
+          ],
+          "0.694": [
+            50
+          ]
+        }
+      }
+    },
+    "all_nonresponders_3_19": {
+      "1": {
+        "grid_denominator": 57,
+        "compatible_numerators": {
+          "0.806": [],
+          "0.833": [],
+          "0.694": []
+        }
+      },
+      "2": {
+        "grid_denominator": 114,
+        "compatible_numerators": {
+          "0.806": [],
+          "0.833": [
+            95
+          ],
+          "0.694": []
+        }
+      }
+    }
+  }
+}

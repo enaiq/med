@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [脑深部电刺激：国内重症队列与 ADvance](dementia-dbs-cross-tables/report-zh.md) | 国内原刊性别与量表跨表失配；随机试验两个脑区统计值相同，跨表复算锁定顶叶两格；同号随访的月份叙述错位。 |
+| [小细胞肺癌预防性脑放疗证据](sclc-cranial-evidence/report-zh.md) | 国内 Cox 区间与二元标签冲突；核对两版基线表、MRI 分母和两项基石试验的转引。 |
+| [DRIA 外验中的实际放疗](cbm-dria-radiation-exposure/REPORT.md) | 原试验 22 人的公开指纹全部闭合，16 人实收放疗；反应与生存的分析集合及名义 P 值分别复算。 |
 
 ## 证据边界
 
