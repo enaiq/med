@@ -1,0 +1,200 @@
+{
+  "age_bound": {
+    "NBP": {
+      "n": 140,
+      "printed_mean_SD": [
+        "68.0",
+        "8.8"
+      ],
+      "allowed_mean_window": [
+        67.95,
+        68.05
+      ],
+      "minimum_printed_compatible_SD": 8.75,
+      "maximum_sample_SD_if_all_in_50_through_70": 6.087875673486388,
+      "maximum_population_SD_if_all_in_50_through_70": 6.066094295343587,
+      "minimum_discrepancy_in_SD": 2.662124326513612,
+      "variance_bound_gap_population_using_sample_SD": 39.218125,
+      "if_minimum_age_at_least_50_true_max_at_least": 72.18485376044568,
+      "if_maximum_age_at_most_70_true_min_at_most": 30.869207317073172,
+      "if_whole_year_ages_and_minimum_age_at_least_50_max_at_least": 73
+    },
+    "placebo": {
+      "n": 140,
+      "printed_mean_SD": [
+        "66.7",
+        "7.7"
+      ],
+      "allowed_mean_window": [
+        66.65,
+        66.75
+      ],
+      "minimum_printed_compatible_SD": 7.65,
+      "maximum_sample_SD_if_all_in_50_through_70": 7.495250294581046,
+      "maximum_population_SD_if_all_in_50_through_70": 7.468433570702762,
+      "minimum_discrepancy_in_SD": 0.15474970541895416,
+      "variance_bound_gap_population_using_sample_SD": 2.3269821428571427,
+      "if_minimum_age_at_least_50_true_max_at_least": 70.13975868725869,
+      "if_maximum_age_at_most_70_true_min_at_most": 49.305378464818766,
+      "if_whole_year_ages_and_minimum_age_at_least_50_max_at_least": 71
+    }
+  },
+  "clinical_contrasts_24_week": {
+    "ADAS_cog": {
+      "printed_NBP_placebo_difference_CI_P": [
+        "-2.46",
+        "-1.39",
+        "-1.07",
+        "-2.02",
+        "-0.12",
+        "0.03"
+      ],
+      "approximate_two_sided_P": 0.027273638042656725,
+      "printed_ci_includes_zero": false,
+      "lower_is_better": true
+    },
+    "CIBIC_plus": {
+      "printed_NBP_placebo_difference_CI_P": [
+        "3.24",
+        "3.53",
+        "-0.29",
+        "-0.48",
+        "-0.10",
+        "0.003"
+      ],
+      "approximate_two_sided_P": 0.0027753876537684346,
+      "printed_ci_includes_zero": false,
+      "lower_is_better": true
+    },
+    "ADL": {
+      "printed_NBP_placebo_difference_CI_P": [
+        "-0.62",
+        "-0.80",
+        "0.18",
+        "-0.70",
+        "1.07",
+        "0.69"
+      ],
+      "approximate_two_sided_P": 0.6901554860412817,
+      "printed_ci_includes_zero": true,
+      "lower_is_better": true
+    }
+  },
+  "CIBIC_percent_integer_reconstruction": {
+    "source_two_ITT_denominators": [
+      140,
+      140
+    ],
+    "printed_pct": [
+      "57.1",
+      "42.1"
+    ],
+    "compatible_event_counts": [
+      [
+        80
+      ],
+      [
+        59
+      ]
+    ],
+    "unstratified_positive_control": {
+      "event_counts": [
+        80,
+        59
+      ],
+      "n": [
+        140,
+        140
+      ],
+      "risk_difference": 0.15,
+      "P_Pearson": 0.012071608078757703,
+      "P_Fisher_two_sided": 0.016671175506647783
+    },
+    "conditional_min_diff_if_completers_ALL_observed_and_any_missing_placebo_respond": 0.05,
+    "minimum_extra_placebo_responses_to_tie_when_no_extra_active_responses": 21,
+    "minimum_extra_placebo_responses_to_reverse_when_no_extra_active_responses": 22
+  },
+  "flow": {
+    "screened": 563,
+    "excluded": 282,
+    "randomized": [
+      141,
+      140
+    ],
+    "paper_ITT": [
+      140,
+      140
+    ],
+    "completed": [
+      117,
+      126
+    ],
+    "ITT_discontinued": {
+      "event_counts": [
+        23,
+        14
+      ],
+      "n": [
+        140,
+        140
+      ],
+      "risk_difference": 0.06428571428571428,
+      "P_Pearson": 0.11223092468178493,
+      "P_Fisher_two_sided": 0.15733349968839122
+    }
+  },
+  "safety_positive_controls": {
+    "any_AE": {
+      "event_counts": [
+        30,
+        19
+      ],
+      "n": [
+        140,
+        140
+      ],
+      "risk_difference": 0.07857142857142857,
+      "P_Pearson": 0.08361492605254828,
+      "P_Fisher_two_sided": 0.1151431420431341
+    },
+    "any_serious_AE": {
+      "event_counts": [
+        7,
+        5
+      ],
+      "n": [
+        140,
+        140
+      ],
+      "risk_difference": 0.014285714285714285,
+      "P_Pearson": 0.5551004930155297,
+      "P_Fisher_two_sided": 0.7694281524689298
+    }
+  },
+  "Table1_percentage_positive_control": {
+    "NBP": [
+      48
+    ],
+    "placebo": [
+      48
+    ]
+  },
+  "registration": {
+    "same_ChiCTR_field_two_papers": true,
+    "registry_target_n": 240,
+    "registered_after_reported_first_enrolment_days": 301,
+    "registry_eligibility_age_field": {
+      "lower": "more than 50",
+      "upper": null
+    },
+    "Jia_age_protocol_and_paper_equal": true,
+    "paper_a_two_study_populations": [
+      281,
+      280
+    ],
+    "paper_b_two_arms": [
+      86,
+      84
+    ]
+  }
+}
