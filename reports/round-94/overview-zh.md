@@ -9,6 +9,7 @@
 | [骨肉瘤 H&E 图块评测](osteosarcoma-confusion-provenance/report-zh.md) | 混淆图非整数／负值、评估分母及供者隔离。 |
 | [胸肺 NUT 癌证据谱系](nut-lineage/report-zh.md) | 胸水生存图注、检索分母及跨刊部位标签。 |
 | [急性早幼粒细胞白血病证据](apl15-pediatric-evidence/report-zh.md) | 森林图、儿童随机分母与成人试验区间。 |
+| [骨肉瘤图块的局部视野补证](osteosarcoma-tile-overlap/addendum-zh.md) | 固定坐标支持三对交叠，与整图重复和跨集合划分分开。 |
 
 ## 证据边界
 
