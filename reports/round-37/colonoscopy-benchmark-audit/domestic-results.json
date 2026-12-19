@@ -1,0 +1,147 @@
+{
+  "BA_KD_metric_lineage": {
+    "CVC-ClinicDB": {
+      "BA_KD_columns": [
+        "DSC",
+        "mIoU",
+        "mSen",
+        "mSpe"
+      ],
+      "BA_KD_paper_total_train_test_val": [
+        612,
+        490,
+        61,
+        61
+      ],
+      "BA_KD_reported_PraNet_row": [
+        0.899,
+        0.849,
+        0.936,
+        0.979
+      ],
+      "PraNet_release_CVC_Kvasir_test_rows": 62,
+      "native_PraNet_columns": [
+        "mDice",
+        "mIoU",
+        "weighted_F",
+        "S_alpha",
+        "E_phi_max",
+        "MAE"
+      ],
+      "native_PraNet_row": [
+        0.899,
+        0.849,
+        0.896,
+        0.936,
+        0.979,
+        0.009
+      ],
+      "published_BA_KD_labeled_as_mSen_mSpe_match_native_S_alpha_E_phi_max": true
+    },
+    "CVC-ColonDB": {
+      "BA_KD_columns": [
+        "DSC",
+        "mIoU",
+        "mSen",
+        "mSpe"
+      ],
+      "BA_KD_paper_total_train_test_val": [
+        380,
+        304,
+        38,
+        38
+      ],
+      "BA_KD_reported_PraNet_row": [
+        0.709,
+        0.64,
+        0.819,
+        0.869
+      ],
+      "PraNet_release_CVC_Kvasir_test_rows": 380,
+      "native_PraNet_columns": [
+        "mDice",
+        "mIoU",
+        "weighted_F",
+        "S_alpha",
+        "E_phi_max",
+        "MAE"
+      ],
+      "native_PraNet_row": [
+        0.709,
+        0.64,
+        0.696,
+        0.819,
+        0.869,
+        0.045
+      ],
+      "published_BA_KD_labeled_as_mSen_mSpe_match_native_S_alpha_E_phi_max": true
+    },
+    "Kvasir": {
+      "BA_KD_columns": [
+        "DSC",
+        "mIoU",
+        "mSen",
+        "mSpe"
+      ],
+      "BA_KD_paper_total_train_test_val": [
+        1000,
+        800,
+        100,
+        100
+      ],
+      "BA_KD_reported_PraNet_row": [
+        0.898,
+        0.84,
+        0.915,
+        0.948
+      ],
+      "PraNet_release_CVC_Kvasir_test_rows": 100,
+      "native_PraNet_columns": [
+        "mDice",
+        "mIoU",
+        "weighted_F",
+        "S_alpha",
+        "E_phi_max",
+        "MAE"
+      ],
+      "native_PraNet_row": [
+        0.898,
+        0.84,
+        0.885,
+        0.915,
+        0.948,
+        0.03
+      ],
+      "published_BA_KD_labeled_as_mSen_mSpe_match_native_S_alpha_E_phi_max": true
+    }
+  },
+  "Sun_paper_text_checks": {
+    "explicit_PraNet_partition_phrase_starts": true,
+    "names_three_external_subsets": true,
+    "print_CVC_ColonDB_380_and_CVC300_60_in_dataset_table_preserve": true
+  },
+  "native_articles_and_code": {
+    "BA-KD.py": {
+      "sha256": "79f0c4a55d0ed51c9f4d3872fee9a7615ce1b56f075aacc1bbefefef0ae6f9f6",
+      "url": "https://raw.githubusercontent.com/xiaoxiaotuo/BA-KD/f6f9a21d718e1fd5b7384036594baa46cb30600b/BA-KD.py"
+    },
+    "bakd-source.pdf": {
+      "sha256": "a6a5d7968a8f6199fa049d62ef00c86aba0c2fd85859c9db904eedff82379b32",
+      "url": "https://castjournals.cast.org.cn/joweb/zgtxtxxb/CN/PDF/1329401429707567339"
+    },
+    "pranet-pdf.pdf": {
+      "sha256": "9892ac94c5319bbf3606582124cedc6946cce9afd4624b3d36f433569982c743",
+      "url": "https://arxiv.org/pdf/2006.11392"
+    },
+    "sun-source.pdf": {
+      "sha256": "e4d77d07c72e96cff28916fdebf9b1708f03fe759997ea20cb8e5f28460b76d8",
+      "url": "https://castjournals.cast.org.cn/joweb/kxjsygc/CN/PDF/1333089866230903149"
+    }
+  },
+  "published_BA_KD_cli_defaults_excerpts": [
+    "--batchsize', type=int,\n                        default=2",
+    "--decay_rate', type=float,\n                        default=0.05",
+    "--decay_epoch', type=int,\n                        default=25",
+    "--train_path', type=str,\n                        default='train/Kvasir-Capsule'"
+  ]
+}

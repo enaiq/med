@@ -1,0 +1,163 @@
+{
+  "CVC300_rows_with_full_RGB_match_in_CVC_COLONDB": {
+    "binary_mask_change_rows_sorted": [
+      {
+        "different_binary_mask_pixels": 1,
+        "mask_dice": 0.9998929450808265,
+        "sorted_foreground_pixel_counts": [
+          4670,
+          4671
+        ]
+      }
+    ],
+    "match_same_numeric_stem_when_available": 60,
+    "matched_original_encoded_image_bytes": 0,
+    "matched_original_encoded_mask_bytes": 59,
+    "matched_released_prediction_bytes": 60,
+    "matched_rows": 60
+  },
+  "CVC_612_training_test_identity_reconstruction": {
+    "absolute_release_frame_number_distance_to_nearest_train_sibling_histogram": {
+      "1": 62
+    },
+    "all_training_ID_independent_test_distinct_RGB_overlap_five_files": {
+      "CVC-300": 0,
+      "CVC-ClinicDB": 0,
+      "CVC-ColonDB": 0,
+      "ETIS-LaribPolypDB": 0,
+      "Kvasir": 0
+    },
+    "canonical_clinic_test_name_and_decoded_RGB_match": 62,
+    "canonical_clinic_train_name_and_decoded_RGB_match": 550,
+    "clinic_filename_intersection": 0,
+    "clinic_filename_union_size": 612,
+    "clinic_test_numeric_filename_count": 62,
+    "clinic_train_numeric_filename_count": 550,
+    "copy_10_seeded_different_sequence_training_GT_dice_control": {
+      "mean": 0.12213895422158486,
+      "median": 0.02608820149777854,
+      "n": 620
+    },
+    "copy_nearest_same_sequence_training_GT_dice": {
+      "mean": 0.4238083424846571,
+      "median": 0.4492105380552085,
+      "n": 62,
+      "q1_q3": [
+        0.10945100335934237,
+        0.7175518365752808
+      ]
+    },
+    "official_release_train_total": 1450,
+    "test_frames_with_at_least_one_train_frame_from_same_source_sequence": 62,
+    "test_unique_official_source_sequences": 26,
+    "their_source_sequences_in_common": 26,
+    "train_unique_official_source_sequences": 29
+  },
+  "archive_source_metadata": {
+    "CVC_mirror_inside_ZIP_metadata": {
+      "bytes": 61765,
+      "sha256": "2f55a7b8a30bd2afe7739f453599fa7fccdfa0672890f23ad2c62e2180d5aceb"
+    }
+  },
+  "between_test_subsets_distinct_RGB_payload_intersections": {
+    "CVC-300__ETIS-LaribPolypDB": 0,
+    "CVC-300__Kvasir": 0,
+    "CVC-ClinicDB__CVC-300": 0,
+    "CVC-ClinicDB__CVC-ColonDB": 0,
+    "CVC-ClinicDB__ETIS-LaribPolypDB": 0,
+    "CVC-ClinicDB__Kvasir": 0,
+    "CVC-ColonDB__CVC-300": 58,
+    "CVC-ColonDB__ETIS-LaribPolypDB": 0,
+    "CVC-ColonDB__Kvasir": 0,
+    "ETIS-LaribPolypDB__Kvasir": 0
+  },
+  "distinct_rgb_payloads_by_subset": {
+    "CVC-300": 58,
+    "CVC-ClinicDB": 62,
+    "CVC-ColonDB": 346,
+    "ETIS-LaribPolypDB": 193,
+    "Kvasir": 100
+  },
+  "released_PraNet_prediction_threshold_sweep": {
+    "per_fold": {
+      "CVC-300": {
+        "mean_threshold_and_image_Dice_IoU": [
+          0.8709359556586833,
+          0.7966414687864766
+        ],
+        "n_rows": 60
+      },
+      "CVC-ClinicDB": {
+        "mean_threshold_and_image_Dice_IoU": [
+          0.8989671916248859,
+          0.8490996290974157
+        ],
+        "n_rows": 62
+      },
+      "CVC-ColonDB": {
+        "mean_threshold_and_image_Dice_IoU": [
+          0.7115617342049916,
+          0.6401897345200116
+        ],
+        "n_rows": 380
+      },
+      "ETIS-LaribPolypDB": {
+        "mean_threshold_and_image_Dice_IoU": [
+          0.6283798655481313,
+          0.5665439774855685
+        ],
+        "n_rows": 196
+      },
+      "Kvasir": {
+        "mean_threshold_and_image_Dice_IoU": [
+          0.8981729876156824,
+          0.8404311769955026
+        ],
+        "n_rows": 100
+      }
+    },
+    "pooled_extras_CVC_ColonDB_CVC300_ETIS": {
+      "mean_threshold_and_image_Dice_IoU": [
+        0.7009623741900175,
+        0.6322534698615797
+      ],
+      "n_rows": 636
+    },
+    "pooled_extras_remove_CVC300_only": {
+      "mean_threshold_and_image_Dice_IoU": [
+        0.6832567927870314,
+        0.6151297199735692
+      ],
+      "n_rows": 576
+    }
+  },
+  "sources": {
+    "cvc-original.zip": {
+      "bytes": 137413784,
+      "sha256": "c76eafae71960364b647442d3d620b9312d201059a712d257fa55e652ac45386",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/balraj98/cvcclinicdb"
+    },
+    "pranet-official-train.zip": {
+      "bytes": 418892179,
+      "sha256": "30c99744df6770a4f514f8ccfa7404291ba968079ea3b6e3231ae74ad2b247cc",
+      "url": "https://drive.usercontent.google.com/download?id=1YiGHLw4iTvKdvbT6MgwO9zcCv8zJ_Bnb&export=download&confirm=t"
+    },
+    "pranet-polyp-pred.zip": {
+      "bytes": 64576743,
+      "sha256": "25e76114c97a1e8325cd0f111eb0c90ba0b7890d9e0fc433c6c8d6cb3c0a8230",
+      "url": "https://drive.usercontent.google.com/download?id=1CJ6CTUdenumgiKXieuKXFohefRJwyFPY&export=download&confirm=t"
+    },
+    "pranet-test.zip": {
+      "bytes": 343133116,
+      "sha256": "b3be6da5b25679bed228dca52ae3d668dd89f329b2505c7b8961aa20dca4a90a",
+      "url": "https://drive.usercontent.google.com/download?id=1Y2z7FD5p5y31vkZwQQomXFRB0HutHyao&export=download&confirm=t"
+    }
+  },
+  "test_subset_frame_counts": {
+    "CVC-300": 60,
+    "CVC-ClinicDB": 62,
+    "CVC-ColonDB": 380,
+    "ETIS-LaribPolypDB": 196,
+    "Kvasir": 100
+  }
+}
