@@ -5,6 +5,9 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [IDEA／ACHIEVE 试验引证](idea-achieve-registry-linkage/README.md) | 复核结肠癌论文的数据库错挂、疗效措辞及非劣调整判定。 |
+| [降脂与认知](lipids-cognition-evidence/report-zh.md) | 对照国内指南引文与原队列结果、结局定义及随访。 |
+| [睾丸生殖细胞肿瘤证据链](tgct-lineage/report-zh.md) | 复核分期标签、剪接图表、样本描述和验证终点。 |
+| [结肠镜 CADe 随机试验](colonoscopy-cade-outcomes/report-zh.md) | 复算腺瘤计数、患者漏检区间和中文报道分母。 |
 
 ## 证据边界
 

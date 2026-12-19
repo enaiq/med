@@ -143,13 +143,15 @@ def verify_live(e):
         "umin":["UMIN000008543","JFMC47-1202-C3","relapse or death"],
         "jrct":["jRCTs031180129","UMIN000008543","JFMC47-1202-C3"],
         "caca":["Grothey","IDEA","CapeOx","40049"],
-        "journal_cn":["10.13267/j.cnki.syzlzz.2019.06.001","83.1%","83.3%"],
+        "journal_cn":["10.13267/j.cnki.syzlzz.2019.06.001","低危人群","1.01","0.90","1.12"],
         "bj":["3个月辅助治疗优于6个月治疗","10.1200/JCO.21.02628"],
         "csco":["cac212639-bib-0095","cac212639-bib-0096","10.1056/NEJMoa1713709"]
     }.items():
-        text = unescape(raw[k].decode("utf8",errors="replace"))
+        markup = raw[k].decode("utf8",errors="replace")
+        text = unescape(re.sub(r"<[^>]+>", "", markup))
+        text = re.sub(r"\s+(?=%)", "", text)
         for token in tokens:
-            assert token in text, (k,token)
+            assert token in text or token in markup, (k,token)
 
     def verify_catalog(spec):
         b = get(spec["url"])
