@@ -1,0 +1,388 @@
+{
+  "classifier": {
+    "column_order": [
+      "row_id",
+      "stage",
+      "age",
+      "histology",
+      "differentiation",
+      "MYCN",
+      "11q",
+      "ploidy",
+      "risk"
+    ],
+    "biomarker_scope": "Published pretreatment context. 'ordinary' represents NB and nodular GNB. 'special' represents maturing GN and intermixed GNB. The model preserves the explicit histology/age cells rather than extrapolating omitted cases. The exact 18-month boundary of the 2019 printed 12–18-month interval is shown separately.",
+    "cohn_2009_permitted_figure2_17_physical_lines": [
+      [
+        "A",
+        "L1/L2",
+        "any",
+        "special",
+        "any",
+        "any",
+        "any",
+        "any",
+        "very_low"
+      ],
+      [
+        "B",
+        "L1",
+        "any",
+        "ordinary",
+        "any",
+        "NA",
+        "any",
+        "any",
+        "very_low"
+      ],
+      [
+        "K",
+        "L1",
+        "any",
+        "ordinary",
+        "any",
+        "Amp",
+        "any",
+        "any",
+        "high"
+      ],
+      [
+        "D",
+        "L2",
+        "<18",
+        "ordinary",
+        "any",
+        "NA",
+        "no",
+        "any",
+        "low"
+      ],
+      [
+        "G",
+        "L2",
+        "<18",
+        "ordinary",
+        "any",
+        "NA",
+        "yes",
+        "any",
+        "intermediate"
+      ],
+      [
+        "E",
+        "L2",
+        ">=18",
+        "ordinary",
+        "diff",
+        "NA",
+        "no",
+        "any",
+        "low"
+      ],
+      [
+        "H1",
+        "L2",
+        ">=18",
+        "ordinary",
+        "diff",
+        "NA",
+        "yes",
+        "any",
+        "intermediate"
+      ],
+      [
+        "H2",
+        "L2",
+        ">=18",
+        "ordinary",
+        "poor",
+        "NA",
+        "any",
+        "any",
+        "intermediate"
+      ],
+      [
+        "N",
+        "L2",
+        ">=18",
+        "ordinary",
+        "any",
+        "Amp",
+        "any",
+        "any",
+        "high"
+      ],
+      [
+        "F",
+        "M",
+        "<18",
+        "any",
+        "any",
+        "NA",
+        "any",
+        "hyper",
+        "low"
+      ],
+      [
+        "I",
+        "M",
+        "<12",
+        "any",
+        "any",
+        "NA",
+        "any",
+        "dip",
+        "intermediate"
+      ],
+      [
+        "J",
+        "M",
+        "12–<18",
+        "any",
+        "any",
+        "NA",
+        "any",
+        "dip",
+        "intermediate"
+      ],
+      [
+        "O",
+        "M",
+        "<18",
+        "any",
+        "any",
+        "Amp",
+        "any",
+        "any",
+        "high"
+      ],
+      [
+        "P",
+        "M",
+        ">=18",
+        "any",
+        "any",
+        "any",
+        "any",
+        "any",
+        "high"
+      ],
+      [
+        "C",
+        "MS",
+        "<18",
+        "any",
+        "any",
+        "NA",
+        "no",
+        "any",
+        "very_low"
+      ],
+      [
+        "Q",
+        "MS",
+        "<18",
+        "any",
+        "any",
+        "NA",
+        "yes",
+        "any",
+        "high"
+      ],
+      [
+        "R",
+        "MS",
+        "<18",
+        "any",
+        "any",
+        "Amp",
+        "any",
+        "any",
+        "high"
+      ]
+    ],
+    "2019_print_aliases": {
+      "J_age": "12～18",
+      "K_risk": "high"
+    },
+    "2022_print_aliases": {
+      "J_age": "12≤年龄<18",
+      "K_risk": "intermediate"
+    },
+    "2025_print_variants": {
+      "I_J_merged": "<18",
+      "K_risk": "high"
+    },
+    "age_representatives_months": [
+      6,
+      12,
+      17,
+      18,
+      24
+    ],
+    "stage_counterexample": {
+      "age_months": 10,
+      "sites": [
+        "bone_marrow"
+      ],
+      "marrow_tumor_pct": 15,
+      "osseous_and_marrow_MIBG_negative": true,
+      "localized_primary_stage": "L1"
+    }
+  },
+  "zhao_2026": {
+    "study_total": 50,
+    "preexclusion_total": 88,
+    "high_risk_n": 14,
+    "high_risk_os_pct": 93.3,
+    "high_risk_efs_pct": 64.3,
+    "pathology_mixed_n": 16,
+    "pathology_mixed_os_pct": 92.59,
+    "age_u18_n": 15,
+    "age_u18_os_pct": 93.33,
+    "idrf_0_n": 27,
+    "idrf_0_efs_pct": 92.59,
+    "nodular_n": 7,
+    "nodular_body_pct": 18,
+    "nodular_table_pct": 14,
+    "whole_hsct": 3,
+    "subset_hsct": 4,
+    "figure_axes_xyz": {
+      "os": [
+        105,
+        22,
+        376,
+        636
+      ],
+      "efs": [
+        763,
+        25,
+        377,
+        1293
+      ]
+    },
+    "figure_terminal_x_windows": {
+      "os": [
+        542,
+        620
+      ],
+      "efs": [
+        1190,
+        1271
+      ]
+    },
+    "figure_y_windows": {
+      "os": [
+        38,
+        74
+      ],
+      "efs": [
+        140,
+        175
+      ]
+    }
+  },
+  "resection": {
+    "holmes_2020_n_all": 1531,
+    "holmes_2020_groups": [
+      1172,
+      359
+    ],
+    "holmes_2020_5year_EFS": [
+      0.4,
+      0.33
+    ],
+    "holmes_2020_5year_OS": [
+      0.45,
+      0.37
+    ],
+    "holmes_2020_OS_P": 0.004,
+    "holmes_2020_CILP": [
+      0.17,
+      0.3
+    ],
+    "englum_2015_total_analyzed": 87,
+    "englum_2015_GTR_OS_logrank_P": 0.49,
+    "englum_2015_90pct_OS_logrank_P": 0.008
+  },
+  "nuchtern": {
+    "first_radiologic_age_month_criterion": "<=6",
+    "max_eligibility_days": 120,
+    "solid_volume_max_ml": 16,
+    "partly_cystic_volume_max_ml": 65,
+    "partly_cystic_fraction_min_pct": 25,
+    "reported_sphere_equivalents_cm": [
+      3.1,
+      5.0
+    ],
+    "ellipsoid_witness_cm": [
+      4,
+      2,
+      2
+    ],
+    "highest_level_aggregate_before_selection": 87,
+    "immediate_resection": 4,
+    "observation_started": 83,
+    "eventual_observation_resection": 16,
+    "three_year_NE_EFS": 97.7,
+    "three_year_OS": 100
+  },
+  "comparison": {
+    "irwin_COG_versions": [
+      "v1",
+      "v2"
+    ],
+    "irwin_total": 4832,
+    "irwin_five_year_EFS": [
+      [
+        89.4,
+        86.1,
+        50.8
+      ],
+      [
+        90.7,
+        85.1,
+        51.2
+      ]
+    ],
+    "irwin_five_year_OS": [
+      [
+        97.9,
+        94.9,
+        61.9
+      ],
+      [
+        97.9,
+        95.8,
+        62.5
+      ]
+    ],
+    "zhao_mid_risk_five_year_os": 87.5
+  },
+  "frozen_native_image_result": {
+    "os": {
+      "y_pixel": 51,
+      "x_interval": [
+        542,
+        620
+      ],
+      "approx_pct": 91.80791,
+      "reading_sensitivity_minus_plus_2px_pct": [
+        91.24294,
+        92.37288
+      ]
+    },
+    "efs": {
+      "y_pixel": 159,
+      "x_interval": [
+        1190,
+        1271
+      ],
+      "approx_pct": 61.93182,
+      "reading_sensitivity_minus_plus_2px_pct": [
+        61.36364,
+        62.5
+      ]
+    }
+  }
+}
