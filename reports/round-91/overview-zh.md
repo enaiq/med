@@ -8,6 +8,7 @@
 | [脑脊液 AQP4 ROC 图例](aqp4-perugia-roc-legend/REPORT.md) | 红黄曲线反向对应图例；病例阶梯和合并曲线独立复验。 |
 | [额颞叶痴呆指南语言证据](ftd-guideline-language-evidence/report-zh.md) | 指南引文、原试验量表分母和 SD／SE 标注。 |
 | [AQP4 区间补证](aqp4-perugia-roc-legend/DELONG-ADDENDUM.md) | 在经验 ROC 和共同对照条件下，两条图例的区间亦反向对应。 |
+| [肛管鳞癌 ACT II](anal-actii/report-zh.md) | 互补人群节点表、测量起点及国内外试验转引。 |
 
 ## 证据边界
 
