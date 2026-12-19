@@ -1,0 +1,2067 @@
+{
+  "summary": {
+    "compared": 20,
+    "identical_voxel_volumes": 20,
+    "exact_equal_HU_voxels": 740032512,
+    "n_HU_voxels": 740032512,
+    "volumes_with_MSD_label_spacing_1_mm_each": 20,
+    "n_tumor_mask_nonempty": 15,
+    "lesion_component_n": 117,
+    "lesion_component_size_bin_transitions_unit_to_physical_mm3": [
+      [
+        86,
+        5,
+        0
+      ],
+      [
+        4,
+        12,
+        1
+      ],
+      [
+        0,
+        0,
+        9
+      ]
+    ],
+    "categories_by_number": [
+      "small<5cm3",
+      "medium5_to_20cm3",
+      "large>20cm3"
+    ],
+    "n_components_changing_bin": 10,
+    "tumor_union_Dice_range_nonempty": [
+      1,
+      1
+    ],
+    "liver_foreground_Dice_range": [
+      0.8105668252562781,
+      1
+    ],
+    "MSD_LiTS_assigned_patients": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "total_original_source_LiTS_masks_liver_slices": 2074
+  },
+  "source_case_pairs": [
+    {
+      "IRCADb_public_case_number": 1,
+      "MSD_LiTS_public_training_volume_number": 28,
+      "shape_zyx": [
+        129,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.569999992847443,
+        0.569999992847443,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.5198399946999693,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 33816576,
+        "exactly_equal_HU_voxels": 33816576,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.26786926994906624
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 214268,
+        "n_components": 7,
+        "small_medium_large_transitions": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "n_changed": 2,
+        "largest_component_voxels": 162337
+      },
+      "lits_nonempty_liver_slices": 98,
+      "ircad_nonempty_liver_slices": 98,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.1",
+          "bytes": 40703437,
+          "sha256": "a45aa09c5e42e6c15737b2b1b67aab78a5898fafb99e8428c44912efa5680d04"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "6a25dfaf2f96d3ee9eeae405983364a8768e290125888700a9d0dd8845e56fb1",
+          "masks_DICOM_zip_sha256": "cb88edfa83e674f406feed66daf86fefe8cbd305dd8dee1cfaf96f70d196652e"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-28_0000.nii.gz",
+          "bytes": 33075902,
+          "sha256": "ad60b4869a9bbf9aa3919bd5742b3b030b1c33f0db876d3fdc2e78cce32a5961"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_28.nii.gz",
+          "bytes": 148601,
+          "sha256": "3206897a8f61e7556ca387cc78e4d4b1a9eeba978b4e9a63ed09e74d5783e89b"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 2,
+      "MSD_LiTS_public_training_volume_number": 29,
+      "shape_zyx": [
+        172,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.600000023842
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.9784384277055663,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 45088768,
+        "exactly_equal_HU_voxels": 45088768,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.35729032258064514
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 14062,
+        "n_components": 1,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 14062
+      },
+      "lits_nonempty_liver_slices": 114,
+      "ircad_nonempty_liver_slices": 114,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.2",
+          "bytes": 43414754,
+          "sha256": "04b5958f5617220ce8a2b90eae10f1e519bc96f2e506a2f083832bd997747d56"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "0832916c28ec4806830aadec0330f965989bd2e78fec2910f94ac970da99b325",
+          "masks_DICOM_zip_sha256": "681f87a0d6baa3f6a4bc7b942982a746eeb5ad99165cf301cc15cf4f00284706"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-29_0000.nii.gz",
+          "bytes": 40309390,
+          "sha256": "d77fb7ce00136deddf16186696c58a0a4334f2f15b4d858f9988fd7c8d2508f3"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_29.nii.gz",
+          "bytes": 114686,
+          "sha256": "aa1c9e6e2ec2473d374a74f9b1c41261ba0c20908ea38d4c8e2048519b3b3457"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 3,
+      "MSD_LiTS_public_training_volume_number": 30,
+      "shape_zyx": [
+        200,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.625,
+        0.625,
+        1.25
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.48828125,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 52428800,
+        "exactly_equal_HU_voxels": 52428800,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.2516685205784205
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 14252,
+        "n_components": 1,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 14252
+      },
+      "lits_nonempty_liver_slices": 123,
+      "ircad_nonempty_liver_slices": 123,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.3",
+          "bytes": 65224223,
+          "sha256": "57c50481cbcf8cf3e2d3246a7b18b32d9f9e1d17d2ca44f604ec59d0479f8edd"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "e0cdc4146153a7d2be455917071fe75118380d03a3743270b9b0dba8f1eba448",
+          "masks_DICOM_zip_sha256": "02680d2aa83a8b192b9699c01abb701b993600422eb55386fad2be932aa4eaf3"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-30_0000.nii.gz",
+          "bytes": 53589737,
+          "sha256": "99eb88ceb4213cfb68fc3edcfd6ad4cae2b846b52423b922c044bce390b2f419"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_30.nii.gz",
+          "bytes": 146405,
+          "sha256": "a9d76f9f6b54ae57b451028a64f616df9eae5414450240565f08fb7a26e937de"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 4,
+      "MSD_LiTS_public_training_volume_number": 31,
+      "shape_zyx": [
+        91,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.742187976837158,
+        0.742187976837158,
+        2
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 1.1016859859232675,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 23855104,
+        "exactly_equal_HU_voxels": 23855104,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.04516129032258064
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 6736,
+        "n_components": 8,
+        "small_medium_large_transitions": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 2374
+      },
+      "lits_nonempty_liver_slices": 67,
+      "ircad_nonempty_liver_slices": 67,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.4",
+          "bytes": 29724103,
+          "sha256": "2ce2566e16daa1bd321272fc3cb6f3ae6f558598de3f95bab3917fc66c945ea6"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "60324272ae049305f5675f4df7f52ec80b65fd7120850689ab5bae272f21b05e",
+          "masks_DICOM_zip_sha256": "e9ef87ebbb6f4f9e2ee0053f52c152f6b2b8e753f3ca37ac862629ade6dbe000"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-31_0000.nii.gz",
+          "bytes": 26063292,
+          "sha256": "1474f9e952b7680538c222632e65ed6c86cd1a075c8f90c0249639bd01d3632b"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_31.nii.gz",
+          "bytes": 75571,
+          "sha256": "b80998498bf9fb1210ee6690432fab58cd9dc1eeb06fe84c74b881922eedb8d9"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 5,
+      "MSD_LiTS_public_training_volume_number": 32,
+      "shape_zyx": [
+        139,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.9784384277055055,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 36438016,
+        "exactly_equal_HU_voxels": 36438016,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.2843951612903226
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 0,
+      "segmentation_liver_and_tumor_foreground_Dice": 0.9986532667095992,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 0,
+        "n_components": 0,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 0
+      },
+      "lits_nonempty_liver_slices": 119,
+      "ircad_nonempty_liver_slices": 119,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.5",
+          "bytes": 44742546,
+          "sha256": "e279db78e610f697e97ec0c636390abf293ba880bc5b14625ed91f51472420d8"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "d582f2562196a19fbd6843ee9da7c1574c8fac13dc5a377edf8fd067f1eeddb8",
+          "masks_DICOM_zip_sha256": "948c73c2a1f2ffc6c82389165a4db3c62163c81464e8aab2dc03aa7337f2f95d"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-32_0000.nii.gz",
+          "bytes": 37434193,
+          "sha256": "87e88a33f61848956a77bafabb0f7dfd1e960ad3f82ea25c856e0c8909208351"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_32.nii.gz",
+          "bytes": 125794,
+          "sha256": "c4d4f039b4dc4f0dfe86e631e5112a58e225fe90c7295512634f661d1a4fbb85"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 6,
+      "MSD_LiTS_public_training_volume_number": 33,
+      "shape_zyx": [
+        135,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.9784384277055055,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 35389440,
+        "exactly_equal_HU_voxels": 35389440,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.2750806451612903
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 434721,
+        "n_components": 15,
+        "small_medium_large_transitions": [
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 357147
+      },
+      "lits_nonempty_liver_slices": 96,
+      "ircad_nonempty_liver_slices": 96,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.6",
+          "bytes": 42746280,
+          "sha256": "2847b83aad205005f2841366526b7c881ca2a299770ebf315dc907033a964fd6"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "1648319d1177009ba99e737487c479fe735783d7447b8b21df91d6ba67fd2319",
+          "masks_DICOM_zip_sha256": "4485065df45a77b5b73cb68ab8095ffb6cdd8f068c49199d75893f3883f508c3"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-33_0000.nii.gz",
+          "bytes": 36651068,
+          "sha256": "972da2682cc1b570d4df5b8151b0713b8a55d2cb27d4c1ddb56dcea98f2a5444"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_33.nii.gz",
+          "bytes": 130325,
+          "sha256": "431a3dc895a3501a11614f78b8130bda735b1df9c8d32902c2c38110e587fd89"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 7,
+      "MSD_LiTS_public_training_volume_number": 34,
+      "shape_zyx": [
+        151,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.6000000238419503
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.9784384277055359,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 39583744,
+        "exactly_equal_HU_voxels": 39583744,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.3247434017595308
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 0,
+      "segmentation_liver_and_tumor_foreground_Dice": 0.8105668252562781,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 0,
+        "n_components": 0,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 0
+      },
+      "lits_nonempty_liver_slices": 98,
+      "ircad_nonempty_liver_slices": 109,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.7",
+          "bytes": 39839122,
+          "sha256": "10288333c7e206e1f829eb93335b3e268d9e58c700df6897ed089b2a7608a184"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "4f5f0245f15cb70b6cf57134928442959094f804b6cc34fa05ce90cdae00121a",
+          "masks_DICOM_zip_sha256": "041f97b1f19c884df182167648b140d37a1f7f7f0bd136f186f20f96a51dc015"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-34_0000.nii.gz",
+          "bytes": 35249728,
+          "sha256": "41fe0f9e082291a9f9418b6b911f0faee7bc4cf5926cc05e91d8fba6a9a53e89"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_34.nii.gz",
+          "bytes": 106477,
+          "sha256": "0d4d5d7a6dcc5854d5feb7dfdb5454b966b0fff372248aefde8d493a369cc87b"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 8,
+      "MSD_LiTS_public_training_volume_number": 35,
+      "shape_zyx": [
+        124,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.560999989509583,
+        0.560999989509583,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.50355358867115,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 32505856,
+        "exactly_equal_HU_voxels": 32505856,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.25586917562724015
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 20318,
+        "n_components": 3,
+        "small_medium_large_transitions": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 1,
+        "largest_component_voxels": 10767
+      },
+      "lits_nonempty_liver_slices": 116,
+      "ircad_nonempty_liver_slices": 116,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.8",
+          "bytes": 36050386,
+          "sha256": "18e8b3d895b30fcf86fb559d09c7ef0d6da7df975baa79063e0b152a390a6232"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "38be5c2a536c8caa785f97c09b92025e5d6de7b8486bce363c448e071425ae47",
+          "masks_DICOM_zip_sha256": "4b80039af1eaa77ebc2e1364b95fe5e722d3810b6f1e5b22f167b47def802ca4"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-35_0000.nii.gz",
+          "bytes": 32227156,
+          "sha256": "de8072b19f8c802c7350c0a37be857a56c637ceafedaaf9606a176b72a4f0709"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_35.nii.gz",
+          "bytes": 150442,
+          "sha256": "bbe4be30806c5ab50685a55549ee0f3cc6d7e1c6003ac53570986eea876d63ab"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 9,
+      "MSD_LiTS_public_training_volume_number": 36,
+      "shape_zyx": [
+        111,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.87304699420929,
+        0.87304699420929,
+        2
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 1.524422108195752,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 29097984,
+        "exactly_equal_HU_voxels": 29097984,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.1365423387096774
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 39484,
+        "n_components": 2,
+        "small_medium_large_transitions": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 39483
+      },
+      "lits_nonempty_liver_slices": 89,
+      "ircad_nonempty_liver_slices": 89,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.9",
+          "bytes": 34769923,
+          "sha256": "7e9a4538b4c1062abd6df046ea2dd769f3ca2948ddc57f393ca95f5621d0c9c7"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "c51dc188ac04b7ea3075e12e5aeb0de79bf2b8bc71dfb5679b77ac024ae324d8",
+          "masks_DICOM_zip_sha256": "dcdcfa99280f78a48b2818c8c027a994781f73d9d6cf460e5c449d7234cf863e"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-36_0000.nii.gz",
+          "bytes": 30844276,
+          "sha256": "99e3f82f21033b717f41d20aad5b16d5cf8c73e53aced3fd3b71ed5f50bbca50"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_36.nii.gz",
+          "bytes": 89581,
+          "sha256": "36e3f2fc4a2f0a00467573a68116cfe711b25e0321944be3c0e37805bf6de9cf"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 10,
+      "MSD_LiTS_public_training_volume_number": 37,
+      "shape_zyx": [
+        122,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.736000001430511,
+        0.736000001430511,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.8667136162842017,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 31981568,
+        "exactly_equal_HU_voxels": 31981568,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.2556899641577061
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 14981,
+        "n_components": 8,
+        "small_medium_large_transitions": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 1,
+        "largest_component_voxels": 5089
+      },
+      "lits_nonempty_liver_slices": 99,
+      "ircad_nonempty_liver_slices": 99,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.10",
+          "bytes": 36530913,
+          "sha256": "f9916ffec1d26025f071f816408b785632373c3f00a277d5c2840749822ed301"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "0945d3820fc64d6246cfce9aa78febb88d8841be7a9d642ee3f3707dca7be9d5",
+          "masks_DICOM_zip_sha256": "e32af6cb90ed2a4f0520924383e09e295ff47824e77e6889ae14b4a2aeef4224"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-37_0000.nii.gz",
+          "bytes": 32979043,
+          "sha256": "00c5ceea37a76103da13d6799940774cd81ba177d473c025bc2d052040ee1cf1"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_37.nii.gz",
+          "bytes": 108052,
+          "sha256": "719f8f1e26268544dd7bdaf4e66e7e4c1d8ac3bbe5599f05141422b7120d0406"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 11,
+      "MSD_LiTS_public_training_volume_number": 38,
+      "shape_zyx": [
+        132,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.720000028610229,
+        0.720000028610229,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.8294400782776112,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 34603008,
+        "exactly_equal_HU_voxels": 34603008,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.2604414261460102
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 0,
+        "n_components": 0,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 0
+      },
+      "lits_nonempty_liver_slices": 96,
+      "ircad_nonempty_liver_slices": 96,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.11",
+          "bytes": 38503140,
+          "sha256": "dec13ae0cead580b0e5c2b6cda2de8f084259b28f041592fe7db8a8d60b19b33"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "944734e9b402b3d3b9121c2ffe7864b035b750ced17fcbba0528c8df904dd6ba",
+          "masks_DICOM_zip_sha256": "cad68d4027563615a5c73a515e5834b90d3a388988866d9a0a913fa076898759"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-38_0000.nii.gz",
+          "bytes": 33918015,
+          "sha256": "66ffdfb239b13185fba6644cc9dc93ca182ca753f2ad85ea71c48ac3ab6e73f1"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_38.nii.gz",
+          "bytes": 102495,
+          "sha256": "c08858024f9371464ff1fc24893fb7f37fcc346ceef190ccdf6d9dceca0777cc"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 12,
+      "MSD_LiTS_public_training_volume_number": 39,
+      "shape_zyx": [
+        260,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.679687976837158,
+        0.679687976837158,
+        1
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.46197574585698903,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 68157440,
+        "exactly_equal_HU_voxels": 68157440,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.25974108658743633
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 348986,
+        "n_components": 1,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 348986
+      },
+      "lits_nonempty_liver_slices": 239,
+      "ircad_nonempty_liver_slices": 239,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.12",
+          "bytes": 69268436,
+          "sha256": "424cf76c8665ff1dd828e7e0f091f1ab047441924a1d464eda35d6dd5d67aadc"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "688e2eb7ff872804bbd079014e179ea3ecf16c089f9e19a63e60be84e9c87ddb",
+          "masks_DICOM_zip_sha256": "0b52269b6567737d0506fa16e21fd45939c7ceacf71c650ed149fa6dab9be7f5"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-39_0000.nii.gz",
+          "bytes": 63218434,
+          "sha256": "84a50a8e5484ac6a825352e89e861fb305202ef333e3ee944e6bdc9f6163a907"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_39.nii.gz",
+          "bytes": 207054,
+          "sha256": "f38cf05632a11fe1e6007cbe556df2e50e75f3b50ace3d0d92f691b20db12b55"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 13,
+      "MSD_LiTS_public_training_volume_number": 40,
+      "shape_zyx": [
+        122,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.671000003814697,
+        0.671000003814697,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.7203856189255188,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 31981568,
+        "exactly_equal_HU_voxels": 31981568,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.33481182795698927
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 122480,
+        "n_components": 17,
+        "small_medium_large_transitions": [
+          [
+            13,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 39325
+      },
+      "lits_nonempty_liver_slices": 90,
+      "ircad_nonempty_liver_slices": 90,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.13",
+          "bytes": 34588787,
+          "sha256": "920110ce6884cc8790777440434057f82a9d0930d56cd07ba878936716f9e04a"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "820e021ea299d3508f04aefe7031513656dd105fbd7ae466252e1e962d3b6717",
+          "masks_DICOM_zip_sha256": "523d558d4b9151a3bf3746c95ca641ff28482648ee7f50e3e01933f05717d915"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-40_0000.nii.gz",
+          "bytes": 30773553,
+          "sha256": "212bfe8d62cde70cf5d030bf07b8a030a3deb8a8807692f4405ae0a6fc64a5a0"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_40.nii.gz",
+          "bytes": 120932,
+          "sha256": "90facce6efc38dd2aaa4fcc3ec75adc45c0c561feaabe68454b8e2e435e0c329"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 14,
+      "MSD_LiTS_public_training_volume_number": 41,
+      "shape_zyx": [
+        113,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.720000028610229,
+        0.720000028610229,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.8294400782776112,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 29622272,
+        "exactly_equal_HU_voxels": 29622272,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.3060721062618596
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 0,
+        "n_components": 0,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 0
+      },
+      "lits_nonempty_liver_slices": 104,
+      "ircad_nonempty_liver_slices": 104,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.14",
+          "bytes": 31453842,
+          "sha256": "69d613873307ddf730e7405162af3623cc574ebf883fe77970b44761cbba9672"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "2deddf1367e1a85eb59830e5861a2e933bf8caeb65d89f9628f7354144f9a712",
+          "masks_DICOM_zip_sha256": "b1db5cba10857c4f3efb158ab397f2ae0b355aa19f28d7fb046d00e9dcd988e5"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-41_0000.nii.gz",
+          "bytes": 28929191,
+          "sha256": "4f3bd5af49687d9120923e6498a6b496619017136cfcc62ba8973516f39e5f2a"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_41.nii.gz",
+          "bytes": 100434,
+          "sha256": "e5ec79c42475d308595a6108b3f48d231bfcba2d3692bbe773584f2d458d2fad"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 15,
+      "MSD_LiTS_public_training_volume_number": 42,
+      "shape_zyx": [
+        125,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.9784384277055055,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 32768000,
+        "exactly_equal_HU_voxels": 32768000,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.35591397849462364
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 1638,
+        "n_components": 2,
+        "small_medium_large_transitions": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 1552
+      },
+      "lits_nonempty_liver_slices": 115,
+      "ircad_nonempty_liver_slices": 115,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.15",
+          "bytes": 31550388,
+          "sha256": "c173b2ffd26502bc1a36c836968a6f89ee84101b4efa5e921cb35642b6574130"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "c36b0df3e883b8371957b165b7785fb1a82bb6acf58fd9552f8c9cada17fd60e",
+          "masks_DICOM_zip_sha256": "9ee2102a199211a706bd36deac9777fe620f7158d91b4e93f3f22d2f8252c00e"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-42_0000.nii.gz",
+          "bytes": 29504015,
+          "sha256": "ea1b8e32c41561e6927e896386a1d98dec3f8e224b9c7ca92412644a30d78415"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_42.nii.gz",
+          "bytes": 91449,
+          "sha256": "51296e96345dc8edf04e4ff16811a517853455f667ad4d5c4f2d0d382082d3f4"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 16,
+      "MSD_LiTS_public_training_volume_number": 43,
+      "shape_zyx": [
+        155,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.698000013828278,
+        0.698000013828278,
+        1.600000023842
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.7795264425027604,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 40632320,
+        "exactly_equal_HU_voxels": 40632320,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.32342215988779804
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 7337,
+        "n_components": 1,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 7337
+      },
+      "lits_nonempty_liver_slices": 113,
+      "ircad_nonempty_liver_slices": 113,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.16",
+          "bytes": 43725515,
+          "sha256": "c795d4b69076622fe66c4f6749f35a2e8b5e1e472bb05ca0147f5a2e2896571a"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "b0244edc360aee398e01ba156e9ba92b8f636f2a169370bcae5401d8fa59b44c",
+          "masks_DICOM_zip_sha256": "f0204f8323c71405bc41160c64c0508b5109ce6785020b736c3ed2d077546bb4"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-43_0000.nii.gz",
+          "bytes": 40967996,
+          "sha256": "bb374b2cff04993ff18954212a2e07d209a4485c68034b97302f91f13bc2dac0"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_43.nii.gz",
+          "bytes": 148397,
+          "sha256": "b7c8dd62d2fa1ce93cfdcc591400b9b127b8cf106c9298c85209d3cc7acab118"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 17,
+      "MSD_LiTS_public_training_volume_number": 44,
+      "shape_zyx": [
+        119,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.742999970912933,
+        0.742999970912933,
+        1.6000000238419005
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 0.8832783440044873,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 31195136,
+        "exactly_equal_HU_voxels": 31195136,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.3238614800759013
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 185990,
+        "n_components": 2,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 96961
+      },
+      "lits_nonempty_liver_slices": 113,
+      "ircad_nonempty_liver_slices": 113,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.17",
+          "bytes": 32710132,
+          "sha256": "b672c5b2767b8f180ca7085fc1e93443bd628e958655dd6eae0909ff2eb34e91"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "fac8500cc78df7b897d71df10ea57db4021093e7359cdd4675e2c4089a4a0fbf",
+          "masks_DICOM_zip_sha256": "4578cab8d0665df36fca052c450995fb127147a032b18397a2f79e660bbc439d"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-44_0000.nii.gz",
+          "bytes": 30008233,
+          "sha256": "8331a180df13845b729dd86908868eb6b683473704c48fcc22ecb21eb27f3297"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_44.nii.gz",
+          "bytes": 124662,
+          "sha256": "bae2b7bd020758f72c8bd2d663a0b8473012f1cfbea5e1bdc09d78cfeda7d660"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 18,
+      "MSD_LiTS_public_training_volume_number": 45,
+      "shape_zyx": [
+        74,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.742187976837158,
+        0.742187976837158,
+        2.5
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 1.3771074824040843,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 19398656,
+        "exactly_equal_HU_voxels": 19398656,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.05806451612903226
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 4539,
+        "n_components": 1,
+        "small_medium_large_transitions": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 1,
+        "largest_component_voxels": 4539
+      },
+      "lits_nonempty_liver_slices": 59,
+      "ircad_nonempty_liver_slices": 59,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.18",
+          "bytes": 22928642,
+          "sha256": "459787fec9e4f83dbb15f4cca3179b04308eb3f990efcd733a5b54b0efb328a9"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "6d500c2c6d7050c124e4d0cac076895ac0ad0779377c923b9ede8a6657fec931",
+          "masks_DICOM_zip_sha256": "88d392c8d572671ecd7ee5e8faf768d5ccb15b80fc9b2d380520ed809be84d2e"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-45_0000.nii.gz",
+          "bytes": 19859384,
+          "sha256": "d595d57a1e8390222ac4582cdeae4abcc405f41975d43ca484329210e8f889d9"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_45.nii.gz",
+          "bytes": 70285,
+          "sha256": "32758c831ed05591d423b6cd9b65c021b434a8d9d3c9e97a4430e6bc05f2f5f8"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 19,
+      "MSD_LiTS_public_training_volume_number": 46,
+      "shape_zyx": [
+        124,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.703125,
+        0.703125,
+        4
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 1.9775390625,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 32505856,
+        "exactly_equal_HU_voxels": 32505856,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.2654569892473118
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 41416,
+        "n_components": 48,
+        "small_medium_large_transitions": [
+          [
+            43,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 5,
+        "largest_component_voxels": 10894
+      },
+      "lits_nonempty_liver_slices": 41,
+      "ircad_nonempty_liver_slices": 41,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.19",
+          "bytes": 33002055,
+          "sha256": "46d14d7fca8dcbab865e41064ecf78c820632baada7cdde719188a0b89290668"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "94a9f72d0cebc96b433e763274e980d04b931fa190473b6e871d168ca1e4e525",
+          "masks_DICOM_zip_sha256": "7b184e9749cd4751fa534be38c6b073f96ea6fc523dc086acddcb4cd10ef696a"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-46_0000.nii.gz",
+          "bytes": 29644214,
+          "sha256": "faa111689d0ef6d66dc577855640763efd502f8cc29fa1905629f00b05f529cf"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_46.nii.gz",
+          "bytes": 63835,
+          "sha256": "9b275d91304143cefdece36200b9f0f125cacaa819040792085385cc27bf33d9"
+        }
+      }
+    },
+    {
+      "IRCADb_public_case_number": 20,
+      "MSD_LiTS_public_training_volume_number": 47,
+      "shape_zyx": [
+        225,
+        512,
+        512
+      ],
+      "ircad_pixel_spacing_row_col_z_mm": [
+        0.808593988418579,
+        0.808593988418579,
+        2
+      ],
+      "cads_lits_image_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "msd_label_nifti_spacing_x_y_z_mm": [
+        1,
+        1,
+        1
+      ],
+      "nifti_forms": [
+        0,
+        2
+      ],
+      "nifti_first_srow_component": [
+        1
+      ],
+      "true_source_voxel_mm3": 1.30764847621333,
+      "spacing_recovered_from_slice_position": true,
+      "raw_image_agreement": {
+        "axis_transform_transpose_zflip_yflip_xflip": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n_voxels": 58982400,
+        "exactly_equal_HU_voxels": 58982400,
+        "absolute_voxel_error_average_HU": 0,
+        "grid_best_exact_fraction": 1,
+        "grid_second_fraction": 0.2777126099706745
+      },
+      "DICOM_mask_axis_transform_transpose_zflip_yflip_xflip": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "segmentation_tumor_union_Dice": 1,
+      "segmentation_liver_and_tumor_foreground_Dice": 1,
+      "tumor_geometry_sensitivity": {
+        "lesion_voxels": 0,
+        "n_components": 0,
+        "small_medium_large_transitions": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "n_changed": 0,
+        "largest_component_voxels": 0
+      },
+      "lits_nonempty_liver_slices": 85,
+      "ircad_nonempty_liver_slices": 85,
+      "sources": {
+        "IRCAD_dynamic_outer_zip_snapshot": {
+          "url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.20",
+          "bytes": 68792862,
+          "sha256": "3643d9eccbc1ed9c1ed91bf8bba442d96e9ff7e6c839c10278e896a49e46c4ea"
+        },
+        "IRCAD_exact_nested_zips": {
+          "patient_DICOM_zip_sha256": "2c417e4f5aed2b71945a1488a7b75033cafdd00212ea557c2e08cf5f5dd08cce",
+          "masks_DICOM_zip_sha256": "63df883400b229e527729533be1dc39b560dd72560c04c545799aaa8370f8c72"
+        },
+        "CADS_LiTS_image": {
+          "url": "https://huggingface.co/datasets/huggingface/CADS-dataset/resolve/main/0004_lits/images/LITS_volume-47_0000.nii.gz",
+          "bytes": 55968316,
+          "sha256": "444c0f994c25cefe7b15a7d9c4d834027aa5d2bf180fa1c97e7e9c6d9c78a666"
+        },
+        "MSD_label": {
+          "url": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/liver_47.nii.gz",
+          "bytes": 115140,
+          "sha256": "bade2e29cdf625bee6cfc2f59c70047083247cf8b6bc586e5400d876af19b594"
+        }
+      }
+    }
+  ]
+}

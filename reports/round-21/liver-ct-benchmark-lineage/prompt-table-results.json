@@ -1,0 +1,1360 @@
+{
+  "sources": {
+    "1": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/1",
+      "html_snapshot_bytes": 171452,
+      "html_snapshot_sha256": "6b3989c314408e085be5db61052a1ae5ba0ba64738cd74edfb5ba1d1c1fb755c",
+      "rows": [
+        [
+          "Dataset",
+          "Modality",
+          "Scale",
+          "Annotations",
+          "Key Challenges"
+        ],
+        [
+          "LiTS",
+          "CT",
+          "131 volumes",
+          "Voxel-level (Liver & Tumor)",
+          "Multi-center heterogeneity; Variable resolution; Broad lesion size distribution (inc. micro-lesions)."
+        ],
+        [
+          "3DIRCADb",
+          "CT",
+          "20 volumes",
+          "Voxel-level (Liver & Tumor)",
+          "Highly irregular morphologies; Multi-focal clusters; Strong vascular interference."
+        ],
+        [
+          "CHAOS",
+          "MRI (T1/T2)",
+          "40 subjects",
+          "Expert-validated ROI",
+          "Cross-modality domain shift; Intensity inhomogeneity; Motion artifacts."
+        ]
+      ]
+    },
+    "2": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/2",
+      "html_snapshot_bytes": 173634,
+      "html_snapshot_sha256": "d77ce18d10d63105bc25bcd1a60f3382117b2ad36998b8e0da77f9f1da6d7282",
+      "rows": [
+        [
+          "Method",
+          "Dice (%)",
+          "HD95 (mm)",
+          "Recall (%)",
+          "Prec. (%)",
+          "Params (M)"
+        ],
+        [
+          "U-Net",
+          "89.3",
+          "14.2",
+          "86.5",
+          "90.7",
+          "7.8"
+        ],
+        [
+          "Attention U-Net",
+          "90.5",
+          "12.6",
+          "87.9",
+          "91.3",
+          "8.2"
+        ],
+        [
+          "U-Net++",
+          "90.9",
+          "11.8",
+          "88.6",
+          "91.5",
+          "9.0"
+        ],
+        [
+          "U-Net3+",
+          "91.2",
+          "11.3",
+          "88.9",
+          "91.8",
+          "9.5"
+        ],
+        [
+          "TransUNet",
+          "91.9",
+          "10.2",
+          "89.4",
+          "92.1",
+          "105.3"
+        ],
+        [
+          "Swin-UNet",
+          "92.0",
+          "9.8",
+          "89.6",
+          "92.3",
+          "62.1"
+        ],
+        [
+          "MISSFormer",
+          "91.8",
+          "9.5",
+          "89.5",
+          "92.0",
+          "47.6"
+        ],
+        [
+          "HiFormer",
+          "92.1",
+          "9.3",
+          "89.8",
+          "92.4",
+          "54.2"
+        ],
+        [
+          "MERIT",
+          "92.3",
+          "8.7",
+          "90.0",
+          "92.7",
+          "58.4"
+        ],
+        [
+          "MedSAM",
+          "92.2",
+          "8.9",
+          "89.9",
+          "92.9",
+          "120.4"
+        ],
+        [
+          "MedSegDiff",
+          "91.7",
+          "9.0",
+          "89.7",
+          "92.2",
+          "85.7"
+        ],
+        [
+          "Prompt-Mamba-AF",
+          "92.4",
+          "7.9",
+          "90.3",
+          "94.2",
+          "27.6"
+        ]
+      ]
+    },
+    "3": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/3",
+      "html_snapshot_bytes": 173145,
+      "html_snapshot_sha256": "57a8fccbad86c83afbb257929ed75c23cfc5607c49db9f1c873a846b2dae0bd2",
+      "rows": [
+        [
+          "Method",
+          "Dice (%)",
+          "HD95 (mm)",
+          "Recall (%)",
+          "Prec. (%)"
+        ],
+        [
+          "U-Net",
+          "67.8",
+          "14.2",
+          "70.3",
+          "68.1"
+        ],
+        [
+          "Attention U-Net",
+          "69.1",
+          "13.5",
+          "72.0",
+          "69.4"
+        ],
+        [
+          "U-Net++",
+          "70.5",
+          "12.7",
+          "73.4",
+          "70.8"
+        ],
+        [
+          "U-Net3+",
+          "71.2",
+          "12.0",
+          "74.1",
+          "71.3"
+        ],
+        [
+          "TransUNet",
+          "72.6",
+          "11.1",
+          "75.2",
+          "73.0"
+        ],
+        [
+          "Swin-UNet",
+          "74.5",
+          "9.3",
+          "77.0",
+          "74.2"
+        ],
+        [
+          "MISSFormer",
+          "73.9",
+          "9.0",
+          "76.5",
+          "73.6"
+        ],
+        [
+          "HiFormer",
+          "74.7",
+          "8.8",
+          "77.2",
+          "74.9"
+        ],
+        [
+          "MERIT",
+          "76.1",
+          "8.6",
+          "78.0",
+          "75.6"
+        ],
+        [
+          "MedSAM",
+          "76.4",
+          "8.5",
+          "78.1",
+          "75.9"
+        ],
+        [
+          "MedSegDiff",
+          "75.2",
+          "8.9",
+          "77.0",
+          "74.7"
+        ],
+        [
+          "Prompt-Mamba-AF",
+          "79.2",
+          "7.4",
+          "82.5",
+          "77.6"
+        ]
+      ]
+    },
+    "4": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/4",
+      "html_snapshot_bytes": 173144,
+      "html_snapshot_sha256": "e4b0cb7c0756e7a1ac331448f7c265dcc44afa0cd21e2996edad4c52b4e691a8",
+      "rows": [
+        [
+          "Method",
+          "Dice (%)",
+          "HD95 (mm)",
+          "Recall (%)",
+          "Prec. (%)"
+        ],
+        [
+          "U-Net",
+          "70.5",
+          "18.4",
+          "72.1",
+          "69.2"
+        ],
+        [
+          "Attention U-Net",
+          "72.0",
+          "17.5",
+          "73.8",
+          "70.6"
+        ],
+        [
+          "U-Net++",
+          "72.6",
+          "17.0",
+          "74.3",
+          "71.0"
+        ],
+        [
+          "U-Net3+",
+          "73.2",
+          "16.7",
+          "74.9",
+          "71.6"
+        ],
+        [
+          "TransUNet",
+          "74.8",
+          "15.2",
+          "76.2",
+          "73.4"
+        ],
+        [
+          "Swin-UNet",
+          "77.3",
+          "14.1",
+          "78.0",
+          "75.9"
+        ],
+        [
+          "MISSFormer",
+          "76.9",
+          "14.4",
+          "77.6",
+          "75.3"
+        ],
+        [
+          "HiFormer",
+          "77.8",
+          "13.9",
+          "78.7",
+          "76.1"
+        ],
+        [
+          "MERIT",
+          "79.3",
+          "13.2",
+          "80.1",
+          "77.5"
+        ],
+        [
+          "MedSAM",
+          "80.1",
+          "13.0",
+          "81.0",
+          "77.8"
+        ],
+        [
+          "MedSegDiff",
+          "78.6",
+          "13.6",
+          "79.4",
+          "76.9"
+        ],
+        [
+          "Prompt-Mamba-AF",
+          "82.4",
+          "12.5",
+          "83.6",
+          "79.2"
+        ]
+      ]
+    },
+    "5": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/5",
+      "html_snapshot_bytes": 171266,
+      "html_snapshot_sha256": "03b9554b8f1ddc091a23e90700666343f2cf93409bd73a9b6531ea8e093289d5",
+      "rows": [
+        [
+          "Method",
+          "Dice (%)",
+          "HD95 (mm)",
+          "Recall (%)"
+        ],
+        [
+          "U-Net",
+          "67.8",
+          "14.2",
+          "70.3"
+        ],
+        [
+          "TransUNet",
+          "72.6",
+          "11.1",
+          "75.2"
+        ],
+        [
+          "Swin-UNet",
+          "74.5",
+          "9.3",
+          "77.0"
+        ],
+        [
+          "MedSAM",
+          "76.4",
+          "8.5",
+          "78.1"
+        ],
+        [
+          "Prompt-Mamba-AF (Ours)",
+          "79.2",
+          "7.4",
+          "82.5"
+        ]
+      ]
+    },
+    "6": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/6",
+      "html_snapshot_bytes": 172397,
+      "html_snapshot_sha256": "8af777cb0a9e177298f5774c6c6590b69378d5890ed54a7bf631a9214ab9edcd",
+      "rows": [
+        [
+          "Variant",
+          "Dice ↑",
+          "HD95 ↓",
+          "Rec ↑",
+          "Prec ↑",
+          "Params (M)",
+          "FLOPs (G)"
+        ],
+        [
+          "Baseline",
+          "87.1",
+          "14.3",
+          "84.2",
+          "89.6",
+          "24.8",
+          "44.5"
+        ],
+        [
+          "+Prompt",
+          "89.4",
+          "11.3",
+          "87.9",
+          "90.8",
+          "26.2",
+          "45.7"
+        ],
+        [
+          "+Mamba",
+          "91.0",
+          "9.1",
+          "89.1",
+          "92.3",
+          "26.8",
+          "39.6"
+        ],
+        [
+          "+CSA",
+          "91.6",
+          "8.5",
+          "89.8",
+          "93.0",
+          "27.1",
+          "41.1"
+        ],
+        [
+          "+SSA",
+          "91.9",
+          "8.1",
+          "90.0",
+          "93.2",
+          "27.4",
+          "41.8"
+        ],
+        [
+          "Full Model",
+          "92.4",
+          "7.9",
+          "90.3",
+          "94.2",
+          "27.6",
+          "41.9"
+        ]
+      ]
+    },
+    "7": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/7",
+      "html_snapshot_bytes": 171193,
+      "html_snapshot_sha256": "936fdab4888fa90f44543d9324a23f7b7009f1fcdac9e411b91cc41b5019762d",
+      "rows": [
+        [
+          "Prompt Strategy",
+          "Dice (%)",
+          "HD95 (mm)",
+          "Recall (%)",
+          "Prec (%)"
+        ],
+        [
+          "No Prompt",
+          "88.3",
+          "12.1",
+          "85.6",
+          "90.7"
+        ],
+        [
+          "Random Prompt",
+          "89.1",
+          "11.2",
+          "86.9",
+          "91.3"
+        ],
+        [
+          "Ours (Anatomy-Aware)",
+          "92.4",
+          "7.9",
+          "90.3",
+          "94.2"
+        ]
+      ]
+    },
+    "8": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/8",
+      "html_snapshot_bytes": 172358,
+      "html_snapshot_sha256": "2575833ea5a30a338cd8adb7a3c74ef1a6e3dfcfa6903b53279634ee8162efa6",
+      "rows": [
+        [
+          "Variant",
+          "Prompt",
+          "Mamba",
+          "CSA",
+          "SSA",
+          "Filter",
+          "Description"
+        ],
+        [
+          "V1",
+          "✗",
+          "✗",
+          "✗",
+          "✗",
+          "✗",
+          "ViT Baseline"
+        ],
+        [
+          "V2",
+          "✓",
+          "✗",
+          "✗",
+          "✗",
+          "✓",
+          "+ Prompt Filtering"
+        ],
+        [
+          "V3",
+          "✓",
+          "✓",
+          "✗",
+          "✗",
+          "✓",
+          "+ Spatial Mamba"
+        ],
+        [
+          "V4",
+          "✓",
+          "✓",
+          "✓",
+          "✗",
+          "✓",
+          "+ Channel Attn."
+        ],
+        [
+          "V5",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "+ Spatial Attn."
+        ],
+        [
+          "V6 (Full)",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "Prompt-Mamba-AF"
+        ]
+      ]
+    },
+    "10": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/10",
+      "html_snapshot_bytes": 173049,
+      "html_snapshot_sha256": "a2af4380e311a6494ad0fd62225d382b279c6fd79b5626878f9280288e548b9b",
+      "rows": [
+        [
+          "Method",
+          "Small (< 5 cm 3 )",
+          "Medium (5–20 cm 3 )",
+          "Large (> 20 cm 3 )"
+        ],
+        [
+          "",
+          "Dice",
+          "Recall",
+          "F1",
+          "Dice",
+          "Recall",
+          "F1",
+          "Dice",
+          "Recall",
+          "F1"
+        ],
+        [
+          "U-Net",
+          "60.2",
+          "63.1",
+          "61.5",
+          "83.7",
+          "86.5",
+          "84.8",
+          "91.2",
+          "93.1",
+          "92.0"
+        ],
+        [
+          "TransUNet",
+          "64.7",
+          "67.9",
+          "66.1",
+          "85.5",
+          "88.2",
+          "86.6",
+          "91.9",
+          "93.7",
+          "92.5"
+        ],
+        [
+          "Swin-UNet",
+          "66.9",
+          "70.2",
+          "68.1",
+          "86.8",
+          "89.0",
+          "87.6",
+          "92.4",
+          "94.0",
+          "92.9"
+        ],
+        [
+          "MedSAM",
+          "69.4",
+          "72.5",
+          "70.7",
+          "87.1",
+          "89.3",
+          "88.0",
+          "92.7",
+          "94.3",
+          "93.2"
+        ],
+        [
+          "Prompt-Mamba-AF",
+          "73.5",
+          "77.8",
+          "75.1",
+          "88.6",
+          "90.7",
+          "89.4",
+          "93.0",
+          "94.9",
+          "93.7"
+        ]
+      ]
+    },
+    "11": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/11",
+      "html_snapshot_bytes": 171253,
+      "html_snapshot_sha256": "54c6e29cca0fe000160ff303db55917edcda6ee9ff6ceeac47efa46f9557e4c6",
+      "rows": [
+        [
+          "Prompt Strategy",
+          "Dice (%)",
+          "Recall (%)",
+          "Prec. (%)",
+          "HD95 (mm)"
+        ],
+        [
+          "No Prompt",
+          "88.3",
+          "85.6",
+          "90.7",
+          "12.1"
+        ],
+        [
+          "Random Prompt",
+          "89.1",
+          "86.9",
+          "91.3",
+          "11.2"
+        ],
+        [
+          "Ours (Anatomy-Aware)",
+          "92.4",
+          "90.3",
+          "94.2",
+          "7.9"
+        ]
+      ]
+    },
+    "12": {
+      "url": "https://www.nature.com/articles/s41746-026-02371-5/tables/12",
+      "html_snapshot_bytes": 172452,
+      "html_snapshot_sha256": "626028dec8e6f9565b0f29c031ae39a9c3e143f07b8ee380b043513a652e8e16",
+      "rows": [
+        [
+          "Variant",
+          "Dice ↑",
+          "HD95 (mm) ↓",
+          "Rec ↑",
+          "Prec ↑",
+          "Params (M)",
+          "FLOPs (G)"
+        ],
+        [
+          "Baseline",
+          "87.1",
+          "14.3",
+          "84.2",
+          "89.6",
+          "24.8",
+          "44.5"
+        ],
+        [
+          "+Prompt",
+          "89.4",
+          "11.3",
+          "87.9",
+          "90.8",
+          "26.2",
+          "45.7"
+        ],
+        [
+          "+Mamba",
+          "91.0",
+          "9.1",
+          "89.1",
+          "92.3",
+          "26.8",
+          "39.6"
+        ],
+        [
+          "+CSA",
+          "91.6",
+          "8.5",
+          "89.8",
+          "93.0",
+          "27.1",
+          "41.1"
+        ],
+        [
+          "+SSA",
+          "91.9",
+          "8.1",
+          "90.0",
+          "93.2",
+          "27.4",
+          "41.8"
+        ],
+        [
+          "Full Model",
+          "92.4",
+          "7.9",
+          "90.3",
+          "94.2",
+          "27.6",
+          "41.9"
+        ]
+      ]
+    }
+  },
+  "same_weights_condition": {
+    "2": {
+      "tested": 12,
+      "incompatible": 12,
+      "models": [
+        {
+          "method": "U-Net",
+          "Dice_display": "89.3",
+          "Recall_display": "86.5",
+          "Precision_display": "90.7",
+          "max_common_weight_harmonic_upper": 88.6002538071066,
+          "lower_Dice_after_rounding": 89.25,
+          "gap_percentage_points": 0.649746192893401,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "Attention U-Net",
+          "Dice_display": "90.5",
+          "Recall_display": "87.9",
+          "Precision_display": "91.3",
+          "max_common_weight_harmonic_upper": 89.61776352481874,
+          "lower_Dice_after_rounding": 90.45,
+          "gap_percentage_points": 0.8322364751812604,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "U-Net++",
+          "Dice_display": "90.9",
+          "Recall_display": "88.6",
+          "Precision_display": "91.5",
+          "max_common_weight_harmonic_upper": 90.07666481687015,
+          "lower_Dice_after_rounding": 90.85,
+          "gap_percentage_points": 0.7733351831298557,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "U-Net3+",
+          "Dice_display": "91.2",
+          "Recall_display": "88.9",
+          "Precision_display": "91.8",
+          "max_common_weight_harmonic_upper": 90.37674225663717,
+          "lower_Dice_after_rounding": 91.15,
+          "gap_percentage_points": 0.7732577433628318,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "TransUNet",
+          "Dice_display": "91.9",
+          "Recall_display": "89.4",
+          "Precision_display": "92.1",
+          "max_common_weight_harmonic_upper": 90.77992841409691,
+          "lower_Dice_after_rounding": 91.85,
+          "gap_percentage_points": 1.0700715859030836,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "Swin-UNet",
+          "Dice_display": "92.0",
+          "Recall_display": "89.6",
+          "Precision_display": "92.3",
+          "max_common_weight_harmonic_upper": 90.97997252747253,
+          "lower_Dice_after_rounding": 91.95,
+          "gap_percentage_points": 0.9700274725274726,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "MISSFormer",
+          "Dice_display": "91.8",
+          "Recall_display": "89.5",
+          "Precision_display": "92.0",
+          "max_common_weight_harmonic_upper": 90.78279185022026,
+          "lower_Dice_after_rounding": 91.75,
+          "gap_percentage_points": 0.9672081497797357,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "HiFormer",
+          "Dice_display": "92.1",
+          "Recall_display": "89.8",
+          "Precision_display": "92.4",
+          "max_common_weight_harmonic_upper": 91.13145913329676,
+          "lower_Dice_after_rounding": 92.05,
+          "gap_percentage_points": 0.9185408667032364,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "MERIT",
+          "Dice_display": "92.3",
+          "Recall_display": "90.0",
+          "Precision_display": "92.7",
+          "max_common_weight_harmonic_upper": 91.38006017505471,
+          "lower_Dice_after_rounding": 92.25,
+          "gap_percentage_points": 0.8699398249452954,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "MedSAM",
+          "Dice_display": "92.2",
+          "Recall_display": "89.9",
+          "Precision_display": "92.9",
+          "max_common_weight_harmonic_upper": 91.42539639147076,
+          "lower_Dice_after_rounding": 92.15,
+          "gap_percentage_points": 0.724603608529251,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "MedSegDiff",
+          "Dice_display": "91.7",
+          "Recall_display": "89.7",
+          "Precision_display": "92.2",
+          "max_common_weight_harmonic_upper": 90.98282967032966,
+          "lower_Dice_after_rounding": 91.65,
+          "gap_percentage_points": 0.6671703296703296,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "Prompt-Mamba-AF",
+          "Dice_display": "92.4",
+          "Recall_display": "90.3",
+          "Precision_display": "94.2",
+          "max_common_weight_harmonic_upper": 92.25880281690141,
+          "lower_Dice_after_rounding": 92.35,
+          "gap_percentage_points": 0.09119718309859155,
+          "incompatible_with_same_mask_and_common_weights": true
+        }
+      ]
+    },
+    "3": {
+      "tested": 12,
+      "incompatible": 0,
+      "models": [
+        {
+          "method": "U-Net",
+          "Dice_display": "67.8",
+          "Recall_display": "70.3",
+          "Precision_display": "68.1",
+          "max_common_weight_harmonic_upper": 69.23252707581227,
+          "lower_Dice_after_rounding": 67.75,
+          "gap_percentage_points": -1.4825270758122744,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "Attention U-Net",
+          "Dice_display": "69.1",
+          "Recall_display": "72.0",
+          "Precision_display": "69.4",
+          "max_common_weight_harmonic_upper": 70.72611307420495,
+          "lower_Dice_after_rounding": 69.05,
+          "gap_percentage_points": -1.676113074204947,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "U-Net++",
+          "Dice_display": "70.5",
+          "Recall_display": "73.4",
+          "Precision_display": "70.8",
+          "max_common_weight_harmonic_upper": 72.12657657657658,
+          "lower_Dice_after_rounding": 70.45,
+          "gap_percentage_points": -1.6765765765765765,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "U-Net3+",
+          "Dice_display": "71.2",
+          "Recall_display": "74.1",
+          "Precision_display": "71.3",
+          "max_common_weight_harmonic_upper": 72.72305841924398,
+          "lower_Dice_after_rounding": 71.15,
+          "gap_percentage_points": -1.5730584192439863,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "TransUNet",
+          "Dice_display": "72.6",
+          "Recall_display": "75.2",
+          "Precision_display": "73.0",
+          "max_common_weight_harmonic_upper": 74.13368172623062,
+          "lower_Dice_after_rounding": 72.55,
+          "gap_percentage_points": -1.5836817262306135,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "Swin-UNet",
+          "Dice_display": "74.5",
+          "Recall_display": "77.0",
+          "Precision_display": "74.2",
+          "max_common_weight_harmonic_upper": 75.62409120951752,
+          "lower_Dice_after_rounding": 74.45,
+          "gap_percentage_points": -1.1740912095175149,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "MISSFormer",
+          "Dice_display": "73.9",
+          "Recall_display": "76.5",
+          "Precision_display": "73.6",
+          "max_common_weight_harmonic_upper": 75.07200399467376,
+          "lower_Dice_after_rounding": 73.85,
+          "gap_percentage_points": -1.2220039946737684,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "HiFormer",
+          "Dice_display": "74.7",
+          "Recall_display": "77.2",
+          "Precision_display": "74.9",
+          "max_common_weight_harmonic_upper": 76.08262155059133,
+          "lower_Dice_after_rounding": 74.65,
+          "gap_percentage_points": -1.4326215505913271,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "MERIT",
+          "Dice_display": "76.1",
+          "Recall_display": "78.0",
+          "Precision_display": "75.6",
+          "max_common_weight_harmonic_upper": 76.83126219908914,
+          "lower_Dice_after_rounding": 76.05,
+          "gap_percentage_points": -0.7812621990891346,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "MedSAM",
+          "Dice_display": "76.4",
+          "Recall_display": "78.1",
+          "Precision_display": "75.9",
+          "max_common_weight_harmonic_upper": 77.03429591174562,
+          "lower_Dice_after_rounding": 76.35,
+          "gap_percentage_points": -0.6842959117456198,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "MedSegDiff",
+          "Dice_display": "75.2",
+          "Recall_display": "77.0",
+          "Precision_display": "74.7",
+          "max_common_weight_harmonic_upper": 75.88257575757575,
+          "lower_Dice_after_rounding": 75.15,
+          "gap_percentage_points": -0.7325757575757575,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "Prompt-Mamba-AF",
+          "Dice_display": "79.2",
+          "Recall_display": "82.5",
+          "Precision_display": "77.6",
+          "max_common_weight_harmonic_upper": 80.02506242197254,
+          "lower_Dice_after_rounding": 79.15,
+          "gap_percentage_points": -0.8750624219725344,
+          "incompatible_with_same_mask_and_common_weights": false
+        }
+      ]
+    },
+    "4": {
+      "tested": 12,
+      "incompatible": 7,
+      "models": [
+        {
+          "method": "U-Net",
+          "Dice_display": "70.5",
+          "Recall_display": "72.1",
+          "Precision_display": "69.2",
+          "max_common_weight_harmonic_upper": 70.67026166902404,
+          "lower_Dice_after_rounding": 70.45,
+          "gap_percentage_points": -0.22026166902404526,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "Attention U-Net",
+          "Dice_display": "72.0",
+          "Recall_display": "73.8",
+          "Precision_display": "70.6",
+          "max_common_weight_harmonic_upper": 72.21456747404844,
+          "lower_Dice_after_rounding": 71.95,
+          "gap_percentage_points": -0.2645674740484429,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "U-Net++",
+          "Dice_display": "72.6",
+          "Recall_display": "74.3",
+          "Precision_display": "71.0",
+          "max_common_weight_harmonic_upper": 72.66255158184319,
+          "lower_Dice_after_rounding": 72.55,
+          "gap_percentage_points": -0.1125515818431912,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "U-Net3+",
+          "Dice_display": "73.2",
+          "Recall_display": "74.9",
+          "Precision_display": "71.6",
+          "max_common_weight_harmonic_upper": 73.26285811732606,
+          "lower_Dice_after_rounding": 73.15,
+          "gap_percentage_points": -0.1128581173260573,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "TransUNet",
+          "Dice_display": "74.8",
+          "Recall_display": "76.2",
+          "Precision_display": "73.4",
+          "max_common_weight_harmonic_upper": 74.82381429525718,
+          "lower_Dice_after_rounding": 74.75,
+          "gap_percentage_points": -0.07381429525718103,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "Swin-UNet",
+          "Dice_display": "77.3",
+          "Recall_display": "78.0",
+          "Precision_display": "75.9",
+          "max_common_weight_harmonic_upper": 76.98568181818182,
+          "lower_Dice_after_rounding": 77.25,
+          "gap_percentage_points": 0.26431818181818184,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "MISSFormer",
+          "Dice_display": "76.9",
+          "Recall_display": "77.6",
+          "Precision_display": "75.3",
+          "max_common_weight_harmonic_upper": 76.48271241830065,
+          "lower_Dice_after_rounding": 76.85,
+          "gap_percentage_points": 0.3672875816993464,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "HiFormer",
+          "Dice_display": "77.8",
+          "Recall_display": "78.7",
+          "Precision_display": "76.1",
+          "max_common_weight_harmonic_upper": 77.4281794706262,
+          "lower_Dice_after_rounding": 77.75,
+          "gap_percentage_points": 0.3218205293737895,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "MERIT",
+          "Dice_display": "79.3",
+          "Recall_display": "80.1",
+          "Precision_display": "77.5",
+          "max_common_weight_harmonic_upper": 78.82856689917566,
+          "lower_Dice_after_rounding": 79.25,
+          "gap_percentage_points": 0.42143310082435004,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "MedSAM",
+          "Dice_display": "80.1",
+          "Recall_display": "81.0",
+          "Precision_display": "77.8",
+          "max_common_weight_harmonic_upper": 79.41777847702957,
+          "lower_Dice_after_rounding": 80.05,
+          "gap_percentage_points": 0.6322215229704217,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "MedSegDiff",
+          "Dice_display": "78.6",
+          "Recall_display": "79.4",
+          "Precision_display": "76.9",
+          "max_common_weight_harmonic_upper": 78.18001918158568,
+          "lower_Dice_after_rounding": 78.55,
+          "gap_percentage_points": 0.36998081841432223,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "Prompt-Mamba-AF",
+          "Dice_display": "82.4",
+          "Recall_display": "83.6",
+          "Precision_display": "79.2",
+          "max_common_weight_harmonic_upper": 81.39057704112953,
+          "lower_Dice_after_rounding": 82.35,
+          "gap_percentage_points": 0.9594229588704727,
+          "incompatible_with_same_mask_and_common_weights": true
+        }
+      ]
+    },
+    "6": {
+      "tested": 6,
+      "incompatible": 5,
+      "models": [
+        {
+          "method": "Baseline",
+          "Dice_display": "87.1",
+          "Recall_display": "84.2",
+          "Precision_display": "89.6",
+          "max_common_weight_harmonic_upper": 86.8661587119034,
+          "lower_Dice_after_rounding": 87.05,
+          "gap_percentage_points": 0.18384128809660724,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "+Prompt",
+          "Dice_display": "89.4",
+          "Recall_display": "87.9",
+          "Precision_display": "90.8",
+          "max_common_weight_harmonic_upper": 89.37648210290828,
+          "lower_Dice_after_rounding": 89.35,
+          "gap_percentage_points": -0.026482102908277405,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "+Mamba",
+          "Dice_display": "91.0",
+          "Recall_display": "89.1",
+          "Precision_display": "92.3",
+          "max_common_weight_harmonic_upper": 90.72179063360882,
+          "lower_Dice_after_rounding": 90.95,
+          "gap_percentage_points": 0.22820936639118458,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "+CSA",
+          "Dice_display": "91.6",
+          "Recall_display": "89.8",
+          "Precision_display": "93.0",
+          "max_common_weight_harmonic_upper": 91.42200656096227,
+          "lower_Dice_after_rounding": 91.55,
+          "gap_percentage_points": 0.12799343903772553,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "+SSA",
+          "Dice_display": "91.9",
+          "Recall_display": "90.0",
+          "Precision_display": "93.2",
+          "max_common_weight_harmonic_upper": 91.62206764866339,
+          "lower_Dice_after_rounding": 91.85,
+          "gap_percentage_points": 0.22793235133660666,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "Full Model",
+          "Dice_display": "92.4",
+          "Recall_display": "90.3",
+          "Precision_display": "94.2",
+          "max_common_weight_harmonic_upper": 92.25880281690141,
+          "lower_Dice_after_rounding": 92.35,
+          "gap_percentage_points": 0.09119718309859155,
+          "incompatible_with_same_mask_and_common_weights": true
+        }
+      ]
+    },
+    "7": {
+      "tested": 3,
+      "incompatible": 2,
+      "models": [
+        {
+          "method": "No Prompt",
+          "Dice_display": "88.3",
+          "Recall_display": "85.6",
+          "Precision_display": "90.7",
+          "max_common_weight_harmonic_upper": 88.12627551020408,
+          "lower_Dice_after_rounding": 88.25,
+          "gap_percentage_points": 0.12372448979591837,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "Random Prompt",
+          "Dice_display": "89.1",
+          "Recall_display": "86.9",
+          "Precision_display": "91.3",
+          "max_common_weight_harmonic_upper": 89.09570947840717,
+          "lower_Dice_after_rounding": 89.05,
+          "gap_percentage_points": -0.04570947840717891,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "Ours (Anatomy-Aware)",
+          "Dice_display": "92.4",
+          "Recall_display": "90.3",
+          "Precision_display": "94.2",
+          "max_common_weight_harmonic_upper": 92.25880281690141,
+          "lower_Dice_after_rounding": 92.35,
+          "gap_percentage_points": 0.09119718309859155,
+          "incompatible_with_same_mask_and_common_weights": true
+        }
+      ]
+    },
+    "11": {
+      "tested": 3,
+      "incompatible": 2,
+      "models": [
+        {
+          "method": "No Prompt",
+          "Dice_display": "88.3",
+          "Recall_display": "85.6",
+          "Precision_display": "90.7",
+          "max_common_weight_harmonic_upper": 88.12627551020408,
+          "lower_Dice_after_rounding": 88.25,
+          "gap_percentage_points": 0.12372448979591837,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "Random Prompt",
+          "Dice_display": "89.1",
+          "Recall_display": "86.9",
+          "Precision_display": "91.3",
+          "max_common_weight_harmonic_upper": 89.09570947840717,
+          "lower_Dice_after_rounding": 89.05,
+          "gap_percentage_points": -0.04570947840717891,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "Ours (Anatomy-Aware)",
+          "Dice_display": "92.4",
+          "Recall_display": "90.3",
+          "Precision_display": "94.2",
+          "max_common_weight_harmonic_upper": 92.25880281690141,
+          "lower_Dice_after_rounding": 92.35,
+          "gap_percentage_points": 0.09119718309859155,
+          "incompatible_with_same_mask_and_common_weights": true
+        }
+      ]
+    },
+    "12": {
+      "tested": 6,
+      "incompatible": 5,
+      "models": [
+        {
+          "method": "Baseline",
+          "Dice_display": "87.1",
+          "Recall_display": "84.2",
+          "Precision_display": "89.6",
+          "max_common_weight_harmonic_upper": 86.8661587119034,
+          "lower_Dice_after_rounding": 87.05,
+          "gap_percentage_points": 0.18384128809660724,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "+Prompt",
+          "Dice_display": "89.4",
+          "Recall_display": "87.9",
+          "Precision_display": "90.8",
+          "max_common_weight_harmonic_upper": 89.37648210290828,
+          "lower_Dice_after_rounding": 89.35,
+          "gap_percentage_points": -0.026482102908277405,
+          "incompatible_with_same_mask_and_common_weights": false
+        },
+        {
+          "method": "+Mamba",
+          "Dice_display": "91.0",
+          "Recall_display": "89.1",
+          "Precision_display": "92.3",
+          "max_common_weight_harmonic_upper": 90.72179063360882,
+          "lower_Dice_after_rounding": 90.95,
+          "gap_percentage_points": 0.22820936639118458,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "+CSA",
+          "Dice_display": "91.6",
+          "Recall_display": "89.8",
+          "Precision_display": "93.0",
+          "max_common_weight_harmonic_upper": 91.42200656096227,
+          "lower_Dice_after_rounding": 91.55,
+          "gap_percentage_points": 0.12799343903772553,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "+SSA",
+          "Dice_display": "91.9",
+          "Recall_display": "90.0",
+          "Precision_display": "93.2",
+          "max_common_weight_harmonic_upper": 91.62206764866339,
+          "lower_Dice_after_rounding": 91.85,
+          "gap_percentage_points": 0.22793235133660666,
+          "incompatible_with_same_mask_and_common_weights": true
+        },
+        {
+          "method": "Full Model",
+          "Dice_display": "92.4",
+          "Recall_display": "90.3",
+          "Precision_display": "94.2",
+          "max_common_weight_harmonic_upper": 92.25880281690141,
+          "lower_Dice_after_rounding": 92.35,
+          "gap_percentage_points": 0.09119718309859155,
+          "incompatible_with_same_mask_and_common_weights": true
+        }
+      ]
+    }
+  },
+  "parallel_published_tables": {
+    "Tables_7_and_11_identical_after_reorder": true,
+    "Tables_3_and_5_common_cells_identical": true,
+    "Table_8_component_flags_V5_V6": {
+      "V5": [
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓"
+      ],
+      "V6 (Full)": [
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓"
+      ]
+    },
+    "Tables_6_and_12_data_rows_identical": true,
+    "Tables_6_and_12_headers_identical": false
+  }
+}

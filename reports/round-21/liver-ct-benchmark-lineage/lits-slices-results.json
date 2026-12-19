@@ -1,0 +1,659 @@
+{
+  "source_mirror": "https://huggingface.co/datasets/MedOtter/msd-liver/resolve/main/labelsTr/",
+  "full_labeled_archive": {
+    "n_volumes": 131,
+    "n_all_axial_slices": 58638,
+    "n_liver_foreground_slices": 19163,
+    "n_any_label_1_slices": 19156,
+    "n_tumor_foreground_slices": 7190,
+    "n_cases_at_least_100_total_axial_slices": 122,
+    "n_cases_at_least_100_tumor_positive_slices": 23,
+    "n_cases_at_least_100_slices_small_tumor_by_component_area": 20,
+    "n_cases_at_least_100_slices_small_tumor_by_bbox_area": 20,
+    "volume_sums_equal_either_article_18399_or_1666_counts": false,
+    "adjacent_liver_Dice_mean": 0.9608330280047614,
+    "adjacent_liver_Dice_directed_pairs": 38060,
+    "adjacent_tumor_Dice_mean_current_slice_positive": 0.8441487060515365,
+    "adjacent_tumor_Dice_positive_directed_pairs": 14375,
+    "uniform_slice_split_n_fit_round_at_80pct": 15330,
+    "conditional_test_exposure_same_patient_any_training_slice": 1,
+    "conditional_test_exposure_immediate_axial_neighbor_in_training": 0.9577624114088882,
+    "conditional_test_exposure_max_5_slices_radius_training": 0.9999881281872335
+  },
+  "liTS_volume_28_through_47": {
+    "n_volumes": 20,
+    "n_all_axial_slices": 2823,
+    "n_liver_foreground_slices": 2074,
+    "n_any_label_1_slices": 2068,
+    "n_tumor_foreground_slices": 568,
+    "n_cases_at_least_100_total_axial_slices": 18,
+    "n_cases_at_least_100_tumor_positive_slices": 0,
+    "n_cases_at_least_100_slices_small_tumor_by_component_area": 0,
+    "n_cases_at_least_100_slices_small_tumor_by_bbox_area": 0,
+    "volume_sums_equal_either_article_18399_or_1666_counts": false,
+    "adjacent_liver_Dice_mean": 0.9461483427491292,
+    "adjacent_liver_Dice_directed_pairs": 4108,
+    "adjacent_tumor_Dice_mean_current_slice_positive": 0.788302811728519,
+    "adjacent_tumor_Dice_positive_directed_pairs": 1134,
+    "uniform_slice_split_n_fit_round_at_80pct": 1659,
+    "conditional_test_exposure_same_patient_any_training_slice": 1,
+    "conditional_test_exposure_immediate_axial_neighbor_in_training": 0.9571088654353025,
+    "conditional_test_exposure_max_5_slices_radius_training": 0.9999924287710349
+  },
+  "reported_lits_slices": 18399,
+  "reported_ircad_slices": 1666,
+  "reported_sampling_design_bounds": {
+    "LiTS": {
+      "n_reported_selected_slices": 18399,
+      "n_volumes_upper": 131,
+      "conditional_lower_bound_on_test_slices_with_training_case": 0.9928800478286863
+    },
+    "3D-IRCADb": {
+      "n_reported_selected_slices": 1666,
+      "n_volumes_upper": 20,
+      "conditional_lower_bound_on_test_slices_with_training_case": 0.9879951980792316
+    }
+  },
+  "public_ircad_counterpart_case_rows": [
+    {
+      "volume": 28,
+      "slices": 129,
+      "positive_any": 98,
+      "positive_liver_only_label_present": 98,
+      "positive_tumor": 74,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 50,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 45,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 96
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 88
+      },
+      "adjacent_liver_Dice_count_sum": [
+        194,
+        184.33576844138688
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        148,
+        121.06237217208164
+      ],
+      "source_sha256": "3206897a8f61e7556ca387cc78e4d4b1a9eeba978b4e9a63ed09e74d5783e89b"
+    },
+    {
+      "volume": 29,
+      "slices": 172,
+      "positive_any": 114,
+      "positive_liver_only_label_present": 114,
+      "positive_tumor": 22,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 18,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 13,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 112
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 104
+      },
+      "adjacent_liver_Dice_count_sum": [
+        226,
+        215.05703084373664
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        44,
+        35.46867560510653
+      ],
+      "source_sha256": "aa1c9e6e2ec2473d374a74f9b1c41261ba0c20908ea38d4c8e2048519b3b3457"
+    },
+    {
+      "volume": 30,
+      "slices": 200,
+      "positive_any": 123,
+      "positive_liver_only_label_present": 123,
+      "positive_tumor": 18,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 10,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 8,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 121
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 113
+      },
+      "adjacent_liver_Dice_count_sum": [
+        244,
+        232.04736119699018
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        36,
+        29.195838749376136
+      ],
+      "source_sha256": "a9d76f9f6b54ae57b451028a64f616df9eae5414450240565f08fb7a26e937de"
+    },
+    {
+      "volume": 31,
+      "slices": 91,
+      "positive_any": 67,
+      "positive_liver_only_label_present": 67,
+      "positive_tumor": 37,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 37,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 37,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 65
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 57
+      },
+      "adjacent_liver_Dice_count_sum": [
+        132,
+        122.88910693208508
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        74,
+        48.43664147921928
+      ],
+      "source_sha256": "b80998498bf9fb1210ee6690432fab58cd9dc1eeb06fe84c74b881922eedb8d9"
+    },
+    {
+      "volume": 32,
+      "slices": 139,
+      "positive_any": 119,
+      "positive_liver_only_label_present": 119,
+      "positive_tumor": 0,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 0,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 0,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 117
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 109
+      },
+      "adjacent_liver_Dice_count_sum": [
+        236,
+        224.2827985609962
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        0,
+        0
+      ],
+      "source_sha256": "c4d4f039b4dc4f0dfe86e631e5112a58e225fe90c7295512634f661d1a4fbb85"
+    },
+    {
+      "volume": 33,
+      "slices": 135,
+      "positive_any": 96,
+      "positive_liver_only_label_present": 96,
+      "positive_tumor": 78,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 59,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 55,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 94
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 86
+      },
+      "adjacent_liver_Dice_count_sum": [
+        190,
+        180.76147161667632
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        156,
+        138.9836583359032
+      ],
+      "source_sha256": "431a3dc895a3501a11614f78b8130bda735b1df9c8d32902c2c38110e587fd89"
+    },
+    {
+      "volume": 34,
+      "slices": 151,
+      "positive_any": 98,
+      "positive_liver_only_label_present": 98,
+      "positive_tumor": 0,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 0,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 0,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 96
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 88
+      },
+      "adjacent_liver_Dice_count_sum": [
+        194,
+        182.47995608423986
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        0,
+        0
+      ],
+      "source_sha256": "0d4d5d7a6dcc5854d5feb7dfdb5454b966b0fff372248aefde8d493a369cc87b"
+    },
+    {
+      "volume": 35,
+      "slices": 124,
+      "positive_any": 116,
+      "positive_liver_only_label_present": 116,
+      "positive_tumor": 29,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 29,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 25,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 114
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 106
+      },
+      "adjacent_liver_Dice_count_sum": [
+        230,
+        219.38103436312494
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        58,
+        42.09203106537417
+      ],
+      "source_sha256": "bbe4be30806c5ab50685a55549ee0f3cc6d7e1c6003ac53570986eea876d63ab"
+    },
+    {
+      "volume": 36,
+      "slices": 111,
+      "positive_any": 89,
+      "positive_liver_only_label_present": 89,
+      "positive_tumor": 30,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 12,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 9,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 87
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 79
+      },
+      "adjacent_liver_Dice_count_sum": [
+        176,
+        164.44942353115079
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        60,
+        51.465363319583744
+      ],
+      "source_sha256": "36e3f2fc4a2f0a00467573a68116cfe711b25e0321944be3c0e37805bf6de9cf"
+    },
+    {
+      "volume": 37,
+      "slices": 122,
+      "positive_any": 99,
+      "positive_liver_only_label_present": 99,
+      "positive_tumor": 48,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 48,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 48,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 97
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 89
+      },
+      "adjacent_liver_Dice_count_sum": [
+        196,
+        183.71735942921123
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        96,
+        59.933531381390175
+      ],
+      "source_sha256": "719f8f1e26268544dd7bdaf4e66e7e4c1d8ac3bbe5599f05141422b7120d0406"
+    },
+    {
+      "volume": 38,
+      "slices": 132,
+      "positive_any": 96,
+      "positive_liver_only_label_present": 96,
+      "positive_tumor": 0,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 0,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 0,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 94
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 86
+      },
+      "adjacent_liver_Dice_count_sum": [
+        190,
+        179.65405774991973
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        0,
+        0
+      ],
+      "source_sha256": "c08858024f9371464ff1fc24893fb7f37fcc346ceef190ccdf6d9dceca0777cc"
+    },
+    {
+      "volume": 39,
+      "slices": 260,
+      "positive_any": 239,
+      "positive_liver_only_label_present": 233,
+      "positive_tumor": 76,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 12,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 11,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 237
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 229
+      },
+      "adjacent_liver_Dice_count_sum": [
+        476,
+        458.0338295006072
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        151,
+        139.1921227906276
+      ],
+      "source_sha256": "f38cf05632a11fe1e6007cbe556df2e50e75f3b50ace3d0d92f691b20db12b55"
+    },
+    {
+      "volume": 40,
+      "slices": 122,
+      "positive_any": 90,
+      "positive_liver_only_label_present": 90,
+      "positive_tumor": 54,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 54,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 52,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 88
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 80
+      },
+      "adjacent_liver_Dice_count_sum": [
+        178,
+        167.10444459198916
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        108,
+        82.85762109122447
+      ],
+      "source_sha256": "90facce6efc38dd2aaa4fcc3ec75adc45c0c561feaabe68454b8e2e435e0c329"
+    },
+    {
+      "volume": 41,
+      "slices": 113,
+      "positive_any": 104,
+      "positive_liver_only_label_present": 104,
+      "positive_tumor": 0,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 0,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 0,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 102
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 94
+      },
+      "adjacent_liver_Dice_count_sum": [
+        206,
+        194.93254202832154
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        0,
+        0
+      ],
+      "source_sha256": "e5ec79c42475d308595a6108b3f48d231bfcba2d3692bbe773584f2d458d2fad"
+    },
+    {
+      "volume": 42,
+      "slices": 125,
+      "positive_any": 115,
+      "positive_liver_only_label_present": 115,
+      "positive_tumor": 7,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 7,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 7,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 113
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 105
+      },
+      "adjacent_liver_Dice_count_sum": [
+        228,
+        217.57922421313987
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        14,
+        8.936126632028039
+      ],
+      "source_sha256": "51296e96345dc8edf04e4ff16811a517853455f667ad4d5c4f2d0d382082d3f4"
+    },
+    {
+      "volume": 43,
+      "slices": 155,
+      "positive_any": 113,
+      "positive_liver_only_label_present": 113,
+      "positive_tumor": 15,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 15,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 12,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 111
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 103
+      },
+      "adjacent_liver_Dice_count_sum": [
+        224,
+        212.5263532153861
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        30,
+        21.5404177251136
+      ],
+      "source_sha256": "b7c8dd62d2fa1ce93cfdcc591400b9b127b8cf106c9298c85209d3cc7acab118"
+    },
+    {
+      "volume": 44,
+      "slices": 119,
+      "positive_any": 113,
+      "positive_liver_only_label_present": 113,
+      "positive_tumor": 36,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 11,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 11,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 111
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 103
+      },
+      "adjacent_liver_Dice_count_sum": [
+        224,
+        212.63129952844022
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        71,
+        61.55764116440981
+      ],
+      "source_sha256": "bae2b7bd020758f72c8bd2d663a0b8473012f1cfbea5e1bdc09d78cfeda7d660"
+    },
+    {
+      "volume": 45,
+      "slices": 74,
+      "positive_any": 59,
+      "positive_liver_only_label_present": 59,
+      "positive_tumor": 11,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 11,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 10,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 57
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 49
+      },
+      "adjacent_liver_Dice_count_sum": [
+        116,
+        106.47855029965817
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        22,
+        14.618440187988831
+      ],
+      "source_sha256": "32758c831ed05591d423b6cd9b65c021b434a8d9d3c9e97a4430e6bc05f2f5f8"
+    },
+    {
+      "volume": 46,
+      "slices": 124,
+      "positive_any": 41,
+      "positive_liver_only_label_present": 41,
+      "positive_tumor": 33,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 33,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 33,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 39
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 31
+      },
+      "adjacent_liver_Dice_count_sum": [
+        80,
+        71.09716852591072
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        66,
+        38.594906800713325
+      ],
+      "source_sha256": "9b275d91304143cefdece36200b9f0f125cacaa819040792085385cc27bf33d9"
+    },
+    {
+      "volume": 47,
+      "slices": 225,
+      "positive_any": 85,
+      "positive_liver_only_label_present": 85,
+      "positive_tumor": 0,
+      "slices_with_at_least_one_tumor_component_area_below_1024": 0,
+      "slices_with_at_least_one_tumor_bbox_area_below_1024": 0,
+      "geometry_neighbors_1": {
+        "1": 2,
+        "2": 83
+      },
+      "geometry_neighbors_5": {
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 75
+      },
+      "adjacent_liver_Dice_count_sum": [
+        168,
+        157.33861136045186
+      ],
+      "adjacent_tumor_Dice_count_sum": [
+        0,
+        0
+      ],
+      "source_sha256": "bade2e29cdf625bee6cfc2f59c70047083247cf8b6bc586e5400d876af19b594"
+    }
+  ]
+}
