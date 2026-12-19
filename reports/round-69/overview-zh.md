@@ -8,6 +8,7 @@
 | [乳腺癌 MRI 分型的跨刊图表对应](breast-mri-cohort-output-reuse/report-zh.md) | 两篇不同地点与年份的队列叙述共享三张对应病例图及十六项准确率，原图和逐项统计可复核。 |
 | [原发中枢神经系统淋巴瘤资料口径](pcnsl-provenance/report-zh.md) | 材料数与供者数、候选分型筛选、韦恩图和国内 Hans 分型逐项核查。 |
 | [胰腺囊性肿瘤模型统计口径](cbm-pancreatic-cyst-validation/REPORT.md) | 表 1 逐项符合指数化风险差而非常规未调整 OR；另核 CRP 分组和 MCHC 阈值。 |
+| [局限性前列腺癌的监测与终点分母](localized-prostate-monitoring/report-zh.md) | ProtecT 两事件人年行交换复现 18 格；T1c 亚组区间和 PIVOT 国内转引按原刊核对。 |
 
 ## 证据边界
 
