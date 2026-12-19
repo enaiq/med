@@ -1,0 +1,105 @@
+{
+  "audit_utc_date": "2026-12-19",
+  "tested_doi_order": [
+    "10.21037/tcr-20-2911",
+    "10.1038/s41598-023-42566-4",
+    "10.2147/ott.s144015"
+  ],
+  "source_list_controls": {
+    "blacklight": "Known Blacklight example 10.1371/journal.pone.0344573 was found once. Exact and case-insensitive DOI boundary checks were used. Metascience CSV has a valid DOI header, known record entries and 1,420,552 bytes; the Blacklight example is outside this particular Metascience snapshot."
+  },
+  "public_catalogs": [
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41598-023-42566-4",
+      "size": 32176,
+      "sha256": "f9f143e4af8a46906eeb5f0d10123669c2c883b8fadb5456f970680d54c901ae",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2026-10-01T09:31:08Z"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.21037/tcr-20-2911",
+      "size": 2587,
+      "sha256": "91cd6bb19dffd18e54a9808117a52b7a2d5835c267e7190085a4fffa3ec6be4f",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2026-10-26T22:29:30Z"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.2147/ott.s144015",
+      "size": 3072,
+      "sha256": "798ca733ea60029bb60a8be7c69e0360b8bba0f4e186007be6f3d0736406a10d",
+      "relation": {},
+      "update_to": null,
+      "updated_by": null,
+      "indexed": "2026-04-22T09:56:02Z"
+    },
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "size": 466414,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "doi_matches": [
+        0,
+        0,
+        0
+      ],
+      "positive_control_0344573_matches": 1,
+      "header": "journal,year,title,citation_count,paper_link,source_data_link,summary,note",
+      "examples_catalogued_doi": [
+        "10.1099/acmi.0.001097.v3",
+        "10.1002/advs.202512196",
+        "10.1002/advs.74735"
+      ]
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "size": 1420552,
+      "sha256": "275752579a228a68af31119d84f7b4aa50467e2e5deb25e3150a1178a9fc9152",
+      "doi_matches": [
+        0,
+        0,
+        0
+      ],
+      "positive_control_0344573_matches": 0,
+      "header": "minor,doi,finding_url,authors,title,journal,volume,issue,pages,year,citations,badges,severity,review,reviewed_by,reviewed_on,ai_model,source,added,pubpeer_date,email_dates,repo_url,finding,card_markdown",
+      "examples_catalogued_doi": [
+        "10.64898/2026.04.06.716785",
+        "10.1038/s41598-026-43967-x",
+        "10.3390/s26082319"
+      ]
+    }
+  ],
+  "indexed_searches": [
+    "site:pubpeer.com \"Expression of CDK7 correlates with molecular subtypes and predicts clinical outcomes in breast cancer\"",
+    "site:pubpeer.com \"A comprehensive analysis of the role of QPRT in breast cancer\"",
+    "site:pubpeer.com \"Prognostic immune-related gene models for breast cancer: a pooled analysis\"",
+    "\"A comprehensive analysis of the role of QPRT in breast cancer\" \"correction\" \"QPRT\" DFS DSS correction",
+    "\"10.21037/tcr-20-2911\" site:pubpeer.com OR site:retractionwatch.com OR site:blacklight.science OR site:metascienceobservatory.org",
+    "\"10.1038/s41598-023-42566-4\" site:pubpeer.com OR site:retractionwatch.com OR site:blacklight.science OR site:metascienceobservatory.org",
+    "\"10.2147/OTT.S144015\" duplicate overlap GSE3494 GSE4922 evidence PubPeer blacklight",
+    "\"GSE1378\" \"GSE1379\" \"QPRT\" overlap duplicate HR \"GSE3494\" meta-analysis"
+  ],
+  "public_prior": [
+    {
+      "url": "https://doi.org/10.1007/s10549-008-0242-8",
+      "scope": "Győrffy et al. (online 2008, in print 2009) Table 1 already reports 247 GSE3494 CEL files in GSE4922; the Results and Supplementary Table 1 address these redundant historical matrices. The audit confirms the published overlap and focuses on the three later case-specific consequences.",
+      "open_author_copy": "https://www.researchgate.net/publication/23567804_Meta-analysis_of_gene_expression_profiles_related_to_relapse-free_survival_in_1079_breast_cancer_patients"
+    },
+    {
+      "url": "https://doi.org/10.1186/gm496",
+      "scope": "Griffith et al. 2013 duplicate audit documented overlapping historical breast-cancer series (Figure 1); 405 records removed across nine series."
+    },
+    {
+      "url": "https://wangjin93.github.io/CanPAS/news/index.html",
+      "scope": "Public Changelog already lists GSE1378/GSE1379 as the same set of 60 patients with whole tissue vs microdissected cells."
+    },
+    {
+      "url": "https://doi.org/10.1186/1755-8794-2-18",
+      "scope": "PrognoScan Table 1 already gives same Uppsala 1987–1989 provenance for GSE3494-GPL96 n=236 and GSE4922-GPL96 n=249."
+    }
+  ],
+  "method_basis": "https://science.caseyhandmer.com/alzheimers/",
+  "outcome": "The exact DOI filters and indexed searches returned no case-specific prior report for the three downstream analyses. The upstream overlaps are acknowledged public facts. Searches cannot establish absence from private or unindexed records."
+}

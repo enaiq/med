@@ -1,0 +1,371 @@
+{
+  "paper_doi": "10.1093/gpbjnl/qzaf108",
+  "author_code_commit": "a45de92bc98ff2e7fb6ab9146c12c895ae399ed4",
+  "source_provenance": {
+    "tutorial": {
+      "url": "https://raw.githubusercontent.com/Yijia-Jiang/scATAnno-main/a45de92bc98ff2e7fb6ab9146c12c895ae399ed4/doc/tutorials/demo_BCC_multiple_samples.ipynb",
+      "sha256": "a59a7f2e6baf5ae64e359cbf2d7b7489f38f0d743d748bc1ac976f78212f365d",
+      "bytes": 1123172,
+      "local_path": "scat/doc/tutorials/demo_BCC_multiple_samples.ipynb"
+    },
+    "implementation": {
+      "url": "https://raw.githubusercontent.com/Yijia-Jiang/scATAnno-main/a45de92bc98ff2e7fb6ab9146c12c895ae399ed4/scATAnno/scATAnno_assignment.py",
+      "sha256": "b8adaa6424c082770056012d8af67bb57e0afe34d6aa25737f11d255f139cc69",
+      "bytes": 24458,
+      "local_path": "scat/scATAnno/scATAnno_assignment.py"
+    },
+    "upstream_GEO_metadata": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE129nnn/GSE129785/suppl/GSE129785_scATAC-TME-All.cell_barcodes.txt.gz",
+      "sha256": "408196c20665ae779c88ef5904bff67aa04ad0d06b7306ea12a2acf8739ea80a",
+      "bytes": 1819113,
+      "local_path": "satpathy-TME-all.txt.gz"
+    },
+    "figure_3": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13568823.1/qzaf108f3.webp",
+      "sha256": "eb7844f158789c584b3bff2b4621fcf95b266b59ca808f072ba19a1c4cc3b3a9",
+      "bytes": 197592,
+      "local_path": "scat-fig3.webp"
+    }
+  },
+  "sample_order": [
+    "SU007_Total_Post",
+    "SU010_Total_Pre"
+  ],
+  "published_notebook_cells": {
+    "metadata_joins": [
+      17,
+      36
+    ],
+    "prior_cluster_votes": [
+      20,
+      39
+    ],
+    "stage1_selection": [
+      22,
+      27
+    ],
+    "metrics": [
+      43,
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  "full_counts": [
+    666,
+    1071
+  ],
+  "selected_counts": [
+    618,
+    188
+  ],
+  "reconstructed_immune_partition": [
+    "Cluster1",
+    "Cluster2",
+    "Cluster3",
+    "Cluster4",
+    "Cluster5",
+    "Cluster6",
+    "Cluster7",
+    "Cluster8",
+    "Cluster9",
+    "Cluster10",
+    "Cluster11",
+    "Cluster12",
+    "Cluster13",
+    "Cluster14"
+  ],
+  "excluded_count": 931,
+  "whole_cluster_search": {
+    "n_clusters": 19,
+    "choose": 14,
+    "combinations": 11628,
+    "joint_count_matches": 1,
+    "first_sample_only_matches": 7,
+    "combined_total_only_matches": 15,
+    "shifted_same_total_target": [
+      619,
+      187
+    ],
+    "shifted_joint_matches": 0
+  },
+  "upstream_clusters": [
+    {
+      "cluster": "Cluster1",
+      "counts": [
+        132,
+        8
+      ],
+      "total": 140,
+      "included": true,
+      "size_compatible_class_labels": [
+        "Naive CD4 T"
+      ]
+    },
+    {
+      "cluster": "Cluster2",
+      "counts": [
+        14,
+        5
+      ],
+      "total": 19,
+      "included": true,
+      "size_compatible_class_labels": [
+        "Th17"
+      ]
+    },
+    {
+      "cluster": "Cluster3",
+      "counts": [
+        44,
+        0
+      ],
+      "total": 44,
+      "included": true,
+      "size_compatible_class_labels": [
+        "Tfh"
+      ]
+    },
+    {
+      "cluster": "Cluster4",
+      "counts": [
+        100,
+        2
+      ],
+      "total": 102,
+      "included": true,
+      "size_compatible_class_labels": [
+        "Treg"
+      ]
+    },
+    {
+      "cluster": "Cluster5",
+      "counts": [
+        45,
+        6
+      ],
+      "total": 51,
+      "included": true,
+      "size_compatible_class_labels": [
+        "Naive CD8 T"
+      ]
+    },
+    {
+      "cluster": "Cluster6",
+      "counts": [
+        17,
+        6
+      ],
+      "total": 23,
+      "included": true,
+      "size_compatible_class_labels": [
+        "CD8 TEx",
+        "Th1"
+      ]
+    },
+    {
+      "cluster": "Cluster7",
+      "counts": [
+        121,
+        26
+      ],
+      "total": 147,
+      "included": true,
+      "size_compatible_class_labels": [
+        "Memory CD8 T"
+      ]
+    },
+    {
+      "cluster": "Cluster8",
+      "counts": [
+        21,
+        2
+      ],
+      "total": 23,
+      "included": true,
+      "size_compatible_class_labels": [
+        "CD8 TEx",
+        "Th1"
+      ]
+    },
+    {
+      "cluster": "Cluster9",
+      "counts": [
+        38,
+        10
+      ],
+      "total": 48,
+      "included": true,
+      "size_compatible_class_labels": [
+        "Effector CD8 T"
+      ]
+    },
+    {
+      "cluster": "Cluster10",
+      "counts": [
+        20,
+        9
+      ],
+      "total": 29,
+      "included": true,
+      "size_compatible_class_labels": [
+        "NK1"
+      ]
+    },
+    {
+      "cluster": "Cluster11",
+      "counts": [
+        15,
+        1
+      ],
+      "total": 16,
+      "included": true,
+      "size_compatible_class_labels": [
+        "NK2"
+      ]
+    },
+    {
+      "cluster": "Cluster12",
+      "counts": [
+        19,
+        6
+      ],
+      "total": 25,
+      "included": true,
+      "size_compatible_class_labels": [
+        "B"
+      ]
+    },
+    {
+      "cluster": "Cluster13",
+      "counts": [
+        15,
+        103
+      ],
+      "total": 118,
+      "included": true,
+      "size_compatible_class_labels": [
+        "Plasma B"
+      ]
+    },
+    {
+      "cluster": "Cluster14",
+      "counts": [
+        17,
+        4
+      ],
+      "total": 21,
+      "included": true,
+      "size_compatible_class_labels": [
+        "Myeloid"
+      ]
+    },
+    {
+      "cluster": "Cluster15",
+      "counts": [
+        7,
+        43
+      ],
+      "total": 50,
+      "included": false,
+      "size_compatible_class_labels": []
+    },
+    {
+      "cluster": "Cluster16",
+      "counts": [
+        23,
+        134
+      ],
+      "total": 157,
+      "included": false,
+      "size_compatible_class_labels": []
+    },
+    {
+      "cluster": "Cluster17",
+      "counts": [
+        7,
+        11
+      ],
+      "total": 18,
+      "included": false,
+      "size_compatible_class_labels": []
+    },
+    {
+      "cluster": "Cluster18",
+      "counts": [
+        0,
+        694
+      ],
+      "total": 694,
+      "included": false,
+      "size_compatible_class_labels": []
+    },
+    {
+      "cluster": "Cluster19",
+      "counts": [
+        11,
+        1
+      ],
+      "total": 12,
+      "included": false,
+      "size_compatible_class_labels": []
+    }
+  ],
+  "published_class_support_counts": {
+    "B": 25,
+    "CD8 TEx": 23,
+    "Effector CD8 T": 48,
+    "Memory CD8 T": 147,
+    "Myeloid": 21,
+    "NK1": 29,
+    "NK2": 16,
+    "Naive CD4 T": 140,
+    "Naive CD8 T": 51,
+    "Plasma B": 118,
+    "Tfh": 44,
+    "Th1": 23,
+    "Th17": 19,
+    "Treg": 102
+  },
+  "all_unknown_category": {
+    "label": "Th1",
+    "count": 23
+  },
+  "metrics": {
+    "figure_3H_accuracy": {
+      "exact": "13/14",
+      "decimal": 0.9285714285714286
+    },
+    "weighted_F1": {
+      "exact": "783/806",
+      "decimal": 0.9714640198511166
+    },
+    "micro_cell_accuracy": {
+      "exact": "783/806",
+      "decimal": 0.9714640198511166
+    }
+  },
+  "figure_3G_manual_support_transcription": [
+    147,
+    140,
+    118,
+    102,
+    51,
+    48,
+    44,
+    29,
+    25,
+    23,
+    23,
+    21,
+    19,
+    16
+  ],
+  "source_quality_controls": {
+    "all_GEO_counts_match_notebook": true,
+    "both_notebook_stages_supply_original_clusters": true,
+    "vote_implementation_uses_predictions_not_true_label": true,
+    "all_notebook_class_supports_match_publisher_figure": true
+  }
+}

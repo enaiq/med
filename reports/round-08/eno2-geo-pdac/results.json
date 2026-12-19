@@ -1,0 +1,343 @@
+{
+  "doi": "10.1038/s41392-020-0146-6",
+  "sources": {
+    "gse15471.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15471/matrix/GSE15471_series_matrix.txt.gz",
+      "sha256": "c0c2cc4b0f4104454e3aec7581f831f211e7e80d3a8fc8d7cd83981741bc4ca0"
+    },
+    "gse28735.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE28nnn/GSE28735/matrix/GSE28735_series_matrix.txt.gz",
+      "sha256": "9cd41f43c4dd629d5580fb10ca5695a8190c9aa531474cd6e258157457809bc1"
+    },
+    "gpl570.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+    },
+    "gpl6244.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6244/annot/GPL6244.annot.gz",
+      "sha256": "99ee70f87e02c75ff1c8dc57b6c40c0482c7ef2760e004301315ac34344ac6dc"
+    },
+    "figure1.png": {
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41392-020-0146-6/MediaObjects/41392_2020_146_Fig1_HTML.png",
+      "sha256": "2de051aeab01d3d7fae17443b680163453c2c9014187540c1160a5e0ade0085f"
+    },
+    "figure3.png": {
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41392-020-0146-6/MediaObjects/41392_2020_146_Fig3_HTML.png",
+      "sha256": "20b09f9a678557593a1687f71b781a4a9182440e1e5b33f08d81597ce03d8ba5"
+    },
+    "article.pdf": {
+      "url": "https://www.nature.com/articles/s41392-020-0146-6.pdf",
+      "sha256": "854764609e105fa4044e185bb2c4495e0fa70edcefaf4a132c41e18d683ad87e"
+    }
+  },
+  "GSE15471": {
+    "platform": [
+      "GPL570"
+    ],
+    "matrix_samples": 78,
+    "paired_units": 36,
+    "RMA_declared_in_sample_metadata": true,
+    "probes_in_matrix_and_annotation": {
+      "200801_x_at": "ACTB",
+      "201313_at": "ENO2",
+      "213867_x_at": "ACTB",
+      "224594_x_at": "ACTB"
+    },
+    "paired_t_tests": {
+      "retain_primary": {
+        "ENO2_RMA": {
+          "n": 36,
+          "mean_normal": 5.266208754833333,
+          "mean_tumor": 6.82797132,
+          "mean_of_paired_differences": 1.5617625651666667,
+          "t": 6.981853848680635,
+          "p_two_sided": 4.0321510227717705e-08
+        },
+        "ENO2_exp2_RMA": {
+          "n": 36,
+          "mean_normal": 45.26166023175374,
+          "mean_tumor": 152.99690213825525,
+          "mean_of_paired_differences": 107.73524190650156,
+          "t": 3.333072869527761,
+          "p_two_sided": 0.00203830889880866
+        },
+        "200801_x_at": {
+          "ENO2_minus_ACTB_on_log_scale": {
+            "n": 36,
+            "mean_normal": -7.0653037801666665,
+            "mean_tumor": -6.693449118333334,
+            "mean_of_paired_differences": 0.37185466183333343,
+            "t": 1.9408130117216171,
+            "p_two_sided": 0.060368839795336464
+          },
+          "linear_ratio_exp2_of_log_difference": {
+            "n": 36,
+            "mean_normal": 0.008734390483810727,
+            "mean_tumor": 0.012236874055589686,
+            "mean_of_paired_differences": 0.003502483571778958,
+            "t": 1.335310072240201,
+            "p_two_sided": 0.19039495232332254
+          },
+          "sensitivity_direct_ratio_of_deposited_log_scores": {
+            "n": 36,
+            "mean_normal": 0.42623317557404455,
+            "mean_tumor": 0.504358750430385,
+            "mean_of_paired_differences": 0.07812557485634045,
+            "t": 5.353730880659894,
+            "p_two_sided": 5.494968390916749e-06
+          }
+        },
+        "213867_x_at": {
+          "ENO2_minus_ACTB_on_log_scale": {
+            "n": 36,
+            "mean_normal": -7.055682007111111,
+            "mean_tumor": -6.696223010555555,
+            "mean_of_paired_differences": 0.35945899655555547,
+            "t": 1.9552926544747389,
+            "p_two_sided": 0.058570444546624814
+          },
+          "linear_ratio_exp2_of_log_difference": {
+            "n": 36,
+            "mean_normal": 0.008251165792820613,
+            "mean_tumor": 0.012218511970835011,
+            "mean_of_paired_differences": 0.003967346178014396,
+            "t": 1.6489912315775022,
+            "p_two_sided": 0.1080980249819242
+          },
+          "sensitivity_direct_ratio_of_deposited_log_scores": {
+            "n": 36,
+            "mean_normal": 0.42603627679626105,
+            "mean_tumor": 0.5042654798679679,
+            "mean_of_paired_differences": 0.07822920307170692,
+            "t": 5.518062685329299,
+            "p_two_sided": 3.336054170857185e-06
+          }
+        },
+        "224594_x_at": {
+          "ENO2_minus_ACTB_on_log_scale": {
+            "n": 36,
+            "mean_normal": -6.986338101055555,
+            "mean_tumor": -6.6945286500000005,
+            "mean_of_paired_differences": 0.2918094510555556,
+            "t": 1.4912715836419086,
+            "p_two_sided": 0.14484894833344325
+          },
+          "linear_ratio_exp2_of_log_difference": {
+            "n": 36,
+            "mean_normal": 0.009400448867956475,
+            "mean_tumor": 0.01226838994337259,
+            "mean_of_paired_differences": 0.0028679410754161153,
+            "t": 1.0433840867360211,
+            "p_two_sided": 0.30392388093115774
+          },
+          "sensitivity_direct_ratio_of_deposited_log_scores": {
+            "n": 36,
+            "mean_normal": 0.42913909716056364,
+            "mean_tumor": 0.5043071670156495,
+            "mean_of_paired_differences": 0.07516806985508576,
+            "t": 5.171028201194647,
+            "p_two_sided": 9.562873056760749e-06
+          }
+        }
+      },
+      "average_technical_replicates": {
+        "ENO2_RMA": {
+          "n": 36,
+          "mean_normal": 5.285098018069444,
+          "mean_tumor": 6.833522642861111,
+          "mean_of_paired_differences": 1.5484246247916669,
+          "t": 6.987490136875238,
+          "p_two_sided": 3.965161223434209e-08
+        },
+        "ENO2_exp2_RMA": {
+          "n": 36,
+          "mean_normal": 45.59279139635603,
+          "mean_tumor": 153.77714586633394,
+          "mean_of_paired_differences": 108.18435446997792,
+          "t": 3.3425991193429008,
+          "p_two_sided": 0.0019861408844807646
+        },
+        "200801_x_at": {
+          "ENO2_minus_ACTB_on_log_scale": {
+            "n": 36,
+            "mean_normal": -7.045914214291667,
+            "mean_tumor": -6.6908571038055555,
+            "mean_of_paired_differences": 0.3550571104861111,
+            "t": 1.85818146348665,
+            "p_two_sided": 0.07157077862701862
+          },
+          "linear_ratio_exp2_of_log_difference": {
+            "n": 36,
+            "mean_normal": 0.008829199850128321,
+            "mean_tumor": 0.012273457959731018,
+            "mean_of_paired_differences": 0.003444258109602697,
+            "t": 1.3122308242304515,
+            "p_two_sided": 0.197983463502435
+          },
+          "sensitivity_direct_ratio_of_deposited_log_scores": {
+            "n": 36,
+            "mean_normal": 0.427891596067714,
+            "mean_tumor": 0.5046527574480303,
+            "mean_of_paired_differences": 0.0767611613803162,
+            "t": 5.337523204495111,
+            "p_two_sided": 5.772034238946008e-06
+          }
+        },
+        "213867_x_at": {
+          "ENO2_minus_ACTB_on_log_scale": {
+            "n": 36,
+            "mean_normal": -7.033730342069444,
+            "mean_tumor": -6.694921254916667,
+            "mean_of_paired_differences": 0.3388090871527778,
+            "t": 1.8491196384885467,
+            "p_two_sided": 0.0729012046105519
+          },
+          "linear_ratio_exp2_of_log_difference": {
+            "n": 36,
+            "mean_normal": 0.008367886535060685,
+            "mean_tumor": 0.01224241854203268,
+            "mean_of_paired_differences": 0.003874532006971994,
+            "t": 1.608903868271543,
+            "p_two_sided": 0.11662170609707939
+          },
+          "sensitivity_direct_ratio_of_deposited_log_scores": {
+            "n": 36,
+            "mean_normal": 0.4278037890053085,
+            "mean_tumor": 0.5045082153014738,
+            "mean_of_paired_differences": 0.07670442629616551,
+            "t": 5.497591529238096,
+            "p_two_sided": 3.5501017131428604e-06
+          }
+        },
+        "224594_x_at": {
+          "ENO2_minus_ACTB_on_log_scale": {
+            "n": 36,
+            "mean_normal": -6.967196745458334,
+            "mean_tumor": -6.6935243776944455,
+            "mean_of_paired_differences": 0.2736723677638888,
+            "t": 1.3999699628008602,
+            "p_two_sided": 0.1703245050959211
+          },
+          "linear_ratio_exp2_of_log_difference": {
+            "n": 36,
+            "mean_normal": 0.009506322858508373,
+            "mean_tumor": 0.012281853211952591,
+            "mean_of_paired_differences": 0.0027755303534442183,
+            "t": 1.00924286402972,
+            "p_two_sided": 0.31978485922216954
+          },
+          "sensitivity_direct_ratio_of_deposited_log_scores": {
+            "n": 36,
+            "mean_normal": 0.43082318663386393,
+            "mean_tumor": 0.504531052756621,
+            "mean_of_paired_differences": 0.07370786612275704,
+            "t": 5.141128222020855,
+            "p_two_sided": 1.0469257846127437e-05
+          }
+        }
+      }
+    }
+  },
+  "GSE28735": {
+    "platform": [
+      "GPL6244"
+    ],
+    "matrix_samples": 90,
+    "paired_units": 45,
+    "RMA_declared_in_sample_metadata": true,
+    "probes_in_matrix_and_annotation": {
+      "7953532": "ENO2",
+      "8137979": "ACTB"
+    },
+    "paired_t_tests": {
+      "retain_primary": {
+        "ENO2_RMA": {
+          "n": 45,
+          "mean_normal": 4.72290688888889,
+          "mean_tumor": 5.836307555555556,
+          "mean_of_paired_differences": 1.1134006666666667,
+          "t": 6.5957031016004635,
+          "p_two_sided": 4.4856470912483996e-08
+        },
+        "ENO2_exp2_RMA": {
+          "n": 45,
+          "mean_normal": 29.93172609355119,
+          "mean_tumor": 69.23355812036385,
+          "mean_of_paired_differences": 39.301832026812654,
+          "t": 5.109232204065555,
+          "p_two_sided": 6.716296617654414e-06
+        },
+        "8137979": {
+          "ENO2_minus_ACTB_on_log_scale": {
+            "n": 45,
+            "mean_normal": -4.455916666666666,
+            "mean_tumor": -3.9906986666666664,
+            "mean_of_paired_differences": 0.4652180000000001,
+            "t": 3.745490745705614,
+            "p_two_sided": 0.0005200049718872926
+          },
+          "linear_ratio_exp2_of_log_difference": {
+            "n": 45,
+            "mean_normal": 0.05116053794575862,
+            "mean_tumor": 0.0739525127708589,
+            "mean_of_paired_differences": 0.022791974825100283,
+            "t": 3.2182044627747755,
+            "p_two_sided": 0.0024234149835056806
+          },
+          "sensitivity_direct_ratio_of_deposited_log_scores": {
+            "n": 45,
+            "mean_normal": 0.5141875644426565,
+            "mean_tumor": 0.5931496594883061,
+            "mean_of_paired_differences": 0.07896209504564967,
+            "t": 5.560217993451275,
+            "p_two_sided": 1.4883042210215756e-06
+          }
+        }
+      },
+      "average_technical_replicates": {
+        "ENO2_RMA": {
+          "n": 45,
+          "mean_normal": 4.72290688888889,
+          "mean_tumor": 5.836307555555556,
+          "mean_of_paired_differences": 1.1134006666666667,
+          "t": 6.5957031016004635,
+          "p_two_sided": 4.4856470912483996e-08
+        },
+        "ENO2_exp2_RMA": {
+          "n": 45,
+          "mean_normal": 29.93172609355119,
+          "mean_tumor": 69.23355812036385,
+          "mean_of_paired_differences": 39.301832026812654,
+          "t": 5.109232204065555,
+          "p_two_sided": 6.716296617654414e-06
+        },
+        "8137979": {
+          "ENO2_minus_ACTB_on_log_scale": {
+            "n": 45,
+            "mean_normal": -4.455916666666666,
+            "mean_tumor": -3.9906986666666664,
+            "mean_of_paired_differences": 0.4652180000000001,
+            "t": 3.745490745705614,
+            "p_two_sided": 0.0005200049718872926
+          },
+          "linear_ratio_exp2_of_log_difference": {
+            "n": 45,
+            "mean_normal": 0.05116053794575862,
+            "mean_tumor": 0.0739525127708589,
+            "mean_of_paired_differences": 0.022791974825100283,
+            "t": 3.2182044627747755,
+            "p_two_sided": 0.0024234149835056806
+          },
+          "sensitivity_direct_ratio_of_deposited_log_scores": {
+            "n": 45,
+            "mean_normal": 0.5141875644426565,
+            "mean_tumor": 0.5931496594883061,
+            "mean_of_paired_differences": 0.07896209504564967,
+            "t": 5.560217993451275,
+            "p_two_sided": 1.4883042210215756e-06
+          }
+        }
+      }
+    }
+  }
+}
