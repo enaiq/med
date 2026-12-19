@@ -1,0 +1,36 @@
+{
+  "study_doi":"10.1002/trc2.70221",
+  "registry":{"trial_id":"ChiCTR2100045375","date_of_registration":"2021-04-13","date_of_first_enrolment":"2021-04-01","prospective_registration":false,"paper_stated_recruitment_start":"2021-04-15"},
+  "flow_order_labels":["clusters enrolled","clusters randomly assigned","allocated to arm","assessed for eligibility","participants enrolled"],
+  "flow":{
+    "Control":{"assessed":421,"not_eligible":154,"exclusion_criterion":26,"refused":9,"other_exclusion":2,"enrolled":230,"followup_4_5":210,"followup_9":207,"withdrew_9":1},
+    "B":{"assessed":429,"not_eligible":179,"exclusion_criterion":29,"refused":11,"other_exclusion":0,"enrolled":210,"followup_4_5":190,"followup_9":190,"withdrew_9":0},
+    "BM":{"assessed":395,"not_eligible":166,"exclusion_criterion":5,"refused":6,"other_exclusion":0,"enrolled":218,"followup_4_5":198,"followup_9":205,"withdrew_9":2},
+    "BMR":{"assessed":398,"not_eligible":158,"exclusion_criterion":5,"refused":5,"other_exclusion":2,"enrolled":228,"followup_4_5":203,"followup_9":207,"withdrew_9":13}
+  },
+  "contrasts":{
+    "mITT_unadjusted":{
+      "4.5":[["B","-.15","-.38","-.09","-.14"],["BM",".03","-.11","-.04",".14"],["BMR",".04",".01",".11",".22"]],
+      "9":[["B",".08",".19","-.09","-.04"],["BM",".23",".47","-.04",".20"],["BMR",".26",".40","-.04",".34"]]
+    },
+    "mITT_adjusted":{
+      "4.5":[["B","-.14","-.37","-.09","-.14"],["BM",".03","-.11","-.03",".14"],["BMR",".05",".02",".11",".22"]],
+      "9":[["B",".08",".19","-.09","-.04"],["BM",".22",".46","-.03",".19"],["BMR",".26",".40","-.04",".34"]]
+    }
+  },
+  "contrast_column_order":["arm","printed_executive","DST-B","TMT-B","VFT"],
+  "TMT_B_per_protocol_9m_B":["-.19","-.37",".01",".04"],
+  "TMT_B_MNAR_9m_B":["-.19","-.34",".01",".05"],
+  "DST_B_per_protocol_9m_BMR":[".98",".59","1.34","<.001"],
+  "BMR_TMT_B_baseline_median_q1_q3":[161.7,111.3,40.0],
+  "baseline_exercise_yes_by_arm":[200,173,181,186],
+  "baseline_exercise_no_by_arm":[30,37,37,42],
+  "printed_exercise_yes_n":739,
+  "printed_exercise_no_n":146,
+  "printed_exercise_yes_pct":83.41,
+  "printed_exercise_no_pct":16.59,
+  "baseline_nominal_comparison":{
+    "education_above6_Control_BMR":[[129,101],[133,95]],
+    "married_Control_BM":[[187,43],[161,57]]
+  }
+}
