@@ -7,6 +7,7 @@
 | [肝内胆管癌代谢亚型验证](icca-dong-validation-overlap/REPORT.md) | 九组训练与验证来源谱系匹配，其中七组有外部蛋白组列；同一外部集用于选优与报告性能。 |
 | [中国双价 HPV 疫苗临床证据](hpv-vaccine-evidence/report-zh.md) | 广东共识的 12 月区间下界沿用 6 月值；十年原刊 72 格 P 复得同一二项口径，核对适用人群。 |
 | [肝内胆管癌后续血清 ROC](icca-serum-roc-propagation/ADDENDUM.md) | 536 条分型记录含八组已匹配病例；重建两库 ROC，复核去同源谱系的敏感性。 |
+| [正常压力脑积水 MRI 与蛋白组](inph-provenance/report-zh.md) | 八条影像 r/P 要求超过文载37人；分开复验取材与人数、差异门槛及维恩图计数。 |
 
 ## 证据边界
 
