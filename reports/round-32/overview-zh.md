@@ -6,6 +6,7 @@
 | --- | --- |
 | [HyperSTAR 空间表达模型](hyperstar-release-and-figure-audit/report-zh.md) | 两个公开代码包采用坐标超边与普通图注意力；乳腺癌生存图所标高低组方向与正文相反。 |
 | [HTRA1 与遗传性脑小血管病](htra1-small-vessel-disease/report-zh.md) | 同一亚组 26.7% 的家族史在原刊被写成相反方向；全国会议沿用原刊摘要把就诊年龄写作起病。 |
+| [视神经脊髓炎测量](nmosd-measurement/report-zh.md) | 双阳组末次 EDSS 原表重算 7.30，正文与原图约 6.8；OCT 图点及长段脊髓病灶分母另有差异。 |
 
 ## 证据边界
 
