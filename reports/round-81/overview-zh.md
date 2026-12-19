@@ -11,6 +11,7 @@
 | [子宫内膜癌 LVSI 模型验证](cjmri-lvsi-srt2-roc/report-zh.md) | 验证 ROC 的两条曲线标签与表 AUC 对应互换；百分比的单池分母下界高于 81，CA125 统计量另核。 |
 | [补证：儿童肾上腺队列的分类表](acc-yan-table5/report-zh.md) | 单个 29 人二分类表的正确数为 21 时，κ 至多 .48673；原 KNN 同列印准确率与 κ 都为 .7241。 |
 | [补证：子宫内膜癌 ROC 阶梯与操作点](cjmri-lvsi-srt2-roc/grid-appendix.md) | 表 2 的 HRT2 率值对应蓝线转折，蓝线图例标 SRT2；原像素与 22／119 网格相容。 |
+| [补证：华西涎腺分泌性癌原图 F／J](salivary-secretory-image-supp/image-addendum-zh.md) | 两幅病理图共享一处组织区域，坏死箭头位于重合区外；局部组织特征可以同时存在。 |
 
 ## 证据边界
 
