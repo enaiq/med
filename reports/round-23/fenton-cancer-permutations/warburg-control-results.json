@@ -1,0 +1,408 @@
+{
+  "GPB_reference40_DOI": "10.1023/a:1022073819618",
+  "GPB_reference40_pubmed": "https://pubmed.ncbi.nlm.nih.gov/12635849/",
+  "NPC_BH_under_point05": 9,
+  "NPC_finite_rows": 53,
+  "NPC_raw_under_point05": 14,
+  "PRKAA1_RefSeq_gene": "https://www.ncbi.nlm.nih.gov/gene/5562",
+  "cancer_point_estimate_outside_paired_interval": [
+    {
+      "CI": [
+        -0.206,
+        -0.136
+      ],
+      "Excel_column": "K",
+      "cancer": "LUAD",
+      "p": 0.0471271411627691,
+      "pair": "SLC26A6",
+      "r": -0.222,
+      "worksheets_rows_Excel": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "CI": [
+        0.036,
+        0.203
+      ],
+      "Excel_column": "H",
+      "cancer": "KIRC",
+      "p": 0.0441003395833037,
+      "pair": "SLC9A2",
+      "r": 0.22,
+      "worksheets_rows_Excel": [
+        26,
+        27,
+        28
+      ]
+    }
+  ],
+  "counts_and_aggregate_expression": {
+    "Teff": {
+      "PSM_features_used": 37,
+      "aggregate_probe_controls": {
+        "ATP6V0B": {
+          "r_after_linear_time_and_replicate_indicators": 0.87656,
+          "r_between_experiment_differences_at_same_time": 0.883785,
+          "r_log_on_late": 0.913527
+        },
+        "SLC16A1": {
+          "r_after_linear_time_and_replicate_indicators": -0.243759,
+          "r_between_experiment_differences_at_same_time": -0.322503,
+          "r_log_on_late": 0.192604
+        },
+        "SLC26A6": {
+          "r_after_linear_time_and_replicate_indicators": -0.234937,
+          "r_between_experiment_differences_at_same_time": -0.297947,
+          "r_log_on_late": -0.527575
+        },
+        "SLC4A2": {
+          "r_after_linear_time_and_replicate_indicators": 0.101906,
+          "r_between_experiment_differences_at_same_time": -0.000428,
+          "r_log_on_late": 0.268432
+        },
+        "SLC9A9": {
+          "r_after_linear_time_and_replicate_indicators": 0.047775,
+          "r_between_experiment_differences_at_same_time": 0.235134,
+          "r_log_on_late": 0.34428
+        }
+      },
+      "early_0_to_40": 6,
+      "late_60_to_360": 32,
+      "missing_prespecified_minutes_each_series": [
+        [],
+        []
+      ],
+      "observed_experiment_time_arrays": 38,
+      "per_series_array_counts": [
+        19,
+        19
+      ],
+      "same_time_matched_pairs_late": 16
+    },
+    "Treg": {
+      "PSM_features_used": 37,
+      "aggregate_probe_controls": {
+        "ATP6V0B": {
+          "r_after_linear_time_and_replicate_indicators": 0.814724,
+          "r_between_experiment_differences_at_same_time": 0.83185,
+          "r_log_on_late": 0.906726
+        },
+        "SLC16A1": {
+          "r_after_linear_time_and_replicate_indicators": -0.780991,
+          "r_between_experiment_differences_at_same_time": -0.876284,
+          "r_log_on_late": -0.753998
+        },
+        "SLC26A6": {
+          "r_after_linear_time_and_replicate_indicators": -0.240767,
+          "r_between_experiment_differences_at_same_time": -0.149723,
+          "r_log_on_late": -0.098042
+        },
+        "SLC4A2": {
+          "r_after_linear_time_and_replicate_indicators": 0.258257,
+          "r_between_experiment_differences_at_same_time": 0.470778,
+          "r_log_on_late": 0.336123
+        },
+        "SLC9A9": {
+          "r_after_linear_time_and_replicate_indicators": 0.424018,
+          "r_between_experiment_differences_at_same_time": 0.736046,
+          "r_log_on_late": 0.727786
+        }
+      },
+      "early_0_to_40": 6,
+      "late_60_to_360": 31,
+      "missing_prespecified_minutes_each_series": [
+        [
+          120
+        ],
+        []
+      ],
+      "observed_experiment_time_arrays": 37,
+      "per_series_array_counts": [
+        18,
+        19
+      ],
+      "same_time_matched_pairs_late": 15
+    }
+  },
+  "nominal_pearson_sample_size_fingerprint": {
+    "Teff": {
+      "ATP6V0B": {
+        "BH_all_NPC_panel": 2.5421743432512845e-08,
+        "CI": "[0.708,0.923]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 9.59311072925013e-10,
+        "r": 0.847,
+        "row": 93
+      },
+      "SLC16A1": {
+        "BH_all_NPC_panel": 0.008688785246228077,
+        "CI": "[0.247,0.753]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 0.00114757540987918,
+        "r": 0.549,
+        "row": 91
+      },
+      "SLC26A6": {
+        "BH_all_NPC_panel": 0.0036344109929162486,
+        "CI": "[-0.777,-0.3]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 0.000411442753915047,
+        "r": -0.587,
+        "row": 100
+      },
+      "SLC26A9": {
+        "BH_all_NPC_panel": 0.6892512518879286,
+        "CI": "[-0.47,0.215]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 0.429156439854748,
+        "r": -0.145,
+        "row": 101
+      },
+      "SLC4A1AP": {
+        "BH_all_NPC_panel": 0.5935006879879262,
+        "CI": "[-0.491,0.189]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 0.348994457528593,
+        "r": -0.171,
+        "row": 92
+      },
+      "SLC4A2": {
+        "BH_all_NPC_panel": 0.17211635067103515,
+        "CI": "[0.022,0.635]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 0.0383460063057639,
+        "r": 0.368,
+        "row": 94
+      },
+      "SLC4A3": {
+        "BH_all_NPC_panel": 0.873219477201104,
+        "CI": "[-0.394,0.301]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 0.774364442046262,
+        "r": -0.053,
+        "row": 95
+      },
+      "SLC4A4": {
+        "BH_all_NPC_panel": 0.5935006879879262,
+        "CI": "[-0.488,0.192]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 0.358340038030446,
+        "r": -0.168,
+        "row": 90
+      },
+      "SLC4A9": {
+        "BH_all_NPC_panel": 0.7016288952329944,
+        "CI": "[-0.221,0.465]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 0.450101555432487,
+        "r": 0.138,
+        "row": 98
+      },
+      "SLC9A2": {
+        "BH_all_NPC_panel": 0.8876252107155354,
+        "CI": "[-0.382,0.315]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32,
+          33
+        ],
+        "p": 0.834990436039842,
+        "r": -0.038,
+        "row": 97
+      },
+      "SLC9A3": {
+        "BH_all_NPC_panel": 0.9130035912092284,
+        "CI": "[-0.327,0.37]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32,
+          33
+        ],
+        "p": 0.895777108356224,
+        "r": 0.024,
+        "row": 96
+      },
+      "SLC9A9": {
+        "BH_all_NPC_panel": 0.4234561099161584,
+        "CI": "[-0.13,0.535]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          32
+        ],
+        "p": 0.207733185996606,
+        "r": 0.229,
+        "row": 99
+      }
+    },
+    "Treg": {
+      "ATP6V0B": {
+        "BH_all_NPC_panel": 5.624666873465458e-11,
+        "CI": "[0.823,0.957]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 1.06125790065386e-12,
+        "r": 0.911,
+        "row": 81
+      },
+      "SLC16A1": {
+        "BH_all_NPC_panel": 2.606382818166007e-08,
+        "CI": "[-0.925,-0.709]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 1.47531102915057e-09,
+        "r": -0.85,
+        "row": 79
+      },
+      "SLC26A6": {
+        "BH_all_NPC_panel": 0.8876252107155354,
+        "CI": "[-0.387,0.32]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31,
+          32
+        ],
+        "p": 0.837382274259939,
+        "r": -0.038,
+        "row": 88
+      },
+      "SLC26A9": {
+        "BH_all_NPC_panel": 0.4234561099161584,
+        "CI": "[-0.543,0.131]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 0.204633849948707,
+        "r": -0.234,
+        "row": 89
+      },
+      "SLC4A1AP": {
+        "BH_all_NPC_panel": 0.17211635067103515,
+        "CI": "[-0.642,-0.021]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 0.038969739774574,
+        "r": -0.373,
+        "row": 80
+      },
+      "SLC4A2": {
+        "BH_all_NPC_panel": 0.1839319163281792,
+        "CI": "[0.009,0.635]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 0.0451153757031383,
+        "r": 0.362,
+        "row": 82
+      },
+      "SLC4A3": {
+        "BH_all_NPC_panel": 0.8876252107155354,
+        "CI": "[-0.313,0.394]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 0.804972663519087,
+        "r": 0.046,
+        "row": 83
+      },
+      "SLC4A4": {
+        "BH_all_NPC_panel": 0.9130035912092284,
+        "CI": "[-0.376,0.333]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          30,
+          31
+        ],
+        "p": 0.895046953746727,
+        "r": -0.025,
+        "row": 78
+      },
+      "SLC4A9": {
+        "BH_all_NPC_panel": 0.18499173528632182,
+        "CI": "[0.003,0.631]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 0.0488657413963869,
+        "r": 0.357,
+        "row": 86
+      },
+      "SLC9A2": {
+        "BH_all_NPC_panel": 0.7090354382366003,
+        "CI": "[-0.23,0.467]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 0.468230949778887,
+        "r": 0.135,
+        "row": 85
+      },
+      "SLC9A3": {
+        "BH_all_NPC_panel": 0.8315798140842707,
+        "CI": "[-0.269,0.435]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 0.611917221684652,
+        "r": 0.095,
+        "row": 84
+      },
+      "SLC9A9": {
+        "BH_all_NPC_panel": 0.00012001836776650387,
+        "CI": "[0.469,0.848]",
+        "n_compatible_with_normal_3_decimal_pearson": [
+          31
+        ],
+        "p": 9.0579900201135e-06,
+        "r": 0.706,
+        "row": 87
+      }
+    }
+  },
+  "non_timeseries_ThGFP_and_ThGARP_total": 6,
+  "sources": {
+    "GEO-upstream.xml": {
+      "sha256": "f6144b69d0351534dca50024d43aa5283cd194f1740d9ba6968f6f71b280d216",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3531908.1/PMC3531908.1.xml"
+    },
+    "GPL570.annot.gz": {
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz"
+    },
+    "GSE11292.gz": {
+      "sha256": "16dff00d60274f7d984abf9ba70e24223fa2843c0a976e58aea09c1096c4aef7",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE11nnn/GSE11292/matrix/GSE11292_series_matrix.txt.gz"
+    },
+    "PMC6818181.1.xml": {
+      "sha256": "a1b188ff37f4f9051aaec0acfd69929a6345467804bd131fd811d4b2feb2f64b",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6818181.1/PMC6818181.1.xml"
+    },
+    "mmc10.xlsx": {
+      "sha256": "6d0b3d045544a397b417d61ad55fa1f66dddc1667fc492a5d4da84f4fe6aa3bd",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6818181.1/mmc10.xlsx"
+    },
+    "mmc9.docx": {
+      "sha256": "ad3c51bc719103f5d9f441f8b8a21d92821fbe41e0a5aa5eb7ad59323c72f6fa",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6818181.1/mmc9.docx"
+    }
+  },
+  "underlying_GEO_total_arrays": 81
+}

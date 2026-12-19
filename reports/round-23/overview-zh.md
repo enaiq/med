@@ -4,7 +4,7 @@
 
 | 专题 | 主要事实 |
 | --- | --- |
-| [14 癌种 Fenton 模型](fenton-cancer-permutations/report-zh.md) | 12/14 个癌种的置换表连续 100 格精确三重重列；13/14 个线粒体主表均值高于同癌种公开已选模型最大值。 |
+| [14 癌种 Fenton 模型](fenton-cancer-permutations/report-zh.md) | 12/14 个癌种的置换表连续 100 格精确三重重列；13/14 个线粒体主表均值高于同癌种公开已选模型最大值；[补件](fenton-cancer-permutations/warburg-controls-addendum-zh.md)复核 T 细胞分母及两个相关区间。 |
 | [胰腺癌单细胞图谱](pdac-reference-provenance/report-zh.md) | 22 份 HD 均按公开图例和方法追溯至外科组织；9 份为同批 PDAC 病人的配对癌旁，另有 2 个本地标签跨组重复。 |
 | [中国烟草归因肺癌负担](tobacco-cancer-burden/report-zh.md) | 绝对数量的摘要与表格相差 10–100 倍；24 个区间端点有 3 个固定人口复算差异，另一同源研究印 2019 年死亡下限 424,000（本刊 414,000）。 |
 | [路易体痴呆诊断指南](dlb-guideline-source-chain/report-zh.md) | 两份国内文献把同一组合列入两个诊断级别；一组 SPECT 性能数字被并用于 PET，另有优势比与准确率的转述差异。 |

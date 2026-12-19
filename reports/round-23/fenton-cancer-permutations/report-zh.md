@@ -44,6 +44,8 @@
 
 ## 复验与范围
 
+[正常 T 细胞分母与癌症相关区间补件](warburg-controls-addendum-zh.md)另列 2019 年 GPB 的对照复算。
+
 ```bash
 # Python 需 openpyxl 和 scipy。
 python verify.py > rerun.json
