@@ -8,6 +8,7 @@
 | [上海 iNPH 人口外推与诊断共识引用](inph-prevalence-census/report-zh.md) | 核实六处累计年龄倒挂、56 格舍入指纹及患病率指标更名 |
 | [POUT 引文版本与国内队列的总生存和毒性表](pout-utuc-chain/report-zh.md) | 两项 HR 和区间错向、四格毒性分母及 DFS/OS 临界 P 值 |
 | [HematoMap 的患者检验与队列编号](hematomap/report-zh.md) | 核对三配对的精确检验边界、Methods 两队列标号及同供者复测 |
+| [阿尔茨海默病发展模型的散点拟合与数据谱系](fenton-ad-model-audit/report-zh.md) | 读图核 R² 和方程，核预测与响应代理重合、前作统计及条件反例 |
 
 ## 证据边界
 
