@@ -5,6 +5,10 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [Bapineuzumab 母试验与开放延伸](bapineuzumab-trial-lineage/report-zh.md) | 两处中文来源写 1,221 名携带者，原为 1,121；延伸校样对调母试验号，同行政登记与发表人数另差 566。 |
+| [肾上腺皮质癌外验的结局与队列来源](acc-outcome-provenance/report-zh.md) | 国内原图含零天死亡，按方法排除后 P 从 .02293 变为 .05380；另核 44 格风险表及儿童集错链。 |
+| [乳腺癌保乳后省略放疗证据](breast-rt-omission/report-zh.md) | 两篇下游同列 CALGB 三对数字；早期摘要生存数采用相反臂序，成熟结果及检验另核。国内 311 人原刊亦有回归表差异。 |
+| [涎腺分泌性癌原刊生存图与检测口径](salivary-secretory/report-zh.md) | 两条生存线在首例报告死亡前已下降，图示删失标记的数目和时间与所报死亡汇总对应。 |
+| [子宫内膜癌 LVSI 模型验证](cjmri-lvsi-srt2-roc/report-zh.md) | 验证 ROC 的两条曲线标签与表 AUC 对应互换；百分比的单池分母下界高于 81，CA125 统计量另核。 |
 
 ## 证据边界
 

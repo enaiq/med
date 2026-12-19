@@ -1,0 +1,106 @@
+{
+  "catalogues": {
+    "blacklight.csv": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "rows": 500,
+      "exact_substring_counts": {
+        "10.3969/j.issn.1674-9081.2018.04.005": 0,
+        "10.1186/s12957-025-03932-w": 0,
+        "10.1200/jco.2010.28.15_suppl.507": 0,
+        "10.1200/jco.2012.45.2615": 0,
+        "10.1056/nejmoa040587": 0,
+        "10.19538/j.cjps.issn1005-2208.2022.02.03": 0,
+        "10.1016/s1470-2045(14)71221-5": 0,
+        "10.1056/nejmoa2207586": 0,
+        "10.13471/j.cnki.j.sun.yat-sen.univ(med.sci).2025.0218": 0,
+        "isrctn95889329": 0,
+        "pmc3691356": 0,
+        "pmc12239254": 0
+      }
+    },
+    "msosupp.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "rows": 26,
+      "exact_substring_counts": {
+        "10.3969/j.issn.1674-9081.2018.04.005": 0,
+        "10.1186/s12957-025-03932-w": 0,
+        "10.1200/jco.2010.28.15_suppl.507": 0,
+        "10.1200/jco.2012.45.2615": 0,
+        "10.1056/nejmoa040587": 0,
+        "10.19538/j.cjps.issn1005-2208.2022.02.03": 0,
+        "10.1016/s1470-2045(14)71221-5": 0,
+        "10.1056/nejmoa2207586": 0,
+        "10.13471/j.cnki.j.sun.yat-sen.univ(med.sci).2025.0218": 0,
+        "isrctn95889329": 0,
+        "pmc3691356": 0,
+        "pmc12239254": 0
+      }
+    },
+    "msorng.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "rows": 418,
+      "exact_substring_counts": {
+        "10.3969/j.issn.1674-9081.2018.04.005": 0,
+        "10.1186/s12957-025-03932-w": 0,
+        "10.1200/jco.2010.28.15_suppl.507": 0,
+        "10.1200/jco.2012.45.2615": 0,
+        "10.1056/nejmoa040587": 0,
+        "10.19538/j.cjps.issn1005-2208.2022.02.03": 0,
+        "10.1016/s1470-2045(14)71221-5": 0,
+        "10.1056/nejmoa2207586": 0,
+        "10.13471/j.cnki.j.sun.yat-sen.univ(med.sci).2025.0218": 0,
+        "isrctn95889329": 0,
+        "pmc3691356": 0,
+        "pmc12239254": 0
+      }
+    }
+  },
+  "manual": {
+    "search_date": "2026-12-19 UTC",
+    "queries": [
+      "\"10.3969/j.issn.1674-9081.2018.04.005\" \"63%\" CALGB correction PubPeer",
+      "\"10.1186/s12957-025-03932-w\" CALGB correction PubPeer \"63%\"",
+      "CALGB \"63%\" \"61%\" \"98%\" \"96%\" Chinese radiotherapy erratum \"67%\" 66%",
+      "site:pubpeer.com \"s12957-025-03932-w\" OR \"JCO.2012.45.2615\" OR \"1674-9081.2018.04.005\"",
+      "\"10.13471/j.cnki.j.sun.yat-sen.univ(med.sci).2025.0218\" 更正 5.504 2.292",
+      "\"全乳放疗在70岁以上老年乳腺癌预后中的临床价值分析\" 更正 勘误 \"2.292\"",
+      "\"65岁以上\" \"CALGB9343\" \"3.6\" 乳腺 保乳 2022 中国实用外科 DOI"
+    ],
+    "already_published": [
+      {
+        "url": "https://ascopubs.org/doi/10.1200/jco.2010.28.15_suppl.507",
+        "scope": "ASCO 2010 source already prints the four early BCSS/OS numbers in its stated arm order and p=.015 for first recurrence. The novel observation being checked is the later source/arm/statistic reassignment in the two specified publications."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3691356/",
+        "scope": "2013 result already states the different mature rates and significant recurrence. Original clinical result is prior evidence rather than a new discovery."
+      },
+      {
+        "url": "https://doi.org/10.19538/j.cjps.issn1005-2208.2022.02.03",
+        "scope": "2022 bibliographic source and publication reprint are the same document and counted once."
+      }
+    ],
+    "coverage": "Scope: exact published identifiers in three bounded public inventories; indexed DOI/title, exact-number and correction/PubPeer queries. Returned original sources, independent correctly phrased reports, and republications; no focused matching correction or targeted published discrepancy surfaced. Coverage does not determine global priority or database presence outside the queried datasets.",
+    "repository_dedup": "Untruncated current main tree 0ea6ee22da876406996cd327b8980c521fdd3545388403aefb3ee4ff5f89be87, 3,843 paths. Cross-checked R53 breast axillary surgical staging report (as opposed to RT omission) and nearby R47 CDK4/6, R62 pCR endpoint, R63 endocrine risk reduction, R67 prostate and R69 MRI paths; R43 meningioma RT has a different disease/indication.",
+    "pubpeer_search_urls": [
+      "https://pubpeer.com/search?q=10.3969%2Fj.issn.1674-9081.2018.04.005",
+      "https://pubpeer.com/search?q=10.1186%2Fs12957-025-03932-w",
+      "https://pubpeer.com/search?q=10.1200%2Fjco.2010.28.15_suppl.507",
+      "https://pubpeer.com/search?q=10.1200%2Fjco.2012.45.2615",
+      "https://pubpeer.com/search?q=10.1056%2Fnejmoa040587",
+      "https://pubpeer.com/search?q=10.19538%2Fj.cjps.issn1005-2208.2022.02.03",
+      "https://pubpeer.com/search?q=10.1016%2Fs1470-2045%2814%2971221-5",
+      "https://pubpeer.com/search?q=10.1056%2Fnejmoa2207586",
+      "https://pubpeer.com/search?q=10.13471%2Fj.cnki.j.sun.yat-sen.univ%28med.sci%29.2025.0218",
+      "https://pubpeer.com/search?q=isrctn95889329",
+      "https://pubpeer.com/search?q=pmc3691356",
+      "https://pubpeer.com/search?q=pmc12239254"
+    ]
+  }
+}
