@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [BraTS 的跨版本病例和距离口径](brats-cross-version-evaluation/report-zh.md) | 三份国内原刊的验证年份、分区分值、敏感度与 Hausdorff 公式和像素间距，按原件分别复算。 |
+| [CAMELLIA 多组学模型方差与分层](cmj-breast-multiomics-survival/REPORT.md) | 12 组 F、区间及 P 匹配方差比较；C-index 两表、化疗图注和公开计量分别复核。 |
 
 ## 证据边界
 

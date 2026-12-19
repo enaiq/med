@@ -1,0 +1,615 @@
+{
+  "cindex_S4_and_S5": {
+    "entries": [
+      {
+        "model": "clinical",
+        "endpoint": "PFS",
+        "S4": "0.684",
+        "S5": "0.594",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0.089
+      },
+      {
+        "model": "clinical",
+        "endpoint": "OS",
+        "S4": "0.663",
+        "S5": "0.664",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0
+      },
+      {
+        "model": "cca",
+        "endpoint": "PFS",
+        "S4": "0.690",
+        "S5": "0.606",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0.083
+      },
+      {
+        "model": "cca",
+        "endpoint": "OS",
+        "S4": "0.737",
+        "S5": "0.730",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0.006
+      },
+      {
+        "model": "CT_CTC",
+        "endpoint": "PFS",
+        "S4": "0.684",
+        "S5": "0.619",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0.064
+      },
+      {
+        "model": "CT_CTC",
+        "endpoint": "OS",
+        "S4": "0.758",
+        "S5": "0.7688",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0.01025
+      },
+      {
+        "model": "CT_ctDNA",
+        "endpoint": "PFS",
+        "S4": "0.699",
+        "S5": "0.607",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0.091
+      },
+      {
+        "model": "CT_ctDNA",
+        "endpoint": "OS",
+        "S4": "0.775",
+        "S5": "0.7454",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0.02905
+      },
+      {
+        "model": "fusion",
+        "endpoint": "PFS",
+        "S4": "0.725",
+        "S5": "0.653",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0.071
+      },
+      {
+        "model": "fusion",
+        "endpoint": "OS",
+        "S4": "0.811",
+        "S5": "0.827",
+        "same_value_printed": false,
+        "gap_beyond_rounding": 0.015
+      }
+    ],
+    "S5_comparisons": [
+      {
+        "endpoint": "PFS",
+        "models": [
+          "fusion",
+          "cca"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.653",
+          "0.606",
+          "0.0086"
+        ],
+        "delta_S5": 0.047,
+        "delta_S4": 0.035
+      },
+      {
+        "endpoint": "OS",
+        "models": [
+          "fusion",
+          "cca"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.827",
+          "0.730",
+          "<0.0001"
+        ],
+        "delta_S5": 0.097,
+        "delta_S4": 0.074
+      },
+      {
+        "endpoint": "PFS",
+        "models": [
+          "fusion",
+          "clinical"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.653",
+          "0.594",
+          "0.0137"
+        ],
+        "delta_S5": 0.059,
+        "delta_S4": 0.041
+      },
+      {
+        "endpoint": "OS",
+        "models": [
+          "fusion",
+          "clinical"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.827",
+          "0.664",
+          "<0.0001"
+        ],
+        "delta_S5": 0.163,
+        "delta_S4": 0.148
+      },
+      {
+        "endpoint": "PFS",
+        "models": [
+          "fusion",
+          "CT_CTC"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.653",
+          "0.619",
+          "0.0982"
+        ],
+        "delta_S5": 0.034,
+        "delta_S4": 0.041
+      },
+      {
+        "endpoint": "OS",
+        "models": [
+          "fusion",
+          "CT_CTC"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.827",
+          "0.7688",
+          "0.0350"
+        ],
+        "delta_S5": 0.0582,
+        "delta_S4": 0.053
+      },
+      {
+        "endpoint": "PFS",
+        "models": [
+          "fusion",
+          "CT_ctDNA"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.653",
+          "0.607",
+          "0.0817"
+        ],
+        "delta_S5": 0.046,
+        "delta_S4": 0.026
+      },
+      {
+        "endpoint": "OS",
+        "models": [
+          "fusion",
+          "CT_ctDNA"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.827",
+          "0.7454",
+          "0.0274"
+        ],
+        "delta_S5": 0.0816,
+        "delta_S4": 0.036
+      },
+      {
+        "endpoint": "PFS",
+        "models": [
+          "CT_CTC",
+          "CT_ctDNA"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.619",
+          "0.607",
+          "0.6758"
+        ],
+        "delta_S5": 0.012,
+        "delta_S4": -0.015
+      },
+      {
+        "endpoint": "OS",
+        "models": [
+          "CT_CTC",
+          "CT_ctDNA"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.7688",
+          "0.7454",
+          "0.7158"
+        ],
+        "delta_S5": 0.0234,
+        "delta_S4": -0.017
+      },
+      {
+        "endpoint": "PFS",
+        "models": [
+          "cca",
+          "clinical"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.606",
+          "0.594",
+          "0.2233"
+        ],
+        "delta_S5": 0.012,
+        "delta_S4": 0.006
+      },
+      {
+        "endpoint": "OS",
+        "models": [
+          "cca",
+          "clinical"
+        ],
+        "C_index_and_P_as_in_S5": [
+          "0.730",
+          "0.664",
+          "0.0140"
+        ],
+        "delta_S5": 0.066,
+        "delta_S4": 0.074
+      }
+    ],
+    "entries_with_different_printed_values": 10,
+    "entries_with_disjoint_rounding_intervals": 9
+  },
+  "Fisher_variance_fingerprint_S6": {
+    "printed_F_CI_and_p": {
+      "PFS": [
+        {
+          "a": "fusion",
+          "b": "cca",
+          "F": "2.102",
+          "lower": "1.306",
+          "upper": "3.383",
+          "p": "0.0024",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 1,
+          "p_at_reported_F_and_69_69": 0.0023647827258968736,
+          "CI_at_reported_F_and_69_69": [
+            1.3061245342870134,
+            3.382835161588872
+          ]
+        },
+        {
+          "a": "fusion",
+          "b": "clinical",
+          "F": "3.037",
+          "lower": "1.887",
+          "upper": "4.887",
+          "p": "<0.0001",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 1,
+          "p_at_reported_F_and_69_69": 7.227305131182591e-06,
+          "CI_at_reported_F_and_69_69": [
+            1.887107616855214,
+            4.887569165435493
+          ]
+        },
+        {
+          "a": "fusion",
+          "b": "CT_CTC",
+          "F": "0.808",
+          "lower": "0.502",
+          "upper": "1.300",
+          "p": "0.3777",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 2,
+          "p_at_reported_F_and_69_69": 0.37808759298986316,
+          "CI_at_reported_F_and_69_69": [
+            0.5020688029038568,
+            1.3003476739123736
+          ]
+        },
+        {
+          "a": "fusion",
+          "b": "CT_ctDNA",
+          "F": "0.389",
+          "lower": "0.242",
+          "upper": "0.627",
+          "p": "0.0001",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 6,
+          "p_at_reported_F_and_69_69": 0.00012384466915809063,
+          "CI_at_reported_F_and_69_69": [
+            0.24171381723960433,
+            0.6260337192474175
+          ]
+        },
+        {
+          "a": "CT_CTC",
+          "b": "CT_ctDNA",
+          "F": "0.482",
+          "lower": "0.299",
+          "upper": "0.776",
+          "p": "0.0028",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 6,
+          "p_at_reported_F_and_69_69": 0.002810436280294081,
+          "CI_at_reported_F_and_69_69": [
+            0.29950143935601353,
+            0.7757024490417871
+          ]
+        },
+        {
+          "a": "cca",
+          "b": "clinical",
+          "F": "1.445",
+          "lower": "0.898",
+          "upper": "2.325",
+          "p": "0.1289",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 1,
+          "p_at_reported_F_and_69_69": 0.1287395212583342,
+          "CI_at_reported_F_and_69_69": [
+            0.8978829457872192,
+            2.3254980059447767
+          ]
+        }
+      ],
+      "OS": [
+        {
+          "a": "fusion",
+          "b": "cca",
+          "F": "2.892",
+          "lower": "1.797",
+          "upper": "4.65",
+          "p": "<0.0001",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 1,
+          "p_at_reported_F_and_69_69": 1.7247601663768428e-05,
+          "CI_at_reported_F_and_69_69": [
+            1.7970086361360813,
+            4.654214694250722
+          ]
+        },
+        {
+          "a": "fusion",
+          "b": "clinical",
+          "F": "2.410",
+          "lower": "1.498",
+          "upper": "3.879",
+          "p": "0.0003",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 1,
+          "p_at_reported_F_and_69_69": 0.0003382386233639952,
+          "CI_at_reported_F_and_69_69": [
+            1.497507196780068,
+            3.8785122452089356
+          ]
+        },
+        {
+          "a": "fusion",
+          "b": "CT_CTC",
+          "F": "0.368",
+          "lower": "0.228",
+          "upper": "0.592",
+          "p": "<0.0001",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 9,
+          "p_at_reported_F_and_69_69": 4.999882997932051e-05,
+          "CI_at_reported_F_and_69_69": [
+            0.2286649993423506,
+            0.5922375544551404
+          ]
+        },
+        {
+          "a": "fusion",
+          "b": "CT_ctDNA",
+          "F": "0.908",
+          "lower": "0.564",
+          "upper": "1.461",
+          "p": "0.6885",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 1,
+          "p_at_reported_F_and_69_69": 0.6896625481087764,
+          "CI_at_reported_F_and_69_69": [
+            0.5642060309860173,
+            1.4612817919708354
+          ]
+        },
+        {
+          "a": "CT_CTC",
+          "b": "CT_ctDNA",
+          "F": "2.468",
+          "lower": "1.534",
+          "upper": "3.972",
+          "p": "0.0002",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 1,
+          "p_at_reported_F_and_69_69": 0.00023508563105621992,
+          "CI_at_reported_F_and_69_69": [
+            1.533546789067721,
+            3.9718540336828436
+          ]
+        },
+        {
+          "a": "cca",
+          "b": "clinical",
+          "F": "0.834",
+          "lower": "0.518",
+          "upper": "1.341",
+          "p": "0.4514",
+          "ordinary_variance_F_valid_at_69_69": true,
+          "df_pairs_fitting_this_row_in_2_to_140": 2,
+          "p_at_reported_F_and_69_69": 0.4528467081679919,
+          "CI_at_reported_F_and_69_69": [
+            0.5182244822052184,
+            1.3421905446075735
+          ]
+        }
+      ]
+    },
+    "joint_df_pairs_in_2_to_140_per_group": [
+      [
+        69,
+        69
+      ]
+    ],
+    "ratio_closure": {
+      "PFS": {
+        "variance_ratio_cycle_compatibility": true
+      },
+      "OS": {
+        "variance_ratio_cycle_compatibility": true
+      }
+    },
+    "control_equal_means_synthetic": {
+      "n_per_series": 70,
+      "both_means": [
+        0.6999999999999997,
+        0.6999999999999998
+      ],
+      "variance_ratio": 2.1019999999999994,
+      "two_sided_variance_test_p": 0.0023647827258968736
+    },
+    "leave_one_out_with_70_people": {
+      "unique_observations_in_each_test_fold": 1,
+      "within_fold_candidate_pairs": 0,
+      "training_fold_n": 69,
+      "common_training_people_between_distinct_folds": 68,
+      "pooled_heldout_candidate_pairs_before_survival_restriction": 2415
+    }
+  },
+  "S2_data_counting": {
+    "n_QC_rows": 70,
+    "unique_authors_sample_codes_count": 70,
+    "nonintegral_readcount_cells": 2,
+    "fields_with_noninteger_read_count_by_name": [
+      "total reads",
+      "uniquely mapped reads"
+    ],
+    "same_row_has_both_read_counts_nonintegral": 1,
+    "mapped_reads_exceed_passing_reads_if_same_units": 4,
+    "ratio_range_for_those_violations": [
+      1.0291820126298805,
+      1.225312502384948
+    ],
+    "integer_multiplier_scan_in_bases_per_read_1_to_200_hits_at_least_once": {
+      "80": 27
+    },
+    "matches_80_to_half_read": 27,
+    "matches_80_by_pdf_page": {
+      "7": 13,
+      "8": 14
+    },
+    "matches_80_exact_nearest_integer_mapped_read": 26,
+    "signed_residual_counts_bases_minus_80_times_mapped": {
+      "negative": 12,
+      "zero": 2,
+      "positive": 13
+    },
+    "largest_80_residual_range": [
+      -33.0,
+      39.0
+    ],
+    "max_hits_over_69_nonzero_cyclic_row_shifts": 0,
+    "total_effective_bases_min_max": [
+      1742624450,
+      18312124446
+    ],
+    "fraction_target_covered_at_10x_percent_range": [
+      99.92,
+      99.99
+    ],
+    "n_incompatible_with_full_genome_3e9_if_using_reported_effective_bases_and_10x_coverage": 70
+  },
+  "subgroup_figures": {
+    "S6_xref": 161,
+    "S6_image_sha256": "89b955ac39fc2403c4caf525a763dc6386f056cf37a60fea87bfaa68351ffd3c",
+    "S7_xref": 166,
+    "S7_image_sha256": "fc22c1e65fd20732c0c32cca2d29f3d901371b2f4a7a3a1388bbdfc8752c5aed",
+    "S7D_at_risk_and_HR_transcription": [
+      {
+        "caption_slot": "upper",
+        "caption_status": "yes",
+        "S1_and_S6_label": "no",
+        "image_PFS_at_risk_zero_LS_HS": [
+          12,
+          10
+        ],
+        "image_OS_at_risk_zero_LS_HS": [
+          10,
+          12
+        ],
+        "PFS_HR_in_both_image_panels": "5.278",
+        "OS_HR_in_both_image_panels": "8.593"
+      },
+      {
+        "caption_slot": "lower",
+        "caption_status": "no",
+        "S1_and_S6_label": "yes",
+        "image_PFS_at_risk_zero_LS_HS": [
+          16,
+          32
+        ],
+        "image_OS_at_risk_zero_LS_HS": [
+          15,
+          33
+        ],
+        "PFS_HR_in_both_image_panels": "3.109",
+        "OS_HR_in_both_image_panels": "5.105"
+      }
+    ],
+    "sum_PFS_LS_HS_at_zero": [
+      28,
+      42
+    ],
+    "sum_OS_LS_HS_at_zero": [
+      25,
+      45
+    ],
+    "Figure_S3B_fusion_control_at_zero_PFS_LS_HS": [
+      28,
+      42
+    ],
+    "Figure_S3B_fusion_control_at_zero_OS_LS_HS": [
+      25,
+      45
+    ]
+  },
+  "publication_relationships": {
+    "CCA_as_printed_examples": [
+      {
+        "common_scale_of_unit_sd_data": 0.25,
+        "printed_formula": 16.0,
+        "Pearson": 1.0
+      },
+      {
+        "common_scale_of_unit_sd_data": 0.5,
+        "printed_formula": 4.0,
+        "Pearson": 1.0
+      },
+      {
+        "common_scale_of_unit_sd_data": 1.0,
+        "printed_formula": 1.0,
+        "Pearson": 1.0
+      },
+      {
+        "common_scale_of_unit_sd_data": 2.0,
+        "printed_formula": 0.25,
+        "Pearson": 1.0
+      },
+      {
+        "common_scale_of_unit_sd_data": 4.0,
+        "printed_formula": 0.0625,
+        "Pearson": 1.0
+      }
+    ],
+    "both_unit_variances_compatibility_control": 1.0,
+    "same_trial_source_substudies": [
+      {
+        "name": "PMC8260637.1.xml",
+        "same_registered_parent": "NCT01917279",
+        "published_patients": 125
+      },
+      {
+        "name": "PMC6319003.1.xml",
+        "same_registered_parent": "NCT01917279",
+        "published_patients": 108
+      }
+    ]
+  }
+}
