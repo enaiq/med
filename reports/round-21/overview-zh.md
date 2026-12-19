@@ -7,6 +7,7 @@
 | [中国肝癌筛查指南的对照组与随访](liver-surveillance-evidence/report-zh.md) | 核实彰化两种比较、启东分批年龄及中山年龄表，区分先行披露 |
 | [痴呆护理指南的六月风险与上海生存曲线](dementia-prognosis-evidence/report-zh.md) | 构造汇总反例核分层死亡风险，并核原图编号与临床分母 |
 | [仁济脑小血管病的登记、计数与认知统计](renji-csvd/report-zh.md) | 两篇登记号冲突、原表暴露差二十人、萎缩评分范围及双语招募窗 |
+| [Neotorch 的病理反应比较轴与期中分母](neotorch-trial-chain/report-zh.md) | 核对两种 MPR 比较、404/501 人口径及主要终点的检验层级 |
 
 ## 证据边界
 
