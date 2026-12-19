@@ -1,0 +1,451 @@
+{
+  "checked_utc_date": "2026-12-19",
+  "sources": [
+    {
+      "id": "cardiac-consensus-pdf",
+      "filename": "cardiac2023.pdf",
+      "type": "pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202309/20230920101510_23odo72fcn.pdf",
+      "checks": [
+        {
+          "name": "PDF p8 / printed p462: AF treatment, estimation object and 358-person claim",
+          "page": 8,
+          "tokens": [
+            "房颤合并认知障碍的治疗",
+            "降低术后MCI发病率",
+            "一项对358例基线存在认知障碍的老年房颤患者进行10年随访",
+            "超过90%消融后新发的无症状性脑缺血病灶",
+            "1年可自行消失"
+          ]
+        },
+        {
+          "name": "PDF p14 / printed p468: reference rows 92–95",
+          "page": 14,
+          "tokens": [
+            "[92] Kim",
+            "4483-4493.DOI:10.1016/j.jacc.2013.03.073",
+            "[93] Medi",
+            "531-539.DOI:10.1016/j.hrthm.2011.06.030",
+            "[94] Deneke",
+            "1705-1711.DOI:10.1159/000342195",
+            "[95] Cacciatore",
+            "143-148.DOI:10.1159/000342195"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cardiac-consensus-CMA-JATS",
+      "filename": "cardiac2023-jats.html",
+      "type": "jats_html",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn112148-20230220-00096",
+      "checks": [
+        {
+          "name": "official [91] correctly linked",
+          "scope": "R91",
+          "tokens": [
+            "Piccini",
+            "10.1136/heartjnl-2020-316612"
+          ]
+        },
+        {
+          "name": "official [92] mislinked",
+          "scope": "R92",
+          "tokens": [
+            "Kim",
+            "4483-4493",
+            "10.1016/j.jacc.2013.03.073"
+          ]
+        },
+        {
+          "name": "official [93] mislinked",
+          "scope": "R93",
+          "tokens": [
+            "Medi",
+            "531-539",
+            "10.1016/j.hrthm.2011.06.030"
+          ]
+        },
+        {
+          "name": "official [94] mislinked",
+          "scope": "R94",
+          "tokens": [
+            "Deneke",
+            "1705-1711",
+            "10.1159/000342195"
+          ]
+        },
+        {
+          "name": "official [95] correctly linked",
+          "scope": "R95",
+          "tokens": [
+            "Cacciatore",
+            "143-148",
+            "10.1159/000342195"
+          ]
+        }
+      ],
+      "audit_all_jats_dois": true
+    },
+    {
+      "id": "national-af-guide-downstream",
+      "filename": "afguide2023.pdf",
+      "type": "pdf",
+      "url": "https://www.icuguideline.com/wp-content/uploads/2023/06/心房颤动诊断和治疗中国指南.pdf",
+      "official_title_url": "https://csc.cma.org.cn/art/2023/6/21/art_619_51441.html",
+      "checks": [
+        {
+          "name": "PDF p3 / printed p574: diagnostic screening and reference",
+          "page": 3,
+          "tokens": [
+            "房颤患者的认知障碍发生率高",
+            "MOCA",
+            "[33]"
+          ]
+        },
+        {
+          "name": "PDF p32 / printed p603: reference [33] to the 2023 consensus",
+          "page": 32,
+          "tokens": [
+            "[33]",
+            "心血管疾病与认知障碍中国专家共识",
+            "cn112148-20230220-00096"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kim-true-original",
+      "filename": "pmid-33022705.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33022705&retmode=xml",
+      "checks": [
+        {
+          "name": "original DOI and cohort HRs with time-varying exposure",
+          "tokens": [
+            "10.1093/eurheartj/ehaa726",
+            "9119 patients",
+            "17 978",
+            "time-varying exposure",
+            "52 months",
+            "0.58-0.93",
+            "0.61-0.95"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medi-true-original",
+      "filename": "pmid-23684686.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23684686&retmode=xml",
+      "checks": [
+        {
+          "name": "original DOI and procedural cognitive outcomes",
+          "tokens": [
+            "10.1016/j.jacc.2013.03.073",
+            "28%",
+            "27%",
+            "29 of 120",
+            "15 of 120",
+            "day 90"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deneke-true-original",
+      "filename": "pmid-21726519.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=21726519&retmode=xml",
+      "checks": [
+        {
+          "name": "original DOI, patients versus lesions and follow-up",
+          "tokens": [
+            "10.1016/j.hrthm.2011.06.030",
+            "Of 86 patients",
+            "33 (38%)",
+            "14 of these 33",
+            "50 new lesions",
+            "median of 3 months",
+            "47 of 50",
+            "1 year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cacciatore-true-original",
+      "filename": "pmid-22986752.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22986752&retmode=xml",
+      "checks": [
+        {
+          "name": "original DOI and denominators recoverable from separate strata",
+          "tokens": [
+            "10.1159/000342195",
+            "358 cognitively impaired elderly subjects",
+            "with and without AF",
+            "33 in the presence (75.0%)",
+            "102 (32.5%) in the absence",
+            "HR = 4.10",
+            "1.80-9.30",
+            "HR = 7.70",
+            "1.10-14.20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piccini-true-original-NLM",
+      "filename": "pmid-33046527.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33046527&retmode=xml",
+      "checks": [
+        {
+          "name": "paper DOI and actual comparison in ablated cohort",
+          "tokens": [
+            "10.1136/heartjnl-2020-316612",
+            "518 patients who underwent AF ablation",
+            "154 (29.7%)",
+            "30.3% (n=157)",
+            "21.8% (n=113)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piccini-publisher-PDF",
+      "filename": "piccini2020.pdf",
+      "type": "pdf",
+      "url": "https://pure.au.dk/ws/files/220334875/1919.full.pdf",
+      "checks": [
+        {
+          "name": "PDF p4 / printed p1922 Table 2 screening status and group sizes",
+          "page": 4,
+          "tokens": [
+            "All patients (n=518)",
+            "Recurrent AT/AF (n=154)",
+            "No recurrent AT/AF (n=364)",
+            "157 (30.3%)",
+            "33 (21.4%)",
+            "124 (34.1%)",
+            "113 (21.8%)",
+            "22 (14.3%)",
+            "91 (25%)"
+          ]
+        },
+        {
+          "name": "PDF p5 / printed p1923 Table 3 adjusted continuous MoCA",
+          "page": 5,
+          "tokens": [
+            "ANCOVA results",
+            "0.924",
+            "the effect of recurrent AT/AF group"
+          ]
+        },
+        {
+          "name": "PDF p6 / printed p1924 Discussion on repeated-test familiarity",
+          "page": 6,
+          "tokens": [
+            "increased familiarity of the test by patients"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axafa-original-registry",
+      "filename": "axafa-registry.json",
+      "type": "registry",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02227550",
+      "checks": [
+        {
+          "name": "registry: randomized arms are the two anticoagulation strategies in ablation patients",
+          "tokens": [
+            "NCT02227550",
+            "RANDOMIZED",
+            "Apixaban",
+            "Vitamin K"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brain-af-original-registry",
+      "filename": "brain-af-registry.json",
+      "type": "registry",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02387229",
+      "checks": [
+        {
+          "name": "registry actual enrollment and composite",
+          "tokens": [
+            "NCT02387229",
+            "1238",
+            "stroke, TIA and neurocognitive decline",
+            "decrease in the MoCA score"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brain-af-original-PDF",
+      "filename": "brain-af.pdf",
+      "type": "pdf",
+      "url": "https://www.nature.com/articles/s41591-025-04101-y.pdf",
+      "checks": [
+        {
+          "name": "abstract planned and analyzed quantities",
+          "page": 1,
+          "tokens": [
+            "1,235 of the intended 1,424 participants",
+            "256 (20.7%)",
+            "0.86–1.40"
+          ]
+        },
+        {
+          "name": "PDF p2 / printed p298 Fig 1 and Results randomization sequence",
+          "page": 2,
+          "tokens": [
+            "1,238 patients were randomized",
+            "3 excluded (never received study",
+            "1,235 patients were included",
+            "remaining 1,235 participants were randomized",
+            "62.4%"
+          ]
+        },
+        {
+          "name": "PDF p5 / printed p301 Table 2 and Discussion target",
+          "page": 5,
+          "tokens": [
+            "130 (21.3)",
+            "126 (20.2)",
+            "122 (20.0)",
+            "118 (18.9)",
+            "1,428 participants"
+          ]
+        },
+        {
+          "name": "PDF p12 Methods sample power target",
+          "page": 12,
+          "tokens": [
+            "1,424 patients was required",
+            "expected 410 patients"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-2026-risk-references",
+      "filename": "cns2026official.html",
+      "type": "jats_html",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn115354-20251113-00724",
+      "checks": [
+        {
+          "name": "official UKB reference [115]",
+          "scope": "R115",
+          "tokens": [
+            "Zhai",
+            "10.1016/j.jad.2024.01.224"
+          ]
+        },
+        {
+          "name": "official UKB reference [116]",
+          "scope": "R116",
+          "tokens": [
+            "Zhang",
+            "10.1001/jamanetworkopen.2023.42744"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-2026-risk-attributed-text",
+      "filename": "cns2026post.html",
+      "type": "html_all",
+      "url": "https://www.brainmed.com/info/detail?id=56904",
+      "checks": [
+        {
+          "name": "attributed full text; Chinese AF and AD passage",
+          "tokens": [
+            "房颤是AD发病的独立危险因素",
+            "增加48%(95%CI：1.32~1.65)[115]",
+            "增高42%(95%CI：1.32~1.52)",
+            "每提前10岁，AD发病风险增加27%(95%CI：1.13~1.42)[116]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhai-UKB-primary",
+      "filename": "pmid-38286227.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38286227&retmode=xml",
+      "checks": [
+        {
+          "name": "UKB sample and fully adjusted AF vs AD",
+          "tokens": [
+            "373, 415 participants",
+            "27, 934",
+            "1.48 [1.32-1.65]",
+            "10.1016/j.jad.2024.01.224"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhang-UKB-primary",
+      "filename": "pmid-37938842.xml",
+      "type": "xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=37938842&retmode=xml",
+      "checks": [
+        {
+          "name": "UKB cohort distinguishes AF present, AD subtyping and younger age at AF diagnosis",
+          "tokens": [
+            "433 746",
+            "30 601",
+            "1.42; 95% CI, 1.32-1.52",
+            "1.08; 95% CI, 0.96-1.21",
+            "1.27; 95% CI, 1.13-1.42",
+            "10.1001/jamanetworkopen.2023.42744"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blacklight-csv",
+      "filename": "blackcsv",
+      "type": "catalogue",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv"
+    },
+    {
+      "id": "handmer-catalogue",
+      "filename": "handmer",
+      "type": "catalogue",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "id": "metascience-catalogue",
+      "filename": "metascience",
+      "type": "catalogue",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
+    }
+  ],
+  "catalogue_queries": [
+    "10.3760/cma.j.cn112148-20230220-00096",
+    "10.3760/cma.j.cn112148-20230416-00221",
+    "10.1093/eurheartj/ehaa726",
+    "10.1016/j.jacc.2013.03.073",
+    "10.1016/j.hrthm.2011.06.030",
+    "10.1159/000342195",
+    "10.1136/heartjnl-2020-316612",
+    "10.1038/s41591-025-04101-y",
+    "心血管疾病与认知障碍中国专家共识"
+  ],
+  "manual_sources": [
+    {
+      "id": "medi-affiliation-correction",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2013.09.011",
+      "locator": "Earlier publisher correction scope: affiliation and middle initial; not the 2023 Chinese consensus reference DOIs."
+    }
+  ]
+}
