@@ -1,0 +1,1976 @@
+{
+  "code_lines": [
+    {
+      "line": 35,
+      "source": "focus-README.md"
+    },
+    {
+      "line": 29,
+      "source": "focus-UBC-OCEAN.sh"
+    },
+    {
+      "line": 191,
+      "source": "focus-main.py"
+    },
+    {
+      "line": 188,
+      "source": "focus-datasets-dataset_generic.py"
+    },
+    {
+      "line": 145,
+      "source": "focus-utils-utils.py"
+    },
+    {
+      "line": 369,
+      "source": "focus-utils-core_utils.py"
+    },
+    {
+      "line": 223,
+      "source": "focus-utils-core_utils.py"
+    },
+    {
+      "line": 193,
+      "source": "focus-main.py"
+    },
+    {
+      "line": 207,
+      "source": "focus-main.py"
+    },
+    {
+      "line": 217,
+      "source": "focus-main.py"
+    }
+  ],
+  "control_cohorts": {
+    "GPFM": {
+      "label_counts": {
+        "CC": 98,
+        "EC": 122,
+        "HGSC": 221,
+        "LGSC": 43,
+        "MC": 43
+      },
+      "rows": 527,
+      "same_case_and_slide_key_rows": 527,
+      "unique_images": 527
+    },
+    "GPFM_role_sizes": {
+      "test": 106,
+      "train": 369,
+      "val": 52
+    },
+    "SMMILe": {
+      "label_counts": {
+        "CC": 94,
+        "EC": 119,
+        "HGSC": 217,
+        "LGSC": 42,
+        "MC": 41
+      },
+      "rows": 513,
+      "same_case_and_slide_key_rows": 513,
+      "unique_images": 513
+    },
+    "SMMILe_only_labels": {
+      "CC": 0,
+      "EC": 0,
+      "HGSC": 0,
+      "LGSC": 2,
+      "MC": 0,
+      "unmatched": 0
+    },
+    "mSTAR": {
+      "label_counts": {
+        "CC": 98,
+        "EC": 122,
+        "HGSC": 221,
+        "LGSC": 43,
+        "MC": 43
+      },
+      "rows": 527,
+      "same_case_and_slide_key_rows": 527,
+      "unique_images": 527
+    },
+    "mSTAR_and_GPFM_exact_same_image_labels": 527,
+    "mSTAR_and_SMMILe_shared_images": 511,
+    "mSTAR_and_SMMILe_shared_label_disagreements": 0,
+    "mSTAR_only_labels": {
+      "CC": 4,
+      "EC": 3,
+      "HGSC": 4,
+      "LGSC": 3,
+      "MC": 2,
+      "unmatched": 0
+    },
+    "mSTAR_role_by_GPFM_role": {
+      "test": {
+        "test": 19,
+        "train": 76,
+        "val": 13
+      },
+      "train": {
+        "test": 77,
+        "train": 262,
+        "val": 28
+      },
+      "val": {
+        "test": 10,
+        "train": 31,
+        "val": 11
+      }
+    },
+    "mSTAR_role_sizes": {
+      "test": 108,
+      "train": 367,
+      "val": 52
+    }
+  },
+  "fixed_prediction_sensitivity": {
+    "exact_balanced_acc_bound": "29/195",
+    "max_absolute_balanced_acc_change": 0.14871794871794872,
+    "max_absolute_micro_acc_change": 0.35802469135802467,
+    "synthetic_matched_mean_example": {
+      "balanced_acc_augmented_81": 0.8639510489510489,
+      "balanced_acc_unchanged_52": 0.7731818181818182,
+      "correct": [
+        30,
+        108,
+        207,
+        34,
+        35
+      ],
+      "extra_CC_correct_and_n": [
+        264,
+        290
+      ],
+      "out_of": [
+        100,
+        120,
+        220,
+        40,
+        40
+      ]
+    }
+  },
+  "focus_split": {
+    "4": {
+      "at_least_twice": 140,
+      "by_fold": [
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 0,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 1,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 2,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 0,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 3,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 4,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 2,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 5,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 2,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 6,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 7,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 2,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 8,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 20,
+            "val": 52
+          },
+          "fold": 9,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 0,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        }
+      ],
+      "label_counts": {
+        "test": [
+          [
+            10,
+            12,
+            22,
+            4,
+            4,
+            0
+          ]
+        ],
+        "train": [
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            0
+          ]
+        ],
+        "val": [
+          [
+            10,
+            12,
+            22,
+            4,
+            4,
+            0
+          ]
+        ]
+      },
+      "overlapping_pairs": 45,
+      "pair_count": 45,
+      "pairwise_overlap_range": [
+        2,
+        8
+      ],
+      "parent_images_without_a_test_appearance": 189,
+      "test_appearance_multiplicity": {
+        "1": 198,
+        "2": 106,
+        "3": 26,
+        "4": 8
+      },
+      "test_appearances": 520,
+      "unique_images_in_any_role": 494,
+      "unique_test_images": 338
+    },
+    "8": {
+      "at_least_twice": 140,
+      "by_fold": [
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 0,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 1,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 2,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 0,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 3,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 4,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 2,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 5,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 2,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 6,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 7,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 2,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 8,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 52,
+            "train": 40,
+            "val": 52
+          },
+          "fold": 9,
+          "test_labels_GPFM": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 10,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 0,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        }
+      ],
+      "label_counts": {
+        "test": [
+          [
+            10,
+            12,
+            22,
+            4,
+            4,
+            0
+          ]
+        ],
+        "train": [
+          [
+            8,
+            8,
+            8,
+            8,
+            8,
+            0
+          ]
+        ],
+        "val": [
+          [
+            10,
+            12,
+            22,
+            4,
+            4,
+            0
+          ]
+        ]
+      },
+      "overlapping_pairs": 45,
+      "pair_count": 45,
+      "pairwise_overlap_range": [
+        2,
+        8
+      ],
+      "parent_images_without_a_test_appearance": 189,
+      "test_appearance_multiplicity": {
+        "1": 198,
+        "2": 106,
+        "3": 26,
+        "4": 8
+      },
+      "test_appearances": 520,
+      "unique_images_in_any_role": 504,
+      "unique_test_images": 338
+    },
+    "16": {
+      "at_least_twice": 209,
+      "by_fold": [
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 0,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 4,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 1,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 3,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 2,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 2,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 3,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 4,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 2,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 5,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 3,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 6,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 2,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 7,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 5,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 8,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 3,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        },
+        {
+          "counts": {
+            "test": 81,
+            "train": 80,
+            "val": 81
+          },
+          "fold": 9,
+          "test_labels_GPFM": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_labels_mSTAR": {
+            "CC": 39,
+            "EC": 12,
+            "HGSC": 22,
+            "LGSC": 4,
+            "MC": 4,
+            "unmatched": 0
+          },
+          "test_outside_SMMILe_513": 1,
+          "within_fold_overlap": {
+            "train/test": 0,
+            "train/val": 0,
+            "val/test": 0
+          }
+        }
+      ],
+      "label_counts": {
+        "test": [
+          [
+            39,
+            12,
+            22,
+            4,
+            4,
+            0
+          ]
+        ],
+        "train": [
+          [
+            16,
+            16,
+            16,
+            16,
+            16,
+            0
+          ]
+        ],
+        "val": [
+          [
+            39,
+            12,
+            22,
+            4,
+            4,
+            0
+          ]
+        ]
+      },
+      "overlapping_pairs": 45,
+      "pair_count": 45,
+      "pairwise_overlap_range": [
+        14,
+        25
+      ],
+      "parent_images_without_a_test_appearance": 155,
+      "test_appearance_multiplicity": {
+        "1": 163,
+        "2": 102,
+        "3": 40,
+        "4": 30,
+        "5": 22,
+        "6": 12,
+        "7": 3
+      },
+      "test_appearances": 810,
+      "unique_images_in_any_role": 506,
+      "unique_test_images": 372
+    }
+  },
+  "paired_shot_comparison": [
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 2,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 3,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 0,
+      "train_overlap_4_vs_8": 2
+    },
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 3,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 2,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 1,
+      "train_overlap_4_vs_8": 3
+    },
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 1,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 2,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 2,
+      "train_overlap_4_vs_8": 5
+    },
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 3,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 4,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 3,
+      "train_overlap_4_vs_8": 4
+    },
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 4,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 3,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 4,
+      "train_overlap_4_vs_8": 3
+    },
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 3,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 2,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 5,
+      "train_overlap_4_vs_8": 5
+    },
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 2,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 5,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 6,
+      "train_overlap_4_vs_8": 4
+    },
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 4,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 3,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 7,
+      "train_overlap_4_vs_8": 5
+    },
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 1,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 4,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 8,
+      "train_overlap_4_vs_8": 2
+    },
+    {
+      "cross_shot_evaluation": {
+        "test": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 2,
+          "common_4_8_16": 52
+        },
+        "val": {
+          "added_16": 29,
+          "added_16_labels": {
+            "CC": 29,
+            "EC": 0,
+            "HGSC": 0,
+            "LGSC": 0,
+            "MC": 0,
+            "unmatched": 0
+          },
+          "added_16_previously_8shot_train": 5,
+          "common_4_8_16": 52
+        }
+      },
+      "fold": 9,
+      "train_overlap_4_vs_8": 5
+    }
+  ],
+  "pdf_comparison": {
+    "page_index_1_based": {
+      "table_1_and_ratio": 6,
+      "table_2_and_cross_validation": 7
+    },
+    "printed_ratio": "6:2:2",
+    "printed_split_term": "ten-fold cross-validation",
+    "table_1_balanced_acc_means_and_sd": {
+      "Attentive Pooling": {
+        "4": [
+          "0.671",
+          "0.080"
+        ],
+        "8": [
+          "0.758",
+          "0.055"
+        ],
+        "16": [
+          "0.804",
+          "0.050"
+        ]
+      },
+      "DS-MIL [23]": {
+        "4": [
+          "0.646",
+          "0.075"
+        ],
+        "8": [
+          "0.733",
+          "0.075"
+        ],
+        "16": [
+          "0.825",
+          "0.032"
+        ]
+      },
+      "DTFD-MIL [54]": {
+        "4": [
+          "0.662",
+          "0.089"
+        ],
+        "8": [
+          "0.752",
+          "0.055"
+        ],
+        "16": [
+          "0.854",
+          "0.040"
+        ]
+      },
+      "FOCUS (Ours)": {
+        "4": [
+          "0.704",
+          "0.088"
+        ],
+        "8": [
+          "0.773",
+          "0.054"
+        ],
+        "16": [
+          "0.864",
+          "0.032"
+        ]
+      },
+      "Max Pooling": {
+        "4": [
+          "0.640",
+          "0.072"
+        ],
+        "8": [
+          "0.673",
+          "0.103"
+        ],
+        "16": [
+          "0.820",
+          "0.043"
+        ]
+      },
+      "Mean Pooling": {
+        "4": [
+          "0.656",
+          "0.059"
+        ],
+        "8": [
+          "0.702",
+          "0.052"
+        ],
+        "16": [
+          "0.783",
+          "0.033"
+        ]
+      },
+      "TOP-MIL [32]": {
+        "4": [
+          "0.619",
+          "0.127"
+        ],
+        "8": [
+          "0.754",
+          "0.066"
+        ],
+        "16": [
+          "0.846",
+          "0.033"
+        ]
+      },
+      "TransMIL [34]": {
+        "4": [
+          "0.619",
+          "0.067"
+        ],
+        "8": [
+          "0.704",
+          "0.068"
+        ],
+        "16": [
+          "0.795",
+          "0.035"
+        ]
+      },
+      "ViLa-MIL [35]": {
+        "4": [
+          "0.640",
+          "0.051"
+        ],
+        "8": [
+          "0.750",
+          "0.068"
+        ],
+        "16": [
+          "0.810",
+          "0.055"
+        ]
+      },
+      "WiKG-MIL [25]": {
+        "4": [
+          "0.633",
+          "0.067"
+        ],
+        "8": [
+          "0.731",
+          "0.060"
+        ],
+        "16": [
+          "0.831",
+          "0.031"
+        ]
+      }
+    },
+    "table_1_compatible_count": 30,
+    "table_1_focus_difference_16_minus_8": 0.091,
+    "table_1_rounding_compatible_micro_correct_counts": {
+      "Attentive Pooling": {
+        "4": [
+          349
+        ],
+        "8": [
+          394
+        ],
+        "16": [
+          651
+        ]
+      },
+      "DS-MIL [23]": {
+        "4": [
+          336
+        ],
+        "8": [
+          381
+        ],
+        "16": [
+          668
+        ]
+      },
+      "DTFD-MIL [54]": {
+        "4": [
+          344
+        ],
+        "8": [
+          391
+        ],
+        "16": [
+          692
+        ]
+      },
+      "FOCUS (Ours)": {
+        "4": [
+          366
+        ],
+        "8": [
+          402
+        ],
+        "16": [
+          700
+        ]
+      },
+      "Max Pooling": {
+        "4": [
+          333
+        ],
+        "8": [
+          350
+        ],
+        "16": [
+          664
+        ]
+      },
+      "Mean Pooling": {
+        "4": [
+          341
+        ],
+        "8": [
+          365
+        ],
+        "16": [
+          634
+        ]
+      },
+      "TOP-MIL [32]": {
+        "4": [
+          322
+        ],
+        "8": [
+          392
+        ],
+        "16": [
+          685
+        ]
+      },
+      "TransMIL [34]": {
+        "4": [
+          322
+        ],
+        "8": [
+          366
+        ],
+        "16": [
+          644
+        ]
+      },
+      "ViLa-MIL [35]": {
+        "4": [
+          333
+        ],
+        "8": [
+          390
+        ],
+        "16": [
+          656
+        ]
+      },
+      "WiKG-MIL [25]": {
+        "4": [
+          329
+        ],
+        "8": [
+          380
+        ],
+        "16": [
+          673
+        ]
+      }
+    },
+    "table_1_rounding_compatible_with_micro_correct_counts_out_of": {
+      "4": 520,
+      "8": 520,
+      "16": 810
+    }
+  },
+  "sources": {
+    "focus-16-0.csv": {
+      "sha256": "3856f8969dd953918cb66e3eb369a0b3c9040ded5012055e1236522ba0cf5141",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_0.csv"
+    },
+    "focus-16-1.csv": {
+      "sha256": "5d2a7f2eb43ce89f0df6ba72a2524764956b38ee45cebcde2d0802bba9a9f87e",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_1.csv"
+    },
+    "focus-16-2.csv": {
+      "sha256": "e81fe6d0b2e66db517616fbd5c3e6ff3e1f5766677682e51ee7a571ac9c8c896",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_2.csv"
+    },
+    "focus-16-3.csv": {
+      "sha256": "f21374e9d7fb94fefe4db79d07bf5336941029d68b13ec415be8d7713f2b0f87",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_3.csv"
+    },
+    "focus-16-4.csv": {
+      "sha256": "d6dade341789cb703912cd13764b20b3e0d02576be455c39618b77a0a38c4c61",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_4.csv"
+    },
+    "focus-16-5.csv": {
+      "sha256": "cb19b6c48b8c330a1a83b8dc21f08ec1438c0c98f07cd01559e7173ff45cf9d9",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_5.csv"
+    },
+    "focus-16-6.csv": {
+      "sha256": "802cf7134065f0f6378eb13430d1db44b1b449b4b15bed79ae18ee46a74d0f1b",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_6.csv"
+    },
+    "focus-16-7.csv": {
+      "sha256": "8681897f0b4044df460b232632991d254500c30cdbc6cfb06e94032f6671fbc9",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_7.csv"
+    },
+    "focus-16-8.csv": {
+      "sha256": "12f7353b3d12bb319ce920a657d861790d7b48121746f1b74493474ccf12eb6c",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_8.csv"
+    },
+    "focus-16-9.csv": {
+      "sha256": "5d520ed06b407f89b23b0f11ee68ce482042db6507791103e09e5131d5db7a77",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_16shots_10folds/splits_9.csv"
+    },
+    "focus-4-0.csv": {
+      "sha256": "769a67565102e4959e113335f69f5b68420f43ad2c016e0d7b3023d184297388",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_0.csv"
+    },
+    "focus-4-1.csv": {
+      "sha256": "96ed93c53c0c75bd970d2cd5f6a8040800bc2c00e0888f46fd2432eef565dafa",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_1.csv"
+    },
+    "focus-4-2.csv": {
+      "sha256": "e81d72e5c183c02b80d1d43d5852b259522d7d8c96ddc9765245985a1d94c39e",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_2.csv"
+    },
+    "focus-4-3.csv": {
+      "sha256": "2fc6ccd2aa3216339aabedebf61b0d4064fdad50f40af6e2b46130365999b68a",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_3.csv"
+    },
+    "focus-4-4.csv": {
+      "sha256": "06604f78995b208f562fcf3646ed8bd237de03d889e10196ba22ac69e33c232d",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_4.csv"
+    },
+    "focus-4-5.csv": {
+      "sha256": "3f81db514c29dfd807cf3fe3a5753703d2a14db67fad891a7dd4f9ae25ef8991",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_5.csv"
+    },
+    "focus-4-6.csv": {
+      "sha256": "313c52c8ee1f94fa71efdd754c0ab79b926e7fe1d4d5072d9c3d571d44f1c04f",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_6.csv"
+    },
+    "focus-4-7.csv": {
+      "sha256": "7041c703be67e0d61e27b3934d98105105fd081701567f997a70436f35aedee2",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_7.csv"
+    },
+    "focus-4-8.csv": {
+      "sha256": "d4586d9b967d4a31b4be69a9f6f1fd6fa40bd450a156781ef42178d840025357",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_8.csv"
+    },
+    "focus-4-9.csv": {
+      "sha256": "db0a9000f8ebd9cfde19641d2a23b523c430060e1c2575018d46721c8118a8f7",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_4shots_10folds/splits_9.csv"
+    },
+    "focus-8-0.csv": {
+      "sha256": "27d483de5d72071aa9ef7baed860b8b15e2ac733ab83f4997281a0e05690543e",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_0.csv"
+    },
+    "focus-8-1.csv": {
+      "sha256": "2c34d40b9fa3b2d150f7d41f18a1738dfff0049621199747ffe755d3fb4e0d35",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_1.csv"
+    },
+    "focus-8-2.csv": {
+      "sha256": "6f31c8063bc178717989fb794289e98a759415e9d83f7dae265e4c4145acd281",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_2.csv"
+    },
+    "focus-8-3.csv": {
+      "sha256": "49968f951c4aac8a681557971cef2e8c1cd858db379027ec7881dd53af4724de",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_3.csv"
+    },
+    "focus-8-4.csv": {
+      "sha256": "47a915c6beaddaf6d71360adc38f6780a87a9a0e303c29fc2adfc369a4ecaee6",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_4.csv"
+    },
+    "focus-8-5.csv": {
+      "sha256": "5720792c8468e4496af8c90e02ff056e0697e001dada5e3e5637a81ac2a97865",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_5.csv"
+    },
+    "focus-8-6.csv": {
+      "sha256": "eb4751cf605e44229e2bc24c5918e64d41565d621293bb4782212f0d16a3677d",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_6.csv"
+    },
+    "focus-8-7.csv": {
+      "sha256": "e031c8d1856680b143f6a281c7429a9687a6e3b4af3b7e46a730c189b7f2f684",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_7.csv"
+    },
+    "focus-8-8.csv": {
+      "sha256": "b881f64095d147549801ec5a657f78cb7a196d203800bb990ae9cd22a2eff0f6",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_8.csv"
+    },
+    "focus-8-9.csv": {
+      "sha256": "4501ea5691020cf5905b280b512a006e9c66c07c047796b4eed96567ed7f7cd6",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/splits/UBC-OCEAN_8shots_10folds/splits_9.csv"
+    },
+    "focus-README.md": {
+      "sha256": "cf7a02938a6d8a49c6155e68885e2cc7ad36222f1177151c077a6983bf5d5f6c",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/README.md"
+    },
+    "focus-UBC-OCEAN.sh": {
+      "sha256": "cab570945fc3ed917a3cb1a4bb14a69c68d5a72b0c88b314d9ad05163443baeb",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/UBC-OCEAN.sh"
+    },
+    "focus-datasets-dataset_generic.py": {
+      "sha256": "e6483a195b1dd1d5ba4173c064465322f0b2c768d921e3b04c739ce04cf25487",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/datasets/dataset_generic.py"
+    },
+    "focus-main.py": {
+      "sha256": "ef46d434a343f8521e5ffd80edcca024db9157ff9d9b9e895b803230c457b30f",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/main.py"
+    },
+    "focus-paper.pdf": {
+      "sha256": "0a9d8fb9b4a16faa229c657a54180f9c455fbf5389000fd322259051164b88c9",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Guo_FOCUS_Knowledge-enhanced_Adaptive_Visual_Compression_for_Few-shot_Whole_Slide_Image_CVPR_2025_paper.pdf"
+    },
+    "focus-utils-core_utils.py": {
+      "sha256": "a9064aeb70eb369d7e23e326b9405151e4fb890e878aa9fd0856148c92dd0b7b",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/utils/core_utils.py"
+    },
+    "focus-utils-utils.py": {
+      "sha256": "8c62d93d4409f482989ebc0199ea729e7f0a2e60883b1d3a2885c571df3dcfd2",
+      "url": "https://raw.githubusercontent.com/dddavid4real/FOCUS/66c4015d5ba09657f4c8183bc06947faecd5b01f/utils/utils.py"
+    },
+    "gpfm-label.csv": {
+      "sha256": "a8f11bd399843e58ac00baa9b8364f48defe95d34fe52b9a8b3937bee5df3eba",
+      "url": "https://raw.githubusercontent.com/birkhoffkiki/GPFM/4f8be2b1f163f99ba35931f35abe60dc836f17da/dataset_csv/UBC-OCEAN.csv"
+    },
+    "gpfm-split.csv": {
+      "sha256": "50efbcde0692096e13939de8f384cc9234f3f1dd288704055e464b65e70fb15b",
+      "url": "https://raw.githubusercontent.com/birkhoffkiki/GPFM/4f8be2b1f163f99ba35931f35abe60dc836f17da/splits712/UBC-OCEAN_100/splits_0.csv"
+    },
+    "split-source-0": {
+      "sha256": "4f2eed9789f1b5fa0d116de1313b6aee2351efa7ea9cafa9546d77c34ce0916b",
+      "url": "https://raw.githubusercontent.com/Innse/mSTAR/6cb5016a9a5e3bb2c6a9ac3cc6813d35b6c8b0b9/downstream_task/diagnosis_preidction/dataset_csv/UBC-OCEAN.csv"
+    },
+    "split-source-1": {
+      "sha256": "eb9f180e054380c41236cfd4ad5cf0f0df47ee4e3b82fd88cdecdcd0b1d8fef6",
+      "url": "https://raw.githubusercontent.com/ZeyuGaoAi/SMMILe/4c4c79e364e77c16207f211775ef04dda40ff20a/single/dataset_csv/ovarian_subtyping_npy.csv"
+    }
+  }
+}
