@@ -1,0 +1,84 @@
+{
+  "source_pdf": {
+    "url": "https://www.joca.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=24923",
+    "page_1_based": 6,
+    "printed_page": 2663,
+    "sha256": "56682c824f1f110e067bc6bf25b68c646707a59a29c33889b854452e102c9f64"
+  },
+  "UCI_wpbc": {
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/wpbc.data",
+    "sha256": "f2bd5ccdb6086fa832370dc043319907430cf6bfcfd3b96a3961a357be345c8e",
+    "complete_record_count": 194
+  },
+  "input_positions_used_in_published_function": [
+    1,
+    3,
+    4,
+    8,
+    15
+  ],
+  "input_field_if_literal_UCI_source_order": {
+    "1": "Time",
+    "3": "mean texture",
+    "4": "mean perimeter",
+    "8": "mean concavity",
+    "15": "SE area"
+  },
+  "paper": {
+    "testset_best_accuracy_percent": 87.5,
+    "testset_best_dimension_reduction_percent": 84.85,
+    "experiments_per_scheme": 10,
+    "scheme_folds": 5,
+    "threshold_strict_greater_than": 0
+  },
+  "reproduction": {
+    "using_UCI_source_order_on_all_194_descriptive_not_OOF": {
+      "R_positive": 45,
+      "R_nonpositive": 1,
+      "N_positive": 145,
+      "N_nonpositive": 3,
+      "accuracy_if_class1_is_N": 0.7525773195876289,
+      "accuracy_if_class1_is_R": 0.24742268041237114
+    },
+    "counterfactual_source_order_fix_normalized_F1_to_0": {
+      "R_positive": 45,
+      "R_nonpositive": 1,
+      "N_positive": 143,
+      "N_nonpositive": 5,
+      "accuracy_if_class1_is_N": 0.7422680412371134,
+      "accuracy_if_class1_is_R": 0.25773195876288657
+    },
+    "counterfactual_source_order_fix_normalized_F1_to_1": {
+      "R_positive": 46,
+      "R_nonpositive": 0,
+      "N_positive": 148,
+      "N_nonpositive": 0,
+      "accuracy_if_class1_is_N": 0.7628865979381443,
+      "accuracy_if_class1_is_R": 0.23711340206185566
+    },
+    "counterfactual_source_order_observed_vs_zero_sign_changes": 2,
+    "counterfactual_source_order_observed_vs_one_sign_changes": 4,
+    "alternative_column_order_time_last_all_194_descriptive_not_OOF": {
+      "R_positive": 46,
+      "R_nonpositive": 0,
+      "N_positive": 148,
+      "N_nonpositive": 0,
+      "accuracy_if_class1_is_N": 0.7628865979381443,
+      "accuracy_if_class1_is_R": 0.23711340206185566
+    }
+  },
+  "integer_count_control_if_194_balanced_5_fold": {
+    "pooled_count_over_194": [],
+    "one_fold_count_n38_or_n39": {
+      "38": [],
+      "39": []
+    },
+    "fold_macro_count_solutions": [
+      [
+        24,
+        146,
+        0.8750337381916329
+      ]
+    ]
+  }
+}

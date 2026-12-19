@@ -1,0 +1,549 @@
+{
+  "AIP_eq3_reconstruction": {
+    "WDBC_B_phi": {
+      "mean": 1.0709467569517115,
+      "n": 357,
+      "sd_ddof1": 0.03192894593937039
+    },
+    "WDBC_M_phi": {
+      "mean": 1.1186071588488458,
+      "n": 212,
+      "sd_ddof1": 0.049434538872301724
+    },
+    "WPBC_exact_AIP_three_source_features_in_WDBC_by_outcome": {
+      "N": 117,
+      "R": 40
+    },
+    "filters": {
+      "all": {
+        "WPBC_N_phi": {
+          "mean": 1.1183019383511361,
+          "n": 151,
+          "sd_ddof1": 0.04681834026242624
+        },
+        "WPBC_N_vs_R_mannwhitney": {
+          "U_first_group": 3673.0,
+          "auc_first_group_gt_second": 0.5175426236437932,
+          "p_two_sided_asymptotic": 0.7177629901306997
+        },
+        "WPBC_R_minus_N_mean": -0.004518310920331947,
+        "WPBC_R_phi": {
+          "mean": 1.1137836274308042,
+          "n": 47,
+          "sd_ddof1": 0.03914529724599234
+        },
+        "full_WDBC_B_vs_WPBC_N_ks_descriptive": {
+          "D": 0.5082271319123676,
+          "p_two_sided_exact": 1.3991692857619223e-25,
+          "p_two_sided_scipy_asymp": 6.652301119181333e-26
+        },
+        "full_WDBC_M_vs_WPBC_R_ks_descriptive": {
+          "D": 0.08008831794460056,
+          "p_two_sided_exact": 0.9452707690743295,
+          "p_two_sided_scipy_asymp": 0.9516283857336185
+        }
+      },
+      "remove_exact_vector": {
+        "WPBC_N_phi": {
+          "mean": 1.115815278275302,
+          "n": 35,
+          "sd_ddof1": 0.04281086610252634
+        },
+        "WPBC_N_vs_R_mannwhitney": {
+          "U_first_group": 150.0,
+          "auc_first_group_gt_second": 0.6122448979591837,
+          "p_two_sided_asymptotic": 0.36216413341281517
+        },
+        "WPBC_R_minus_N_mean": -0.015452314253613375,
+        "WPBC_R_phi": {
+          "mean": 1.1003629640216885,
+          "n": 7,
+          "sd_ddof1": 0.04120798112232433
+        },
+        "full_WDBC_B_vs_WPBC_N_ks_descriptive": {
+          "D": 0.5243697478991597,
+          "p_two_sided_exact": 1.2187853288240606e-08,
+          "p_two_sided_scipy_asymp": 1.0101892641304652e-08
+        },
+        "full_WDBC_M_vs_WPBC_R_ks_descriptive": {
+          "D": 0.33557951482479786,
+          "p_two_sided_exact": 0.34855032379900236,
+          "p_two_sided_scipy_asymp": 0.3328078805451723
+        }
+      },
+      "remove_id_and_vector": {
+        "WPBC_N_phi": {
+          "mean": 1.1190078393496816,
+          "n": 56,
+          "sd_ddof1": 0.04609853728169461
+        },
+        "WPBC_N_vs_R_mannwhitney": {
+          "U_first_group": 464.0,
+          "auc_first_group_gt_second": 0.5178571428571429,
+          "p_two_sided_asymptotic": 0.8337100904320269
+        },
+        "WPBC_R_minus_N_mean": -0.005934966220993765,
+        "WPBC_R_phi": {
+          "mean": 1.1130728731286879,
+          "n": 16,
+          "sd_ddof1": 0.03968216450713743
+        },
+        "full_WDBC_B_vs_WPBC_N_ks_descriptive": {
+          "D": 0.5315126050420168,
+          "p_two_sided_exact": 3.5103517343812556e-13,
+          "p_two_sided_scipy_asymp": 3.474786313925933e-13
+        },
+        "full_WDBC_M_vs_WPBC_R_ks_descriptive": {
+          "D": 0.18632075471698112,
+          "p_two_sided_exact": 0.6139293221693624,
+          "p_two_sided_scipy_asymp": 0.6101139062429397
+        }
+      },
+      "remove_id_or_exact_vector": {
+        "WPBC_N_phi": {
+          "mean": 1.1114251891118867,
+          "n": 26,
+          "sd_ddof1": 0.04703050661352367
+        },
+        "WPBC_N_vs_R_mannwhitney": {
+          "U_first_group": 45.0,
+          "auc_first_group_gt_second": 0.576923076923077,
+          "p_two_sided_asymptotic": 0.6936820551941612
+        },
+        "WPBC_R_minus_N_mean": -0.006149678534417724,
+        "WPBC_R_phi": {
+          "mean": 1.105275510577469,
+          "n": 3,
+          "sd_ddof1": 0.04953012604910733
+        },
+        "full_WDBC_B_vs_WPBC_N_ks_descriptive": {
+          "D": 0.4756517991812109,
+          "p_two_sided_exact": 1.5281408582815647e-05,
+          "p_two_sided_scipy_asymp": 1.6465386560241715e-05
+        },
+        "full_WDBC_M_vs_WPBC_R_ks_descriptive": {
+          "D": 0.449685534591195,
+          "p_two_sided_exact": 0.4667956445475724,
+          "p_two_sided_scipy_asymp": 0.45933145407879594
+        }
+      },
+      "remove_same_id": {
+        "WPBC_N_phi": {
+          "mean": 1.1171906208692692,
+          "n": 47,
+          "sd_ddof1": 0.04908834671851471
+        },
+        "WPBC_N_vs_R_mannwhitney": {
+          "U_first_group": 264.0,
+          "auc_first_group_gt_second": 0.46808510638297873,
+          "p_two_sided_asymptotic": 0.7417444931239143
+        },
+        "WPBC_R_minus_N_mean": 0.0013470252673632999,
+        "WPBC_R_phi": {
+          "mean": 1.1185376461366325,
+          "n": 12,
+          "sd_ddof1": 0.039348365285155715
+        },
+        "full_WDBC_B_vs_WPBC_N_ks_descriptive": {
+          "D": 0.4846534358424221,
+          "p_two_sided_exact": 1.882013103932443e-09,
+          "p_two_sided_scipy_asymp": 1.3163268346511742e-09
+        },
+        "full_WDBC_M_vs_WPBC_R_ks_descriptive": {
+          "D": 0.2279874213836478,
+          "p_two_sided_exact": 0.523793319082337,
+          "p_two_sided_scipy_asymp": 0.5429362173097878
+        }
+      }
+    }
+  },
+  "endpoint_audit": {
+    "horizon_months": {
+      "12": {
+        "N_at_h": 3,
+        "N_censored_before_h": 20,
+        "R_at_h": 2,
+        "R_at_or_below_h": 21,
+        "known_beyond_or_event_free_through_h": 157
+      },
+      "24": {
+        "N_at_h": 1,
+        "N_censored_before_h": 39,
+        "R_at_h": 1,
+        "R_at_or_below_h": 29,
+        "known_beyond_or_event_free_through_h": 130
+      },
+      "36": {
+        "N_at_h": 2,
+        "N_censored_before_h": 56,
+        "R_at_h": 1,
+        "R_at_or_below_h": 35,
+        "known_beyond_or_event_free_through_h": 107
+      },
+      "60": {
+        "N_at_h": 1,
+        "N_censored_before_h": 85,
+        "R_at_h": 0,
+        "R_at_or_below_h": 42,
+        "known_beyond_or_event_free_through_h": 71
+      }
+    },
+    "median_followup_by_as_recorded_status_months": {
+      "N": 55.0,
+      "R": 16.0
+    },
+    "pooled_out_of_fold": {
+      "as_recorded_status_198": {
+        "designs": {
+          "FNA_30": {
+            "all_10_OOF_auc": [
+              0.6194166549246161,
+              0.6174439904184866,
+              0.6473157672255883,
+              0.6416795829223616,
+              0.5691137100183177,
+              0.6323798788220375,
+              0.6235028885444553,
+              0.6676060307172045,
+              0.6258982668733268,
+              0.6468930534028463
+            ],
+            "max_pooled_OOF_auc": 0.6676060307172045,
+            "mean_pooled_OOF_accuracy_at_half": 0.7419191919191919,
+            "mean_pooled_OOF_auc": 0.629124982386924,
+            "min_pooled_OOF_auc": 0.5691137100183177
+          },
+          "FNA_30_plus_clinical_2": {
+            "all_10_OOF_auc": [
+              0.6473157672255884,
+              0.6547837114273637,
+              0.6659151754262365,
+              0.6704241228688178,
+              0.6091306185712273,
+              0.6614062279836551,
+              0.661406227983655,
+              0.6728195011976892,
+              0.6467521487952657,
+              0.6824010145131745
+            ],
+            "max_pooled_OOF_auc": 0.6824010145131745,
+            "mean_pooled_OOF_accuracy_at_half": 0.7414141414141414,
+            "mean_pooled_OOF_auc": 0.6572354515992672,
+            "min_pooled_OOF_auc": 0.6091306185712273
+          },
+          "FNA_30_plus_clinical_2_plus_followup_time": {
+            "all_10_OOF_auc": [
+              0.7730026771875441,
+              0.7865295195152883,
+              0.7820205720727068,
+              0.8006199802733549,
+              0.7507397491897985,
+              0.7910384669578695,
+              0.7927293222488375,
+              0.7965337466535156,
+              0.7773707200225447,
+              0.7924475130336762
+            ],
+            "max_pooled_OOF_auc": 0.8006199802733549,
+            "mean_pooled_OOF_accuracy_at_half": 0.798989898989899,
+            "mean_pooled_OOF_auc": 0.7843032267155137,
+            "min_pooled_OOF_auc": 0.7507397491897985
+          },
+          "followup_time_only": {
+            "all_10_OOF_auc": [
+              0.7336902916725376,
+              0.7367901930393124,
+              0.7272791320276173,
+              0.7352402423559251,
+              0.7193180216993096,
+              0.7353811469635056,
+              0.7296745103564887,
+              0.7271382274200366,
+              0.72150204311681,
+              0.739044666760603
+            ],
+            "max_pooled_OOF_auc": 0.739044666760603,
+            "mean_pooled_OOF_accuracy_at_half": 0.7601010101010102,
+            "mean_pooled_OOF_auc": 0.7305058475412146,
+            "min_pooled_OOF_auc": 0.7193180216993096
+          }
+        },
+        "fixed_negative_followup_time_empirical_auc": 0.7412991404818937,
+        "majority_accuracy": 0.7626262626262627,
+        "n_negative": 151,
+        "n_recurrence_positive": 47
+      },
+      "as_recorded_status_complete_case_194": {
+        "designs": {
+          "FNA_30": {
+            "all_10_OOF_auc": [
+              0.6609870740305523,
+              0.5881316098707404,
+              0.6358695652173914,
+              0.5602232667450059,
+              0.5956227967097533,
+              0.6539365452408931,
+              0.618096357226792,
+              0.605464159811986,
+              0.6346944770857814,
+              0.6020857814336076
+            ],
+            "max_pooled_OOF_auc": 0.6609870740305523,
+            "mean_pooled_OOF_accuracy_at_half": 0.7422680412371134,
+            "mean_pooled_OOF_auc": 0.6155111633372503,
+            "min_pooled_OOF_auc": 0.5602232667450059
+          },
+          "FNA_30_plus_clinical_2": {
+            "all_10_OOF_auc": [
+              0.6874265569917744,
+              0.6223560517038778,
+              0.6561398354876615,
+              0.6025264394829613,
+              0.6396886016451233,
+              0.6571680376028202,
+              0.6590775558166863,
+              0.6276439482961221,
+              0.674059929494712,
+              0.6222091656874265
+            ],
+            "max_pooled_OOF_auc": 0.6874265569917744,
+            "mean_pooled_OOF_accuracy_at_half": 0.7422680412371134,
+            "mean_pooled_OOF_auc": 0.6448296122209165,
+            "min_pooled_OOF_auc": 0.6025264394829613
+          },
+          "FNA_30_plus_clinical_2_plus_followup_time": {
+            "all_10_OOF_auc": [
+              0.8047884841363102,
+              0.7548472385428908,
+              0.7790834312573442,
+              0.7489717978848414,
+              0.7696827262044653,
+              0.7777614571092832,
+              0.8030258519388954,
+              0.76072267920094,
+              0.7997943595769683,
+              0.7602820211515864
+            ],
+            "max_pooled_OOF_auc": 0.8047884841363102,
+            "mean_pooled_OOF_accuracy_at_half": 0.7994845360824743,
+            "mean_pooled_OOF_auc": 0.7758960047003526,
+            "min_pooled_OOF_auc": 0.7489717978848414
+          },
+          "followup_time_only": {
+            "all_10_OOF_auc": [
+              0.7265716803760282,
+              0.7352379553466509,
+              0.7259841363102233,
+              0.7182726204465335,
+              0.7248090481786134,
+              0.729876615746181,
+              0.7226792009400704,
+              0.72737955346651,
+              0.7076968272620447,
+              0.7194477085781433
+            ],
+            "max_pooled_OOF_auc": 0.7352379553466509,
+            "mean_pooled_OOF_accuracy_at_half": 0.7577319587628866,
+            "mean_pooled_OOF_auc": 0.7237955346650999,
+            "min_pooled_OOF_auc": 0.7076968272620447
+          }
+        },
+        "fixed_negative_followup_time_empirical_auc": 0.736192714453584,
+        "majority_accuracy": 0.7628865979381443,
+        "n_negative": 148,
+        "n_recurrence_positive": 46
+      },
+      "observed_label_at_24_months": {
+        "designs": {
+          "FNA_30": {
+            "all_10_OOF_auc": [
+              0.6090185676392573,
+              0.6591511936339522,
+              0.6371352785145888,
+              0.6525198938992043,
+              0.6397877984084881,
+              0.6774535809018568,
+              0.6785145888594165,
+              0.6148541114058356,
+              0.6551724137931034,
+              0.6793103448275861
+            ],
+            "max_pooled_OOF_auc": 0.6793103448275861,
+            "mean_pooled_OOF_accuracy_at_half": 0.8037735849056604,
+            "mean_pooled_OOF_auc": 0.650291777188329,
+            "min_pooled_OOF_auc": 0.6090185676392573
+          },
+          "FNA_30_plus_clinical_2": {
+            "all_10_OOF_auc": [
+              0.6254641909814324,
+              0.6856763925729443,
+              0.6578249336870027,
+              0.653580901856764,
+              0.6713527851458885,
+              0.7010610079575597,
+              0.6984084880636605,
+              0.636870026525199,
+              0.66684350132626,
+              0.6819628647214855
+            ],
+            "max_pooled_OOF_auc": 0.7010610079575597,
+            "mean_pooled_OOF_accuracy_at_half": 0.8037735849056604,
+            "mean_pooled_OOF_auc": 0.6679045092838196,
+            "min_pooled_OOF_auc": 0.6254641909814324
+          },
+          "FNA_30_plus_clinical_2_plus_followup_time": {
+            "all_10_OOF_auc": [
+              0.9787798408488063,
+              0.9896551724137931,
+              0.9960212201591512,
+              0.9920424403183024,
+              0.9960212201591512,
+              0.9936339522546419,
+              0.9965517241379311,
+              0.9912466843501326,
+              0.9854111405835544,
+              0.989920424403183
+            ],
+            "max_pooled_OOF_auc": 0.9965517241379311,
+            "mean_pooled_OOF_accuracy_at_half": 0.9647798742138365,
+            "mean_pooled_OOF_auc": 0.9909283819628646,
+            "min_pooled_OOF_auc": 0.9787798408488063
+          },
+          "followup_time_only": {
+            "all_10_OOF_auc": [
+              0.99973474801061,
+              0.9997347480106101,
+              0.99973474801061,
+              0.9997347480106101,
+              0.999867374005305,
+              0.99973474801061,
+              0.9997347480106101,
+              0.9997347480106101,
+              0.9997347480106101,
+              0.9997347480106101
+            ],
+            "max_pooled_OOF_auc": 0.999867374005305,
+            "mean_pooled_OOF_accuracy_at_half": 0.9937106918238994,
+            "mean_pooled_OOF_auc": 0.9997480106100796,
+            "min_pooled_OOF_auc": 0.99973474801061
+          }
+        },
+        "fixed_negative_followup_time_empirical_auc": 0.999867374005305,
+        "majority_accuracy": 0.8176100628930818,
+        "n_negative": 130,
+        "n_recurrence_positive": 29
+      }
+    },
+    "versions": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "sklearn": "1.8.0"
+    }
+  },
+  "linkage_WPBC_counts_by_outcome": {
+    "counterpart_WDBC_intersection_size": 126,
+    "counterpart_WDBC_union_size": 169,
+    "exact_vector": {
+      "N": 116,
+      "R": 40
+    },
+    "exact_vector_different_id": {
+      "N": 21,
+      "R": 9
+    },
+    "exact_vector_matches_WDBC_labels": {
+      "M": 156
+    },
+    "outside_id_or_exact": {
+      "N": 26,
+      "R": 3
+    },
+    "same_id": {
+      "N": 104,
+      "R": 35
+    },
+    "same_id_and_vector": {
+      "N": 95,
+      "R": 31
+    },
+    "same_id_different_vector": {
+      "N": 9,
+      "R": 4
+    },
+    "same_id_different_vector_number_of_equal_features_histogram": {
+      "0": 12,
+      "1": 1
+    },
+    "same_id_matches_WDBC_labels": {
+      "M": 139
+    },
+    "same_id_or_exact": {
+      "N": 125,
+      "R": 44
+    }
+  },
+  "source_dimensions": {
+    "Original": {
+      "class_code": {
+        "2": 458,
+        "4": 241
+      },
+      "codes_with_mixed_class": 4,
+      "codes_with_multiple_rows": 46,
+      "columns": 11,
+      "distinct_case_codes": 645,
+      "intersections_by_case_code": {
+        "WDBC": 0,
+        "WPBC": 0
+      },
+      "missing_any": 16
+    },
+    "WDBC": {
+      "class": {
+        "B": 357,
+        "M": 212
+      },
+      "columns": 32
+    },
+    "WPBC": {
+      "class": {
+        "N": 151,
+        "R": 47
+      },
+      "columns": 35,
+      "rows_missing_any_clinical_field": 4
+    }
+  },
+  "uci_sources": {
+    "breast-cancer-wisconsin.data": {
+      "bytes": 19889,
+      "sha256": "402c585309c399237740f635ef9919dc512cca12cbeb20de5e563a4593f22b64",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/breast-cancer-wisconsin.data"
+    },
+    "breast-cancer-wisconsin.names": {
+      "bytes": 5657,
+      "sha256": "4bcd6e4e0e4f8ae54e313ebbf18013cc83b6827a207123707687f8f19d29dd2c",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/breast-cancer-wisconsin.names"
+    },
+    "wdbc.data": {
+      "bytes": 124103,
+      "sha256": "d606af411f3e5be8a317a5a8b652b425aaf0ff38ca683d5327ffff94c3695f4a",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/wdbc.data"
+    },
+    "wdbc.names": {
+      "bytes": 4708,
+      "sha256": "840e04e3f20f8a5b326892f3b9cbc01c4cd6f7e6c597630b701ef6c0ac79f5ef",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/wdbc.names"
+    },
+    "wpbc.data": {
+      "bytes": 44234,
+      "sha256": "f2bd5ccdb6086fa832370dc043319907430cf6bfcfd3b96a3961a357be345c8e",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/wpbc.data"
+    },
+    "wpbc.names": {
+      "bytes": 5671,
+      "sha256": "c1ef99d8ed4a6bc212bab59b6df3fab870f6b3ffd8a24d7ba93e53cae14f3461",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/wpbc.names"
+    }
+  }
+}
