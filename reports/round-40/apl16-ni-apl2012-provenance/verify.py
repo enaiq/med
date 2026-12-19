@@ -45,7 +45,7 @@ def live(data):
     assert reg16["outcomesModule"]["primaryOutcomes"][0]["measure"] == "Disease-free survival (DFS)"
     assert any(x["measure"] == "Event-free survival" and "36 months" in x["timeFrame"]
                for x in reg16["outcomesModule"]["secondaryOutcomes"])
-    assert "3 years" in reg12["outcomesModule"]["primaryOutcomes"][0]["timeFrame"].lower()
+    assert reg12["outcomesModule"]["primaryOutcomes"][0]["timeFrame"] == "3 year"
 
     def jats_text(raw):
         flattened = " ".join(ET.fromstring(raw).itertext())
