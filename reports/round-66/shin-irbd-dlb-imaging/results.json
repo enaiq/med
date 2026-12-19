@@ -1,0 +1,609 @@
+{
+  "correlation": {
+    "table2_derivation_max39": {
+      "printed_pairs": 45,
+      "compatible_with_any_n_at_or_under_bound": 42,
+      "printed_pairs_incompatible_even_at_variable_n": [
+        {
+          "measure": "MMSE",
+          "feature": "DLB pattern",
+          "r": "− 0.31",
+          "p": "0.035",
+          "covariates": 3,
+          "first_compatible_n_up_to_5000": 48
+        },
+        {
+          "measure": "MMSE",
+          "feature": "AD pattern",
+          "r": "− 0.088",
+          "p": "0.55",
+          "covariates": 3,
+          "first_compatible_n_up_to_5000": 50
+        },
+        {
+          "measure": "MMSE",
+          "feature": "mean cortical thickness",
+          "r": "0.37",
+          "p": "0.011",
+          "covariates": 3,
+          "first_compatible_n_up_to_5000": 48
+        }
+      ]
+    },
+    "table2_full_DLB_HC_max66": {
+      "printed_pairs": 45,
+      "compatible_with_any_n_at_or_under_bound": 45,
+      "printed_pairs_incompatible_even_at_variable_n": []
+    },
+    "table3_baseline_max50": {
+      "printed_pairs": 45,
+      "compatible_with_any_n_at_or_under_bound": 43,
+      "printed_pairs_incompatible_even_at_variable_n": [
+        {
+          "measure": "B-SIT",
+          "feature": "mean cortical thickness baseline",
+          "r": "0.039",
+          "p": "0.21",
+          "covariates": 2,
+          "first_compatible_n_up_to_5000": 990
+        },
+        {
+          "measure": "MDS-UPDRS part III",
+          "feature": "DLB pattern baseline",
+          "r": "0.08",
+          "p": "0.56",
+          "covariates": 2,
+          "first_compatible_n_up_to_5000": 51
+        }
+      ]
+    },
+    "table3_4_year_max31": {
+      "printed_pairs": 42,
+      "compatible_with_any_n_at_or_under_bound": 35,
+      "printed_pairs_incompatible_even_at_variable_n": [
+        {
+          "measure": "MDS-UPDRS part III",
+          "feature": "DLB pattern 4 years",
+          "r": "− 0.044",
+          "p": "0.25",
+          "covariates": 2,
+          "first_compatible_n_up_to_5000": 659
+        },
+        {
+          "measure": "Digit span test",
+          "feature": "DLB pattern 4 years",
+          "r": "0.29",
+          "p": "0.61",
+          "covariates": 3,
+          "first_compatible_n_up_to_5000": null
+        },
+        {
+          "measure": "TMT-A",
+          "feature": "DLB pattern 4 years",
+          "r": "0.13",
+          "p": "0.067",
+          "covariates": 3,
+          "first_compatible_n_up_to_5000": 188
+        },
+        {
+          "measure": "CWST",
+          "feature": "DLB pattern 4 years",
+          "r": "− 0.43",
+          "p": "0.31",
+          "covariates": 3,
+          "first_compatible_n_up_to_5000": null
+        },
+        {
+          "measure": "RCFT",
+          "feature": "DLB pattern 4 years",
+          "r": "− 0.22",
+          "p": "0.035",
+          "covariates": 3,
+          "first_compatible_n_up_to_5000": 91
+        },
+        {
+          "measure": "SVLTd",
+          "feature": "DLB pattern 4 years",
+          "r": "− 0.51",
+          "p": "0.068",
+          "covariates": 3,
+          "first_compatible_n_up_to_5000": null
+        },
+        {
+          "measure": "SVLTr",
+          "feature": "DLB pattern 4 years",
+          "r": "− 0.41",
+          "p": "0.54",
+          "covariates": 3,
+          "first_compatible_n_up_to_5000": null
+        }
+      ]
+    },
+    "RCFT_DLB_pattern_4_year": {
+      "printed_r": "− 0.22",
+      "printed_p": "0.035",
+      "n_compatible_if_k3": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "p_at_n31_exact_printed_r": 0.26062892533064846,
+      "p_rounding_range_at_n31_k3": [
+        0.24967386657903826,
+        0.2718921489167695
+      ],
+      "p_rounding_range_at_n31_no_covariates": [
+        0.2236251413324739,
+        0.24542956795463258
+      ],
+      "p_rounding_range_at_n50_k3": [
+        0.12837085695140543,
+        0.14669369745871663
+      ]
+    },
+    "controls": {
+      "DLB_pattern_basal_digit_span_r_P_n50search": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "AD_pattern_4_year_SVLTi_n31search": [
+        22
+      ],
+      "DLB_pattern_4_year_SVLTi_n31search": [
+        29
+      ]
+    }
+  },
+  "classification": {
+    "rows": [
+      {
+        "row": "MRI (DLB-pattern)",
+        "printed_percent": [
+          "85.7",
+          "90",
+          "88.2"
+        ],
+        "fixed_class_totals": [
+          {
+            "TP_npos_TN_nneg": [
+              6,
+              7,
+              9,
+              10
+            ],
+            "ordinary_accuracy": 0.8823529411764706,
+            "footnote_accuracy": 0.46875
+          }
+        ],
+        "compatible_with_all_three_rates_any_subset_standard_formula": [
+          [
+            6,
+            7,
+            9,
+            10
+          ]
+        ],
+        "compatible_with_all_three_rates_any_subset_printed_formula": [],
+        "allowed_accuracy_range_under_rates_on_same_subset": [
+          0.8823529411764706,
+          0.8823529411764706
+        ],
+        "same_sample_weighted_accuracy_lower_bound": 0.8565
+      },
+      {
+        "row": "MRI (Mean cortical thickness)",
+        "printed_percent": [
+          "85.7",
+          "0",
+          "35.3"
+        ],
+        "fixed_class_totals": [
+          {
+            "TP_npos_TN_nneg": [
+              6,
+              7,
+              0,
+              10
+            ],
+            "ordinary_accuracy": 0.35294117647058826,
+            "footnote_accuracy": 0.2608695652173913
+          }
+        ],
+        "compatible_with_all_three_rates_any_subset_standard_formula": [
+          [
+            6,
+            7,
+            0,
+            10
+          ]
+        ],
+        "compatible_with_all_three_rates_any_subset_printed_formula": [
+          [
+            6,
+            7,
+            0,
+            4
+          ]
+        ],
+        "allowed_accuracy_range_under_rates_on_same_subset": [
+          0.35294117647058826,
+          0.75
+        ],
+        "same_sample_weighted_accuracy_lower_bound": 0.0
+      },
+      {
+        "row": "18F-FP-CIT PET (posterior putamen SUVR < 0.65)",
+        "printed_percent": [
+          "57.1",
+          "10",
+          "29.4"
+        ],
+        "fixed_class_totals": [
+          {
+            "TP_npos_TN_nneg": [
+              4,
+              7,
+              1,
+              10
+            ],
+            "ordinary_accuracy": 0.29411764705882354,
+            "footnote_accuracy": 0.22727272727272727
+          }
+        ],
+        "compatible_with_all_three_rates_any_subset_standard_formula": [
+          [
+            4,
+            7,
+            1,
+            10
+          ]
+        ],
+        "compatible_with_all_three_rates_any_subset_printed_formula": [],
+        "allowed_accuracy_range_under_rates_on_same_subset": [
+          0.29411764705882354,
+          0.29411764705882354
+        ],
+        "same_sample_weighted_accuracy_lower_bound": 0.095
+      },
+      {
+        "row": "Hyposmia (B-SIT)",
+        "printed_percent": [
+          "66.7",
+          "33.3",
+          "31.3"
+        ],
+        "fixed_class_totals": [],
+        "compatible_with_all_three_rates_any_subset_standard_formula": [],
+        "compatible_with_all_three_rates_any_subset_printed_formula": [],
+        "allowed_accuracy_range_under_rates_on_same_subset": [
+          0.4166666666666667,
+          0.5555555555555556
+        ],
+        "same_sample_weighted_accuracy_lower_bound": 0.3325
+      },
+      {
+        "row": "Objective motor examination*",
+        "printed_percent": [
+          "85.7",
+          "30.0",
+          "58.2"
+        ],
+        "fixed_class_totals": [
+          {
+            "TP_npos_TN_nneg": [
+              6,
+              7,
+              3,
+              10
+            ],
+            "ordinary_accuracy": 0.5294117647058824,
+            "footnote_accuracy": 0.34615384615384615
+          }
+        ],
+        "compatible_with_all_three_rates_any_subset_standard_formula": [],
+        "compatible_with_all_three_rates_any_subset_printed_formula": [],
+        "allowed_accuracy_range_under_rates_on_same_subset": [
+          0.5294117647058824,
+          0.5294117647058824
+        ],
+        "same_sample_weighted_accuracy_lower_bound": 0.2995
+      }
+    ],
+    "reported_auc_grid": {
+      "published": "0.938",
+      "no_ties_grid_step": 0.014285714285714285,
+      "ties_grid_step": 0.007142857142857143,
+      "closest_full_n17_below": 0.9357142857142857,
+      "closest_full_n17_above": 0.9428571428571428,
+      "full_n17_compatible": [],
+      "other_subset_sizes_compatible": [
+        [
+          1,
+          8,
+          [
+            15
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            15
+          ]
+        ],
+        [
+          2,
+          8,
+          [
+            30
+          ]
+        ],
+        [
+          3,
+          8,
+          [
+            45
+          ]
+        ],
+        [
+          4,
+          2,
+          [
+            15
+          ]
+        ],
+        [
+          4,
+          4,
+          [
+            30
+          ]
+        ],
+        [
+          4,
+          6,
+          [
+            45
+          ]
+        ],
+        [
+          4,
+          8,
+          [
+            60
+          ]
+        ],
+        [
+          4,
+          10,
+          [
+            75
+          ]
+        ],
+        [
+          5,
+          8,
+          [
+            75
+          ]
+        ],
+        [
+          6,
+          4,
+          [
+            45
+          ]
+        ],
+        [
+          6,
+          8,
+          [
+            90
+          ]
+        ],
+        [
+          7,
+          8,
+          [
+            105
+          ]
+        ]
+      ],
+      "hard_labels_auc_from_standard_6of7_9of10": 0.8785714285714286,
+      "rank_sum_exact_no_ties_compatible_with_p_0.0068": [
+        {
+          "U_toward_higher_DLB": 62,
+          "p": 0.006787330316742082,
+          "auc_same_ranking": 0.8857142857142857
+        }
+      ]
+    },
+    "DLB_threshold_6TP_9TN_fisher_two_sided": 0.0036507610037021807
+  },
+  "supplement_S4": {
+    "published_r": "0.49",
+    "published_p": "2.5e-14",
+    "figure_S4_archive_image_sha256": "10e3e79f74f98f2d54923fb1e7294b33129eb16c20ff4b3c696b830373991bec",
+    "figure_S4_archive_image_shape": [
+      567,
+      521
+    ],
+    "total_published_participant_counts": [
+      44,
+      22,
+      50,
+      25
+    ],
+    "p_at_n141_exact_printed_r": 6.962538803784602e-10,
+    "p_display_range_at_n141": [
+      4.3886686350458344e-10,
+      1.0964778242860476e-09
+    ],
+    "p_display_range_at_n203_if_all_31_had_2_extra_rows": [
+      6.040305604292782e-14,
+      2.251622681839062e-13
+    ],
+    "compatible_n_if_independent_ordinary_Pearson": [
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219
+    ],
+    "ratio_min_n141_p_to_max_published_display_interval": 17210.46523547386
+  },
+  "pixels": {
+    "fig2_panel_d": {
+      "image_xref": 143,
+      "controls_and_thresholds": [
+        {
+          "dark_cutoff": 100,
+          "clearly_higher_PD_points": 5,
+          "clearly_lower_PD_points": 2,
+          "closest_higher_PD_pixel_gap": 8
+        },
+        {
+          "dark_cutoff": 105,
+          "clearly_higher_PD_points": 5,
+          "clearly_lower_PD_points": 2,
+          "closest_higher_PD_pixel_gap": 8
+        },
+        {
+          "dark_cutoff": 110,
+          "clearly_higher_PD_points": 5,
+          "clearly_lower_PD_points": 2,
+          "closest_higher_PD_pixel_gap": 8
+        }
+      ],
+      "AUC_upper_bound_same_70_pairs": 0.9285714285714286,
+      "note": "±2 pixels per center margin; count only strongly detected distinct circles; remaining pairs assigned their best outcome."
+    },
+    "fig3_longitudinal": {
+      "image_xref": 180,
+      "figure3a": {
+        "n": 15,
+        "r": 0.7440550079325877,
+        "p_naive": 0.0014690189381821423
+      },
+      "figure3a_points_after_conversion": 3,
+      "figure3c": {
+        "n": 17,
+        "r": 0.7405972004614111,
+        "p_naive": 0.000672949456908165
+      },
+      "figure3c_without_overlapping_second_circle": {
+        "n": 16,
+        "r": 0.7376328936494743,
+        "p_naive": 0.001108619862077575
+      },
+      "figure3c_second_circle_upper_arc_samples_ink": 8,
+      "figure3c_points_after_conversion": 3,
+      "figure3c_before_conversion_only": {
+        "n": 14,
+        "r": 0.693600210844183,
+        "p_naive": 0.005938255177225347
+      },
+      "figure3d_positive_control": {
+        "n": 17,
+        "r": 0.006071612767729094,
+        "p_naive": 0.9815489043195755
+      },
+      "figure3a_to_3c_unique_matching_counts_within_pixel_radius": {
+        "4": 10,
+        "6": 14,
+        "8": 15,
+        "10": 15,
+        "12": 15
+      },
+      "nominal_two_sided_P_given_printed_r_0.74": {
+        "5": 0.15278676262711863,
+        "7": 0.05722052730257927,
+        "15": 0.001609652540999593,
+        "16": 0.0010477082550578562,
+        "17": 0.0006833489604393758,
+        "18": 0.00044651066172340275
+      },
+      "n_by_printed_r_and_P_interval": [
+        17
+      ]
+    },
+    "fig4_risk": {
+      "image_xref": 194,
+      "figure4": {
+        "a": {
+          "printed_legend_order_green_blue": [
+            "High (z-score >1)",
+            "Low (z-score <1)"
+          ],
+          "P_survival_at_4_years_ranges_over_plus_minus_5px": {
+            "green": [
+              0.4092140921409214,
+              0.4092140921409214
+            ],
+            "blue": [
+              0.7181571815718157,
+              0.7181571815718157
+            ]
+          }
+        },
+        "b": {
+          "printed_legend_order_green_blue": [
+            "Low (z-score <0)",
+            "High (z-score <0)"
+          ],
+          "P_survival_at_4_years_ranges_over_plus_minus_5px": {
+            "green": [
+              0.5040650406504065,
+              0.5040650406504065
+            ],
+            "blue": [
+              0.9024390243902439,
+              0.9024390243902439
+            ]
+          },
+          "number_at_risk_year_zero_by_label": {
+            ">0": 12,
+            "<0": 38
+          }
+        },
+        "c": {
+          "printed_legend_order_green_blue": [
+            "High (>0.65)",
+            "Low (<0.65)"
+          ],
+          "P_survival_at_4_years_ranges_over_plus_minus_5px": {
+            "green": [
+              0.24119241192411925,
+              0.24119241192411925
+            ],
+            "blue": [
+              0.8997289972899729,
+              0.8997289972899729
+            ]
+          },
+          "number_at_risk_year_zero_by_label": {
+            ">0.65": 20,
+            "<0.65": 26
+          },
+          "number_at_risk_year_eight_by_label": {
+            ">0.65": 0,
+            "<0.65": 2
+          }
+        }
+      }
+    }
+  }
+}
