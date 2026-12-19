@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [右美沙芬／奎尼丁与病人激越](dmq-agitation-trial/report-zh.md) | 国内期刊分母、登记主结局 Z 栏及纸本表五个区间。 |
+| [胃上部癌保脾与脾门清扫](gastric-splenic-hilar/report-zh.md) | 国内原刊转引、FUGES 基线、五年生存图和分母各自复核。 |
+| [痴呆脑组织分析复核](ftld-regions-biomarkers/report-zh.md) | 热图档号及分母、跨脑区供者重叠与供者层复算。 |
 
 ## 证据边界
 

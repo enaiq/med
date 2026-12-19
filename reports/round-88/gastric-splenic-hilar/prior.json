@@ -1,0 +1,93 @@
+{
+  "catalogues": {
+    "blacklight.csv": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "rows": 500,
+      "exact_substring_counts": {
+        "10.1001/jamasurg.2022.5307": 0,
+        "10.1001/jamasurg.2024.1023": 0,
+        "10.1097/sla.0000000000001814": 0,
+        "10.12677/acm.2022.124453": 0,
+        "10.12354/j.issn.1000-8179.2024.20240666": 0,
+        "10.3760/cma.j.cn441530-20220322-00111": 0,
+        "nct02333721": 0,
+        "nct00112099": 0,
+        "pmc9857675": 0,
+        "pmc11238028": 0
+      }
+    },
+    "msosupp.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "rows": 26,
+      "exact_substring_counts": {
+        "10.1001/jamasurg.2022.5307": 0,
+        "10.1001/jamasurg.2024.1023": 0,
+        "10.1097/sla.0000000000001814": 0,
+        "10.12677/acm.2022.124453": 0,
+        "10.12354/j.issn.1000-8179.2024.20240666": 0,
+        "10.3760/cma.j.cn441530-20220322-00111": 0,
+        "nct02333721": 0,
+        "nct00112099": 0,
+        "pmc9857675": 0,
+        "pmc11238028": 0
+      }
+    },
+    "msorng.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "snapshot": "2026-12-19 UTC shared same-day publication snapshots",
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "rows": 418,
+      "exact_substring_counts": {
+        "10.1001/jamasurg.2022.5307": 0,
+        "10.1001/jamasurg.2024.1023": 0,
+        "10.1097/sla.0000000000001814": 0,
+        "10.12677/acm.2022.124453": 0,
+        "10.12354/j.issn.1000-8179.2024.20240666": 0,
+        "10.3760/cma.j.cn441530-20220322-00111": 0,
+        "nct02333721": 0,
+        "nct00112099": 0,
+        "pmc9857675": 0,
+        "pmc11238028": 0
+      }
+    }
+  },
+  "manual": {
+    "search_date": "2026-12-19 UTC",
+    "queries": [
+      "\"10.1001/jamasurg.2024.1023\" \"78\" \"6.8\" FUGES PubPeer correction",
+      "\"10.1001/jamasurg.2024.1023\" \"55.1\" \"57.4\" survival correction erratum",
+      "\"10.1001/jamasurg.2024.1023\" PubPeer correction erratum",
+      "\"10.12677/acm.2022.124453\" \"77%\" \"42%\" 勘误",
+      "\"10.1097/SLA.0000000000001814\" \"77\" \"42\" \"30.3\" Japanese 0.0004",
+      "\"FUGES-02\" \"17.01\" \"6.5\" therapeutic value index"
+    ],
+    "known": [
+      {
+        "url": "https://doi.org/10.1245/s10434-023-13355-0",
+        "scope": "Existing editorial discussion of the scope of No. 10 lymphadenectomy indications."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832766/",
+        "scope": "Published review separately treats FUGES-02 and JCOG0110; it transcribes 5-year DFS as source-reported rather than performing the pixel/baseline checks."
+      }
+    ],
+    "coverage": "Searches of public indexed publisher pages, identifiers and target lines; three bounded public catalogue data snapshots. The comparison addresses specific lines, not every prior public discussion.",
+    "med_dedup": "Public untruncated repository tree snapshot SHA 13fd4296a6be72a0b52c2b7e0078771efd6d0ed9aa9a648806297883736df0ed, 4129 paths. R14 gastric surgery report covers SWEET/CLASS-01/CLASS-02. Earlier gastric adenocarcinoma, screening and other models kept separate.",
+    "pubpeer_search_urls": [
+      "https://pubpeer.com/search?q=10.1001%2Fjamasurg.2022.5307",
+      "https://pubpeer.com/search?q=10.1001%2Fjamasurg.2024.1023",
+      "https://pubpeer.com/search?q=10.1097%2Fsla.0000000000001814",
+      "https://pubpeer.com/search?q=10.12677%2Facm.2022.124453",
+      "https://pubpeer.com/search?q=10.12354%2Fj.issn.1000-8179.2024.20240666",
+      "https://pubpeer.com/search?q=10.3760%2Fcma.j.cn441530-20220322-00111",
+      "https://pubpeer.com/search?q=nct02333721",
+      "https://pubpeer.com/search?q=nct00112099",
+      "https://pubpeer.com/search?q=pmc9857675",
+      "https://pubpeer.com/search?q=pmc11238028"
+    ]
+  }
+}
