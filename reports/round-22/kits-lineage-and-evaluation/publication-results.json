@@ -1,0 +1,473 @@
+{
+  "source": {
+    "cn": {
+      "url": "https://html.rhhz.net/ZZDXXBLXB/html/20260109.htm?view=1",
+      "bytes": 77009,
+      "sha256": "eaa66ea1f89a2a3b9e17720608fad4cb25331acfaa5761fcd638e7723c412e05"
+    },
+    "cnfig": {
+      "url": "https://html.rhhz.net/ZZDXXBLXB/html/PIC/zzdxxblxb-58-1-65-3.jpg",
+      "bytes": 91534,
+      "sha256": "e9f22d97e0208ee7b028ea2454c9d1e95464ffc9378b53c9c988093e4e7730b9"
+    },
+    "stc": {
+      "url": "https://link.springer.com/content/pdf/10.1186/s12880-024-01359-5.pdf",
+      "bytes": 2046121,
+      "sha256": "aea66b5d2d02e393c16ec12d399a709b1a2a77944ead1a9f4a7ddd2307c93a1f"
+    },
+    "intl": {
+      "url": "https://inass.org/wp-content/uploads/2025/12/2026063012-2.pdf",
+      "bytes": 1103830,
+      "sha256": "38b230fd5ff459dfded13b4a2406bb9bec1585e2a645bf397ff8e2866036ce83"
+    },
+    "hf": {
+      "url": "https://huggingface.co/api/datasets/neheller/KiTS-Challenge-Imaging/revision/65f1f295873a326230153c7e1de0c7dba10f0b29?blobs=true",
+      "bytes": 295613,
+      "sha256": "fd3543e06871ec8c8798dab5f794522f0fb995e468802674b052f85b7fc615ea"
+    },
+    "down19": {
+      "url": "https://raw.githubusercontent.com/neheller/kits19/456b293435b25303bbc7995f094f83a0afdff0eb/starter_code/get_imaging.py",
+      "bytes": 2504,
+      "sha256": "d0ccaf6f9bcecf744fd54376fe7e486edcb8abd76447160a106d63ff150a884b"
+    },
+    "down21": {
+      "url": "https://raw.githubusercontent.com/neheller/kits21/04728e4b3026922303b0de46de32c890434e157c/kits21/starter_code/get_imaging.py",
+      "bytes": 1580,
+      "sha256": "eb0dc1a98a444b3db5a29368ec4bbc5cfddc9751edaee219941a7765cf02dbca"
+    },
+    "down23": {
+      "url": "https://raw.githubusercontent.com/neheller/kits23/c1088353084c17b8882a11db71429e7c022b7785/kits23/download.py",
+      "bytes": 2644,
+      "sha256": "3eda1dbea831e68075626225fc8a06d7e4a08ea46537e518604af4153dc661e8"
+    }
+  },
+  "artifact_registry": {
+    "official_common_imaging_revision": "65f1f295873a326230153c7e1de0c7dba10f0b29",
+    "official_imaging_lfs_paths": 489,
+    "shared_19_21_lfs_objects": 210,
+    "ordered_public_210_imaging_manifest_sha256": "35eaa39bfee905a4b050dbedeee823662d962ddd63d9c152db1e0e4d5a12e72e"
+  },
+  "Ren": {
+    "columns": [
+      "model",
+      "liver_F1",
+      "liver_Accuracy",
+      "liver_Recall",
+      "kidney_F1",
+      "kidney_Accuracy",
+      "kidney_Recall"
+    ],
+    "as_published": [
+      [
+        "U-Net",
+        93.6,
+        93.2,
+        93.3,
+        89.7,
+        93.3,
+        96.2
+      ],
+      [
+        "ResU-Net",
+        95.3,
+        92.1,
+        92.9,
+        91.2,
+        94.2,
+        96.7
+      ],
+      [
+        "DeepLabV3",
+        94.1,
+        91.5,
+        93.6,
+        85.9,
+        92.1,
+        96.8
+      ],
+      [
+        "PIPO-FAN",
+        95.7,
+        92.4,
+        94.4,
+        93.3,
+        92.5,
+        95.3
+      ],
+      [
+        "STC-UNet",
+        95.5,
+        94.8,
+        95.1,
+        93.7,
+        95.1,
+        97.2
+      ],
+      [
+        "本文方法",
+        96,
+        96.7,
+        96.9,
+        94.1,
+        95.8,
+        97
+      ]
+    ]
+  },
+  "Hu": [
+    {
+      "table": 1,
+      "rows": [
+        {
+          "row": "V1",
+          "as_published": [
+            95.8,
+            94.92,
+            94.27,
+            97.05,
+            96.18,
+            96.61
+          ],
+          "IoU_minus_Dice_pp": 0.8799999999999955,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "V2",
+          "as_published": [
+            96.34,
+            95.62,
+            95.49,
+            97.16,
+            96.99,
+            97.08
+          ],
+          "IoU_minus_Dice_pp": 0.7199999999999989,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "V3",
+          "as_published": [
+            97.13,
+            96.6,
+            96.33,
+            97.92,
+            97.56,
+            97.74
+          ],
+          "IoU_minus_Dice_pp": 0.5300000000000011,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "V4",
+          "as_published": [
+            97.4,
+            96.94,
+            96.54,
+            98.23,
+            97.7,
+            97.96
+          ],
+          "IoU_minus_Dice_pp": 0.46000000000000796,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        }
+      ],
+      "n": 4,
+      "IoU_over_Dice": 4,
+      "F1_differs_from_Dice": 4
+    },
+    {
+      "table": 2,
+      "rows": [
+        {
+          "row": "U-Net",
+          "as_published": [
+            95.8,
+            94.92,
+            94.27,
+            97.05,
+            96.18,
+            96.61
+          ],
+          "IoU_minus_Dice_pp": 0.8799999999999955,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "PSPNet",
+          "as_published": [
+            95.33,
+            94.3,
+            95.06,
+            95.71,
+            96.71,
+            96.2
+          ],
+          "IoU_minus_Dice_pp": 1.0300000000000011,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "Deeplabv3 +",
+          "as_published": [
+            95.97,
+            95.14,
+            95.24,
+            96.69,
+            96.83,
+            96.76
+          ],
+          "IoU_minus_Dice_pp": 0.8299999999999983,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "UNet +  +",
+          "as_published": [
+            96.4,
+            95.69,
+            94.85,
+            97.69,
+            96.57,
+            97.12
+          ],
+          "IoU_minus_Dice_pp": 0.710000000000008,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "DC-UNet",
+          "as_published": [
+            94.47,
+            93.14,
+            95.34,
+            94.06,
+            96.89,
+            95.43
+          ],
+          "IoU_minus_Dice_pp": 1.3299999999999983,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "TransUnet",
+          "as_published": [
+            90.94,
+            87.98,
+            87.97,
+            91.99,
+            91.98,
+            91.98
+          ],
+          "IoU_minus_Dice_pp": 2.9599999999999937,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "SwinUnet",
+          "as_published": [
+            93.39,
+            91.62,
+            93.03,
+            93.52,
+            95.35,
+            94.42
+          ],
+          "IoU_minus_Dice_pp": 1.769999999999996,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "MaxViT-UNet",
+          "as_published": [
+            97.13,
+            96.61,
+            97.23,
+            97.33,
+            98.15,
+            97.74
+          ],
+          "IoU_minus_Dice_pp": 0.519999999999996,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "STC-UNet",
+          "as_published": [
+            97.4,
+            96.94,
+            96.54,
+            98.23,
+            97.7,
+            97.96
+          ],
+          "IoU_minus_Dice_pp": 0.46000000000000796,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        }
+      ],
+      "n": 9,
+      "IoU_over_Dice": 9,
+      "F1_differs_from_Dice": 9
+    },
+    {
+      "table": 3,
+      "rows": [
+        {
+          "row": "U-Net",
+          "as_published": [
+            85.9,
+            79.18,
+            81.89,
+            84.5,
+            87.93,
+            86.12
+          ],
+          "IoU_minus_Dice_pp": 6.719999999999999,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "UNet +  +",
+          "as_published": [
+            86.72,
+            80.74,
+            79.44,
+            88.07,
+            86.29,
+            87.16
+          ],
+          "IoU_minus_Dice_pp": 5.980000000000004,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "DC-UNet",
+          "as_published": [
+            85.74,
+            78.87,
+            92.06,
+            80.34,
+            94.71,
+            85.91
+          ],
+          "IoU_minus_Dice_pp": 6.86999999999999,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "SwinUnet",
+          "as_published": [
+            84.1,
+            75.55,
+            76.49,
+            83.09,
+            84.33,
+            83.7
+          ],
+          "IoU_minus_Dice_pp": 8.549999999999997,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "MaxViT-UNet",
+          "as_published": [
+            89.49,
+            85.62,
+            89.85,
+            87.99,
+            93.23,
+            90.41
+          ],
+          "IoU_minus_Dice_pp": 3.8699999999999903,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        },
+        {
+          "row": "STC-UNet",
+          "as_published": [
+            89.85,
+            86.23,
+            84.34,
+            92.17,
+            89.56,
+            90.82
+          ],
+          "IoU_minus_Dice_pp": 3.6199999999999903,
+          "IoU_gt_Dice_even_allowing_rounding": true,
+          "F1_neq_Dice_even_allowing_rounding": true
+        }
+      ],
+      "n": 6,
+      "IoU_over_Dice": 6,
+      "F1_differs_from_Dice": 6
+    }
+  ],
+  "STC_slice_split": {
+    "N": 5327,
+    "n_training": 4262,
+    "original_tumor_positive_slices": 5712,
+    "hypothetical_deleted_orig_layers": 385,
+    "aggregation_count_differential_fraction": 0.06740196078431372,
+    "cohort_size": 210,
+    "expected_exposure_lower_bound_any_composition": 0.9605781865965834,
+    "expected_exposure_lower_bound_if_original_layers_only_selected": 0.9874222004798077
+  },
+  "Rajarao": {
+    "paper_case_pool_train_after_exclusion": 285,
+    "printed_fold_accuracy": [
+      99.82,
+      99.91,
+      99.87,
+      99.93,
+      99.92
+    ],
+    "integer_accuracy_pairs_n_1_to_285_each_fold": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "highest_nonperfect_accuracy_when_n_at_most_285": 99.64912280701755,
+    "fold_mean": 99.89,
+    "fold_sample_sd": 0.04527692569069063,
+    "printed_fig7_panel_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      4,
+      5
+    ],
+    "printed_fig7_fold2_top_left_percent": 100.7,
+    "fig8_as_printed_rows_true_cols_pred_benign_malignant": [
+      [
+        150,
+        0
+      ],
+      [
+        1,
+        2499
+      ]
+    ],
+    "fig8_correct_total": [
+      2649,
+      2650
+    ],
+    "fig8_overall_percent": 99.9622641509434,
+    "fig8_rows_percent": [
+      100,
+      99.96
+    ],
+    "table9_external_accuracy_percent": 98.91,
+    "fig8_minus_table9_pp": 1.052264150943401,
+    "integer_pairs_external_if_exactly_210": [],
+    "cross_fold_mw_if_fit_228_public_ext_210_lower_bound": 138,
+    "all_285_retained_cases_overlap_public_ext_210_at_least": 195
+  }
+}
