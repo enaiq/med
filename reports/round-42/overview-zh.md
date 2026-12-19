@@ -8,6 +8,7 @@
 | [ADReSSo 语音基准](ad-speech-benchmark-audit/REPORT.md) | 官方表证实两名对照说话人的不同访次跨训练与测试；复算国内论文指标分母。 |
 | [壶腹腺癌生存分析](ampullary-adenocarcinoma-survival-calibration-audit/report-zh.md) | 公开补表复算四组总生存 P=.168，原图为 .017；另复核终点记录与阈值选择。 |
 | [胸膜间皮瘤数据谱系](meso-lineage/report-zh.md) | 五基因模型所列外验平台公开矩阵只有四项；复核终点分母与培养材料分类。 |
+| [前列腺癌指南与试验归属](stampede-prostate-guidance-provenance/README.md) | 找回放疗比较的真实来源，分开生存率与 HR，并核对 PSA 单位差。 |
 
 ## 证据边界
 
