@@ -8,6 +8,7 @@
 | [TMEM9 临床验证](tmem9-clinical-pet-denominators/REPORT.md) | 两份 PET 表的分母反向及 ROC 图注的性别口径。 |
 | [帕金森病痴呆 EXPRESS](rivastigmine-express/report-zh.md) | 指南引文、原刊分类舍入和监管病例数。 |
 | [胆道癌术后 BILCAP 与 ASCOT](bilcap-ascot-adjuvant/report-zh.md) | 两项随机试验的分析人群、端点、尾概率与转引。 |
+| [胰腺 CT 分割数据谱系](pancreas-ct-lineage/report-zh.md) | 原刊消融表的行名、公开分折的同次扫描重叠、两版任务分母。 |
 
 ## 证据边界
 
