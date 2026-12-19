@@ -7,6 +7,7 @@
 | [帕金森病脑转录组外验](pd-subseries-external-validation/report-zh.md) | 子档重复及供者重叠闭合；核对伴随论文的遗传端点。 |
 | [丁苯酞与血管性认知障碍](nbp-vascular-cognition/report-zh.md) | 年龄离散度、同号登记及指南转引的 ADL 口径。 |
 | [NIAGARA 围术期膀胱癌](niagara-pathology/report-zh.md) | 国内报告的两试验串列、病理锁库及监管表格。 |
+| [胃镜 AI 与胃癌荟萃](yang-gastric-lnm-metaanalysis-audit/REPORT.md) | 早癌任务的病例分母、图示阈值与荟萃表格。 |
 
 ## 证据边界
 
