@@ -8,6 +8,7 @@
 | [食管鳞癌化疗分层补核](fu-escc-chemotherapy-scope/REPORT.md) | 四个刊载比例可由八张整数表生成；原始加性交互范围跨零。 |
 | [痴呆陪伴机器人证据链](dementia-robot-meta/report-zh.md) | 森林图复用对照变化与标准误；另核婴儿娃娃试验所列分组及国内转载。 |
 | [血尿与膀胱癌早诊](hematuria-evidence/report-zh.md) | 国内共识的超声数字源自造影超声；复核 DETECT I 分母、漏诊和两版指南引文。 |
+| [骨巨细胞瘤表格与图注](gctb-provenance/report-zh.md) | 同表计数为96人，百分比及八项检验复得93人；另比对图注、复发计数与时长。 |
 
 ## 证据边界
 
