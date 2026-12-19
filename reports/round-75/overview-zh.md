@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [《中国医疗设备》ALL-IDB 显微图像](all-idb-vgg16/report.md) | 官方整视野与裁切版口径；四位准确率的整数分母约束。 |
+| [LMTM/HMTM 三项Ⅲ期及中文引文](lmtm-trx-lucidity/report-zh.md) | 原刊 MADRS 重复区间、基线模型、原随机分母、量表版本及国内转引。 |
 
 ## 证据边界
 
