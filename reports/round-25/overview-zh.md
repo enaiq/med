@@ -9,7 +9,7 @@
 | [CAMELYON 乳腺数字病理](camelyon-wsi-provenance/README.md) | 一文主结果 Dice 下界 .8305 高于同口径 IoU 所容许的 .818316；同刊另有训练块差 1,000、切片差 100，另核人工组和标签版次。 |
 | [中国癌症五年相对生存](china-cancer-survival/report-zh.md) | 两代下游将生存估计期写为确诊期；主文 986 条残差可由正式附表解释；逆方差复现 27/27 项斜率的舍入区间。 |
 | [NORA 卵巢癌维持试验](nora-recurrent-ovarian-chain/report-zh.md) | 后续治疗终点在终刊定义中加入死亡；首刊应答表和森林图四格不同；顶线“所有”与同期 OS 补图 P=.267 分列。 |
-| [TIGER 免疫治疗基准](tiger-therapy-provenance/report-zh.md) | 32 份抗 CTLA-4 标本标为抗 PD-1，临床五元组均唯一匹配另一队列；同一文件重现原图的 AUC、10 格风险表及 HR。 |
+| [TIGER 免疫治疗基准](tiger-therapy-provenance/report-zh.md) | 32 份抗 CTLA-4 标本标为抗 PD-1，临床五元组均唯一匹配另一队列；同一文件重现原图的 AUC、10 格风险表及 HR；[ENA 补证](tiger-therapy-provenance/ena-run-lineage-addendum-zh.md)确认 32/32 份运行目录归属。 |
 
 ## 证据边界
 
