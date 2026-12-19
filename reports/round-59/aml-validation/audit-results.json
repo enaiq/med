@@ -1,0 +1,485 @@
+{
+  "Bao_S1_figure_printed_averages": {
+    "column_order": [
+      "TCGA_training",
+      "GSE106291",
+      "GSE146173",
+      "Beat_AML"
+    ],
+    "four_models_transcribed": {
+      "CoxBoost+StepCox[forward]": {
+        "C_index_columns": [
+          0.741,
+          0.55,
+          0.548,
+          0.611
+        ],
+        "computed_all_four": 0.6125,
+        "computed_external_three": 0.5696666666666667,
+        "computed_two_branch_weight": 0.58,
+        "genes_reported": 14,
+        "printed_mean": 0.613
+      },
+      "Enet[alpha=0.1]": {
+        "C_index_columns": [
+          0.755,
+          0.56,
+          0.549,
+          0.594
+        ],
+        "computed_all_four": 0.6145,
+        "computed_external_three": 0.5676666666666667,
+        "computed_two_branch_weight": 0.57425,
+        "genes_reported": 30,
+        "printed_mean": 0.614
+      },
+      "Enet[alpha=0.4]": {
+        "C_index_columns": [
+          0.755,
+          0.561,
+          0.546,
+          0.592
+        ],
+        "computed_all_four": 0.6135,
+        "computed_external_three": 0.5663333333333334,
+        "computed_two_branch_weight": 0.57275,
+        "genes_reported": 20,
+        "printed_mean": 0.613
+      },
+      "StepCox[forward]": {
+        "C_index_columns": [
+          0.771,
+          0.546,
+          0.537,
+          0.611
+        ],
+        "computed_all_four": 0.61625,
+        "computed_external_three": 0.5646666666666667,
+        "computed_two_branch_weight": 0.57625,
+        "genes_reported": 39,
+        "printed_mean": 0.616
+      }
+    },
+    "rank_top_four_external_GEO_one_branch_Beat_one_branch": [
+      "CoxBoost+StepCox[forward]",
+      "StepCox[forward]",
+      "Enet[alpha=0.1]",
+      "Enet[alpha=0.4]"
+    ],
+    "rank_top_four_on_external_three_only": [
+      "CoxBoost+StepCox[forward]",
+      "Enet[alpha=0.1]",
+      "Enet[alpha=0.4]",
+      "StepCox[forward]"
+    ],
+    "source_image_dimensions": [
+      1535,
+      4559
+    ],
+    "source_image_sha256": "b27503a29a5b29689a40cac6d48a53d6e306612b0d381a449af6e7693e9deb4c"
+  },
+  "Beat_AML_two_public_versions": {
+    "author_clinical_waves": {
+      "Waves1+2": 510,
+      "Waves3+4": 234
+    },
+    "author_old_vs_new_cohort_labels": {
+      "Both": 23,
+      "Waves1+2": 649,
+      "Waves3+4": 270
+    },
+    "author_workbook_rows": 942,
+    "author_workbook_unique_subjects": 805,
+    "mapped_common_patient_key_count": 562,
+    "original_2018_age_reporting": {
+      "age_at_least_60": 311,
+      "age_lt_18": 17,
+      "known": 556,
+      "unknown": 6
+    },
+    "patient": {
+      "exact_key_intersection": 0,
+      "v1": 562,
+      "v2": 805
+    },
+    "sample": {
+      "exact_key_intersection": 0,
+      "v1": 672,
+      "v2": 942
+    }
+  },
+  "domestic_Dai_2026_publisher_abstract": {
+    "fit": "BeatAML",
+    "printed_1yr_3yr_AUC": [
+      0.82,
+      0.78
+    ],
+    "screening": [
+      "GSE146173",
+      "GSE37642"
+    ]
+  },
+  "official_Affymetrix_identity_and_sensitivity": {
+    "GSE12417_GPL96_n": 163,
+    "GSE37642_GPL570_n": 140,
+    "GSE37642_GPL96_GPL570_display_title_intersection": 0,
+    "GSE37642_GPL96_n": 422,
+    "common_probes_in_fixed_mod5_fingerprint": 4454,
+    "independent_GSM_prefix_namespace_intersection": 0,
+    "mutual_top_residual_candidates_r_ge_reported_cutoffs": {
+      "0.75": 133,
+      "0.8": 133,
+      "0.85": 132,
+      "0.9": 127,
+      "0.95": 4
+    },
+    "publication_fixed_gene_score_sensitivities": {
+      "117DPS": {
+        "metrics": {
+          "drop_all_mutual_candidates": {
+            "117DPS_published_training_cutoff_1_0514_logrank_p": null,
+            "AUC_IPCW_1_3_5_years": [
+              0.5922036363636365,
+              0.6782851917594536,
+              null
+            ],
+            "C_index_Harrell": 0.5757575757575758,
+            "events": 17,
+            "median_logrank_p": 0.42142384116244735,
+            "median_score": -8.120737951993942,
+            "n": 30
+          },
+          "drop_whole_CEL_identicals": {
+            "117DPS_published_training_cutoff_1_0514_logrank_p": null,
+            "AUC_IPCW_1_3_5_years": [
+              0.5922036363636365,
+              0.6782851917594536,
+              null
+            ],
+            "C_index_Harrell": 0.5757575757575758,
+            "events": 17,
+            "median_logrank_p": 0.42142384116244735,
+            "median_score": -8.120737951993942,
+            "n": 30
+          },
+          "full_original_GSE12417_GPL96": {
+            "117DPS_published_training_cutoff_1_0514_logrank_p": null,
+            "AUC_IPCW_1_3_5_years": [
+              0.5124832781682535,
+              0.5839307218349665,
+              null
+            ],
+            "C_index_Harrell": 0.5410762248772807,
+            "events": 103,
+            "median_logrank_p": 0.3470400163572096,
+            "median_score": -8.107716603279114,
+            "n": 163
+          }
+        },
+        "probes": {
+          "ARTN": [
+            "207675_x_at",
+            "210237_at",
+            "216052_x_at"
+          ],
+          "IL5RA": [
+            "207902_at",
+            "210744_s_at",
+            "211516_at",
+            "211517_s_at"
+          ],
+          "LTK": [
+            "207106_s_at",
+            "217184_s_at"
+          ],
+          "SERPINI2": [
+            "207636_at"
+          ],
+          "SLC9A3R2": [
+            "209830_s_at"
+          ],
+          "TPPP3": [
+            "218876_at"
+          ]
+        }
+      },
+      "STAT5": {
+        "metrics": {
+          "drop_all_mutual_candidates": {
+            "117DPS_published_training_cutoff_1_0514_logrank_p": null,
+            "AUC_IPCW_1_3_5_years": [
+              0.7612654545454545,
+              0.7367893066537572,
+              null
+            ],
+            "C_index_Harrell": 0.6424242424242425,
+            "events": 17,
+            "median_logrank_p": 0.1230955872345331,
+            "median_score": 14.381055699825286,
+            "n": 30
+          },
+          "drop_whole_CEL_identicals": {
+            "117DPS_published_training_cutoff_1_0514_logrank_p": null,
+            "AUC_IPCW_1_3_5_years": [
+              0.7612654545454545,
+              0.7367893066537572,
+              null
+            ],
+            "C_index_Harrell": 0.6424242424242425,
+            "events": 17,
+            "median_logrank_p": 0.1230955872345331,
+            "median_score": 14.381055699825286,
+            "n": 30
+          },
+          "full_original_GSE12417_GPL96": {
+            "117DPS_published_training_cutoff_1_0514_logrank_p": null,
+            "AUC_IPCW_1_3_5_years": [
+              0.7264035582167077,
+              0.6687457852278759,
+              null
+            ],
+            "C_index_Harrell": 0.6035935908122627,
+            "events": 103,
+            "median_logrank_p": 0.0128194384396667,
+            "median_score": 14.387700932502746,
+            "n": 163
+          }
+        },
+        "probes": {
+          "BATF": [
+            "205965_at"
+          ],
+          "IFITM3": [
+            "212203_x_at"
+          ],
+          "IGF2R": [
+            "201392_s_at",
+            "201393_s_at"
+          ],
+          "PIM1": [
+            "209193_at"
+          ],
+          "SLC29A2": [
+            "204717_s_at"
+          ],
+          "SOCS2": [
+            "203372_s_at",
+            "203373_at"
+          ]
+        }
+      }
+    },
+    "same_array_OS_day_diff_new_minus_old": {
+      "maximum": 4135,
+      "median": 3.0,
+      "minimum": -936,
+      "negative": 6,
+      "positive": 123,
+      "zero": 3
+    },
+    "same_array_os_agreement": {
+      "compare_OS_days": 132,
+      "compare_status": 132,
+      "matching_OS_days": 3,
+      "matching_status": 116
+    },
+    "same_array_status_old_to_new": {
+      "alive__NA": 1,
+      "alive__alive": 31,
+      "alive__dead": 15,
+      "dead__alive": 1,
+      "dead__dead": 85
+    },
+    "training_complete_OS_n": 417,
+    "whole_decoded_CEL_exact_pairs": 133,
+    "whole_decoded_CELs_checked": 133
+  },
+  "official_RNA_series_identity": {
+    "GSE106291_n": 250,
+    "GSE146173_age_at_least_60": 115,
+    "GSE146173_age_below_60": 131,
+    "GSE146173_all_by_trial": {
+      "AMLCG-1999": 41,
+      "AMLCG-2008": 205
+    },
+    "GSE146173_n": 246,
+    "GSM_intersection": 0,
+    "clinical_match_counts_in_shared_keys": {
+      "OS_days": 237,
+      "age": 237,
+      "sex": 237,
+      "status": 237
+    },
+    "shared_by_trial": {
+      "AMLCG-1999": 40,
+      "AMLCG-2008": 197
+    },
+    "shared_patient_keys": 237,
+    "union_record_keys": 259
+  },
+  "public_RNA_raw_count_assay_check": {
+    "Bao_PCD_score_fixed_log2CPM_sensitivity": {
+      "GSE106291": {
+        "all": {
+          "AUC_IPCW_1_3_5_years": [
+            0.6101481816909708,
+            0.5677570145831453,
+            0.5158338123834719
+          ],
+          "C_index_Harrell": 0.5585104262190502,
+          "events": 150,
+          "median_logrank_p": 0.03484591350762233,
+          "median_score": 1.1166447910174535,
+          "n": 250
+        },
+        "drop_shared": {
+          "AUC_IPCW_1_3_5_years": [
+            1.0,
+            0.71875,
+            0.4375
+          ],
+          "C_index_Harrell": 0.75,
+          "events": 8,
+          "median_logrank_p": 0.3450853300131964,
+          "median_score": 0.23814617176705,
+          "n": 13
+        },
+        "shared_only": {
+          "AUC_IPCW_1_3_5_years": [
+            0.5940080907329564,
+            0.5717263305409547,
+            0.5142881224731667
+          ],
+          "C_index_Harrell": 0.5523390252579153,
+          "events": 142,
+          "median_logrank_p": 0.037763164920479,
+          "median_score": 1.1328875276615378,
+          "n": 237
+        }
+      },
+      "GSE146173": {
+        "all": {
+          "AUC_IPCW_1_3_5_years": [
+            0.602955179806143,
+            0.5731264589013914,
+            0.4986313715907357
+          ],
+          "C_index_Harrell": 0.5552099533437014,
+          "events": 149,
+          "median_logrank_p": 0.01787801581448126,
+          "median_score": 0.768510490931162,
+          "n": 246
+        },
+        "drop_shared": {
+          "AUC_IPCW_1_3_5_years": [
+            0.7000000000000001,
+            0.6428571428571429,
+            null
+          ],
+          "C_index_Harrell": 0.6,
+          "events": 7,
+          "median_logrank_p": 0.7362512794696159,
+          "median_score": 0.35715321813646583,
+          "n": 9
+        },
+        "shared_only": {
+          "AUC_IPCW_1_3_5_years": [
+            0.602118526741823,
+            0.5797942302450664,
+            0.5092561701466644
+          ],
+          "C_index_Harrell": 0.5586979722518677,
+          "events": 142,
+          "median_logrank_p": 0.030792924545627137,
+          "median_score": 0.8013581148454064,
+          "n": 237
+        }
+      }
+    },
+    "common_HGNC_symbol_count_range": [
+      18608,
+      18608
+    ],
+    "exact_matching_counts_fraction_median": 0.3268486672398968,
+    "exact_matching_counts_fraction_range": [
+      0.24220765262252794,
+      0.5487424763542562
+    ],
+    "log_count_pearson_median": 0.9473097833522869,
+    "log_count_pearson_range": [
+      0.9297940705339999,
+      0.9623236165018466
+    ],
+    "pairs_log_r_at_least_0_99": 0,
+    "raw_count_shared_n": 237
+  },
+  "sources": {
+    "12885_2025_13658_MOESM2_ESM.docx": {
+      "sha256": "86f5d68e64213c705bdfaaf84d1317326265eabdc5327b8ca38c2bd0a482c34b",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11830216.1/12885_2025_13658_MOESM2_ESM.docx"
+    },
+    "GPL96.annot.gz": {
+      "sha256": "88e0b22362bac779eb220b3b185c80faa6510a92b9358eaad159a561ab4351c4",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL96/annot/GPL96.annot.gz"
+    },
+    "GSE106291.matrix.gz": {
+      "sha256": "21efd03197748f1a129b054a9b6338e8ee70f72c62cacb402a64bc06553c1f7f",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106291/matrix/GSE106291_series_matrix.txt.gz"
+    },
+    "GSE106291.raw.tar": {
+      "sha256": "85032aa9fe049f9526a837aa447bb9eae7177de22883d6bed27fe622b188f664",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106291/suppl/GSE106291_RAW.tar"
+    },
+    "GSE12417-GPL96.matrix.gz": {
+      "sha256": "9682ee295cd4ed3bbfcbe94843f52d74737cd1c18481afd44346a86a0a4311e8",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE12nnn/GSE12417/matrix/GSE12417-GPL96_series_matrix.txt.gz"
+    },
+    "GSE146173-counts.gz": {
+      "sha256": "25fc0c83e1bc2c41b44aba95c34c76167369ae37834e80b237c6fed5f22b93a8",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146173/suppl/GSE146173_GEO_raw_gene_counts.txt.gz"
+    },
+    "GSE146173.matrix.gz": {
+      "sha256": "2b223bd66c783dfd1254cbb8dcda6eda188979461bce533b10d3ecc2d1e911b5",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146173/matrix/GSE146173_series_matrix.txt.gz"
+    },
+    "GSE37642-GPL570.matrix.gz": {
+      "sha256": "d4319adf14008a50a87ec7618ec67a175e6b1faab174994b554139ce33a6a7be",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE37nnn/GSE37642/matrix/GSE37642-GPL570_series_matrix.txt.gz"
+    },
+    "GSE37642-GPL96.matrix.gz": {
+      "sha256": "38181b5d1efe26ee795e9ffcb1834e2b4ee8ad25c6c6422722b636bc38eabf08",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE37nnn/GSE37642/matrix/GSE37642-GPL96_series_matrix.txt.gz"
+    },
+    "beat2018-patient.txt": {
+      "sha256": "0a94cd887fd70e9173aaa0a0e067a7f8255d3ae5d9de9cee9512fc200b513063",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/aml_ohsu_2018/data_clinical_patient.txt"
+    },
+    "beat2018-sample.txt": {
+      "sha256": "b8ecc276396458cb570ec3cf9a624ad47a743210eaf7121cf426c3aa033f4939",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/aml_ohsu_2018/data_clinical_sample.txt"
+    },
+    "beat2022-patient.txt": {
+      "sha256": "278f6782f0d44072c2e8a0e3ddce7f45b679e9cf4ad9fe8718fc54766b62f254",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/aml_ohsu_2022/data_clinical_patient.txt"
+    },
+    "beat2022-sample.txt": {
+      "sha256": "4cc17db83ad6c831dce6c63e3e227e986caedfaa136a5c2a9e60daa843ac1339",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/aml_ohsu_2022/data_clinical_sample.txt"
+    },
+    "beataml_waves1to4_sample_mapping.xlsx": {
+      "sha256": "5581140cedd3348ec78bed878c27aa12c9538a5fab115324b91ca56aa138f0fc",
+      "url": "https://media.githubusercontent.com/media/biodev/beataml2.0_data/main/beataml_waves1to4_sample_mapping.xlsx"
+    },
+    "beataml_wv1to4_clinical.xlsx": {
+      "sha256": "bc692f647f93945e1cf883271af5501bf75c8af3e681676241093c198ed167ad",
+      "url": "https://media.githubusercontent.com/media/biodev/beataml2.0_data/main/beataml_wv1to4_clinical.xlsx"
+    },
+    "dai-full.html": {
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.issn.0254-9026.2026.06.011"
+    },
+    "hgnc.tsv": {
+      "sha256": "fc4222387a3a348f28f535ceb61155ac4924812ce980af51b7a36c9db09a2165",
+      "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt"
+    }
+  }
+}
