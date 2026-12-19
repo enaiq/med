@@ -36,7 +36,7 @@
 
 ## 3. 核对中期、后续和末次数据
 
-[EMA 审评第63–66页](https://www.ema.europa.eu/en/documents/assessment-report/hetronifly-epar-public-assessment-report_en.pdf#page=63)与[JAMA 原试验](https://jamanetwork.com/journals/jama/fullarticle/2796691)确认：试验 2019-08-21 首次公开登记，2019-09-12 开始纳入；2020-04-08 按监管咨询把主要终点从 PFS 调整为 OS，并重算样本量。中期计划门槛为226例死亡，实际观察246例时分析；中期获得主要推断性结果。EMA 地区审评将赞助方中期揭盲后的后续资料作为支持性证据；2022-04-22 的方案 V5 写入探索性标志物目标。该日期晚于 2021-12-15 中期揭盲。
+[原始方案及变更表](https://cdn.clinicaltrials.gov/large-docs/63/NCT04063163/Prot_SAP_000.pdf#page=179)、[EMA 审评第63–66页](https://www.ema.europa.eu/en/documents/assessment-report/hetronifly-epar-public-assessment-report_en.pdf#page=63)与[JAMA 原试验](https://jamanetwork.com/journals/jama/fullarticle/2796691)确认：试验 2019-08-21 首次公开登记，2019-09-12 开始纳入；2020-04-08 按监管咨询把主要终点从 PFS 调整为 OS，并重算样本量。中期计划门槛为226例死亡，实际观察246例时分析；中期获得主要推断性结果。EMA 地区审评将赞助方中期揭盲后的后续资料作为支持性证据；2022-04-22 的方案 V5 写入探索性标志物目标。该日期晚于 2021-12-15 中期揭盲。
 
 | 数据截止 | OS 死亡事件 | 中位 OS（月）联合／对照 | OS HR（95% CI） |
 |---|---:|---:|---:|
@@ -46,7 +46,7 @@
 
 《循证医学》引用的两年生存绝对差 **35.2个百分点**来自中期 43.1% 对7.9%；中期对照组相应置信区间为0.7%–27.2%，JAMA 主图的20个月风险集为17和6人。续访更新后的两年估计为 **31.7% 对18.7%**，相差 **13.0个百分点**；该版图中两年风险集为22和6人。这是不同截止日的估计。同一[ESMO-MCBS v1.1 表2a](https://dam.esmo.org/image/upload/ESMO-MCBS-Form-2a-Part1.pdf#page=1)还为短对照中位 OS 提供基于中位绝对增益和区间下界的评分路径。末次报告的四年 OS 为21.9% 对7.2%。[JAMA 2022 版面，第4及6页](https://revisites-sclc.com/wp-content/uploads/2024/05/ASTRUM-005-publication-3.pdf#page=4) · [更新图2A](https://pmc-oa-opendata.s3.amazonaws.com/PMC12365545.1/CAC2-45-990-g003.jpg) · [JAMA Oncology 末次报告](https://cdn.jamanetwork.com/article-minimal/2849978)
 
-另有一项分析集标注待澄清：更新论文图1注明联合组一名患者死亡月份缺失，按 SAP 排除于 OS 分析；图2A 的零月风险表仍列 389/196，正文也用389/196作死亡百分比分母。流程、百分比分母、图上零时点和模型分析集是四个可分别核对的字段。
+**缺失死亡日期对应两种分析标签。** 更新论文图1注明联合组一名患者死亡月份缺失，并写按 SAP 排除于 OS 分析；图2A 于零月列 389/196，正文亦以389/196为死亡比例分母。[原方案公开 SAP 第449页 §4.11.2](https://cdn.clinicaltrials.gov/large-docs/63/NCT04063163/Prot_SAP_000.pdf#page=449)则写明：死亡日期月、日均缺失或整个日期缺失，按最后已知存活日**删失**；全无随访资料者在随机日删失。删失仍与计入零月风险集相容，也区别于从生存分析删除患者。原图脚注给出月份缺失；具体日期字段与实际实施规则需要从分析数据或输出确认。
 
 ## 4. 复算和证据边界
 
