@@ -6,6 +6,8 @@
 | --- | --- |
 | [PCaseek 前列腺癌诊断验证](pcaseek-d-validation-audit/REPORT.md) | PSAD 柱内数字与色带、敏感度和准确率不一致；复算外验及灰区 ROC。 |
 | [痴呆回忆疗法荟萃分析](dementia-reminiscence-meta/report-zh.md) | 三图复算与摘要效应和异质性口径区分；核实国内同题引用和全国共识两条原证据。 |
+| [PSA 人群筛查与国内指南](psa-screening/report-zh.md) | 回查原始死亡率、邀请分母、固定与自适应间隔，以及国内现场研究。 |
+| [PCaseek-G 分级补核](pcaseek-g-roc-denominators/REPORT.md) | 原图蓝线阶梯与34高分级、11低分级记录相合，区分已公布分母与纳入假设。 |
 
 ## 证据边界
 
