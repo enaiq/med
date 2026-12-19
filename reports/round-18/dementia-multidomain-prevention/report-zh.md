@@ -10,6 +10,8 @@
 4. 吉林大学 Meng 等 **ChiCTR2100053417** 的WHO登记快照将认知作为**次结局**、痴呆素养作为**主结局**；2024年论文摘要将认知复合 Z 分升为主结局，将痴呆素养列为次结局。登记前瞻日期 **2021-11-20**、计划首入 **2022-02-01**；组目标与文章合计均为 **96人**。
 5. 《中国康复》2025指南 §3.5 把 **25个以上国家**连到芬兰 FINGER 队列；2015年 FINGER 原稿记载芬兰**一个国家、6个中心**。2017年成立、2020年报告超过25个国家的是后续的 **WW-FINGERS 协作网络**。
 
+[后续核查](pointer-apple-tree-addendum-zh.md)：POINTER 与 APPLE-Tree 的原引文是研究方案，后续各自发表了认知、影像或出席率结果。
+
 ## 一、正文与原生附件逐项比对
 
 原刊 [Guo 等，2026，正文和表2](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1729290/pdf#page=4) §3.3，pp.4–7；同篇 [作者补件页](https://frontiersin.figshare.com/articles/dataset/Table_1_Multidomain_intervention_for_dementia_prevention_a_scoping_review_docx/31179496) 与 [NLM 原生 DOCX](https://pmc-oa-opendata.s3.amazonaws.com/PMC12864128.1/Table_1.docx)。主表和附表均定义①运动、②认知、③营养、④心血管风险监测，⑥用药为独立标记。按引文 [11]–[28] 一行计一次；补件缩写①–④展开为①②③④。若按更宽的项目分类计入未印④的研究，需说明类别映射。计算分母固定18，百分比取一位小数。
