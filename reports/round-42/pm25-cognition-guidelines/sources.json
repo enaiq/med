@@ -1,0 +1,596 @@
+{
+  "audit_date_utc": "2026-12-19",
+  "catalogue_queries": [
+    "10.3760/cma.j.issn.0254-9026.2025.11.002",
+    "10.3969/j.issn.2096-5516.2025.03.001",
+    "10.3760/cma.j.cn12137-20240416-00883",
+    "10.1038/tp.2016.280",
+    "10.3233/JAD-140855",
+    "10.1007/s11783-024-1869-3",
+    "10.1016/S0140-6736(16)32399-6",
+    "Particulate air pollutants",
+    "Ozone, particulate matter, and newly diagnosed",
+    "Cognitive impairment associated with individual and joint exposure"
+  ],
+  "source_scope": "Published article, author-hosted journal facsimile, official supplementary and article metadata only; all excerpts are locator tokens.",
+  "direct_manual_searches": [
+    "target DOIs and exact claim with 更正/勘误/PubPeer",
+    "10.1038/tp.2016.280 + 2.95 3.64 Figure 1",
+    "10.3233/JAD-140855 + asthma 17.37",
+    "10.1007/s11783-024-1869-3 + BIC 227121.3",
+    "Chinese exact 15%–25% phrase, located earlier 2025 rehabilitation consensus as positive transmission result"
+  ],
+  "sources": [
+    {
+      "id": "CN2025-CMA",
+      "filename": "cn25pub.html",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.issn.0254-9026.2025.11.002",
+      "type": "jats_html",
+      "alternate": "https://rs.yiigle.com/cmaid/1606621",
+      "role": "中华医学会官方题录和书目 JATS，以期刊排印 PDF 查数字",
+      "checks": [
+        {
+          "name": "official-title-doi-page",
+          "tokens": [
+            "中国认知功能社区筛查及管理指南",
+            "10.3760/cma.j.issn.0254-9026.2025.11.002",
+            "1472",
+            "1490"
+          ],
+          "path": ".//article-meta"
+        },
+        {
+          "name": "reference-77",
+          "tokens": [
+            "Cacciottolo",
+            "10.1038/tp.2016.280",
+            "e1022"
+          ],
+          "scope": "R77"
+        }
+      ]
+    },
+    {
+      "id": "CN2025-PDF",
+      "filename": "cn25.pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202601/20260105142656_c8mu0wbhe1.pdf",
+      "type": "pdf",
+      "role": "平台托管的中华医学会出版社排印版，日期2025-11",
+      "checks": [
+        {
+          "name": "recommendation-6-risk-row",
+          "tokens": [
+            "1478",
+            "推荐意见6",
+            "无或低污染",
+            "有一定污染但暴露时间较短",
+            "长期高污染环境或接触有毒"
+          ],
+          "page": 7
+        },
+        {
+          "name": "air-pollution-precise-claim",
+          "tokens": [
+            "1479",
+            "每增加10",
+            "AD患病风险增",
+            "15%~25%",
+            "[77]"
+          ],
+          "page": 8
+        },
+        {
+          "name": "printed-reference-77",
+          "tokens": [
+            "1487",
+            "2016.280",
+            "1022"
+          ],
+          "page": 16
+        }
+      ],
+      "expected_sha256": "ce4ff6ee4c66083b2877969c0710d7859ec2be677cd56f77c72450f24f86a7b1"
+    },
+    {
+      "id": "CN2025-REHAB-PDF",
+      "filename": "rehab.pdf",
+      "url": "https://www.alzcn.com/CN/PDF/10.3969/j.issn.2096-5516.2025.03.001",
+      "type": "pdf",
+      "alternate": "https://www.ddzxhospital.com/library/up_f/file/20250703/202507031535072584.pdf",
+      "role": "期刊站出版完整印本；备用医院图书馆副本本次散列相同",
+      "checks": [
+        {
+          "name": "consensus-3-and-two-claims",
+          "tokens": [
+            "152",
+            "共识意见3",
+            "证据质量：高",
+            "每增加10",
+            "15%~25%",
+            "[28]",
+            "20 ppb",
+            "37.6",
+            "40%~50%",
+            "[29]",
+            "无或低污染",
+            "有一定污染但暴露时间较短"
+          ],
+          "page": 6
+        },
+        {
+          "name": "references-28-and-29",
+          "tokens": [
+            "160",
+            "[28] Cacciottolo",
+            "2017, 7(1): e1022",
+            "[29] Chen H, Kwong JC, Copes R",
+            "2017, 389(10070): 718"
+          ],
+          "page": 14
+        }
+      ],
+      "expected_sha256": "0329d56b65315ad81bbddbd16396d6e03dad630d71ad627cedd69d8c870f51e6"
+    },
+    {
+      "id": "CN2025-REHAB-LANDING",
+      "filename": "rehab.html",
+      "url": "https://www.alzcn.com/CN/10.3969/j.issn.2096-5516.2025.03.001",
+      "type": "html",
+      "checks": [
+        {
+          "name": "official-online-date",
+          "tokens": [
+            "2025-04-29",
+            "147-163",
+            "10.3969/j.issn.2096-5516.2025.03.001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WHIMS-PDF",
+      "filename": "cac.pdf",
+      "url": "https://www.nature.com/articles/tp2016280.pdf",
+      "type": "pdf",
+      "checks": [
+        {
+          "name": "analysis-population",
+          "tokens": [
+            "4504",
+            "717",
+            "140",
+            "3647",
+            "2644",
+            "922",
+            "81"
+          ],
+          "page": 2
+        },
+        {
+          "name": "results-and-genotype-text",
+          "tokens": [
+            "329",
+            "173 subjects",
+            "1999–2000",
+            "HR = 3.95",
+            "HR = 2.95"
+          ],
+          "page": 3
+        },
+        {
+          "name": "Fig1-axis-and-caption",
+          "tokens": [
+            "Figure 1",
+            "1.81; 1.42–2.32",
+            "1.92; 1.32–2.80",
+            "3.95; 1.18–13.19",
+            "3.64; 1.36–9.69",
+            "1999–2010"
+          ],
+          "page": 4
+        }
+      ],
+      "expected_sha256": "9e845ca81768ea04bf1d72941dfcb876f6d9b57e2f57ebed89d55a9fb1d2bfe6"
+    },
+    {
+      "id": "WHIMS-JATS",
+      "filename": "cac.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5299391.1/PMC5299391.1.xml",
+      "type": "jats_xml",
+      "alternate": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5299391/",
+      "checks": [
+        {
+          "name": "exposure-threshold-and-design",
+          "tokens": [
+            "3647",
+            "3-year moving average",
+            ">12",
+            "173 subjects",
+            "329",
+            "1999–2000",
+            "HR=3.95",
+            "HR=2.95"
+          ],
+          "path": ".//body"
+        },
+        {
+          "name": "Figure1-endpoints",
+          "tokens": [
+            "all-cause dementia",
+            ">12",
+            "1.32–2.80",
+            "1.18–13.19",
+            "1.36–9.69",
+            "1999–2010"
+          ],
+          "node": "fig",
+          "scope": "fig1"
+        }
+      ],
+      "expected_sha256": "06eef39fa5446c7e603d7fb95bfa0765c6e6352f8063d2bc46ac7a05c5d37f3d"
+    },
+    {
+      "id": "WHIMS-SUP",
+      "filename": "cac-sup.docx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5299391.1/tp2016280x4.docx",
+      "type": "docx_table",
+      "role": "PMC保存的原DOCX，S2注明对应主图调整组",
+      "checks": [
+        {
+          "name": "TableS2-adjusted-vs-interaction",
+          "tokens": [
+            "Fig.1: Adjusted",
+            "1.81 (1.42, 2.32)",
+            "1.92 (1.31, 2.80)",
+            "3.64 (1.36, 9.69)",
+            "3.95 (1.18, 13.19)",
+            "Interaction p=0.29",
+            "Interaction p=0.43"
+          ],
+          "table": 2
+        }
+      ],
+      "expected_sha256": "c8aaf9aecebeb1bec08d7dff8bbfc8cf2b5e98bba553e5e8b54e09f9202996ad"
+    },
+    {
+      "id": "CHEN-ROAD-SUP",
+      "filename": "roads-sup.pdf",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0140673616323996-mmc1.pdf",
+      "type": "pdf",
+      "article": "https://doi.org/10.1016/S0140-6736(16)32399-6",
+      "role": "Elsevier 官方原作者附录页眉10/PDF页11",
+      "checks": [
+        {
+          "name": "S2-Dementia-and-IQR",
+          "tokens": [
+            "Supplemental Table S2",
+            "Dementia",
+            "NO2 1.07 1.06 - 1.08",
+            "11.3ppb",
+            "3.4 μg/m3"
+          ],
+          "page": 11
+        }
+      ],
+      "expected_sha256": "daf8a0380580dc3b356bc9c0fbaad47645380e99028c3c22df4fca6ac5e32388"
+    },
+    {
+      "id": "CHEN-ROAD-PUBMED",
+      "filename": "chen.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28063597,38783696&retmode=xml",
+      "type": "pubmed_xml",
+      "checks": [
+        {
+          "name": "dementia-claim-contrast",
+          "tokens": [
+            "243611",
+            "1·07",
+            "1·06–1·08",
+            "less than 50 m",
+            "further than 300 m"
+          ],
+          "pmid": "28063597"
+        }
+      ]
+    },
+    {
+      "id": "BLUE-CMA",
+      "filename": "bluepub.html",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn12137-20240416-00883",
+      "type": "jats_html",
+      "alternate": "https://rs.yiigle.com/cmaid/1503206",
+      "checks": [
+        {
+          "name": "R94",
+          "tokens": [
+            "10.3233/JAD-140855"
+          ],
+          "scope": "R94"
+        },
+        {
+          "name": "R95",
+          "tokens": [
+            "10.1016/j.biopsych.2022.05.017"
+          ],
+          "scope": "R95"
+        },
+        {
+          "name": "R96",
+          "tokens": [
+            "10.1016/S2666-7568(22)00004-6"
+          ],
+          "scope": "R96"
+        }
+      ]
+    },
+    {
+      "id": "BLUE-PDF",
+      "filename": "blue.pdf",
+      "url": "https://medtion-image.medtion.com/uploads/1/file/public/202409/20240911153449_rlkjs8d091.pdf",
+      "type": "pdf",
+      "role": "平台托管的中华医学会出版社排印版",
+      "checks": [
+        {
+          "name": "environment-section",
+          "tokens": [
+            "2710",
+            "每升高4.34",
+            "AD发生风险增加138%",
+            "2.38",
+            "2.21~2.56",
+            "每升高20",
+            "1.10",
+            "1.03~1.18",
+            "空气污染环保政策"
+          ],
+          "page": 10
+        },
+        {
+          "name": "environment-references",
+          "tokens": [
+            "2725",
+            "[94] Jung CR",
+            "10.3233/JAD-140855",
+            "[95] Ma YH",
+            "10.1016/j.biopsych.2022.05.017",
+            "[96] Yao Y"
+          ],
+          "page": 25
+        }
+      ],
+      "expected_sha256": "a91a9a73a04386175359df514b8e0231da16ff47f53825838a5d2639a7817908"
+    },
+    {
+      "id": "JUNG-PDF",
+      "filename": "jung-author.pdf",
+      "url": "https://www.researchgate.net/profile/Bing-Fang-Hwang/publication/266952040_Ozone_Particulate_Matter_and_Newly_Diagnosed_Alzheimer%27s_Disease_A_Population-Based_Cohort_Study_in_Taiwan/links/54d03d990cf24601c09654b7/Ozone-Particulate-Matter-and-Newly-Diagnosed-Alzheimers-Disease-A-Population-Based-Cohort-Study-in-Taiwan.pdf",
+      "type": "pdf",
+      "article": "https://journals.sagepub.com/doi/10.3233/JAD-140855",
+      "role": "通讯作者上传的原出版社排印复本，附原刊题录",
+      "checks": [
+        {
+          "name": "Table1-detail",
+          "tokens": [
+            "229 (",
+            "23,188 (",
+            "231,555.24 9.89",
+            "330 (",
+            "22,808 (",
+            "228,211.3 14.46",
+            "461 (",
+            "25,638 (",
+            "256,745.88 17.96",
+            "379 (",
+            "22,657 (",
+            "226,216.24 16.75",
+            "634 (",
+            "50,937 (",
+            "508,265.94 12.47",
+            "765 (",
+            "43,354 (",
+            "434,462.72 17.61",
+            "834 (",
+            "60,999 (",
+            "610,206.99 13.67",
+            "565 (",
+            "33,292 (",
+            "332,521.67 16.99",
+            "714 (",
+            "63,078 (",
+            "628,482.19 11.36",
+            "685 (",
+            "31,213 (",
+            "314,246.47 21.80",
+            "223 (",
+            "34,552 (",
+            "341,591.01 6.53",
+            "1,176 (",
+            "59,739 (",
+            "601,137.65 19.56",
+            "1,336 (",
+            "90,228 (",
+            "902,024.32 14.81",
+            "63 (",
+            "4,063 (",
+            "40,704.34 15.48",
+            "1,131 (",
+            "80,758 (",
+            "806,444.17 14.02",
+            "268 (",
+            "13,533 (",
+            "136,284.49 19.66",
+            "456 (",
+            "62,323 (",
+            "619,937.38 7.36",
+            "943 (",
+            "31,968 (",
+            "322,791.28 29.21",
+            "1,282 (",
+            "88,733 (",
+            "886,744.73 14.46",
+            "117 (",
+            "5,558 (",
+            "55,983.93 20.90",
+            "1,019 (",
+            "74,073 (",
+            "739,414.37 17.37",
+            "380 (",
+            "20,218 (",
+            "203,314.29 24.15",
+            "441 (",
+            "48,929 (",
+            "486,137.52 9.07",
+            "958 (",
+            "45,362 (",
+            "456,591.14 20.98",
+            "576",
+            "Asthma",
+            "per 10,000 person-years"
+          ],
+          "page": 4
+        },
+        {
+          "name": "baseline-versus-change-definition",
+          "tokens": [
+            "concentrations at the end of follow-up period minus",
+            "year 2000",
+            "baseline concentration"
+          ],
+          "page": 4
+        },
+        {
+          "name": "overall-and-adjusted-asthma-covariate",
+          "tokens": [
+            "14.83",
+            "1,399",
+            "95,690",
+            "stroke, asthma, and COPD"
+          ],
+          "page": 5
+        },
+        {
+          "name": "Table5-adjusted-pm-estimates",
+          "tokens": [
+            "13.21",
+            "1.03 (0.95, 1.11)",
+            "4.34",
+            "2.38 (2.21, 2.56)"
+          ],
+          "page": 8
+        }
+      ],
+      "expected_sha256": "d4475910ee265eee267253c19bb73fca03c12297bcae25bded381a9889d17d44"
+    },
+    {
+      "id": "MA-YAO-PUBMED",
+      "filename": "pubmed.xml",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25310992,35953319,35224526,32551881,28140404&retmode=xml",
+      "type": "pubmed_xml",
+      "checks": [
+        {
+          "name": "CLHLS-Ma-evaluation",
+          "tokens": [
+            "5878",
+            "20",
+            "1.100",
+            "1.026",
+            "1.180",
+            "China-Modified Mini-Mental State Examination"
+          ],
+          "pmid": "35953319"
+        },
+        {
+          "name": "CCAA-Yao-evaluation",
+          "tokens": [
+            "2812",
+            "2251",
+            "561",
+            "2·45",
+            "1·32",
+            "3·57",
+            "difference-in-differences"
+          ],
+          "pmid": "35224526"
+        }
+      ]
+    },
+    {
+      "id": "DENG-HEP",
+      "filename": "deng.html",
+      "url": "https://journal.hep.com.cn/fese/EN/10.1007/s11783-024-1869-3",
+      "type": "html",
+      "alternate": "https://link.springer.com/article/10.1007/s11783-024-1869-3",
+      "checks": [
+        {
+          "name": "cohort-and-record-count",
+          "tokens": [
+            "13,507",
+            "38,950",
+            "FSE-24053-OF-DBN_suppl_1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DENG-HEP-SUP",
+      "filename": "deng-sup",
+      "url": "https://journal.hep.com.cn/fese/EN/file/download?fileId=pLR8UZtqNwm1gx%2FizuWabA%3D%3D",
+      "type": "pdf",
+      "checks": [
+        {
+          "name": "TableS2-eight-rows",
+          "tokens": [
+            "225795.3 225762.4 225800.4 225768.5 225819.8 225787.3 1354733.6",
+            "225794.0 225762.8 225800.1 225765.1 225821.3 225788.5 1354731.9",
+            "225793.0 225762.4 225799.7 225763.9 225822.9 225789.2 1354731.0",
+            "225804.0 225750.0 225808.0 225779.5 225821.1 225789.0 1354751.6",
+            "227123.6 227090.8 227128.7 227096.9 227148.1 227115.7 1362703.8",
+            "227122.3 227091.1 227128.5 227093.5 227149.7 227116.9 1362702.0",
+            "227121.3 227090.7 227128.1 227092.3 227151.2 227117.5 1362701.1",
+            "10th, 75th, 90th",
+            "25th, 50th, 75th"
+          ],
+          "page": 16
+        },
+        {
+          "name": "TableS4-cohort-sizes",
+          "tokens": [
+            "Table S4",
+            "10,550",
+            "13,507"
+          ],
+          "page": 18
+        },
+        {
+          "name": "TableS4-two-count-partitions",
+          "tokens": [
+            "3180 (30.1) 2797 (20.7)",
+            "2187 (20.6) 3771 (27.9)",
+            "7097 (67.3) 8797 (65.1)",
+            "3453 (32.7) 4711 (34.9)"
+          ],
+          "page": 19
+        }
+      ],
+      "expected_sha256": "4e0d76bc99388e9d7f494e023a59e03ecf1b15b1d218d61555c37077e5a1331b"
+    },
+    {
+      "id": "Blacklight",
+      "filename": "blackcsv",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "type": "catalogue"
+    },
+    {
+      "id": "Handmer",
+      "filename": "handmer",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "type": "catalogue"
+    },
+    {
+      "id": "Metascience",
+      "filename": "metascience",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "type": "catalogue"
+    }
+  ]
+}
