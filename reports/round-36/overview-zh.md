@@ -6,6 +6,7 @@
 | --- | --- |
 | [MSIsensor-RNA 样本来源](msisensor-rna-cross-archive-training-overlap/report-zh.md) | S8 所列 141 条 ICGC 测试中，126 个等份也在训练表；胃癌 4 个阳性均属重合等份。 |
 | [睡眠呼吸暂停与认知](osa-cpap-cognition/report-zh.md) | 七天试验的 8 个 MoCA/MMSE 汇总中，6 个均值、另 1 个标准差与标准整数计分冲突；指南转引另有队列重合和结局区别。 |
+| [儿童肝母细胞瘤](hb-lineage/report-zh.md) | 81 条验证记录中至少 46 条与训练共用标本；24 例死亡对应的两条常规 Cox 区间至少需 81 和 65 个事件。 |
 
 ## 证据边界
 
