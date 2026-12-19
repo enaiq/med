@@ -1,0 +1,114 @@
+{
+  "paper_doi": "10.1093/gpbjnl/qzaf122",
+  "source_provenance": {
+    "current_hm_matrix_header": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/intermediate_files/HM_store/HM_train.tar.gz.part-aa",
+      "sha256": "a9e61583bd8b36a4aaf0204987f1c9e34895041fd5dd2c03e110e7ab3b34460f",
+      "received": 32768,
+      "retrieved_range": "bytes=0-32767"
+    },
+    "prior_hm_matrix_header": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/d33f3e44973d8b857077524d9d200783574ac0a2/intermediate_files/HM_store/HM_train.tar.gz.part-aa",
+      "sha256": "e22b0fe026ebd7833792f8979e1f2e3491f01248e1e6fc245da2d92f8a19eed6",
+      "received": 32768,
+      "retrieved_range": "bytes=0-32767"
+    },
+    "current_hm_phenotype": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/intermediate_files/HM_train_masked_pheno.txt",
+      "sha256": "50ec04138b377a7e86fd698b7eaf4ef9772e4f890c531929f3ac159b6f624980",
+      "received": 29479,
+      "retrieved_range": null
+    },
+    "prior_hm_phenotype": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/d33f3e44973d8b857077524d9d200783574ac0a2/intermediate_files/HM_train_masked_pheno.txt",
+      "sha256": "8a72193f3c65003a4c7d760d1fe44a2af367298a759620b70f782268141c32fa",
+      "received": 29553,
+      "retrieved_range": null
+    },
+    "current_st_phenotype": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/intermediate_files/ST_train_masked_pheno.txt",
+      "sha256": "3c079422bcd47995abf99b26a310a7d023974552a3eb2ba03314f57611bed56b",
+      "received": 9506,
+      "retrieved_range": null
+    },
+    "current_hm_scaler": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/models/HM_train_CanID_pca85_scaler.sav",
+      "sha256": "3d945d2966f07e3a137becbe69a515a8cf2c10731a6171b2eb3e2583e5e90f50",
+      "received": 8622,
+      "retrieved_range": null
+    },
+    "current_st_scaler": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/models/ST_train_CanID_pca80_scaler.sav",
+      "sha256": "2c90bec4f2c239bd5b325b5656c02007b49a09e566d7f06ab069ed99f32bc574",
+      "received": 2114,
+      "retrieved_range": null
+    },
+    "incoming_model_pipeline": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/nextflow/make_prediction.nf",
+      "sha256": "ac86dacb7a2996ecce22ae820141784ffc9854d9a20ef0c878671de1cb4f076e",
+      "received": 6939,
+      "retrieved_range": null
+    },
+    "training_pipeline": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/nextflow/train_model.nf",
+      "sha256": "bbb8e331bc65d286840e163e7d0aa97f955fb287effb3126749afdfb195a151e",
+      "received": 6131,
+      "retrieved_range": null
+    },
+    "phenotype_preparation": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/scripts/step2_batch_correction/prep_fSVA.py",
+      "sha256": "5ae13f3d749b91ce0c30587027b94df76168779595d2f57263555a396f23d027",
+      "received": 2528,
+      "retrieved_range": null
+    },
+    "fSVA_training": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/scripts/step2_batch_correction/compute_train_sva.R",
+      "sha256": "59e15bfdece6a0aa3d417d79e7d04d44f5b54725322e43abd9f622c8da4ec224",
+      "received": 1655,
+      "retrieved_range": null
+    },
+    "nested_stacking": {
+      "URL": "https://raw.githubusercontent.com/chenlab-sj/CanID/6a468a5833fa74632e8b30b1ad6340f294255465/scripts/step4_ensemble_training/train_all_stacking_cv3.py",
+      "sha256": "ca4cc4bca8a4ce5a268e264f83b79755d5f9e840120d5e6fa176b9cf9c1c83ba",
+      "received": 4557,
+      "retrieved_range": null
+    }
+  },
+  "current_hm_expression_tar_header": {
+    "member": "HM_train_expression.txt",
+    "member_uncompressed_size": 410241587,
+    "expression_sample_columns": 1310
+  },
+  "prepublication_hm_expression_tar_header": {
+    "member": "HM_train_expression.txt",
+    "member_uncompressed_size": 411167401,
+    "expression_sample_columns": 1313
+  },
+  "current_hm_phenotype_rows": 1310,
+  "prepublication_hm_phenotype_rows": 1313,
+  "current_hm_scaler_static_field": {
+    "n_samples_seen_": 1313,
+    "numpy_scalar_payload_hex": "2105000000000000",
+    "payload_opcode_offset": 226,
+    "deserialized": false
+  },
+  "current_st_phenotype_rows": 456,
+  "current_st_scaler_static_field": {
+    "n_samples_seen_": 456,
+    "numpy_scalar_payload_hex": "c801000000000000",
+    "payload_opcode_offset": 225,
+    "deserialized": false
+  },
+  "removed_count_by_masked_class_label": {
+    "HMGG": 1,
+    "HMR": 1,
+    "HMU": 1
+  },
+  "official_default_inference_binds_current_hm_expression_phenotype_and_old_fitted_scaler": true,
+  "provided_custom_training_structural_checks": {
+    "fSVA_training_on_whole_training_input_precedes_PCA_and_stacking_folds": true,
+    "fSVA_design_uses_the_curated_label": true,
+    "scaler_fit_before_stacking_folds": true,
+    "stacker_integer_cv": 3
+  }
+}

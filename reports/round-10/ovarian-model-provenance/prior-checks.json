@@ -1,0 +1,133 @@
+{
+  "checked_utc": "2026-12-19T01:39:43.153780+00:00",
+  "comparative_screen": {
+    "catalog_hits_before_scope_filter": 43,
+    "catalog_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28ovarian+OR+ovary%29+AND+TITLE_ABS%3A%28cancer+OR+carcinoma+OR+neoplasm+OR+malignan%2A%29+AND+%28JOURNAL%3A%22Signal+Transduct+Target+Ther%22+OR+JOURNAL%3A%22Cancer+Commun+%28Lond%29%22+OR+JOURNAL%3A%22Cell+Res%22+OR+JOURNAL%3A%22Cancer+Biol+Med%22%29+AND+OPEN_ACCESS%3AY+AND+FIRST_PDATE%3A%5B2008-01-01+TO+2023-12-31%5D+NOT+PUB_TYPE%3Areview&format=json&pageSize=100&resultType=core&sort=CITED+desc",
+    "cross_positive_template_control": "Yang et al. Cancer Communications 2021 Fig. 7F vs Wang et al. Cancer Communications 2022 Fig. 7H; schematic VEGFR2 membrane template; 24 SIFT inliers, median high-pass correlation .804, not a specimen image.",
+    "date_scope_end": "2023-12-31",
+    "initial_public_archived_figures": 100,
+    "inner_paper_pairs_initial_selected_lines": 211,
+    "retrieved_article_records": 21,
+    "team_line_cross_pairs_initial": 189
+  },
+  "crossref": {
+    "10.1038/s41392-022-01131-7": {
+      "relation": {},
+      "title": [
+        "Elaiophylin triggers paraptosis and preferentially kills ovarian cancer drug-resistant cells by inducing MAPK hyperactivation"
+      ],
+      "update": [],
+      "url": "https://api.crossref.org/works/10.1038/s41392-022-01131-7"
+    },
+    "10.1038/s41422-018-0016-8": {
+      "relation": {},
+      "title": [
+        "An NF90/NF110-mediated feedback amplification loop regulates dicer expression and controls ovarian carcinoma progression"
+      ],
+      "update": [],
+      "url": "https://api.crossref.org/works/10.1038/s41422-018-0016-8"
+    },
+    "10.1080/15548627.2015.1017185": {
+      "relation": {},
+      "title": [
+        "Elaiophylin, a novel autophagy inhibitor, exerts antitumor activity as a single agent in ovarian cancer cells"
+      ],
+      "update": [],
+      "url": "https://api.crossref.org/works/10.1080/15548627.2015.1017185"
+    }
+  },
+  "doi": [
+    "10.1038/s41392-022-01131-7",
+    "10.1038/s41422-018-0016-8",
+    "10.1080/15548627.2015.1017185"
+  ],
+  "finding": "Scoped searches and structured returns surfaced the target papers and pre-existing cell-line identifications, along with discussion of OV2008 in other research; no publication-level flags for the two specific target papers were located. Registry warnings themselves are prior public findings.",
+  "priority_queries": [
+    "\"s41392-022-01131-7\" \"C13\" \"ME-180\" PubPeer correction misidentified elaiophylin",
+    "\"s41392-022-01131-7\" \"SW626\" colon correction PubPeer elaiophylin 2022",
+    "\"Barbier\" \"NF90\" \"HO8910\" \"HeLa\" \"0016-8\" PubPeer contamination misidentified",
+    "\"miR-3173\" \"HO8910\" \"metastasis\" \"HeLa\" Barbier 2018 correction acknowledgement",
+    "\"10.1080/15548627.2015.1017185\" \"C13\" \"ME-180\" ovarian PubPeer elaiophylin",
+    "\"10.1038/s41392-022-01131-7\" Blacklight",
+    "site:metascienceobservatory.org \"10.1038/s41392-022-01131-7\" OR \"s41422-018-0016-8\" OR \"15548627.2015.1017185\""
+  ],
+  "pubmed": {
+    "comment_correction_types": {
+      "25893854": [],
+      "29563539": [],
+      "36097006": []
+    },
+    "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36097006,29563539,25893854,22710073,26116706,28851942,10433623&retmode=xml"
+  },
+  "pubpeer": {
+    "endpoint": "https://pubpeer.com/v3/publications?devkey=PubMedChrome",
+    "query_dois": [
+      "10.1002/cac2.12157",
+      "10.1002/cac2.12274",
+      "10.7150/thno.43811",
+      "10.1038/s41392-022-01131-7",
+      "10.1080/15548627.2015.1017185",
+      "10.1038/s41392-022-01253-y",
+      "10.1038/s41419-018-1200-y",
+      "10.1038/s41392-019-0055-8",
+      "10.1038/s41422-018-0016-8",
+      "10.1038/nature04533"
+    ],
+    "response_status": "good",
+    "result_dois_and_counts": {
+      "10.1038/nature04533": 30
+    }
+  },
+  "retraction_watch": {
+    "matched_records": [
+      {
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "Record ID": "54372",
+        "RetractionDOI": "10.1038/nature04533",
+        "RetractionDate": "7/14/2022 0:00",
+        "RetractionNature": "Expression of concern",
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory"
+      },
+      {
+        "OriginalPaperDOI": "10.1038/nature04533",
+        "Record ID": "54364",
+        "RetractionDOI": "10.1038/s41586-024-07691-8",
+        "RetractionDate": "6/24/2024 0:00",
+        "RetractionNature": "Retraction",
+        "Title": "A specific amyloid-β protein assembly in the brain impairs memory"
+      }
+    ],
+    "positive_control_doi": "10.1038/nature04533",
+    "rows_checked": 74813,
+    "url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv"
+  },
+  "scoped_public_pages": {
+    "blacklight.html": {
+      "exact_doi_occurrences": {
+        "10.1038/s41392-022-01131-7": 0,
+        "10.1038/s41422-018-0016-8": 0,
+        "10.1080/15548627.2015.1017185": 0
+      },
+      "sha256": "881ae7176cd65bd6a35f87903e0f42fa63bbe93cda2d1995ea144f9fd96b154b",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/"
+    },
+    "handmer.html": {
+      "exact_doi_occurrences": {
+        "10.1038/s41392-022-01131-7": 0,
+        "10.1038/s41422-018-0016-8": 0,
+        "10.1080/15548627.2015.1017185": 0
+      },
+      "sha256": "ff165e7cd8e96822d208cd2d8ee2608e6bd76288196fdb1f319be042fd31a414",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    "observatory.html": {
+      "exact_doi_occurrences": {
+        "10.1038/s41392-022-01131-7": 0,
+        "10.1038/s41422-018-0016-8": 0,
+        "10.1080/15548627.2015.1017185": 0
+      },
+      "sha256": "8223af6f053d2eafa5805a36af8eb70d3bc397e592faa115e2ffb04888769603",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings"
+    }
+  }
+}
