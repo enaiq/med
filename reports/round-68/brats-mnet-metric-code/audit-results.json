@@ -1,0 +1,74 @@
+{
+  "evaluation": {
+    "default_parser_fields": [
+      "batch_size",
+      "dataset_path",
+      "gpu_device",
+      "input_channels",
+      "name",
+      "save_dir"
+    ],
+    "first_processed_slice_reads_missing_attribute": "AttributeError: 'Namespace' object has no attribute 'kernel'",
+    "has_conditional_TC_reference_erosion_branch": true,
+    "published_hausdorff_distance_call_arguments": [
+      [
+        "wtmaskregion",
+        "wtpbregion"
+      ],
+      [
+        "tcmaskregion",
+        "tcpbregion"
+      ],
+      [
+        "etmaskregion",
+        "etpbregion"
+      ]
+    ]
+  },
+  "label_and_sequence_distribution": {
+    "article_ET_label": 4,
+    "code_blocks_if_same_input_volumes": [
+      7500,
+      2500,
+      2510
+    ],
+    "implied_scan_counts_if_155_slices_each": [
+      750,
+      250,
+      251
+    ],
+    "public_2023_ordered_code_ET_label": 3,
+    "released_ordered_script_nonoverlapping_15_layer_blocks_per_scan": 10,
+    "table1_2023_sequence_counts": [
+      11250,
+      3750,
+      3763
+    ],
+    "table1_2023_slice_counts": [
+      116250,
+      38750,
+      38905
+    ]
+  },
+  "source_sha256": {
+    "hausdorff-0.2.6.tar.gz": "513cfd76f8f1ba90c2be890a753a4fa110c5253deede727d76f5278e2df2db38",
+    "mnet-cut-ordered.py": "e103e01dbf90dc8b3129fc570f7426a0cb00d52ec4139a7ea660c26e7667d828",
+    "mnet-env.txt": "6d52af7aff91da6acc7f07d59ce81031c437528340b3467ee1b595f7a6d423da",
+    "mnet-metrics.py": "885ecaa38221f153ccd2144377e4a7f4e22930994a248f7cf77b165498f9cf10",
+    "mnet-readme.md": "8705eb79a3cdf25d28b92d36ce73d6727d197da708051ed975c0d31ee445f194",
+    "mnet-test.py": "347bcf3126fba8c156c887e9cdefffa79542b5e6644620d8cf2f6af5bf95bd19",
+    "mnet.pdf": "3e1c9f87e6e8b9a65dafc3b885f4027dbb9aaa809c10ccc2a0596488048ac09d"
+  },
+  "synthetic_controls": {
+    "foreground_coordinates_directed_HD95_max": 30.0,
+    "foreground_coordinates_exact_Hausdorff": 30.0,
+    "one_missed_positive_slice_plus_100_empty_empty": {
+      "code_smoothed_Dice_on_positive_slice": 4.999997500001251e-07,
+      "pooled_voxel_Dice": 0,
+      "slice_mean_code_Dice": 0.9900990148514826
+    },
+    "row_vectors_exact_Hausdorff": 0.0,
+    "synthetic_single_pixel_high_bar_shift_px": 30,
+    "unsmoothed_Dice_nonoverlap": 0
+  }
+}
