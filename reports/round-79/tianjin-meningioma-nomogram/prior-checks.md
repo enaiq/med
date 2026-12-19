@@ -1,0 +1,8 @@
+# 首次公开核查范围
+
+2026-12-19 UTC。以 DOI `10.11958/20211806`、编号 `20211806`、中文与英文题名以及“嵇慧／复发／图3／.833／质疑／更正／撤稿”组合检索。以两组 AUC/CI 及 H–L 数对作跨文章公开比对；检到的相同完整报告主要指 [目标期刊](https://www.tjyybjb.ac.cn/CN/10.11958/20211806) 和该文书目、摘要转载。[下游头颈肿瘤模型](https://zlyx.ijournals.cn/zlyx/article/abstract/202604009) 以参考文献 [2] 引用此文，属既有方法引用；本文的三项复核在此次公开结果中精确对应数为 0。
+
+- [目标 PubPeer 搜索](https://pubpeer.com/search?q=10.11958%2F20211806) 返回检索前端，讨论记录数未获可验证回读。[Crossref 精确 DOI](https://api.crossref.org/works/10.11958/20211806) 返回 404，[Europe PMC DOI 检索](https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=DOI%3A%2210.11958%2F20211806%22) 原文和带勘误/撤回/关注声明过滤各 0；两数据库在此缺少原文索引，书目以本刊页面和正式 PDF 为准。
+- [Blacklight 原 CSV](https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv)、[Metascience Observatory RNG CSV](https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv)、[补件筛查 CSV](https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv) 分别读取 500、418、26 行，目标 DOI 各命中 0。SHA-256 依次 `5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d`、`5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf`、`c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82`。本案为来源与代数核对，区别于这些筛查项目的随机流判定。
+- med 主分支代码检索两个目标关键词各 0；当时主树 `c24f3e22dd8826e03f7c348ebb685b81bd853de18da46dada7f7bd22d8b84422` 共 3763 条。对 [R43 脑膜瘤放疗试验/指南](https://github.com/enaiq/med/tree/main/reports/round-43/meningioma-radiotherapy-evidence) 和 [R47 脑膜瘤组织与登记谱系](https://github.com/enaiq/med/tree/main/reports/round-47/meningioma-lineage) 的正文与来源清单另逐文件核验，目标 DOI、正式期页和作者键各 0；研究对象、原始档案、终点分开。
+- 方法参考 [Casey Handmer 的公开原件核查工作流](https://science.caseyhandmer.com/alzheimers/)。
