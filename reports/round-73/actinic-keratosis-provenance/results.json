@@ -1,0 +1,193 @@
+{
+  "ahmady": {
+    "all_event_count": 26,
+    "crude_any_followup_risk_pct": [
+      18.367346938775512,
+      2.9565217391304346
+    ],
+    "field_location_event_total": 26,
+    "four_year_risk_grade3_minus_grade1or2_percentage_points": 18.5,
+    "four_year_risk_ratio_grade3_vs_all": 5.648648648648648,
+    "four_year_risk_ratio_grade3_vs_grade1or2": 8.708333333333334,
+    "matched_randomized_n": 624
+  },
+  "cmj": {
+    "hypothetical_four_failure_tables": [
+      {
+        "exact": 0.04161582158636651,
+        "four_failures_hypothetical_size_table": [
+          [
+            54,
+            0
+          ],
+          [
+            42,
+            4
+          ]
+        ],
+        "min_classification_changes": 5,
+        "pearson": 0.02699228627240227
+      },
+      {
+        "exact": 0.33131381137272153,
+        "four_failures_hypothetical_size_table": [
+          [
+            53,
+            1
+          ],
+          [
+            43,
+            3
+          ]
+        ],
+        "min_classification_changes": 3,
+        "pearson": 0.2349410344122828
+      },
+      {
+        "exact": 1.0,
+        "four_failures_hypothetical_size_table": [
+          [
+            52,
+            2
+          ],
+          [
+            44,
+            2
+          ]
+        ],
+        "min_classification_changes": 3,
+        "pearson": 0.8698693861261996
+      },
+      {
+        "exact": 0.6222902281812444,
+        "four_failures_hypothetical_size_table": [
+          [
+            51,
+            3
+          ],
+          [
+            45,
+            1
+          ]
+        ],
+        "min_classification_changes": 3,
+        "pearson": 0.3897460047424993
+      },
+      {
+        "exact": 0.12226689363655491,
+        "four_failures_hypothetical_size_table": [
+          [
+            50,
+            4
+          ],
+          [
+            46,
+            0
+          ]
+        ],
+        "min_classification_changes": 3,
+        "pearson": 0.05956760630450339
+      }
+    ],
+    "last_visit": 68,
+    "same_positions_min_changed": 3,
+    "supp_lesion_total": 100,
+    "tables_p": {
+      "age": {
+        "exact": 0.6385936052896578
+      },
+      "gender": {
+        "exact": 1.0,
+        "pearson": 0.9543204024484405
+      },
+      "location": {
+        "exact": 1.0,
+        "pearson": 0.7705879472254953
+      },
+      "number": {
+        "exact": 0.08132413510021504,
+        "pearson": 0.02496372187758099
+      },
+      "size": {
+        "exact": 1.0,
+        "pearson": 0.8626482063734001
+      }
+    },
+    "total_location_size_responses": [
+      [
+        96,
+        4
+      ],
+      [
+        96,
+        4
+      ],
+      [
+        93,
+        7
+      ]
+    ],
+    "visits": 63
+  },
+  "dijkstra": {
+    "AK_lesion_complete_pct": 25.0,
+    "AK_lesion_partial_pct": 75.0,
+    "mismatch_to_Zhu_pct_points": 25.0
+  },
+  "zhu": {
+    "flows": [
+      33,
+      32,
+      29
+    ],
+    "initial_responders_pct_of_enrolled": 86.84210526315789,
+    "log_wald_checked_cells": 21,
+    "log_wald_incompatible_even_after_rounding_rows": [
+      {
+        "ci": [
+          0.2,
+          2.74
+        ],
+        "field": "sex",
+        "log_wald_geometric_center_if_exact": 0.7402702209328699,
+        "point": 0.32,
+        "population": "all_failure",
+        "possible_log_wald_center_rounding_range": [
+          0.7302910378746271,
+          0.7501499850029992
+        ],
+        "printed_p": 0.12,
+        "printed_point_rounding_range": [
+          0.315,
+          0.325
+        ]
+      },
+      {
+        "ci": [
+          0.02,
+          29.49
+        ],
+        "field": "number",
+        "log_wald_geometric_center_if_exact": 0.7679843748410511,
+        "point": 0.92,
+        "population": "resistant_3m",
+        "possible_log_wald_center_rounding_range": [
+          0.6650375929223851,
+          0.858705420968099
+        ],
+        "printed_p": 0.94,
+        "printed_point_rounding_range": [
+          0.915,
+          0.925
+        ]
+      }
+    ],
+    "male_has_zero_observed_failure": "For male only, log likelihood is sum -log(1+exp(eta+beta_male)); its derivative is strictly negative as long as any male row remains and each of them has outcome zero. There is no finite unconstrained maximum for beta_male holding other coefficients fixed.",
+    "multisite_crude_Fisher": 0.00560052030640266,
+    "multisite_crude_OR": 14.444444444444445,
+    "reported_sustained_pct_all_initial_responders": 87.87878787878788,
+    "sustained_pct_all_enrolled_loss_classed_as_failure": 76.3157894736842,
+    "sustained_pct_all_enrolled_loss_classed_as_success": 78.94736842105263,
+    "sustained_pct_among_initial_responders_observed_at_12m": 90.625
+  }
+}

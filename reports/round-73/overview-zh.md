@@ -6,6 +6,9 @@
 | --- | --- |
 | [膀胱镜 CystoDS 与 Lazo 外验](cystods-lazo/report.md) | 外验四行分成两组不相交的真实 ROI 比例，核对官方元数据和公开代码范围。 |
 | [CAIDS 膀胱镜初版与国内视频后续](caids-static-video/report.md) | 南京外验 NPV、追加队列区间及 101 人与 1,091 帧的分母分开。 |
+| [光线性角化病：登记与证据转引](actinic-keratosis-provenance/report-zh.md) | 登记分级、两原刊的回归与结局计数、国内皮肤鳞癌转引。 |
+| [宫颈胃型腺癌：病理和生存](gas-pathology/report-zh.md) | 天津随访时钟、PD-L1 四格表及协和细胞学标题。 |
+| [肺腺癌 I-SSS](cbm-luad-isss-survival/REPORT.md) | 分期最低分与低分组图例冲突，复算 ROC、概率尺及检验边界。 |
 
 ## 证据边界
 
