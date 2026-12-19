@@ -10,6 +10,8 @@
 | [绝经激素、认知与 WHIMS](whims-hormone-cognition/report-zh.md) | 同文两个民族的 BMI 四格一致，汉族加权均值与总表不合；追溯国内指南引用与 WHIMS 多重计权、终点错列。 |
 | [胰腺癌表达队列与模型排名](pdac-provenance/REPORT.md) | GEO–EBI 的 80 条阵列来源与 79 条生存记录对应；去掉重复评估列后，SEMet 原冠军降至第五。 |
 | [亨廷顿病 CAPZA1 与队列来源](huntington-lineage/report-zh.md) | 两个血液档案是同一批 31 人的双平台测量；独立 RNA 验证可复算，对模型与测序平台敏感。 |
+| [补证：小细胞肺癌分类器特征](sclc-rf-feature-threshold-addendum/feature-addendum-zh.md) | 表 S4 有 55/58 项调整后 P≥.05，但普通 P 全低于 .01；按公开表复算两个候选池。 |
+| [补证：布鲁塞尔原始阵列](pdac-brussels-raw/REPORT.md) | 固定抽样的 11 对中取到 9 对完整原件，逐字节均相同；两个错配对均不同。 |
 
 ## 证据边界
 
