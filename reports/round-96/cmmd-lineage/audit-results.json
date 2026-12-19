@@ -1,0 +1,1379 @@
+{
+  "mabrok": {
+    "AUC_exception_counts": {
+      "Number of classes in y_true not equal to the number of columns in 'y_score'": 80
+    },
+    "available_class_OvR_fold_AUC_min_max": [
+      0.581061489,
+      0.823522907
+    ],
+    "available_class_config_mean_AUC_min_max": [
+      0.663974009,
+      0.741847365
+    ],
+    "available_class_equal_fold_AUC_mean_per_config": {
+      "convnext_tiny / bilateral": 0.710654411,
+      "convnext_tiny / concat": 0.734727835,
+      "densenet121 / bilateral": 0.72721809,
+      "densenet121 / concat": 0.734979891,
+      "densenet121 / crossview": 0.733959493,
+      "efficientnet_b0 / bilateral": 0.708970105,
+      "efficientnet_b0 / concat": 0.729131199,
+      "resnet18 / bilateral": 0.726258088,
+      "resnet18 / concat": 0.719971108,
+      "resnet18 / crossview": 0.726285502,
+      "resnet50 / bilateral": 0.721422933,
+      "resnet50 / concat": 0.71633174,
+      "resnet50 / crossview": 0.741847365,
+      "vit_b16 / bilateral": 0.68090801,
+      "vit_b16 / concat": 0.677516895,
+      "vit_b16 / crossview": 0.663974009
+    },
+    "diagnosis_mean_across_configuration_side_all_vs_side_biopsy_vs_patient_AUC": [
+      0.94584357,
+      0.83994485,
+      0.770423872
+    ],
+    "diagnosis_optional_unchanged_scores_side_all_vs_side_biopsy_vs_patient_AUC_by_config": {
+      "convnext_tiny / bilateral": [
+        0.949673287,
+        0.86764063,
+        0.772652505
+      ],
+      "convnext_tiny / concat": [
+        0.974983551,
+        0.836211043,
+        0.751334423
+      ],
+      "densenet121 / bilateral": [
+        0.964496959,
+        0.853880922,
+        0.805338598
+      ],
+      "densenet121 / concat": [
+        0.95037898,
+        0.803000152,
+        0.749094045
+      ],
+      "densenet121 / crossview": [
+        0.962664876,
+        0.83903537,
+        0.765517429
+      ],
+      "efficientnet_b0 / bilateral": [
+        0.968795445,
+        0.880915131,
+        0.842091503
+      ],
+      "efficientnet_b0 / concat": [
+        0.961783189,
+        0.86307455,
+        0.799480755
+      ],
+      "resnet18 / bilateral": [
+        0.963060084,
+        0.848013582,
+        0.760666304
+      ],
+      "resnet18 / concat": [
+        0.956999315,
+        0.846465522,
+        0.812253086
+      ],
+      "resnet18 / crossview": [
+        0.959902509,
+        0.834403938,
+        0.791904503
+      ],
+      "resnet50 / bilateral": [
+        0.972632265,
+        0.869156786,
+        0.796181917
+      ],
+      "resnet50 / concat": [
+        0.966890139,
+        0.871423808,
+        0.81598947
+      ],
+      "resnet50 / crossview": [
+        0.958179806,
+        0.852256059,
+        0.79501634
+      ],
+      "vit_b16 / bilateral": [
+        0.880126342,
+        0.787935463,
+        0.691704793
+      ],
+      "vit_b16 / concat": [
+        0.879186365,
+        0.79422366,
+        0.670208787
+      ],
+      "vit_b16 / crossview": [
+        0.863744008,
+        0.791480989,
+        0.707347495
+      ]
+    },
+    "patient_level_max_encoded_birads_support_by_fold": {
+      "0": {
+        "1": 2,
+        "2": 15,
+        "3": 44,
+        "4": 81
+      },
+      "1": {
+        "1": 1,
+        "2": 15,
+        "3": 44,
+        "4": 81
+      },
+      "2": {
+        "1": 1,
+        "2": 15,
+        "3": 44,
+        "4": 81
+      },
+      "3": {
+        "1": 2,
+        "2": 15,
+        "3": 45,
+        "4": 79
+      },
+      "4": {
+        "1": 2,
+        "2": 15,
+        "3": 45,
+        "4": 79
+      }
+    },
+    "perfect_side_predictions_test_control_5_category_AUC": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "printed_patient_level_birads_zero_fold_rows": 80,
+    "published_code_outer_fold_assignments_reproduce_all_donors": true,
+    "published_prediction_rows_by_task": {
+      "birads": 11296,
+      "diagnosis": 11296
+    },
+    "source_BIRADS_category_to_model_code_counts": {
+      "1->0": 683,
+      "2->1": 16,
+      "3->2": 86,
+      "4->3": 225,
+      "5->4": 402
+    },
+    "source_pathology_category_to_model_code_counts": {
+      "Benign->0": 46,
+      "Malignant->1": 682,
+      "Normal->0": 684
+    },
+    "tested_source_alias_groups_in_published_folds": {
+      "birads": [
+        {
+          "archive_entries_in_evaluation": 2,
+          "directions": [
+            {
+              "other_archive_entry_role": "train",
+              "test_fold_zero_based": 1
+            },
+            {
+              "other_archive_entry_role": "validation",
+              "test_fold_zero_based": 4
+            }
+          ],
+          "source_disclosed_equal_view_count": 4
+        },
+        {
+          "archive_entries_in_evaluation": 0,
+          "directions": [],
+          "source_disclosed_equal_view_count": 1
+        }
+      ],
+      "diagnosis": [
+        {
+          "archive_entries_in_evaluation": 2,
+          "directions": [
+            {
+              "other_archive_entry_role": "train",
+              "test_fold_zero_based": 0
+            },
+            {
+              "other_archive_entry_role": "train",
+              "test_fold_zero_based": 3
+            }
+          ],
+          "source_disclosed_equal_view_count": 4
+        },
+        {
+          "archive_entries_in_evaluation": 0,
+          "directions": [],
+          "source_disclosed_equal_view_count": 1
+        }
+      ]
+    }
+  },
+  "source_CMMD_aggregate": {
+    "clinical_rows_by_archive_prefix_typed_and_pathology": {
+      "D1|False|Benign": 544,
+      "D1|False|Malignant": 563,
+      "D2|False|Benign": 12,
+      "D2|False|Malignant": 4,
+      "D2|True|Malignant": 749
+    },
+    "clinical_table_image_field_by_archive_prefix": {
+      "D1": 2214,
+      "D2": 1530
+    },
+    "clinical_table_total_image_field": 3744,
+    "donor_side_pathology_patterns": {
+      "Benign": 404,
+      "Benign+Benign": 61,
+      "Benign+Malignant": 30,
+      "Malignant": 1274,
+      "Malignant+Malignant": 6
+    },
+    "donors": 1775,
+    "finding_type_side_counts": {
+      "both": 461,
+      "calcification": 262,
+      "mass": 1149
+    },
+    "pathology_side_counts": {
+      "Benign": 556,
+      "Malignant": 1316
+    },
+    "pathology_side_rows": 1872
+  },
+  "zhou": {
+    "cbis_ext": {
+      "rows": [
+        {
+          "candidates_matching_four_or_more": [],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 0,
+          "method": "StethoNet"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                32,
+                16,
+                22,
+                49
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 119,
+              "rates": [
+                0.680672269,
+                0.666666667,
+                0.592592593,
+                0.753846154,
+                0.62745098
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                64,
+                32,
+                44,
+                98
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 238,
+              "rates": [
+                0.680672269,
+                0.666666667,
+                0.592592593,
+                0.753846154,
+                0.62745098
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                96,
+                48,
+                66,
+                147
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 357,
+              "rates": [
+                0.680672269,
+                0.666666667,
+                0.592592593,
+                0.753846154,
+                0.62745098
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                128,
+                64,
+                88,
+                196
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 476,
+              "rates": [
+                0.680672269,
+                0.666666667,
+                0.592592593,
+                0.753846154,
+                0.62745098
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "MOB-CBAM"
+        },
+        {
+          "candidates_matching_four_or_more": [],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 0,
+          "method": "MIME-ViT"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                72,
+                49,
+                36,
+                81
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 238,
+              "rates": [
+                0.642857143,
+                0.595041322,
+                0.666666667,
+                0.623076923,
+                0.628820961
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                144,
+                98,
+                72,
+                162
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 476,
+              "rates": [
+                0.642857143,
+                0.595041322,
+                0.666666667,
+                0.623076923,
+                0.628820961
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "Multimodal DL"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                74,
+                57,
+                34,
+                73
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 238,
+              "rates": [
+                0.617647059,
+                0.564885496,
+                0.685185185,
+                0.561538462,
+                0.619246862
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                148,
+                114,
+                68,
+                146
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 476,
+              "rates": [
+                0.617647059,
+                0.564885496,
+                0.685185185,
+                0.561538462,
+                0.619246862
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "IN-Jig"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                39,
+                20,
+                15,
+                45
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 119,
+              "rates": [
+                0.705882353,
+                0.661016949,
+                0.722222222,
+                0.692307692,
+                0.690265487
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                78,
+                40,
+                30,
+                90
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 238,
+              "rates": [
+                0.705882353,
+                0.661016949,
+                0.722222222,
+                0.692307692,
+                0.690265487
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                117,
+                60,
+                45,
+                135
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 357,
+              "rates": [
+                0.705882353,
+                0.661016949,
+                0.722222222,
+                0.692307692,
+                0.690265487
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                156,
+                80,
+                60,
+                180
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 476,
+              "rates": [
+                0.705882353,
+                0.661016949,
+                0.722222222,
+                0.692307692,
+                0.690265487
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "Ours"
+        }
+      ],
+      "tested_denominator_range": [
+        1,
+        520
+      ]
+    },
+    "cmmd_ablation": {
+      "rows": [
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                203,
+                45,
+                60,
+                69
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 377,
+              "rates": [
+                0.721485411,
+                0.818548387,
+                0.771863118,
+                0.605263158,
+                0.794520548
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "Baseline"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                229,
+                15,
+                34,
+                99
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 377,
+              "rates": [
+                0.870026525,
+                0.93852459,
+                0.870722433,
+                0.868421053,
+                0.903353057
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "Gabor+Frequency"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                236,
+                13,
+                27,
+                101
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                false,
+                true,
+                true
+              ],
+              "n": 377,
+              "rates": [
+                0.893899204,
+                0.947791165,
+                0.897338403,
+                0.885964912,
+                0.921875
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 4,
+          "method": "Spatial"
+        },
+        {
+          "candidates_matching_four_or_more": [],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 0,
+          "method": "MPE"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                230,
+                8,
+                33,
+                106
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                false,
+                true,
+                true
+              ],
+              "n": 377,
+              "rates": [
+                0.891246684,
+                0.966386555,
+                0.874524715,
+                0.929824561,
+                0.918163673
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 4,
+          "method": "MPE+DiGA"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                234,
+                8,
+                29,
+                106
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 377,
+              "rates": [
+                0.901856764,
+                0.966942149,
+                0.88973384,
+                0.929824561,
+                0.926732673
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 4,
+          "method": "Ours"
+        }
+      ],
+      "tested_denominator_range": [
+        355,
+        452
+      ]
+    },
+    "cmmd_main": {
+      "rows": [
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                223,
+                19,
+                39,
+                94
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                false,
+                true,
+                true,
+                true
+              ],
+              "n": 375,
+              "rates": [
+                0.845333333,
+                0.921487603,
+                0.851145038,
+                0.831858407,
+                0.884920635
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 4,
+          "method": "StethoNet"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                217,
+                9,
+                45,
+                104
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 375,
+              "rates": [
+                0.856,
+                0.960176991,
+                0.828244275,
+                0.920353982,
+                0.889344262
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "IN-Jig"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                214,
+                3,
+                48,
+                110
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 375,
+              "rates": [
+                0.864,
+                0.986175115,
+                0.816793893,
+                0.973451327,
+                0.893528184
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "MOB-CBAM"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                223,
+                22,
+                39,
+                91
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 375,
+              "rates": [
+                0.837333333,
+                0.910204082,
+                0.851145038,
+                0.805309735,
+                0.879684418
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "Multimodal DL"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                230,
+                32,
+                32,
+                81
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 375,
+              "rates": [
+                0.829333333,
+                0.877862595,
+                0.877862595,
+                0.716814159,
+                0.877862595
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "MIME-ViT"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                234,
+                8,
+                29,
+                106
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                false,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 377,
+              "rates": [
+                0.901856764,
+                0.966942149,
+                0.88973384,
+                0.929824561,
+                0.926732673
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 4,
+          "method": "Ours"
+        }
+      ],
+      "tested_denominator_range": [
+        355,
+        452
+      ]
+    },
+    "inbreast_ext": {
+      "rows": [
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                3,
+                13,
+                8,
+                14
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 38,
+              "rates": [
+                0.447368421,
+                0.1875,
+                0.272727273,
+                0.518518519,
+                0.222222222
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                6,
+                26,
+                16,
+                28
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 76,
+              "rates": [
+                0.447368421,
+                0.1875,
+                0.272727273,
+                0.518518519,
+                0.222222222
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                9,
+                39,
+                24,
+                42
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 114,
+              "rates": [
+                0.447368421,
+                0.1875,
+                0.272727273,
+                0.518518519,
+                0.222222222
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "StethoNet"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                6,
+                15,
+                5,
+                12
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 38,
+              "rates": [
+                0.473684211,
+                0.285714286,
+                0.545454545,
+                0.444444444,
+                0.375
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                12,
+                30,
+                10,
+                24
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 76,
+              "rates": [
+                0.473684211,
+                0.285714286,
+                0.545454545,
+                0.444444444,
+                0.375
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                18,
+                45,
+                15,
+                36
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 114,
+              "rates": [
+                0.473684211,
+                0.285714286,
+                0.545454545,
+                0.444444444,
+                0.375
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "MOB-CBAM"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                2,
+                7,
+                9,
+                20
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 38,
+              "rates": [
+                0.578947368,
+                0.222222222,
+                0.181818182,
+                0.740740741,
+                0.2
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                4,
+                14,
+                18,
+                40
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 76,
+              "rates": [
+                0.578947368,
+                0.222222222,
+                0.181818182,
+                0.740740741,
+                0.2
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                6,
+                21,
+                27,
+                60
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 114,
+              "rates": [
+                0.578947368,
+                0.222222222,
+                0.181818182,
+                0.740740741,
+                0.2
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "MIME-ViT"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                6,
+                10,
+                5,
+                17
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 38,
+              "rates": [
+                0.605263158,
+                0.375,
+                0.545454545,
+                0.62962963,
+                0.444444444
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                12,
+                20,
+                10,
+                34
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 76,
+              "rates": [
+                0.605263158,
+                0.375,
+                0.545454545,
+                0.62962963,
+                0.444444444
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                18,
+                30,
+                15,
+                51
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 114,
+              "rates": [
+                0.605263158,
+                0.375,
+                0.545454545,
+                0.62962963,
+                0.444444444
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "Multimodal DL"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                5,
+                4,
+                6,
+                23
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 38,
+              "rates": [
+                0.736842105,
+                0.555555556,
+                0.454545455,
+                0.851851852,
+                0.5
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                10,
+                8,
+                12,
+                46
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 76,
+              "rates": [
+                0.736842105,
+                0.555555556,
+                0.454545455,
+                0.851851852,
+                0.5
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                15,
+                12,
+                18,
+                69
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 114,
+              "rates": [
+                0.736842105,
+                0.555555556,
+                0.454545455,
+                0.851851852,
+                0.5
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "IN-Jig"
+        },
+        {
+          "candidates_matching_four_or_more": [
+            {
+              "TP_FP_FN_TN": [
+                5,
+                3,
+                6,
+                24
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 38,
+              "rates": [
+                0.763157895,
+                0.625,
+                0.454545455,
+                0.888888889,
+                0.526315789
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                10,
+                6,
+                12,
+                48
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 76,
+              "rates": [
+                0.763157895,
+                0.625,
+                0.454545455,
+                0.888888889,
+                0.526315789
+              ]
+            },
+            {
+              "TP_FP_FN_TN": [
+                15,
+                9,
+                18,
+                72
+              ],
+              "matches_acc_prec_sens_spec_f1": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "n": 114,
+              "rates": [
+                0.763157895,
+                0.625,
+                0.454545455,
+                0.888888889,
+                0.526315789
+              ]
+            }
+          ],
+          "max_matches_among_candidates_or_zero_if_no_four_match": 5,
+          "method": "Ours"
+        }
+      ],
+      "tested_denominator_range": [
+        1,
+        114
+      ]
+    },
+    "ours_from_accuracy_sens_spec_prevalence_rounding_bounds": [
+      0.715710723,
+      0.720698254
+    ],
+    "ours_from_ppv_sens_spec_prevalence_rounding_bounds": [
+      0.696924668,
+      0.697908363
+    ]
+  }
+}
