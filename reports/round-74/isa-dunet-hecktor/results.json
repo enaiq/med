@@ -1,0 +1,142 @@
+{
+  "Abstract_relative_improvements_DSC_recall_Jaccard_pct": [
+    "6.8",
+    "13.4",
+    "9.8"
+  ],
+  "Table_1_HD95_vs_2D_UNet_change": "-1.616",
+  "Table_1_Precision_vs_2D_UNet_change": "-0.021",
+  "Table_1_metric_checks": {
+    "2D-UNet": {
+      "dice_jaccard_common_pool_compatible": false,
+      "equal_weight_macro_necessary_bounds_compatible": true
+    },
+    "3D-UNet": {
+      "dice_jaccard_common_pool_compatible": false,
+      "equal_weight_macro_necessary_bounds_compatible": true
+    },
+    "Dense-UNet": {
+      "dice_jaccard_common_pool_compatible": false,
+      "equal_weight_macro_necessary_bounds_compatible": true
+    },
+    "ISA-DUNet": {
+      "dice_jaccard_common_pool_compatible": false,
+      "equal_weight_macro_necessary_bounds_compatible": true
+    },
+    "Residual-UNet": {
+      "dice_jaccard_common_pool_compatible": false,
+      "equal_weight_macro_necessary_bounds_compatible": true
+    },
+    "SA-DUNet": {
+      "dice_jaccard_common_pool_compatible": false,
+      "equal_weight_macro_necessary_bounds_compatible": true
+    }
+  },
+  "Table_3_modalities": {
+    "PET_CT_minus_PET": [
+      "0.037",
+      "0.205"
+    ],
+    "best_HD95": "PET",
+    "printed": {
+      "CT": [
+        "0.628",
+        "6.752"
+      ],
+      "PET": [
+        "0.745",
+        "5.456"
+      ],
+      "PET-CT": [
+        "0.782",
+        "5.661"
+      ]
+    }
+  },
+  "Xie_Peng_2021_original_101": {
+    "ISA_minus_cross_protocol": [
+      "0.0035",
+      "2.5728"
+    ],
+    "reported": [
+      "0.7785",
+      "3.0882"
+    ]
+  },
+  "cohort_counts": {
+    "local_test_as_percent_of_official_development": "19.64",
+    "official_2021": {
+      "development": {
+        "CHUM": 56,
+        "CHUP": 23,
+        "CHUS": 72,
+        "HGJ": 55,
+        "HMR": 18
+      },
+      "test": {
+        "CHUP": 48,
+        "CHUV": 53
+      }
+    },
+    "official_blind_2021_in_local_180_plus_44_if_description_applied": 0,
+    "old_four_centers_minimum_by_local_role": {
+      "test": 21,
+      "train": 157
+    },
+    "old_test_CHUV_in_2021_test": 53,
+    "reported_local_train_and_test": [
+      180,
+      44
+    ]
+  },
+  "comparison_Table_2": {
+    "Iantsen_2020_ref27": {
+      "ISA_minus_2020_organizer_cross_protocol": [
+        "0.0229",
+        "2.391"
+      ],
+      "ISA_minus_printed": [
+        "0.010",
+        "-0.767"
+      ],
+      "original_2020_organizer_CHUV_53": [
+        "0.7591",
+        "3.27"
+      ],
+      "printed": [
+        "0.772",
+        "6.428"
+      ],
+      "printed_minus_official": [
+        "0.0129",
+        "3.158"
+      ]
+    },
+    "Xie_Peng_2020_ref28": {
+      "ISA_minus_2020_organizer_cross_protocol": [
+        "0.0465",
+        "2.391"
+      ],
+      "ISA_minus_printed": [
+        "0.016",
+        "-1.557"
+      ],
+      "original_2020_organizer_CHUV_53": [
+        "0.7355",
+        "3.27"
+      ],
+      "printed": [
+        "0.766",
+        "7.218"
+      ],
+      "printed_minus_official": [
+        "0.0305",
+        "3.948"
+      ]
+    }
+  },
+  "metrics_order": [
+    "DSC",
+    "HD95"
+  ]
+}
