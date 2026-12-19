@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [14 癌种 Fenton 模型](fenton-cancer-permutations/report-zh.md) | 12/14 个癌种的置换表连续 100 格精确三重重列；13/14 个线粒体主表均值高于同癌种公开已选模型最大值。 |
+| [胰腺癌单细胞图谱](pdac-reference-provenance/report-zh.md) | 22 份 HD 均按公开图例和方法追溯至外科组织；9 份为同批 PDAC 病人的配对癌旁，另有 2 个本地标签跨组重复。 |
 
 ## 证据边界
 
