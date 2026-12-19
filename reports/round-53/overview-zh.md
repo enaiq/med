@@ -9,6 +9,7 @@
 | [膀胱癌公共表达谱系](bladder-geo/README.md) | 两子档全部来自母档；核对原图外验分母、国内模型的切点及同人配对。 |
 | [补证：GEO 跨物种描述错配](bladder-label-addendum/README.md) | 一个人芯片编号的描述与另一正式小鼠测序编号逐字段相同；物种与平台保留各自来源。 |
 | [进行性核上性麻痹量表](psp-provenance/report-zh.md) | 出版图的病史点约 33，量表该域满分 24；核对总分、分域、病例与病理确证。 |
+| [额颞叶痴呆血浆标志物](ftd-gfap-roc-and-followup-audit/report-zh.md) | 两图底表逐格复用；ROC 比较矩阵的两个镜像值不一致，随访台阶和统计界分层复算。 |
 
 ## 证据边界
 
