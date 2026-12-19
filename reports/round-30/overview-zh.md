@@ -8,6 +8,7 @@
 | [脑淀粉样血管病诊断](caa-boston2-reference/report-zh.md) | 同文 CT 高风险分级由全样本重建 21 人，112 人子集图反推 28 人；另复得随访分母及尸检区间。 |
 | [COMPASSION-16 宫颈癌试验](compassion16-cervical-chain/report-zh.md) | 国内综述列重度治疗相关不良事件 65.8%，原试验实验臂 82.3%；另核同截点生存率及亚组分母。 |
 | [唾液腺腺样囊性癌](acc-lineage/report-zh.md) | 两条随访曲线跨出所列手术窗口；另有转移分母差异，26 份“RNA测序”依原档重建为 18 份 DNA 与 8 份 RNA 芯片。 |
+| [C-TIRADS 甲状腺超声](ctirads-diagnostic-validation/report-zh.md) | 系统综述三张森林图中 45/48 条研究标签错位；多个国内原表另有诊断分母、指标或阈值差异。 |
 
 ## 证据边界
 
