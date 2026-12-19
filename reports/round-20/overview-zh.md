@@ -8,6 +8,7 @@
 | [痴呆照护成本与筛查支付阈值](dementia-cost-threshold/report-zh.md) | 复算两套 GDP 门槛、经济性翻转的成本列、全国费用及国内转引 |
 | [食管鳞癌 CCI 的推断单位与验证队列](escc-cci/report-zh.md) | 复算患者级分期、主补图供者编号、癌旁来源及芯片重复 |
 | [CCCG-ALL-2015 的非劣界与临床文献传播](cccg-all-trial-chain/report-zh.md) | 核对分版本上限、TCF3 换组和 Ph⁺ 试验设计标签 |
+| [林县食管癌随访与中国共识的分级口径](linxian-nutrition-evidence/report-zh.md) | 核对国内原刊、两版随访风险、死因加总与原刊区间 |
 
 ## 证据边界
 
