@@ -1,0 +1,124 @@
+{
+  "MoNuSeg_native_vs_MoNuSAC": {
+    "test": {
+      "test": {
+        "rois_on_exact_same_slide": 0,
+        "same_patient_prefixes": 0,
+        "same_slide_prefixes": 0,
+        "tiff_rois_on_exact_same_slide": 0
+      },
+      "train": {
+        "rois_on_exact_same_slide": 0,
+        "same_patient_prefixes": 0,
+        "same_slide_prefixes": 0,
+        "tiff_rois_on_exact_same_slide": 0
+      }
+    },
+    "train": {
+      "test": {
+        "rois_on_exact_same_slide": 9,
+        "same_patient_prefixes": 2,
+        "same_slide_prefixes": 2,
+        "tiff_rois_on_exact_same_slide": 9
+      },
+      "train": {
+        "rois_on_exact_same_slide": 0,
+        "same_patient_prefixes": 0,
+        "same_slide_prefixes": 0,
+        "tiff_rois_on_exact_same_slide": 0
+      }
+    }
+  },
+  "held_out_TIFF_after_same_patient_filter": {
+    "original_file_counts": {
+      ".svs": 78,
+      ".tif": 78,
+      ".xml": 78
+    },
+    "patients": 20,
+    "rois": 78,
+    "source_slides": 20
+  },
+  "held_out_after_same_patient_filter": {
+    "original_file_counts": {
+      ".svs": 92,
+      ".tif": 78,
+      ".xml": 92
+    },
+    "patients": 23,
+    "rois": 92,
+    "source_slides": 23
+  },
+  "main": {
+    "test": {
+      "original_file_counts": {
+        ".svs": 101,
+        ".tif": 85,
+        ".xml": 101
+      },
+      "patients": 25,
+      "rois": 101,
+      "source_slides": 25
+    },
+    "test_TIFF_only": {
+      "original_file_counts": {
+        ".svs": 85,
+        ".tif": 85,
+        ".xml": 85
+      },
+      "patients": 22,
+      "rois": 85,
+      "source_slides": 22
+    },
+    "train": {
+      "original_file_counts": {
+        ".svs": 209,
+        ".tif": 209,
+        ".xml": 209
+      },
+      "patients": 46,
+      "rois": 209,
+      "source_slides": 46
+    }
+  },
+  "shared_cases": 2,
+  "shared_rois": [
+    {
+      "exact_file_hash_pairs": {
+        ".svs": 0,
+        ".tif": 0,
+        ".xml": 0
+      },
+      "exact_tiff_rgb_pairs": 0,
+      "test_rois": 5,
+      "test_tiff": 5,
+      "train_rois": 4,
+      "train_tiff": 4
+    },
+    {
+      "exact_file_hash_pairs": {
+        ".svs": 0,
+        ".tif": 0,
+        ".xml": 0
+      },
+      "exact_tiff_rgb_pairs": 0,
+      "test_rois": 4,
+      "test_tiff": 2,
+      "train_rois": 5,
+      "train_tiff": 5
+    }
+  ],
+  "shared_slides": 2,
+  "sources": {
+    "sac-test.zip": {
+      "bytes": 202746703,
+      "sha256": "bcbc38f6bf8b149230c90c29f3428cc7b2b76f8acd7766ce9fc908fc896c2674"
+    },
+    "sac-train.zip": {
+      "bytes": 545564883,
+      "sha256": "5b7cbeb34817a8f880d3fddc28391e48d3329a91bf3adcbd131ea149a725cd92"
+    }
+  },
+  "union_distinct_patients": 69,
+  "union_distinct_slides": 69
+}

@@ -1,0 +1,341 @@
+{
+  "label_raster_controls": {
+    "embed_only_full_frame_pixels": 39223,
+    "embedseg_release_corner_crop_positive_fraction": 0.1979332651410784,
+    "embedseg_release_label_full_frame_foreground": 0.19751542857142856,
+    "native_embed_test_xor_pixels": 332467,
+    "native_only_full_frame_pixels": 293244,
+    "raw_polygon_corner_crop_positive_fraction": 0.21610191890171596,
+    "raw_polygon_full_frame_foreground": 0.2156597857142857,
+    "same_test_frame_count": 14,
+    "test_corner_crop_pixel_count": 14680064
+  },
+  "ope_pdf_sha256": "7a577dd91d6a12c2efd1a8609a3b4daf831feec1f0efe3d250361d5cd254b248",
+  "shared_global_confusion_matrix_rounding_tests": {
+    "1": {
+      "FFVM-UKAN": {
+        "first_block_possible_prevalence": [
+          0.2306006387,
+          0.2313668245
+        ],
+        "printed": [
+          0.8595,
+          0.9245,
+          0.9656,
+          0.9819,
+          0.9113,
+          0.6909,
+          0.8172,
+          0.925,
+          0.9442,
+          0.8473
+        ],
+        "second_block_compatible_with_embedseg": true,
+        "second_block_compatible_with_raw_raster": false,
+        "second_block_formula_dice_from_iou": 0.8171979419244189,
+        "second_block_possible_prevalence": [
+          0.1976620588,
+          0.1980073124
+        ]
+      },
+      "FFVM-UNet": {
+        "first_block_possible_prevalence": [
+          0.2307725823,
+          0.231273016
+        ],
+        "printed": [
+          0.8553,
+          0.922,
+          0.9641,
+          0.9775,
+          0.9192,
+          0.6852,
+          0.8132,
+          0.9228,
+          0.9412,
+          0.8484
+        ],
+        "second_block_compatible_with_embedseg": true,
+        "second_block_compatible_with_raw_raster": false,
+        "second_block_formula_dice_from_iou": 0.8131972466176122,
+        "second_block_possible_prevalence": [
+          0.1978753248,
+          0.1982380408
+        ]
+      },
+      "VM-UKAN": {
+        "first_block_possible_prevalence": [
+          0.2305146576,
+          0.231133992
+        ],
+        "printed": [
+          0.8506,
+          0.9192,
+          0.9634,
+          0.9816,
+          0.9026,
+          0.6787,
+          0.8086,
+          0.9208,
+          0.9395,
+          0.8451
+        ],
+        "second_block_compatible_with_embedseg": true,
+        "second_block_compatible_with_raw_raster": false,
+        "second_block_formula_dice_from_iou": 0.8086018943229879,
+        "second_block_possible_prevalence": [
+          0.1977810474,
+          0.1981452068
+        ]
+      },
+      "VM-UNet": {
+        "first_block_possible_prevalence": [
+          0.2306304834,
+          0.2312752385
+        ],
+        "printed": [
+          0.8454,
+          0.9162,
+          0.9611,
+          0.973,
+          0.9213,
+          0.6654,
+          0.7991,
+          0.9168,
+          0.9367,
+          0.8361
+        ],
+        "second_block_compatible_with_embedseg": true,
+        "second_block_compatible_with_raw_raster": false,
+        "second_block_formula_dice_from_iou": 0.7990873063528281,
+        "second_block_possible_prevalence": [
+          0.1977139858,
+          0.1980643833
+        ]
+      }
+    },
+    "2": {
+      "FFVM-UKAN": {
+        "first_block_possible_prevalence": [
+          0.2306006387,
+          0.2313668245
+        ],
+        "printed": [
+          0.8595,
+          0.9245,
+          0.9656,
+          0.9819,
+          0.9113,
+          0.6909,
+          0.8172,
+          0.925,
+          0.9442,
+          0.8473
+        ],
+        "second_block_compatible_with_embedseg": true,
+        "second_block_compatible_with_raw_raster": false,
+        "second_block_formula_dice_from_iou": 0.8171979419244189,
+        "second_block_possible_prevalence": [
+          0.1976620588,
+          0.1980073124
+        ]
+      },
+      "Swin-UNet": {
+        "first_block_possible_prevalence": [
+          0.2548596619,
+          0.2555066079
+        ],
+        "printed": [
+          0.8113,
+          0.8958,
+          0.9506,
+          0.9911,
+          0.8322,
+          0.6272,
+          0.7708,
+          0.9146,
+          0.9613,
+          0.7255
+        ],
+        "second_block_compatible_with_embedseg": false,
+        "second_block_compatible_with_raw_raster": false,
+        "second_block_formula_dice_from_iou": 0.7708947885939036,
+        "second_block_possible_prevalence": null
+      },
+      "UNet": {
+        "first_block_possible_prevalence": [
+          0.2309888239,
+          0.2311996798
+        ],
+        "printed": [
+          0.8184,
+          0.9002,
+          0.9537,
+          0.9686,
+          0.9038,
+          0.6042,
+          0.7465,
+          0.887,
+          0.8987,
+          0.8508
+        ],
+        "second_block_compatible_with_embedseg": false,
+        "second_block_compatible_with_raw_raster": false,
+        "second_block_formula_dice_from_iou": 0.7532726592694177,
+        "second_block_possible_prevalence": null
+      },
+      "UNet++": {
+        "first_block_possible_prevalence": [
+          0.2309112537,
+          0.231236849
+        ],
+        "printed": [
+          0.823,
+          0.9029,
+          0.9548,
+          0.9681,
+          0.9102,
+          0.6009,
+          0.7453,
+          0.8922,
+          0.9124,
+          0.8189
+        ],
+        "second_block_compatible_with_embedseg": false,
+        "second_block_compatible_with_raw_raster": false,
+        "second_block_formula_dice_from_iou": 0.7507027297145356,
+        "second_block_possible_prevalence": null
+      },
+      "VM-UNet": {
+        "first_block_possible_prevalence": [
+          0.2306304834,
+          0.2312752385
+        ],
+        "printed": [
+          0.8454,
+          0.9162,
+          0.9611,
+          0.973,
+          0.9213,
+          0.6654,
+          0.7991,
+          0.9168,
+          0.9367,
+          0.8361
+        ],
+        "second_block_compatible_with_embedseg": true,
+        "second_block_compatible_with_raw_raster": false,
+        "second_block_formula_dice_from_iou": 0.7990873063528281,
+        "second_block_possible_prevalence": [
+          0.1977139858,
+          0.1980643833
+        ]
+      }
+    },
+    "3": {
+      "FFVM-UKAN": {
+        "first_block_possible_prevalence": null,
+        "printed": [
+          0.7005,
+          0.8224,
+          0.9429,
+          0.98,
+          0.7799,
+          0.0481,
+          0.7231,
+          0.8393,
+          0.9063,
+          0.9611,
+          0.7853
+        ],
+        "second_block_possible_prevalence": [
+          0.3113237397,
+          0.3118510381
+        ]
+      },
+      "Swin-UNet": {
+        "first_block_possible_prevalence": null,
+        "printed": [
+          0.3209,
+          0.4696,
+          0.8774,
+          0.998,
+          0.3251,
+          0.0203,
+          0.3311,
+          0.4975,
+          0.7897,
+          0.9959,
+          0.3341
+        ],
+        "second_block_possible_prevalence": [
+          0.3114506862,
+          0.3117074439
+        ]
+      },
+      "UNet": {
+        "first_block_possible_prevalence": [
+          0.1756234125,
+          0.1759348414
+        ],
+        "printed": [
+          0.6878,
+          0.815,
+          0.9317,
+          0.9479,
+          0.8559,
+          0.0487,
+          0.6907,
+          0.817,
+          0.8704,
+          0.844,
+          0.9288
+        ],
+        "second_block_possible_prevalence": [
+          0.3113864625,
+          0.3116495547
+        ]
+      },
+      "UNet++": {
+        "first_block_possible_prevalence": null,
+        "printed": [
+          0.6773,
+          0.8076,
+          0.9314,
+          0.9556,
+          0.819,
+          0.0767,
+          0.6968,
+          0.8213,
+          0.879,
+          0.8729,
+          0.8926
+        ],
+        "second_block_possible_prevalence": [
+          0.3113155624,
+          0.3116534719
+        ]
+      },
+      "VM-UNet": {
+        "first_block_possible_prevalence": null,
+        "printed": [
+          0.6815,
+          0.8091,
+          0.9396,
+          0.9862,
+          0.7337,
+          0.0189,
+          0.6991,
+          0.8229,
+          0.9006,
+          0.9727,
+          0.7412
+        ],
+        "second_block_possible_prevalence": [
+          0.3113271941,
+          0.3118102325
+        ]
+      }
+    }
+  }
+}

@@ -9,6 +9,7 @@
 | [上海肺癌 LDCT 筛查](lung-ldct-endpoints/report-zh.md) | 复核人年单位、分母和病期构成的转述。 |
 | [泛黑色素瘤外部验证](melanoma-external-replication-and-cox-audit/report-zh.md) | 核对验证队列共享样本、原始蛋白分组与 Cox 表。 |
 | [嗅神经母细胞瘤](onb-lineage/report-zh.md) | 比对复发事件数、在险表及同供者配对。 |
+| [核分割病理基准](nuclear-pathology-benchmark-audit/REPORT.md) | 核对公开训练版本的原发器官标签和双套测试掩膜。 |
 
 ## 证据边界
 

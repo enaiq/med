@@ -1,0 +1,283 @@
+{
+  "challenge_printed_train_and_test": {
+    "test": {
+      "bladder": 2,
+      "brain": 2,
+      "breast": 2,
+      "colon": 1,
+      "kidney": 3,
+      "lung": 2,
+      "prostate": 2
+    },
+    "train": {
+      "bladder": 2,
+      "breast": 6,
+      "colon": 2,
+      "kidney": 6,
+      "liver": 6,
+      "prostate": 6,
+      "stomach": 2
+    }
+  },
+  "gdc_data_snapshots": {
+    "gdc-all-cases.json": {
+      "bytes": 7765,
+      "sha256": "4a51664d3c0aa41fb4bcd47ef0fb9ba03ea860cf1f3745f6d2ebfa1c53c5b319"
+    },
+    "gdc-all-slides.json": {
+      "bytes": 36083,
+      "sha256": "46053a89acf0d2ddc61e22519cb077e2ceafd4ba231a3dae99d026c2ff650857"
+    }
+  },
+  "group_histograms": {
+    "additional_train": {
+      "gdc_exact_slide_prefix_rows": 7,
+      "organs": {
+        "brain": 1,
+        "cervix": 1,
+        "kidney": 4,
+        "liver": 1
+      },
+      "projects": {
+        "TCGA-CESC": 1,
+        "TCGA-KIRP": 4,
+        "TCGA-LGG": 1,
+        "TCGA-LIHC": 1
+      },
+      "rows": 7
+    },
+    "current_train": {
+      "gdc_exact_slide_prefix_rows": 37,
+      "organs": {
+        "bladder": 2,
+        "brain": 1,
+        "breast": 6,
+        "cervix": 1,
+        "colon": 2,
+        "kidney": 10,
+        "liver": 1,
+        "lung": 6,
+        "prostate": 6,
+        "stomach": 2
+      },
+      "projects": {
+        "TCGA-BLCA": 2,
+        "TCGA-BRCA": 6,
+        "TCGA-CESC": 1,
+        "TCGA-COAD": 2,
+        "TCGA-KIRC": 3,
+        "TCGA-KIRP": 7,
+        "TCGA-LGG": 1,
+        "TCGA-LIHC": 1,
+        "TCGA-LUAD": 3,
+        "TCGA-LUSC": 3,
+        "TCGA-PRAD": 6,
+        "TCGA-STAD": 2
+      },
+      "rows": 37
+    },
+    "historical_train": {
+      "gdc_exact_slide_prefix_rows": 30,
+      "organs": {
+        "bladder": 2,
+        "breast": 6,
+        "colon": 2,
+        "kidney": 6,
+        "lung": 6,
+        "prostate": 6,
+        "stomach": 2
+      },
+      "projects": {
+        "TCGA-BLCA": 2,
+        "TCGA-BRCA": 6,
+        "TCGA-COAD": 2,
+        "TCGA-KIRC": 3,
+        "TCGA-KIRP": 3,
+        "TCGA-LUAD": 3,
+        "TCGA-LUSC": 3,
+        "TCGA-PRAD": 6,
+        "TCGA-STAD": 2
+      },
+      "rows": 30
+    },
+    "test": {
+      "gdc_exact_slide_prefix_rows": 14,
+      "organs": {
+        "bladder": 2,
+        "brain": 2,
+        "breast": 2,
+        "colon": 1,
+        "kidney": 3,
+        "lung": 2,
+        "prostate": 2
+      },
+      "projects": {
+        "TCGA-BLCA": 2,
+        "TCGA-BRCA": 2,
+        "TCGA-COAD": 1,
+        "TCGA-KIRP": 3,
+        "TCGA-LGG": 2,
+        "TCGA-LUAD": 2,
+        "TCGA-PRAD": 2
+      },
+      "rows": 14
+    }
+  },
+  "mirror_cross_tabs": {
+    "test": {
+      "dataset_class_values_by_gdc_organ": {
+        "0": {
+          "bladder": 2,
+          "brain": 2,
+          "breast": 2,
+          "colon": 1,
+          "kidney": 3,
+          "lung": 2,
+          "prostate": 2
+        }
+      },
+      "matches_native_pixels": 14
+    },
+    "train": {
+      "dataset_class_values_by_gdc_organ": {
+        "0": {
+          "brain": 1,
+          "cervix": 1,
+          "kidney": 4,
+          "liver": 1
+        },
+        "1": {
+          "breast": 6
+        },
+        "2": {
+          "kidney": 6
+        },
+        "3": {
+          "lung": 6
+        },
+        "4": {
+          "prostate": 6
+        },
+        "5": {
+          "bladder": 2
+        },
+        "6": {
+          "colon": 2
+        },
+        "7": {
+          "stomach": 2
+        }
+      },
+      "matches_native_pixels": 37
+    }
+  },
+  "mo_nu_sac_comparison": {
+    "cross": {
+      "MoNuSeg_14_test": {
+        "test": {
+          "other_corpus_crops_for_shared_patients": 0,
+          "shared_patients": 0
+        },
+        "train": {
+          "other_corpus_crops_for_shared_patients": 0,
+          "shared_patients": 0
+        }
+      },
+      "MoNuSeg_30_train": {
+        "test": {
+          "other_corpus_crops_for_shared_patients": 5,
+          "shared_patients": 1
+        },
+        "train": {
+          "other_corpus_crops_for_shared_patients": 0,
+          "shared_patients": 0
+        }
+      },
+      "MoNuSeg_37_train": {
+        "test": {
+          "other_corpus_crops_for_shared_patients": 9,
+          "shared_patients": 2
+        },
+        "train": {
+          "other_corpus_crops_for_shared_patients": 0,
+          "shared_patients": 0
+        }
+      }
+    },
+    "source_sample_sizes": {
+      "test": {
+        "patients": 25,
+        "tiles": 101
+      },
+      "train": {
+        "patients": 46,
+        "tiles": 209
+      }
+    },
+    "within_patient_overlap": 2,
+    "within_patient_union": 69,
+    "within_training_test_rois_per_shared_patient": [
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        4
+      ]
+    ]
+  },
+  "native_counts": {
+    "distinct_rgb_cross_both": 51,
+    "old_test_pixels_equal_native": 14,
+    "old_train_pixels_equal_native": 30,
+    "test": 14,
+    "train": 37,
+    "train_test_patient_overlap": 0
+  },
+  "raw_test_mask_raster_and_corner_crop_controls": {
+    "annotated_regions_rasterized": 6697,
+    "four_corner_patch_foreground": 3172390,
+    "four_corner_patch_foreground_fraction": 0.21610191890171596,
+    "four_corner_patch_pixels": 14680064,
+    "overlapping_repeat_pixel_positions": 680064,
+    "whole_foreground": 3019237,
+    "whole_foreground_fraction": 0.2156597857142857,
+    "whole_pixels": 14000000
+  },
+  "sources": {
+    "embed.zip": {
+      "bytes": 116419523,
+      "sha256": "a290ae4322301492de23e06662d5c1e7ddc613cc47dbfccf6205e7d7e76f234c"
+    },
+    "ma-test.parquet": {
+      "bytes": 91002670,
+      "sha256": "3b8ce362036a2d37b914cb58c199cc67ceee3bffda4812ff50ca838b2a56efda"
+    },
+    "ma-train.parquet": {
+      "bytes": 212501183,
+      "sha256": "beca9e43dad6e59a3980d3ee20402fd5841cee6330b384d65960d17e0a3bbaf2"
+    },
+    "ms-test.parquet": {
+      "bytes": 25782113,
+      "sha256": "6fdf47f191bb4fa6b11b347423a168f24087781f109f0fd418b2dfa8e922e1e2"
+    },
+    "ms-train.parquet": {
+      "bytes": 71072159,
+      "sha256": "025c1a8b47e2f899daede2f482bde0a2ef85e905cdef75bd58c7c8609c369c94"
+    },
+    "native-test.zip": {
+      "bytes": 41620178,
+      "sha256": "13e522387ae8b1bcc0530e13ff9c7b4d91ec74959ef6f6e57747368d7ee6f88a"
+    },
+    "native-train.zip": {
+      "bytes": 125778974,
+      "sha256": "25d3d3185bb2970b397cafa72eb664c9b4d24294aee382e7e3df9885affce742"
+    }
+  },
+  "test_crops_by_gdc_unseen_organ": {
+    "current_37": 0,
+    "historical_30": 2
+  },
+  "test_crops_by_nominal_unseen_organ": 4
+}
