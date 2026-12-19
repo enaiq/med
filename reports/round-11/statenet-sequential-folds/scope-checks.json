@@ -1,0 +1,120 @@
+{
+  "paper_doi": "10.1093/gpbjnl/qzaf123",
+  "source_provenance": {
+    "paper": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833375.1/PMC13833375.1.xml",
+      "sha256": "b7c3992f1aaa891585385d7890f65c2b1ff5e43ec9cb28c34b198f47dcf0f24c",
+      "matches_inspected_version": true
+    },
+    "supplement": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833375.1/qzaf123_supplementary_data.zip",
+      "sha256": "84f628a75c4b95ec262b58533bb62130471f0b7f63adf07da85da45970245f9f",
+      "matches_inspected_version": true
+    },
+    "author_r_script": {
+      "url": "https://raw.githubusercontent.com/ZebinWen/Pan-cancer-Cell-Line/9a94474516a37055877e08e9f0d243fc50b2d26b/CellLine_Atlas_Part2.R",
+      "sha256": "d5825e565382517edeb289cd7506e341479dc7e3cd3bcc029ae783efa99cf4fa",
+      "matches_inspected_version": true
+    },
+    "parent_registry": {
+      "url": "https://www.cellosaurus.org/CVCL_0395.txt",
+      "sha256": "207c06c6eeb08279e7f792169807b1a92b580f63e39de18f414265ee63c195be",
+      "matches_inspected_version": true
+    },
+    "clone_registry": {
+      "url": "https://www.cellosaurus.org/CVCL_1379.txt",
+      "sha256": "07b992c53acbd5d79d091e23481c94090f4e1c2f453e4db058e0715a18c5c461",
+      "matches_inspected_version": true
+    }
+  },
+  "eligibility_threshold": {
+    "discussion_total_cells": 159372,
+    "discussion_total_cell_line_labels": 245,
+    "discussion_threshold_phrase_value": 800,
+    "methods_nominal_removed_sets": 20,
+    "methods_threshold_phrase_value": 100,
+    "methods_NMF_data_sets": 270,
+    "R_lines": {
+      "helper_signature": 289,
+      "helper_literal_keep_rule": 290
+    },
+    "scope_condition": "Arithmetic applies if exactly the final reported 159372 cells partition the named nonempty groups and the 800 rule is interpreted as the final-stage per-group minimum.",
+    "final_group_arithmetic": [
+      {
+        "grouping": "cell line label",
+        "groups": 245,
+        "minimum_required_for_800_each": 196000,
+        "shortfall_from_800_each": 36628,
+        "minimum_groups_below_800": 46
+      },
+      {
+        "grouping": "NMF input dataset if the same final cells partition the 270 datasets",
+        "groups": 270,
+        "minimum_required_for_800_each": 216000,
+        "shortfall_from_800_each": 56628,
+        "minimum_groups_below_800": 71
+      }
+    ]
+  },
+  "cell_line_label_traceability": {
+    "S3_sheet": "Cell Line Details",
+    "S6_sheet": "Cell State Fingerprint",
+    "S3_metadata_rows": 275,
+    "S3_distinct_normalized_names": 264,
+    "all_fingerprint_headers": 245,
+    "metadata_match_by_normalized_name": 242,
+    "fingerprint_headers_with_complete_ID_triplet_join": 194,
+    "possible_header_pairs_in_scope_with_complete_ID_triplets": 18721,
+    "triple_ID_collision_count": 1,
+    "paired_rows": [
+      {
+        "S3_support": {
+          "cell_line_label": "LNCaP",
+          "organ": "Prostate",
+          "IDs": [
+            "ACH-000977",
+            "SIDM00683",
+            "CVCL_1379"
+          ],
+          "excel_row": 241
+        },
+        "S6_fingerprint_label_cell": "DT3",
+        "S6_label": "LNCAP",
+        "dominant_MP_and_weight": [
+          "EMT-III",
+          0.9521
+        ],
+        "dominant_value_cell": "DT13"
+      },
+      {
+        "S3_support": {
+          "cell_line_label": "LNCAPCLONEFGC",
+          "organ": "Prostate",
+          "IDs": [
+            "ACH-000977",
+            "SIDM00683",
+            "CVCL_1379"
+          ],
+          "excel_row": 239
+        },
+        "S6_fingerprint_label_cell": "DU3",
+        "S6_label": "LNCAPCLONEFGC",
+        "dominant_MP_and_weight": [
+          "Hypoxia/Lipid Metabolism",
+          0.92295
+        ],
+        "dominant_value_cell": "DU21"
+      }
+    ],
+    "cosine_similarity": 0.002865456443692459,
+    "corresponding_components_with_nonidentical_weights": 16,
+    "external_registry_relation": {
+      "named_parent": "LNCaP",
+      "parent_ID": "CVCL_0395",
+      "named_clone": "LNCaP clone FGC",
+      "clone_ID": "CVCL_1379"
+    },
+    "own_CL3_label_renaming_line": 211,
+    "supplement_spreadsheet_sha256": "412441fe9803cf0ee7d89ababe8b0f3d0c18aa7b9bfed8b3a06428843ea969fb"
+  }
+}

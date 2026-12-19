@@ -1,0 +1,652 @@
+{
+  "figure_2A_labels_integer_compatibility": {
+    "pTau217": {
+      "published": {
+        "cutoff": "0.242",
+        "sensitivity": "0.857",
+        "specificity": "0.936"
+      },
+      "sensitivity_numerators_at_76": [],
+      "specificity_numerators_at_106": []
+    },
+    "pTau217_Aβ42": {
+      "published": {
+        "cutoff": "0.012",
+        "sensitivity": "0.87",
+        "specificity": "0.982"
+      },
+      "sensitivity_numerators_at_76": [
+        66
+      ],
+      "specificity_numerators_at_106": []
+    }
+  },
+  "figure_2B": {
+    "pTau217": {
+      "printed_pct_sum": 78,
+      "actual_cell_percentages": [
+        34.615385,
+        3.846154,
+        56.410256,
+        5.128205
+      ],
+      "cells_TP_FP_TN_FN": [
+        27,
+        3,
+        44,
+        4
+      ],
+      "sensitivity": 87.096774,
+      "specificity": 93.617021,
+      "PPV": 90.0,
+      "NPV": 91.666667,
+      "accuracy": 91.025641,
+      "meets_triage_point_minimum": false,
+      "meets_confirmatory_point_minimum": false,
+      "F1": 0.885246,
+      "geometric_mean": 0.902981
+    },
+    "pTau217_Aβ42": {
+      "printed_pct_sum": 78,
+      "actual_cell_percentages": [
+        37.179487,
+        2.564103,
+        57.692308,
+        2.564103
+      ],
+      "cells_TP_FP_TN_FN": [
+        29,
+        2,
+        45,
+        2
+      ],
+      "sensitivity": 93.548387,
+      "specificity": 95.744681,
+      "PPV": 93.548387,
+      "NPV": 95.744681,
+      "accuracy": 94.871795,
+      "meets_triage_point_minimum": true,
+      "meets_confirmatory_point_minimum": true,
+      "F1": 0.935484,
+      "geometric_mean": 0.946402
+    }
+  },
+  "RCP": {
+    "pTau217": {
+      "C_fixed": {
+        "cells_TP_FP_TN_FN": [
+          47,
+          18,
+          33,
+          2
+        ],
+        "sensitivity": 95.918367,
+        "specificity": 64.705882,
+        "PPV": 72.307692,
+        "NPV": 94.285714,
+        "accuracy": 80.0,
+        "meets_triage_point_minimum": false,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.824561,
+        "geometric_mean": 0.787812
+      },
+      "D_covariate": {
+        "cells_TP_FP_TN_FN": [
+          43,
+          7,
+          44,
+          6
+        ],
+        "sensitivity": 87.755102,
+        "specificity": 86.27451,
+        "PPV": 86.0,
+        "NPV": 88.0,
+        "accuracy": 87.0,
+        "meets_triage_point_minimum": false,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.868687,
+        "geometric_mean": 0.870117
+      },
+      "paired_sensitivity": {
+        "N": 49,
+        "correct_before_after": [
+          47,
+          43
+        ],
+        "all_consistent_discordant_pairs_and_two_sided_exact_McNemar_p": [
+          [
+            2,
+            6,
+            0.2890625
+          ],
+          [
+            1,
+            5,
+            0.21875
+          ],
+          [
+            0,
+            4,
+            0.125
+          ]
+        ],
+        "p_range": [
+          0.125,
+          0.2890625
+        ]
+      },
+      "paired_specificity": {
+        "N": 51,
+        "correct_before_after": [
+          33,
+          44
+        ],
+        "all_consistent_discordant_pairs_and_two_sided_exact_McNemar_p": [
+          [
+            18,
+            7,
+            0.043285251
+          ],
+          [
+            17,
+            6,
+            0.034689665
+          ],
+          [
+            16,
+            5,
+            0.026603699
+          ],
+          [
+            15,
+            4,
+            0.019210815
+          ],
+          [
+            14,
+            3,
+            0.01272583
+          ],
+          [
+            13,
+            2,
+            0.007385254
+          ],
+          [
+            12,
+            1,
+            0.003417969
+          ],
+          [
+            11,
+            0,
+            0.000976562
+          ]
+        ],
+        "p_range": [
+          0.000976562,
+          0.043285251
+        ]
+      },
+      "paired_accuracy": {
+        "N": 100,
+        "correct_before_after": [
+          80,
+          87
+        ],
+        "all_consistent_discordant_pairs_and_two_sided_exact_McNemar_p": [
+          [
+            20,
+            13,
+            0.296206369
+          ],
+          [
+            19,
+            12,
+            0.281041515
+          ],
+          [
+            18,
+            11,
+            0.264930896
+          ],
+          [
+            17,
+            10,
+            0.247788563
+          ],
+          [
+            16,
+            9,
+            0.229522943
+          ],
+          [
+            15,
+            8,
+            0.210039616
+          ],
+          [
+            14,
+            7,
+            0.189247131
+          ],
+          [
+            13,
+            6,
+            0.167068481
+          ],
+          [
+            12,
+            5,
+            0.143463135
+          ],
+          [
+            11,
+            4,
+            0.118469238
+          ],
+          [
+            10,
+            3,
+            0.092285156
+          ],
+          [
+            9,
+            2,
+            0.065429688
+          ],
+          [
+            8,
+            1,
+            0.0390625
+          ],
+          [
+            7,
+            0,
+            0.015625
+          ]
+        ],
+        "p_range": [
+          0.015625,
+          0.296206369
+        ]
+      },
+      "C_fixed_removing_4_pTau217_missing_ranges": {
+        "sensitivity": [
+          95.744681,
+          100.0
+        ],
+        "specificity": [
+          63.265306,
+          67.346939
+        ]
+      }
+    },
+    "pTau217_Aβ42": {
+      "C_fixed": {
+        "cells_TP_FP_TN_FN": [
+          45,
+          9,
+          42,
+          4
+        ],
+        "sensitivity": 91.836735,
+        "specificity": 82.352941,
+        "PPV": 83.333333,
+        "NPV": 91.304348,
+        "accuracy": 87.0,
+        "meets_triage_point_minimum": true,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.873786,
+        "geometric_mean": 0.869657
+      },
+      "D_covariate": {
+        "cells_TP_FP_TN_FN": [
+          46,
+          7,
+          44,
+          3
+        ],
+        "sensitivity": 93.877551,
+        "specificity": 86.27451,
+        "PPV": 86.792453,
+        "NPV": 93.617021,
+        "accuracy": 90.0,
+        "meets_triage_point_minimum": true,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.901961,
+        "geometric_mean": 0.899958
+      },
+      "paired_sensitivity": {
+        "N": 49,
+        "correct_before_after": [
+          45,
+          46
+        ],
+        "all_consistent_discordant_pairs_and_two_sided_exact_McNemar_p": [
+          [
+            4,
+            3,
+            1.0
+          ],
+          [
+            3,
+            2,
+            1.0
+          ],
+          [
+            2,
+            1,
+            1.0
+          ],
+          [
+            1,
+            0,
+            1.0
+          ]
+        ],
+        "p_range": [
+          1.0,
+          1.0
+        ]
+      },
+      "paired_specificity": {
+        "N": 51,
+        "correct_before_after": [
+          42,
+          44
+        ],
+        "all_consistent_discordant_pairs_and_two_sided_exact_McNemar_p": [
+          [
+            9,
+            7,
+            0.803619385
+          ],
+          [
+            8,
+            6,
+            0.790527344
+          ],
+          [
+            7,
+            5,
+            0.774414062
+          ],
+          [
+            6,
+            4,
+            0.75390625
+          ],
+          [
+            5,
+            3,
+            0.7265625
+          ],
+          [
+            4,
+            2,
+            0.6875
+          ],
+          [
+            3,
+            1,
+            0.625
+          ],
+          [
+            2,
+            0,
+            0.5
+          ]
+        ],
+        "p_range": [
+          0.5,
+          0.803619385
+        ]
+      },
+      "paired_accuracy": {
+        "N": 100,
+        "correct_before_after": [
+          87,
+          90
+        ],
+        "all_consistent_discordant_pairs_and_two_sided_exact_McNemar_p": [
+          [
+            13,
+            10,
+            0.677639484
+          ],
+          [
+            12,
+            9,
+            0.66362381
+          ],
+          [
+            11,
+            8,
+            0.647605896
+          ],
+          [
+            10,
+            7,
+            0.629058838
+          ],
+          [
+            9,
+            6,
+            0.60723877
+          ],
+          [
+            8,
+            5,
+            0.581054688
+          ],
+          [
+            7,
+            4,
+            0.548828125
+          ],
+          [
+            6,
+            3,
+            0.5078125
+          ],
+          [
+            5,
+            2,
+            0.453125
+          ],
+          [
+            4,
+            1,
+            0.375
+          ],
+          [
+            3,
+            0,
+            0.25
+          ]
+        ],
+        "p_range": [
+          0.25,
+          0.677639484
+        ]
+      },
+      "C_fixed_removing_4_pTau217_missing_ranges": {
+        "sensitivity": [
+          91.489362,
+          95.744681
+        ],
+        "specificity": [
+          81.632653,
+          85.714286
+        ]
+      }
+    }
+  },
+  "S6_to_S8": {
+    "S6_SCABI1": {
+      "pTau217": {
+        "cutoff": "0.242",
+        "AUC_as_printed": "0.946",
+        "cells_TP_FP_TN_FN": [
+          66,
+          7,
+          99,
+          10
+        ],
+        "sensitivity": 86.842105,
+        "specificity": 93.396226,
+        "PPV": 90.410959,
+        "NPV": 90.825688,
+        "accuracy": 90.659341,
+        "meets_triage_point_minimum": false,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.885906,
+        "geometric_mean": 0.900596
+      },
+      "pTau217_Aβ42": {
+        "cutoff": "0.012",
+        "AUC_as_printed": "0.959",
+        "cells_TP_FP_TN_FN": [
+          67,
+          2,
+          104,
+          9
+        ],
+        "sensitivity": 88.157895,
+        "specificity": 98.113208,
+        "PPV": 97.101449,
+        "NPV": 92.035398,
+        "accuracy": 93.956044,
+        "meets_triage_point_minimum": false,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.924138,
+        "geometric_mean": 0.930024
+      }
+    },
+    "S7_SCABI2": {
+      "pTau217": {
+        "cutoff": "0.227",
+        "AUC_as_printed": "0.962",
+        "cells_TP_FP_TN_FN": [
+          29,
+          3,
+          44,
+          2
+        ],
+        "sensitivity": 93.548387,
+        "specificity": 93.617021,
+        "PPV": 90.625,
+        "NPV": 95.652174,
+        "accuracy": 93.589744,
+        "meets_triage_point_minimum": true,
+        "meets_confirmatory_point_minimum": true,
+        "F1": 0.920635,
+        "geometric_mean": 0.935827
+      },
+      "pTau217_Aβ42": {
+        "cutoff": "0.009",
+        "AUC_as_printed": "0.974",
+        "cells_TP_FP_TN_FN": [
+          30,
+          3,
+          44,
+          1
+        ],
+        "sensitivity": 96.774194,
+        "specificity": 93.617021,
+        "PPV": 90.909091,
+        "NPV": 97.777778,
+        "accuracy": 94.871795,
+        "meets_triage_point_minimum": true,
+        "meets_confirmatory_point_minimum": true,
+        "F1": 0.9375,
+        "geometric_mean": 0.951825
+      }
+    },
+    "S8_RCP": {
+      "pTau217": {
+        "cutoff": "0.318",
+        "AUC_as_printed": "0.939",
+        "cells_TP_FP_TN_FN": [
+          45,
+          8,
+          43,
+          4
+        ],
+        "sensitivity": 91.836735,
+        "specificity": 84.313725,
+        "PPV": 84.90566,
+        "NPV": 91.489362,
+        "accuracy": 88.0,
+        "meets_triage_point_minimum": true,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.882353,
+        "geometric_mean": 0.879949
+      },
+      "pTau217_Aβ42": {
+        "cutoff": "0.014",
+        "AUC_as_printed": "0.956",
+        "cells_TP_FP_TN_FN": [
+          44,
+          5,
+          46,
+          5
+        ],
+        "sensitivity": 89.795918,
+        "specificity": 90.196078,
+        "PPV": 89.795918,
+        "NPV": 90.196078,
+        "accuracy": 90.0,
+        "meets_triage_point_minimum": false,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.897959,
+        "geometric_mean": 0.899958
+      },
+      "pTau181": {
+        "cutoff": "2.828",
+        "AUC_as_printed": "0.797",
+        "cells_TP_FP_TN_FN": [
+          35,
+          11,
+          40,
+          14
+        ],
+        "sensitivity": 71.428571,
+        "specificity": 78.431373,
+        "PPV": 76.086957,
+        "NPV": 74.074074,
+        "accuracy": 75.0,
+        "meets_triage_point_minimum": false,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.736842,
+        "geometric_mean": 0.748481
+      },
+      "Aβ42_Aβ40": {
+        "cutoff": "0.091",
+        "AUC_as_printed": "0.813",
+        "cells_TP_FP_TN_FN": [
+          37,
+          13,
+          38,
+          12
+        ],
+        "sensitivity": 75.510204,
+        "specificity": 74.509804,
+        "PPV": 74.0,
+        "NPV": 76.0,
+        "accuracy": 75.0,
+        "meets_triage_point_minimum": false,
+        "meets_confirmatory_point_minimum": false,
+        "F1": 0.747475,
+        "geometric_mean": 0.750083
+      }
+    }
+  },
+  "guideline_RCP_AUC_check": {
+    "pTau217": "0.939",
+    "pTau217_Aβ42": "0.956",
+    "pTau181": "0.797",
+    "Aβ42_Aβ40": "0.813"
+  }
+}

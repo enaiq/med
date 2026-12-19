@@ -1,0 +1,28 @@
+{
+  "source_cohorts": {
+    "SCABI1": {"reference":"visual amyloid PET", "positive":76,"negative":106,"normal":36,"MCI":120,"dementia":26},
+    "SCABI2": {"reference":"visual amyloid PET", "positive":31,"negative":47,"normal":18,"MCI":41,"dementia":19},
+    "RCP": {"reference":"CSF Aβ42/Aβ40", "positive":49,"negative":51,"normal":1,"MCI":28,"dementia":71}
+  },
+  "figure2": {
+    "ordering":"[TP,FP,TN,FN], percentages printed on figures 2B–D",
+    "SCABI1_A_training_labels":{"pTau217":{"cutoff":"0.242","sensitivity":"0.857","specificity":"0.936"},"pTau217_Aβ42":{"cutoff":"0.012","sensitivity":"0.87","specificity":"0.982"}},
+    "SCABI2_B_numeric_labels":{"pTau217":[27,3,44,4],"pTau217_Aβ42":[29,2,45,2]},
+    "RCP_C_fixed_labeled":[[47,18,33,2],[45,9,42,4]],
+    "RCP_D_covariate_labeled":[[43,7,44,6],[46,7,44,3]]
+  },
+  "published_supplements": {
+    "columns":["assay","AUC","sensitivity","specificity","PPV","NPV","OPA","cutoff"],
+    "S6_SCABI1":[["pTau217","0.946","0.868","0.934","0.904","0.908","0.907","0.242"],["pTau217_Aβ42","0.959","0.882","0.981","0.971","0.920","0.940","0.012"]],
+    "S7_SCABI2":[["pTau217","0.962","0.935","0.936","0.906","0.957","0.936","0.227"],["pTau217_Aβ42","0.974","0.968","0.936","0.909","0.978","0.949","0.009"]],
+    "S8_RCP":[["pTau217","0.939","0.918","0.843","0.849","0.915","0.880","0.318"],["pTau217_Aβ42","0.956","0.898","0.902","0.898","0.902","0.900","0.014"],["pTau181","0.797","0.714","0.784","0.761","0.741","0.750","2.828"],["Aβ42_Aβ40","0.813","0.755","0.745","0.740","0.760","0.750","0.091"]],
+    "S2_RCP_missing":{"plasma_pTau217_positive":2,"plasma_pTau217_negative":2,"APOE_positive":2,"APOE_negative":0,"CSF_ratio_positive":0,"CSF_ratio_negative":0}
+  },
+  "national_guideline_p1086":{
+    "cites_Zhong_as_ref":21,
+    "pTau217_SCABI1_SCABI2_AUC_as_printed":["0.950","0.960"],
+    "RCP_CSF_reference_AUC_as_printed":{"pTau217":"0.939","pTau217_Aβ42":"0.956","pTau181":"0.797","Aβ42_Aβ40":"0.813"},
+    "recommended_point_criteria":{"triage":["0.90","0.75"],"confirmatory":["0.90","0.90"]}
+  },
+  "regulatory_reference":{"decision_id":"DEN200072","research_cutoff":"0.059","positive_at_or_below":"0.058","likely_positive_range_inclusive":["0.059","0.072"],"negative_at_or_above":"0.073"}
+}

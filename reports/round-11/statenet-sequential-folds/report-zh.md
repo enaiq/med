@@ -18,6 +18,8 @@ Wen 等，[*Genomics, Proteomics & Bioinformatics*](https://gpb.big.ac.cn/about)
 
 从 [国家基因组科学数据中心 BioCode BT008033](https://ngdc.cncb.ac.cn/biocode/tools/BT008033) 的 Download 选择 v1.0（2025-11-23）下载 `Pan-cancer-Cell-Line-main.zip`，并下载 [GitHub 固定提交 ZIP](https://codeload.github.com/ZebinWen/Pan-cancer-Cell-Line/zip/9a94474516a37055877e08e9f0d243fc50b2d26b)。运行 `python3 verify_archives.py BioCode.zip GitHub.zip` 核对两份 ZIP；[校验值及逐档案结果](archive-checks.json)保留了封装和每个文件的 SHA-256。
 
+样本门槛、补表标识与两列指纹另见[样本范围补充核查](sample-scope-zh.md)。
+
 ## 核对边界
 
 论文完整日志的分母与公开默认小样本设置不同，且公开脚本存在中断点；没有取得产生 S5 的完整执行记录。日志和公开状态路径相容，但尚不足以判定作者实际运行参数、每折初始化方式或研究者意图。也不把五折记录当作发表的未接触 10% 留出集成绩。建议提供每折索引、初始化或权重摘要及独立留出运行结果，以区分出版轨迹与公开示例。
