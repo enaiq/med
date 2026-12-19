@@ -9,6 +9,7 @@
 | [林奇综合征 CAPP2](lynch-capp2-evidence/report-zh.md) | 原附表给出低于 45 岁的保守下界；复核国内转载的终点、分析集和药物归属。 |
 | [Golub 白血病基准](golub-benchmark-provenance/REPORT.md) | 核实国内原刊先用全样本标签预筛；改为训练集后，两种筛法各更换 281、269 个探针。 |
 | [结肠癌肝转移模块](foxc1-crlm-figure-and-expression-audit/report-zh.md) | 同图十四格锁定 28 条组织分母；一格 P 与相关系数不相容，另核图文组别。 |
+| [室管膜瘤芯片谱系](epend-lineage/report-zh.md) | 原图 136 列对应脑组织芯片，两库 54 对原始文件逐字节相同；核对国内两版摘要。 |
 
 ## 证据边界
 

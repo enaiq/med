@@ -1,0 +1,103 @@
+{
+  "dynamic_sources": {
+    "original_CEL": "由两份官方 GEO Matrix 的 Sample_supplementary_file 解析出108个原始压缩源，全部解压并比较，不向外输出文件名/个体行。共同探针匹配和交叉转移对照均通过相同脚本生成。"
+  },
+  "inputs": [
+    {
+      "bytes": 7359621,
+      "locator_zh": "徐等期刊正式 PDF，第1页中文、英文摘要与第2页结果，同一坏死/囊变项目。",
+      "name": "cn-shenzhen-orig.pdf",
+      "sha256": "5445a9f4e3ce1095682afdda5a5144a8af0f7c7e92d45fd55c39cb3830a700dc",
+      "url": "https://www.j-smu.com/fzyxx/CN/article/downloadArticleFile.do?attachType=PDF&id=2203"
+    },
+    {
+      "bytes": 109098,
+      "locator_zh": "《分子影像学杂志》徐守军团队原刊公开双语摘要，window.metaData.article.zhaiyao_cn/zhaiyao_en，同一句坏死/囊变分子与分母。",
+      "name": "cn-shenzhen.html",
+      "sha256": "d5ffc85a0abc28ca797d9f1e0bf2303425b918ba5c99ec5414d51326bcca0625",
+      "sha256_scope_zh": "记录本次取得的字节；重取网页用 verify.py 核对正文与分组字段，验证码和计数可动态变化。",
+      "url": "https://www.j-smu.com/fzyxx/CN/10.12122/j.issn.1674-4500.2026.11.04",
+      "versioned_dynamic_html": true
+    },
+    {
+      "bytes": 4315529,
+      "locator_zh": "Fu，Frontiers 版 PDF 第2/4/5页和 Discussion；第5页唯一内嵌JPEG用于图2A、B、E。DOI 10.3389/fneur.2024.1454061。",
+      "name": "fu.pdf",
+      "sha256": "4883fc03f3e090fb3c206719e019494c65d5becc1bde998e686886960b11ef89",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11428185.1/PMC11428185.1.pdf"
+    },
+    {
+      "bytes": 7132574,
+      "locator_zh": "Wu，Frontiers 版 PDF 第2、6、7页，图4B 和图5D/E；DOI 10.3389/fimmu.2022.903246。",
+      "name": "wu-2022-pmc.pdf",
+      "sha256": "2f2f4e4c7ef17b932ca5986f5a63a65a9d5969d7f5a72125cbadd77897fb2b66",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9281506.1/PMC9281506.1.pdf"
+    },
+    {
+      "bytes": 9190,
+      "locator_zh": "Wu 正式补件 S1，Sheet1，列E/G（性别与本次取样阶段）；亦可用 DOI 10.3389/fimmu.2022.903246.s010 定位。",
+      "name": "wu-table1.xlsx",
+      "sha256": "251b2b310f63b5987eaa3fed5a0006a1d5d49a704d5d2454d9f603ba073a6e29",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9281506.1/Table_1.xlsx"
+    },
+    {
+      "bytes": 240113,
+      "locator_zh": "Gojo 源图谱，原文 Results 首段及同一供者多次切除，DOI 10.1016/j.ccell.2020.06.004。",
+      "name": "gojo-jats.xml",
+      "sha256": "627249dfa0e7f98c5cbb084481b4e583f205592cba7dd980f3c1f0077274064a",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7479515&retmode=xml"
+    },
+    {
+      "bytes": 173771,
+      "locator_zh": "Gillen 源图谱，原文 Results 首段及分型，DOI 10.1016/j.celrep.2020.108023。",
+      "name": "gillen.xml",
+      "sha256": "bb84aac1f87b7410397d4db631512e0961b24a8a593ad7e45b61aa1e1fcd88d2",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7452755.1/PMC7452755.1.xml"
+    },
+    {
+      "bytes": 215267,
+      "locator_zh": "《临床与病理杂志》国内公开摘要，2025;45(9):1114–1121，21人后颅窝组织分型对照。",
+      "name": "cn-21.html",
+      "sha256": "369b17be248b345de4b4dc55a5d168202f07faf7f10a73641b38e2ff18ec8b71",
+      "sha256_scope_zh": "记录本次取得的字节；重取网页用 verify.py 核对正文与分组字段，验证码和计数可动态变化。",
+      "url": "https://cjournal.hep.com.cn/2095-6959/CN/1242866695942779263",
+      "versioned_dynamic_html": true
+    },
+    {
+      "bytes": 14950003,
+      "locator_zh": "图2A来源，GPL570；字段 accession、tissue、disease state、source_name、supplementary_file；定量用全部共同有限数字开头探针。",
+      "name": "GSE50161.matrix.gz",
+      "sha256": "01be5efa65e7e9cda2f1b0213c8dbf4ffaa5dc0deedab54bef64c041c1065af5",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE50nnn/GSE50161/matrix/GSE50161_series_matrix.txt.gz"
+    },
+    {
+      "bytes": 15234321,
+      "locator_zh": "图2B来源，GPL570；同字段并以 Sample_description 核官方已声明的重分析对照链接。",
+      "name": "GSE66354.matrix.gz",
+      "sha256": "bd83998667302bbf3d2e32acba484b1219800bd7c9291364fdd38a24e1d9d919",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE66nnn/GSE66354/matrix/GSE66354_series_matrix.txt.gz"
+    },
+    {
+      "bytes": 11826724,
+      "locator_zh": "Fu §2.1 另外给出的登录号，GPL6244；字段 sample group、tissue subtype。",
+      "name": "GSE54934.matrix.gz",
+      "sha256": "a694d31231f7202862bd4f95430b994f7e8f67697b37a9245ba77978a5e56e50",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE54nnn/GSE54934/matrix/GSE54934_series_matrix.txt.gz"
+    },
+    {
+      "bytes": 33007758,
+      "locator_zh": "Pajtler Cancer Cell DOI 10.1016/j.ccell.2015.04.002 的平台与脊髓阳性对照；字段 brain location 与 molecular subgroup。",
+      "name": "GSE64415.matrix.gz",
+      "sha256": "e225e0faf8cb04e4828962a934e11c4dd4c7ed4d2aeaf33baea9fb696e8830c6",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE64nnn/GSE64415/matrix/GSE64415_series_matrix.txt.gz"
+    },
+    {
+      "bytes": 3500,
+      "locator_zh": "与 Wu 表S1相对照的独立存储记录；字段 sex、relapse。",
+      "name": "GSE189939.matrix.gz",
+      "sha256": "f69b2ac184a0aff71ec3b4b693afdc66e7e1a180dc15cf639b079a9bc5188e6f",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE189nnn/GSE189939/matrix/GSE189939_series_matrix.txt.gz"
+    }
+  ],
+  "retrieved_utc_day": "2026-12-19"
+}
