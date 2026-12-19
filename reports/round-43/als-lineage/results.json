@@ -1,0 +1,585 @@
+{
+  "blood_parent_child": {
+    "accession_membership": {
+      "child_counts_shared_with_parent": {
+        "GSE112676": 741,
+        "GSE112680": 376
+      },
+      "children_shared": 0,
+      "parent_equals_child_union": true,
+      "parent_minus_child_union": 0
+    },
+    "all_available_ALS_followup_in_sources": {
+      "GSE112676": {
+        "censored_field_counts": {
+          "0": 209,
+          "1": 24
+        },
+        "n": 233,
+        "pooled_km_median_if_event_is_0_or_1": {
+          "0": 2.501177,
+          "1": 6.59347
+        },
+        "risk_at_0_4_8_12_16": [
+          233,
+          56,
+          7,
+          2,
+          1
+        ]
+      },
+      "GSE112680": {
+        "censored_field_counts": {
+          "0": 133,
+          "1": 31
+        },
+        "n": 164,
+        "pooled_km_median_if_event_is_0_or_1": {
+          "0": 2.358966,
+          "1": 4.371287
+        },
+        "risk_at_0_4_8_12_16": [
+          164,
+          23,
+          2,
+          1,
+          0
+        ]
+      },
+      "GSE112681": {
+        "censored_field_counts": {
+          "0": 342,
+          "1": 55
+        },
+        "n": 397,
+        "pooled_km_median_if_event_is_0_or_1": {
+          "0": 2.443066,
+          "1": 5.50128
+        },
+        "risk_at_0_4_8_12_16": [
+          397,
+          79,
+          9,
+          3,
+          1
+        ]
+      }
+    },
+    "published_training_normal_or_ALS_counts_Gong": {
+      "overlap_with_each_published_test_at_GSM_level": {
+        "GSE112676": {
+          "ALS": 233,
+          "CON": 508
+        },
+        "GSE112680": {
+          "ALS": 164,
+          "CON": 137
+        }
+      },
+      "total": 1042
+    },
+    "source_diagnosis_counts": {
+      "GSE112676": {
+        "ALS": 233,
+        "CON": 508,
+        "MIM": 0
+      },
+      "GSE112680": {
+        "ALS": 164,
+        "CON": 137,
+        "MIM": 75
+      },
+      "GSE112681": {
+        "ALS": 397,
+        "CON": 645,
+        "MIM": 75
+      }
+    }
+  },
+  "gong_author_workbook": {
+    "counts_by_table": {
+      "Table S5": {
+        "ALS": 397,
+        "CTRL": 645
+      },
+      "Table S6": {
+        "ALS": 164,
+        "CTRL": 137
+      },
+      "Table S7": {
+        "ALS": 233,
+        "CTRL": 508
+      }
+    },
+    "definition": "row 4 onward, group in A and five exact stored decimal values in B:F, multiset equality without row order",
+    "repeated_profiles_within_table": {
+      "Table S5": 0,
+      "Table S6": 0,
+      "Table S7": 0
+    },
+    "source": "Supplementary Table S5 (training), S6 and S7 (validation) in Gong & Wei",
+    "train_minus_two_validations": 0,
+    "training_intersection_with_S6": {
+      "ALS": 164,
+      "CTRL": 137
+    },
+    "training_intersection_with_S7": {
+      "ALS": 233,
+      "CTRL": 508
+    },
+    "two_validations_minus_train": 0,
+    "validation_intersection": 0,
+    "worksheet_ooxml": {
+      "Table S5": "xl/worksheets/sheet5.xml",
+      "Table S6": "xl/worksheets/sheet6.xml",
+      "Table S7": "xl/worksheets/sheet7.xml"
+    }
+  },
+  "nygc_autopsy_cross_platform": {
+    "exact_donor_overlap_lower_bound_on_full_geo": {
+      "ALS_including_combined_label": {
+        "maximum_discarded_eligible_libraries_by_platform": [
+          26,
+          34
+        ],
+        "shared_donors_lower_bound": 1
+      },
+      "control": {
+        "maximum_discarded_eligible_libraries_by_platform": [
+          8,
+          0
+        ],
+        "shared_donors_lower_bound": 5
+      }
+    },
+    "platform_order": [
+      "GPL24676",
+      "GPL16791"
+    ],
+    "processed_expression_header": {
+      "ambiguous_exact_key": 1,
+      "columns": 1659,
+      "no_exact_key": 19,
+      "unique_exact_key_matches": 1639
+    },
+    "public_geo_matrix_entries": 1838,
+    "reported_as_cases_controls_by_both_papers": [
+      [
+        684,
+        190
+      ],
+      [
+        546,
+        90
+      ]
+    ],
+    "strata": {
+      "official_full_metadata": {
+        "ALS_including_combined_label": {
+          "distinct_donors": [
+            165,
+            146
+          ],
+          "libraries": [
+            710,
+            580
+          ],
+          "overlap": {
+            "same_donor": 28,
+            "same_donor_and_region": 4,
+            "same_gsm": 0,
+            "same_recorded_assay_id": 1
+          }
+        },
+        "ALS_strict": {
+          "distinct_donors": [
+            129,
+            125
+          ],
+          "libraries": [
+            538,
+            474
+          ],
+          "overlap": {
+            "same_donor": 21,
+            "same_donor_and_region": 1,
+            "same_gsm": 0,
+            "same_recorded_assay_id": 1
+          }
+        },
+        "control": {
+          "distinct_donors": [
+            87,
+            27
+          ],
+          "libraries": [
+            198,
+            90
+          ],
+          "overlap": {
+            "same_donor": 10,
+            "same_donor_and_region": 0,
+            "same_gsm": 0,
+            "same_recorded_assay_id": 0
+          }
+        }
+      },
+      "official_processed_exact_unique_map": {
+        "ALS_including_combined_label": {
+          "distinct_donors": [
+            160,
+            132
+          ],
+          "libraries": [
+            683,
+            545
+          ],
+          "overlap": {
+            "same_donor": 27,
+            "same_donor_and_region": 3,
+            "same_gsm": 0,
+            "same_recorded_assay_id": 0
+          }
+        },
+        "ALS_strict": {
+          "distinct_donors": [
+            125,
+            112
+          ],
+          "libraries": [
+            521,
+            441
+          ],
+          "overlap": {
+            "same_donor": 20,
+            "same_donor_and_region": 0,
+            "same_gsm": 0,
+            "same_recorded_assay_id": 0
+          }
+        },
+        "control": {
+          "distinct_donors": [
+            85,
+            27
+          ],
+          "libraries": [
+            190,
+            90
+          ],
+          "overlap": {
+            "same_donor": 10,
+            "same_donor_and_region": 0,
+            "same_gsm": 0,
+            "same_recorded_assay_id": 0
+          }
+        }
+      }
+    }
+  },
+  "shi_fig6": {
+    "aggregate_followup_color_checks": {
+      "C": {
+        "observed_color_counts": {
+          "blue": 9,
+          "green": 12
+        },
+        "positions": {
+          "obs_box": [
+            174,
+            593,
+            836,
+            683
+          ],
+          "score_box": [
+            175,
+            442,
+            834,
+            587
+          ],
+          "y0": 730
+        },
+        "risk_curve_split": {
+          "axis_fraction_from_low_side": 0.5,
+          "first_last_high_x": [
+            504,
+            833
+          ],
+          "first_last_low_x": [
+            175,
+            504
+          ],
+          "transition_x": 504.0
+        },
+        "source_assignment": {
+          "GSE112676": {
+            "as_drawn": {
+              "blue": {
+                "expected_centers": 10,
+                "max_error_px": 0.9134,
+                "median_error_px": 0.7355,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 9
+              },
+              "green": {
+                "expected_centers": 8,
+                "max_error_px": 0.9714,
+                "median_error_px": 0.5698,
+                "observed_centers": 12,
+                "one_to_one_within_2px": 8
+              }
+            },
+            "swapped_colors": {
+              "blue": {
+                "expected_centers": 8,
+                "max_error_px": 57.1841,
+                "median_error_px": 7.1066,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 1
+              },
+              "green": {
+                "expected_centers": 10,
+                "max_error_px": 44.9218,
+                "median_error_px": 2.2536,
+                "observed_centers": 12,
+                "one_to_one_within_2px": 5
+              }
+            }
+          },
+          "GSE112680": {
+            "as_drawn": {
+              "blue": {
+                "expected_centers": 1,
+                "max_error_px": 0.3304,
+                "median_error_px": 0.3304,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 1
+              },
+              "green": {
+                "expected_centers": 3,
+                "max_error_px": 0.5659,
+                "median_error_px": 0.3821,
+                "observed_centers": 12,
+                "one_to_one_within_2px": 3
+              }
+            },
+            "swapped_colors": {
+              "blue": {
+                "expected_centers": 3,
+                "max_error_px": 33.1493,
+                "median_error_px": 24.5765,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 1
+              },
+              "green": {
+                "expected_centers": 1,
+                "max_error_px": 4.1914,
+                "median_error_px": 4.1914,
+                "observed_centers": 12,
+                "one_to_one_within_2px": 0
+              }
+            }
+          },
+          "GSE112681": {
+            "as_drawn": {
+              "blue": {
+                "expected_centers": 11,
+                "max_error_px": 0.9134,
+                "median_error_px": 0.7281,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 9
+              },
+              "green": {
+                "expected_centers": 11,
+                "max_error_px": 0.9714,
+                "median_error_px": 0.5667,
+                "observed_centers": 12,
+                "one_to_one_within_2px": 11
+              }
+            },
+            "swapped_colors": {
+              "blue": {
+                "expected_centers": 11,
+                "max_error_px": 45.9969,
+                "median_error_px": 4.8002,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 3
+              },
+              "green": {
+                "expected_centers": 11,
+                "max_error_px": 50.096,
+                "median_error_px": 3.6255,
+                "observed_centers": 12,
+                "one_to_one_within_2px": 5
+              }
+            }
+          }
+        }
+      },
+      "F": {
+        "observed_color_counts": {
+          "blue": 9,
+          "green": 8
+        },
+        "positions": {
+          "obs_box": [
+            174,
+            1135,
+            836,
+            1224
+          ],
+          "score_box": [
+            175,
+            983,
+            834,
+            1130
+          ],
+          "y0": 1274
+        },
+        "risk_curve_split": {
+          "axis_fraction_from_low_side": 0.5,
+          "first_last_high_x": [
+            504,
+            833
+          ],
+          "first_last_low_x": [
+            175,
+            504
+          ],
+          "transition_x": 504.0
+        },
+        "source_assignment": {
+          "GSE112676": {
+            "as_drawn": {
+              "blue": {
+                "expected_centers": 9,
+                "max_error_px": 0.5272,
+                "median_error_px": 0.3687,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 9
+              },
+              "green": {
+                "expected_centers": 8,
+                "max_error_px": 1.1909,
+                "median_error_px": 0.1928,
+                "observed_centers": 8,
+                "one_to_one_within_2px": 8
+              }
+            },
+            "swapped_colors": {
+              "blue": {
+                "expected_centers": 8,
+                "max_error_px": 56.1841,
+                "median_error_px": 7.0564,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 2
+              },
+              "green": {
+                "expected_centers": 9,
+                "max_error_px": 57.4616,
+                "median_error_px": 6.8101,
+                "observed_centers": 8,
+                "one_to_one_within_2px": 3
+              }
+            }
+          },
+          "GSE112680": {
+            "as_drawn": {
+              "blue": {
+                "expected_centers": 1,
+                "max_error_px": 0.3166,
+                "median_error_px": 0.3166,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 1
+              },
+              "green": {
+                "expected_centers": 2,
+                "max_error_px": 21.9647,
+                "median_error_px": 13.3695,
+                "observed_centers": 8,
+                "one_to_one_within_2px": 0
+              }
+            },
+            "swapped_colors": {
+              "blue": {
+                "expected_centers": 2,
+                "max_error_px": 32.1493,
+                "median_error_px": 27.9625,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 0
+              },
+              "green": {
+                "expected_centers": 1,
+                "max_error_px": 3.9187,
+                "median_error_px": 3.9187,
+                "observed_centers": 8,
+                "one_to_one_within_2px": 0
+              }
+            }
+          },
+          "GSE112681": {
+            "as_drawn": {
+              "blue": {
+                "expected_centers": 10,
+                "max_error_px": 0.5272,
+                "median_error_px": 0.3687,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 9
+              },
+              "green": {
+                "expected_centers": 10,
+                "max_error_px": 1.1909,
+                "median_error_px": 0.1928,
+                "observed_centers": 8,
+                "one_to_one_within_2px": 8
+              }
+            },
+            "swapped_colors": {
+              "blue": {
+                "expected_centers": 10,
+                "max_error_px": 58.6493,
+                "median_error_px": 5.8219,
+                "observed_centers": 9,
+                "one_to_one_within_2px": 3
+              },
+              "green": {
+                "expected_centers": 10,
+                "max_error_px": 57.4616,
+                "median_error_px": 6.3785,
+                "observed_centers": 8,
+                "one_to_one_within_2px": 3
+              }
+            }
+          }
+        }
+      }
+    },
+    "native_object_dimensions_xy": [
+      1986,
+      2462
+    ],
+    "native_pdf_page": 10,
+    "pdfimages_png_sha256": "05b1d8d3cd80869c76f90e86921e8398df323e0ed2d083a5468c0c5526bf4a22",
+    "printed_risk_table_first_2_columns_at_0_and_4_years": {
+      "D": [
+        {
+          "H": 161,
+          "L": 236
+        },
+        {
+          "H": 30,
+          "L": 49
+        }
+      ],
+      "G": [
+        {
+          "H": 28,
+          "L": 205
+        },
+        {
+          "H": 7,
+          "L": 49
+        }
+      ]
+    }
+  }
+}
