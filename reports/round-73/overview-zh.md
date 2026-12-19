@@ -11,6 +11,7 @@
 | [肺腺癌 I-SSS](cbm-luad-isss-survival/REPORT.md) | 分期最低分与低分组图例冲突，复算 ROC、概率尺及检验边界。 |
 | [山东 AINCDS 小中心补证](aincds-subgroups/report.md) | 识别和分级分母的整数反推；原档同表与合并外验正对照。 |
 | [仑卡奈单抗 Clarity AD 与中文传播](lecanemab-clarity-comparators/report-zh.md) | 36月比较对象、亚洲 PET 组间差、原刊区间符号、评分改善与疾病阶段。 |
+| [I-SSS 分期内阶梯补证](cbm-luad-isss-survival/subgroup-check.md) | 标准未加权 KM 下以首个蓝组降阶给出保守人数下限，与刊载计分对照。 |
 
 ## 证据边界
 
