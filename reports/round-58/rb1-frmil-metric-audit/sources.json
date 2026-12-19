@@ -1,0 +1,165 @@
+{
+  "DOI": "10.1038/s41392-026-02815-0",
+  "journal": "https://www.nature.com/articles/s41392-026-02815-0",
+  "sponsor": "https://www.nature.com/sigtrans/partner",
+  "PMC": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13490496/",
+  "PMID": "42618565",
+  "replay": {
+    "article_xml": {
+      "file": "PMC13490496.1.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13490496.1/PMC13490496.1.xml",
+      "sha256": "2d751b9d7c908591f6a3a3ca505f5cadd3064a7590b890da27f5c8639dcb2cee",
+      "bytes": 286597
+    },
+    "figure4": {
+      "file": "41392_2026_2815_Fig4_HTML.webp",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13490496.1/41392_2026_2815_Fig4_HTML.webp",
+      "sha256": "8fe83652b42312f4c4f757214520355e7f5977ee36e9ba13b8ed431b5ee11433",
+      "bytes": 303480
+    },
+    "supplement": {
+      "file": "41392_2026_2815_MOESM1_ESM.docx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13490496.1/41392_2026_2815_MOESM1_ESM.docx",
+      "sha256": "9062820c6a98d1ee5af7bea0c6195fdab4fb49298b8be8901b1338e6bd8663c2",
+      "bytes": 18798494
+    }
+  },
+  "docx_image_sha256": {
+    "word/media/image13.png": "7f965e7c769618245f434f3194d2f62e5cf6339c9acd28d098f9a915c76a1ff2",
+    "word/media/image14.png": "65c279936dad7e8a9a8cb692083c26044aa6ddd42fb526c81f369d02ecc6c44b"
+  },
+  "figure_transcriptions": {
+    "scope": "Direct transcription from Figure 4e and Supplement Figures 13/14; all rates use 0–1 units.",
+    "published_metrics": [
+      {
+        "name": "TCGA_LIHC_training",
+        "source": "Fig4e",
+        "precision": 0.9141,
+        "recall": 0.9156,
+        "specificity": 0.9535,
+        "F1": 0.9139,
+        "auroc": 0.9171
+      },
+      {
+        "name": "TCGA_LIHC_test",
+        "source": "Fig4e",
+        "precision": 0.7825,
+        "recall": 0.7972,
+        "specificity": 0.899,
+        "F1": 0.7866,
+        "auroc": 0.7139
+      },
+      {
+        "name": "TCGA_LIHC_validation",
+        "source": "Fig4e",
+        "precision": 0.8309,
+        "recall": 0.8361,
+        "specificity": 0.9733,
+        "F1": 0.7972,
+        "auroc": 0.6291
+      },
+      {
+        "name": "AMC_discovery_validation",
+        "source": "Fig4e",
+        "precision": 0.8674,
+        "recall": 0.8317,
+        "specificity": 0.8801,
+        "F1": 0.8439,
+        "auroc": 0.697,
+        "auprc": 0.19
+      },
+      {
+        "name": "GSE164121_validation",
+        "source": "Fig4e",
+        "precision": 0.9471,
+        "recall": 0.9017,
+        "specificity": 0.9234,
+        "F1": 0.9158,
+        "auroc": 0.7995,
+        "auprc": 0.358
+      },
+      {
+        "name": "Ajou_validation",
+        "source": "Fig4e",
+        "precision": 0.8751,
+        "recall": 0.7975,
+        "specificity": 0.8402,
+        "F1": 0.828,
+        "auroc": 0.661,
+        "auprc": 0.217
+      },
+      {
+        "name": "AMC_grade_I_II",
+        "source": "S14",
+        "precision": 0.864,
+        "recall": 0.811,
+        "specificity": 0.856,
+        "F1": 0.834,
+        "auroc": 0.689,
+        "auprc": 0.207
+      },
+      {
+        "name": "AMC_grade_III_IV",
+        "source": "S14",
+        "precision": 0.881,
+        "recall": 0.869,
+        "specificity": 0.923,
+        "F1": 0.875,
+        "auroc": 0.564,
+        "auprc": 0.081
+      },
+      {
+        "name": "AMC_grade_All",
+        "source": "S14",
+        "precision": 0.871,
+        "recall": 0.832,
+        "specificity": 0.88,
+        "F1": 0.849,
+        "auroc": 0.653,
+        "auprc": 0.165
+      }
+    ],
+    "GSE164121_pr_baseline": 0.051,
+    "external_fold_ROC_PR": {
+      "AMC_discovery": {
+        "AUROC": [
+          0.705,
+          0.689,
+          0.696
+        ],
+        "AUPRC": [
+          0.184,
+          0.222,
+          0.165
+        ],
+        "baseline": 0.083
+      },
+      "GSE164121": {
+        "AUROC": [
+          0.801,
+          0.868,
+          0.73
+        ],
+        "AUPRC": [
+          0.376,
+          0.375,
+          0.322
+        ],
+        "baseline": 0.051
+      },
+      "Ajou": {
+        "AUROC": [
+          0.763,
+          0.553,
+          0.668
+        ],
+        "AUPRC": [
+          0.465,
+          0.083,
+          0.104
+        ],
+        "baseline": 0.076
+      }
+    }
+  }
+}

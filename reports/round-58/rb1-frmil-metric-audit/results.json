@@ -1,0 +1,561 @@
+{
+  "publication": {
+    "original_figure_4b_transcribed_preprocessing_labels": [
+      "Test set resampling",
+      "Importance weighting"
+    ],
+    "method_balanced_minibatches_training": true,
+    "dataset_method_one_GSE164121_unreadable_removed": true,
+    "paper_earlier_GSE_cohort_n": 81,
+    "paper_earlier_GSE_RB1_Bi_percent": 13.6,
+    "paper_GSE_pathology_case_and_slide_n": 80,
+    "paper_GENOMIC_AMC_N": 206,
+    "paper_Ajou_slide_N": 79,
+    "paper_overall_TCGA_development_patients": 347,
+    "paper_overall_TCGA_development_slides": 628
+  },
+  "diagnostic_bounds": [
+    {
+      "name": "TCGA_LIHC_training",
+      "source": "Fig4e",
+      "precision": 0.9141,
+      "recall": 0.9156,
+      "specificity": 0.9535,
+      "F1": 0.9139,
+      "auroc": 0.9171,
+      "minimum_bounds": {
+        "ROC_single_binary": 0.8730245999999999,
+        "ROC_equal_weight_average_binary": 0.8691,
+        "PR_single_binary": 0.41847498,
+        "PR_equal_weight_average_binary": 0.41484999999999994,
+        "TPR_implied_by_binary_macro_recall_and_class_specificity": 0.8776999999999999,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.8311999999999999,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.3529499999999999,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.3296999999999999
+      },
+      "gap_lower_bound_minus_reported_area": {
+        "ROC_single_binary": -0.0440754000000001,
+        "ROC_equal_weight_average_binary": -0.04800000000000004,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.08590000000000009
+      },
+      "gap_under_worst_printing_roundoff_only": {
+        "ROC_equal_weight_average_binary": -0.048150000000000026,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.08605000000000007
+      }
+    },
+    {
+      "name": "TCGA_LIHC_test",
+      "source": "Fig4e",
+      "precision": 0.7825,
+      "recall": 0.7972,
+      "specificity": 0.899,
+      "F1": 0.7866,
+      "auroc": 0.7139,
+      "minimum_bounds": {
+        "ROC_single_binary": 0.7166828000000001,
+        "ROC_equal_weight_average_binary": 0.6962000000000002,
+        "PR_single_binary": 0.3119045,
+        "PR_equal_weight_average_binary": 0.28984999999999994,
+        "TPR_implied_by_binary_macro_recall_and_class_specificity": 0.6954,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.5944,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.13019999999999987,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.07969999999999988
+      },
+      "gap_lower_bound_minus_reported_area": {
+        "ROC_single_binary": 0.002782800000000085,
+        "ROC_equal_weight_average_binary": -0.017699999999999827,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.11949999999999994
+      },
+      "gap_under_worst_printing_roundoff_only": {
+        "ROC_equal_weight_average_binary": -0.01784999999999981,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.11964999999999992
+      }
+    },
+    {
+      "name": "TCGA_LIHC_validation",
+      "source": "Fig4e",
+      "precision": 0.8309,
+      "recall": 0.8361,
+      "specificity": 0.9733,
+      "F1": 0.7972,
+      "auroc": 0.6291,
+      "minimum_bounds": {
+        "ROC_single_binary": 0.81377613,
+        "ROC_equal_weight_average_binary": 0.8094000000000001,
+        "PR_single_binary": 0.347357745,
+        "PR_equal_weight_average_binary": 0.3334999999999999,
+        "TPR_implied_by_binary_macro_recall_and_class_specificity": 0.6988999999999999,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.6721999999999999,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.1803499999999998,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.16699999999999982
+      },
+      "gap_lower_bound_minus_reported_area": {
+        "ROC_single_binary": 0.18467613000000005,
+        "ROC_equal_weight_average_binary": 0.18030000000000013,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.043099999999999916
+      },
+      "gap_under_worst_printing_roundoff_only": {
+        "ROC_equal_weight_average_binary": 0.18015000000000014,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.04294999999999993
+      }
+    },
+    {
+      "name": "AMC_discovery_validation",
+      "source": "Fig4e",
+      "precision": 0.8674,
+      "recall": 0.8317,
+      "specificity": 0.8801,
+      "F1": 0.8439,
+      "auroc": 0.697,
+      "auprc": 0.19,
+      "minimum_bounds": {
+        "ROC_single_binary": 0.73197917,
+        "ROC_equal_weight_average_binary": 0.7118,
+        "PR_single_binary": 0.36070829,
+        "PR_equal_weight_average_binary": 0.34955,
+        "TPR_implied_by_binary_macro_recall_and_class_specificity": 0.7833,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.6634,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.25905,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.19910000000000005
+      },
+      "gap_lower_bound_minus_reported_area": {
+        "ROC_single_binary": 0.03497917000000006,
+        "ROC_equal_weight_average_binary": 0.014800000000000035,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.03359999999999996,
+        "PR_single_binary": 0.17070828999999998,
+        "PR_equal_weight_average_binary": 0.15955000000000003,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.06905,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.009100000000000052
+      },
+      "gap_under_worst_printing_roundoff_only": {
+        "ROC_equal_weight_average_binary": 0.014650000000000052,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.03374999999999995,
+        "PR_equal_weight_average_binary": 0.15900000000000003,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.06842500000000001
+      }
+    },
+    {
+      "name": "GSE164121_validation",
+      "source": "Fig4e",
+      "precision": 0.9471,
+      "recall": 0.9017,
+      "specificity": 0.9234,
+      "F1": 0.9158,
+      "auroc": 0.7995,
+      "auprc": 0.358,
+      "minimum_bounds": {
+        "ROC_single_binary": 0.83262978,
+        "ROC_equal_weight_average_binary": 0.8251,
+        "PR_single_binary": 0.427000035,
+        "PR_equal_weight_average_binary": 0.4244,
+        "TPR_implied_by_binary_macro_recall_and_class_specificity": 0.8799999999999999,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.8033999999999999,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.3871,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.3488
+      },
+      "gap_lower_bound_minus_reported_area": {
+        "ROC_single_binary": 0.03312978,
+        "ROC_equal_weight_average_binary": 0.025599999999999956,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.0038999999999999035,
+        "PR_single_binary": 0.06900003500000002,
+        "PR_equal_weight_average_binary": 0.06640000000000001,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.029100000000000015,
+        "PR_equal_weight_macro_P_R_without_specificity": -0.009199999999999986
+      },
+      "gap_under_worst_printing_roundoff_only": {
+        "ROC_equal_weight_average_binary": 0.025449999999999973,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.00374999999999992,
+        "PR_equal_weight_average_binary": 0.06585000000000002,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.028475000000000028
+      }
+    },
+    {
+      "name": "Ajou_validation",
+      "source": "Fig4e",
+      "precision": 0.8751,
+      "recall": 0.7975,
+      "specificity": 0.8402,
+      "F1": 0.828,
+      "auroc": 0.661,
+      "auprc": 0.217,
+      "minimum_bounds": {
+        "ROC_single_binary": 0.6700594999999999,
+        "ROC_equal_weight_average_binary": 0.6376999999999999,
+        "PR_single_binary": 0.348946125,
+        "PR_equal_weight_average_binary": 0.33630000000000004,
+        "TPR_implied_by_binary_macro_recall_and_class_specificity": 0.7548,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.595,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.25250000000000017,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.1726000000000001
+      },
+      "gap_lower_bound_minus_reported_area": {
+        "ROC_single_binary": 0.009059499999999887,
+        "ROC_equal_weight_average_binary": -0.0233000000000001,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.06600000000000006,
+        "PR_single_binary": 0.131946125,
+        "PR_equal_weight_average_binary": 0.11930000000000004,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.03550000000000017,
+        "PR_equal_weight_macro_P_R_without_specificity": -0.04439999999999991
+      },
+      "gap_under_worst_printing_roundoff_only": {
+        "ROC_equal_weight_average_binary": -0.023450000000000082,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.06615000000000004,
+        "PR_equal_weight_average_binary": 0.11875000000000005,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.034875000000000184
+      }
+    },
+    {
+      "name": "AMC_grade_I_II",
+      "source": "S14",
+      "precision": 0.864,
+      "recall": 0.811,
+      "specificity": 0.856,
+      "F1": 0.834,
+      "auroc": 0.689,
+      "auprc": 0.207,
+      "minimum_bounds": {
+        "ROC_single_binary": 0.694216,
+        "ROC_equal_weight_average_binary": 0.667,
+        "PR_single_binary": 0.350352,
+        "PR_equal_weight_average_binary": 0.3375,
+        "TPR_implied_by_binary_macro_recall_and_class_specificity": 0.7660000000000001,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.6220000000000001,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.2470000000000001,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.17500000000000004
+      },
+      "gap_lower_bound_minus_reported_area": {
+        "ROC_single_binary": 0.0052160000000001094,
+        "ROC_equal_weight_average_binary": -0.02199999999999991,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.06699999999999984,
+        "PR_single_binary": 0.143352,
+        "PR_equal_weight_average_binary": 0.13050000000000003,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.04000000000000012,
+        "PR_equal_weight_macro_P_R_without_specificity": -0.031999999999999945
+      },
+      "gap_under_worst_printing_roundoff_only": {
+        "ROC_equal_weight_average_binary": -0.023499999999999854,
+        "ROC_equal_weight_macro_recall_binary_specificity": -0.06849999999999978,
+        "PR_equal_weight_average_binary": 0.12950000000000003,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.03825000000000012
+      }
+    },
+    {
+      "name": "AMC_grade_III_IV",
+      "source": "S14",
+      "precision": 0.881,
+      "recall": 0.869,
+      "specificity": 0.923,
+      "F1": 0.875,
+      "auroc": 0.564,
+      "auprc": 0.081,
+      "minimum_bounds": {
+        "ROC_single_binary": 0.802087,
+        "ROC_equal_weight_average_binary": 0.792,
+        "PR_single_binary": 0.3827945,
+        "PR_equal_weight_average_binary": 0.375,
+        "TPR_implied_by_binary_macro_recall_and_class_specificity": 0.815,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.738,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.2885,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.25
+      },
+      "gap_lower_bound_minus_reported_area": {
+        "ROC_single_binary": 0.23808700000000005,
+        "ROC_equal_weight_average_binary": 0.2280000000000001,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.17400000000000004,
+        "PR_single_binary": 0.30179449999999997,
+        "PR_equal_weight_average_binary": 0.294,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.20749999999999996,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.16899999999999998
+      },
+      "gap_under_worst_printing_roundoff_only": {
+        "ROC_equal_weight_average_binary": 0.22650000000000015,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.1725000000000001,
+        "PR_equal_weight_average_binary": 0.293,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.20575
+      }
+    },
+    {
+      "name": "AMC_grade_All",
+      "source": "S14",
+      "precision": 0.871,
+      "recall": 0.832,
+      "specificity": 0.88,
+      "F1": 0.849,
+      "auroc": 0.653,
+      "auprc": 0.165,
+      "minimum_bounds": {
+        "ROC_single_binary": 0.7321599999999999,
+        "ROC_equal_weight_average_binary": 0.712,
+        "PR_single_binary": 0.362336,
+        "PR_equal_weight_average_binary": 0.3514999999999999,
+        "TPR_implied_by_binary_macro_recall_and_class_specificity": 0.7839999999999999,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.6639999999999999,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.2629999999999999,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.20299999999999985
+      },
+      "gap_lower_bound_minus_reported_area": {
+        "ROC_single_binary": 0.0791599999999999,
+        "ROC_equal_weight_average_binary": 0.05899999999999994,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.010999999999999899,
+        "PR_single_binary": 0.19733599999999998,
+        "PR_equal_weight_average_binary": 0.18649999999999992,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.09799999999999989,
+        "PR_equal_weight_macro_P_R_without_specificity": 0.03799999999999984
+      },
+      "gap_under_worst_printing_roundoff_only": {
+        "ROC_equal_weight_average_binary": 0.057499999999999996,
+        "ROC_equal_weight_macro_recall_binary_specificity": 0.009499999999999953,
+        "PR_equal_weight_average_binary": 0.18549999999999991,
+        "PR_equal_weight_macro_P_R_binary_specificity": 0.09624999999999992
+      }
+    }
+  ],
+  "three_external_folds_transcribed": {
+    "AMC_discovery": {
+      "AUROC": [
+        0.705,
+        0.689,
+        0.696
+      ],
+      "AUPRC": [
+        0.184,
+        0.222,
+        0.165
+      ],
+      "baseline": 0.083
+    },
+    "GSE164121": {
+      "AUROC": [
+        0.801,
+        0.868,
+        0.73
+      ],
+      "AUPRC": [
+        0.376,
+        0.375,
+        0.322
+      ],
+      "baseline": 0.051
+    },
+    "Ajou": {
+      "AUROC": [
+        0.763,
+        0.553,
+        0.668
+      ],
+      "AUPRC": [
+        0.465,
+        0.083,
+        0.104
+      ],
+      "baseline": 0.076
+    }
+  },
+  "split_controls": {
+    "case_then_slide_declared_splits": [
+      {
+        "n_by_split": [
+          173,
+          139,
+          35
+        ],
+        "positive_n_by_split": [
+          31,
+          26,
+          6
+        ],
+        "negative_n_by_split": [
+          142,
+          113,
+          29
+        ]
+      },
+      {
+        "n_by_split": [
+          307,
+          259,
+          62
+        ],
+        "positive_n_by_split": [
+          54,
+          50,
+          11
+        ],
+        "negative_n_by_split": [
+          253,
+          209,
+          51
+        ]
+      }
+    ],
+    "TCGA_validation_count_lattice": {
+      "patients": {
+        "positive_n": 6,
+        "negative_n": 29,
+        "binary_single_confusion_recall_count_options": [],
+        "binary_single_confusion_specificity_count_options": []
+      },
+      "slides": {
+        "positive_n": 11,
+        "negative_n": 51,
+        "binary_single_confusion_recall_count_options": [],
+        "binary_single_confusion_specificity_count_options": []
+      }
+    }
+  },
+  "validation_baseline_prevalence": {
+    "numerators_giving_published_13_6_percent_at_n81": [
+      11
+    ],
+    "eligible_numerators_after_one_total_exclusion": [
+      10,
+      11
+    ],
+    "eligible_pooled_rates_at_n80": [
+      0.125,
+      0.1375
+    ],
+    "S13b_printed_baseline": 0.051,
+    "all_counts_that_round_to_S13b_at_n80": [],
+    "min_equal_weight_mean_if_three_disjoint_exhaustive_binary_valid_folds": {
+      "10": {
+        "exact_minimum_as_rational": "3727/38352",
+        "exact_minimum_rate": 0.0971787651230705,
+        "one_minimizing_aggregate_fold_pos_total_allocation": [
+          [
+            1,
+            16
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            8,
+            47
+          ]
+        ],
+        "analytic_Cauchy_lower": 0.09714045207910317
+      },
+      "11": {
+        "exact_minimum_as_rational": "5/48",
+        "exact_minimum_rate": 0.10416666666666667,
+        "one_minimizing_aggregate_fold_pos_total_allocation": [
+          [
+            1,
+            16
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            9,
+            48
+          ]
+        ],
+        "analytic_Cauchy_lower": 0.10416666666666667
+      }
+    },
+    "AMC_positive_count_control_consistent_with_printed_prev_0_083_at_206": [
+      17
+    ],
+    "Ajou_positive_count_control_consistent_with_printed_prev_0_076_at_79": [
+      6
+    ]
+  },
+  "Cox_log_Wald": {
+    "all_tables": {
+      "S8": {
+        "assessable_intervals_n": 21,
+        "incompatible_with_geometric_center_after_rounding": [
+          {
+            "variable": "RB1-Mono",
+            "fit": "multivariate",
+            "printed_HR": 1.33,
+            "printed_CI": [
+              0.78,
+              2.82
+            ],
+            "printed_P": "0.301",
+            "HR_rounding_range": [
+              1.325,
+              1.335
+            ],
+            "CI_log_Wald_geometric_center_at_printed_values": 1.4831048513169929,
+            "all_CI_log_Wald_geometric_centers_over_rounding_box": [
+              1.4770324979498588,
+              1.4891692314844545
+            ],
+            "HR_P_implied_Wald_interval_using_rounded_values": [
+              0.7747304555185606,
+              2.283245724238373
+            ]
+          }
+        ]
+      },
+      "S9": {
+        "assessable_intervals_n": 20,
+        "incompatible_with_geometric_center_after_rounding": [
+          {
+            "variable": "RB1-Mono",
+            "fit": "univariate",
+            "printed_HR": 1.09,
+            "printed_CI": [
+              0.75,
+              1.41
+            ],
+            "printed_P": "0.638",
+            "HR_rounding_range": [
+              1.085,
+              1.095
+            ],
+            "CI_log_Wald_geometric_center_at_printed_values": 1.0283481900601565,
+            "all_CI_log_Wald_geometric_centers_over_rounding_box": [
+              1.023095792191523,
+              1.03359808436355
+            ],
+            "HR_P_implied_Wald_interval_using_rounded_values": [
+              0.7612282481993989,
+              1.5607670929321384
+            ]
+          }
+        ]
+      },
+      "S10": {
+        "assessable_intervals_n": 23,
+        "incompatible_with_geometric_center_after_rounding": []
+      },
+      "S11": {
+        "assessable_intervals_n": 21,
+        "incompatible_with_geometric_center_after_rounding": []
+      }
+    },
+    "abstract_and_S8_RB1_Bi_positive_control": {
+      "HR": 3.32,
+      "CI": [
+        1.93,
+        5.72
+      ],
+      "geometric_center": 3.322589351695451
+    }
+  },
+  "controls": {
+    "matching_score_weights_synthetic_positive": {
+      "ROC": 0.4375,
+      "TPR": 0.25,
+      "TNR": 0.25,
+      "bound": 0.0625
+    },
+    "matching_shifted_weights_synthetic_positive": {
+      "ROC": 0.9375,
+      "TPR": 0.75,
+      "TNR": 0.75,
+      "bound": 0.5625
+    },
+    "mixed_weight_compatible_explanation_example": {
+      "unweighted_ROC": 0.4375,
+      "weighted_threshold_product": 0.5625
+    }
+  }
+}
