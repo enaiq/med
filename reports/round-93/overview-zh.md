@@ -6,6 +6,7 @@
 | --- | --- |
 | [华氏巨球蛋白血症检测口径](wm-lineage/report-zh.md) | 复测子组阳性数、原表检验与多中心应答定义。 |
 | [TMEM9 临床验证](tmem9-clinical-pet-denominators/REPORT.md) | 两份 PET 表的分母反向及 ROC 图注的性别口径。 |
+| [帕金森病痴呆 EXPRESS](rivastigmine-express/report-zh.md) | 指南引文、原刊分类舍入和监管病例数。 |
 
 ## 证据边界
 
