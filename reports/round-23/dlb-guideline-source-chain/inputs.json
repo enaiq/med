@@ -1,0 +1,44 @@
+{
+  "classification": {
+    "core_count_range": [0, 4], "indicative_positive_count_range": [0, 3],
+    "publications": {
+      "2017_mckeith_table_1": {"probable": [[2, 4, 0, 3], [1, 1, 1, 3]], "possible": [[1, 1, 0, 0], [0, 0, 1, 3]]},
+      "2021_chin_j_geriatr_table_2": {"probable": [[2, 4, 0, 3], [1, 1, 1, 3]], "possible": [[1, 1, 1, 3], [0, 0, 1, 3]]},
+      "2025_chin_j_neurol_p110": {"probable": [[2, 4, 0, 3], [1, 1, 1, 3]], "possible": [[1, 1, 1, 3], [0, 0, 1, 3]]},
+      "2026_chin_j_contemp_neurol_neurosurg_table_2_2017_row": {"probable": [[2, 4, 0, 3], [1, 1, 1, 3]], "possible": [[1, 1, 0, 0], [0, 0, 1, 3]]}
+    }
+  },
+  "ferman_2011": {
+    "reference_positive": 98, "reference_negative": 136,
+    "adjusted_3_core_or_range_reported": ["1.83", "2.29"],
+    "adjusted_rbd_or_fold_approximate_reported": 6,
+    "rbd_history_by_pathology": [74, 5],
+    "published_whole_pct_pairs": [
+      {"name":"two_of_three_clinical_core", "sensitivity": "85", "specificity":"73"},
+      {"name":"two_of_four_clinical_core_including_rbd", "sensitivity": "88", "specificity":"73"},
+      {"name":"rbd_or_two_of_four_clinical_core", "sensitivity":"90", "specificity":"73"},
+      {"name":"two_of_vh_parkinsonism_rbd", "sensitivity":"83", "specificity":"85"}
+    ]
+  },
+  "mccleery_2015": {
+    "ref_standard": "autopsy, same included UK study, delayed verification",
+    "sets": [
+      {"name":"A_selected_clinical_DLB_and_AD_semiquantitative", "n":22, "reference_positive":9, "sensitivity":"100", "specificity":"92"},
+      {"name":"A_selected_clinical_DLB_and_AD_visual", "n":19, "reference_positive":7, "sensitivity":"86", "specificity":"83"},
+      {"name":"B_suspected_DLB_only_semiquantitative", "n":15, "reference_positive":8, "sensitivity":"100", "specificity":"100"},
+      {"name":"B_suspected_DLB_only_visual", "n":13, "reference_positive":6, "sensitivity":"83", "specificity":"71"}
+    ]
+  },
+  "mckeith_2007": {
+    "modality": "123I-FP-CIT SPECT", "readers": 3, "clinical_panel": true,
+    "total": 326, "probable":94, "possible":57, "non_dlb_dementia":147, "without_panel_diagnosis":28,
+    "published_average_sensitivity_pct": "77.7", "published_average_specificity_pct": "90.4",
+    "cn2026_p797_label": "DAT-PET", "cn2026_p798_label": "DAT-SPECT", "same_citation":20
+  },
+  "yue_2016_ji_county": {
+    "total":5542, "overall_pct":"1.05", "among_dementia_pct":"10.10",
+    "symptom_pct": ["60.34", "68.97", "63.79"],
+    "cn2020_sex_ratio_label":"male percent/female percent", "cn2020_sex_ratio":"1.34", "cn2020_component_pct":["51.70","48.30"],
+    "chiu_2023_table_1": {"dlb_cases":[30,28], "sex_specific_all_pct":["1.22","0.91"], "sex_specific_dementia_pct":["15.15","7.45"]}
+  }
+}
