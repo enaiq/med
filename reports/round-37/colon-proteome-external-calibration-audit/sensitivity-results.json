@@ -1,0 +1,180 @@
+{
+  "blind_to_measured_abundance_AUC_DeLong95": {
+    "clinical_only": {
+      "SAHZU": [
+        0.707125944,
+        0.63019713,
+        0.784054759
+      ],
+      "XJH": [
+        0.786266925,
+        0.660939399,
+        0.91159445
+      ]
+    },
+    "clinical_plus_nine_binary_detection_indicators": {
+      "SAHZU": [
+        0.876761754,
+        0.828008384,
+        0.925515125
+      ],
+      "XJH": [
+        0.773694391,
+        0.605124508,
+        0.942264273
+      ]
+    },
+    "nine_binary_detection_indicators": {
+      "SAHZU": [
+        0.795410982,
+        0.729788386,
+        0.861033578
+      ],
+      "XJH": [
+        0.722437137,
+        0.550281011,
+        0.894593263
+      ]
+    },
+    "number_detected_of_nine": {
+      "SAHZU": [
+        0.711297779,
+        0.635063256,
+        0.787532301
+      ],
+      "XJH": [
+        0.66827853,
+        0.48320803,
+        0.85334903
+      ]
+    },
+    "total_proteins_detected": {
+      "SAHZU": [
+        0.594711918,
+        0.506238748,
+        0.683185088
+      ],
+      "XJH": [
+        0.557059961,
+        0.345636921,
+        0.768483002
+      ]
+    }
+  },
+  "cohort_endpoint_counts": {
+    "SAHZU": {
+      "early_time_y_yes": 12,
+      "known_yes_if_day_column_is_observation_length": 169,
+      "paper_labels": 181
+    },
+    "XJH": {
+      "early_time_y_yes": 0,
+      "known_yes_if_day_column_is_observation_length": 47,
+      "paper_labels": 47
+    }
+  },
+  "detection_count_by_published_label": {
+    "SAHZU": {
+      "ALR": {
+        "No": 27,
+        "Yes": 52
+      },
+      "ARH40": {
+        "No": 29,
+        "Yes": 59
+      },
+      "ENOG": {
+        "No": 49,
+        "Yes": 179
+      },
+      "FYCO1": {
+        "No": 38,
+        "Yes": 99
+      },
+      "MTMR5": {
+        "No": 2,
+        "Yes": 35
+      },
+      "NPC2": {
+        "No": 34,
+        "Yes": 83
+      },
+      "PDP1": {
+        "No": 49,
+        "Yes": 161
+      },
+      "RIMC1": {
+        "No": 35,
+        "Yes": 82
+      },
+      "STXB1": {
+        "No": 37,
+        "Yes": 113
+      }
+    },
+    "XJH": {
+      "ALR": {
+        "No": 5,
+        "Yes": 11
+      },
+      "ARH40": {
+        "No": 10,
+        "Yes": 25
+      },
+      "ENOG": {
+        "No": 11,
+        "Yes": 47
+      },
+      "FYCO1": {
+        "No": 7,
+        "Yes": 42
+      },
+      "MTMR5": {
+        "No": 10,
+        "Yes": 46
+      },
+      "NPC2": {
+        "No": 9,
+        "Yes": 33
+      },
+      "PDP1": {
+        "No": 9,
+        "Yes": 28
+      },
+      "RIMC1": {
+        "No": 11,
+        "Yes": 41
+      },
+      "STXB1": {
+        "No": 10,
+        "Yes": 34
+      }
+    }
+  },
+  "detections": {
+    "SAHZU": {
+      "N": 230,
+      "all_nine_detected": 4,
+      "all_nine_detected_y_no": 1,
+      "all_nine_detected_y_yes": 3,
+      "at_least_eight_detected": 23,
+      "missing_any_of_nine": 226
+    },
+    "XJH": {
+      "N": 58,
+      "all_nine_detected": 7,
+      "all_nine_detected_y_no": 3,
+      "all_nine_detected_y_yes": 4,
+      "at_least_eight_detected": 19,
+      "missing_any_of_nine": 51
+    }
+  },
+  "fixed_clinical_ranking_endpoint_sensitivity": {
+    "all_early_yes_reclassified_negative_auc": 0.638713745,
+    "all_early_yes_retain_published_labels_auc": 0.707125944,
+    "assignments": 4096,
+    "exclude_12_early_yes_from_test_only": 0.69913054,
+    "max_auc_over_assignments": 0.713878848,
+    "min_auc_over_assignments": 0.629260225
+  }
+}
