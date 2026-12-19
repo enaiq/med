@@ -6,6 +6,7 @@
 | --- | --- |
 | [前列腺切片分级的 AUC 与验证分母](panda-gleason-figures-folds/report-zh.md) | 六格 AUC 均值及 SD 两模型相同，混淆矩阵却不同；五折边界、病理标签字段及同名引文逐项核查。 |
 | [结肠癌术后 ctDNA 转引与五年结果](dynamic-ctdna/report-zh.md) | GALAXY 两版的 HR 人群、方向及时间分开；DYNAMIC 图表风险比与德国 CIRCULATE 事件数各有对应口径。 |
+| [膀胱癌竞争风险基准复核](gpb-gse5479-competing-risk/REPORT.md) | 模拟表的入选数、AUC 原矢量和刊式分别复算；下游复现包事件编码与拆分对照原文。 |
 
 ## 证据边界
 
