@@ -1,0 +1,340 @@
+{
+  "shen": {
+    "going_from_eligible_to_randomized_pct": 27.9590852879,
+    "registry_lead_or_lag_days": 566,
+    "visits_by_arm": [
+      6985,
+      7296,
+      6930
+    ],
+    "detected_ca_by_arm": [
+      5,
+      11,
+      14
+    ],
+    "screening_yield_per_1000_exam": [
+      0.7158196135,
+      1.5076754386,
+      2.0202020202
+    ],
+    "printed_joint_rounds_per_1000": [
+      2.18,
+      1.19
+    ],
+    "recomputed_joint_rounds_per_1000": [
+      2.176541717,
+      1.7889087657
+    ],
+    "joint_second_decline_relative_from_first_pct": 17.8095806003,
+    "same_decline_from_rounded_printed_pct": 45.4128440367,
+    "all_three_yield_pearson": {
+      "chi_square": 4.2592127562,
+      "df": 2,
+      "p": 0.11888408
+    },
+    "single_arm_yield_pearson": {
+      "chi_square": 1.9994489861,
+      "df": 1,
+      "p": 0.1573564014
+    },
+    "single_arm_yield_fisher": 0.2115951952,
+    "mam_vs_joint_yield_pearson": {
+      "chi_square": 4.340595485,
+      "df": 1,
+      "p": 0.0372139056
+    },
+    "us_vs_joint_yield_pearson": {
+      "chi_square": 0.5321998125,
+      "df": 1,
+      "p": 0.4656834782
+    },
+    "joint_discordance_malignant": [
+      [
+        8,
+        0
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "joint_discordance_benign": [
+      [
+        0,
+        3
+      ],
+      [
+        6,
+        6907
+      ]
+    ],
+    "joint_arm_sensitivity_mam_us_pct": [
+      804.8289738431,
+      1408.4507042254
+    ],
+    "joint_arm_specificity_mam_us_pct": [
+      99.956622325,
+      99.9132446501
+    ],
+    "joint_arm_sensitivity_McNemar": {
+      "discordant": [
+        6,
+        0
+      ],
+      "continuity_corrected_chi_sq": 4.1666666667,
+      "continuity_corrected_p": 0.0412268333,
+      "exact_two_sided_p": 0.03125
+    },
+    "joint_arm_specificity_McNemar": {
+      "discordant": [
+        6,
+        3
+      ],
+      "continuity_corrected_chi_sq": 0.4444444444,
+      "continuity_corrected_p": 0.5049850751,
+      "exact_two_sided_p": 0.5078125
+    },
+    "joint_arm_positive_predictive_mam_us_pct": [
+      72.7272727273,
+      70.0
+    ],
+    "classification_accuracy_at_frozen_binary_threshold_pct": [
+      100.0579153314,
+      100.1012867728
+    ],
+    "rank_auc_mam_us": [
+      0.766,
+      0.999
+    ],
+    "total_RMB_by_round_by_arm": [
+      [
+        852280,
+        315836,
+        1138590
+      ],
+      [
+        575460,
+        230868,
+        769430
+      ]
+    ],
+    "charges_per_detected_case_RMB": [
+      285548.0,
+      49700.3636363636,
+      136287.1428571429
+    ],
+    "RMB_cost_per_detected_case_mam_over_us": 5.7453905587
+  },
+  "berg": {
+    "detected_ca_invasive_composition_us_mam_pct": [
+      91.3793103448,
+      69.4915254237
+    ],
+    "among_all_89_invasive_detected_by_each_us_mam_pct": [
+      59.5505617978,
+      46.0674157303
+    ],
+    "detected_invasive_per_1000_paired_visits": [
+      7.0921985816,
+      5.4864177706
+    ],
+    "all_detected_per_1000_paired_visits": [
+      7.7612739194,
+      7.895088987
+    ]
+  },
+  "ding": {
+    "four_row_counts_and_sensitivity": [
+      [
+        "Ji",
+        11236,
+        54,
+        57.4,
+        79.6,
+        92.6
+      ],
+      [
+        "Dong",
+        31918,
+        99,
+        61.6,
+        84.8,
+        94.9
+      ],
+      [
+        "Shen",
+        4135,
+        14,
+        100,
+        57.1,
+        100
+      ],
+      [
+        "Li",
+        5296,
+        3002,
+        97.9,
+        96.2,
+        99.4
+      ]
+    ],
+    "CBM_labelled_Li_cancer_fraction_pct": 56.6842900302,
+    "Li_original_cancer_fraction_pct": 43.3157099698,
+    "Li_integer_screen_metrics_check": {
+      "2294": {
+        "ultrasound": {
+          "solutions_count": 6,
+          "tp_tn_fp_fn": [
+            [
+              2245,
+              1491,
+              1511,
+              49
+            ],
+            [
+              2245,
+              1492,
+              1510,
+              49
+            ],
+            [
+              2245,
+              1493,
+              1509,
+              49
+            ],
+            [
+              2246,
+              1491,
+              1511,
+              48
+            ],
+            [
+              2246,
+              1492,
+              1510,
+              48
+            ],
+            [
+              2246,
+              1493,
+              1509,
+              48
+            ]
+          ],
+          "implied_prevalence_pct_range": [
+            43.2321083381,
+            43.4081423195
+          ]
+        },
+        "mammography": {
+          "solutions_count": 5,
+          "tp_tn_fp_fn": [
+            [
+              2206,
+              1176,
+              1826,
+              88
+            ],
+            [
+              2206,
+              1177,
+              1825,
+              88
+            ],
+            [
+              2206,
+              1178,
+              1824,
+              88
+            ],
+            [
+              2207,
+              1176,
+              1826,
+              87
+            ],
+            [
+              2207,
+              1177,
+              1825,
+              87
+            ]
+          ],
+          "implied_prevalence_pct_range": [
+            43.2012999476,
+            43.3662660718
+          ]
+        },
+        "combined": {
+          "solutions_count": 3,
+          "tp_tn_fp_fn": [
+            [
+              2280,
+              745,
+              2257,
+              14
+            ],
+            [
+              2281,
+              744,
+              2258,
+              13
+            ],
+            [
+              2281,
+              745,
+              2257,
+              13
+            ]
+          ],
+          "implied_prevalence_pct_range": [
+            43.2865653934,
+            43.4421746556
+          ]
+        }
+      },
+      "3002": {
+        "ultrasound": {
+          "solutions_count": 0,
+          "tp_tn_fp_fn": [],
+          "implied_prevalence_pct_range": [
+            43.2321083381,
+            43.4081423195
+          ]
+        },
+        "mammography": {
+          "solutions_count": 0,
+          "tp_tn_fp_fn": [],
+          "implied_prevalence_pct_range": [
+            43.2012999476,
+            43.3662660718
+          ]
+        },
+        "combined": {
+          "solutions_count": 0,
+          "tp_tn_fp_fn": [],
+          "implied_prevalence_pct_range": [
+            43.2865653934,
+            43.4421746556
+          ]
+        }
+      }
+    },
+    "shen_initial_unique_and_two_round_exam_counts": [
+      4135,
+      6930
+    ],
+    "conditional_shen_combined_any_test_ppv_pct": 60.8695652174,
+    "Ji_cases_sensitivity_reconstruction_pct": [
+      57.4074074074,
+      79.6296296296,
+      92.5925925926
+    ],
+    "Dong_cases_sensitivity_reconstruction_pct": [
+      61.6161616162,
+      84.8484848485,
+      94.9494949495
+    ]
+  }
+}
