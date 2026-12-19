@@ -8,6 +8,7 @@
 | [抑郁、日常生活能力与痴呆](depression-adl-dementia/report-zh.md) | 国内原刊正文 18 项交互统计与粗模型相符，与所列调整结果不同；另核国内引文。 |
 | [林奇综合征 CAPP2](lynch-capp2-evidence/report-zh.md) | 原附表给出低于 45 岁的保守下界；复核国内转载的终点、分析集和药物归属。 |
 | [Golub 白血病基准](golub-benchmark-provenance/REPORT.md) | 核实国内原刊先用全样本标签预筛；改为训练集后，两种筛法各更换 281、269 个探针。 |
+| [结肠癌肝转移模块](foxc1-crlm-figure-and-expression-audit/report-zh.md) | 同图十四格锁定 28 条组织分母；一格 P 与相关系数不相容，另核图文组别。 |
 
 ## 证据边界
 

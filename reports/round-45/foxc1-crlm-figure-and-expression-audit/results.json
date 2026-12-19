@@ -1,0 +1,178 @@
+{
+  "Fig_2A": {
+    "PMCC_P_range_possible_from_rounded_r_at_28": [
+      0.8201311972761857,
+      0.8596555493018273
+    ],
+    "PMCC_at_printed_r_28": 0.8398458699403789,
+    "PMCC_p_range_from_other_two_p_and_onehot_identity_28": [
+      0.8425857524911154,
+      0.8436634474684449
+    ],
+    "PMCC_signed_r_range_from_other_two_p_and_onehot_identity_28": [
+      -0.039307082745501355,
+      -0.03903465801498594
+    ],
+    "PMCC_signed_r_range_implied_by_rounded_p_at_28": [
+      -0.014281381053289485,
+      -0.014032614049564131
+    ],
+    "allowed_n_search": [
+      3,
+      5000
+    ],
+    "common_n_of_14": [
+      28
+    ],
+    "compatible_cells": 14,
+    "compatible_n_range_by_cell": {
+      "1:LMCC": [
+        28,
+        28
+      ],
+      "1:PMCC": [
+        5,
+        6
+      ],
+      "1:PNMCC": [
+        28,
+        28
+      ],
+      "2:LMCC": [
+        28,
+        29
+      ],
+      "2:PMCC": [
+        27,
+        28
+      ],
+      "2:PNMCC": [
+        28,
+        28
+      ],
+      "3:LMCC": [
+        28,
+        28
+      ],
+      "3:PMCC": [
+        28,
+        28
+      ],
+      "3:PNMCC": [
+        18,
+        44
+      ],
+      "4:LMCC": [
+        28,
+        28
+      ],
+      "4:PMCC": [
+        28,
+        30
+      ],
+      "4:PNMCC": [
+        28,
+        28
+      ],
+      "5:LMCC": [
+        28,
+        29
+      ],
+      "5:PMCC": [
+        28,
+        28
+      ],
+      "5:PNMCC": [
+        28,
+        28
+      ]
+    },
+    "figure7A_roles": {
+      "absolute_difference": 0.63,
+      "plot_high": "NC-siRNA",
+      "plot_low": "FOXC1-siRNA",
+      "prose_high": "FOXC1-siRNA",
+      "prose_low": "negative control",
+      "published_means": [
+        1.04,
+        0.41
+      ]
+    },
+    "inspected_cells": 15,
+    "n": 28,
+    "published_abs_t_and_two_sided_p_at_df4": [
+      {
+        "p_printed": 0.002,
+        "p_two_sided": 0.002137816058440514,
+        "statistic": "Fig7A",
+        "t": 7.047
+      },
+      {
+        "p_printed": 0.023,
+        "p_two_sided": 0.022920912419540616,
+        "statistic": "Fig7B",
+        "t": 3.592
+      },
+      {
+        "p_printed": 0.035,
+        "p_two_sided": 0.03542380693658733,
+        "statistic": "Fig8A",
+        "t": 3.123
+      },
+      {
+        "p_printed": 0.043,
+        "p_two_sided": 0.0425584121896113,
+        "statistic": "Fig8B",
+        "t": 2.936
+      }
+    ]
+  },
+  "GEO": {
+    "donors_by_published_design": 19,
+    "expression_units": "log2 RMA signal",
+    "foxc1_probe": "TC06000012.hg.1",
+    "group_summary": {
+      "LMCC": {
+        "mean": 3.530662222222222,
+        "n": 9,
+        "sample_sd": 0.10173325449155955
+      },
+      "PMCC": {
+        "mean": 3.5059988888888887,
+        "n": 9,
+        "sample_sd": 0.11759523134936681
+      },
+      "PNMCC": {
+        "mean": 3.4988750000000004,
+        "n": 10,
+        "sample_sd": 0.08976911721497298
+      }
+    },
+    "groups": {
+      "LMCC": 9,
+      "PMCC": 9,
+      "PNMCC": 10
+    },
+    "matched_pairs_by_published_design": 9,
+    "matching_numeric_suffixes_positive_identity_check": 8,
+    "organ_counts": {
+      "LMCC/liver": 9,
+      "PMCC/colon": 9,
+      "PNMCC/colon": 10
+    },
+    "platform": "GPL17586",
+    "rows": 67528,
+    "samples": 28,
+    "sha256": "7cbcaa06ef8f46eb2d21ea7aefa050714219d517a5cd714421a4b38b9388786c",
+    "two_distinct_donor_group_contrasts": {
+      "LMCC-PNMCC": {
+        "delta": 0.03178722222222152,
+        "welch_two_sided_p": 0.48258008069348546
+      },
+      "PMCC-PNMCC": {
+        "delta": 0.0071238888888882634,
+        "welch_two_sided_p": 0.8849470506907632
+      }
+    }
+  }
+}
