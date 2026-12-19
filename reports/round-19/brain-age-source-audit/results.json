@@ -1,0 +1,502 @@
+{
+  "S1": {
+    "computed_overall_sd_if_input_sds_are_population": 21.105502960849325,
+    "computed_overall_sd_if_input_sds_are_sample": 21.094647340076012,
+    "computed_weighted_age_mean": 45.247513674788664,
+    "computed_weighted_age_possible_rounding_interval": [
+      45.233204873197415,
+      45.26182247637991
+    ],
+    "counts_by_sex_over_site_rows": [
+      862,
+      1147
+    ],
+    "population_sd_lower_bound_from_between_groups_only_allowing_printed_rounding": 12.744000425522978,
+    "reported_total": [
+      2011,
+      "37.12",
+      "12.34",
+      "5–94",
+      "1,016/985"
+    ],
+    "rows_without_two_reported_sex_counts": [
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "table_rows_group_means_and_sds": [
+      [
+        "Southwest University Adult Lifespan Dataset (SALD)",
+        489,
+        "45.03",
+        "7.08",
+        "19–80",
+        "186/303"
+      ],
+      [
+        "Citigroup Biomedical Imaging Center (CBIC)",
+        228,
+        "10.84",
+        "3.78",
+        "5–21",
+        "149/79"
+      ],
+      [
+        "Australian Imaging Biomarkers and Lifestyle (AIBL)",
+        315,
+        "54.62",
+        "20.06",
+        "20–89",
+        "117/198"
+      ],
+      [
+        "Information eXtraction from Images (IXI)",
+        563,
+        "48.62",
+        "16.49",
+        "20–86",
+        "250/311"
+      ],
+      [
+        "Open Access Series of Imaging Studies (OASIS)",
+        416,
+        "52.7",
+        "25.05",
+        "18–94",
+        "160/256"
+      ]
+    ]
+  },
+  "oasis": {
+    "MR1_CDR_positive": {
+      "age_mean": 76.76,
+      "age_range": [
+        62,
+        96
+      ],
+      "age_sd_population": 7.083953698324121,
+      "age_sd_sample": 7.119641348361091,
+      "cdr_counts": {
+        "0.5": 70,
+        "1": 28,
+        "2": 2
+      },
+      "cdr_positive": 100,
+      "distinct_subject_ids": 100,
+      "gender_counts": {
+        "F": 59,
+        "M": 41
+      },
+      "records": 100
+    },
+    "MR1_CDR_zero_or_blank": {
+      "age_mean": 45.08860759493671,
+      "age_range": [
+        18,
+        94
+      ],
+      "age_sd_population": 23.8580665303695,
+      "age_sd_sample": 23.895906469342425,
+      "cdr_counts": {
+        "0": 135,
+        "blank": 181
+      },
+      "cdr_positive": 0,
+      "distinct_subject_ids": 316,
+      "gender_counts": {
+        "F": 197,
+        "M": 119
+      },
+      "records": 316
+    },
+    "MR1_age_at_most_94": {
+      "age_mean": 52.59759036144578,
+      "age_range": [
+        18,
+        94
+      ],
+      "age_sd_population": 24.99174791952656,
+      "age_sd_sample": 25.021912985327834,
+      "cdr_counts": {
+        "0": 135,
+        "0.5": 70,
+        "1": 27,
+        "2": 2,
+        "blank": 181
+      },
+      "cdr_positive": 99,
+      "distinct_subject_ids": 415,
+      "gender_counts": {
+        "F": 255,
+        "M": 160
+      },
+      "records": 415
+    },
+    "all_worksheet_visits": {
+      "age_mean": 51.357798165137616,
+      "age_range": [
+        18,
+        96
+      ],
+      "age_sd_population": 25.240866432656176,
+      "age_sd_sample": 25.269862268101587,
+      "cdr_counts": {
+        "0": 135,
+        "0.5": 70,
+        "1": 28,
+        "2": 2,
+        "blank": 201
+      },
+      "cdr_positive": 100,
+      "distinct_subject_ids": 416,
+      "gender_counts": {
+        "F": 268,
+        "M": 168
+      },
+      "records": 436
+    },
+    "first_MR1_per_unique_person": {
+      "age_mean": 52.70192307692308,
+      "age_range": [
+        18,
+        96
+      ],
+      "age_sd_population": 25.052015045505556,
+      "age_sd_sample": 25.08218003541575,
+      "cdr_counts": {
+        "0": 135,
+        "0.5": 70,
+        "1": 28,
+        "2": 2,
+        "blank": 181
+      },
+      "cdr_positive": 100,
+      "distinct_subject_ids": 416,
+      "gender_counts": {
+        "F": 256,
+        "M": 160
+      },
+      "records": 416
+    }
+  },
+  "public_code": {
+    "archives_common_files_byte_equal_count": 27,
+    "changed_files": [
+      "SACN/data/example.csv"
+    ],
+    "hashed_source_modules": {
+      "disorder_clssification.py": "6d171e1518819745361ccaa8266f6c3c1ed31f56b3006aa9a380fbf2b07ba10f",
+      "fune_tune.py": "f75d05fa32ecb1f737fdd9c5ab89427a743e27efdd0a9743d7beacd103d05c4d",
+      "main.py": "eb253ba57c54e3d789a71ecad61a89aa499dab74e35574c4be6cdb23a56d055f",
+      "train_c.py": "16107a9f6099052dc82f1c42e2fd807145b4cd4a336fcf374d03be0806a412a6",
+      "utiles.py": "5015dee0345a4ab335c037365b3dc06675be293c64b03396ff70a7b72c7e90f7"
+    },
+    "loss_function_lines": [
+      22,
+      65
+    ],
+    "outer_split_line": 72,
+    "public_ad_roc_script": {
+      "entrypoint_requested_folds": 10,
+      "evaluative_fold_loop_lines": [
+        33,
+        42
+      ],
+      "hyperparameter_search_fit_all_rows_lines": [
+        20,
+        25
+      ]
+    },
+    "public_cli_gender_replay": {
+      "Domain_AD": {
+        "default_changed_gender_loss_by_3": 0.0,
+        "default_changed_site_loss_by_4": 4.0,
+        "positive_control_weight_one_half_changed_gender_loss_by_3": 0.0
+      },
+      "Gender_AD": {
+        "default_changed_gender_loss_by_3": 0.0,
+        "default_changed_site_loss_by_4": 0.0,
+        "positive_control_weight_one_half_changed_gender_loss_by_3": 1.5
+      },
+      "SACN": {
+        "default_changed_gender_loss_by_3": 0.0,
+        "default_changed_site_loss_by_4": 4.0,
+        "positive_control_weight_one_half_changed_gender_loss_by_3": 1.5
+      },
+      "base": {
+        "default_changed_gender_loss_by_3": 0.0,
+        "default_changed_site_loss_by_4": 0.0,
+        "positive_control_weight_one_half_changed_gender_loss_by_3": 0.0
+      }
+    },
+    "published_59_row_example_split": {
+      "input": 59,
+      "input_unique_loc": 59,
+      "overlap_id_is_exactly_first_input": true,
+      "overlap_train_val_test_pairwise": [
+        1,
+        0,
+        0
+      ],
+      "sizes_train_val_test": [
+        42,
+        6,
+        13
+      ],
+      "two_prepend_removal_control_overlaps": [
+        0,
+        0,
+        0
+      ],
+      "union_of_unique_loc": 59
+    },
+    "split_function_lines": [
+      19,
+      29
+    ],
+    "synthetic_split_using_the_five_published_group_sizes": {
+      "input": 2011,
+      "input_unique_loc": 2011,
+      "overlap_id_is_exactly_first_input": true,
+      "overlap_train_val_test_pairwise": [
+        0,
+        1,
+        0
+      ],
+      "sizes_train_val_test": [
+        1407,
+        206,
+        400
+      ],
+      "two_prepend_removal_control_overlaps": [
+        0,
+        0,
+        0
+      ],
+      "union_of_unique_loc": 2011
+    },
+    "test_mae_axis_line": 246,
+    "test_mae_numpy_axis_typeerror_on_synthetic_finite_float": true,
+    "ukb_3000_row_slice_synthetic": [
+      2400,
+      300,
+      300
+    ],
+    "ukb_paper_epochs": 100,
+    "ukb_paper_split_3000": [
+      2100,
+      300,
+      600
+    ],
+    "ukb_public_cli_epochs": 150,
+    "ukb_validation_scanner_read_from_test_data_line": 52
+  },
+  "s4": {
+    "figure_s4_pdf_sha256": "ef6156baa00847f22ae5db6dc697a5ddc27f27fbe5f7c80ef755fa714f65180c",
+    "fold_aucs_printed": [
+      0.75,
+      0.82,
+      0.84,
+      0.73,
+      0.8
+    ],
+    "max_ddof0_sd_considering_all_32_rounding_vertices": 0.0463033476111609,
+    "max_ddof1_sd_considering_all_32_rounding_vertices": 0.05176871642217914,
+    "mean_of_displayed_folds": 0.7879999999999999,
+    "mean_roc_legend": [
+      0.79,
+      0.04
+    ],
+    "sd_ddof0": 0.041665333311999314,
+    "sd_ddof1": 0.04658325879540846,
+    "text_accuracy": [
+      0.79,
+      0.28
+    ],
+    "text_n_folds": 5
+  },
+  "source_archives": {
+    "article.xml": {
+      "sha256": "c7688a852d0f00c46320a4970c4c68f7311bcf23000d1d2f1b1d7170bb70d7e2",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12996886.1/PMC12996886.1.xml"
+    },
+    "brain-pub.zip": {
+      "sha256": "81e4833b1c9669b06fdd37394baab64edeaa9dd5727d9b4d85661e4d301fffdb",
+      "url": "https://codeload.github.com/ZhaoXM-Lab/BrainAgepredict/zip/922c8591709ff9658cdff294f51eb2e8110b10af"
+    },
+    "brain.zip": {
+      "sha256": "c1e3f76e0896369f17b7a8d930c3d494e36bf5698d093d81efb1fa898ad60030",
+      "url": "https://codeload.github.com/ZhaoXM-Lab/BrainAgepredict/zip/0373e4cf2d7200a246087ba56c04b1ed8b4ff3f8"
+    },
+    "oasis.xlsx": {
+      "sha256": "e603a8fd45e10acd83371291784bcc2d7d4f183e58fc5fae724b3f62753c54d9",
+      "url": "https://sites.wustl.edu/oasisbrains/files/2024/04/oasis_cross-sectional-5708aa0a98d82080.xlsx"
+    },
+    "supp.zip": {
+      "sha256": "7b7c77b802ada713e51114df1cf6ff2188c5cd35a8941826d10f837a878dfcd9",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12996886.1/qzaf064_supplementary_data.zip"
+    }
+  },
+  "source_members_sha256": {
+    "Figure S4.pdf": "ef6156baa00847f22ae5db6dc697a5ddc27f27fbe5f7c80ef755fa714f65180c",
+    "Table S1.xlsx": "213dce14b5d00b6d445f7bfc4312b7adbdee538f5d31ba1abfb78d414ef2cfee",
+    "Table S2.xlsx": "82c2c2230cc689f5e7e01e928200d0b8f92bf338e62cc264df86ede8f3122b10"
+  },
+  "test_table_metrics": {
+    "mismatched_vector_positive_control": {
+      "pcc_from_first": 0.91,
+      "pcc_from_second": 0.9400000000000002,
+      "r2_from_second": 0.88
+    },
+    "same_vector_feasible_control": {
+      "pcc": 0.91,
+      "r2": 0.82
+    },
+    "table_1": [
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.893025,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "Ridge regression",
+        "r2_printed_floor": 0.875,
+        "reported_mae": 6.02,
+        "reported_pcc": 0.94,
+        "reported_r2": 0.88
+      },
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.893025,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "GPR",
+        "r2_printed_floor": 0.875,
+        "reported_mae": 6.03,
+        "reported_pcc": 0.94,
+        "reported_r2": 0.88
+      },
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.893025,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "LASSO regression",
+        "r2_printed_floor": 0.865,
+        "reported_mae": 6.03,
+        "reported_pcc": 0.94,
+        "reported_r2": 0.87
+      },
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.893025,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "Elastic network regression",
+        "r2_printed_floor": 0.875,
+        "reported_mae": 6.04,
+        "reported_pcc": 0.94,
+        "reported_r2": 0.88
+      },
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.874225,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "SVR",
+        "r2_printed_floor": 0.865,
+        "reported_mae": 6.18,
+        "reported_pcc": 0.93,
+        "reported_r2": 0.87
+      },
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.912025,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "3D ResNet",
+        "r2_printed_floor": 0.825,
+        "reported_mae": 5.06,
+        "reported_pcc": 0.95,
+        "reported_r2": 0.83
+      },
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.912025,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "SFCN",
+        "r2_printed_floor": 0.885,
+        "reported_mae": 5.01,
+        "reported_pcc": 0.95,
+        "reported_r2": 0.89
+      },
+      {
+        "incompatible_single_vector": true,
+        "max_pcc_squared_after_rounding": 0.837225,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.1943579172557681,
+        "model": "ACN baseline",
+        "r2_printed_floor": 0.875,
+        "reported_mae": 4.09,
+        "reported_pcc": 0.91,
+        "reported_r2": 0.88
+      },
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.837225,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "ACN baseline + gender",
+        "r2_printed_floor": 0.815,
+        "reported_mae": 4.54,
+        "reported_pcc": 0.91,
+        "reported_r2": 0.82
+      },
+      {
+        "incompatible_single_vector": true,
+        "max_pcc_squared_after_rounding": 0.837225,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.1666583331249896,
+        "model": "ACN baseline + data site",
+        "r2_printed_floor": 0.865,
+        "reported_mae": 4.87,
+        "reported_pcc": 0.91,
+        "reported_r2": 0.87
+      },
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.893025,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "ACN",
+        "r2_printed_floor": 0.885,
+        "reported_mae": 3.75,
+        "reported_pcc": 0.94,
+        "reported_r2": 0.89
+      }
+    ],
+    "table_S2": [
+      {
+        "incompatible_single_vector": false,
+        "max_pcc_squared_after_rounding": 0.893025,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.0,
+        "model": "Encoder + KL loss",
+        "r2_printed_floor": 0.885,
+        "reported_mae": 5.18,
+        "reported_pcc": 0.94,
+        "reported_r2": 0.89
+      },
+      {
+        "incompatible_single_vector": true,
+        "max_pcc_squared_after_rounding": 0.837225,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.1943579172557681,
+        "model": "Encoder + MAE loss",
+        "r2_printed_floor": 0.875,
+        "reported_mae": 4.22,
+        "reported_pcc": 0.91,
+        "reported_r2": 0.88
+      },
+      {
+        "incompatible_single_vector": true,
+        "max_pcc_squared_after_rounding": 0.837225,
+        "min_sd_of_per_fold_pearson_if_both_were_same_weight_cv_means": 0.1943579172557681,
+        "model": "Encoder + L1 loss + KL loss",
+        "r2_printed_floor": 0.875,
+        "reported_mae": 4.09,
+        "reported_pcc": 0.91,
+        "reported_r2": 0.88
+      }
+    ]
+  }
+}
