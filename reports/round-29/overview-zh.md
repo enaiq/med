@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [胃癌筛查评分](gastric-screening-score/report-zh.md) | 《Gut》验证表的 AUC 和区间逐格复得推导组；国内五变量表最高 23 分、同页推荐上限 32 分。 |
+| [进行性核上性麻痹影像与眼动](psp-imaging-eye-movement/report-zh.md) | 脑桥面积总列与 6 人子组重复；ROC 图文的敏感度与特异度互置，眼动表的部分子项人数超出总异常。 |
 
 ## 证据边界
 
