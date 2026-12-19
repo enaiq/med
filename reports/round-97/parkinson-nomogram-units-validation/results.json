@@ -1,0 +1,613 @@
+{
+  "arithmetic_controls": {
+    "one_sided_moment_bound_attained": 2.0,
+    "positive_unit_conversion_preserves_ranks": true
+  },
+  "chengdu_2026": {
+    "cholesterol_printed_t_p": {
+      "p": 0.819,
+      "t": -0.102,
+      "two_sided_t_df105": 0.9189512109573426
+    },
+    "cohort": {
+      "PDCI": 51,
+      "PDNC": 56,
+      "classification": "retrospective contemporaneous status; internally bootstrapped",
+      "positive_rule": "score < 24",
+      "scale": "MMSE",
+      "site": "Chengdu Third People's Hospital"
+    },
+    "same_pool_positive_controls": {
+      "SNH_AUC": 0.7009803921568627,
+      "SNH_AUC_fraction": "143/204",
+      "SNH_Pearson_chi2": 20.219187101540044,
+      "SNH_Pearson_p": 6.9056814187799724e-06,
+      "SNH_counts_positive_group_then_negative_group": [
+        [
+          46,
+          5
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "joint_AUC_printed": 0.869,
+      "joint_cutoff": 0.41,
+      "max_false_positives_for_positive_empirical_net_benefit_at_pt_0_988": 0,
+      "maximum_possible_TP_at_pt_0_988": 51,
+      "net_benefit_if_empirical_unweighted_DCA_at_same_point": 0.3109456676698875,
+      "penalty_weight_one_false_positive_pt_0_988": 82.33333333333326,
+      "unique_threshold_confusion_counts": {
+        "FN": 8,
+        "FP": 14,
+        "TN": 42,
+        "TP": 43
+      },
+      "youden": 0.5931372549019608
+    },
+    "uric_acid_figure1": {
+      "OR_over_equal_increase_if_beta_is_per_umol_L": 5.072157192782827e-13,
+      "at_least_above_axis": 100,
+      "bound_by_group_CI_then_NC": [
+        {
+          "continuous_count_upper": 3.311601983156398,
+          "count_above_lower": 48,
+          "count_at_or_below_upper": 3,
+          "mean_printed": 276.01,
+          "n": 51,
+          "sample_sd_printed": 70.79,
+          "threshold": 10
+        },
+        {
+          "continuous_count_upper": 4.228848655451105,
+          "count_above_lower": 52,
+          "count_at_or_below_upper": 4,
+          "mean_printed": 319.43,
+          "n": 56,
+          "sample_sd_printed": 89.23,
+          "threshold": 10
+        }
+      ],
+      "exp_table3_beta": 0.5210027286033344,
+      "hypothetical_mg_dL_scale_only": {
+        "OR_over_equal_increase": 0.621291057432265,
+        "beta_per_umol_L_if_table3_unit_were_mg_dL": -0.010961667787491594,
+        "means_mg_dL": [
+          4.640383322125084,
+          5.370376597175522
+        ],
+        "umol_L_per_mg_dL": 59.48
+      },
+      "printed_ticks": [
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "printed_unit": "umol/L",
+      "table1_mean_gap": 43.420000000000016,
+      "table3_OR": 0.521,
+      "table3_beta": -0.652
+    }
+  },
+  "inputs": "transcribed aggregate source cells only; read sources.json for locator and PDF",
+  "ruijin_2023": {
+    "CER": {
+      "abstract_and_section2_3_threshold": "CER < 20 mg/L",
+      "candidate_tables_count_examined": 22201,
+      "conditional_table1_summary_bound": {
+        "continuous_count_upper": 2.2020625013235824,
+        "count_above_lower": 298,
+        "count_at_or_below_upper": 2,
+        "mean_printed": 195.95,
+        "n": 300,
+        "sample_sd_printed": 15.15,
+        "threshold": 20
+      },
+      "minimum_gap_in_low_count_OR_only": 61,
+      "minimum_gap_in_low_count_Wald_OR_and_CI": 110,
+      "ordinary_binary_complete_data_finite_OR_if_at_most_2_low": [
+        1.0
+      ],
+      "table1_unit": "not printed in CER row",
+      "table2_OR_and_CI": [
+        "2.389",
+        "1.477",
+        "3.866"
+      ],
+      "three_decimal_OR_and_log_wald_95_CI_reconstructions": [
+        {
+          "below_in_PD": 71,
+          "below_in_control": 41,
+          "or": 2.3893176906452607,
+          "pooled_below": 112,
+          "threshold_necessary_band_on_Table_1_scale": [
+            176.34298032355252,
+            207.63279895618146
+          ],
+          "wald95_ci": [
+            1.4765212971897446,
+            3.8664115700166373
+          ],
+          "wald_p": 0.0003899349922671504
+        },
+        {
+          "below_in_PD": 109,
+          "below_in_control": 79,
+          "or": 2.3893176906452607,
+          "pooled_below": 188,
+          "threshold_necessary_band_on_Table_1_scale": [
+            184.26720104381852,
+            215.55701967644745
+          ],
+          "wald95_ci": [
+            1.4765212971897446,
+            3.8664115700166373
+          ],
+          "wald_p": 0.0003899349922671504
+        }
+      ],
+      "three_decimal_OR_reconstructions": [
+        {
+          "below_in_PD": 42,
+          "below_in_control": 21,
+          "or": 2.388888888888889,
+          "pooled_below": 63,
+          "wald95_ci": [
+            1.3337014299680972,
+            4.27891130295429
+          ],
+          "wald_p": 0.0034087131352712138
+        },
+        {
+          "below_in_PD": 71,
+          "below_in_control": 41,
+          "or": 2.3893176906452607,
+          "pooled_below": 112,
+          "wald95_ci": [
+            1.4765212971897446,
+            3.8664115700166373
+          ],
+          "wald_p": 0.0003899349922671504
+        },
+        {
+          "below_in_PD": 86,
+          "below_in_control": 54,
+          "or": 2.388888888888889,
+          "pooled_below": 140,
+          "wald95_ci": [
+            1.501159718613105,
+            3.8015875677300968
+          ],
+          "wald_p": 0.000239010097961753
+        },
+        {
+          "below_in_PD": 96,
+          "below_in_control": 64,
+          "or": 2.388888888888889,
+          "pooled_below": 160,
+          "wald95_ci": [
+            1.501159718613105,
+            3.8015875677300968
+          ],
+          "wald_p": 0.000239010097961753
+        },
+        {
+          "below_in_PD": 109,
+          "below_in_control": 79,
+          "or": 2.3893176906452607,
+          "pooled_below": 188,
+          "wald95_ci": [
+            1.4765212971897446,
+            3.8664115700166373
+          ],
+          "wald_p": 0.0003899349922671504
+        },
+        {
+          "below_in_PD": 129,
+          "below_in_control": 108,
+          "or": 2.388888888888889,
+          "pooled_below": 237,
+          "wald95_ci": [
+            1.3337014299680972,
+            4.27891130295429
+          ],
+          "wald_p": 0.0034087131352712138
+        }
+      ]
+    },
+    "MoCA": {
+      "abstract_and_section1_2_1": "score > 26 defines impairment",
+      "table3_footnote_and_discussion": "score < 26 defines impairment",
+      "value_26": "negative under both printed strict inequalities"
+    },
+    "RBD": {
+      "conditional_OR_yes_vs_no_if_entered_as_numeric_given_printed_codes": 0.5142735277066319,
+      "table3_beta": 0.665,
+      "table3_footnote_prints": {
+        "no": 2,
+        "yes": 1
+      }
+    },
+    "abstract_vs_table3_effects": [
+      {
+        "Wald_p_if_abstract_OR_and_log_CI_same_fit": 1.6254959601680863e-05,
+        "Wald_p_if_table3_OR_and_log_CI_same_fit": 5.1276604021269947e-05,
+        "abstract": [
+          3.987,
+          2.126,
+          7.477,
+          "0.131"
+        ],
+        "same_OR": false,
+        "table3": [
+          3.413,
+          1.884,
+          6.182,
+          "<0.001"
+        ],
+        "variable": "agedness"
+      },
+      {
+        "Wald_p_if_abstract_OR_and_log_CI_same_fit": 0.00040762132321075,
+        "Wald_p_if_table3_OR_and_log_CI_same_fit": 0.0014128565505079156,
+        "abstract": [
+          3.094,
+          1.654,
+          5.787,
+          "<0.001"
+        ],
+        "same_OR": false,
+        "table3": [
+          2.588,
+          1.444,
+          4.642,
+          "<0.001"
+        ],
+        "variable": "cognitive_decline"
+      },
+      {
+        "Wald_p_if_abstract_OR_and_log_CI_same_fit": 0.0018611001657072089,
+        "Wald_p_if_table3_OR_and_log_CI_same_fit": 0.00031897703776052227,
+        "abstract": [
+          2.63,
+          1.43,
+          4.835,
+          "0.002"
+        ],
+        "same_OR": false,
+        "table3": [
+          2.897,
+          1.623,
+          5.169,
+          "<0.001"
+        ],
+        "variable": "constipation"
+      },
+      {
+        "Wald_p_if_abstract_OR_and_log_CI_same_fit": 0.0018011671702775178,
+        "Wald_p_if_table3_OR_and_log_CI_same_fit": 0.024356875261768794,
+        "abstract": [
+          2.71,
+          1.449,
+          5.068,
+          "0.002"
+        ],
+        "same_OR": false,
+        "table3": [
+          1.945,
+          1.09,
+          3.471,
+          "0.024"
+        ],
+        "variable": "RBD"
+      },
+      {
+        "Wald_p_if_abstract_OR_and_log_CI_same_fit": 0.012917603105172527,
+        "Wald_p_if_table3_OR_and_log_CI_same_fit": 0.00885679259231238,
+        "abstract": [
+          2.117,
+          1.172,
+          3.824,
+          "0.013"
+        ],
+        "same_OR": false,
+        "table3": [
+          2.12,
+          1.208,
+          3.722,
+          "0.009"
+        ],
+        "variable": "hyposmia"
+      },
+      {
+        "Wald_p_if_abstract_OR_and_log_CI_same_fit": 2.0203562784649594e-05,
+        "Wald_p_if_table3_OR_and_log_CI_same_fit": 2.0203562784649594e-05,
+        "abstract": [
+          3.356,
+          1.923,
+          5.855,
+          "<0.001"
+        ],
+        "same_OR": true,
+        "table3": [
+          3.356,
+          1.923,
+          5.855,
+          "<0.001"
+        ],
+        "variable": "CER"
+      }
+    ],
+    "cohort": {
+      "AUC_holdout_labelled_external_printed": 0.714,
+      "AUC_internal_printed": 0.729,
+      "enrolment": "2013-06 to 2019-12",
+      "holdout_PD_control": [
+        51,
+        51
+      ],
+      "parent_PD_control": [
+        201,
+        201
+      ],
+      "site": "Ruijin Hospital",
+      "training_PD_control": [
+        150,
+        150
+      ],
+      "validation_label": "same-site same-period outcome-stratified random holdout"
+    },
+    "table1_table2_internal_controls": [
+      {
+        "chi2_pearson": 0.2284367008471847,
+        "p_pearson": 0.6326854217237887,
+        "table1_holdout_yes": 54,
+        "table1_printed_pearson_p": "0.633",
+        "table1_train_yes": 167,
+        "table2_or_ci": [
+          "0.703",
+          "0.445",
+          "1.111"
+        ],
+        "variable": "female",
+        "wald_compatible_contrasts": [
+          {
+            "contrast": "printed_yes_vs_no",
+            "printed_yes_in_PD": 77,
+            "printed_yes_in_control": 90
+          },
+          {
+            "contrast": "printed_no_vs_yes",
+            "printed_yes_in_PD": 90,
+            "printed_yes_in_control": 77
+          }
+        ]
+      },
+      {
+        "chi2_pearson": 1.1783064431409476,
+        "p_pearson": 0.27770103990591544,
+        "table1_holdout_yes": 80,
+        "table1_printed_pearson_p": "0.278",
+        "table1_train_yes": 219,
+        "table2_or_ci": [
+          "2.979",
+          "1.732",
+          "5.122"
+        ],
+        "variable": "agedness",
+        "wald_compatible_contrasts": [
+          {
+            "contrast": "printed_no_vs_yes",
+            "printed_yes_in_PD": 94,
+            "printed_yes_in_control": 125
+          },
+          {
+            "contrast": "printed_yes_vs_no",
+            "printed_yes_in_PD": 125,
+            "printed_yes_in_control": 94
+          }
+        ]
+      },
+      {
+        "chi2_pearson": 1.0312769190463715,
+        "p_pearson": 0.30985894471728137,
+        "table1_holdout_yes": 17,
+        "table1_printed_pearson_p": "0.310",
+        "table1_train_yes": 38,
+        "table2_or_ci": [
+          "1.274",
+          "0.643",
+          "2.523"
+        ],
+        "variable": "diabetes",
+        "wald_compatible_contrasts": [
+          {
+            "contrast": "printed_no_vs_yes",
+            "printed_yes_in_PD": 17,
+            "printed_yes_in_control": 21
+          },
+          {
+            "contrast": "printed_yes_vs_no",
+            "printed_yes_in_PD": 21,
+            "printed_yes_in_control": 17
+          }
+        ]
+      },
+      {
+        "chi2_pearson": 0.04591633477018559,
+        "p_pearson": 0.8303279559186968,
+        "table1_holdout_yes": 73,
+        "table1_printed_pearson_p": "0.830",
+        "table1_train_yes": 218,
+        "table2_or_ci": [
+          "2.280",
+          "1.348",
+          "3.856"
+        ],
+        "variable": "cognitive_decline",
+        "wald_compatible_contrasts": [
+          {
+            "contrast": "printed_no_vs_yes",
+            "printed_yes_in_PD": 97,
+            "printed_yes_in_control": 121
+          },
+          {
+            "contrast": "printed_yes_vs_no",
+            "printed_yes_in_PD": 121,
+            "printed_yes_in_control": 97
+          }
+        ]
+      },
+      {
+        "chi2_pearson": 0.04095069247819685,
+        "p_pearson": 0.8396331280239446,
+        "table1_holdout_yes": 71,
+        "table1_printed_pearson_p": "0.840",
+        "table1_train_yes": 212,
+        "table2_or_ci": [
+          "1.919",
+          "1.156",
+          "3.187"
+        ],
+        "variable": "RBD",
+        "wald_compatible_contrasts": [
+          {
+            "contrast": "printed_no_vs_yes",
+            "printed_yes_in_PD": 96,
+            "printed_yes_in_control": 116
+          },
+          {
+            "contrast": "printed_yes_vs_no",
+            "printed_yes_in_PD": 116,
+            "printed_yes_in_control": 96
+          }
+        ]
+      },
+      {
+        "chi2_pearson": 0.05537237702098383,
+        "p_pearson": 0.8139655270632917,
+        "table1_holdout_yes": 74,
+        "table1_printed_pearson_p": "0.814",
+        "table1_train_yes": 214,
+        "table2_or_ci": [
+          "2.383",
+          "1.418",
+          "4.005"
+        ],
+        "variable": "constipation",
+        "wald_compatible_contrasts": [
+          {
+            "contrast": "printed_no_vs_yes",
+            "printed_yes_in_PD": 94,
+            "printed_yes_in_control": 120
+          },
+          {
+            "contrast": "printed_yes_vs_no",
+            "printed_yes_in_PD": 120,
+            "printed_yes_in_control": 94
+          }
+        ]
+      },
+      {
+        "chi2_pearson": 2.2196792920066577,
+        "p_pearson": 0.13626136228107555,
+        "table1_holdout_yes": 64,
+        "table1_printed_pearson_p": "0.136",
+        "table1_train_yes": 212,
+        "table2_or_ci": [
+          "1.795",
+          "1.083",
+          "2.975"
+        ],
+        "variable": "hyposmia",
+        "wald_compatible_contrasts": [
+          {
+            "contrast": "printed_no_vs_yes",
+            "printed_yes_in_PD": 97,
+            "printed_yes_in_control": 115
+          },
+          {
+            "contrast": "printed_yes_vs_no",
+            "printed_yes_in_PD": 115,
+            "printed_yes_in_control": 97
+          }
+        ]
+      },
+      {
+        "chi2_pearson": 0.5968642476147548,
+        "p_pearson": 0.4397769650027057,
+        "table1_holdout_yes": 16,
+        "table1_printed_pearson_p": "0.440",
+        "table1_train_yes": 38,
+        "table2_or_ci": [
+          "0.785",
+          "0.396",
+          "1.556"
+        ],
+        "variable": "hypertension",
+        "wald_compatible_contrasts": [
+          {
+            "contrast": "printed_yes_vs_no",
+            "printed_yes_in_PD": 17,
+            "printed_yes_in_control": 21
+          },
+          {
+            "contrast": "printed_no_vs_yes",
+            "printed_yes_in_PD": 21,
+            "printed_yes_in_control": 17
+          }
+        ]
+      },
+      {
+        "chi2_pearson": 0.37096018978683615,
+        "p_pearson": 0.5424813471230422,
+        "table1_holdout_yes": 78,
+        "table1_printed_pearson_p": "0.542",
+        "table1_train_yes": 238,
+        "table2_or_ci": [
+          "1.562",
+          "0.890",
+          "2.741"
+        ],
+        "variable": "postural_hypotension",
+        "wald_compatible_contrasts": []
+      },
+      {
+        "chi2_pearson": 0.3223913433708817,
+        "p_pearson": 0.5701740668807642,
+        "table1_holdout_yes": 22,
+        "table1_printed_pearson_p": "0.570",
+        "table1_train_yes": 73,
+        "table2_or_ci": [
+          "1.296",
+          "0.759",
+          "2.211"
+        ],
+        "variable": "smoking",
+        "wald_compatible_contrasts": []
+      },
+      {
+        "chi2_pearson": 0.9361949318513952,
+        "p_pearson": 0.33325833280159667,
+        "table1_holdout_yes": 21,
+        "table1_printed_pearson_p": "0.333",
+        "table1_train_yes": 76,
+        "table2_or_ci": [
+          "0.732",
+          "0.422",
+          "1.268"
+        ],
+        "variable": "drinking",
+        "wald_compatible_contrasts": []
+      }
+    ]
+  }
+}

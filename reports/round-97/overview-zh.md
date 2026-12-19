@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [SYMBAD：痴呆激越试验的分母和转引](symbad-dementia-agitation/report-zh.md) | 中文刊本称每臂102例完成数据，12周实测为79与87；NIHR摘要与两家目录对调了主比较标签。 |
+| [帕金森病列线图：输入尺度与验证队列](parkinson-nomogram-units-validation/REPORT.md) | 瑞金报告的 CER 阈值按同量纲及样本标准差最多容纳2人，所列普通 OR 至少需要63人；所谓外验来自同源随机留出。 |
 
 ## 证据边界
 
