@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [《天津医药》脑膜瘤术后复发列线图](tianjin-meningioma-nomogram/report-zh.md) | 328 人表列模型的预测复发下界为 44.55，实报 41；图 1 点尺与表 2 系数改变假设组合排序，验证曲线读数与正文分开复核。 |
+| [慢粒停药：国内原研究、两版指南与原试验](cml-treatment-free-remission/report-zh.md) | 91 人研究的分层、疗程中位数和再治疗计数存在差异；另核对 274 人随访窗口和指南引用分母。 |
+| [Crenezumab Ⅲ期登记与国内综述](crenezumab-cread-results/report-zh.md) | 欧盟 CREAD2 结果换列比较组，保留点估计和区间；国内综述归并两试验的停试原因。 |
 
 ## 证据边界
 
