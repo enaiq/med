@@ -1,0 +1,167 @@
+{
+  "variant_fingerprint": {
+    "all_pairs_n": 28865,
+    "shared_cohort_singleton_markers_n": 129,
+    "shared_all_missense_count_across_all_pairs_histogram": {
+      "0": 28631,
+      "1": 225,
+      "4": 2,
+      "9": 1,
+      "10": 1,
+      "14": 1,
+      "16": 1,
+      "20": 1,
+      "23": 1,
+      "27": 1
+    },
+    "shared_singleton_count_across_all_pairs_histogram": {
+      "0": 28850,
+      "1": 6,
+      "4": 2,
+      "9": 2,
+      "14": 1,
+      "15": 1,
+      "19": 1,
+      "23": 1,
+      "26": 1
+    },
+    "shared_all_non_candidate_histogram": {
+      "0": 28631,
+      "1": 225
+    },
+    "candidate_n": 9,
+    "candidate_distinct_Liu_records_n": 9,
+    "candidate_distinct_Dong_records_n": 9,
+    "candidate_singleton_counts_histogram": {
+      "4": 2,
+      "9": 2,
+      "14": 1,
+      "15": 1,
+      "19": 1,
+      "23": 1,
+      "26": 1
+    },
+    "Liu_S12_published_total_variant_rows": 6864,
+    "Dong_S1B_published_total_variant_rows": 17005,
+    "Liu_detectable_missense_profile_n": 115,
+    "Dong_detectable_missense_profile_n": 251,
+    "Liu_detectable_normalized_distinct_case_marker_count": 4416,
+    "Dong_detectable_normalized_distinct_case_marker_count": 10833
+  },
+  "unlinked_control": {
+    "pairs": 9,
+    "intact_rekeyed_control_candidates": 1,
+    "noncandidate_singleton_match_max": 1
+  },
+  "candidate_group_followup": {
+    "Liu_T_clinical_case_n": 116,
+    "Dong_clinical_case_n": 262,
+    "Dong_clinical_proteome_yes_n": 214,
+    "Dong_proteome_S1D_case_columns_n": 214,
+    "Dong_S1A_Proteome_Yes_equals_S1D_column_key_set": true,
+    "cross_cohort_candidates_with_Dong_proteome_n": 7,
+    "cross_cohort_candidates_without_Dong_proteome_n": 2,
+    "cross_cohort_candidates_with_Dong_WES_yes_n": 9,
+    "same_sex_n": 9,
+    "same_age_integer_years_n": 8,
+    "age_disagrees_by_one_year_n": 1,
+    "same_HBsAg_n": 8,
+    "bulk_independent_clinical_comparisons": {
+      "AFP": {
+        "numeric_pairs_n": 8,
+        "agree_within_1e_minus_8": 8
+      },
+      "CA19_9": {
+        "numeric_pairs_n": 6,
+        "agree_within_1e_minus_8": 6
+      },
+      "CEA": {
+        "numeric_pairs_n": 8,
+        "agree_within_1e_minus_8": 8
+      },
+      "ALT": {
+        "numeric_pairs_n": 9,
+        "agree_within_1e_minus_8": 6
+      },
+      "albumin": {
+        "numeric_pairs_n": 9,
+        "agree_within_1e_minus_8": 6
+      },
+      "total_bilirubin": {
+        "numeric_pairs_n": 9,
+        "agree_within_1e_minus_8": 6
+      },
+      "GGT": {
+        "numeric_pairs_n": 9,
+        "agree_within_1e_minus_8": 5
+      }
+    },
+    "prespecified_AFP_CA19_9_CEA_numeric_n": 22,
+    "prespecified_AFP_CA19_9_CEA_equal_n": 22,
+    "direct_integer_part_Liu_labels_equals_Dong_labels_n": 0
+  },
+  "evaluation": {
+    "Dong_validation_doi": "10.1016/j.ccell.2021.12.006",
+    "model_classes": [
+      "SVM",
+      "DNN",
+      "RF"
+    ],
+    "model_selected_using_Dong_validation_accuracy_AUC": true,
+    "labels_derived_from_reclustering_Dong_expression_and_alignment": true,
+    "Figure1F_read_from_panel": {
+      "Vali_S1": {
+        "selected_family": "SVM",
+        "ACC": 0.88,
+        "AUC": 0.89
+      },
+      "Vali_S2": {
+        "selected_family": "DNN",
+        "ACC": 0.76,
+        "AUC": 0.88
+      },
+      "Vali_S3": {
+        "selected_family": "DNN",
+        "ACC": 0.77,
+        "AUC": 0.86
+      }
+    }
+  },
+  "OS": {
+    "n_with_times": 116,
+    "n_events": 55,
+    "KM_by_group": {
+      "S1": {
+        "n": 24,
+        "death_events": 6,
+        "observed_followup_max_months": 50.73333,
+        "number_still_at_risk_at_60_month": 0,
+        "KM_median_OS_months": null,
+        "KM_after_final_death_event": 0.7351190476190476
+      },
+      "S2": {
+        "n": 43,
+        "death_events": 30,
+        "observed_followup_max_months": 49.36666,
+        "number_still_at_risk_at_60_month": 0,
+        "KM_median_OS_months": 20.53333,
+        "KM_after_final_death_event": 0.26393503137689184
+      },
+      "S3": {
+        "n": 49,
+        "death_events": 19,
+        "observed_followup_max_months": 57.8,
+        "number_still_at_risk_at_60_month": 0,
+        "KM_median_OS_months": null,
+        "KM_after_final_death_event": 0.5913762695371889
+      }
+    },
+    "logrank_Fig1c": {
+      "chi_square": 20.871118004659003,
+      "degrees_of_freedom": 2,
+      "P": 2.9369348299390546e-05
+    },
+    "S1_reported_prose_median_threshold_months": 60,
+    "S2_reported_prose_median_months": 20.5
+  }
+}
