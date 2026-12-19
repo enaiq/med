@@ -1,0 +1,132 @@
+{
+  "models": {
+    "age": {
+      "exclude_negative_time": {
+        "c_index": 0.6927639383,
+        "coefficients": [
+          0.0322003
+        ],
+        "comparable_pairs": 843,
+        "concordant_pairs": 579,
+        "equal_score_pairs": 10,
+        "events": 17,
+        "n": 59
+      },
+      "negative_time_to_zero": {
+        "c_index": 0.6934306569,
+        "coefficients": [
+          0.0319769
+        ],
+        "comparable_pairs": 959,
+        "concordant_pairs": 659,
+        "equal_score_pairs": 12,
+        "events": 19,
+        "n": 61
+      },
+      "predictor_order": [
+        "Age"
+      ]
+    },
+    "alternate_probe": {
+      "exclude_negative_time": {
+        "c_index": 0.7805456702,
+        "coefficients": [
+          0.03514,
+          -0.6645405,
+          -0.0274735
+        ],
+        "comparable_pairs": 843,
+        "concordant_pairs": 658,
+        "equal_score_pairs": 0,
+        "events": 17,
+        "n": 59
+      },
+      "negative_time_to_zero": {
+        "c_index": 0.7893639208,
+        "coefficients": [
+          0.0351156,
+          -0.7635962,
+          -0.0581497
+        ],
+        "comparable_pairs": 959,
+        "concordant_pairs": 757,
+        "equal_score_pairs": 0,
+        "events": 19,
+        "n": 61
+      },
+      "predictor_order": [
+        "Age",
+        "ILMN_1791759",
+        "ILMN_2108699"
+      ]
+    },
+    "average_probe": {
+      "exclude_negative_time": {
+        "c_index": 0.7841043891,
+        "coefficients": [
+          0.0361916,
+          -0.6786643,
+          -0.2622209
+        ],
+        "comparable_pairs": 843,
+        "concordant_pairs": 661,
+        "equal_score_pairs": 0,
+        "events": 17,
+        "n": 59
+      },
+      "negative_time_to_zero": {
+        "c_index": 0.7904066736,
+        "coefficients": [
+          0.0360669,
+          -0.7772617,
+          -0.333458
+        ],
+        "comparable_pairs": 959,
+        "concordant_pairs": 758,
+        "equal_score_pairs": 0,
+        "events": 19,
+        "n": 61
+      },
+      "predictor_order": [
+        "Age",
+        "ILMN_1791759",
+        "IL2RA_probe_average"
+      ]
+    },
+    "replicating_probe": {
+      "exclude_negative_time": {
+        "c_index": 0.8102016607,
+        "coefficients": [
+          0.0379716,
+          -0.6782851,
+          -0.6879851
+        ],
+        "comparable_pairs": 843,
+        "concordant_pairs": 683,
+        "equal_score_pairs": 0,
+        "events": 17,
+        "n": 59
+      },
+      "negative_time_to_zero": {
+        "c_index": 0.8373305527,
+        "coefficients": [
+          0.0383266,
+          -0.7746997,
+          -0.783462
+        ],
+        "comparable_pairs": 959,
+        "concordant_pairs": 803,
+        "equal_score_pairs": 0,
+        "events": 19,
+        "n": 61
+      },
+      "predictor_order": [
+        "Age",
+        "ILMN_1791759",
+        "ILMN_1683774"
+      ]
+    }
+  },
+  "reported_c_index": 0.84,
+  "source_sha256": "cb7fc78cca717005d6878f105ab3f3be5e740424e761880d30b405d1ead5833f"
+}
