@@ -6,6 +6,7 @@
 | --- | --- |
 | [胃癌筛查评分](gastric-screening-score/report-zh.md) | 《Gut》验证表的 AUC 和区间逐格复得推导组；国内五变量表最高 23 分、同页推荐上限 32 分。 |
 | [进行性核上性麻痹影像与眼动](psp-imaging-eye-movement/report-zh.md) | 脑桥面积总列与 6 人子组重复；ROC 图文的敏感度与特异度互置，眼动表的部分子项人数超出总异常。 |
+| [CHART 前列腺癌疼痛终点](chart-pro-chain/report-zh.md) | 同截点两套疼痛规则的 HR 为 0.93 和 0.75；国内指南转引后者，公开分析计划的增补批准晚于截止 66 天。 |
 
 ## 证据边界
 
