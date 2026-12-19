@@ -7,6 +7,7 @@
 | [宫颈癌预后模型的 DFS、OS 与 C 指数](ren-dfs-os-figure5/report.md) | 官方外验的逐月在险及事件指纹，五基因分组和出版图6C标签。 |
 | [喉癌保喉试验与国内传播](larynx-preservation-provenance/report-zh.md) | RTOG 端点和两臂、GORTEC 两矩阵、TAX324 适用人群及国内共识。 |
 | [General Psychiatry 的 Cog-Free 外验](general-psychiatry-cog-free/REPORT.md) | 网页步频等编码、不同外验模型与分母、基线和 PPV。 |
+| [多奈单抗：快速 HTA、森林图与安全性](donanemab-hta-meta-audit/report-zh.md) | 同试验嵌套重计、SE 作 SD、访视值作改变及国内版本、风险引文。 |
 
 ## 证据边界
 
