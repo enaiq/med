@@ -1,0 +1,34 @@
+{
+  "date_utc": "2026-12-19",
+  "target_doi": "10.1093/procel/pwad066",
+  "targets": [
+    "reference cohorts carried into disease signatures and disease-specific frequency counts",
+    "Degeneration_Signatures.csv 670 header fields versus 666 fields in every data record"
+  ],
+  "searches": [
+    {
+      "query": "site:pubpeer.com \"10.1093/procel/pwad066\" OR \"Degeneration Directory\" Yan",
+      "result": "No corresponding audit in indexed results. The native DOI search page did not return a result through the reader, so the index check is the supported scope."
+    },
+    {
+      "query": "site:blacklight.science \"10.1093/procel/pwad066\" OR \"Degeneration Directory\"",
+      "result": "No matching audit in indexed results."
+    },
+    {
+      "query": "site:metascienceobservatory.org \"10.1093/procel/pwad066\" OR \"Degeneration Directory\"",
+      "result": "No matching audit in indexed results."
+    },
+    {
+      "query": "\"Degeneration Directory\" \"DD10010\" \"DD10011\" \"Parkinson\"",
+      "result": "No matching warning or cohort-to-frequency reanalysis in returned results."
+    },
+    {
+      "query": "\"Degeneration_Signatures.csv\" \"Degeneration Directory\" CSV columns",
+      "result": "No corresponding report of the four split headers in returned results."
+    },
+    {
+      "query": "\"Degeneration Directory\" \"pwad066\" corrigendum correction erratum",
+      "result": "No linked correction was identified in returned journal results. The Crossref record for the target DOI returned empty update-to/updated-by arrays or missing fields treated as empty; see sources.json and results.json."
+    }
+  ]
+}
