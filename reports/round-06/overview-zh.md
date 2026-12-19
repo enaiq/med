@@ -11,6 +11,7 @@
 | AURKA–DROSHA 乳腺癌研究图源 | 图 3o 所引 GEO 的 6 个人源样本均为 HEK293T；图文标为人脑。图 3b 蓝轨标 input，所引 GEO 的对照为 IgG；原刊蓝轨对齐交并比 0.952，同窗红轨 0.358。 | [出版社原图](https://www.nature.com/articles/s41422-020-00397-2/figures/3) · [分案](aurka-drosha-geo/report-zh.md) · [复算](aurka-drosha-geo/results.json) |
 | 小细胞肺癌一线试验与安全性荟萃 | 同一张荟萃安全表列三种事件归因；索卡佐利单抗对照写 187/248，原试验安全集为 187/247。会议称 ITT，终稿 OS 采用 FAS；原刊两处随访数字采用的口径需分别标注。 | [荟萃原表](https://tcr.amegroups.org/article/view/103237/html) · [分案](socazolimab/report-zh.md) · [复算输入](socazolimab/evidence.json) |
 | 食管鳞癌放疗试验及转引 | 同刊综述所列独立试验剂量为 61.6/50.4 Gy，原试验为 60/50 Gy；同刊两表的两组 OS、PFS 中位数倒序。另一 31 中心试验的 PFS 将未记录进展的死亡作删失，毒性 11 人（1.95%）对应 FAS 564；全随机 588 对应 1.87%。 | [原试验](https://doi.org/10.1002/cac2.12601) · [分案](escc-dose-field/report-zh.md) · [复算输入](escc-dose-field/evidence.json) |
+| 骨肉瘤 AIDPI 国际对照（上海机构参与合作期刊） | 53 对不同 GEO 编号对应同一底层测量。按原文自 84 条活检取 82 条的口径，测试至少 51 条来自训练数据；该测试集同时用于 101 种模型排名。中国专利公开申请复述同一评估。 | [期刊原文](https://doi.org/10.1002/ctm2.1586) · [分案](osteosarcoma-aidpi/report-zh.md) · [复算](osteosarcoma-aidpi/results.json) |
 
 ## 证据边界
 
@@ -19,3 +20,5 @@
 胰腺癌补表的结果限于数值与标签对应，实际生成环节须由原分析记录确定。
 
 指南核查只对应所列条文及输入；图轨的局部相似性无法唯一判定作图记录；荟萃刊载表和实际合并输入应分别核定。
+
+骨肉瘤测试下界基于刊载的数据来源与入组规模，实际逐例划分及去重后的预测指标尚须原分析文件。
