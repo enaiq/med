@@ -1,0 +1,881 @@
+{
+  "doi": "10.7507/1001-5515.202203080",
+  "class_order": [
+    "benign",
+    "atypical",
+    "malignant"
+  ],
+  "results": {
+    "internal": {
+      "unadjusted": {
+        "printed_accuracy_pct": "93.38",
+        "printed_macro_F1": "0.933",
+        "possible_integer_accuracy_pairs_at_or_below_nominal_patient_n": [
+          [
+            127,
+            136
+          ]
+        ],
+        "whole_slide_denominator": 182,
+        "possible_integer_accuracy_numerators_at_full_wsi_n": [],
+        "complete_three_class_predictions": {
+          "enumerated_matrices": 2002,
+          "macro_F1_range": [
+            0.8866608544027899,
+            0.9451855445064273
+          ],
+          "matching_matrices": 31,
+          "compatible_counts_by_number_deferred": {
+            "0": 31
+          },
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 5.373794847479058e-06,
+            "matrix": [
+              [
+                70,
+                1,
+                0
+              ],
+              [
+                0,
+                23,
+                0
+              ],
+              [
+                7,
+                1,
+                34
+              ]
+            ],
+            "macro_F1": 0.9330053737948475
+          },
+          "witness_with_fewest_deferred": {
+            "matrix": [
+              [
+                71,
+                0,
+                0
+              ],
+              [
+                1,
+                22,
+                0
+              ],
+              [
+                7,
+                1,
+                34
+              ]
+            ],
+            "correct": 127,
+            "deferred": 0,
+            "hard_misclassifications": 9,
+            "coverage": 1.0,
+            "correct_rate_among_called_patients": 0.9338235294117647,
+            "macro_F1_treating_deferred_as_FN": 0.9326417493007882,
+            "macro_F1_excluding_deferred": 0.9326417493007882,
+            "class_F1_treating_deferred_as_FN": [
+              0.9466666666666667,
+              0.9565217391304348,
+              0.8947368421052632
+            ]
+          }
+        }
+      },
+      "Color-CN": {
+        "printed_accuracy_pct": "91.18",
+        "printed_macro_F1": "0.889",
+        "possible_integer_accuracy_pairs_at_or_below_nominal_patient_n": [
+          [
+            31,
+            34
+          ],
+          [
+            62,
+            68
+          ],
+          [
+            93,
+            102
+          ],
+          [
+            124,
+            136
+          ]
+        ],
+        "whole_slide_denominator": 182,
+        "possible_integer_accuracy_numerators_at_full_wsi_n": [],
+        "complete_three_class_predictions": {
+          "enumerated_matrices": 6188,
+          "macro_F1_range": [
+            0.8406862745098039,
+            0.9275641025641026
+          ],
+          "matching_matrices": 173,
+          "compatible_counts_by_number_deferred": {
+            "0": 173
+          },
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 4.0288929177818066e-07,
+            "matrix": [
+              [
+                67,
+                3,
+                1
+              ],
+              [
+                4,
+                19,
+                0
+              ],
+              [
+                1,
+                3,
+                38
+              ]
+            ],
+            "macro_F1": 0.8890004028892918
+          },
+          "witness_with_fewest_deferred": {
+            "matrix": [
+              [
+                71,
+                0,
+                0
+              ],
+              [
+                0,
+                23,
+                0
+              ],
+              [
+                5,
+                7,
+                30
+              ]
+            ],
+            "correct": 124,
+            "deferred": 0,
+            "hard_misclassifications": 12,
+            "coverage": 1.0,
+            "correct_rate_among_called_patients": 0.9117647058823529,
+            "macro_F1_treating_deferred_as_FN": 0.8890814187310144,
+            "macro_F1_excluding_deferred": 0.8890814187310144,
+            "class_F1_treating_deferred_as_FN": [
+              0.9659863945578231,
+              0.8679245283018868,
+              0.8333333333333334
+            ]
+          }
+        }
+      },
+      "Stain-CN": {
+        "printed_accuracy_pct": "92.65",
+        "printed_macro_F1": "0.902",
+        "possible_integer_accuracy_pairs_at_or_below_nominal_patient_n": [
+          [
+            63,
+            68
+          ],
+          [
+            126,
+            136
+          ]
+        ],
+        "whole_slide_denominator": 182,
+        "possible_integer_accuracy_numerators_at_full_wsi_n": [],
+        "complete_three_class_predictions": {
+          "enumerated_matrices": 3003,
+          "macro_F1_range": [
+            0.871946414499606,
+            0.9392864818396733
+          ],
+          "matching_matrices": 79,
+          "compatible_counts_by_number_deferred": {
+            "0": 79
+          },
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 4.2789297973386e-06,
+            "matrix": [
+              [
+                66,
+                5,
+                0
+              ],
+              [
+                2,
+                19,
+                2
+              ],
+              [
+                0,
+                1,
+                41
+              ]
+            ],
+            "macro_F1": 0.9020042789297973
+          },
+          "witness_with_fewest_deferred": {
+            "matrix": [
+              [
+                71,
+                0,
+                0
+              ],
+              [
+                0,
+                20,
+                3
+              ],
+              [
+                3,
+                4,
+                35
+              ]
+            ],
+            "correct": 126,
+            "deferred": 0,
+            "hard_misclassifications": 10,
+            "coverage": 1.0,
+            "correct_rate_among_called_patients": 0.9264705882352942,
+            "macro_F1_treating_deferred_as_FN": 0.9017913915382734,
+            "macro_F1_excluding_deferred": 0.9017913915382734,
+            "class_F1_treating_deferred_as_FN": [
+              0.9793103448275862,
+              0.851063829787234,
+              0.875
+            ]
+          }
+        }
+      },
+      "StainGAN-CN": {
+        "printed_accuracy_pct": "94.12",
+        "printed_macro_F1": "0.938",
+        "possible_integer_accuracy_pairs_at_or_below_nominal_patient_n": [
+          [
+            16,
+            17
+          ],
+          [
+            32,
+            34
+          ],
+          [
+            48,
+            51
+          ],
+          [
+            64,
+            68
+          ],
+          [
+            80,
+            85
+          ],
+          [
+            96,
+            102
+          ],
+          [
+            112,
+            119
+          ],
+          [
+            128,
+            136
+          ]
+        ],
+        "whole_slide_denominator": 182,
+        "possible_integer_accuracy_numerators_at_full_wsi_n": [],
+        "complete_three_class_predictions": {
+          "enumerated_matrices": 1287,
+          "macro_F1_range": [
+            0.900839054157132,
+            0.9511139952411853
+          ],
+          "matching_matrices": 31,
+          "compatible_counts_by_number_deferred": {
+            "0": 31
+          },
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 1.638001638001638e-06,
+            "matrix": [
+              [
+                71,
+                0,
+                0
+              ],
+              [
+                0,
+                21,
+                2
+              ],
+              [
+                6,
+                0,
+                36
+              ]
+            ],
+            "macro_F1": 0.938001638001638
+          },
+          "witness_with_fewest_deferred": {
+            "matrix": [
+              [
+                71,
+                0,
+                0
+              ],
+              [
+                0,
+                23,
+                0
+              ],
+              [
+                6,
+                2,
+                34
+              ]
+            ],
+            "correct": 128,
+            "deferred": 0,
+            "hard_misclassifications": 8,
+            "coverage": 1.0,
+            "correct_rate_among_called_patients": 0.9411764705882353,
+            "macro_F1_treating_deferred_as_FN": 0.937509878299352,
+            "macro_F1_excluding_deferred": 0.937509878299352,
+            "class_F1_treating_deferred_as_FN": [
+              0.9594594594594594,
+              0.9583333333333334,
+              0.8947368421052632
+            ]
+          }
+        }
+      }
+    },
+    "external": {
+      "unadjusted": {
+        "printed_accuracy_pct": "76.74",
+        "printed_macro_F1": "0.843",
+        "possible_integer_accuracy_pairs_at_or_below_nominal_patient_n": [
+          [
+            33,
+            43
+          ]
+        ],
+        "whole_slide_denominator": 54,
+        "possible_integer_accuracy_numerators_at_full_wsi_n": [],
+        "complete_three_class_predictions": {
+          "enumerated_matrices": 2952,
+          "macro_F1_range": [
+            0.553475935828877,
+            0.809368191721133
+          ],
+          "matching_matrices": 0,
+          "compatible_counts_by_number_deferred": {},
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 0.0336318082788671,
+            "matrix": [
+              [
+                13,
+                0,
+                8
+              ],
+              [
+                0,
+                8,
+                0
+              ],
+              [
+                2,
+                0,
+                12
+              ]
+            ],
+            "macro_F1": 0.809368191721133
+          },
+          "witness_with_fewest_deferred": null
+        },
+        "deferred_in_accuracy_as_incorrect_and_macro_F1_as_FN_only": {
+          "enumerated_matrices": 43362,
+          "macro_F1_range": [
+            0.553475935828877,
+            0.8967452300785634
+          ],
+          "matching_matrices": 41,
+          "compatible_counts_by_number_deferred": {
+            "5": 4,
+            "6": 4,
+            "7": 12,
+            "8": 17,
+            "9": 4
+          },
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 4.830917874396135e-06,
+            "matrix": [
+              [
+                18,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                7,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                8,
+                5
+              ]
+            ],
+            "macro_F1": 0.8429951690821256
+          },
+          "witness_with_fewest_deferred": {
+            "matrix": [
+              [
+                16,
+                0,
+                0,
+                5
+              ],
+              [
+                1,
+                7,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                10,
+                0
+              ]
+            ],
+            "correct": 33,
+            "deferred": 5,
+            "hard_misclassifications": 5,
+            "coverage": 0.8837209302325582,
+            "correct_rate_among_called_patients": 0.868421052631579,
+            "macro_F1_treating_deferred_as_FN": 0.8428571428571429,
+            "macro_F1_excluding_deferred": 0.8771771771771771,
+            "class_F1_treating_deferred_as_FN": [
+              0.7619047619047619,
+              0.9333333333333333,
+              0.8333333333333334
+            ]
+          }
+        }
+      },
+      "Color-CN": {
+        "printed_accuracy_pct": "88.37",
+        "printed_macro_F1": "0.901",
+        "possible_integer_accuracy_pairs_at_or_below_nominal_patient_n": [
+          [
+            38,
+            43
+          ]
+        ],
+        "whole_slide_denominator": 54,
+        "possible_integer_accuracy_numerators_at_full_wsi_n": [],
+        "complete_three_class_predictions": {
+          "enumerated_matrices": 252,
+          "macro_F1_range": [
+            0.797979797979798,
+            0.9044499044499045
+          ],
+          "matching_matrices": 0,
+          "compatible_counts_by_number_deferred": {},
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 0.0008783291281188674,
+            "matrix": [
+              [
+                18,
+                0,
+                3
+              ],
+              [
+                0,
+                8,
+                0
+              ],
+              [
+                2,
+                0,
+                12
+              ]
+            ],
+            "macro_F1": 0.9018783291281188
+          },
+          "witness_with_fewest_deferred": null
+        },
+        "deferred_in_accuracy_as_incorrect_and_macro_F1_as_FN_only": {
+          "enumerated_matrices": 1287,
+          "macro_F1_range": [
+            0.797979797979798,
+            0.954954954954955
+          ],
+          "matching_matrices": 19,
+          "compatible_counts_by_number_deferred": {
+            "1": 5,
+            "2": 10,
+            "3": 3,
+            "4": 1
+          },
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 2.3391812865497078e-05,
+            "matrix": [
+              [
+                17,
+                0,
+                3,
+                1
+              ],
+              [
+                0,
+                7,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                14,
+                0
+              ]
+            ],
+            "macro_F1": 0.9010233918128655
+          },
+          "witness_with_fewest_deferred": {
+            "matrix": [
+              [
+                20,
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                7,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                11,
+                0
+              ]
+            ],
+            "correct": 38,
+            "deferred": 1,
+            "hard_misclassifications": 4,
+            "coverage": 0.9767441860465116,
+            "correct_rate_among_called_patients": 0.9047619047619048,
+            "macro_F1_treating_deferred_as_FN": 0.9007407407407407,
+            "macro_F1_excluding_deferred": 0.9074747474747474,
+            "class_F1_treating_deferred_as_FN": [
+              0.8888888888888888,
+              0.9333333333333333,
+              0.88
+            ]
+          }
+        }
+      },
+      "Stain-CN": {
+        "printed_accuracy_pct": "88.37",
+        "printed_macro_F1": "0.859",
+        "possible_integer_accuracy_pairs_at_or_below_nominal_patient_n": [
+          [
+            38,
+            43
+          ]
+        ],
+        "whole_slide_denominator": 54,
+        "possible_integer_accuracy_numerators_at_full_wsi_n": [],
+        "complete_three_class_predictions": {
+          "enumerated_matrices": 252,
+          "macro_F1_range": [
+            0.797979797979798,
+            0.9044499044499045
+          ],
+          "matching_matrices": 7,
+          "compatible_counts_by_number_deferred": {
+            "0": 7
+          },
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 7.282681476229863e-05,
+            "matrix": [
+              [
+                19,
+                0,
+                2
+              ],
+              [
+                2,
+                5,
+                1
+              ],
+              [
+                0,
+                0,
+                14
+              ]
+            ],
+            "macro_F1": 0.8590728268147623
+          },
+          "witness_with_fewest_deferred": {
+            "matrix": [
+              [
+                21,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                1
+              ],
+              [
+                2,
+                2,
+                10
+              ]
+            ],
+            "correct": 38,
+            "deferred": 0,
+            "hard_misclassifications": 5,
+            "coverage": 1.0,
+            "correct_rate_among_called_patients": 0.8837209302325582,
+            "macro_F1_treating_deferred_as_FN": 0.8593582887700535,
+            "macro_F1_excluding_deferred": 0.8593582887700535,
+            "class_F1_treating_deferred_as_FN": [
+              0.9545454545454546,
+              0.8235294117647058,
+              0.8
+            ]
+          }
+        },
+        "deferred_in_accuracy_as_incorrect_and_macro_F1_as_FN_only": {
+          "enumerated_matrices": 1287,
+          "macro_F1_range": [
+            0.797979797979798,
+            0.954954954954955
+          ],
+          "matching_matrices": 12,
+          "compatible_counts_by_number_deferred": {
+            "0": 7,
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 1
+          },
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 7.282681476229863e-05,
+            "matrix": [
+              [
+                19,
+                0,
+                2,
+                0
+              ],
+              [
+                2,
+                5,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                14,
+                0
+              ]
+            ],
+            "macro_F1": 0.8590728268147623
+          },
+          "witness_with_fewest_deferred": {
+            "matrix": [
+              [
+                21,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                1,
+                0
+              ],
+              [
+                2,
+                2,
+                10,
+                0
+              ]
+            ],
+            "correct": 38,
+            "deferred": 0,
+            "hard_misclassifications": 5,
+            "coverage": 1.0,
+            "correct_rate_among_called_patients": 0.8837209302325582,
+            "macro_F1_treating_deferred_as_FN": 0.8593582887700535,
+            "macro_F1_excluding_deferred": 0.8593582887700535,
+            "class_F1_treating_deferred_as_FN": [
+              0.9545454545454546,
+              0.8235294117647058,
+              0.8
+            ]
+          }
+        }
+      },
+      "StainGAN-CN": {
+        "printed_accuracy_pct": "90.70",
+        "printed_macro_F1": "0.949",
+        "possible_integer_accuracy_pairs_at_or_below_nominal_patient_n": [
+          [
+            39,
+            43
+          ]
+        ],
+        "whole_slide_denominator": 54,
+        "possible_integer_accuracy_numerators_at_full_wsi_n": [],
+        "complete_three_class_predictions": {
+          "enumerated_matrices": 126,
+          "macro_F1_range": [
+            0.8472222222222222,
+            0.9232456140350878
+          ],
+          "matching_matrices": 0,
+          "compatible_counts_by_number_deferred": {},
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 0.02575438596491228,
+            "matrix": [
+              [
+                17,
+                0,
+                4
+              ],
+              [
+                0,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                14
+              ]
+            ],
+            "macro_F1": 0.9232456140350878
+          },
+          "witness_with_fewest_deferred": null
+        },
+        "deferred_in_accuracy_as_incorrect_and_macro_F1_as_FN_only": {
+          "enumerated_matrices": 495,
+          "macro_F1_range": [
+            0.8472222222222222,
+            0.9649122807017544
+          ],
+          "matching_matrices": 1,
+          "compatible_counts_by_number_deferred": {
+            "4": 1
+          },
+          "nearest_matrix_to_exact_printed_F1": {
+            "distance": 0.0002345679012345679,
+            "matrix": [
+              [
+                19,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                7,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                13,
+                1
+              ]
+            ],
+            "macro_F1": 0.9487654320987654
+          },
+          "witness_with_fewest_deferred": {
+            "matrix": [
+              [
+                19,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                7,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                13,
+                1
+              ]
+            ],
+            "correct": 39,
+            "deferred": 4,
+            "hard_misclassifications": 0,
+            "coverage": 0.9069767441860465,
+            "correct_rate_among_called_patients": 1.0,
+            "macro_F1_treating_deferred_as_FN": 0.9487654320987654,
+            "macro_F1_excluding_deferred": 1.0,
+            "class_F1_treating_deferred_as_FN": [
+              0.95,
+              0.9333333333333333,
+              0.9629629629629629
+            ]
+          }
+        }
+      }
+    }
+  },
+  "external_pairwise_exact_mcnemar_range_given_reported_accuracy_margins": [
+    {
+      "both_correct": 29,
+      "base_correct_only": 4,
+      "normalized_correct_only": 10,
+      "two_sided_exact_mcnemar_p": 0.1795654296875
+    },
+    {
+      "both_correct": 30,
+      "base_correct_only": 3,
+      "normalized_correct_only": 9,
+      "two_sided_exact_mcnemar_p": 0.14599609375
+    },
+    {
+      "both_correct": 31,
+      "base_correct_only": 2,
+      "normalized_correct_only": 8,
+      "two_sided_exact_mcnemar_p": 0.109375
+    },
+    {
+      "both_correct": 32,
+      "base_correct_only": 1,
+      "normalized_correct_only": 7,
+      "two_sided_exact_mcnemar_p": 0.0703125
+    },
+    {
+      "both_correct": 33,
+      "base_correct_only": 0,
+      "normalized_correct_only": 6,
+      "two_sided_exact_mcnemar_p": 0.03125
+    }
+  ]
+}
