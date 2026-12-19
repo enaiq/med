@@ -1,0 +1,795 @@
+{
+  "Lu_2025_ESGCmiRD": {
+    "external_NC_n_after_source_exclusion": 4713,
+    "external_early_gastric_n_after_source_exclusion": 0,
+    "external_five_feature_printed_AUC": {
+      "GSE211692": 0.977,
+      "TCGA_STAD": 0.815,
+      "independent_collection": 0.811
+    },
+    "if_70_30_on_full_published_source_train_n_floor": 1983,
+    "public_parent_stage_0_I_II_gastric_n": 1353,
+    "published_supplement_Table_S1": {
+      "GSE158315": {
+        "control": 5,
+        "early_GC": 5,
+        "total": 10
+      },
+      "GSE164174": {
+        "control": 1417,
+        "early_GC": 1417,
+        "total": 2834
+      },
+      "GSE211692": {
+        "control": 5643,
+        "early_GC": 1353,
+        "total": 6996
+      },
+      "TCGA-STAD": {
+        "control": 45,
+        "early_GC": 186,
+        "total": 231
+      }
+    },
+    "used_GSE211692_for_DE_feature_screen_and_later_validation": true,
+    "whole_source_gastric_lower_bound_overlapping_any_70pct_train_and_external": 502,
+    "whole_source_same_measure_lower_bound_overlapping_any_70pct_train_and_external": 1432,
+    "whole_training_source_NC_overlap_with_external_NC": 930,
+    "whole_training_source_gastric_overlap_with_external_early_gastric": 1353
+  },
+  "Ma_2025_WJGO_Fig4C_image": {
+    "ROC_plotted_score_cutoffs_B_C_D": [
+      0.129,
+      0.518,
+      0.494
+    ],
+    "ROC_rank_AUC_from_image": 0.99463414634,
+    "fig4C_printed_operating_point_specificity_and_sensitivity": [
+      1.0,
+      0.94
+    ],
+    "image_integer_grid_equivalent_concordant_pairs": 2039,
+    "pair_denominator": 2050,
+    "panel": "Fig4C / Cohort 4 / GSE112264",
+    "printed_AUC": 0.995,
+    "recovered_false_positive_count_columns": 41
+  },
+  "Ma_2025_WJGO_external_cohorts": {
+    "GSE106817": {
+      "gastric_cancer": {
+        "printed_source_total": 115,
+        "remaining_overlapping_training_removed": 0,
+        "same_code_and_spectrum_in_full_parent": 115,
+        "spectrum_matched_to_article_eligible_same_class_training": 115
+      },
+      "no_cancer": {
+        "printed_source_total": 2759,
+        "remaining_overlapping_training_removed": 316,
+        "same_code_and_spectrum_in_full_parent": 2638,
+        "spectrum_matched_to_article_eligible_same_class_training": 2443
+      }
+    },
+    "GSE112264": {
+      "gastric_cancer": {
+        "printed_source_total": 50,
+        "remaining_overlapping_training_removed": 0,
+        "same_code_and_spectrum_in_full_parent": 50,
+        "spectrum_matched_to_article_eligible_same_class_training": 50
+      },
+      "no_cancer": {
+        "printed_source_total": 41,
+        "remaining_overlapping_training_removed": 1,
+        "same_code_and_spectrum_in_full_parent": 40,
+        "spectrum_matched_to_article_eligible_same_class_training": 40
+      }
+    },
+    "combined_public_cohorts_as_reported": {
+      "published_GC_column_count": 1583,
+      "published_NC_column_count": 8443,
+      "unique_GC_after_training_match_exclusion": 1418,
+      "remaining_no_cancer_after_training_match_exclusion": 5960
+    }
+  },
+  "Patel_2025_Serum_MiR_CanPred": {
+    "clinical_source_211692_stage_observed_counts_gastric": {
+      "1": 1337,
+      "2": 16,
+      "3": 6,
+      "na": 59
+    },
+    "earlier_NO_cancer_assigned_parent_benign": 487,
+    "earlier_rows_also_in_parent_table_cohort_by_source_code_and_r_ge_.99": 2447,
+    "of_which_gastric_cancer": 1417,
+    "of_which_non_cancer": 930,
+    "of_which_other_cancers": 100,
+    "published_Table_1_earlier_rows": 2934,
+    "published_Table_1_parent_rows": 15323
+  },
+  "match_criteria": {
+    "early_gastric_parent_stages": [
+      "0",
+      "1",
+      "2"
+    ],
+    "same_code_profile_Pearson_at_least": 0.99
+  },
+  "parent_exact_unique_platform_probe_mapping": 2550,
+  "parent_profile_file_n_rows": 2565,
+  "parent_public_assays": 16190,
+  "public_code_checks": {
+    "Lu_R_script_loads_separate_split_csv": true,
+    "Lu_R_script_random_seed_control_is_after_split_read": true,
+    "Lu_R_script_subsets_train_and_test": true,
+    "Patel_public_helper_reads_GEO_accession_column": true,
+    "Patel_public_helper_uses_pairwise_accession_set_intersection": true
+  },
+  "public_files": {
+    "106817.gz": {
+      "bytes": 22986259,
+      "sha256": "58050e72ab6f8212951538e0d5590505c73831b36f66ef21d44b7254f6c39eb2",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106817/matrix/GSE106817_series_matrix.txt.gz"
+    },
+    "112264.gz": {
+      "bytes": 8263142,
+      "sha256": "d4d43c2309abba7eac194827f651b02bc747b9e0d243c801dd866d4d3e447c91",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE112nnn/GSE112264/matrix/GSE112264_series_matrix.txt.gz"
+    },
+    "164174.gz": {
+      "bytes": 42193837,
+      "sha256": "a456c526585e3e96c7a0c611863658fb42f27f97fea6786e9a92f1acd84d835e",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164174/matrix/GSE164174_series_matrix.txt.gz"
+    },
+    "211692-processed.gz": {
+      "bytes": 230724363,
+      "sha256": "5c3445626c426129c6d98eacabaacadd649325925ccc2e8ebd1337e9fef9b70e",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE211nnn/GSE211692/suppl/GSE211692_processed_data_matrix.txt.gz"
+    },
+    "211692.gz": {
+      "bytes": 475860,
+      "sha256": "17c1306181b42350bdc560bead8c9f71639cdbcf426de7ad8a444b52763eee2f",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE211nnn/GSE211692/matrix/GSE211692_series_matrix.txt.gz"
+    },
+    "GPL21263.txt": {
+      "bytes": 1663185,
+      "sha256": "7432f3459d1ed411fe06e49de501370fab9368e6df9e6768c2567e0cbf1bfb8f",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL21263&targ=self&form=text&view=full"
+    },
+    "gastric-check_overlap.py": {
+      "bytes": 5508,
+      "sha256": "165ae455d395fd11200c119299ce4536fb365693080ae7f917f89cf7c1004176",
+      "url": "https://raw.githubusercontent.com/naisarg14/cancer-miRNA/d45a78f1272ed3333f259e92573b6e878c618076/check_overlap.py"
+    },
+    "lu-rf.R": {
+      "bytes": 2510,
+      "sha256": "04a4f62f0da6b80eca8a126337860fb34194ef004aa01f9e3056de9e8ff78e9d",
+      "url": "https://raw.githubusercontent.com/ljc7878/ESGCmiRD/9738a2ceeec5b7ee8ca9e0f1c831c18b80894edb/Code_RandomForest.R"
+    },
+    "lu-supp.docx": {
+      "bytes": 3407037,
+      "sha256": "e56c4576ee7a4af975cba22abfc221add4d5b0e2b2cb3087e8679231359bea9c",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41416-025-02984-9/MediaObjects/41416_2025_2984_MOESM1_ESM.docx"
+    },
+    "wjgo-fig001.png": {
+      "bytes": 108036,
+      "sha256": "b15e7373dbdcba4a2e91a2be9b01b83a2a95d2e86cafb89b3eceb43d3a2296dd",
+      "url": "https://f6publishing.blob.core.windows.net/13d8ab16-24c6-4555-8829-84c1d9aecdf9/103679-g001.png"
+    },
+    "wjgo-fig004.png": {
+      "bytes": 135897,
+      "sha256": "512b73b91614d257b56eb5c6a42cc8ea9fa5b261d301dac157e15612bd615db4",
+      "url": "https://f6publishing.blob.core.windows.net/13d8ab16-24c6-4555-8829-84c1d9aecdf9/103679-g004.png"
+    }
+  },
+  "serum_ancestry": {
+    "GSE106817": {
+      "aligned_probes": 2550,
+      "all_title_pair_codes_label_count": {
+        "benign ovarian disease -> benign disease in the ovary": 28,
+        "borderline ovarian tumor -> ovarian cancer": 64,
+        "breast cancer -> breast cancer": 114,
+        "colorectal cancer -> colorectal cancer": 115,
+        "esophageal cancer -> esophageal squamous cell cancer": 84,
+        "gastric cancer -> gastric cancer": 115,
+        "hepatocellular carcinoma -> hepatocellular cancer": 79,
+        "lung cancer -> lung cancer": 115,
+        "non-cancer -> benign disease in the bone and soft tissue": 154,
+        "non-cancer -> benign disease in the breast": 31,
+        "non-cancer -> breast cancer": 10,
+        "non-cancer -> no cancer": 2443,
+        "ov_others -> ovarian cancer": 13,
+        "ovarian cancer -> ovarian cancer": 315,
+        "pancreatic cancer -> pancreatic cancer": 113,
+        "sarcoma -> benign disease in the bone and soft tissue": 1,
+        "sarcoma -> bone and soft tissue sarcomas": 112
+      },
+      "gastric_stage_labels_through_matched_source_keys": {
+        "NA -> 1": 112,
+        "NA -> 2": 2,
+        "NA -> 3": 1
+      },
+      "public_coarse_phenotypes": {
+        "benign": 29,
+        "gastric_cancer": 115,
+        "no_cancer": 2759,
+        "other": 1143
+      },
+      "public_total": 4046,
+      "same_GSM_intersection": 0,
+      "same_code_spectrum_by_old_new_class": {
+        "benign|benign": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.00049958,
+            0.256363967,
+            1.709039199
+          ],
+          "agreeing_nonmissing_age": [
+            28,
+            28
+          ],
+          "agreeing_nonmissing_sex": [
+            0,
+            0
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 28,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.66233706468,
+            0.75290873185,
+            0.83032857637
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99992684562,
+            0.99999854291,
+            0.99999999843
+          ],
+          "same_key_r_ge_0_99": 28,
+          "same_key_r_ge_0_9999": 28,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 13
+        },
+        "gastric_cancer|gastric_cancer": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.00049807,
+            0.000499871,
+            2.200165777
+          ],
+          "agreeing_nonmissing_age": [
+            0,
+            0
+          ],
+          "agreeing_nonmissing_sex": [
+            0,
+            0
+          ],
+          "correlation_margin_on_next_parent_vector_min_median_max": [
+            0.109781,
+            0.189954,
+            0.279057
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "matched_code_is_unique_parent_nearest_in_matched_phenotype": 115,
+          "n": 115,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.52990735902,
+            0.73606943144,
+            0.84146247073
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99988477993,
+            0.99999999678,
+            0.99999999872
+          ],
+          "same_key_r_ge_0_99": 115,
+          "same_key_r_ge_0_9999": 114,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 76
+        },
+        "no_cancer|benign": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.000497962,
+            0.107565478,
+            1.57461385
+          ],
+          "agreeing_nonmissing_age": [
+            0,
+            0
+          ],
+          "agreeing_nonmissing_sex": [
+            0,
+            0
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 185,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.25286815289,
+            0.67960280561,
+            0.82396078777
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99988923159,
+            0.99999979437,
+            0.99999999874
+          ],
+          "same_key_r_ge_0_99": 185,
+          "same_key_r_ge_0_9999": 184,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 85
+        },
+        "no_cancer|no_cancer": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.000496949,
+            0.000499926,
+            2.512022474
+          ],
+          "agreeing_nonmissing_age": [
+            0,
+            0
+          ],
+          "agreeing_nonmissing_sex": [
+            0,
+            0
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 2443,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.29456870795,
+            0.8145968887,
+            0.94993092626
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99950849115,
+            0.99999999766,
+            0.99999999931
+          ],
+          "same_key_r_ge_0_99": 2443,
+          "same_key_r_ge_0_9999": 2440,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 1551
+        },
+        "no_cancer|other": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.000498771,
+            0.000499858,
+            1.576639227
+          ],
+          "agreeing_nonmissing_age": [
+            0,
+            0
+          ],
+          "agreeing_nonmissing_sex": [
+            0,
+            0
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 10,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.64395743529,
+            0.72755730009,
+            0.78258049409
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99995453238,
+            0.99999999722,
+            0.9999999978
+          ],
+          "same_key_r_ge_0_99": 10,
+          "same_key_r_ge_0_9999": 10,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 7
+        },
+        "other|benign": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.521748059,
+            0.521748059,
+            0.521748059
+          ],
+          "agreeing_nonmissing_age": [
+            0,
+            0
+          ],
+          "agreeing_nonmissing_sex": [
+            0,
+            0
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 1,
+          "rotated_wrong_key_Pearson_min_median_max": [],
+          "same_key_Pearson_min_median_max": [
+            0.99999369854,
+            0.99999369854,
+            0.99999369854
+          ],
+          "same_key_r_ge_0_99": 1,
+          "same_key_r_ge_0_9999": 1,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 0
+        },
+        "other|other": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.000497706,
+            0.0004998975,
+            2.723591914
+          ],
+          "agreeing_nonmissing_age": [
+            373,
+            392
+          ],
+          "agreeing_nonmissing_sex": [
+            0,
+            0
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 1124,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.30125781385,
+            0.72729378607,
+            0.87519164733
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99223970899,
+            0.99999999705,
+            0.99999999894
+          ],
+          "same_key_r_ge_0_99": 1124,
+          "same_key_r_ge_0_9999": 1120,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 746
+        }
+      },
+      "same_source_code_and_r_ge_.99": 3906,
+      "same_title_source_code_intersection": 3906
+    },
+    "GSE112264": {
+      "aligned_probes": 2550,
+      "all_title_pair_codes_label_count": {
+        "biliary tract cancer -> biliary tract cancer": 50,
+        "bladder cancer -> bladder cancer": 50,
+        "colorectal cancer -> colorectal cancer": 50,
+        "esophageal cancer -> esophageal squamous cell cancer": 50,
+        "gastric cancer -> gastric cancer": 50,
+        "glioma -> extraparenchymal brain tumor and benign disease in the brain": 4,
+        "glioma -> intraparenchymal brain tumors": 46,
+        "hepatocellular carcinoma -> hepatocellular cancer": 50,
+        "lung cancer -> lung cancer": 50,
+        "negative prostate biopsy -> benign disease in the prostate": 230,
+        "non-cancer -> no cancer": 40,
+        "pancreatic cancer -> pancreatic cancer": 50,
+        "prostate cancer -> prostate cancer": 809,
+        "sarcoma -> bone and soft tissue sarcomas": 49
+      },
+      "gastric_stage_labels_through_matched_source_keys": {
+        "NA -> 1": 49,
+        "NA -> na": 1
+      },
+      "public_coarse_phenotypes": {
+        "benign": 241,
+        "gastric_cancer": 50,
+        "no_cancer": 41,
+        "other": 1259
+      },
+      "public_total": 1591,
+      "same_GSM_intersection": 0,
+      "same_code_spectrum_by_old_new_class": {
+        "benign|benign": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.000495944,
+            0.0004999715,
+            2.621862529
+          ],
+          "agreeing_nonmissing_age": [
+            230,
+            230
+          ],
+          "agreeing_nonmissing_sex": [
+            230,
+            230
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 230,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.41444126207,
+            0.75629319497,
+            0.88491297845
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99983589992,
+            0.99999999662,
+            0.99999999909
+          ],
+          "same_key_r_ge_0_99": 230,
+          "same_key_r_ge_0_9999": 223,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 124
+        },
+        "gastric_cancer|gastric_cancer": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.00049853,
+            0.0004997915,
+            1.998996589
+          ],
+          "agreeing_nonmissing_age": [
+            50,
+            50
+          ],
+          "agreeing_nonmissing_sex": [
+            50,
+            50
+          ],
+          "correlation_margin_on_next_parent_vector_min_median_max": [
+            0.129603,
+            0.179144,
+            0.334816
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "matched_code_is_unique_parent_nearest_in_matched_phenotype": 50,
+          "n": 50,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.55328206722,
+            0.74783578577,
+            0.84181917246
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99983142768,
+            0.99999999727,
+            0.99999999853
+          ],
+          "same_key_r_ge_0_99": 50,
+          "same_key_r_ge_0_9999": 49,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 36
+        },
+        "no_cancer|no_cancer": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.000498833,
+            0.0004999715,
+            4.88128473
+          ],
+          "agreeing_nonmissing_age": [
+            39,
+            40
+          ],
+          "agreeing_nonmissing_sex": [
+            40,
+            40
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 40,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.69258488228,
+            0.80700940203,
+            0.92558069929
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99925455992,
+            0.99999999768,
+            0.9999999992
+          ],
+          "same_key_r_ge_0_99": 40,
+          "same_key_r_ge_0_9999": 33,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 24
+        },
+        "other|benign": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.000498808,
+            0.2971271825,
+            1.7243818
+          ],
+          "agreeing_nonmissing_age": [
+            4,
+            4
+          ],
+          "agreeing_nonmissing_sex": [
+            4,
+            4
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 4,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.74285325305,
+            0.80188283838,
+            0.83687169819
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99989235804,
+            0.99999493403,
+            0.99999999854
+          ],
+          "same_key_r_ge_0_99": 4,
+          "same_key_r_ge_0_9999": 3,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 1
+        },
+        "other|other": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.000497267,
+            0.0004998745,
+            10.268603397
+          ],
+          "agreeing_nonmissing_age": [
+            1225,
+            1254
+          ],
+          "agreeing_nonmissing_sex": [
+            1254,
+            1254
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 0,
+          "n": 1254,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.21106955067,
+            0.74110454004,
+            0.88567083506
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.60489599592,
+            0.99999999714,
+            0.99999999926
+          ],
+          "same_key_r_ge_0_99": 1250,
+          "same_key_r_ge_0_9999": 1232,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 845
+        }
+      },
+      "same_source_code_and_r_ge_.99": 1574,
+      "same_title_source_code_intersection": 1578
+    },
+    "GSE164174": {
+      "aligned_probes": 2550,
+      "all_title_pair_codes_label_count": {
+        "colorectal cancer -> colorectal cancer": 50,
+        "esophageal cancer -> esophageal squamous cell cancer": 50,
+        "gastric cancer -> gastric cancer": 1417,
+        "non-cancer a -> benign disease in the bone and soft tissue": 213,
+        "non-cancer a -> benign disease in the breast": 3,
+        "non-cancer a -> benign disease in the ovary": 28,
+        "non-cancer a -> benign disease in the prostate": 230,
+        "non-cancer a -> extraparenchymal brain tumor and benign disease in the brain": 13,
+        "non-cancer b -> no cancer": 425,
+        "non-cancer c -> no cancer": 505
+      },
+      "gastric_stage_labels_through_matched_source_keys": {
+        "ia -> 1": 1280,
+        "ia -> 2": 11,
+        "ia -> 3": 1,
+        "ia -> na": 57,
+        "ib -> 1": 52,
+        "ib -> 2": 3,
+        "ib -> 3": 2,
+        "ib -> na": 1,
+        "ii -> 1": 3,
+        "ii -> 2": 1,
+        "ii -> 3": 3,
+        "iia -> 1": 1,
+        "iia -> 2": 1,
+        "iib -> 1": 1
+      },
+      "public_coarse_phenotypes": {
+        "gastric_cancer": 1417,
+        "no_cancer": 1417,
+        "other": 100
+      },
+      "public_total": 2934,
+      "same_GSM_intersection": 0,
+      "same_code_spectrum_by_old_new_class": {
+        "gastric_cancer|gastric_cancer": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.0,
+            0.0,
+            2.402130833
+          ],
+          "agreeing_nonmissing_age": [
+            1417,
+            1417
+          ],
+          "agreeing_nonmissing_sex": [
+            1417,
+            1417
+          ],
+          "correlation_margin_on_next_parent_vector_min_median_max": [
+            0.095434,
+            0.185513,
+            0.375131
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 1000,
+          "matched_code_is_unique_parent_nearest_in_matched_phenotype": 1417,
+          "n": 1417,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.40990562806,
+            0.75285467643,
+            0.86269688366
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99366626424,
+            1.0,
+            1.0
+          ],
+          "same_key_r_ge_0_99": 1417,
+          "same_key_r_ge_0_9999": 1415,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 1000
+        },
+        "no_cancer|benign": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.0,
+            0.033386549,
+            1.781106588
+          ],
+          "agreeing_nonmissing_age": [
+            487,
+            487
+          ],
+          "agreeing_nonmissing_sex": [
+            487,
+            487
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 237,
+          "n": 487,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.37483773705,
+            0.72504479812,
+            0.88491770775
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99992409983,
+            0.99999997692,
+            1.0
+          ],
+          "same_key_r_ge_0_99": 487,
+          "same_key_r_ge_0_9999": 487,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 237
+        },
+        "no_cancer|no_cancer": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.0,
+            0.0,
+            1.827493069
+          ],
+          "agreeing_nonmissing_age": [
+            930,
+            930
+          ],
+          "agreeing_nonmissing_sex": [
+            930,
+            930
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 506,
+          "n": 930,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.55086093698,
+            0.8058390959,
+            0.95373619076
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99993012741,
+            1.0,
+            1.0
+          ],
+          "same_key_r_ge_0_99": 930,
+          "same_key_r_ge_0_9999": 930,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 506
+        },
+        "other|other": {
+          "absolute_per_vector_max_error_min_median_max": [
+            0.0,
+            0.0,
+            2.030472916
+          ],
+          "agreeing_nonmissing_age": [
+            100,
+            100
+          ],
+          "agreeing_nonmissing_sex": [
+            100,
+            100
+          ],
+          "exact_numeric_vectors_on_all_aligned_probes": 58,
+          "n": 100,
+          "rotated_wrong_key_Pearson_min_median_max": [
+            0.39422959718,
+            0.70698323263,
+            0.8435582294
+          ],
+          "same_key_Pearson_min_median_max": [
+            0.99988591678,
+            1.0,
+            1.0
+          ],
+          "same_key_r_ge_0_99": 100,
+          "same_key_r_ge_0_9999": 98,
+          "whole_vectors_within_half_unit_of_old_3_decimal_rounding": 58
+        }
+      },
+      "same_source_code_and_r_ge_.99": 2934,
+      "same_title_source_code_intersection": 2934
+    }
+  }
+}
