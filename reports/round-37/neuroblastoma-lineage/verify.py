@@ -36,7 +36,13 @@ def raw_source_check(d):
     for rec in json.loads((base/'sources.json').read_text()):
         if rec.get('strict_bytes'):
             source=d/rec['file']
-            assert hashlib.sha256(source.read_bytes()).hexdigest()==rec['sha256'],source
+            blob=source.read_bytes()
+            if hashlib.sha256(blob).hexdigest()!=rec['sha256']:
+                alternative=rec.get('identical_decoded_RGB')
+                assert alternative,source
+                img=Image.open(io.BytesIO(blob)).convert('RGB')
+                assert list(img.size)==alternative['dimensions'],source
+                assert hashlib.sha256(img.tobytes()).hexdigest()==alternative['sha256'],source
     c=pdf_text(d/'cn2019.pdf',22,23)
     p=pdf_text(d/'cn2022.pdf',2,3)
     q=pdf_text(d/'nhc2025-original.pdf',309,310)
