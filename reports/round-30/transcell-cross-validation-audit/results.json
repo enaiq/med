@@ -1,0 +1,350 @@
+{
+  "fold_gradient_exposure_example_not_patient_data": {
+    "example_n": 1210,
+    "per_fold_in_run_order": [
+      {
+        "test_rows": 242,
+        "test_rows_seen_in_earlier_gradient_fit": 0,
+        "test_rows_seen_in_earlier_outer_training_sets": 0
+      },
+      {
+        "test_rows": 242,
+        "test_rows_seen_in_earlier_gradient_fit": 242,
+        "test_rows_seen_in_earlier_outer_training_sets": 242
+      },
+      {
+        "test_rows": 242,
+        "test_rows_seen_in_earlier_gradient_fit": 242,
+        "test_rows_seen_in_earlier_outer_training_sets": 242
+      },
+      {
+        "test_rows": 242,
+        "test_rows_seen_in_earlier_gradient_fit": 242,
+        "test_rows_seen_in_earlier_outer_training_sets": 242
+      },
+      {
+        "test_rows": 242,
+        "test_rows_seen_in_earlier_gradient_fit": 145,
+        "test_rows_seen_in_earlier_outer_training_sets": 242
+      }
+    ],
+    "total_test_rows_seen_in_earlier_gradient_fit": 871
+  },
+  "mutation_baselines": {
+    "mu20.py": {
+      "full_matrix_selector_call_then_fold_split_lines": {
+        "LOGISTIC_ELASTIC_FEATURE": [
+          232,
+          233
+        ],
+        "LOGISTIC_LASSO_FEATURE": [
+          217,
+          218
+        ],
+        "RF_FEATURE": [
+          246,
+          247
+        ]
+      },
+      "global_outcome_line": 122,
+      "supervised_selector_fit_line": 127,
+      "weighted_f1_lines": [
+        142,
+        172,
+        199
+      ]
+    },
+    "mu2000.py": {
+      "full_matrix_selector_call_then_fold_split_lines": {
+        "LOGISTIC_ELASTIC_FEATURE": [
+          231,
+          232
+        ],
+        "LOGISTIC_LASSO_FEATURE": [
+          216,
+          217
+        ],
+        "RF_FEATURE": [
+          245,
+          246
+        ]
+      },
+      "global_outcome_line": 122,
+      "supervised_selector_fit_line": 127,
+      "weighted_f1_lines": [
+        141,
+        171,
+        198
+      ]
+    }
+  },
+  "published_aggregate_fingerprints": {
+    "table_s12_external_positive_control": {
+      "95pct_normal_CI": [
+        0.28133311966437835,
+        0.43889798434534755
+      ],
+      "mean_spearman": 0.36011555200486295,
+      "negative_R2": 28,
+      "proteins": 36,
+      "spearman_uncorrected_p_lt_05": 27,
+      "uncorrected_p_lt_05_but_negative_R2": 19
+    },
+    "table_s8_mutation": {
+      "mu_lasso20.csv": {
+        "AUC": {
+          "finite_gene_rows": 20,
+          "mean": 0.9964296,
+          "printed": 0.996,
+          "t_ci_across_gene_rows": [
+            0.995434486381,
+            0.997424713619
+          ]
+        },
+        "F1": {
+          "finite_gene_rows": 20,
+          "mean": 0.9778508,
+          "printed": 0.978,
+          "t_ci_across_gene_rows": [
+            0.975656883947,
+            0.980044716053
+          ]
+        }
+      },
+      "mu_lasso2000.csv": {
+        "AUC": {
+          "finite_gene_rows": 1993,
+          "mean": 0.9899545047666833,
+          "printed": 0.99,
+          "t_ci_across_gene_rows": [
+            0.989591845379,
+            0.990317164154
+          ]
+        },
+        "F1": {
+          "finite_gene_rows": 2000,
+          "mean": 0.970586256,
+          "printed": 0.971,
+          "t_ci_across_gene_rows": [
+            0.970315783924,
+            0.970856728076
+          ]
+        }
+      }
+    }
+  },
+  "released_encoders": {
+    "enc_copy_number_variation.py": {
+      "checkpoint_load_lines": [
+        136
+      ],
+      "fold_transfer_function_call_line": 305,
+      "supervised_fit_line": 178,
+      "trained_with_same_captured_weights": true
+    },
+    "enc_drug_sensitivity.py": {
+      "checkpoint_load_lines": [
+        130
+      ],
+      "fold_transfer_function_call_line": 303,
+      "supervised_fit_line": 171,
+      "trained_with_same_captured_weights": true
+    },
+    "enc_drug_sensitivity_scale.py": {
+      "checkpoint_load_lines": [
+        134
+      ],
+      "fold_transfer_function_call_line": 309,
+      "supervised_fit_line": 175,
+      "trained_with_same_captured_weights": true
+    },
+    "enc_external_gscore_retrain.py": {
+      "checkpoint_load_lines": [
+        158
+      ],
+      "fold_transfer_function_call_line": 249,
+      "supervised_fit_line": 202,
+      "trained_with_same_captured_weights": true
+    },
+    "enc_gene_effect_score.py": {
+      "checkpoint_load_lines": [
+        128
+      ],
+      "fold_transfer_function_call_line": 294,
+      "supervised_fit_line": 169,
+      "trained_with_same_captured_weights": true
+    },
+    "enc_gene_effect_score_scale.py": {
+      "checkpoint_load_lines": [
+        134
+      ],
+      "fold_transfer_function_call_line": 301,
+      "supervised_fit_line": 175,
+      "trained_with_same_captured_weights": true
+    },
+    "enc_metabolite.py": {
+      "checkpoint_load_lines": [
+        137
+      ],
+      "fold_transfer_function_call_line": 308,
+      "supervised_fit_line": 178,
+      "trained_with_same_captured_weights": true
+    },
+    "enc_metabolite_scale.py": {
+      "checkpoint_load_lines": [
+        142
+      ],
+      "fold_transfer_function_call_line": 311,
+      "supervised_fit_line": 183,
+      "trained_with_same_captured_weights": true
+    },
+    "enc_mutation.py": {
+      "checkpoint_load_lines": [
+        126
+      ],
+      "fold_transfer_function_call_line": 266,
+      "supervised_fit_line": 159,
+      "trained_with_same_captured_weights": true
+    },
+    "enc_protein.py": {
+      "checkpoint_load_lines": [
+        134
+      ],
+      "fold_transfer_function_call_line": 302,
+      "supervised_fit_line": 175,
+      "trained_with_same_captured_weights": true
+    },
+    "external_gscore_direct.py": {
+      "checkpoint_load_lines": [
+        157,
+        202
+      ],
+      "fold_transfer_function_call_line": 245,
+      "trained_with_same_captured_weights": false
+    }
+  },
+  "synthetic_independent_features_and_labels": {
+    "designs": {
+      "fully_nested": {
+        "by_fold_AUC_weightedF1_macroF1_selected_columns": [
+          [
+            0.42857142857142855,
+            0.8061797752808989,
+            0.4606741573033708,
+            123
+          ],
+          [
+            0.33125,
+            0.7485325919060859,
+            0.5106580166821131,
+            126
+          ],
+          [
+            0.513888888888889,
+            0.6428571428571428,
+            0.42857142857142855,
+            119
+          ],
+          [
+            0.6894586894586895,
+            0.7976190476190476,
+            0.6190476190476191,
+            129
+          ],
+          [
+            0.6087912087912088,
+            0.6149598393574297,
+            0.42168674698795183,
+            118
+          ]
+        ],
+        "mean_auc": 0.5143920431420431,
+        "mean_macro_f1": 0.4881275937184967,
+        "mean_weighted_f1": 0.722029679404121
+      },
+      "global_selection": {
+        "by_fold_AUC_weightedF1_macroF1_selected_columns": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            149
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            149
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            149
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            149
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            149
+          ]
+        ],
+        "mean_auc": 1.0,
+        "mean_macro_f1": 1.0,
+        "mean_weighted_f1": 1.0
+      },
+      "only_training_labels": {
+        "by_fold_AUC_weightedF1_macroF1_selected_columns": [
+          [
+            0.4126984126984127,
+            0.7954545454545454,
+            0.45454545454545453,
+            124
+          ],
+          [
+            0.3875,
+            0.7485325919060859,
+            0.5106580166821131,
+            124
+          ],
+          [
+            0.5439814814814814,
+            0.6428571428571428,
+            0.42857142857142855,
+            119
+          ],
+          [
+            0.6609686609686609,
+            0.7820898980537535,
+            0.5996292863762743,
+            130
+          ],
+          [
+            0.567032967032967,
+            0.6354166666666666,
+            0.475,
+            113
+          ]
+        ],
+        "mean_auc": 0.5144363044363044,
+        "mean_macro_f1": 0.49368083723505407,
+        "mean_weighted_f1": 0.7208701689876389
+      }
+    },
+    "global_support_original_flipped_and_symmetric_difference": [
+      149,
+      145,
+      98
+    ],
+    "n_features": 4000,
+    "n_positive": 48,
+    "n_rows": 240,
+    "seed": 4819
+  }
+}
