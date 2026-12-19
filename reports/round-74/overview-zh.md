@@ -10,6 +10,8 @@
 | [H2ASeg 公开分区补证](h2aseg-hecktor-split/report.md) | 历史代码按文件名切分的中心分布；AutoPET 患者分组是独立口径。 |
 | [Verubecestat：EPOCH/APECS 原刊与国内转引](verubecestat-epoch-apecs/report-zh.md) | 国内日常功能、脑脊液指标及分期落点，核查 NEJM 安全表单格符号。 |
 | [外阴 HSIL / dVIN 治疗及自然史](vulvar-hsil-provenance/report-zh.md) | 两版国内共识的应答分母、治疗引用和十年风险来源。 |
+| [结直肠癌癌结节：分期与 Wald 推断](crc-tumor-deposits/report-zh.md) | 国内表 3 五条跨过 .05，图 2D 风险集与同名重分组、SEER 单格候选复算。 |
+| [PI-RADS 引用链补证](cmj-pirads-roc-binning/downstream-crosswalk.md) | 2019 Meta 文献外键、两篇 Wang 原刊及下游森林图分母。 |
 
 ## 证据边界
 
