@@ -1,0 +1,230 @@
+{
+  "Camelyon_plus": {
+    "CAM16_test_transition": {
+      "after": 126,
+      "before": 129,
+      "retained_binary_class_changed": 1,
+      "retained_detailed_class_changed": 6,
+      "rows": {
+        "macro -> macro": 21,
+        "macro -> micro": 1,
+        "micro -> dropped": 1,
+        "micro -> itc": 4,
+        "micro -> micro": 22,
+        "negative -> dropped": 2,
+        "negative -> micro": 1,
+        "negative -> negative": 77
+      }
+    },
+    "CAM16_train_transition": {
+      "after": 260,
+      "before": 270,
+      "retained_binary_class_changed": 4,
+      "retained_detailed_class_changed": 16,
+      "rows": {
+        "macro -> dropped": 4,
+        "macro -> macro": 46,
+        "macro -> micro": 7,
+        "macro -> negative": 1,
+        "micro -> dropped": 6,
+        "micro -> itc": 4,
+        "micro -> macro": 1,
+        "micro -> micro": 40,
+        "micro -> negative": 2,
+        "negative -> macro": 1,
+        "negative -> negative": 158
+      }
+    },
+    "CAM17_train_transition": {
+      "after": 492,
+      "before": 500,
+      "retained_binary_class_changed": 0,
+      "retained_detailed_class_changed": 3,
+      "rows": {
+        "itc -> itc": 36,
+        "macro -> dropped": 8,
+        "macro -> macro": 76,
+        "macro -> micro": 3,
+        "micro -> micro": 59,
+        "negative -> negative": 318
+      }
+    },
+    "CAM17_training_acc_fixed_predictions_change_envelope_pct_points": {
+      "binary": 1.6,
+      "four_class": 2.1999999999999997
+    },
+    "all_binary_names_match_four_class_when_collapsed": true,
+    "canonical_join_counts": {
+      "CAM16": 386,
+      "CAM17": 964,
+      "CAM17_released_test": 472
+    },
+    "complete_CAM17_train_five_node_groups_stage_transition": {
+      "pN0 -> pN0": 24,
+      "pN0(i+) -> pN0(i+)": 11,
+      "pN1 -> pN1": 26,
+      "pN1 -> pN1mi": 1,
+      "pN1mi -> pN1mi": 21,
+      "pN2 -> pN2": 9
+    },
+    "scope_strict_group_split_current_author_code": {
+      "all": {
+        "binary_mixed": 139,
+        "four_class_mixed": 141,
+        "groups": 200
+      },
+      "test": {
+        "binary_mixed": 66,
+        "four_class_mixed": 66,
+        "groups": 100
+      },
+      "train": {
+        "binary_mixed": 73,
+        "four_class_mixed": 75,
+        "groups": 100
+      }
+    }
+  },
+  "PLOS_public_manifest_negative_control": {
+    "C16_official_origin_roles": {
+      "test/challenge_train": 18,
+      "train/challenge_train": 84,
+      "val/challenge_train": 18
+    },
+    "C17_synthetic_groups": {
+      "groups_per_section": {
+        "test": 5,
+        "train": 25,
+        "val": 5
+      },
+      "groups_with_multiple_partitions": 0,
+      "synthetic_groups": 35
+    },
+    "WSIs": 280
+  },
+  "RADBOUD_AWS": {
+    "C16_lesion_XML_files": 160,
+    "C16_original_phase_binary": {
+      "test": {
+        "negative": 80,
+        "positive": 49
+      },
+      "train": {
+        "negative": 159,
+        "positive": 111
+      }
+    },
+    "C17_lesion_XML_files": 50,
+    "C17_number_lesion_XML_by_center": {
+      "CWZ": 10,
+      "LPON": 10,
+      "RST": 10,
+      "RUMC": 10,
+      "UMCU": 10
+    },
+    "CAM16": {
+      "files": 399,
+      "unique_published_checksums": 399
+    },
+    "CAM17": {
+      "files": 1000,
+      "unique_published_checksums": 1000
+    },
+    "CAM17_early_Table_4_absolute_changes_by_center": {
+      "CWZ": 0,
+      "LPON": 6,
+      "RST": 4,
+      "RUMC": 0,
+      "UMCU": 0
+    },
+    "CAM17_train_authored_stage_reproduced_count": 100,
+    "CAM17_train_official_synthetic_group_per_center_control": {
+      "groups_per_section": {
+        "CWZ": 20,
+        "LPON": 20,
+        "RST": 20,
+        "RUMC": 20,
+        "UMCU": 20
+      },
+      "groups_with_multiple_partitions": 0,
+      "synthetic_groups": 100
+    },
+    "CAM17_training_RUMC_UMCU_only": {
+      "itc": 10,
+      "macro": 34,
+      "micro": 21,
+      "negative": 135
+    },
+    "CAM17_training_label_counts": {
+      "CWZ": {
+        "itc": 11,
+        "macro": 15,
+        "micro": 10,
+        "negative": 64
+      },
+      "LPON": {
+        "itc": 8,
+        "macro": 26,
+        "micro": 5,
+        "negative": 61
+      },
+      "RST": {
+        "itc": 7,
+        "macro": 12,
+        "micro": 23,
+        "negative": 58
+      },
+      "RUMC": {
+        "itc": 8,
+        "macro": 19,
+        "micro": 13,
+        "negative": 60
+      },
+      "UMCU": {
+        "itc": 2,
+        "macro": 15,
+        "micro": 8,
+        "negative": 75
+      }
+    },
+    "cross_prefix_equal_published_WSI_checksum_count": 0
+  },
+  "input": {
+    "CAM16_image_checksums": {
+      "bytes": 55360,
+      "sha256": "5e4a4efe198cd0427d32f000c7f556f52fbf7f8a422d5210a7c1e5a12ab4ce08"
+    },
+    "CAM16_reference": {
+      "bytes": 12182,
+      "sha256": "12c526868219a5c54931ac052057c6e9ad05df3b67d2b5dadf22ec8aa764601c"
+    },
+    "CAM17_image_checksums": {
+      "bytes": 71099,
+      "sha256": "b2acf3cd5a3a75605cef99d3281cc1565bcc0ce8550fdf6cceb500d993e12008"
+    },
+    "CAM17_stages": {
+      "bytes": 18689,
+      "sha256": "1bf47c5c3b205891210f25cdfd167fb53649f5ae807379e734a50a8ca654b247"
+    },
+    "PLOS_split": {
+      "bytes": 21957,
+      "sha256": "8ff4c852b80031b1433f431c02e5fe93487ea0fea9a46eaf0431ca3ebf978251"
+    },
+    "plus_current_case_code": {
+      "bytes": 3754,
+      "sha256": "f7895d45c2966badccf754047a3cb863783c26196872c5f403ae545a341c3726"
+    },
+    "plus_four": {
+      "bytes": 34392,
+      "sha256": "80731da0f08702ab14519becd887ac7e804f472ff01b5ff742a700ed2452a02e"
+    },
+    "plus_rename": {
+      "bytes": 15139,
+      "sha256": "657119d2ec415f305ba712abf6832194cf16b3ac67d78adf04a56e7feab4c2b6"
+    },
+    "plus_two": {
+      "bytes": 34107,
+      "sha256": "ce7fd55e693f43675284d267eced8625fe1433010bf43ed388c7725486ed7510"
+    }
+  }
+}
