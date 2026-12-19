@@ -6,8 +6,8 @@
 
 | 文献原件 | 定位 |
 |---|---|
-| [伯小皖等，中華医学超声杂志（电子版）21(3):304–309，出版 HTML](https://chaosheng.cma-cmc.com.cn/EN/abstract/article/1672-6448/33400)、[同刊中文页](https://chaosheng.cma-cmc.com.cn/CN/10.3877/cma.j.issn.1672-6448.2024.03.009) | 方法：统计分析和外部队列；结果 3、表 2、表 3。|
-| [出版 PDF](https://chaosheng.cma-cmc.com.cn/CN/PDF/10.3877/cma.j.issn.1672-6448.2024.03.009) | 479,885 字节，SHA-256 `0ae8bdbb0f5edccbea68a0b0fa3c4f4dad516a9e5e3129b2f717cc9e77a3754f`。纸本 p.307（PDF 第 4 页）表 2 和表 3；p.306 统计方法。|
+| [伯小皖等，中华医学超声杂志（电子版）21(3):304–309，出版 HTML](https://chaosheng.cma-cmc.com.cn/EN/abstract/article/1672-6448/33400)、[同刊中文页](https://chaosheng.cma-cmc.com.cn/CN/10.3877/cma.j.issn.1672-6448.2024.03.009) | 方法：统计分析和外部队列；结果 3、表 2、表 3。|
+| [出版 PDF](https://chaosheng.cma-cmc.com.cn/CN/PDF/10.3877/cma.j.issn.1672-6448.2024.03.009) | 479,885 字节，SHA-256 `0ae8bdbb0f5edccbea68a0b0fa3c4f4dad516a9e5e3129b2f717cc9e77a3754f`。纸本 p.307（PDF 第 4 页）表 2，p.308（第 5 页）图 2，p.309（第 6 页）表 3；p.306 统计方法。|
 | [期刊印刷 DOI](https://doi.org/10.3877/cma.j.issn.1672-6448.2024.03.009)、[本次 HTTPS 解析终点](https://zhwsgflbdzzz.cma-cmc.com.cn/CN/10.3877/cma.j.issn.1672-6448.2024.03.009) | 终点题名《食管鳞状细胞癌及癌前病变的诊疗研究进展》；该刊[第 11 卷第 3 期目录](https://zhwsgflbdzzz.cma-cmc.com.cn/CN/Y2024/V11/I03)也列相同 DOI。直接期刊链接用于区分两篇。|
 | [Zhang 等，PLOS ONE 21(10):e0358892](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0358892)、[印刷 PDF](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0358892&type=printable) | Data Availability；Methods: TN3K dataset/DDTI dataset，8:1:1 和 seed 42；DDTI 实验表 3/5/7；Cross-dataset evaluation 图 11。|
 | [Zheng 等，Biomedical Engineering Letters 14(4)，原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11208362/) | DOI [10.1007/s13534-024-00375-2](https://doi.org/10.1007/s13534-024-00375-2)，Generalization capabilities，表 7 和 8；参考文献 26–28。|
