@@ -1,0 +1,657 @@
+{
+  "inputs": [
+    {
+      "url": "https://tcga.xenahubs.net/download/TCGA.HNSC.sampleMap/HNSC_clinicalMatrix",
+      "download_sha256": "d054a6727060d4d42077352772e1d7778908d2e134fa035ef399e464a9e52bf2",
+      "unzipped_sha256": "d054a6727060d4d42077352772e1d7778908d2e134fa035ef399e464a9e52bf2",
+      "native_bytes": 684094
+    },
+    {
+      "url": "https://tcga.xenahubs.net/download/TCGA.HNSC.sampleMap/HiSeqV2.gz",
+      "download_sha256": "ed2b083b327cc1ccb1274b017a9eb1b40ac28fc63b7942b31448e4a6885a596a",
+      "unzipped_sha256": "8e2bf40b87077e6bd1ac18b1555888c6047b56641eec251b6bcca449ed14f423",
+      "native_bytes": 83929499
+    }
+  ],
+  "followup_rule": "death time for deceased, last follow-up for living; positive days; one primary RNA sample per case",
+  "site_definition": [
+    "Alveolar Ridge",
+    "Buccal Mucosa",
+    "Floor of mouth",
+    "Hard Palate",
+    "Lip",
+    "Oral Cavity",
+    "Oral Tongue"
+  ],
+  "all_primary_data_rows_before_donor_deduplication": 517,
+  "deduplicated_eligible_primary_cases": 517,
+  "eligible_primary_cavum_oris_plus_named_oral": 312,
+  "site_counts": {
+    "Oral Tongue": 127,
+    "Larynx": 116,
+    "Base of tongue": 27,
+    "Floor of mouth": 62,
+    "Buccal Mucosa": 22,
+    "Alveolar Ridge": 18,
+    "Tonsil": 43,
+    "Hard Palate": 7,
+    "Oropharynx": 9,
+    "Hypopharynx": 10,
+    "Oral Cavity": 73,
+    "Lip": 3
+  },
+  "comparators": {
+    "AURKA": {
+      "fig4_reported_high_low": [
+        298,
+        201
+      ],
+      "pan_series_fig4_fraction_cutpoint": 9.2889,
+      "full_fixed_fraction": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.2889,
+        "score_min": 6.6224,
+        "score_max": 11.3682,
+        "low_n": 208,
+        "high_n": 309,
+        "events_high": 139,
+        "events_low": 81,
+        "logrank_p": 0.07530816492694632,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5429860561811115,
+          0.5819177167229981,
+          0.5503069503864756
+        ]
+      },
+      "oral_fixed_fraction": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.2889,
+        "score_min": 6.6224,
+        "score_max": 11.3682,
+        "low_n": 136,
+        "high_n": 176,
+        "events_high": 89,
+        "events_low": 55,
+        "logrank_p": 0.06777146505792533,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5355840140481022,
+          0.6103164266278819,
+          0.49760429897650843
+        ]
+      },
+      "full_local_median": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.4543,
+        "score_min": 6.6224,
+        "score_max": 11.3682,
+        "low_n": 259,
+        "high_n": 258,
+        "events_high": 117,
+        "events_low": 103,
+        "logrank_p": 0.07658594343149985,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5429860561811115,
+          0.5819177167229981,
+          0.5503069503864756
+        ]
+      },
+      "oral_local_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.41,
+        "score_min": 6.6224,
+        "score_max": 11.3682,
+        "low_n": 156,
+        "high_n": 156,
+        "events_high": 84,
+        "events_low": 60,
+        "logrank_p": 0.006706196367867042,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5355840140481022,
+          0.6103164266278819,
+          0.49760429897650843
+        ]
+      },
+      "oral_fixed_full_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.4543,
+        "score_min": 6.6224,
+        "score_max": 11.3682,
+        "low_n": 164,
+        "high_n": 148,
+        "events_high": 79,
+        "events_low": 65,
+        "logrank_p": 0.016230088638025438,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5355840140481022,
+          0.6103164266278819,
+          0.49760429897650843
+        ]
+      }
+    },
+    "AURKB": {
+      "fig4_reported_high_low": [
+        140,
+        359
+      ],
+      "pan_series_fig4_fraction_cutpoint": 9.88615,
+      "full_fixed_fraction": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.88615,
+        "score_min": 6.3037,
+        "score_max": 11.8577,
+        "low_n": 372,
+        "high_n": 145,
+        "events_high": 60,
+        "events_low": 160,
+        "logrank_p": 0.8555842496996384,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5065086812314603,
+          0.5155497988462158,
+          0.5127831508406124
+        ]
+      },
+      "oral_fixed_fraction": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.88615,
+        "score_min": 6.3037,
+        "score_max": 11.8577,
+        "low_n": 236,
+        "high_n": 76,
+        "events_high": 39,
+        "events_low": 105,
+        "logrank_p": 0.5132265391443693,
+        "ipcw_AUC_1y_3y_5y": [
+          0.520654857223915,
+          0.5686288052976138,
+          0.47906381901581774
+        ]
+      },
+      "full_local_median": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.3414,
+        "score_min": 6.3037,
+        "score_max": 11.8577,
+        "low_n": 259,
+        "high_n": 258,
+        "events_high": 103,
+        "events_low": 117,
+        "logrank_p": 0.1960544434066727,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5065086812314603,
+          0.5155497988462158,
+          0.5127831508406124
+        ]
+      },
+      "oral_local_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.1365,
+        "score_min": 6.3037,
+        "score_max": 11.8577,
+        "low_n": 156,
+        "high_n": 156,
+        "events_high": 80,
+        "events_low": 64,
+        "logrank_p": 0.10740039853188456,
+        "ipcw_AUC_1y_3y_5y": [
+          0.520654857223915,
+          0.5686288052976138,
+          0.47906381901581774
+        ]
+      },
+      "oral_fixed_full_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.3414,
+        "score_min": 6.3037,
+        "score_max": 11.8577,
+        "low_n": 184,
+        "high_n": 128,
+        "events_high": 63,
+        "events_low": 81,
+        "logrank_p": 0.5391266966428465,
+        "ipcw_AUC_1y_3y_5y": [
+          0.520654857223915,
+          0.5686288052976138,
+          0.47906381901581774
+        ]
+      }
+    },
+    "CDC6": {
+      "fig4_reported_high_low": [
+        323,
+        176
+      ],
+      "pan_series_fig4_fraction_cutpoint": 9.193950000000001,
+      "full_fixed_fraction": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.193950000000001,
+        "score_min": 6.4642,
+        "score_max": 12.8492,
+        "low_n": 182,
+        "high_n": 335,
+        "events_high": 146,
+        "events_low": 74,
+        "logrank_p": 0.20302717053404748,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5209185738901622,
+          0.5112845317817121,
+          0.5786401146949118
+        ]
+      },
+      "oral_fixed_fraction": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.193950000000001,
+        "score_min": 6.4642,
+        "score_max": 11.2431,
+        "low_n": 140,
+        "high_n": 172,
+        "events_high": 90,
+        "events_low": 54,
+        "logrank_p": 0.004056088134765019,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5590805795462405,
+          0.590615936515271,
+          0.5953781477068077
+        ]
+      },
+      "full_local_median": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.4727,
+        "score_min": 6.4642,
+        "score_max": 12.8492,
+        "low_n": 259,
+        "high_n": 258,
+        "events_high": 104,
+        "events_low": 116,
+        "logrank_p": 0.6327303727327575,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5209185738901622,
+          0.5112845317817121,
+          0.5786401146949118
+        ]
+      },
+      "oral_local_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.270199999999999,
+        "score_min": 6.4642,
+        "score_max": 11.2431,
+        "low_n": 156,
+        "high_n": 156,
+        "events_high": 80,
+        "events_low": 64,
+        "logrank_p": 0.01768005095644498,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5590805795462405,
+          0.590615936515271,
+          0.5953781477068077
+        ]
+      },
+      "oral_fixed_full_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.4727,
+        "score_min": 6.4642,
+        "score_max": 11.2431,
+        "low_n": 186,
+        "high_n": 126,
+        "events_high": 63,
+        "events_low": 81,
+        "logrank_p": 0.015525038633138984,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5590805795462405,
+          0.590615936515271,
+          0.5953781477068077
+        ]
+      }
+    },
+    "BIRC5": {
+      "fig4_reported_high_low": [
+        191,
+        308
+      ],
+      "pan_series_fig4_fraction_cutpoint": 9.78945,
+      "full_fixed_fraction": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.78945,
+        "score_min": 6.6384,
+        "score_max": 12.8113,
+        "low_n": 319,
+        "high_n": 198,
+        "events_high": 82,
+        "events_low": 138,
+        "logrank_p": 0.23815544306787945,
+        "ipcw_AUC_1y_3y_5y": [
+          0.539534899157687,
+          0.5539973783812184,
+          0.579423164238845
+        ]
+      },
+      "oral_fixed_fraction": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.78945,
+        "score_min": 6.6384,
+        "score_max": 12.8113,
+        "low_n": 202,
+        "high_n": 110,
+        "events_high": 53,
+        "events_low": 91,
+        "logrank_p": 0.1900027139858557,
+        "ipcw_AUC_1y_3y_5y": [
+          0.540435286435956,
+          0.5904667065981013,
+          0.5723940876793241
+        ]
+      },
+      "full_local_median": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.5727,
+        "score_min": 6.6384,
+        "score_max": 12.8113,
+        "low_n": 259,
+        "high_n": 258,
+        "events_high": 110,
+        "events_low": 110,
+        "logrank_p": 0.059261384624263946,
+        "ipcw_AUC_1y_3y_5y": [
+          0.539534899157687,
+          0.5539973783812184,
+          0.579423164238845
+        ]
+      },
+      "oral_local_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.462900000000001,
+        "score_min": 6.6384,
+        "score_max": 12.8113,
+        "low_n": 156,
+        "high_n": 156,
+        "events_high": 77,
+        "events_low": 67,
+        "logrank_p": 0.05027960897758558,
+        "ipcw_AUC_1y_3y_5y": [
+          0.540435286435956,
+          0.5904667065981013,
+          0.5723940876793241
+        ]
+      },
+      "oral_fixed_full_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.5727,
+        "score_min": 6.6384,
+        "score_max": 12.8113,
+        "low_n": 170,
+        "high_n": 142,
+        "events_high": 70,
+        "events_low": 74,
+        "logrank_p": 0.03870882864139985,
+        "ipcw_AUC_1y_3y_5y": [
+          0.540435286435956,
+          0.5904667065981013,
+          0.5723940876793241
+        ]
+      }
+    },
+    "E2F7": {
+      "fig4_reported_high_low": [
+        326,
+        173
+      ],
+      "pan_series_fig4_fraction_cutpoint": 7.9815000000000005,
+      "full_fixed_fraction": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 7.9815000000000005,
+        "score_min": 3.3174,
+        "score_max": 10.7209,
+        "low_n": 179,
+        "high_n": 338,
+        "events_high": 143,
+        "events_low": 77,
+        "logrank_p": 0.9557256189415883,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5028610193699778,
+          0.4800034351920513,
+          0.5479055276243507
+        ]
+      },
+      "oral_fixed_fraction": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 7.9815000000000005,
+        "score_min": 3.3174,
+        "score_max": 10.6959,
+        "low_n": 131,
+        "high_n": 181,
+        "events_high": 91,
+        "events_low": 53,
+        "logrank_p": 0.06232373701133581,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5578145786676952,
+          0.5705679645114151,
+          0.5799150982385101
+        ]
+      },
+      "full_local_median": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 8.3517,
+        "score_min": 3.3174,
+        "score_max": 10.7209,
+        "low_n": 259,
+        "high_n": 258,
+        "events_high": 106,
+        "events_low": 114,
+        "logrank_p": 0.792068004901054,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5028610193699778,
+          0.4800034351920513,
+          0.5479055276243507
+        ]
+      },
+      "oral_local_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 8.1408,
+        "score_min": 3.3174,
+        "score_max": 10.6959,
+        "low_n": 156,
+        "high_n": 156,
+        "events_high": 79,
+        "events_low": 65,
+        "logrank_p": 0.015613814359415843,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5578145786676952,
+          0.5705679645114151,
+          0.5799150982385101
+        ]
+      },
+      "oral_fixed_full_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 8.3517,
+        "score_min": 3.3174,
+        "score_max": 10.6959,
+        "low_n": 184,
+        "high_n": 128,
+        "events_high": 65,
+        "events_low": 79,
+        "logrank_p": 0.023983105841847447,
+        "ipcw_AUC_1y_3y_5y": [
+          0.5578145786676952,
+          0.5705679645114151,
+          0.5799150982385101
+        ]
+      }
+    },
+    "UHRF1": {
+      "fig4_reported_high_low": [
+        264,
+        235
+      ],
+      "pan_series_fig4_fraction_cutpoint": 9.209150000000001,
+      "full_fixed_fraction": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.209150000000001,
+        "score_min": 6.5137,
+        "score_max": 11.3259,
+        "low_n": 243,
+        "high_n": 274,
+        "events_high": 115,
+        "events_low": 105,
+        "logrank_p": 0.6677548805919175,
+        "ipcw_AUC_1y_3y_5y": [
+          0.48103363515975994,
+          0.4491981975584652,
+          0.4391393207490652
+        ]
+      },
+      "oral_fixed_fraction": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.209150000000001,
+        "score_min": 7.171,
+        "score_max": 11.3259,
+        "low_n": 172,
+        "high_n": 140,
+        "events_high": 72,
+        "events_low": 72,
+        "logrank_p": 0.11540675188223554,
+        "ipcw_AUC_1y_3y_5y": [
+          0.526349162224407,
+          0.53013728244253,
+          0.44874327091653066
+        ]
+      },
+      "full_local_median": {
+        "n": 517,
+        "events": 220,
+        "min_time": 0.0054757015742642025,
+        "max_time": 17.568788501026695,
+        "score_neutral": 9.2644,
+        "score_min": 6.5137,
+        "score_max": 11.3259,
+        "low_n": 259,
+        "high_n": 258,
+        "events_high": 104,
+        "events_low": 116,
+        "logrank_p": 0.20963996556878403,
+        "ipcw_AUC_1y_3y_5y": [
+          0.48103363515975994,
+          0.4491981975584652,
+          0.4391393207490652
+        ]
+      },
+      "oral_local_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.04355,
+        "score_min": 7.171,
+        "score_max": 11.3259,
+        "low_n": 156,
+        "high_n": 156,
+        "events_high": 77,
+        "events_low": 67,
+        "logrank_p": 0.4299363506457555,
+        "ipcw_AUC_1y_3y_5y": [
+          0.526349162224407,
+          0.53013728244253,
+          0.44874327091653066
+        ]
+      },
+      "oral_fixed_full_median": {
+        "n": 312,
+        "events": 144,
+        "min_time": 0.030116358658453114,
+        "max_time": 15.003422313483915,
+        "score_neutral": 9.2644,
+        "score_min": 7.171,
+        "score_max": 11.3259,
+        "low_n": 179,
+        "high_n": 133,
+        "events_high": 66,
+        "events_low": 78,
+        "logrank_p": 0.33552440317237325,
+        "ipcw_AUC_1y_3y_5y": [
+          0.526349162224407,
+          0.53013728244253,
+          0.44874327091653066
+        ]
+      }
+    }
+  }
+}
