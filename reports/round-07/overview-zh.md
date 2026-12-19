@@ -13,6 +13,10 @@
 | 胶质瘤模型公共测序归档 | 方法 WES 写 NovaSeq 6000；26 条公开 WXS 归档中 20 条标 HiSeq X Ten、6 条标 NovaSeq 6000。RNA 时间序列归档 38 条平均 4,561 万条两端 reads，正文为 6,500 万。 | [NCBI 项目](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA597654) · [分案](wang-glioma-sequencing/report-zh.md) · [复算](wang-glioma-sequencing/results.json) |
 | ACE-Breast-02 乳腺癌Ⅲ期 | 同一中期截止客观缓解终稿正文 144，会议 141；141/221 与所刊比例及区间相合。两项随机分层的表图边际不同，会议肺病总数 71，分级及终稿对应 72。 | [期刊原文](https://doi.org/10.1038/s41392-025-02149-3) · [分案](ace-breast-02/report-zh.md) · [复算输入](ace-breast-02/evidence.json) |
 
+## 限定筛查对照
+
+五篇 Cell Research 的 21 份公开工作簿包含 482,090 个合格窗口，按预先固定的非密码学随机流范围扫描得到 0 个匹配；9 个植入对照全部检出。[筛查与复算](cell-research-rng-scope/screen-zh.md)
+
 ## 证据边界
 
 本文比对的是公开申报文本和刊载的统计口径，不据此判断作者或申报者动机；临床分析的实际删失及分组记录需从原材料核定。
