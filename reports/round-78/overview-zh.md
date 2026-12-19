@@ -6,6 +6,7 @@
 | --- | --- |
 | [Semorinemab 两项随机证据与国内引文](semorinemab-tauriel-lauriet/report-zh.md) | 安全性分子分母、预排版复用、两个共同端点及随访时间。 |
 | [肾癌 E-MTAB-1980 基线与阵列外验](emtabsato-baseline-lineage/report.md) | 240人母组、101阵列、同团队两张基线表与免疫疗法证据单位。 |
+| [胃印戒细胞癌：跨刊病理视野与预后表](gastric-signet-ring/report-zh.md) | 同区域原图留出复核，国内 Cox 区间下界及 CA199 计数。 |
 
 ## 证据边界
 
