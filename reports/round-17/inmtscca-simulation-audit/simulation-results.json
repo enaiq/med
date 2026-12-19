@@ -1,0 +1,952 @@
+{
+  "bio_code_source_release": {
+    "accession": "BT007330",
+    "id": 220,
+    "version": "0.1.0",
+    "archive_sha256": "ceaa710cbf4c01af335172a4a0e6685520fc30f3866ec64798cd16364272b7a6",
+    "member_sha256": {
+      "example.m": "05d62d79ceddd72c1e28d2afd89798b69cd25cd171dc2bba49733838fd4619a1",
+      "hocMTSCCA.m": "628bb2fe8f1d19e35e5026c79c5c1ab6ca80542e261fe7f6e31ccef27f262c6e",
+      "pcMTSCCA.m": "c58f8c7b534e5464460a14347f7633b9a3f54270e2e368d5b18b44a428b5b937",
+      "Synthetic_Data.mat": "932d65232750f377a0bbdd6e2fa78557770193450323acb16c93efb463aa7906"
+    }
+  },
+  "publisher_pmc_xml": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10634656.1/PMC10634656.1.xml",
+    "sha256": "5dc3661e6ce25fc053beec12052fcd92564b39fd81be7517d55137821950b68f"
+  },
+  "table_1_testing_ccc": {
+    "SMCCA": {
+      "dataset1": [
+        0.96,
+        0.97,
+        0.98
+      ],
+      "dataset2": [
+        0.83,
+        0.8,
+        0.87
+      ],
+      "dataset1_minus_dataset2": [
+        0.13,
+        0.17,
+        0.11
+      ]
+    },
+    "Adaptive SMCCA": {
+      "dataset1": [
+        0.96,
+        0.97,
+        0.98
+      ],
+      "dataset2": [
+        0.83,
+        0.84,
+        0.92
+      ],
+      "dataset1_minus_dataset2": [
+        0.13,
+        0.13,
+        0.06
+      ]
+    },
+    "RelPMDCCA": {
+      "dataset1": [
+        0.93,
+        0.94,
+        0.96
+      ],
+      "dataset2": [
+        0.83,
+        0.82,
+        0.89
+      ],
+      "dataset1_minus_dataset2": [
+        0.1,
+        0.12,
+        0.07
+      ]
+    },
+    "pcMTSCCA": {
+      "dataset1": [
+        0.97,
+        0.97,
+        0.99
+      ],
+      "dataset2": [
+        0.84,
+        0.84,
+        0.93
+      ],
+      "dataset1_minus_dataset2": [
+        0.13,
+        0.13,
+        0.06
+      ]
+    },
+    "hocMTSCCA": {
+      "dataset1": [
+        0.97,
+        0.97,
+        0.99
+      ],
+      "dataset2": [
+        0.83,
+        0.84,
+        0.93
+      ],
+      "dataset1_minus_dataset2": [
+        0.14,
+        0.13,
+        0.06
+      ]
+    }
+  },
+  "paired_generation_comparison": {
+    "seed": 1729,
+    "model_sigma": [
+      0.05,
+      0.2
+    ],
+    "matrices": [
+      "X",
+      "Y1",
+      "Y2",
+      "Y3"
+    ],
+    "population_energy_snr_ratio": [
+      0.4,
+      0.3333333333,
+      0.3333333333,
+      1.2
+    ],
+    "realized_energy_snr_under_sigma_005": [
+      0.3180912118,
+      0.2884419359,
+      0.2865199874,
+      1.0345219115
+    ],
+    "realized_energy_snr_under_sigma_020": [
+      0.3180912118,
+      0.2884419359,
+      0.2865199874,
+      1.0345219115
+    ],
+    "positive_control_only_residual_sigma_020_snr": [
+      0.079522803,
+      0.072110484,
+      0.0716299969,
+      0.2586304779
+    ],
+    "maximum_abs_difference_after_multiplying_sigma_005_input_by_two": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maximum_abs_difference_of_separately_normalized_inputs": [
+      2.77556e-17,
+      5.55112e-17,
+      5.55112e-17,
+      5.55112e-17
+    ],
+    "positive_control_max_column_normalized_difference": [
+      0.0612867109,
+      0.0892249728,
+      0.0865779596,
+      0.1078733157
+    ]
+  },
+  "third_moment_positive_and_negative_controls": {
+    "independent_balanced_signs": {
+      "n": 160,
+      "all_pairwise_correlation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "raw_third_centered_moment": 0.0,
+      "unit_euclidean_norm_third_moment": 0.0
+    },
+    "parity_positive_control": {
+      "n": 160,
+      "all_pairwise_correlation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "raw_third_centered_moment": 1.0,
+      "unit_euclidean_norm_third_moment": 0.0004941059
+    }
+  },
+  "expected_absolute_null_gaussian_correlation_for_holdout_sizes": {
+    "40": 0.1285853206,
+    "48": 0.1170040879,
+    "49": 0.1157660539,
+    "60": 0.1043167861
+  },
+  "biocode_demo_truths": {
+    "dimensions_X_Y1_Y2_Y3": [
+      [
+        200,
+        250
+      ],
+      [
+        200,
+        120
+      ],
+      [
+        200,
+        150
+      ],
+      [
+        200,
+        200
+      ]
+    ],
+    "constant_runs_1_based_inclusive": [
+      [
+        [
+          1,
+          20,
+          0
+        ],
+        [
+          21,
+          80,
+          -1
+        ],
+        [
+          81,
+          190,
+          0
+        ],
+        [
+          191,
+          250,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          20,
+          0
+        ],
+        [
+          21,
+          80,
+          1
+        ],
+        [
+          81,
+          120,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          20,
+          0
+        ],
+        [
+          21,
+          70,
+          2
+        ],
+        [
+          71,
+          150,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          100,
+          0
+        ],
+        [
+          101,
+          150,
+          3
+        ],
+        [
+          151,
+          200,
+          0
+        ]
+      ]
+    ],
+    "different_entries_from_published_truths_or_null_if_dimension_varies": {
+      "dataset1_and_2": [
+        180,
+        60,
+        80,
+        110
+      ],
+      "dataset3": [
+        40,
+        20,
+        40,
+        50
+      ],
+      "dataset4": [
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "independent_matlab_update_translation_fixed_five_folds_not_published_nested_cv": {
+    "published_formula_sigma_005_pc": {
+      "per_fold": [
+        {
+          "fold": 1,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.000164533,
+          "training_pearson": [
+            0.8674782181,
+            0.8641859785,
+            0.8523897788
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.7338111593,
+            0.7657833529,
+            0.7677171339
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.7624762172,
+            0.7859620755,
+            0.785562092
+          ]
+        },
+        {
+          "fold": 2,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001284434,
+          "training_pearson": [
+            0.8531724785,
+            0.8606820518,
+            0.8481628671
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.7718221741,
+            0.6921475473,
+            0.7940202666
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.7789727671,
+            0.6967084274,
+            0.7990730558
+          ]
+        },
+        {
+          "fold": 3,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001163877,
+          "training_pearson": [
+            0.8786601227,
+            0.8623043139,
+            0.8641760483
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.740760951,
+            0.7642215247,
+            0.7595243767
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.7445661999,
+            0.7705632623,
+            0.7605989022
+          ]
+        },
+        {
+          "fold": 4,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001178796,
+          "training_pearson": [
+            0.8713128743,
+            0.8742070641,
+            0.8654831709
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.7169721413,
+            0.6343378042,
+            0.7319973362
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.7504021229,
+            0.6369094246,
+            0.7317387515
+          ]
+        },
+        {
+          "fold": 5,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 6.8514e-05,
+          "training_pearson": [
+            0.8556867299,
+            0.8561122346,
+            0.8367316666
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.8149493406,
+            0.8065777885,
+            0.8537417805
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.8285247926,
+            0.8179008548,
+            0.8652480101
+          ]
+        }
+      ],
+      "signed_average_test": [
+        0.7556631532,
+        0.7326136035,
+        0.7814001788
+      ],
+      "absolute_average_test": [
+        0.7556631532,
+        0.7326136035,
+        0.7814001788
+      ]
+    },
+    "published_formula_sigma_020_pc": {
+      "per_fold": [
+        {
+          "fold": 1,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.000164533,
+          "training_pearson": [
+            0.8674782181,
+            0.8641859785,
+            0.8523897788
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.7338111593,
+            0.7657833529,
+            0.7677171339
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.7624762172,
+            0.7859620755,
+            0.785562092
+          ]
+        },
+        {
+          "fold": 2,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001284434,
+          "training_pearson": [
+            0.8531724785,
+            0.8606820518,
+            0.8481628671
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.7718221741,
+            0.6921475473,
+            0.7940202666
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.7789727671,
+            0.6967084274,
+            0.7990730558
+          ]
+        },
+        {
+          "fold": 3,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001163877,
+          "training_pearson": [
+            0.8786601227,
+            0.8623043139,
+            0.8641760483
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.740760951,
+            0.7642215247,
+            0.7595243767
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.7445661999,
+            0.7705632623,
+            0.7605989022
+          ]
+        },
+        {
+          "fold": 4,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001178796,
+          "training_pearson": [
+            0.8713128743,
+            0.8742070641,
+            0.8654831709
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.7169721413,
+            0.6343378042,
+            0.7319973362
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.7504021229,
+            0.6369094246,
+            0.7317387515
+          ]
+        },
+        {
+          "fold": 5,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 6.8514e-05,
+          "training_pearson": [
+            0.8556867299,
+            0.8561122346,
+            0.8367316666
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.8149493406,
+            0.8065777885,
+            0.8537417805
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.8285247926,
+            0.8179008548,
+            0.8652480101
+          ]
+        }
+      ],
+      "signed_average_test": [
+        0.7556631532,
+        0.7326136035,
+        0.7814001788
+      ],
+      "absolute_average_test": [
+        0.7556631532,
+        0.7326136035,
+        0.7814001788
+      ]
+    },
+    "only_residual_scale_positive_control_pc": {
+      "per_fold": [
+        {
+          "fold": 1,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001727595,
+          "training_pearson": [
+            0.7895168202,
+            0.7727060242,
+            0.7200963808
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.3566388553,
+            0.4487942213,
+            0.4531004568
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.3747244036,
+            0.4738189769,
+            0.4714568981
+          ]
+        },
+        {
+          "fold": 2,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001068216,
+          "training_pearson": [
+            0.7813060137,
+            0.7646227085,
+            0.7234687334
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.406031509,
+            0.2838470218,
+            0.4786989532
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.4157318607,
+            0.2842613688,
+            0.4795988076
+          ]
+        },
+        {
+          "fold": 3,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001164677,
+          "training_pearson": [
+            0.7920488124,
+            0.7648293133,
+            0.7131390494
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.3236721084,
+            0.4851772934,
+            0.4907276229
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.336042745,
+            0.509782249,
+            0.494680692
+          ]
+        },
+        {
+          "fold": 4,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 0.0001333584,
+          "training_pearson": [
+            0.7893793259,
+            0.7760963959,
+            0.7445468514
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.3553126058,
+            0.1380806419,
+            0.2946772243
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.3603580437,
+            0.1202945259,
+            0.282270605
+          ]
+        },
+        {
+          "fold": 5,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 7.80306e-05,
+          "training_pearson": [
+            0.7934938338,
+            0.7902603891,
+            0.7014931418
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.419332111,
+            0.5024567713,
+            0.5584297379
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.4330087136,
+            0.4873918807,
+            0.5783243154
+          ]
+        }
+      ],
+      "signed_average_test": [
+        0.3721974379,
+        0.3716711899,
+        0.455126799
+      ],
+      "absolute_average_test": [
+        0.3721974379,
+        0.3716711899,
+        0.455126799
+      ]
+    },
+    "archive_demo_hoc_omega_1": {
+      "per_fold": [
+        {
+          "fold": 1,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 4.63982e-05,
+          "training_pearson": [
+            0.9842325122,
+            0.9907494258,
+            0.9935910255
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.8974669188,
+            0.9545179817,
+            0.9681014212
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.9042232486,
+            0.9557648819,
+            0.9680502123
+          ]
+        },
+        {
+          "fold": 2,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 3.62241e-05,
+          "training_pearson": [
+            0.9830580374,
+            0.9900872488,
+            0.9931773733
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.9201674293,
+            0.9683154842,
+            0.9774438129
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.9235659061,
+            0.9689163794,
+            0.9784932371
+          ]
+        },
+        {
+          "fold": 3,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 3.52205e-05,
+          "training_pearson": [
+            0.9814081805,
+            0.9897159498,
+            0.9931365835
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.9432444461,
+            0.9728050333,
+            0.9823377986
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.9420086161,
+            0.9710257651,
+            0.98260852
+          ]
+        },
+        {
+          "fold": 4,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 3.00785e-05,
+          "training_pearson": [
+            0.9832704775,
+            0.9914944046,
+            0.99337044
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.9363999989,
+            0.9568400621,
+            0.9747469675
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.9357025848,
+            0.9568658168,
+            0.9741488349
+          ]
+        },
+        {
+          "fold": 5,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 1.65709e-05,
+          "training_pearson": [
+            0.9818905015,
+            0.9884032181,
+            0.99175905
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.9585782312,
+            0.9824071689,
+            0.9854545604
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.9574145685,
+            0.9823349625,
+            0.9853147285
+          ]
+        }
+      ],
+      "signed_average_test": [
+        0.9311714049,
+        0.966977146,
+        0.9776169121
+      ],
+      "absolute_average_test": [
+        0.9311714049,
+        0.966977146,
+        0.9776169121
+      ]
+    },
+    "archive_demo_hoc_omega_0": {
+      "per_fold": [
+        {
+          "fold": 1,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 4.61652e-05,
+          "training_pearson": [
+            0.984233275,
+            0.9907473939,
+            0.9935903071
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.8974464219,
+            0.9544877439,
+            0.9680893905
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.9041970325,
+            0.9557334097,
+            0.9680357053
+          ]
+        },
+        {
+          "fold": 2,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 3.59925e-05,
+          "training_pearson": [
+            0.9830569127,
+            0.9900867301,
+            0.9931768727
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.920146593,
+            0.9683193846,
+            0.9774323624
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.923544219,
+            0.9689206713,
+            0.9784845274
+          ]
+        },
+        {
+          "fold": 3,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 3.5011e-05,
+          "training_pearson": [
+            0.9814088523,
+            0.98971451,
+            0.9931346942
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.9432410927,
+            0.9728012251,
+            0.9823334618
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.942004447,
+            0.9710204836,
+            0.9826040126
+          ]
+        },
+        {
+          "fold": 4,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 2.98393e-05,
+          "training_pearson": [
+            0.9832730651,
+            0.9914932285,
+            0.9933685276
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.9364102661,
+            0.956839464,
+            0.9747464841
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.935711087,
+            0.9568647733,
+            0.9741481043
+          ]
+        },
+        {
+          "fold": 5,
+          "training_n": 160,
+          "testing_n": 40,
+          "iterations": 100,
+          "training_third_moment_of_fitted_scores": 1.62772e-05,
+          "training_pearson": [
+            0.9818883471,
+            0.988403359,
+            0.9917569975
+          ],
+          "within_holdout_normalized_test_pearson": [
+            0.9585666005,
+            0.982392783,
+            0.9854471922
+          ],
+          "training_normalization_applied_to_test_pearson": [
+            0.9574031073,
+            0.9823206749,
+            0.985307677
+          ]
+        }
+      ],
+      "signed_average_test": [
+        0.9311621948,
+        0.9669681201,
+        0.9776097782
+      ],
+      "absolute_average_test": [
+        0.9311621948,
+        0.9669681201,
+        0.9776097782
+      ]
+    },
+    "paired_sigma_max_absolute_fold_score_difference": 3.33067e-16,
+    "noise_only_control_max_absolute_fold_score_difference": 0.4962571623,
+    "demo_hoc_omega_ablation_max_absolute_fold_score_difference": 3.02377e-05
+  }
+}
