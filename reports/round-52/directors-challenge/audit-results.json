@@ -1,0 +1,875 @@
+{
+  "cohorts": {
+    "GSE18842": {
+      "arrays": 91,
+      "comparison": 45,
+      "tumor": 46
+    },
+    "GSE19188": {
+      "arrays": 156,
+      "comparison": 65,
+      "tumor": 91
+    },
+    "GSE31210": {
+      "arrays": 246,
+      "comparison": 20,
+      "explicit_tumor_linked_lung_controls": 15,
+      "tumor": 226
+    },
+    "GSE33532": {
+      "arrays": 100,
+      "case_block_counts": {
+        "4T+1N": 20
+      },
+      "comparison": 20,
+      "distinct_source_patients": 20,
+      "tumor": 80
+    },
+    "GSE68465": {
+      "arrays": 462,
+      "comparison": 19,
+      "comparison_complete_os": 0,
+      "comparison_source": {
+        "Stratagene": 19
+      },
+      "comparison_title_prefixes": {
+        "CL": 1,
+        "Moff_Strat": 4,
+        "NCI_Control": 4,
+        "NCI_control": 10
+      },
+      "tumor": 443,
+      "tumor_complete_os": 442,
+      "tumor_disease_field": {
+        "Lung Adenocarcinoma": 443
+      },
+      "tumor_os_ge_1month": 439
+    }
+  },
+  "maqc": {
+    "MAQC_same_assay_control": {
+      "A": {
+        "median_r": {
+          "A": 0.9932222291927553,
+          "B": 0.7294399476362644,
+          "C": 0.9606669209812956,
+          "D": 0.8692030244112796
+        },
+        "n": 30,
+        "nearest_centroid": {
+          "A": 30
+        }
+      },
+      "B": {
+        "median_r": {
+          "A": 0.7283913996591463,
+          "B": 0.9924726171073814,
+          "C": 0.8430354597470155,
+          "D": 0.9444283872303723
+        },
+        "n": 30,
+        "nearest_centroid": {
+          "B": 30
+        }
+      },
+      "C": {
+        "median_r": {
+          "A": 0.9618700002104881,
+          "B": 0.8459404354044084,
+          "C": 0.994397632160265,
+          "D": 0.9574559926199591
+        },
+        "n": 30,
+        "nearest_centroid": {
+          "C": 30
+        }
+      },
+      "D": {
+        "median_r": {
+          "A": 0.8686435350116553,
+          "B": 0.9475869985613954,
+          "C": 0.9549169458643054,
+          "D": 0.9946523452795801
+        },
+        "n": 30,
+        "nearest_centroid": {
+          "D": 30
+        }
+      }
+    },
+    "controls_by_type": {
+      "?": 20,
+      "A": 30,
+      "B": 30,
+      "C": 30,
+      "D": 30
+    },
+    "director_comparisons": {
+      "median_r": {
+        "A": 0.8997855165020833,
+        "B": 0.6781048693938972,
+        "C": 0.8759011076050747,
+        "D": 0.8006884813086215
+      },
+      "n": 19,
+      "nearest_centroid": {
+        "A": 19
+      }
+    },
+    "director_tumors": {
+      "median_r": {
+        "A": 0.7737857591016796,
+        "B": 0.6517774093635104,
+        "C": 0.7659150439293927,
+        "D": 0.7232496600562245
+      },
+      "n": 443,
+      "nearest_centroid": {
+        "A": 430,
+        "C": 13
+      }
+    },
+    "shared_probes": 22277,
+    "true_lung_comparisons": {
+      "median_r": {
+        "A": 0.7611307634455067,
+        "B": 0.6971934997224933,
+        "C": 0.7682309679169075,
+        "D": 0.746004544697924
+      },
+      "n": 20,
+      "nearest_centroid": {
+        "C": 20
+      }
+    }
+  },
+  "probe_annotation": {
+    "570": {
+      "CAV1": [
+        "203065_s_at",
+        "212097_at"
+      ],
+      "CCL4": [
+        "204103_at"
+      ],
+      "CDH5": [
+        "204677_at"
+      ],
+      "HBZ": [
+        "206647_at"
+      ],
+      "HLA-DRA": [
+        "208894_at",
+        "210982_s_at"
+      ],
+      "SPP1": [
+        "1568574_x_at",
+        "209875_s_at"
+      ],
+      "TRIP13": [
+        "204033_at"
+      ]
+    },
+    "96": {
+      "CAV1": [
+        "203065_s_at",
+        "212097_at"
+      ],
+      "CCL4": [
+        "204103_at"
+      ],
+      "CDH5": [
+        "204677_at"
+      ],
+      "HBZ": [
+        "206647_at"
+      ],
+      "HLA-DRA": [
+        "208894_at",
+        "210982_s_at"
+      ],
+      "SPP1": [
+        "209875_s_at"
+      ],
+      "TRIP13": [
+        "204033_at"
+      ]
+    }
+  },
+  "scores": {
+    "GSE18842": {
+      "CAV1": {
+        "203065_s_at": {
+          "auc_free_direction": 0.9956521739130435,
+          "auc_high_tumor": 0.004347826086956522,
+          "median_comparison": 12.6455,
+          "median_tumor": 9.7369
+        },
+        "212097_at": {
+          "auc_free_direction": 0.9975845410628019,
+          "auc_high_tumor": 0.0024154589371980675,
+          "median_comparison": 12.6624,
+          "median_tumor": 9.796244999999999
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9971014492753624,
+          "auc_high_tumor": 0.002898550724637681,
+          "median_comparison": 12.65655,
+          "median_tumor": 9.843052499999999
+        }
+      },
+      "CCL4": {
+        "204103_at": {
+          "auc_free_direction": 0.8299516908212561,
+          "auc_high_tumor": 0.17004830917874397,
+          "median_comparison": 9.46452,
+          "median_tumor": 8.233575
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.8299516908212561,
+          "auc_high_tumor": 0.17004830917874397,
+          "median_comparison": 9.46452,
+          "median_tumor": 8.233575
+        }
+      },
+      "CDH5": {
+        "204677_at": {
+          "auc_free_direction": 0.966183574879227,
+          "auc_high_tumor": 0.033816425120772944,
+          "median_comparison": 9.27224,
+          "median_tumor": 6.5533850000000005
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.966183574879227,
+          "auc_high_tumor": 0.033816425120772944,
+          "median_comparison": 9.27224,
+          "median_tumor": 6.5533850000000005
+        }
+      },
+      "HBZ": {
+        "206647_at": {
+          "auc_free_direction": 0.6113526570048309,
+          "auc_high_tumor": 0.38864734299516907,
+          "median_comparison": 3.66329,
+          "median_tumor": 3.627365
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.6113526570048309,
+          "auc_high_tumor": 0.38864734299516907,
+          "median_comparison": 3.66329,
+          "median_tumor": 3.627365
+        }
+      },
+      "HLA-DRA": {
+        "208894_at": {
+          "auc_free_direction": 0.8376811594202899,
+          "auc_high_tumor": 0.16231884057971013,
+          "median_comparison": 13.1919,
+          "median_tumor": 12.38325
+        },
+        "210982_s_at": {
+          "auc_free_direction": 0.8782608695652174,
+          "auc_high_tumor": 0.12173913043478261,
+          "median_comparison": 13.1417,
+          "median_tumor": 12.10065
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.8647342995169083,
+          "auc_high_tumor": 0.13526570048309178,
+          "median_comparison": 13.174199999999999,
+          "median_tumor": 12.222975
+        }
+      },
+      "SPP1": {
+        "1568574_x_at": {
+          "auc_free_direction": 0.9594202898550724,
+          "auc_high_tumor": 0.9594202898550724,
+          "median_comparison": 3.24575,
+          "median_tumor": 3.77815,
+          "welch_p_after_log2": 7.69304098702248e-11,
+          "welch_p_on_published_scale": 7.715612358880676e-09,
+          "wilcoxon_rank_sum_p": 4.5202145883222817e-14
+        },
+        "209875_s_at": {
+          "auc_free_direction": 0.957487922705314,
+          "auc_high_tumor": 0.957487922705314,
+          "median_comparison": 7.31136,
+          "median_tumor": 11.9683,
+          "welch_p_after_log2": 5.480513019340468e-18,
+          "welch_p_on_published_scale": 1.9354701808580357e-21,
+          "wilcoxon_rank_sum_p": 5.764433870971062e-14
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9608695652173913,
+          "auc_high_tumor": 0.9608695652173913,
+          "median_comparison": 5.336015,
+          "median_tumor": 7.85414,
+          "welch_p_after_log2": 3.384933096164542e-20,
+          "welch_p_on_published_scale": 4.0282016698046294e-21,
+          "wilcoxon_rank_sum_p": 3.7642468023590003e-14
+        }
+      },
+      "TRIP13": {
+        "204033_at": {
+          "auc_free_direction": 0.9903381642512077,
+          "auc_high_tumor": 0.9903381642512077,
+          "median_comparison": 5.10684,
+          "median_tumor": 8.379755
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9903381642512077,
+          "auc_high_tumor": 0.9903381642512077,
+          "median_comparison": 5.10684,
+          "median_tumor": 8.379755
+        }
+      }
+    },
+    "GSE19188": {
+      "CAV1": {
+        "203065_s_at": {
+          "auc_free_direction": 0.9585798816568047,
+          "auc_high_tumor": 0.04142011834319527,
+          "median_comparison": 1.646580285,
+          "median_tumor": -1.108674113
+        },
+        "212097_at": {
+          "auc_free_direction": 0.9688926458157228,
+          "auc_high_tumor": 0.03110735418427726,
+          "median_comparison": 1.636147363,
+          "median_tumor": -1.025974769
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9648351648351648,
+          "auc_high_tumor": 0.035164835164835165,
+          "median_comparison": 1.6028937125,
+          "median_tumor": -1.0396435450000001
+        }
+      },
+      "CCL4": {
+        "204103_at": {
+          "auc_free_direction": 0.7411665257819104,
+          "auc_high_tumor": 0.2588334742180896,
+          "median_comparison": 0.558561116,
+          "median_tumor": -0.403454356
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.7411665257819104,
+          "auc_high_tumor": 0.2588334742180896,
+          "median_comparison": 0.558561116,
+          "median_tumor": -0.403454356
+        }
+      },
+      "CDH5": {
+        "204677_at": {
+          "auc_free_direction": 0.9653423499577346,
+          "auc_high_tumor": 0.034657650042265425,
+          "median_comparison": 1.581313598,
+          "median_tumor": -1.010280905
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9653423499577346,
+          "auc_high_tumor": 0.034657650042265425,
+          "median_comparison": 1.581313598,
+          "median_tumor": -1.010280905
+        }
+      },
+      "HBZ": {
+        "206647_at": {
+          "auc_free_direction": 0.5658495350803043,
+          "auc_high_tumor": 0.43415046491969567,
+          "median_comparison": 0.003180446,
+          "median_tumor": -0.058014318
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.5658495350803043,
+          "auc_high_tumor": 0.43415046491969567,
+          "median_comparison": 0.003180446,
+          "median_tumor": -0.058014318
+        }
+      },
+      "HLA-DRA": {
+        "208894_at": {
+          "auc_free_direction": 0.8131868131868132,
+          "auc_high_tumor": 0.18681318681318682,
+          "median_comparison": 0.794956615,
+          "median_tumor": -0.180846532
+        },
+        "210982_s_at": {
+          "auc_free_direction": 0.8297548605240913,
+          "auc_high_tumor": 0.17024513947590872,
+          "median_comparison": 0.830717469,
+          "median_tumor": -0.249838171
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.8214708368554522,
+          "auc_high_tumor": 0.17852916314454775,
+          "median_comparison": 0.8183413175,
+          "median_tumor": -0.233698315
+        }
+      },
+      "SPP1": {
+        "1568574_x_at": {
+          "auc_free_direction": 0.9115807269653423,
+          "auc_high_tumor": 0.9115807269653423,
+          "median_comparison": -0.693398696,
+          "median_tumor": 0.323401706,
+          "welch_p_on_published_scale": 2.1589825287728055e-17,
+          "wilcoxon_rank_sum_p": 2.1427102733380306e-18
+        },
+        "209875_s_at": {
+          "auc_free_direction": 0.9401521555367709,
+          "auc_high_tumor": 0.9401521555367709,
+          "median_comparison": -2.314548258,
+          "median_tumor": 1.979677618,
+          "welch_p_on_published_scale": 1.555051274272787e-31,
+          "wilcoxon_rank_sum_p": 8.20167170467909e-21
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9396449704142011,
+          "auc_high_tumor": 0.9396449704142011,
+          "median_comparison": -1.556221374,
+          "median_tumor": 1.1236983715,
+          "welch_p_on_published_scale": 7.94461200961015e-33,
+          "wilcoxon_rank_sum_p": 9.082189321643562e-21
+        }
+      },
+      "TRIP13": {
+        "204033_at": {
+          "auc_free_direction": 0.9249366018596787,
+          "auc_high_tumor": 0.9249366018596787,
+          "median_comparison": -1.443200425,
+          "median_tumor": 1.182489735
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9249366018596787,
+          "auc_high_tumor": 0.9249366018596787,
+          "median_comparison": -1.443200425,
+          "median_tumor": 1.182489735
+        }
+      }
+    },
+    "GSE31210": {
+      "CAV1": {
+        "203065_s_at": {
+          "auc_free_direction": 0.9787610619469027,
+          "auc_high_tumor": 0.021238938053097345,
+          "median_comparison": 10657.115399999999,
+          "median_tumor": 2402.88965
+        },
+        "212097_at": {
+          "auc_free_direction": 0.9734513274336283,
+          "auc_high_tumor": 0.02654867256637168,
+          "median_comparison": 24909.1315,
+          "median_tumor": 9878.8655
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9794247787610619,
+          "auc_high_tumor": 0.020575221238938055,
+          "median_comparison": 17620.452225,
+          "median_tumor": 6041.144025
+        }
+      },
+      "CCL4": {
+        "204103_at": {
+          "auc_free_direction": 0.5603982300884955,
+          "auc_high_tumor": 0.4396017699115044,
+          "median_comparison": 846.7672464,
+          "median_tumor": 764.1365499999999
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.5603982300884955,
+          "auc_high_tumor": 0.4396017699115044,
+          "median_comparison": 846.7672464,
+          "median_tumor": 764.1365499999999
+        }
+      },
+      "CDH5": {
+        "204677_at": {
+          "auc_free_direction": 0.9692477876106195,
+          "auc_high_tumor": 0.030752212389380532,
+          "median_comparison": 3615.3019000000004,
+          "median_tumor": 683.33855
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9692477876106195,
+          "auc_high_tumor": 0.030752212389380532,
+          "median_comparison": 3615.3019000000004,
+          "median_tumor": 683.33855
+        }
+      },
+      "HBZ": {
+        "206647_at": {
+          "auc_free_direction": 0.6652654867256638,
+          "auc_high_tumor": 0.3347345132743363,
+          "median_comparison": 24.0001955,
+          "median_tumor": 10.1063415
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.6652654867256638,
+          "auc_high_tumor": 0.3347345132743363,
+          "median_comparison": 24.0001955,
+          "median_tumor": 10.1063415
+        }
+      },
+      "HLA-DRA": {
+        "208894_at": {
+          "auc_free_direction": 0.565929203539823,
+          "auc_high_tumor": 0.565929203539823,
+          "median_comparison": 11666.031500000001,
+          "median_tumor": 11625.9355
+        },
+        "210982_s_at": {
+          "auc_free_direction": 0.515929203539823,
+          "auc_high_tumor": 0.515929203539823,
+          "median_comparison": 10572.312000000002,
+          "median_tumor": 10277.364000000001
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.5460176991150443,
+          "auc_high_tumor": 0.5460176991150443,
+          "median_comparison": 11097.70275,
+          "median_tumor": 11105.632
+        }
+      },
+      "SPP1": {
+        "1568574_x_at": {
+          "auc_free_direction": 0.8641592920353982,
+          "auc_high_tumor": 0.8641592920353982,
+          "median_comparison": 10.36621265,
+          "median_tumor": 46.018888000000004,
+          "welch_p_after_log2": 2.1119403008271295e-06,
+          "welch_p_on_published_scale": 4.923017355128543e-24,
+          "wilcoxon_rank_sum_p": 6.862143723731169e-08
+        },
+        "209875_s_at": {
+          "auc_free_direction": 0.9219026548672566,
+          "auc_high_tumor": 0.9219026548672566,
+          "median_comparison": 243.006985,
+          "median_tumor": 6958.7318749999995,
+          "welch_p_after_log2": 5.528858220158442e-09,
+          "welch_p_on_published_scale": 2.3516094668608583e-17,
+          "wilcoxon_rank_sum_p": 4.093300896410155e-10
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9219026548672566,
+          "auc_high_tumor": 0.9219026548672566,
+          "median_comparison": 121.84871290000001,
+          "median_tumor": 3498.52343275,
+          "welch_p_after_log2": 4.714633609103632e-09,
+          "welch_p_on_published_scale": 1.975146083563477e-17,
+          "wilcoxon_rank_sum_p": 4.093300896410155e-10
+        }
+      },
+      "TRIP13": {
+        "204033_at": {
+          "auc_free_direction": 0.7382743362831858,
+          "auc_high_tumor": 0.7382743362831858,
+          "median_comparison": 139.51745,
+          "median_tumor": 287.60175
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.7382743362831858,
+          "auc_high_tumor": 0.7382743362831858,
+          "median_comparison": 139.51745,
+          "median_tumor": 287.60175
+        }
+      }
+    },
+    "GSE33532": {
+      "CAV1": {
+        "203065_s_at": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 0.0,
+          "median_comparison": 11.643236155,
+          "median_tumor": 9.130772612000001
+        },
+        "212097_at": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 0.0,
+          "median_comparison": 12.43999767,
+          "median_tumor": 10.093598065
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 0.0,
+          "median_comparison": 12.032341624999999,
+          "median_tumor": 9.629865189250001
+        }
+      },
+      "CCL4": {
+        "204103_at": {
+          "auc_free_direction": 0.740625,
+          "auc_high_tumor": 0.259375,
+          "median_comparison": 8.694289151500001,
+          "median_tumor": 7.590398352499999
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.740625,
+          "auc_high_tumor": 0.259375,
+          "median_comparison": 8.694289151500001,
+          "median_tumor": 7.590398352499999
+        }
+      },
+      "CDH5": {
+        "204677_at": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 0.0,
+          "median_comparison": 10.19747942,
+          "median_tumor": 7.321476266
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 0.0,
+          "median_comparison": 10.19747942,
+          "median_tumor": 7.321476266
+        }
+      },
+      "HLA-DRA": {
+        "208894_at": {
+          "auc_free_direction": 0.88625,
+          "auc_high_tumor": 0.11375,
+          "median_comparison": 12.404196415000001,
+          "median_tumor": 11.817959745
+        },
+        "210982_s_at": {
+          "auc_free_direction": 0.905,
+          "auc_high_tumor": 0.095,
+          "median_comparison": 12.01697229,
+          "median_tumor": 11.350083905
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.8975,
+          "auc_high_tumor": 0.1025,
+          "median_comparison": 12.21104811,
+          "median_tumor": 11.5829488175
+        }
+      },
+      "SPP1": {
+        "209875_s_at": {
+          "auc_free_direction": 0.960625,
+          "auc_high_tumor": 0.960625,
+          "median_comparison": 6.9831320990000005,
+          "median_tumor": 11.62076351,
+          "welch_p_after_log2": 7.567771978949806e-08,
+          "welch_p_on_published_scale": 1.7214353502259144e-09,
+          "wilcoxon_rank_sum_p": 2.2009270072583917e-10
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.960625,
+          "auc_high_tumor": 0.960625,
+          "median_comparison": 6.9831320990000005,
+          "median_tumor": 11.62076351,
+          "welch_p_after_log2": 7.567771978949806e-08,
+          "welch_p_on_published_scale": 1.7214353502259144e-09,
+          "wilcoxon_rank_sum_p": 2.2009270072583917e-10
+        }
+      },
+      "TRIP13": {
+        "204033_at": {
+          "array_unpaired_welch": {
+            "df": 46.59706215902016,
+            "difference": 1.9444766082999987,
+            "n": [
+              80,
+              20
+            ],
+            "p": 1.0664546544617702e-10,
+            "t": 8.272961855659021
+          },
+          "auc_free_direction": 0.88375,
+          "auc_high_tumor": 0.88375,
+          "median_comparison": 5.231389546000001,
+          "median_tumor": 7.521062217,
+          "participant_paired_t": {
+            "df": 19.0,
+            "difference": 1.9444766083000005,
+            "n": [
+              20,
+              20
+            ],
+            "p": 1.3343262091582938e-05,
+            "t": 5.814410164134258
+          }
+        },
+        "mean_on_published_scale": {
+          "array_unpaired_welch": {
+            "df": 46.59706215902016,
+            "difference": 1.9444766082999987,
+            "n": [
+              80,
+              20
+            ],
+            "p": 1.0664546544617702e-10,
+            "t": 8.272961855659021
+          },
+          "auc_free_direction": 0.88375,
+          "auc_high_tumor": 0.88375,
+          "median_comparison": 5.231389546000001,
+          "median_tumor": 7.521062217,
+          "participant_paired_t": {
+            "df": 19.0,
+            "difference": 1.9444766083000005,
+            "n": [
+              20,
+              20
+            ],
+            "p": 1.3343262091582938e-05,
+            "t": 5.814410164134258
+          }
+        }
+      }
+    },
+    "GSE68465": {
+      "CAV1": {
+        "203065_s_at": {
+          "auc_free_direction": 0.9473684210526316,
+          "auc_high_tumor": 0.05263157894736842,
+          "median_comparison": 3291.14,
+          "median_tumor": 975.456
+        },
+        "212097_at": {
+          "auc_free_direction": 0.9720803136509445,
+          "auc_high_tumor": 0.02791968634905548,
+          "median_comparison": 4952.97,
+          "median_tumor": 1312.98
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9625757395746704,
+          "auc_high_tumor": 0.03742426042532969,
+          "median_comparison": 4182.155,
+          "median_tumor": 1137.605
+        }
+      },
+      "CCL4": {
+        "204103_at": {
+          "auc_free_direction": 0.9978614708328383,
+          "auc_high_tumor": 0.9978614708328383,
+          "median_comparison": 17.902,
+          "median_tumor": 495.669
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9978614708328383,
+          "auc_high_tumor": 0.9978614708328383,
+          "median_comparison": 17.902,
+          "median_tumor": 495.669
+        }
+      },
+      "CDH5": {
+        "204677_at": {
+          "auc_free_direction": 0.9998811928240465,
+          "auc_high_tumor": 0.9998811928240465,
+          "median_comparison": 7.01231,
+          "median_tumor": 271.657
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9998811928240465,
+          "auc_high_tumor": 0.9998811928240465,
+          "median_comparison": 7.01231,
+          "median_tumor": 271.657
+        }
+      },
+      "HBZ": {
+        "206647_at": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 0.0,
+          "median_comparison": 5244.33,
+          "median_tumor": 4.98105
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 0.0,
+          "median_comparison": 5244.33,
+          "median_tumor": 4.98105
+        }
+      },
+      "HLA-DRA": {
+        "208894_at": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 1.0,
+          "median_comparison": 53.1722,
+          "median_tumor": 10860.5
+        },
+        "210982_s_at": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 1.0,
+          "median_comparison": 10.4462,
+          "median_tumor": 10756.0
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 1.0,
+          "auc_high_tumor": 1.0,
+          "median_comparison": 35.704,
+          "median_tumor": 10728.8
+        }
+      },
+      "SPP1": {
+        "209875_s_at": {
+          "auc_free_direction": 0.6701912795532851,
+          "auc_high_tumor": 0.6701912795532851,
+          "median_comparison": 2968.46,
+          "median_tumor": 4814.86,
+          "welch_p_after_log2": 1.7218234265210983e-07,
+          "welch_p_on_published_scale": 3.534493433543162e-30,
+          "wilcoxon_rank_sum_p": 0.011976430900856929
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.6701912795532851,
+          "auc_high_tumor": 0.6701912795532851,
+          "median_comparison": 2968.46,
+          "median_tumor": 4814.86,
+          "welch_p_after_log2": 1.7218234265210983e-07,
+          "welch_p_on_published_scale": 3.534493433543162e-30,
+          "wilcoxon_rank_sum_p": 0.011976430900856929
+        }
+      },
+      "TRIP13": {
+        "204033_at": {
+          "auc_free_direction": 0.9720803136509445,
+          "auc_high_tumor": 0.02791968634905548,
+          "complete_os_median_split_p": 0.0008032652533086748,
+          "median_comparison": 1435.01,
+          "median_tumor": 450.533,
+          "overall_with_exact_median_dropped": {
+            "n": 442,
+            "p": 0.0008032652533086748
+          },
+          "radiotherapy_median_full_cut_p": 0.21567222740756725,
+          "radiotherapy_median_own_cut_p": 0.03742909783168091,
+          "radiotherapy_n": 65,
+          "radiotherapy_with_exact_median_dropped": {
+            "n": 64,
+            "p": 0.029159528794416353
+          }
+        },
+        "mean_on_published_scale": {
+          "auc_free_direction": 0.9720803136509445,
+          "auc_high_tumor": 0.02791968634905548,
+          "complete_os_median_split_p": 0.0008032652533086748,
+          "median_comparison": 1435.01,
+          "median_tumor": 450.533,
+          "overall_with_exact_median_dropped": {
+            "n": 442,
+            "p": 0.0008032652533086748
+          },
+          "radiotherapy_median_full_cut_p": 0.21567222740756725,
+          "radiotherapy_median_own_cut_p": 0.03742909783168091,
+          "radiotherapy_n": 65,
+          "radiotherapy_with_exact_median_dropped": {
+            "n": 64,
+            "p": 0.029159528794416353
+          }
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "GPL570.annot.gz": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+    "GPL96.soft.txt": "34e01f9a175dc3927f8bd0f8301b164dcb6540ba26ffa360540ae597a360752c",
+    "GSE18842.matrix.gz": "2f0633ed58482ffc86b0d498cc5a39dcc78c9451672dc16a18eba7c11700d638",
+    "GSE19188.matrix.gz": "5727861258fb9b30862ed41a2e72fda266641c92e4015e664ec79d3b80702915",
+    "GSE31210.matrix.gz": "6d74024711fcb64ce6a6db3565682045e140b60ecdc8c214302e25b8f92847fb",
+    "GSE33532.matrix.gz": "1f927973b310c9bcb493898673cee4348f590b1306429bf11f8bf1b582e9a4b9",
+    "GSE5350.matrix.gz": "96c66124724567d6cd8d399ef3107a150640f842c6ddac4004e14a6faafedbed",
+    "GSE68465.matrix.gz": "f4a74ef436302e016029df8cea8e01a1a36c98d087501c78668e05727d38bdbf"
+  }
+}
