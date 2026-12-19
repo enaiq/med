@@ -1,0 +1,290 @@
+{
+  "Braun_CheckMate009_lineage": {
+    "Braun_S1_CM009_RNA_rows": 16,
+    "Braun_S1_CM009_clinical_rows": 35,
+    "claimed_CheckMate_composition_from_LIMD2_Table_S1": {
+      "CM-009": 16,
+      "CM-010": 45,
+      "CM-025": 250
+    },
+    "public_trial_key_and_duration_checks": {
+      "Any_EBI_visit": {
+        "Braun_RNA_evaluable_for_20pct": 14,
+        "Braun_RNA_has_suffix_candidate": 15,
+        "field_close_matches": {
+          "OS_within_half_day": 29,
+          "OS_within_one_day": 29,
+          "PFS_within_half_day": 29,
+          "PFS_within_one_day": 29,
+          "best_overall_response": 28,
+          "sex": 29
+        },
+        "offset_controls": {
+          "-1": {
+            "N": 17,
+            "OS_and_PFS_both_within_one_day": 0
+          },
+          "1": {
+            "N": 23,
+            "OS_and_PFS_both_within_one_day": 0
+          }
+        },
+        "suffix_candidates": 29
+      },
+      "Screen": {
+        "Braun_RNA_evaluable_for_20pct": 14,
+        "Braun_RNA_has_suffix_candidate": 15,
+        "field_close_matches": {
+          "OS_within_half_day": 27,
+          "OS_within_one_day": 27,
+          "PFS_within_half_day": 27,
+          "PFS_within_one_day": 27,
+          "best_overall_response": 26,
+          "sex": 27
+        },
+        "offset_controls": {
+          "-1": {
+            "N": 13,
+            "OS_and_PFS_both_within_one_day": 0
+          },
+          "1": {
+            "N": 16,
+            "OS_and_PFS_both_within_one_day": 0
+          }
+        },
+        "suffix_candidates": 27
+      },
+      "Week4": {
+        "Braun_RNA_evaluable_for_20pct": 11,
+        "Braun_RNA_has_suffix_candidate": 11,
+        "field_close_matches": {
+          "OS_within_half_day": 22,
+          "OS_within_one_day": 22,
+          "PFS_within_half_day": 22,
+          "PFS_within_one_day": 22,
+          "best_overall_response": 22,
+          "sex": 22
+        },
+        "offset_controls": {
+          "-1": {
+            "N": 14,
+            "OS_and_PFS_both_within_one_day": 0
+          },
+          "1": {
+            "N": 15,
+            "OS_and_PFS_both_within_one_day": 0
+          }
+        },
+        "suffix_candidates": 22
+      }
+    }
+  },
+  "EBI_SDRF": {
+    "assay_rows": 114,
+    "distinct_individual_keys": 72,
+    "platform": {
+      "A-GEOD-19099": 114
+    },
+    "separate_timepoints": {
+      "Screen": {
+        "BOR": {
+          "CR": 2,
+          "NE": 3,
+          "PD": 19,
+          "PR": 7,
+          "SD": 28
+        },
+        "N": 59,
+        "Response20pct": {
+          "20pctDec": 13,
+          "NE": 3,
+          "Not20pct": 43
+        },
+        "joint": {
+          "CR/20pctDec": 2,
+          "NE/NE": 3,
+          "PD/Not20pct": 19,
+          "PR/20pctDec": 7,
+          "SD/20pctDec": 4,
+          "SD/Not20pct": 24
+        }
+      },
+      "Week4": {
+        "BOR": {
+          "CR": 2,
+          "NE": 2,
+          "PD": 19,
+          "PR": 4,
+          "SD": 28
+        },
+        "N": 55,
+        "Response20pct": {
+          "20pctDec": 11,
+          "Not20pct": 44
+        },
+        "joint": {
+          "CR/20pctDec": 2,
+          "NE/Not20pct": 2,
+          "PD/Not20pct": 19,
+          "PR/20pctDec": 4,
+          "SD/20pctDec": 5,
+          "SD/Not20pct": 23
+        }
+      }
+    },
+    "technology": {
+      "array assay": 114
+    },
+    "timepoint_pattern_individuals": {
+      "Screen": 17,
+      "Screen+Week4": 42,
+      "Week4": 13
+    }
+  },
+  "article": {
+    "Fig5B_Mann_Whitney_P": 0.03,
+    "Fig5D_P_and_V": [
+      0.004,
+      0.38
+    ],
+    "Fig5E_AUC": 0.74,
+    "Fig5E_sensitivity_specificity": [
+      0.85,
+      0.6
+    ],
+    "RECIST_v1_1_in_methods": true,
+    "baseline_assay_declared_bulk_RNA_seq_in_results": true,
+    "reported_R_NR": [
+      13,
+      43
+    ]
+  },
+  "baseline_RECIST_positive_negative": [
+    9,
+    47
+  ],
+  "conditional_rank_preserving_RECIST_correction": [
+    {
+      "PPV": 0.32142857142857145,
+      "Pearson": {
+        "Cramer_V": 0.4375949744936837,
+        "P": 0.0010578886179585763,
+        "chi_square": 10.72340425531915
+      },
+      "attainable_AUC_range_no_ties": [
+        0.6879432624113475,
+        0.9456264775413712
+      ],
+      "attainable_U_range_no_ties": [
+        291,
+        400
+      ],
+      "moved_among_old_threshold_high": 2,
+      "sensitivity": 1.0,
+      "specificity": 0.5957446808510638,
+      "tp_fn_fp_tn": [
+        9,
+        0,
+        19,
+        28
+      ]
+    },
+    {
+      "PPV": 0.2857142857142857,
+      "Pearson": {
+        "Cramer_V": 0.3403516468284206,
+        "P": 0.010866635309699975,
+        "chi_square": 6.486997635933806
+      },
+      "attainable_AUC_range_no_ties": [
+        0.624113475177305,
+        0.8770685579196218
+      ],
+      "attainable_U_range_no_ties": [
+        264,
+        371
+      ],
+      "moved_among_old_threshold_high": 3,
+      "sensitivity": 0.8888888888888888,
+      "specificity": 0.574468085106383,
+      "tp_fn_fp_tn": [
+        8,
+        1,
+        20,
+        27
+      ]
+    },
+    {
+      "PPV": 0.25,
+      "Pearson": {
+        "Cramer_V": 0.2431083191631576,
+        "P": 0.06887237117137425,
+        "chi_square": 3.309692671394799
+      },
+      "attainable_AUC_range_no_ties": [
+        0.5650118203309693,
+        0.8037825059101655
+      ],
+      "attainable_U_range_no_ties": [
+        239,
+        340
+      ],
+      "moved_among_old_threshold_high": 4,
+      "sensitivity": 0.7777777777777778,
+      "specificity": 0.5531914893617021,
+      "tp_fn_fp_tn": [
+        7,
+        2,
+        21,
+        26
+      ]
+    }
+  ],
+  "positive_control_mosaic_from_rounded_sensitivity_specificity": {
+    "Pearson": {
+      "Cramer_V": 0.3806594409940322,
+      "P": 0.004391282120860249,
+      "chi_square": 8.11449016100179
+    },
+    "tp_fn_fp_tn": [
+      11,
+      2,
+      17,
+      26
+    ]
+  },
+  "published_AUC_and_Mann_Whitney_alignment": {
+    "AUC_compatible_integer_U_no_ties": [
+      411,
+      412,
+      413,
+      414,
+      415,
+      416
+    ],
+    "high_direction_integer_U_rounding_to_p_0_03_no_ties": [
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394
+    ],
+    "max_continuity_corrected_normal_two_sided_P_even_if_tied_variance_reduced": 0.011096914284592821,
+    "two_sided_exact_null_P_from_each_published_AUC_compatible_U": {
+      "411": 0.0097970828348709,
+      "412": 0.009217577171342623,
+      "413": 0.008668012838453535,
+      "414": 0.008147107034115244,
+      "415": 0.007653618825897488,
+      "416": 0.007186344956125446
+    }
+  },
+  "source_sha256": {
+    "braun-moesm2.xlsx": "a1f8683676d416b255291dcaa007aa0fa48c736c23e6a7a566664ba528bf205b",
+    "limd2-s1.xlsx": "473a48f19cf3c30c98a1fe7ea50f40d95db69753ca8809705ac3be033977fe49",
+    "limd2.pdf": "9b90cc558a770cec5920d43fe88de3834b5d91aafa0222c45b0f37234ba624d1",
+    "sdrf-3218.tsv": "179c2bdb5f575b3ae3d51bcccadabd96910e7041e8397c117220030c13487427"
+  }
+}

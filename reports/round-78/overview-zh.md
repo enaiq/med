@@ -10,6 +10,7 @@
 | [肌层浸润性膀胱癌保膀胱证据](bc2001-bladder-preservation/report-zh.md) | 两版共识引文、两次 BC2001 随机的定义、答卷与数据库分母。 |
 | [北大 NMIBC 模型与 UROMOL](pku-nmibc-uromol/REPORT.md) | 外部置信区间事件界、五年曲线、Ta/T1 及固定模型十折。 |
 | [Semorinemab 登记配号补证](semorinemab-tauriel-lauriet/registry-addendum/addendum-zh.md) | 国内期刊的试验期别与 NCT 编号，欧美安全性登记分开核对。 |
+| [肾癌 LIMD2 应答与来源补证](limd2-checkmate-endpoint/report.md) | 源20%缩小与 RECIST 分开，同试验队列、ROC 与秩检验对照。 |
 
 ## 证据边界
 
