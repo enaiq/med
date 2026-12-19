@@ -1,0 +1,329 @@
+{
+  "published_figure_3a": {
+    "HOXC5": {
+      "paper_logrank_p": 0.0026,
+      "p_interpret_as_strict_upper_bound": false,
+      "paper_hr_low_vs_high": 0.63,
+      "paper_ci": [
+        0.47,
+        0.85
+      ],
+      "bonferroni_49_same_bound_semantics": 0.12739999999999999,
+      "bonferroni_49_rounded_input_interval": [
+        0.12495,
+        0.12985
+      ]
+    },
+    "VENTX": {
+      "paper_logrank_p": 0.00017,
+      "p_interpret_as_strict_upper_bound": false,
+      "paper_hr_low_vs_high": 0.56,
+      "paper_ci": [
+        0.42,
+        0.76
+      ],
+      "bonferroni_49_same_bound_semantics": 0.00833,
+      "bonferroni_49_rounded_input_interval": [
+        0.008085,
+        0.008575
+      ]
+    },
+    "ISL1": {
+      "paper_logrank_p": 0.011,
+      "p_interpret_as_strict_upper_bound": false,
+      "paper_hr_low_vs_high": 0.64,
+      "paper_ci": [
+        0.45,
+        0.91
+      ],
+      "bonferroni_49_same_bound_semantics": 0.5389999999999999,
+      "bonferroni_49_rounded_input_interval": [
+        0.5145,
+        0.5635
+      ]
+    },
+    "OTP": {
+      "paper_logrank_p": 0.0001,
+      "p_interpret_as_strict_upper_bound": true,
+      "paper_hr_low_vs_high": 0.52,
+      "paper_ci": [
+        0.38,
+        0.71
+      ],
+      "bonferroni_49_same_bound_semantics": 0.0049,
+      "bonferroni_49_rounded_input_interval": [
+        0,
+        0.0049
+      ]
+    }
+  },
+  "source_fingerprints": {
+    "RNA_retention_percent_mt_lt_10_lines": [
+      101,
+      115,
+      129,
+      143
+    ],
+    "paper_percent_mt_phrase": ">10%",
+    "all_candidate_survival_call_line": 228,
+    "motif_display_floor_code_lines": [
+      100,
+      101,
+      102,
+      103
+    ]
+  },
+  "motif_display": {
+    "S5_Tumor_motifs": 870,
+    "S5_Tumor_adjusted_p_equal_zero": 340,
+    "S6_TFs": 49,
+    "S6_values_323_31": 48,
+    "join_gene_round_log2FC_round_minuslog10_adjusted_p_n": 49,
+    "joined_gene_log2FC_with_adjusted_p_zero_n": 48,
+    "floor": 5e-324,
+    "minus_log10_floor": 323.3062153431158,
+    "negative_control_floor_1e_minus_300_exact_matches": 1
+  },
+  "xena": {
+    "n": 533,
+    "deaths": 175,
+    "risk_time_unit": "days in Xena OS.time",
+    "missing_symbols": [
+      "AC0125311",
+      "NKX62",
+      "NKX63"
+    ],
+    "exact_name_count": 46,
+    "logrank_tests": 46,
+    "nominal_p_lt_05": 24,
+    "bonferroni_49_lt_05": 8,
+    "bh_lt_05": 19,
+    "four_figure_TFs": {
+      "HOXC5": {
+        "high_n": 266,
+        "low_n": 267,
+        "high_deaths": 103,
+        "low_deaths": 72,
+        "n_tied_at_median": 1,
+        "median": 5.1152,
+        "logrank_p": 0.0010638981327445686,
+        "bh_q_among_available": 0.005437701567361128,
+        "cox_hr_low_vs_high": 0.6065634428336995,
+        "cox_ci_95": [
+          0.4482939862055819,
+          0.8207096715625971
+        ]
+      },
+      "VENTX": {
+        "high_n": 265,
+        "low_n": 268,
+        "high_deaths": 100,
+        "low_deaths": 75,
+        "n_tied_at_median": 2,
+        "median": 4.862,
+        "logrank_p": 0.0018338837837010243,
+        "bh_q_among_available": 0.007668968550022465,
+        "cox_hr_low_vs_high": 0.6216941970184949,
+        "cox_ci_95": [
+          0.45976377359361165,
+          0.8406570869763751
+        ]
+      },
+      "ISL1": {
+        "high_n": 95,
+        "low_n": 438,
+        "high_deaths": 41,
+        "low_deaths": 134,
+        "n_tied_at_median": 438,
+        "median": 0.0,
+        "logrank_p": 0.011192585937026992,
+        "bh_q_among_available": 0.027097839637012715,
+        "cox_hr_low_vs_high": 0.6377607667469144,
+        "cox_ci_95": [
+          0.44920618707911036,
+          0.9054612498691625
+        ]
+      },
+      "OTP": {
+        "high_n": 254,
+        "low_n": 279,
+        "high_deaths": 109,
+        "low_deaths": 66,
+        "n_tied_at_median": 279,
+        "median": 0.0,
+        "logrank_p": 2.0702490528027667e-05,
+        "bh_q_among_available": 0.00031743818809642425,
+        "cox_hr_low_vs_high": 0.5207334952725335,
+        "cox_ci_95": [
+          0.3835239705786358,
+          0.7070310955782927
+        ]
+      }
+    },
+    "unweighted_mean_linear": {
+      "logrank_p": 0.051619903827101646,
+      "cox_hr_low_vs_high": 1.3443725207814783,
+      "cox_ci_95": [
+        0.9968137021736242,
+        1.8131145977340766
+      ],
+      "high_low_at_risk_0_50_100_150_months": [
+        [
+          266,
+          105,
+          20,
+          0
+        ],
+        [
+          267,
+          95,
+          19,
+          0
+        ]
+      ]
+    },
+    "unweighted_mean_log2_plus_1": {
+      "logrank_p": 0.0013801780657886626,
+      "cox_hr_low_vs_high": 0.6124746625721081,
+      "cox_ci_95": [
+        0.45223375428395624,
+        0.8294940586351671
+      ],
+      "high_low_at_risk_0_50_100_150_months": [
+        [
+          266,
+          91,
+          15,
+          0
+        ],
+        [
+          267,
+          109,
+          24,
+          0
+        ]
+      ]
+    }
+  },
+  "firehose_counts_xena_OS": {
+    "n": 533,
+    "deaths": 175,
+    "risk_time_unit": "days in Xena OS.time",
+    "missing_symbols": [
+      "AC0125311",
+      "NKX62",
+      "NKX63"
+    ],
+    "exact_name_count": 46,
+    "logrank_tests": 46,
+    "nominal_p_lt_05": 20,
+    "bonferroni_49_lt_05": 10,
+    "bh_lt_05": 18,
+    "four_figure_TFs": {
+      "HOXC5": {
+        "high_n": 266,
+        "low_n": 267,
+        "high_deaths": 103,
+        "low_deaths": 72,
+        "n_tied_at_median": 1,
+        "median": 81.90026911354903,
+        "logrank_p": 0.0026257408869007344,
+        "bh_q_among_available": 0.008627434342673842,
+        "cox_hr_low_vs_high": 0.6316242092052566,
+        "cox_ci_95": [
+          0.4670497520734324,
+          0.8541898157167647
+        ]
+      },
+      "VENTX": {
+        "high_n": 266,
+        "low_n": 267,
+        "high_deaths": 103,
+        "low_deaths": 72,
+        "n_tied_at_median": 1,
+        "median": 67.72212598148502,
+        "logrank_p": 0.00017031473502662824,
+        "bh_q_among_available": 0.0015668955622449797,
+        "cox_hr_low_vs_high": 0.5630983131699853,
+        "cox_ci_95": [
+          0.41573011758191675,
+          0.7627056517799781
+        ]
+      },
+      "ISL1": {
+        "high_n": 95,
+        "low_n": 438,
+        "high_deaths": 41,
+        "low_deaths": 134,
+        "n_tied_at_median": 438,
+        "median": 0.0,
+        "logrank_p": 0.011192585937026992,
+        "bh_q_among_available": 0.028603275172402312,
+        "cox_hr_low_vs_high": 0.6377607667469144,
+        "cox_ci_95": [
+          0.44920618707911036,
+          0.9054612498691625
+        ]
+      },
+      "OTP": {
+        "high_n": 254,
+        "low_n": 279,
+        "high_deaths": 109,
+        "low_deaths": 66,
+        "n_tied_at_median": 279,
+        "median": 0.0,
+        "logrank_p": 2.0702490528027667e-05,
+        "bh_q_among_available": 0.0002889826825124765,
+        "cox_hr_low_vs_high": 0.5207334952725335,
+        "cox_ci_95": [
+          0.3835239705786358,
+          0.7070310955782927
+        ]
+      }
+    },
+    "unweighted_mean_linear": {
+      "logrank_p": 0.028513242253348614,
+      "cox_hr_low_vs_high": 1.3947282870179325,
+      "cox_ci_95": [
+        1.0341666316501152,
+        1.8809995749950954
+      ],
+      "high_low_at_risk_0_50_100_150_months": [
+        [
+          266,
+          109,
+          20,
+          0
+        ],
+        [
+          267,
+          91,
+          19,
+          0
+        ]
+      ]
+    },
+    "unweighted_mean_log2_plus_1": {
+      "logrank_p": 0.01111510630048321,
+      "cox_hr_low_vs_high": 0.6778503743623405,
+      "cox_ci_95": [
+        0.5011483820495334,
+        0.9168564570517763
+      ],
+      "high_low_at_risk_0_50_100_150_months": [
+        [
+          266,
+          99,
+          18,
+          0
+        ],
+        [
+          267,
+          101,
+          21,
+          0
+        ]
+      ]
+    }
+  }
+}
