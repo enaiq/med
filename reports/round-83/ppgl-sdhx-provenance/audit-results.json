@@ -1,0 +1,401 @@
+{
+  "Cells": {
+    "AGTR2_diagnostic_SE_sensitivity": {
+      "GPL6244_probe": "8169492",
+      "contrasts": {
+        "paraganglioma": {
+          "mean_expression_diff": [
+            -0.6939190416666658,
+            -0.6713533749999998
+          ],
+          "naive_independent_se": 0.1935775150339144,
+          "pooled_equal_weight_diff": -0.6826362083333328,
+          "shared_control_se": 0.2602227579539041,
+          "tumor_samples_n": [
+            24,
+            4
+          ]
+        },
+        "pheochromocytoma": {
+          "mean_expression_diff": [
+            -0.745655654761904,
+            -0.5639031249999995
+          ],
+          "naive_independent_se": 0.22312542231675203,
+          "pooled_equal_weight_diff": -0.6547793898809517,
+          "shared_control_se": 0.28289323695426116,
+          "tumor_samples_n": [
+            21,
+            3
+          ]
+        }
+      },
+      "eight_shared_RMA_values_pearson": 0.999329303245398
+    },
+    "Zethoven_published_compendium_positive_control": {
+      "n": 735,
+      "pairs_of_series": {
+        "39716": {
+          "Malignancy": {
+            "Benign": 22,
+            "Malignant": 9,
+            "NA": 22
+          },
+          "PCPG": {
+            "Normal": 8,
+            "PGL": 24,
+            "PHEO": 21
+          },
+          "n": 53
+        },
+        "50442": {
+          "Malignancy": {
+            "Benign": 7
+          },
+          "PCPG": {
+            "PGL": 4,
+            "PHEO": 3
+          },
+          "n": 7
+        }
+      }
+    },
+    "four_actual_table1_comparison_rows": [
+      "Pheochromocytoma GSE50442 Shankavaram U (unpublished) 3 PHEO vs. 8 normal GPL6244 : Affymetrix Human Gene 1.0 ST Array",
+      "GSE39716 Shankavaram U [ 27 , 28 , 29 ] 21 PHEO vs. 8 normal GPL6244 : Affymetrix Human Gene 1.0 ST Array",
+      "Paraganglioma GSE50442 Shankavaram U (unpublished) 4 PGL vs. 8 normal GPL6244 : Affymetrix Human Gene 1.0 ST Array",
+      "GSE39716 Shankavaram U [ 27 , 28 , 29 ] 24 PGL vs. 8 normal GPL6244 : Affymetrix Human Gene 1.0 ST Array"
+    ],
+    "normal_control_identity": {
+      "equal_decompressed_CEL_bytes": 8,
+      "equal_gzip_wrappers": 0,
+      "negative_control_matches_against_eight_normal": 0,
+      "negative_control_new_tumors_n": 7,
+      "raw_CEL_pairs": 8
+    }
+  },
+  "Lin": {
+    "GSE39716_malignant_histology": {
+      "paraganglioma": 9
+    },
+    "GSE39716_status_and_location_tags": {
+      "Head and neck": 8,
+      "adrenal": 5,
+      "adrenal_multiple_benign": 1,
+      "adrenal_primary_benign": 5,
+      "bilateral_adrenal_benign": 10,
+      "extraadrenal": 1,
+      "extraadrenal_multiple_benign": 4,
+      "extraadrenal_primary_benign": 2,
+      "extraadrenal_primary_malignant": 3,
+      "malignant_metastases": 6
+    },
+    "GSE39716_tumor_histology": {
+      "paraganglioma": 24,
+      "pheochromocytoma": 21
+    },
+    "GSE67066_sample_type": {
+      "tissue type: Primary tumor tissue | tissue type: benign": 40,
+      "tissue type: Primary tumor tissue | tissue type: malignant": 11
+    },
+    "fixed_two_gene_models_on_GPL6244_public_RMA": {
+      "22_labeled_benign_vs_nine_explicit_malignant": {
+        "N": 31,
+        "cases": 9,
+        "controls": 22,
+        "fit_auc_same_data": 0.6464646464646465,
+        "reconstructed_probe_coefs": [
+          -0.799222131,
+          -0.517206062
+        ]
+      },
+      "all_36_other_tumors_vs_nine_explicit_malignant": {
+        "N": 45,
+        "cases": 9,
+        "controls": 36,
+        "fit_auc_same_data": 0.6327160493827161,
+        "reconstructed_probe_coefs": [
+          -0.790226534,
+          -0.49391122
+        ]
+      },
+      "only_explicit_primary_3_vs_22": {
+        "N": 25,
+        "cases": 3,
+        "controls": 22,
+        "fit_auc_same_data": 0.5757575757575758,
+        "reconstructed_probe_coefs": [
+          0.099821811,
+          -0.005413231
+        ]
+      }
+    },
+    "published_Fig9C_AUC": 0.756
+  },
+  "PUMCH": {
+    "Fishbein_S2": {
+      "SDHB": {
+        "case_n": 15,
+        "primary_n": 15,
+        "specimen_n": 17
+      },
+      "SDHD": {
+        "case_n": 3,
+        "primary_n": 3,
+        "specimen_n": 3
+      },
+      "known_germline_columns": [
+        "EGLN1",
+        "MAX",
+        "NF1",
+        "RET",
+        "SDHB",
+        "SDHD",
+        "TMEM127",
+        "VHL"
+      ],
+      "primary_case_n": 173,
+      "samples": 178,
+      "tumor_type_counts": {
+        "Additional - New Primary": 3,
+        "Metastatic": 2,
+        "Primary solid Tumor": 173
+      }
+    },
+    "SDHAF2_Tcm": {
+      "methods_sign_at_printed_r": "-",
+      "printed_r": -0.176,
+      "table2_sign": "--"
+    },
+    "exact_pairs_n": 22,
+    "pDC_r_minimum_n_under_t_for_lt_001_including_rounding": {
+      "SDHB": 73,
+      "SDHC": 32,
+      "SDHD": 92
+    },
+    "pDC_r_reported_with_P_lt_001": {
+      "SDHB": -0.377,
+      "SDHC": -0.556,
+      "SDHD": -0.338
+    },
+    "pDC_r_with_germline_patient_denominators_fishbein_t_approx_P": {
+      "SDHB": 0.1659920455149781,
+      "SDHD": 0.7804992219822273
+    },
+    "public_expression_versions": {
+      "STAR_TPM": {
+        "specimens": 187,
+        "tissue_code_counts": {
+          "01": 179,
+          "05": 3,
+          "06": 2,
+          "11": 3
+        },
+        "tumor_non11_samples": 184,
+        "unique_case_prefixes_all": 179,
+        "unique_case_prefixes_non11": 179
+      },
+      "legacy": {
+        "specimens": 187,
+        "tissue_code_counts": {
+          "01": 179,
+          "05": 3,
+          "06": 2,
+          "11": 3
+        },
+        "tumor_non11_samples": 184,
+        "unique_case_prefixes_all": 179,
+        "unique_case_prefixes_non11": 179
+      }
+    },
+    "shared_n_compatible_with_rounded_r_P_and_asymptotic_two_sided_t": [
+      183,
+      184
+    ],
+    "spearman_exact_pairs_transcription": {
+      "SDHA": {
+        "DC": [
+          0.157,
+          0.034
+        ],
+        "T helper": [
+          -0.214,
+          0.004
+        ],
+        "TReg": [
+          0.155,
+          0.036
+        ],
+        "Tcm": [
+          -0.148,
+          0.045
+        ],
+        "iDC": [
+          0.15,
+          0.043
+        ]
+      },
+      "SDHAF2": {
+        "Macrophages": [
+          -0.187,
+          0.011
+        ],
+        "Tcm": [
+          -0.176,
+          0.017
+        ],
+        "pDC": [
+          0.152,
+          0.039
+        ]
+      },
+      "SDHB": {
+        "CD8 T": [
+          -0.147,
+          0.047
+        ],
+        "Eosinophils": [
+          0.192,
+          0.009
+        ],
+        "Macrophages": [
+          0.196,
+          0.008
+        ],
+        "T helper": [
+          0.181,
+          0.014
+        ],
+        "TReg": [
+          -0.16,
+          0.03
+        ],
+        "Th17": [
+          0.23,
+          0.002
+        ]
+      },
+      "SDHC": {
+        "Neutrophils": [
+          0.146,
+          0.048
+        ],
+        "T cells": [
+          0.149,
+          0.043
+        ],
+        "T helper": [
+          0.182,
+          0.014
+        ],
+        "Tem": [
+          0.196,
+          0.008
+        ],
+        "Th2": [
+          0.171,
+          0.02
+        ]
+      },
+      "SDHD": {
+        "Eosinophils": [
+          -0.224,
+          0.002
+        ],
+        "NK": [
+          -0.173,
+          0.019
+        ],
+        "NK CD56bright": [
+          -0.162,
+          0.028
+        ]
+      }
+    },
+    "text_abst_neutrophil_SDHC": {
+      "P": 0.043,
+      "r": 0.149
+    },
+    "text_results_neutrophil_SDHC": {
+      "P": 0.048,
+      "r": 0.146
+    }
+  },
+  "source_integrity": {
+    "Cells.xml": {
+      "bytes": 174116,
+      "sha256": "c2edfc46901b807073f8516d05fc35ab35c7cc71daed23097f66955fedc56938",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8870215.1/PMC8870215.1.xml"
+    },
+    "Fishbein-variants-els.xls": {
+      "bytes": 216064,
+      "sha256": "735e3c0add217bc6d44c160a8d6692e8a1b2bd6e3179ec69fb9c49fc074bd568",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1535610817300016-mmc3.xls"
+    },
+    "GPL570.gz": {
+      "bytes": 8471521,
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz"
+    },
+    "GPL6244.gz": {
+      "bytes": 7193437,
+      "sha256": "99ee70f87e02c75ff1c8dc57b6c40c0482c7ef2760e004301315ac34344ac6dc",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6244/annot/GPL6244.annot.gz"
+    },
+    "GSE39716.gz": {
+      "bytes": 7022916,
+      "sha256": "8e6e8e2044865cce6e4747b8624702c5bbb217003e3869bf5a356e761d70ccce",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE39nnn/GSE39716/matrix/GSE39716_series_matrix.txt.gz"
+    },
+    "GSE39716.txt": {
+      "bytes": 1511842,
+      "sha256": "44f76469aed0141d06802a9e6513ad065de6efd6fc7503f48d66133d72f7c7a3",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39716&form=text&view=brief&targ=all"
+    },
+    "GSE50442.gz": {
+      "bytes": 2074768,
+      "sha256": "e952f3cf55bb4e7c92dc12d3744d073ea55fc79c3c8e593914b9a67fa0bdf403",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE50nnn/GSE50442/matrix/GSE50442_series_matrix.txt.gz"
+    },
+    "GSE50442.txt": {
+      "bytes": 1416583,
+      "sha256": "8fa12f3926c9bffdf9a69e0168c6a45220305645ede6020edd3c916dd00c67cd",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50442&form=text&view=brief&targ=all"
+    },
+    "GSE67066.gz": {
+      "bytes": 15351475,
+      "sha256": "3426fdf079ed3b0f5e91932baf1a1a4f4ac5c1741003f6140e32ae2c387e4680",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE67nnn/GSE67066/matrix/GSE67066_series_matrix.txt.gz"
+    },
+    "GSE67066.txt": {
+      "bytes": 6266625,
+      "sha256": "95410c2e7e5646584310cc943671bdcd437a8699233bae2a14f97967fc19a8f7",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67066&form=text&view=brief&targ=all"
+    },
+    "Lin.xml": {
+      "bytes": 99989,
+      "sha256": "18ce1b7f31625992151bc1df20971244bf0dea49da98b170f82529600db0879c",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6873930.1/PMC6873930.1.xml"
+    },
+    "PCPG-legacy.gz": {
+      "bytes": 10036134,
+      "sha256": "d0150158e3ba6da98978134fb43fb57ad29782bc63a7a74a2a4e2064e6d7de55",
+      "url": "https://tcga.xenahubs.net/download/TCGA.PCPG.sampleMap/HiSeqV2.gz"
+    },
+    "PCPG-starTPM.gz": {
+      "bytes": 50450206,
+      "sha256": "276560c1e42221ab7da8b9d4a80664c610272bac833941dff1bbfce659ace7e4",
+      "url": "https://gdc.xenahubs.net/download/TCGA-PCPG.star_tpm.tsv.gz"
+    },
+    "PUMCH.pdf": {
+      "bytes": 2645340,
+      "sha256": "2faca86d22b837651c761c9d8c0a1827e011200e6612f10d5a1c04a84651b8a7",
+      "url": "https://xhyxzz.pumch.cn/cn/article/pdf/preview/10.12290/xhyxzz.2024-1093.pdf"
+    },
+    "Zethoven-data3.xlsx": {
+      "bytes": 114187,
+      "sha256": "628409fe7f3f13ad0dc07f78d6c221b6bfb18efcce3120576e08785f2e4073cd",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9587261.1/41467_2022_34011_MOESM6_ESM.xlsx"
+    }
+  }
+}

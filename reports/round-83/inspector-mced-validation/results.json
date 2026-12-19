@@ -1,0 +1,2643 @@
+{
+  "S11_S15_lung": {
+    "Independent validation": {
+      "s11_sensitivity": {
+        "counts_k_and_n": [
+          [
+            12,
+            5,
+            16
+          ],
+          [
+            25,
+            5,
+            16
+          ]
+        ],
+        "fisher_probability_order": 0.00017241883544068715,
+        "one_extra_other_subtype_stratum_sensitivity_only": {
+          "counts_k_and_n": [
+            [
+              12,
+              5,
+              16,
+              2
+            ],
+            [
+              25,
+              5,
+              16,
+              2
+            ]
+          ],
+          "fisher_probability_order": 0.0002894587558005578,
+          "pearson": 0.000937728362704554
+        },
+        "pairwise_two_sided_fisher": {
+          "LUAD vs LUSC": 0.052453931764276596,
+          "LUAD vs SCLC": 0.00037211870516547517,
+          "LUSC vs SCLC": 1.0
+        },
+        "pearson": 0.000495021634193566,
+        "published_p": 0.004
+      },
+      "s15_localization_same_test_control": {
+        "counts_k_and_n": [
+          [
+            15,
+            9,
+            4
+          ],
+          [
+            16,
+            12,
+            5
+          ]
+        ],
+        "fisher_probability_order": 0.3325917686318131,
+        "pearson": 0.37102968196230796,
+        "published_p": 0.333
+      }
+    },
+    "Validation": {
+      "s11_sensitivity": {
+        "counts_k_and_n": [
+          [
+            10,
+            10,
+            12
+          ],
+          [
+            16,
+            11,
+            13
+          ]
+        ],
+        "fisher_probability_order": 0.11255404010821968,
+        "one_extra_other_subtype_stratum_sensitivity_only": {
+          "counts_k_and_n": [
+            [
+              10,
+              10,
+              12,
+              1
+            ],
+            [
+              16,
+              11,
+              13,
+              2
+            ]
+          ],
+          "fisher_probability_order": 0.11948610134821719,
+          "pearson": 0.11782145614669591
+        },
+        "pairwise_two_sided_fisher": {
+          "LUAD vs LUSC": 0.1832032701597919,
+          "LUAD vs SCLC": 0.09272030651340996,
+          "LUSC vs SCLC": 1.0
+        },
+        "pearson": 0.07763588489447765,
+        "published_p": 0.066
+      },
+      "s15_localization_same_test_control": {
+        "counts_k_and_n": [
+          [
+            12,
+            7,
+            8
+          ],
+          [
+            12,
+            10,
+            10
+          ]
+        ],
+        "fisher_probability_order": 0.15511282377244556,
+        "pearson": 0.13981888011492122,
+        "published_p": 0.155
+      }
+    }
+  },
+  "conference_to_journal": {
+    "ESMO_2024_cancer_count_by_organ": [
+      104,
+      113,
+      105,
+      96,
+      133,
+      92,
+      92,
+      115
+    ],
+    "cancer_positive_numerators": {
+      "ESMO_2024": [
+        [
+          378
+        ],
+        [
+          227
+        ]
+      ],
+      "journal_2025": [
+        [
+          442
+        ],
+        [
+          224
+        ]
+      ]
+    },
+    "difference_exceeding_organ_mix_bound": 0.06647424187066131,
+    "journal_2025_cancer_count_by_organ": [
+      94,
+      103,
+      123,
+      84,
+      104,
+      89,
+      85,
+      123
+    ],
+    "later_cannot_match_old_at_least_in": 70,
+    "observed_pooled_sensitivity_difference": 0.11556448666423091,
+    "old_cannot_be_carried_at_least_out": 71,
+    "organ_case_mix_only_max_abs_shift_if_organ_specific_sensitivities_stable": 0.0490902447935696,
+    "same_label_roster_overlap_upper_bound": 1582
+  },
+  "publish_source_checks": {
+    "ccga": {
+      "(113/135)": true,
+      "(160/524)": true,
+      "(169/206)": true,
+      "(20/30)": true,
+      "(302/404)": true,
+      "(43/46)": true,
+      "(54/65)": true,
+      "(85/100)": true,
+      "2823 1453": true,
+      "849 143": true
+    },
+    "ins_pdf": {
+      "0.004": true,
+      "1,071": true,
+      "19.8%": true,
+      "7.1%": true,
+      "81.9%": true
+    }
+  },
+  "supplementary_age_sex_inverse_summary": {
+    "10": {
+      "Independent validation_All": {
+        "expected_CSO1_correct_n": 222,
+        "expected_detector_positive_n": 254,
+        "recovered_pairs": [
+          [
+            [
+              254,
+              310
+            ]
+          ],
+          [
+            [
+              123,
+              149
+            ]
+          ],
+          [
+            [
+              131,
+              161
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Breast": {
+        "expected_CSO1_correct_n": 29,
+        "expected_detector_positive_n": 32,
+        "recovered_pairs": [
+          [
+            [
+              32,
+              36
+            ]
+          ],
+          [
+            [
+              31,
+              35
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Colorectum": {
+        "expected_CSO1_correct_n": 23,
+        "expected_detector_positive_n": 25,
+        "recovered_pairs": [
+          [
+            [
+              25,
+              29
+            ]
+          ],
+          [
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              18,
+              21
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Esophagus": {
+        "expected_CSO1_correct_n": 32,
+        "expected_detector_positive_n": 42,
+        "recovered_pairs": [
+          [
+            [
+              42,
+              53
+            ]
+          ],
+          [
+            [
+              10,
+              13
+            ]
+          ],
+          [
+            [
+              32,
+              40
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Liver": {
+        "expected_CSO1_correct_n": 36,
+        "expected_detector_positive_n": 38,
+        "recovered_pairs": [
+          [
+            [
+              38,
+              38
+            ]
+          ],
+          [
+            [
+              11,
+              11
+            ]
+          ],
+          [
+            [
+              27,
+              27
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Lung": {
+        "expected_CSO1_correct_n": 29,
+        "expected_detector_positive_n": 35,
+        "recovered_pairs": [
+          [
+            [
+              35,
+              48
+            ]
+          ],
+          [
+            [
+              12,
+              22
+            ]
+          ],
+          [
+            [
+              23,
+              26
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Ovary": {
+        "expected_CSO1_correct_n": 25,
+        "expected_detector_positive_n": 29,
+        "recovered_pairs": [
+          [
+            [
+              29,
+              33
+            ]
+          ],
+          [
+            [
+              29,
+              33
+            ]
+          ],
+          [],
+          []
+        ]
+      },
+      "Independent validation_Pancreas": {
+        "expected_CSO1_correct_n": 16,
+        "expected_detector_positive_n": 18,
+        "recovered_pairs": [
+          [
+            [
+              18,
+              27
+            ]
+          ],
+          [
+            [
+              12,
+              15
+            ]
+          ],
+          [
+            [
+              6,
+              12
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Stomach": {
+        "expected_CSO1_correct_n": 32,
+        "expected_detector_positive_n": 35,
+        "recovered_pairs": [
+          [
+            [
+              35,
+              46
+            ]
+          ],
+          [
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            [
+              24,
+              34
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_All": {
+        "expected_CSO1_correct_n": 197,
+        "expected_detector_positive_n": 224,
+        "recovered_pairs": [
+          [
+            [
+              224,
+              274
+            ]
+          ],
+          [
+            [
+              102,
+              125
+            ]
+          ],
+          [
+            [
+              122,
+              149
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Breast": {
+        "expected_CSO1_correct_n": 19,
+        "expected_detector_positive_n": 22,
+        "recovered_pairs": [
+          [
+            [
+              22,
+              30
+            ]
+          ],
+          [
+            [
+              22,
+              30
+            ]
+          ],
+          [],
+          []
+        ]
+      },
+      "Validation_Colorectum": {
+        "expected_CSO1_correct_n": 22,
+        "expected_detector_positive_n": 22,
+        "recovered_pairs": [
+          [
+            [
+              22,
+              28
+            ]
+          ],
+          [
+            [
+              12,
+              14
+            ]
+          ],
+          [
+            [
+              10,
+              14
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Esophagus": {
+        "expected_CSO1_correct_n": 33,
+        "expected_detector_positive_n": 42,
+        "recovered_pairs": [
+          [
+            [
+              42,
+              51
+            ]
+          ],
+          [
+            [
+              13,
+              16
+            ]
+          ],
+          [
+            [
+              29,
+              35
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Liver": {
+        "expected_CSO1_correct_n": 20,
+        "expected_detector_positive_n": 20,
+        "recovered_pairs": [
+          [
+            [
+              20,
+              20
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              18,
+              18
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Lung": {
+        "expected_CSO1_correct_n": 28,
+        "expected_detector_positive_n": 33,
+        "recovered_pairs": [
+          [
+            [
+              33,
+              42
+            ]
+          ],
+          [
+            [
+              8,
+              11
+            ]
+          ],
+          [
+            [
+              25,
+              31
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Ovary": {
+        "expected_CSO1_correct_n": 22,
+        "expected_detector_positive_n": 26,
+        "recovered_pairs": [
+          [
+            [
+              26,
+              30
+            ]
+          ],
+          [
+            [
+              26,
+              30
+            ]
+          ],
+          [],
+          []
+        ]
+      },
+      "Validation_Pancreas": {
+        "expected_CSO1_correct_n": 13,
+        "expected_detector_positive_n": 16,
+        "recovered_pairs": [
+          [
+            [
+              16,
+              24
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              14,
+              19
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Stomach": {
+        "expected_CSO1_correct_n": 40,
+        "expected_detector_positive_n": 43,
+        "recovered_pairs": [
+          [
+            [
+              43,
+              49
+            ]
+          ],
+          [
+            [
+              17,
+              17
+            ]
+          ],
+          [
+            [
+              26,
+              32
+            ]
+          ],
+          []
+        ]
+      }
+    },
+    "13": {
+      "Independent validation_All": {
+        "expected_CSO1_correct_n": 222,
+        "expected_detector_positive_n": 254,
+        "recovered_pairs": [
+          [
+            [
+              220,
+              251
+            ]
+          ],
+          [
+            [
+              50,
+              53
+            ]
+          ],
+          [
+            [
+              170,
+              198
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Breast": {
+        "expected_CSO1_correct_n": 29,
+        "expected_detector_positive_n": 32,
+        "recovered_pairs": [
+          [
+            [
+              28,
+              31
+            ]
+          ],
+          [
+            [
+              13,
+              13
+            ]
+          ],
+          [
+            [
+              15,
+              18
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Colorectum": {
+        "expected_CSO1_correct_n": 23,
+        "expected_detector_positive_n": 25,
+        "recovered_pairs": [
+          [
+            [
+              23,
+              25
+            ]
+          ],
+          [
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              18,
+              20
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Esophagus": {
+        "expected_CSO1_correct_n": 32,
+        "expected_detector_positive_n": 42,
+        "recovered_pairs": [
+          [
+            [
+              31,
+              41
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              30,
+              39
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Liver": {
+        "expected_CSO1_correct_n": 36,
+        "expected_detector_positive_n": 38,
+        "recovered_pairs": [
+          [
+            [
+              36,
+              38
+            ]
+          ],
+          [
+            [
+              12,
+              12
+            ]
+          ],
+          [
+            [
+              24,
+              26
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Lung": {
+        "expected_CSO1_correct_n": 29,
+        "expected_detector_positive_n": 35,
+        "recovered_pairs": [
+          [
+            [
+              29,
+              34
+            ]
+          ],
+          [
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              26,
+              31
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Ovary": {
+        "expected_CSO1_correct_n": 25,
+        "expected_detector_positive_n": 29,
+        "recovered_pairs": [
+          [
+            [
+              25,
+              29
+            ]
+          ],
+          [
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            [
+              18,
+              22
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Pancreas": {
+        "expected_CSO1_correct_n": 16,
+        "expected_detector_positive_n": 18,
+        "recovered_pairs": [
+          [
+            [
+              16,
+              18
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              15,
+              16
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Stomach": {
+        "expected_CSO1_correct_n": 32,
+        "expected_detector_positive_n": 35,
+        "recovered_pairs": [
+          [
+            [
+              32,
+              35
+            ]
+          ],
+          [
+            [
+              8,
+              9
+            ]
+          ],
+          [
+            [
+              24,
+              26
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_All": {
+        "expected_CSO1_correct_n": 197,
+        "expected_detector_positive_n": 224,
+        "recovered_pairs": [
+          [
+            [
+              194,
+              220
+            ]
+          ],
+          [
+            [
+              36,
+              43
+            ]
+          ],
+          [
+            [
+              158,
+              177
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Breast": {
+        "expected_CSO1_correct_n": 19,
+        "expected_detector_positive_n": 22,
+        "recovered_pairs": [
+          [
+            [
+              19,
+              22
+            ]
+          ],
+          [
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            [
+              10,
+              12
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Colorectum": {
+        "expected_CSO1_correct_n": 22,
+        "expected_detector_positive_n": 22,
+        "recovered_pairs": [
+          [
+            [
+              22,
+              22
+            ]
+          ],
+          [
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              19,
+              19
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Esophagus": {
+        "expected_CSO1_correct_n": 33,
+        "expected_detector_positive_n": 42,
+        "recovered_pairs": [
+          [
+            [
+              32,
+              41
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              30,
+              39
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Liver": {
+        "expected_CSO1_correct_n": 20,
+        "expected_detector_positive_n": 20,
+        "recovered_pairs": [
+          [
+            [
+              20,
+              20
+            ]
+          ],
+          [
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              15,
+              15
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Lung": {
+        "expected_CSO1_correct_n": 28,
+        "expected_detector_positive_n": 33,
+        "recovered_pairs": [
+          [
+            [
+              27,
+              32
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              25,
+              29
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Ovary": {
+        "expected_CSO1_correct_n": 22,
+        "expected_detector_positive_n": 26,
+        "recovered_pairs": [
+          [
+            [
+              22,
+              26
+            ]
+          ],
+          [
+            [
+              4,
+              6
+            ]
+          ],
+          [
+            [
+              18,
+              20
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Pancreas": {
+        "expected_CSO1_correct_n": 13,
+        "expected_detector_positive_n": 16,
+        "recovered_pairs": [
+          [
+            [
+              12,
+              14
+            ]
+          ],
+          [],
+          [
+            [
+              12,
+              12
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Stomach": {
+        "expected_CSO1_correct_n": 40,
+        "expected_detector_positive_n": 43,
+        "recovered_pairs": [
+          [
+            [
+              40,
+              43
+            ]
+          ],
+          [
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            [
+              29,
+              31
+            ]
+          ],
+          []
+        ]
+      }
+    },
+    "14": {
+      "Independent validation_All": {
+        "expected_CSO1_correct_n": 222,
+        "expected_detector_positive_n": 254,
+        "recovered_pairs": [
+          [
+            [
+              222,
+              254
+            ]
+          ],
+          [
+            [
+              110,
+              123
+            ]
+          ],
+          [
+            [
+              112,
+              131
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Breast": {
+        "expected_CSO1_correct_n": 29,
+        "expected_detector_positive_n": 32,
+        "recovered_pairs": [
+          [
+            [
+              29,
+              32
+            ]
+          ],
+          [
+            [
+              29,
+              31
+            ]
+          ],
+          [],
+          []
+        ]
+      },
+      "Independent validation_Colorectum": {
+        "expected_CSO1_correct_n": 23,
+        "expected_detector_positive_n": 25,
+        "recovered_pairs": [
+          [
+            [
+              23,
+              25
+            ]
+          ],
+          [
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            [
+              16,
+              18
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Esophagus": {
+        "expected_CSO1_correct_n": 32,
+        "expected_detector_positive_n": 42,
+        "recovered_pairs": [
+          [
+            [
+              32,
+              42
+            ]
+          ],
+          [
+            [
+              10,
+              10
+            ]
+          ],
+          [
+            [
+              22,
+              32
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Liver": {
+        "expected_CSO1_correct_n": 36,
+        "expected_detector_positive_n": 38,
+        "recovered_pairs": [
+          [
+            [
+              36,
+              38
+            ]
+          ],
+          [
+            [
+              10,
+              11
+            ]
+          ],
+          [
+            [
+              26,
+              27
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Lung": {
+        "expected_CSO1_correct_n": 29,
+        "expected_detector_positive_n": 35,
+        "recovered_pairs": [
+          [
+            [
+              29,
+              35
+            ]
+          ],
+          [
+            [
+              8,
+              12
+            ]
+          ],
+          [
+            [
+              21,
+              23
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Ovary": {
+        "expected_CSO1_correct_n": 25,
+        "expected_detector_positive_n": 29,
+        "recovered_pairs": [
+          [
+            [
+              25,
+              29
+            ]
+          ],
+          [
+            [
+              25,
+              29
+            ]
+          ],
+          [],
+          []
+        ]
+      },
+      "Independent validation_Pancreas": {
+        "expected_CSO1_correct_n": 16,
+        "expected_detector_positive_n": 18,
+        "recovered_pairs": [
+          [
+            [
+              16,
+              18
+            ]
+          ],
+          [
+            [
+              11,
+              12
+            ]
+          ],
+          [
+            [
+              5,
+              6
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Stomach": {
+        "expected_CSO1_correct_n": 32,
+        "expected_detector_positive_n": 35,
+        "recovered_pairs": [
+          [
+            [
+              32,
+              35
+            ]
+          ],
+          [
+            [
+              10,
+              11
+            ]
+          ],
+          [
+            [
+              22,
+              24
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_All": {
+        "expected_CSO1_correct_n": 197,
+        "expected_detector_positive_n": 224,
+        "recovered_pairs": [
+          [
+            [
+              196,
+              223
+            ],
+            [
+              197,
+              224
+            ]
+          ],
+          [
+            [
+              92,
+              102
+            ]
+          ],
+          [
+            [
+              105,
+              122
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Breast": {
+        "expected_CSO1_correct_n": 19,
+        "expected_detector_positive_n": 22,
+        "recovered_pairs": [
+          [
+            [
+              19,
+              22
+            ]
+          ],
+          [
+            [
+              19,
+              22
+            ]
+          ],
+          [],
+          []
+        ]
+      },
+      "Validation_Colorectum": {
+        "expected_CSO1_correct_n": 22,
+        "expected_detector_positive_n": 22,
+        "recovered_pairs": [
+          [
+            [
+              22,
+              22
+            ]
+          ],
+          [
+            [
+              12,
+              12
+            ]
+          ],
+          [
+            [
+              10,
+              10
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Esophagus": {
+        "expected_CSO1_correct_n": 33,
+        "expected_detector_positive_n": 42,
+        "recovered_pairs": [
+          [
+            [
+              33,
+              42
+            ]
+          ],
+          [
+            [
+              11,
+              13
+            ]
+          ],
+          [
+            [
+              22,
+              29
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Liver": {
+        "expected_CSO1_correct_n": 20,
+        "expected_detector_positive_n": 20,
+        "recovered_pairs": [
+          [
+            [
+              20,
+              20
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              18,
+              18
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Lung": {
+        "expected_CSO1_correct_n": 28,
+        "expected_detector_positive_n": 33,
+        "recovered_pairs": [
+          [
+            [
+              28,
+              33
+            ]
+          ],
+          [
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              21,
+              25
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Ovary": {
+        "expected_CSO1_correct_n": 22,
+        "expected_detector_positive_n": 26,
+        "recovered_pairs": [
+          [
+            [
+              22,
+              26
+            ]
+          ],
+          [
+            [
+              22,
+              26
+            ]
+          ],
+          [],
+          []
+        ]
+      },
+      "Validation_Pancreas": {
+        "expected_CSO1_correct_n": 13,
+        "expected_detector_positive_n": 16,
+        "recovered_pairs": [
+          [
+            [
+              13,
+              16
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              11,
+              14
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Stomach": {
+        "expected_CSO1_correct_n": 40,
+        "expected_detector_positive_n": 43,
+        "recovered_pairs": [
+          [
+            [
+              40,
+              43
+            ]
+          ],
+          [
+            [
+              17,
+              17
+            ]
+          ],
+          [
+            [
+              23,
+              26
+            ]
+          ],
+          []
+        ]
+      }
+    },
+    "9": {
+      "Independent validation_All": {
+        "expected_CSO1_correct_n": 222,
+        "expected_detector_positive_n": 254,
+        "recovered_pairs": [
+          [
+            [
+              53,
+              71
+            ]
+          ],
+          [
+            [
+              198,
+              236
+            ],
+            [
+              203,
+              242
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Breast": {
+        "expected_CSO1_correct_n": 29,
+        "expected_detector_positive_n": 32,
+        "recovered_pairs": [
+          [
+            [
+              13,
+              17
+            ]
+          ],
+          [
+            [
+              18,
+              18
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Colorectum": {
+        "expected_CSO1_correct_n": 23,
+        "expected_detector_positive_n": 25,
+        "recovered_pairs": [
+          [
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              20,
+              24
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Esophagus": {
+        "expected_CSO1_correct_n": 32,
+        "expected_detector_positive_n": 42,
+        "recovered_pairs": [
+          [
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              39,
+              48
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Liver": {
+        "expected_CSO1_correct_n": 36,
+        "expected_detector_positive_n": 38,
+        "recovered_pairs": [
+          [
+            [
+              12,
+              12
+            ]
+          ],
+          [
+            [
+              26,
+              26
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Lung": {
+        "expected_CSO1_correct_n": 29,
+        "expected_detector_positive_n": 35,
+        "recovered_pairs": [
+          [
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              31,
+              41
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Ovary": {
+        "expected_CSO1_correct_n": 25,
+        "expected_detector_positive_n": 29,
+        "recovered_pairs": [
+          [
+            [
+              7,
+              10
+            ]
+          ],
+          [
+            [
+              22,
+              23
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Pancreas": {
+        "expected_CSO1_correct_n": 16,
+        "expected_detector_positive_n": 18,
+        "recovered_pairs": [
+          [
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              16,
+              23
+            ]
+          ],
+          []
+        ]
+      },
+      "Independent validation_Stomach": {
+        "expected_CSO1_correct_n": 32,
+        "expected_detector_positive_n": 35,
+        "recovered_pairs": [
+          [
+            [
+              9,
+              13
+            ]
+          ],
+          [
+            [
+              26,
+              33
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_All": {
+        "expected_CSO1_correct_n": 197,
+        "expected_detector_positive_n": 224,
+        "recovered_pairs": [
+          [
+            [
+              43,
+              56
+            ]
+          ],
+          [
+            [
+              177,
+              213
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Breast": {
+        "expected_CSO1_correct_n": 19,
+        "expected_detector_positive_n": 22,
+        "recovered_pairs": [
+          [
+            [
+              10,
+              14
+            ]
+          ],
+          [
+            [
+              12,
+              16
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Colorectum": {
+        "expected_CSO1_correct_n": 22,
+        "expected_detector_positive_n": 22,
+        "recovered_pairs": [
+          [
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              19,
+              24
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Esophagus": {
+        "expected_CSO1_correct_n": 33,
+        "expected_detector_positive_n": 42,
+        "recovered_pairs": [
+          [
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              39,
+              47
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Liver": {
+        "expected_CSO1_correct_n": 20,
+        "expected_detector_positive_n": 20,
+        "recovered_pairs": [
+          [
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              15,
+              15
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Lung": {
+        "expected_CSO1_correct_n": 28,
+        "expected_detector_positive_n": 33,
+        "recovered_pairs": [
+          [
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              29,
+              35
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Ovary": {
+        "expected_CSO1_correct_n": 22,
+        "expected_detector_positive_n": 26,
+        "recovered_pairs": [
+          [
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              20,
+              22
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Pancreas": {
+        "expected_CSO1_correct_n": 13,
+        "expected_detector_positive_n": 16,
+        "recovered_pairs": [
+          [
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              12,
+              18
+            ]
+          ],
+          []
+        ]
+      },
+      "Validation_Stomach": {
+        "expected_CSO1_correct_n": 40,
+        "expected_detector_positive_n": 43,
+        "recovered_pairs": [
+          [
+            [
+              12,
+              13
+            ]
+          ],
+          [
+            [
+              31,
+              36
+            ]
+          ],
+          []
+        ]
+      }
+    }
+  },
+  "supplementary_tables_S3_S5_S7_S8": {
+    "CI_mismatches": [],
+    "S3_denominators": [
+      [
+        [
+          17,
+          22,
+          18,
+          7
+        ],
+        [
+          8,
+          10,
+          6,
+          6
+        ],
+        [
+          11,
+          12,
+          8,
+          5
+        ]
+      ],
+      [
+        [
+          12,
+          22,
+          21,
+          20
+        ],
+        [
+          6,
+          7,
+          6,
+          9
+        ],
+        [
+          7,
+          8,
+          6,
+          8
+        ]
+      ],
+      [
+        [
+          9,
+          15,
+          25,
+          23
+        ],
+        [
+          8,
+          7,
+          27,
+          9
+        ],
+        [
+          11,
+          8,
+          25,
+          9
+        ]
+      ],
+      [
+        [
+          19,
+          12,
+          25,
+          8
+        ],
+        [
+          5,
+          3,
+          7,
+          5
+        ],
+        [
+          13,
+          5,
+          13,
+          7
+        ]
+      ],
+      [
+        [
+          19,
+          10,
+          17,
+          16
+        ],
+        [
+          13,
+          2,
+          12,
+          15
+        ],
+        [
+          17,
+          3,
+          15,
+          13
+        ]
+      ],
+      [
+        [
+          13,
+          9,
+          24,
+          13
+        ],
+        [
+          5,
+          5,
+          15,
+          5
+        ],
+        [
+          6,
+          4,
+          14,
+          9
+        ]
+      ],
+      [
+        [
+          15,
+          17,
+          10,
+          19
+        ],
+        [
+          5,
+          9,
+          5,
+          5
+        ],
+        [
+          5,
+          9,
+          7,
+          6
+        ]
+      ],
+      [
+        [
+          15,
+          18,
+          23,
+          18
+        ],
+        [
+          13,
+          8,
+          13,
+          15
+        ],
+        [
+          14,
+          10,
+          13,
+          9
+        ]
+      ]
+    ],
+    "S5_detections": [
+      [
+        [
+          13,
+          12,
+          11,
+          7
+        ],
+        [
+          4,
+          7,
+          5,
+          6
+        ],
+        [
+          9,
+          11,
+          7,
+          5
+        ]
+      ],
+      [
+        [
+          8,
+          20,
+          20,
+          20
+        ],
+        [
+          3,
+          7,
+          3,
+          9
+        ],
+        [
+          5,
+          6,
+          6,
+          8
+        ]
+      ],
+      [
+        [
+          6,
+          15,
+          25,
+          23
+        ],
+        [
+          6,
+          6,
+          21,
+          9
+        ],
+        [
+          6,
+          6,
+          21,
+          9
+        ]
+      ],
+      [
+        [
+          19,
+          11,
+          25,
+          8
+        ],
+        [
+          5,
+          3,
+          7,
+          5
+        ],
+        [
+          13,
+          5,
+          13,
+          7
+        ]
+      ],
+      [
+        [
+          8,
+          4,
+          11,
+          15
+        ],
+        [
+          7,
+          1,
+          10,
+          15
+        ],
+        [
+          7,
+          2,
+          14,
+          12
+        ]
+      ],
+      [
+        [
+          8,
+          8,
+          23,
+          13
+        ],
+        [
+          4,
+          3,
+          14,
+          5
+        ],
+        [
+          3,
+          4,
+          13,
+          9
+        ]
+      ],
+      [
+        [
+          10,
+          14,
+          8,
+          18
+        ],
+        [
+          5,
+          3,
+          4,
+          4
+        ],
+        [
+          3,
+          5,
+          6,
+          4
+        ]
+      ],
+      [
+        [
+          11,
+          15,
+          17,
+          16
+        ],
+        [
+          9,
+          8,
+          11,
+          15
+        ],
+        [
+          9,
+          8,
+          11,
+          7
+        ]
+      ]
+    ],
+    "S7_CSO1": [
+      [
+        [
+          13,
+          12,
+          11,
+          7
+        ],
+        [
+          4,
+          5,
+          5,
+          5
+        ],
+        [
+          8,
+          10,
+          6,
+          5
+        ]
+      ],
+      [
+        [
+          6,
+          19,
+          20,
+          20
+        ],
+        [
+          3,
+          7,
+          3,
+          9
+        ],
+        [
+          4,
+          6,
+          5,
+          8
+        ]
+      ],
+      [
+        [
+          3,
+          13,
+          23,
+          20
+        ],
+        [
+          3,
+          5,
+          17,
+          8
+        ],
+        [
+          3,
+          3,
+          18,
+          8
+        ]
+      ],
+      [
+        [
+          19,
+          10,
+          25,
+          7
+        ],
+        [
+          5,
+          3,
+          7,
+          5
+        ],
+        [
+          13,
+          5,
+          13,
+          5
+        ]
+      ],
+      [
+        [
+          7,
+          4,
+          8,
+          12
+        ],
+        [
+          5,
+          1,
+          9,
+          13
+        ],
+        [
+          5,
+          2,
+          12,
+          10
+        ]
+      ],
+      [
+        [
+          7,
+          6,
+          20,
+          12
+        ],
+        [
+          2,
+          3,
+          13,
+          4
+        ],
+        [
+          3,
+          3,
+          10,
+          9
+        ]
+      ],
+      [
+        [
+          8,
+          14,
+          8,
+          18
+        ],
+        [
+          4,
+          3,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          6,
+          4
+        ]
+      ],
+      [
+        [
+          9,
+          15,
+          17,
+          15
+        ],
+        [
+          8,
+          8,
+          11,
+          13
+        ],
+        [
+          9,
+          8,
+          8,
+          7
+        ]
+      ]
+    ],
+    "S8_CSO2": [
+      [
+        [
+          13,
+          12,
+          11,
+          7
+        ],
+        [
+          4,
+          7,
+          5,
+          6
+        ],
+        [
+          9,
+          11,
+          7,
+          5
+        ]
+      ],
+      [
+        [
+          8,
+          19,
+          20,
+          20
+        ],
+        [
+          3,
+          7,
+          3,
+          9
+        ],
+        [
+          5,
+          6,
+          6,
+          8
+        ]
+      ],
+      [
+        [
+          5,
+          15,
+          24,
+          21
+        ],
+        [
+          3,
+          6,
+          20,
+          8
+        ],
+        [
+          4,
+          3,
+          20,
+          9
+        ]
+      ],
+      [
+        [
+          19,
+          11,
+          25,
+          8
+        ],
+        [
+          5,
+          3,
+          7,
+          5
+        ],
+        [
+          13,
+          5,
+          13,
+          6
+        ]
+      ],
+      [
+        [
+          8,
+          4,
+          11,
+          14
+        ],
+        [
+          6,
+          1,
+          9,
+          15
+        ],
+        [
+          6,
+          2,
+          13,
+          12
+        ]
+      ],
+      [
+        [
+          8,
+          8,
+          23,
+          13
+        ],
+        [
+          4,
+          3,
+          14,
+          4
+        ],
+        [
+          3,
+          4,
+          11,
+          9
+        ]
+      ],
+      [
+        [
+          9,
+          14,
+          8,
+          18
+        ],
+        [
+          5,
+          3,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          6,
+          4
+        ]
+      ],
+      [
+        [
+          11,
+          15,
+          17,
+          15
+        ],
+        [
+          8,
+          8,
+          11,
+          15
+        ],
+        [
+          9,
+          8,
+          10,
+          7
+        ]
+      ]
+    ],
+    "organs": [
+      "Breast",
+      "Colorectum",
+      "Esophagus",
+      "Liver",
+      "Lung",
+      "Ovary",
+      "Pancreas",
+      "Stomach"
+    ],
+    "table_support": {
+      "5": {
+        "integer_matches": 96,
+        "rate_mismatches": []
+      },
+      "7": {
+        "integer_matches": 96,
+        "rate_mismatches": []
+      },
+      "8": {
+        "integer_matches": 96,
+        "rate_mismatches": []
+      }
+    }
+  },
+  "three_splits_and_stage": {
+    "descriptive_organ_standardization": {
+      "CCGA3_8_organ_mix": {
+        "CCGA3": 0.6264900662251656,
+        "inspector": 0.8166489404664004
+      },
+      "INSPECTOR_independent_cancer_mix": {
+        "CCGA3": 0.7481245389659161,
+        "inspector": 0.8193548387096774
+      },
+      "equal_organ_weights": {
+        "CCGA3": 0.7490640195760974,
+        "inspector": 0.8223626827416766
+      }
+    },
+    "detected_stage_I_percent_by_split": [
+      18.778280542986426,
+      19.196428571428573,
+      21.653543307086615
+    ],
+    "detected_stage_I_percent_pooled_across_all_3_splits": 19.67391304347826,
+    "independent_patient_detect_and_CSO1_pct": 71.61290322580645,
+    "independent_stage_CSO_conditional_pct": [
+      85.45454545454545,
+      87.2340425531915,
+      85.71428571428571,
+      91.80327868852459
+    ],
+    "independent_stage_CSO_detect_and_correct_pct": [
+      55.952380952380956,
+      69.49152542372882,
+      77.22772277227723,
+      84.84848484848484
+    ],
+    "published_klein_eight_organs": [
+      946,
+      1510
+    ],
+    "published_klein_eight_organs_pct": 62.64900662251656,
+    "published_klein_table2_stage_I_detected_all_detected": [
+      143,
+      1453
+    ],
+    "published_klein_table2_stage_I_share_all_detected_percent": 9.841706813489333,
+    "reported_switch_stage_I_claim_pct": [
+      19.8,
+      7.1
+    ],
+    "stage_detect_and_CSO1_counts": [
+      [
+        72,
+        93,
+        132,
+        111
+      ],
+      [
+        34,
+        35,
+        69,
+        59
+      ],
+      [
+        47,
+        41,
+        78,
+        56
+      ]
+    ],
+    "stage_detection_counts": [
+      [
+        83,
+        99,
+        140,
+        120
+      ],
+      [
+        43,
+        38,
+        75,
+        68
+      ],
+      [
+        55,
+        47,
+        91,
+        61
+      ]
+    ],
+    "stage_totals": [
+      [
+        119,
+        125,
+        163,
+        124
+      ],
+      [
+        63,
+        51,
+        91,
+        69
+      ],
+      [
+        84,
+        59,
+        101,
+        66
+      ]
+    ]
+  }
+}
