@@ -1,0 +1,337 @@
+{
+  "all_eligible_by_endpoint": {
+    "COAD": {
+      "DFS": {
+        "events": 24,
+        "patients": 181
+      },
+      "OS": {
+        "events": 98,
+        "patients": 436
+      },
+      "PFS": {
+        "events": 117,
+        "patients": 436
+      }
+    },
+    "COAD+READ": {
+      "DFS": {
+        "events": 30,
+        "patients": 223
+      },
+      "OS": {
+        "events": 120,
+        "patients": 590
+      },
+      "PFS": {
+        "events": 150,
+        "patients": 590
+      }
+    }
+  },
+  "archived_case_lists": {
+    "COAD": 439,
+    "READ": 155,
+    "overlap": 0,
+    "union": 594
+  },
+  "branches": {
+    "all_samples_logRNA | COAD | complete_expression": {
+      "endpoints": {
+        "DFS": {
+          "default_altered": 4,
+          "default_altered_events": 1,
+          "default_p": 0.4807958073029016,
+          "display_matches": 0,
+          "events": 23,
+          "finite_tests": 425,
+          "minimum_p_over_finite_thresholds": 0.14046107784504688,
+          "n": 180
+        },
+        "OS": {
+          "default_altered": 13,
+          "default_altered_events": 4,
+          "default_p": 0.3551225601277267,
+          "display_matches": 0,
+          "events": 98,
+          "finite_tests": 431,
+          "minimum_p_over_finite_thresholds": 0.004597385127068285,
+          "n": 435
+        },
+        "PFS": {
+          "default_altered": 13,
+          "default_altered_events": 5,
+          "default_p": 0.15077694706961195,
+          "display_matches": 0,
+          "events": 116,
+          "finite_tests": 431,
+          "minimum_p_over_finite_thresholds": 0.0001760632851070773,
+          "n": 435
+        }
+      },
+      "n_absolute_thresholds_with_fixed_2_inserted": 433,
+      "n_same_threshold_matching_all_three_printed": 0
+    },
+    "all_samples_logRNA | COAD | treat_missing_as_unaltered": {
+      "endpoints": {
+        "DFS": {
+          "default_altered": 4,
+          "default_altered_events": 1,
+          "default_p": 0.5099416099004768,
+          "display_matches": 0,
+          "events": 24,
+          "finite_tests": 430,
+          "minimum_p_over_finite_thresholds": 5.802633789475024e-11,
+          "n": 181
+        },
+        "OS": {
+          "default_altered": 13,
+          "default_altered_events": 4,
+          "default_p": 0.3534343895501987,
+          "display_matches": 0,
+          "events": 98,
+          "finite_tests": 432,
+          "minimum_p_over_finite_thresholds": 0.0045331623700702785,
+          "n": 436
+        },
+        "PFS": {
+          "default_altered": 13,
+          "default_altered_events": 5,
+          "default_p": 0.15708993075251323,
+          "display_matches": 0,
+          "events": 117,
+          "finite_tests": 432,
+          "minimum_p_over_finite_thresholds": 2.9489384326675748e-05,
+          "n": 436
+        }
+      },
+      "n_absolute_thresholds_with_fixed_2_inserted": 433,
+      "n_same_threshold_matching_all_three_printed": 0
+    },
+    "all_samples_logRNA | COAD+READ | complete_expression": {
+      "endpoints": {
+        "DFS": {
+          "default_altered": 5,
+          "default_altered_events": 1,
+          "default_p": 0.6519574750984929,
+          "display_matches": 0,
+          "events": 29,
+          "finite_tests": 570,
+          "minimum_p_over_finite_thresholds": 0.02196646965406001,
+          "n": 222
+        },
+        "OS": {
+          "default_altered": 18,
+          "default_altered_events": 4,
+          "default_p": 0.4658156159406245,
+          "display_matches": 0,
+          "events": 119,
+          "finite_tests": 577,
+          "minimum_p_over_finite_thresholds": 0.001658367552884515,
+          "n": 588
+        },
+        "PFS": {
+          "default_altered": 18,
+          "default_altered_events": 6,
+          "default_p": 0.11286326494770503,
+          "display_matches": 0,
+          "events": 148,
+          "finite_tests": 577,
+          "minimum_p_over_finite_thresholds": 0.0001137092577443289,
+          "n": 588
+        }
+      },
+      "n_absolute_thresholds_with_fixed_2_inserted": 579,
+      "n_same_threshold_matching_all_three_printed": 0
+    },
+    "all_samples_logRNA | COAD+READ | treat_missing_as_unaltered": {
+      "endpoints": {
+        "DFS": {
+          "default_altered": 5,
+          "default_altered_events": 1,
+          "default_p": 0.678005412972702,
+          "display_matches": 0,
+          "events": 30,
+          "finite_tests": 576,
+          "minimum_p_over_finite_thresholds": 3.019780543665126e-13,
+          "n": 223
+        },
+        "OS": {
+          "default_altered": 18,
+          "default_altered_events": 4,
+          "default_p": 0.469919814466095,
+          "display_matches": 0,
+          "events": 120,
+          "finite_tests": 578,
+          "minimum_p_over_finite_thresholds": 0.00161804442878864,
+          "n": 590
+        },
+        "PFS": {
+          "default_altered": 18,
+          "default_altered_events": 6,
+          "default_p": 0.12107162712204662,
+          "display_matches": 1,
+          "events": 150,
+          "finite_tests": 578,
+          "minimum_p_over_finite_thresholds": 8.253086117406987e-06,
+          "n": 590
+        }
+      },
+      "n_absolute_thresholds_with_fixed_2_inserted": 579,
+      "n_same_threshold_matching_all_three_printed": 0
+    },
+    "diploid | COAD | complete_expression": {
+      "endpoints": {
+        "DFS": {
+          "default_altered": 3,
+          "default_altered_events": 1,
+          "default_p": 0.10441277986672205,
+          "display_matches": 0,
+          "events": 23,
+          "finite_tests": 429,
+          "minimum_p_over_finite_thresholds": 0.02598759543065741,
+          "n": 180
+        },
+        "OS": {
+          "default_altered": 16,
+          "default_altered_events": 4,
+          "default_p": 0.15334296242392945,
+          "display_matches": 0,
+          "events": 98,
+          "finite_tests": 431,
+          "minimum_p_over_finite_thresholds": 0.00039081808855708427,
+          "n": 435
+        },
+        "PFS": {
+          "default_altered": 16,
+          "default_altered_events": 5,
+          "default_p": 0.21592101430160715,
+          "display_matches": 5,
+          "events": 116,
+          "finite_tests": 431,
+          "minimum_p_over_finite_thresholds": 0.002363583891929096,
+          "n": 435
+        }
+      },
+      "n_absolute_thresholds_with_fixed_2_inserted": 433,
+      "n_same_threshold_matching_all_three_printed": 0
+    },
+    "diploid | COAD | treat_missing_as_unaltered": {
+      "endpoints": {
+        "DFS": {
+          "default_altered": 3,
+          "default_altered_events": 1,
+          "default_p": 0.12503819278728256,
+          "display_matches": 0,
+          "events": 24,
+          "finite_tests": 430,
+          "minimum_p_over_finite_thresholds": 5.802633789475024e-11,
+          "n": 181
+        },
+        "OS": {
+          "default_altered": 16,
+          "default_altered_events": 4,
+          "default_p": 0.15183918543496405,
+          "display_matches": 0,
+          "events": 98,
+          "finite_tests": 432,
+          "minimum_p_over_finite_thresholds": 0.0003823194538115148,
+          "n": 436
+        },
+        "PFS": {
+          "default_altered": 16,
+          "default_altered_events": 5,
+          "default_p": 0.22564300854291852,
+          "display_matches": 2,
+          "events": 117,
+          "finite_tests": 432,
+          "minimum_p_over_finite_thresholds": 2.9489384326675748e-05,
+          "n": 436
+        }
+      },
+      "n_absolute_thresholds_with_fixed_2_inserted": 433,
+      "n_same_threshold_matching_all_three_printed": 0
+    },
+    "diploid | COAD+READ | complete_expression": {
+      "endpoints": {
+        "DFS": {
+          "default_altered": 4,
+          "default_altered_events": 1,
+          "default_p": 0.13236973803268998,
+          "display_matches": 0,
+          "events": 29,
+          "finite_tests": 570,
+          "minimum_p_over_finite_thresholds": 0.026154402209677137,
+          "n": 222
+        },
+        "OS": {
+          "default_altered": 25,
+          "default_altered_events": 5,
+          "default_p": 0.1008141945859676,
+          "display_matches": 0,
+          "events": 119,
+          "finite_tests": 572,
+          "minimum_p_over_finite_thresholds": 0.0007767702519314607,
+          "n": 588
+        },
+        "PFS": {
+          "default_altered": 25,
+          "default_altered_events": 6,
+          "default_p": 0.2565199055977896,
+          "display_matches": 0,
+          "events": 148,
+          "finite_tests": 572,
+          "minimum_p_over_finite_thresholds": 0.0001228299460049841,
+          "n": 588
+        }
+      },
+      "n_absolute_thresholds_with_fixed_2_inserted": 574,
+      "n_same_threshold_matching_all_three_printed": 0
+    },
+    "diploid | COAD+READ | treat_missing_as_unaltered": {
+      "endpoints": {
+        "DFS": {
+          "default_altered": 4,
+          "default_altered_events": 1,
+          "default_p": 0.15607288701083577,
+          "display_matches": 0,
+          "events": 30,
+          "finite_tests": 571,
+          "minimum_p_over_finite_thresholds": 3.019780543665126e-13,
+          "n": 223
+        },
+        "OS": {
+          "default_altered": 25,
+          "default_altered_events": 5,
+          "default_p": 0.09875376963192782,
+          "display_matches": 0,
+          "events": 120,
+          "finite_tests": 573,
+          "minimum_p_over_finite_thresholds": 0.0007500296306315087,
+          "n": 590
+        },
+        "PFS": {
+          "default_altered": 25,
+          "default_altered_events": 6,
+          "default_p": 0.2737354898871449,
+          "display_matches": 4,
+          "events": 150,
+          "finite_tests": 573,
+          "minimum_p_over_finite_thresholds": 4.7214671169973406e-07,
+          "n": 590
+        }
+      },
+      "n_absolute_thresholds_with_fixed_2_inserted": 574,
+      "n_same_threshold_matching_all_three_printed": 0
+    }
+  },
+  "published_display_p": {
+    "DFS": 0.044,
+    "OS": 7.295e-05,
+    "PFS": 0.033
+  },
+  "synthetic_two_events_in_distinct_risk_sets_p": [
+    0.31731050786291115,
+    0.31731050786291115
+  ]
+}
