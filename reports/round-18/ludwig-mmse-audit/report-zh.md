@@ -32,6 +32,8 @@ Ludwig 等，*Genomics, Proteomics & Bioinformatics* 17(4), 430–440 (2019)，D
 python3 verify_mmse.py --comparisons recomputed.csv > recomputed.json
 ~~~
 
+另见[诊断 AUC 附录](auc-addendum-zh.md)：公开表可近似重现混合队列内部 AUC，国别留出是另一个评估。
+
 ## 边界
 
 P 值错误的来源尚未确定。年龄的精确对照支持采用上述推断方式理解该工作簿的 P 值。Spearman 的 465 人下界基于常用 t 近似，它不代替有并列秩时的精确抽样分布；这里的置换检验分别使用附件中真实的有值配对。反推的非整数 n 不是实际样本数。结论限于这项 MMSE 显著性主张，不能由此推翻诊断 AUC 或共同表型相关性，亦不能推断作者意图。后续研究例如 [一项七 miRNA 血清面板研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC13320530/)援引本刊诊断 AUC、另行评估 MMSE；这种引用并非复验本案的 MMSE 原始 P。[公开先例检索](prior-checks.json)在所查范围未发现针对这些具体数值的既有公开更正，不能代表未公开通信或未索引记录。
