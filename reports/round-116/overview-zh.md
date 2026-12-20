@@ -10,6 +10,7 @@
 | [CHARLS 农村认知模型](charls-rural-nomogram-lineage/report-zh.md) | 两条决策曲线对应约 14.7%／14.8%；图表六个效应区间分开，合成输入排序翻转。 |
 | [TAILORx／RxPONDER：分母、评分与版本](21-gene-tailorx-rxponder-evidence/report-zh.md) | 6,711 例对应原分母 9,719；国内转引另有端点和评分边界错位；RxPONDER 旧版与现行分列。 |
 | [PAPILLON／EXCLAIM-2：反应效应量与期中账本](papillon-ex20-evidence-lineage/report-zh.md) | 分层 OR 与刊行 RR 分读；EXCLAIM-2 的疾病控制率正文和表格不同，184 是原图的实际事件数。 |
+| [补核：EXCLAIM-2 的两个期中规则](papillon-ex20-evidence-lineage/supplement-ema-interim-zh.md) | EMA 分别把 318 写作招募人数和比率分母；两次无效评估的终点与判断分列。 |
 
 ## 证据边界
 
