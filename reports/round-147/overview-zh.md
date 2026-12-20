@@ -9,6 +9,7 @@
 | [ALS Gold Coast 诊断证据](als-gold-coast-diagnostic-evidence/report-zh.md) | 按同人参照边际复核五项特异度检验、Awaji阳性数及国内共识的公开转述。 |
 | [中文 Stroop 色词测验](stroop-correlation-matrix-lineage/report-zh.md) | 重算信度与相关矩阵，区分主观认知下降与 MCI，并核分层统计。 |
 | [黑色素瘤三月早死模型](melanoma-early-death-validation-lineage/report-zh.md) | 两刊共享内部结果；核对转移组分母与另一项外验的42/44人数口径。 |
+| [乳腺癌延长辅助内分泌](tamoxifen-extension-attom-atlas/report-zh.md) | Trans-aTTom 总体与亚组21项同位百分比及效应字段；另核国内共识的符号和试验设计。 |
 
 ## 证据边界
 
