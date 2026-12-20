@@ -1,0 +1,126 @@
+{
+  "checked_utc_date": "2026-12-20",
+  "scope": "正式公开的出版物文字、聚合表格及书目；四个原著分开记录。李起等仅采用此前正常可见的出版方正式摘要。数字为按刊印精度转录的汇总。",
+  "journal_articles": {
+    "liu2021": {
+      "doi": "10.3389/fonc.2021.633852",
+      "publication": "Frontiers in Oncology 11:633852 (2021)",
+      "title": "A Clinical-Radiomics Nomogram for Preoperative Prediction of Lymph Node Metastasis in Gallbladder Cancer",
+      "primary_author": "Xingyu Liu",
+      "landing": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2021.633852/full",
+      "bibliographic_confirmation": "https://pubmed.ncbi.nlm.nih.gov/34631512/",
+      "clinical_end_point": "病理淋巴结转移",
+      "recruitment": {
+        "development": {
+          "center": "浙江大学医学院附属第二医院",
+          "n": 209,
+          "window": "2013-01至2018-12"
+        },
+        "temporal": {
+          "center": "浙江大学医学院附属第二医院",
+          "n": 47,
+          "window": "2019-01至2020-12"
+        },
+        "external": {
+          "center": "浙江大学医学院附属第一医院",
+          "n": 97,
+          "window": "2013-01至2018-12"
+        }
+      },
+      "locators": [
+        "Abstract, Results：内外验 .819/.824",
+        "Materials and Methods—Patients：医院、日期、人数",
+        "Table 1：CT报告、胆囊炎计数",
+        "Statistical Analysis：pROC 绘ROC",
+        "Table 4：三个分区四种模型的分数、百分比和AUC区间",
+        "Results—Model Comparison and Validation of the Nomogram：AUC句顺序、准确率"
+      ]
+    },
+    "deng2024": {
+      "doi": "10.1186/s12957-024-03533-z",
+      "publication": "World Journal of Surgical Oncology 22:263 (2024)",
+      "title": "Novel multifactor predictive model for postoperative survival in gallbladder cancer: a multi-center study",
+      "primary_author": "Kaige Deng",
+      "landing": "https://link.springer.com/article/10.1186/s12957-024-03533-z",
+      "clinical_end_point": "术后总生存",
+      "recruitment": {
+        "PU": {
+          "n": 102,
+          "region": "北京",
+          "years": "2005–2019"
+        },
+        "BJ": {
+          "n": 100,
+          "region": "北京",
+          "years": "2005–2019"
+        },
+        "WC": {
+          "n": 85,
+          "region": "成都",
+          "years": "2010–2015"
+        }
+      },
+      "locators": [
+        "Abstract、Statistical analysis：1/3/5年模型；先PU拟合，BJ验证和WC外验",
+        "Results—Evaluation of the nomogram：PU/BJ合并性能及257分同一示例的约定时间与死亡概率",
+        "Results—Validation of the nomogram：BJ/WC角色与WC外验1/2/3年ROC",
+        "Discussion开头：PU/BJ共同用于特征选择和模型开发"
+      ]
+    },
+    "he2026": {
+      "doi": "10.1186/s12957-026-04281-y",
+      "publication": "World Journal of Surgical Oncology 24:182 (2026)",
+      "title": "A novel machine learning-based model for precise prediction of postoperative recurrence in gallbladder cancer: development and multicenter validation across four centers",
+      "primary_author": "Jiajia He",
+      "landing": "https://link.springer.com/article/10.1186/s12957-026-04281-y",
+      "clinical_end_point": "术后复发",
+      "recruitment": {
+        "n": 521,
+        "recurrence_count": 178,
+        "hospitals": 4,
+        "years": "2015–2022",
+        "split": "一个中心训练，其他三中心合并验证"
+      },
+      "locators": [
+        "Methods—Study population and data collection：队列时间与端点",
+        "Methods—Data preprocessing：中心切分",
+        "Results 前段：四组模型比较、58.5尤登阈值、Se/Sp/PPV/NPV四项"
+      ]
+    },
+    "li2022": {
+      "doi": "10.3760/cma.j.cn115610-20220613-00324",
+      "publication": "中华消化外科杂志 21(7):931–940 (2022)",
+      "title": "基于双期增强CT检查影像组学胆囊癌淋巴结转移预测模型构建及其应用价值",
+      "primary_author": "李起",
+      "landing": "http://zhxhwkzz.xml-journal.net/en/article/doi/10.3760/cma.j.cn115610-20220613-00324",
+      "clinical_end_point": "术前预测淋巴结转移",
+      "recruitment": {
+        "center": "西安交通大学第一附属医院",
+        "n": 194,
+        "train": 156,
+        "test": 38,
+        "window": "2012-01至2020-12"
+      },
+      "locators": [
+        "出版方正式摘要 Methods：入组、训练/测试角色",
+        "正式摘要 Results (4)：列线图两组C指数和区间",
+        "正式摘要 Results (5)：两个模型两组的灵敏度与特异度"
+      ]
+    }
+  },
+  "comparators": {
+    "chinese_review": {
+      "doi": "10.19300/j.2024.Z21336",
+      "landing": "https://www.ijmradiol.ac.cn/CN/10.19300/j.2024.Z21336",
+      "use": "编辑部索引摘录列正式书目[28]浙大、[29]西交；引用关系核对，非数值转引证据"
+    },
+    "interval_definition": {
+      "landing": "https://search.r-project.org/CRAN/refmans/pROC/html/ci.auc.html",
+      "use": "普通DeLong和bootstrap可选、普通DeLong的正态区间；只用于限定复算"
+    },
+    "handmer": {
+      "landing": "https://science.caseyhandmer.com/alzheimers/",
+      "use": "原件与重复指纹核对的工作流原则"
+    }
+  }
+}

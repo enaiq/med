@@ -1,0 +1,616 @@
+{
+  "deng2024_fixed_score": {
+    "abstract_horizons_years": [
+      1,
+      3,
+      5
+    ],
+    "cohorts": [
+      102,
+      100,
+      85
+    ],
+    "example_risks": [
+      0.394,
+      0.76,
+      0.751
+    ],
+    "external_text_ROC_AUC": [
+      0.8281,
+      0.8557,
+      0.7882
+    ],
+    "external_text_ROC_horizons_years": [
+      1,
+      2,
+      3
+    ],
+    "five_year_minus_three_year": -0.009,
+    "point_score": 257,
+    "smallest_absolute_decrease_allowing_printed_rounding": 0.008
+  },
+  "he2026_fixed_threshold": {
+    "NPV_from_other_three": {
+      "center": 0.91537011904,
+      "closed_directional_rounding_envelope": [
+        0.914591341325,
+        0.91614445986
+      ]
+    },
+    "PPV_from_other_three": {
+      "center": 0.61689472358,
+      "closed_directional_rounding_envelope": [
+        0.613453074561,
+        0.620322447536
+      ]
+    },
+    "gap_between_prevalence_ranges": 0.004193702773,
+    "minimum_distance_NPV_promised_range_to_range_from_other_three": 0.00135554014,
+    "overall_study_count_only_not_assigned_to_cutoff": [
+      178,
+      521
+    ],
+    "prevalence_from_NPV": {
+      "center": 0.37632410848,
+      "closed_directional_rounding_envelope": [
+        0.373393612195,
+        0.379260994015
+      ]
+    },
+    "prevalence_from_PPV": {
+      "center": 0.384440400364,
+      "closed_directional_rounding_envelope": [
+        0.383454696788,
+        0.385426877719
+      ]
+    }
+  },
+  "li2022_journal_abstract": {
+    "CI_C_index": [
+      0.68,
+      0.72
+    ],
+    "point_C_index": 0.73,
+    "shared_precision_boundary_not_joint_under_same_half_up": 0.725,
+    "smallest_positive_denominator_for_72_27_percent": {
+      "fraction": [
+        86,
+        119
+      ],
+      "percent": 72.268907563025
+    },
+    "test_all4": [],
+    "test_except_clinical_specificity": [
+      {
+        "clinical_correct_pos_neg": [
+          8,
+          null
+        ],
+        "n_negative": 22,
+        "n_positive": 16,
+        "rad_correct_pos_neg": [
+          12,
+          13
+        ]
+      }
+    ],
+    "train": [
+      {
+        "clinical_correct_pos_neg": [
+          29,
+          80
+        ],
+        "n_negative": 100,
+        "n_positive": 56,
+        "rad_correct_pos_neg": [
+          36,
+          73
+        ]
+      }
+    ]
+  },
+  "liu2021_conditional_DeLong": {
+    "bounds_for_each": [
+      {
+        "SE_lower": 0.100001680093,
+        "SE_max_from_rounded_full_width": 0.048470278408,
+        "cohort": "internal",
+        "cross_threshold_wins": 360,
+        "grid_and_bound": [
+          {
+            "min_at_relaxed_high_wins": 0.0,
+            "minimum_SE": 0.100001680093,
+            "minimum_variance": 0.010000336022,
+            "twice_pair_wins": 732
+          }
+        ],
+        "model": "rad",
+        "pair_count": 480
+      },
+      {
+        "SE_lower": 0.058864542986,
+        "SE_max_from_rounded_full_width": 0.051531559149,
+        "cohort": "internal",
+        "cross_threshold_wins": 216,
+        "grid_and_bound": [
+          {
+            "min_at_relaxed_high_wins": 84.946913443422,
+            "minimum_SE": 0.058864542986,
+            "minimum_variance": 0.003465034421,
+            "twice_pair_wins": 702
+          }
+        ],
+        "model": "clinical",
+        "pair_count": 480
+      },
+      {
+        "SE_lower": 0.039346791733,
+        "SE_max_from_rounded_full_width": 0.048470278408,
+        "cohort": "external",
+        "cross_threshold_wins": 1134,
+        "grid_and_bound": [
+          {
+            "min_at_relaxed_high_wins": 142.205393585082,
+            "minimum_SE": 0.039430327291,
+            "minimum_variance": 0.00155475071,
+            "twice_pair_wins": 3584
+          },
+          {
+            "min_at_relaxed_high_wins": 142.361934341635,
+            "minimum_SE": 0.039409443402,
+            "minimum_variance": 0.001553104229,
+            "twice_pair_wins": 3585
+          },
+          {
+            "min_at_relaxed_high_wins": 142.518475098187,
+            "minimum_SE": 0.039388559512,
+            "minimum_variance": 0.00155145862,
+            "twice_pair_wins": 3586
+          },
+          {
+            "min_at_relaxed_high_wins": 142.67501585474,
+            "minimum_SE": 0.039367675623,
+            "minimum_variance": 0.001549813884,
+            "twice_pair_wins": 3587
+          },
+          {
+            "min_at_relaxed_high_wins": 142.831556611292,
+            "minimum_SE": 0.039346791733,
+            "minimum_variance": 0.00154817002,
+            "twice_pair_wins": 3588
+          }
+        ],
+        "model": "rad",
+        "pair_count": 2350
+      },
+      {
+        "SE_lower": 0.043350938858,
+        "SE_max_from_rounded_full_width": 0.051531559149,
+        "cohort": "external",
+        "cross_threshold_wins": 1147,
+        "grid_and_bound": [
+          {
+            "min_at_relaxed_high_wins": 383.912224559033,
+            "minimum_SE": 0.043429933816,
+            "minimum_variance": 0.001886159151,
+            "twice_pair_wins": 3434
+          },
+          {
+            "min_at_relaxed_high_wins": 384.224340334713,
+            "minimum_SE": 0.043410185077,
+            "minimum_variance": 0.001884444168,
+            "twice_pair_wins": 3435
+          },
+          {
+            "min_at_relaxed_high_wins": 384.536456110393,
+            "minimum_SE": 0.043390436337,
+            "minimum_variance": 0.001882729966,
+            "twice_pair_wins": 3436
+          },
+          {
+            "min_at_relaxed_high_wins": 384.848571886074,
+            "minimum_SE": 0.043370687598,
+            "minimum_variance": 0.001881016543,
+            "twice_pair_wins": 3437
+          },
+          {
+            "min_at_relaxed_high_wins": 385.160687661754,
+            "minimum_SE": 0.043350938858,
+            "minimum_variance": 0.0018793039,
+            "twice_pair_wins": 3438
+          }
+        ],
+        "model": "clinical",
+        "pair_count": 2350
+      }
+    ],
+    "internal_Radscore_positive_only_SE_lower_without_auc_grid": 0.093006912186
+  },
+  "liu2021_positive_and_repetition_controls": {
+    "CT_predicted_positives_in_Table1": [
+      84,
+      15,
+      34
+    ],
+    "Table1_cholecystitis_external_no": [
+      36,
+      97,
+      "37.1"
+    ],
+    "Table1_cholecystitis_external_no_percent_recomputed": 37.113402061856,
+    "Table1_cholecystitis_internal_percent_recomputed": 74.468085106383,
+    "Table1_cholecystitis_internal_yes": [
+      35,
+      47,
+      "37.1"
+    ],
+    "Table2_Table3_ordinary_log_Wald_P_CT_report": 0.000935373972,
+    "Table2_Table3_ordinary_log_Wald_P_clinical_CA199": 6.3086718e-05,
+    "combined_Abstract_internal_external": [
+      "0.819",
+      "0.824"
+    ],
+    "combined_Results_AUC_ordered_like_internal_external_sentence": [
+      [
+        "0.824",
+        "0.741",
+        "0.908"
+      ],
+      [
+        "0.819",
+        "0.645",
+        "0.993"
+      ]
+    ],
+    "correct_printed_fraction_count": 11,
+    "correct_printed_percent_count": 10,
+    "same_AUC_triplets_validation": [
+      "rad",
+      "clinical"
+    ]
+  },
+  "liu2021_table4": [
+    {
+      "AUC_and_CI": [
+        "0.669",
+        "0.595",
+        "0.743"
+      ],
+      "AUC_for_binary_score": 0.669194704909,
+      "accuracy_from_components": [
+        141,
+        209
+      ],
+      "accuracy_percent_recomputed": 67.464114832536,
+      "arm": "train",
+      "fraction_matches": true,
+      "model": "ct",
+      "n_correct_for_printed_percent_on_cohort": [
+        141
+      ],
+      "negative": 111,
+      "positive": 98,
+      "predicted_positive_from_components": 84,
+      "printed_accuracy_fraction": [
+        141,
+        209
+      ],
+      "printed_accuracy_percent": "67.5",
+      "rounded_percent_matches": true,
+      "true_negative": 84,
+      "true_positive": 57
+    },
+    {
+      "AUC_and_CI": [
+        "0.774",
+        "0.712",
+        "0.836"
+      ],
+      "accuracy_from_components": [
+        147,
+        209
+      ],
+      "accuracy_percent_recomputed": 70.334928229665,
+      "arm": "train",
+      "fraction_matches": true,
+      "model": "rad",
+      "n_correct_for_printed_percent_on_cohort": [
+        147
+      ],
+      "negative": 111,
+      "positive": 98,
+      "printed_accuracy_fraction": [
+        147,
+        209
+      ],
+      "printed_accuracy_percent": "70.3",
+      "rounded_percent_matches": true,
+      "true_negative": 67,
+      "true_positive": 80
+    },
+    {
+      "AUC_and_CI": [
+        "0.779",
+        "0.715",
+        "0.842"
+      ],
+      "accuracy_from_components": [
+        151,
+        209
+      ],
+      "accuracy_percent_recomputed": 72.248803827751,
+      "arm": "train",
+      "fraction_matches": true,
+      "model": "clinical",
+      "n_correct_for_printed_percent_on_cohort": [
+        151
+      ],
+      "negative": 111,
+      "positive": 98,
+      "printed_accuracy_fraction": [
+        151,
+        209
+      ],
+      "printed_accuracy_percent": "72.2",
+      "rounded_percent_matches": true,
+      "true_negative": 76,
+      "true_positive": 75
+    },
+    {
+      "AUC_and_CI": [
+        "0.851",
+        "0.801",
+        "0.901"
+      ],
+      "accuracy_from_components": [
+        160,
+        209
+      ],
+      "accuracy_percent_recomputed": 76.555023923445,
+      "arm": "train",
+      "fraction_matches": true,
+      "model": "combined",
+      "n_correct_for_printed_percent_on_cohort": [
+        163
+      ],
+      "negative": 111,
+      "positive": 98,
+      "printed_accuracy_fraction": [
+        160,
+        209
+      ],
+      "printed_accuracy_percent": "78.0",
+      "rounded_percent_matches": false,
+      "true_negative": 75,
+      "true_positive": 85
+    },
+    {
+      "AUC_and_CI": [
+        "0.559",
+        "0.379",
+        "0.739"
+      ],
+      "AUC_for_binary_score": 0.559375,
+      "accuracy_from_components": [
+        29,
+        47
+      ],
+      "accuracy_percent_recomputed": 61.702127659574,
+      "arm": "internal",
+      "fraction_matches": true,
+      "model": "ct",
+      "n_correct_for_printed_percent_on_cohort": [
+        29
+      ],
+      "negative": 32,
+      "positive": 15,
+      "predicted_positive_from_components": 15,
+      "printed_accuracy_fraction": [
+        29,
+        47
+      ],
+      "printed_accuracy_percent": "61.7",
+      "rounded_percent_matches": true,
+      "true_negative": 23,
+      "true_positive": 6
+    },
+    {
+      "AUC_and_CI": [
+        "0.763",
+        "0.668",
+        "0.857"
+      ],
+      "accuracy_from_components": [
+        42,
+        47
+      ],
+      "accuracy_percent_recomputed": 89.36170212766,
+      "arm": "internal",
+      "fraction_matches": true,
+      "model": "rad",
+      "n_correct_for_printed_percent_on_cohort": [
+        42
+      ],
+      "negative": 32,
+      "positive": 15,
+      "printed_accuracy_fraction": [
+        42,
+        47
+      ],
+      "printed_accuracy_percent": "89.4",
+      "rounded_percent_matches": true,
+      "true_negative": 30,
+      "true_positive": 12
+    },
+    {
+      "AUC_and_CI": [
+        "0.731",
+        "0.631",
+        "0.832"
+      ],
+      "accuracy_from_components": [
+        30,
+        47
+      ],
+      "accuracy_percent_recomputed": 63.829787234043,
+      "arm": "internal",
+      "fraction_matches": true,
+      "model": "clinical",
+      "n_correct_for_printed_percent_on_cohort": [
+        32
+      ],
+      "negative": 32,
+      "positive": 15,
+      "printed_accuracy_fraction": [
+        30,
+        47
+      ],
+      "printed_accuracy_percent": "68.1",
+      "rounded_percent_matches": false,
+      "true_negative": 18,
+      "true_positive": 12
+    },
+    {
+      "AUC_and_CI": [
+        "0.819",
+        "0.645",
+        "0.993"
+      ],
+      "accuracy_from_components": [
+        43,
+        47
+      ],
+      "accuracy_percent_recomputed": 91.489361702128,
+      "arm": "internal",
+      "fraction_matches": false,
+      "model": "combined",
+      "n_correct_for_printed_percent_on_cohort": [
+        43
+      ],
+      "negative": 32,
+      "positive": 15,
+      "printed_accuracy_fraction": [
+        77,
+        97
+      ],
+      "printed_accuracy_percent": "91.5",
+      "rounded_percent_matches": true,
+      "true_negative": 32,
+      "true_positive": 11
+    },
+    {
+      "AUC_and_CI": [
+        "0.697",
+        "0.590",
+        "0.803"
+      ],
+      "AUC_for_binary_score": 0.696595744681,
+      "accuracy_from_components": [
+        68,
+        97
+      ],
+      "accuracy_percent_recomputed": 70.103092783505,
+      "arm": "external",
+      "fraction_matches": true,
+      "model": "ct",
+      "n_correct_for_printed_percent_on_cohort": [
+        68
+      ],
+      "negative": 50,
+      "positive": 47,
+      "predicted_positive_from_components": 34,
+      "printed_accuracy_fraction": [
+        68,
+        97
+      ],
+      "printed_accuracy_percent": "70.1",
+      "rounded_percent_matches": true,
+      "true_negative": 42,
+      "true_positive": 26
+    },
+    {
+      "AUC_and_CI": [
+        "0.763",
+        "0.668",
+        "0.857"
+      ],
+      "accuracy_from_components": [
+        69,
+        97
+      ],
+      "accuracy_percent_recomputed": 71.134020618557,
+      "arm": "external",
+      "fraction_matches": true,
+      "model": "rad",
+      "n_correct_for_printed_percent_on_cohort": [
+        69
+      ],
+      "negative": 50,
+      "positive": 47,
+      "printed_accuracy_fraction": [
+        69,
+        97
+      ],
+      "printed_accuracy_percent": "71.1",
+      "rounded_percent_matches": true,
+      "true_negative": 42,
+      "true_positive": 27
+    },
+    {
+      "AUC_and_CI": [
+        "0.731",
+        "0.631",
+        "0.832"
+      ],
+      "accuracy_from_components": [
+        68,
+        97
+      ],
+      "accuracy_percent_recomputed": 70.103092783505,
+      "arm": "external",
+      "fraction_matches": true,
+      "model": "clinical",
+      "n_correct_for_printed_percent_on_cohort": [
+        68
+      ],
+      "negative": 50,
+      "positive": 47,
+      "printed_accuracy_fraction": [
+        68,
+        97
+      ],
+      "printed_accuracy_percent": "70.1",
+      "rounded_percent_matches": true,
+      "true_negative": 31,
+      "true_positive": 37
+    },
+    {
+      "AUC_and_CI": [
+        "0.824",
+        "0.741",
+        "0.908"
+      ],
+      "accuracy_from_components": [
+        77,
+        97
+      ],
+      "accuracy_percent_recomputed": 79.381443298969,
+      "arm": "external",
+      "fraction_matches": true,
+      "model": "combined",
+      "n_correct_for_printed_percent_on_cohort": [
+        77
+      ],
+      "negative": 50,
+      "positive": 47,
+      "printed_accuracy_fraction": [
+        77,
+        97
+      ],
+      "printed_accuracy_percent": "79.4",
+      "rounded_percent_matches": true,
+      "true_negative": 40,
+      "true_positive": 37
+    }
+  ]
+}

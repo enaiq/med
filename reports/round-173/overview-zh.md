@@ -7,6 +7,7 @@
 | [ADCS-ADL 总分的分母与书目](chinese-adcs-adl-denominator-and-reference/report-zh.md) | 原刊四个均值在每格41人、等权整数总分条件下均落在整数格之间；减少分母仍与后测t值分离。 |
 | [NATALEE 的两个截点与完成比例](natalee-lock-exposure-subgroup-lineage/report-zh.md) | 国内原刊把终析P=.0006放入首报的随访和三年估计；四年同组2,549人均已停药，完成三年的为1,601人。 |
 | [皮肤微囊性附属器癌的复发引用与存活率](mac-recurrence-source-audit/report-zh.md) | 国内论文把223人与18%术后复发相联，独立原刊的18%是48人病组的十年换算；作者稿的MAC两年生存率在表、文各为99.4%和99.6%。 |
+| [胆囊癌模型验证的分母与时间点](gallbladder-model-validation-margins/report-zh.md) | 浙大联合模型160／209为76.6%而同格印78.0%；内外验AUC成组换位。另一原刊同一分数的3、5年死亡估计为76.0%、75.1%。 |
 
 ## 证据边界
 
