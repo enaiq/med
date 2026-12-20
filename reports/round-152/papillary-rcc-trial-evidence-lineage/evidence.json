@@ -1,0 +1,557 @@
+{
+  "title": "晚期乳头状肾癌循证链：国内共识药名与筛选口径、PAPMET表1、CALYPSO分母",
+  "audit_date_utc": "2026-12-20",
+  "repository": {
+    "base": "b66a07c599e3a76ef84c42977714d358abc8f3690500def7bcc3aa7577bb79c6",
+    "path_count": 7025,
+    "truncated": false,
+    "exact_hits_in_read_reports": 0,
+    "read": [
+      "reports/round-26/renotorch-rcc-chain/report-zh.md",
+      "reports/round-101/renal-cytoreduction-source-chain/report-zh.md",
+      "reports/round-107/keynote564-adjuvant-rcc-audit/report-zh.md",
+      "reports/round-111/papillary-rcc-nomogram-audit/report-zh.md",
+      "reports/round-128/checkmate214-renal-evidence/report-zh.md",
+      "reports/round-138/renal-medullary-label-estimand-audit/report-zh.md",
+      "reports/round-145/renal-nephrectomy-endpoint-lineage/report-zh.md",
+      "reports/round-136/fh-rcc-pathology-riskset-audit/report-zh.md"
+    ],
+    "prior_topic_excluded": "R64 sclc-cranial-evidence 复读后排除；非本案。",
+    "same_source_distinct_field": "R136 曾用 HIO 10.1007/s44178-024-00071-2 的 §3.2.2（2SC 病理表现）；该先案正文查 FH 方案名、两登记号、NEJM DOI 与 §5.2.2 无命中。本案核不同的 §5.2.1/5.2.2。"
+  },
+  "sources": {
+    "cn": {
+      "doi": "10.3969/j.issn.1009-8291.2022.03.003",
+      "title": "肾癌基因检测中国专家共识（2021版）",
+      "pub": "现代泌尿外科杂志 2022;27(3):192–200",
+      "url": "https://www.sinomed.ac.cn/article.do?ui=2022241277",
+      "locator": "西安交大图书馆保存的同一正式刊本；印193页表1 MET行；印194页 §3.1.8，[37]；印195页表3 FH行，[66]；印196页 §3.3.3/§3.3.4，[61]；参考文献表 [36]/[37]/[61]/[66]。"
+    },
+    "cn_support_fh": {
+      "doi": "10.1007/s44178-024-00071-2",
+      "url": "https://link.springer.com/article/10.1007/s44178-024-00071-2",
+      "locator": "2024-02-08线上，HIO 3:7，§5.2.1 明列用药名及文献[17,18]；§5.2.2 第二段将 NCT01130519 写入本中心信迪利单抗＋阿昔替尼的研究转述。"
+    },
+    "fh_2014": {
+      "doi": "10.1016/S0959-8049(14)70131-5",
+      "url": "https://doi.org/10.1016/S0959-8049(14)70131-5",
+      "locator": "European Journal of Cancer 2014, 50 Suppl 6，Plenary Session 2 Abstract 5，公开题名；共识直接引文[66]。"
+    },
+    "fh_reg": {
+      "trial_id": "NCT01130519",
+      "url": "https://clinicaltrials.gov/study/NCT01130519",
+      "locator": "公开Study Overview题名和两人群"
+    },
+    "fh_asco": {
+      "doi": "10.1200/JCO.2020.38.15_suppl.5004",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2020.38.15_suppl.5004",
+      "locator": "2020作者正式会摘题名和Methods"
+    },
+    "fh_nejm": {
+      "doi": "10.1056/NEJMoa2200900",
+      "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2200900",
+      "locator": "2025 NEJM 392:2346–2356，摘要Methods/Results"
+    },
+    "pap_reg": {
+      "trial_id": "NCT02761057",
+      "url": "https://clinicaltrials.gov/study/NCT02761057",
+      "locator": "公开Study Overview、Eligibility Criteria"
+    },
+    "pap_swog": {
+      "url": "https://www.swog.org/clinical-trials/s1500",
+      "locator": "S1500正式团队页面；试验纳入、Status Notes 两臂停止/两臂恢复。"
+    },
+    "pap_2021": {
+      "doi": "10.1016/S0140-6736(21)00152-5",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(21)00152-5/fulltext",
+      "public_nih_record": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8687736/",
+      "locator": "Lancet 397:695–703，2021-02-13 Epub；2020-10-16首次锁库，Study design、Statistical Analyses、Results/Patients、Table 1、Efficacy；用于国内共识[37]。"
+    },
+    "pap_2024": {
+      "doi": "10.1200/JCO.24.00767",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.24.00767",
+      "locator": "JCO 42:3911–3916，2024-09-10在线；2023-09-30终次OS锁库，Results/Table 1与Discussion倒数段"
+    },
+    "savoir": {
+      "doi": "10.1001/jamaoncol.2020.2218",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260692/",
+      "trial_id": "NCT03091192",
+      "registry": "https://clinicaltrials.gov/study/NCT03091192",
+      "locator": "JAMA Oncol 2020;6:1247–1255，Methods/Patients、表1、Discussion与该表脚注 b；共识[61]。"
+    },
+    "caca": {
+      "url": "http://www.caca.org.cn/system/2022/07/22/030019336.shtml",
+      "locator": "中国抗癌协会《2021中国恶性肿瘤学科发展报告》肾癌篇，2022-07-22上网；§3.2.3与参考文献[36]。"
+    },
+    "cal_2021": {
+      "doi": "10.1200/JCO.2021.39.15_suppl.4511",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2021.39.15_suppl.4511",
+      "locator": "2021 ASCO原会摘4511论文的Methods/Results"
+    },
+    "cal_2023": {
+      "doi": "10.1200/JCO.22.01414",
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.22.01414",
+      "locator": "JCO 41:2493–2502，2023-02-21在线，2023-05-10正式刊期，正式公开摘要Results。"
+    },
+    "cal_fix": {
+      "doi": "10.1200/JCO.23.01150",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.23.01150",
+      "locator": "2023-06-14线上勘误只列表1第3列标题全体241改41及第11位作者的学位。另行记录原摘要仍见9/27。"
+    },
+    "cal_2023_esmo": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(23)01955-5/fulltext",
+      "locator": "Ann Oncol 1888P，乳头状肾癌单臂结果与另一个透明细胞随机队列分开。MET n17；正式会议截面。"
+    },
+    "cal_2026": {
+      "doi": "10.1200/JCO-25-01840",
+      "url": "https://ascopubs.org/doi/10.1200/JCO-25-01840",
+      "locator": "JCO 2026;44:1076–1082；最终中位随访41月，摘要Results。"
+    },
+    "cal_reg": {
+      "trial_id": "NCT02819596",
+      "url": "https://clinicaltrials.gov/study/NCT02819596",
+      "locator": "Study Overview；本表只核pRCC队列，不用父试验总人数代入。"
+    },
+    "cn_hio_origin": {
+      "doi": "10.1007/s44178-022-00005-w",
+      "url": "https://link.springer.com/article/10.1007/s44178-022-00005-w",
+      "locator": "创刊序，明确为中国抗癌协会创办。"
+    },
+    "safh_asco": {
+      "doi": "10.1200/JCO.2023.41.6_suppl.685",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2023.41.6_suppl.685",
+      "locator": "2023 ASCO GU 正式会摘，Method/Results；2022-10 截止，入组21，疗效可评19，NCT04387500。"
+    },
+    "safh_jama": {
+      "doi": "10.1001/jamaoncol.2025.2497",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40810951/",
+      "locator": "JAMA Oncology 2025 正式出版摘要；Trial Registration NCT04387500，数据锁2024-12-01，41人。"
+    }
+  },
+  "values": {
+    "cn": {
+      "table3_fh": [
+        "bevacizumab",
+        "nilotinib"
+      ],
+      "body33_fh": [
+        "bevacizumab",
+        "erlotinib"
+      ],
+      "ref66_fh": [
+        "bevacizumab",
+        "erlotinib"
+      ],
+      "table1_met_refs": [
+        36,
+        37
+      ],
+      "body_pap_pfs": [
+        9,
+        5.6
+      ],
+      "body_pap_orr_pct": [
+        23,
+        4
+      ],
+      "caca_cal_enrolled": 42,
+      "caca_cal_cRR_pct": 29,
+      "caca_cal_met_cRR_pct": 57,
+      "caca_cal_met_pfs": 10.5,
+      "caca_cal_met_os": 27.4
+    },
+    "fh": {
+      "registry_combination": [
+        "bevacizumab",
+        "erlotinib"
+      ],
+      "publication_combination": [
+        "bevacizumab",
+        "erlotinib"
+      ],
+      "disease_groups": [
+        "HLRCC-associated papillary RCC",
+        "sporadic papillary RCC"
+      ],
+      "group_totals": [
+        43,
+        40
+      ],
+      "confirmed_responses": [
+        31,
+        14
+      ],
+      "percentage_printed": [
+        72,
+        35
+      ],
+      "trial_id_used_in_hio_sintilimab_section": "NCT01130519",
+      "trial_id_for_hio_citation_17_and_18": "NCT01130519",
+      "hio_52_2_cutoff_text": "2022-05",
+      "hio_52_2_n": 20,
+      "hio_52_2_pfs": 22.7,
+      "safh": {
+        "trial_id": "NCT04387500",
+        "drug_labels": [
+          "sintilimab",
+          "axitinib"
+        ],
+        "abstract_cutoff": "2022-10",
+        "abstract_enrolled": 21,
+        "abstract_eval": 19,
+        "final_cutoff": "2024-12-01",
+        "final_treated": 41,
+        "final_pfs": 19.8
+      }
+    },
+    "cal": {
+      "ascomet_2021": {
+        "enrolled": 42,
+        "treated": 41,
+        "followup_months": 26.8,
+        "overall": [
+          12,
+          41
+        ],
+        "met": [
+          8,
+          14
+        ],
+        "pfs_month": [
+          4.9,
+          10.5
+        ],
+        "met_os_month": 27.4
+      },
+      "jco_2023": {
+        "overall": [
+          12,
+          41
+        ],
+        "overall_pct_ci": [
+          29,
+          16,
+          46
+        ],
+        "met_printed": [
+          9,
+          27
+        ],
+        "met_pct_ci": [
+          53,
+          28,
+          77
+        ],
+        "pdl1_printed": [
+          9,
+          27
+        ],
+        "pdl1_pct_ci": [
+          33,
+          17,
+          54
+        ],
+        "pfs_month": [
+          4.9,
+          12
+        ],
+        "os_month": [
+          14.1,
+          27.4
+        ]
+      },
+      "erratum": {
+        "table1_all_patients": [
+          241,
+          41
+        ],
+        "changes_abstract_met": false,
+        "also_author_degree": true
+      },
+      "jco_2026": {
+        "followup_months": 41,
+        "itt": 41,
+        "met_population_n": 17,
+        "overall_pct_ci": [
+          34,
+          20,
+          51
+        ],
+        "met_pct_ci": [
+          53,
+          28,
+          77
+        ],
+        "pfs_month": [
+          6.5,
+          13.9
+        ],
+        "os_month": [
+          18.3,
+          27.4
+        ]
+      }
+    },
+    "pap": {
+      "arm_order": [
+        "sunitinib",
+        "cabozantinib",
+        "crizotinib",
+        "savolitinib"
+      ],
+      "randomized_n": 152,
+      "excluded_n": 5,
+      "eligible_n_by_arm": [
+        46,
+        44,
+        28,
+        29
+      ],
+      "initial_cutoff": "2020-10-16",
+      "final_os_cutoff": "2023-09-30",
+      "followup_months_final": 17.5,
+      "initial_pfs_months_by_arm": [
+        5.6,
+        9,
+        2.8,
+        3
+      ],
+      "initial_pfs_hr_ci": [
+        0.6,
+        0.37,
+        0.97
+      ],
+      "initial_pfs_one_sided_p": 0.019,
+      "initial_orr_pct_by_arm": [
+        4,
+        23,
+        0,
+        3
+      ],
+      "initial_orr_two_sided_p": 0.01,
+      "final_os_months_by_arm": [
+        17.3,
+        21.5,
+        19.9,
+        11.7
+      ],
+      "final_os_hr_ci": [
+        0.83,
+        0.51,
+        1.36
+      ],
+      "final_os_p": 0.46,
+      "final_deaths": 108,
+      "met_required_for_eligibility": false,
+      "table_2021": {
+        "male_count": [
+          112,
+          35,
+          36,
+          22,
+          19
+        ],
+        "savolitinib_male_pct": 66,
+        "other_count_total": 6,
+        "other_pct_total": 4,
+        "unknown_count_total": 6,
+        "unknown_count_by_arm": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "other_count_by_arm": [
+          2,
+          3,
+          2,
+          5
+        ],
+        "white_count_by_arm": [
+          39,
+          32,
+          22,
+          21
+        ],
+        "black_count_by_arm": [
+          5,
+          9,
+          4,
+          3
+        ],
+        "age_median": [
+          66,
+          65,
+          65,
+          68,
+          67
+        ],
+        "age_brackets": [
+          [
+            58,
+            75
+          ],
+          [
+            58,
+            73
+          ],
+          [
+            58,
+            75
+          ],
+          [
+            61,
+            75
+          ],
+          [
+            58,
+            72
+          ]
+        ],
+        "prose_total_age_range": [
+          29,
+          89
+        ]
+      },
+      "table_2024": {
+        "male_count": [
+          112,
+          35,
+          36,
+          22,
+          19
+        ],
+        "savolitinib_male_pct": 86,
+        "other_count_total": 12,
+        "other_pct_total": 4,
+        "other_count_by_arm": [
+          2,
+          3,
+          2,
+          5
+        ],
+        "other_pct_by_arm": [
+          4,
+          7,
+          8,
+          16
+        ],
+        "age_median": [
+          68,
+          65,
+          65,
+          68,
+          67
+        ],
+        "age_brackets_as_range": [
+          [
+            58,
+            75
+          ],
+          [
+            58,
+            73
+          ],
+          [
+            58,
+            75
+          ],
+          [
+            61,
+            75
+          ],
+          [
+            58,
+            72
+          ]
+        ],
+        "metastatic_rows": [
+          {
+            "name": "Bones",
+            "total": 26,
+            "total_pct": 18,
+            "count": [
+              7,
+              6,
+              5,
+              8
+            ],
+            "pct": [
+              15,
+              14,
+              18,
+              28
+            ]
+          },
+          {
+            "name": "Liver",
+            "total": 38,
+            "total_pct": 26,
+            "count": [
+              13,
+              13,
+              4,
+              8
+            ],
+            "pct": [
+              9,
+              9,
+              3,
+              5
+            ]
+          },
+          {
+            "name": "Lung",
+            "total": 25,
+            "total_pct": 17,
+            "count": [
+              7,
+              11,
+              3,
+              4
+            ],
+            "pct": [
+              5,
+              7,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "savoir": {
+      "randomized": [
+        33,
+        27
+      ],
+      "ch7_gain": [
+        30,
+        26
+      ],
+      "met_kinase_variation": [
+        2,
+        3
+      ],
+      "met_amplification": [
+        1,
+        1
+      ],
+      "hgf_amplification": [
+        1,
+        0
+      ],
+      "overlap_allowed": true
+    }
+  },
+  "prior": {
+    "message": "限于公开索引中的确切字段，既发表的CALYPSO勘误明确列已知两处，不把它冒称新。",
+    "terms": [
+      "10.3969/j.issn.1009-8291.2022.03.003 尼洛替尼 厄洛替尼 [66]",
+      "10.1200/JCO.22.01414 9/27 9/17 CALYPSO",
+      "10.1200/JCO.24.00767 PAPMET 19 (86) 12 (4) erratum",
+      "NCT02761057 NCT02819596 NCT01130519 PubPeer Blacklight Retraction Watch Metascience Observatory",
+      "10.1007/s44178-024-00071-2 NCT01130519 NCT04387500 correction"
+    ]
+  }
+}

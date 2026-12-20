@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [儿童肝母细胞瘤：事件数、风险组与生存时点](hepatoblastoma-risk-survival-lineage/report-zh.md) | 23院研究的常规Cox区间反推事件下限高于刊载死亡数；转移比较引用两组全体高危率。 |
+| [晚期乳头状肾癌：药名、登记号与分母](papillary-rcc-trial-evidence-lineage/report-zh.md) | 两份国内共识各有药名或登记号错置；PAPMET八个臂内格使用全体分母。 |
 
 ## 证据边界
 
