@@ -1,0 +1,723 @@
+{
+  "MPA_bound_violations_pp": {
+    "1": {
+      "Mish": "0.19",
+      "Mish+CA": "0.14",
+      "Mish+ECA": "0.04"
+    },
+    "2": {
+      "M2": "0.20",
+      "M4": "1.35"
+    },
+    "3": {
+      "3DUNet": "0.57",
+      "AI-UNet": "0.22",
+      "DD-UNet": "0.89",
+      "LRAE-UNet": "1.32",
+      "Swin-UNet": "0.72",
+      "UNet": "0.46",
+      "UNet++ (MCAM)": "1.35"
+    }
+  },
+  "brats": {
+    "SegR3D_fold_counts_sum": 1000,
+    "SegR3D_printed_source_excess": 226,
+    "SegR3D_repartition_counts": [
+      666,
+      134,
+      200
+    ],
+    "official_UCSF_reported_cases": 180,
+    "official_UCSF_split_case_sum": 179,
+    "official_exams_minus_people": 80,
+    "official_group_sum": 1424
+  },
+  "counts": {
+    "men_plus_pit_min_excess_vs_parent": 1123,
+    "testing_class_deltas_vs_Nickparvar": [
+      -117,
+      0,
+      0,
+      0
+    ],
+    "training_class_deltas_vs_Nickparvar": [
+      -982,
+      -35,
+      0,
+      0
+    ],
+    "two_paper_tumor_only_training": 3100
+  },
+  "duplicated_tables": {
+    "1": {
+      "Mish": [
+        "81.56",
+        "81.37",
+        "85.34",
+        "20.54"
+      ],
+      "Mish+CA": [
+        "82.48",
+        "82.34",
+        "85.21",
+        "20.17"
+      ],
+      "Mish+CBAM": [
+        "78.78",
+        "82.63",
+        "83.29",
+        "21.98"
+      ],
+      "Mish+ECA": [
+        "81.53",
+        "81.49",
+        "84.66",
+        "20.75"
+      ],
+      "Mish+SE": [
+        "80.25",
+        "81.21",
+        "82.44",
+        "22.07"
+      ],
+      "ReLU": [
+        "80.71",
+        "81.23",
+        "84.96",
+        "22.35"
+      ],
+      "Swish": [
+        "81.37",
+        "81.38",
+        "82.53",
+        "21.03"
+      ],
+      "Tanh": [
+        "78.75",
+        "81.44",
+        "85.11",
+        "20.39"
+      ]
+    },
+    "2": {
+      "M1": [
+        "80.71",
+        "81.23",
+        "84.96",
+        "22.35"
+      ],
+      "M2": [
+        "81.64",
+        "81.44",
+        "85.55",
+        "21.74"
+      ],
+      "M3": [
+        "82.07",
+        "82.12",
+        "85.56",
+        "20.77"
+      ],
+      "M4": [
+        "83.26",
+        "81.91",
+        "86.45",
+        "18.57"
+      ]
+    },
+    "3": {
+      "3DUNet": [
+        "81.11",
+        "80.54",
+        "85.31",
+        "34.12"
+      ],
+      "AI-UNet": [
+        "81.59",
+        "81.37",
+        "85.12",
+        "20.76"
+      ],
+      "DD-UNet": [
+        "81.75",
+        "80.86",
+        "84.99",
+        "21.57"
+      ],
+      "LRAE-UNet": [
+        "82.23",
+        "80.91",
+        "85.37",
+        "20.88"
+      ],
+      "Swin-UNet": [
+        "80.27",
+        "79.55",
+        "83.56",
+        "37.35"
+      ],
+      "UNet": [
+        "79.37",
+        "78.91",
+        "84.37",
+        "27.54"
+      ],
+      "UNet++": [
+        "80.71",
+        "81.23",
+        "84.96",
+        "22.35"
+      ],
+      "UNet++ (MCAM)": [
+        "83.26",
+        "81.91",
+        "86.45",
+        "18.57"
+      ]
+    }
+  },
+  "fig6": {
+    "3DUNet": {
+      "median_absolute_difference": 0.001233322,
+      "pearson_r": 0.995752333,
+      "shifted_max_median_difference": 0.016308884,
+      "shifted_min_median_difference": 0.012505464,
+      "supported_epochs": 141
+    },
+    "AI-UNet": {
+      "median_absolute_difference": 0.00080082,
+      "pearson_r": 0.472771945,
+      "shifted_max_median_difference": 0.007690254,
+      "shifted_min_median_difference": 0.005951037,
+      "supported_epochs": 141
+    },
+    "DD-UNet": {
+      "median_absolute_difference": 0.000552205,
+      "pearson_r": 0.96632023,
+      "shifted_max_median_difference": 0.012582783,
+      "shifted_min_median_difference": 0.010172064,
+      "supported_epochs": 128
+    },
+    "LRAE-UNet": {
+      "median_absolute_difference": 0.000629661,
+      "pearson_r": 0.982363547,
+      "shifted_max_median_difference": 0.005575407,
+      "shifted_min_median_difference": 0.004147364,
+      "supported_epochs": 141
+    },
+    "Ours": {
+      "median_absolute_difference": 0.000335006,
+      "pearson_r": 0.99142601,
+      "shifted_max_median_difference": 0.002692239,
+      "shifted_min_median_difference": 0.001887086,
+      "supported_epochs": 141
+    },
+    "Swin-UNet": {
+      "median_absolute_difference": 0.000724719,
+      "pearson_r": 0.992386614,
+      "shifted_max_median_difference": 0.008647338,
+      "shifted_min_median_difference": 0.00544785,
+      "supported_epochs": 139
+    },
+    "UNet": {
+      "median_absolute_difference": 0.000995541,
+      "pearson_r": 0.782851068,
+      "shifted_max_median_difference": 0.014396883,
+      "shifted_min_median_difference": 0.009815392,
+      "supported_epochs": 139
+    },
+    "UNet++": {
+      "median_absolute_difference": 0.000613682,
+      "pearson_r": 0.997796332,
+      "shifted_max_median_difference": 0.010090817,
+      "shifted_min_median_difference": 0.006935203,
+      "supported_epochs": 139
+    }
+  },
+  "fig7": {
+    "GT_correlations": [
+      0.993650212,
+      0.998548903
+    ],
+    "controls": 60,
+    "correlations": [
+      0.890213304,
+      0.998548903
+    ],
+    "fu_native_cols": [
+      [
+        146,
+        280
+      ],
+      [
+        296,
+        430
+      ],
+      [
+        446,
+        580
+      ],
+      [
+        596,
+        730
+      ],
+      [
+        746,
+        879
+      ],
+      [
+        896,
+        1029
+      ],
+      [
+        1046,
+        1179
+      ],
+      [
+        1195,
+        1329
+      ],
+      [
+        1345,
+        1479
+      ],
+      [
+        1495,
+        1629
+      ]
+    ],
+    "fu_native_rows": [
+      [
+        47,
+        181
+      ],
+      [
+        201,
+        333
+      ],
+      [
+        353,
+        488
+      ]
+    ],
+    "hans_native_cols": [
+      [
+        267,
+        468
+      ],
+      [
+        492,
+        693
+      ],
+      [
+        717,
+        918
+      ],
+      [
+        942,
+        1143
+      ],
+      [
+        1167,
+        1368
+      ],
+      [
+        1392,
+        1592
+      ],
+      [
+        1616,
+        1817
+      ],
+      [
+        1841,
+        2042
+      ],
+      [
+        2066,
+        2267
+      ],
+      [
+        2291,
+        2492
+      ]
+    ],
+    "hans_native_rows": [
+      [
+        82,
+        283
+      ],
+      [
+        314,
+        512
+      ],
+      [
+        543,
+        744
+      ]
+    ],
+    "matched_cells": 30,
+    "matched_rgb_MAE": [
+      0.402819065,
+      3.891572533
+    ],
+    "model_predictions_correlations": [
+      0.890213304,
+      0.997841144
+    ],
+    "position_matrix_r": [
+      [
+        0.994840772,
+        0.998548903,
+        0.981879081,
+        0.990225773,
+        0.988503584,
+        0.992492441,
+        0.983949255,
+        0.989744872,
+        0.993306275,
+        0.997841144
+      ],
+      [
+        0.99234884,
+        0.996380101,
+        0.978955423,
+        0.965888737,
+        0.984097058,
+        0.972028934,
+        0.96410342,
+        0.985811189,
+        0.987739157,
+        0.99300752
+      ],
+      [
+        0.99074087,
+        0.993650212,
+        0.894053315,
+        0.961570706,
+        0.890213304,
+        0.89810371,
+        0.909112238,
+        0.941380221,
+        0.949117489,
+        0.991173996
+      ]
+    ],
+    "raw_MRI_correlations": [
+      0.99074087,
+      0.994840772
+    ],
+    "same_column_wrong_row_range": [
+      -0.028236912,
+      0.582936288
+    ]
+  },
+  "four_center": {
+    "A_printed_CI_low_minus_Dice": 0.016,
+    "B_printed_SD_lower": 0.7995,
+    "B_sample_SD_unconditional_bound_n_ge2": 0.707106781,
+    "B_sample_SD_upper_if_n124": 0.333760551,
+    "C_model2_Jaccard_raw_endpoint_order": [
+      0.703,
+      0.645
+    ],
+    "baseline_gaps": {
+      "A": {
+        "grade": 2,
+        "sex": 0
+      },
+      "B": {
+        "grade": 0,
+        "sex": 0
+      },
+      "C": {
+        "grade": 0,
+        "sex": 0
+      },
+      "D": {
+        "grade": 0,
+        "sex": 10
+      }
+    },
+    "compatible_n": {
+      "Normal_1.96": {
+        "1A": {
+          "Dice": [],
+          "HD95": [],
+          "Jaccard": [
+            40,
+            41
+          ],
+          "TPR": [
+            40,
+            41,
+            42
+          ]
+        },
+        "1B": {
+          "Dice": [],
+          "HD95": [],
+          "Jaccard": [
+            58,
+            59,
+            60,
+            61
+          ],
+          "TPR": [
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ]
+        },
+        "1C": {
+          "Dice": [],
+          "HD95": [],
+          "Jaccard": [],
+          "TPR": []
+        },
+        "1D": {
+          "Dice": [],
+          "HD95": [],
+          "Jaccard": [],
+          "TPR": []
+        },
+        "2C": {
+          "Dice": [
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "HD95": [],
+          "Jaccard": [],
+          "TPR": [
+            41,
+            42,
+            43
+          ]
+        },
+        "2D": {
+          "Dice": [
+            40
+          ],
+          "HD95": [],
+          "Jaccard": [
+            39,
+            40
+          ],
+          "TPR": [
+            39,
+            40,
+            41
+          ]
+        },
+        "3C": {
+          "Dice": [],
+          "HD95": [],
+          "Jaccard": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "TPR": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ]
+        },
+        "3D": {
+          "Dice": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "HD95": [],
+          "Jaccard": [
+            27,
+            28,
+            29
+          ],
+          "TPR": [
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      },
+      "Student_t": {
+        "1A": {
+          "Dice": [],
+          "HD95": [
+            43
+          ],
+          "Jaccard": [
+            42,
+            43,
+            44
+          ],
+          "TPR": [
+            43,
+            44,
+            45
+          ]
+        },
+        "1B": {
+          "Dice": [],
+          "HD95": [
+            63
+          ],
+          "Jaccard": [
+            60,
+            61,
+            62,
+            63,
+            64
+          ],
+          "TPR": [
+            61,
+            62,
+            63,
+            64,
+            65
+          ]
+        },
+        "1C": {
+          "Dice": [
+            19
+          ],
+          "HD95": [
+            19
+          ],
+          "Jaccard": [
+            19
+          ],
+          "TPR": [
+            19
+          ]
+        },
+        "1D": {
+          "Dice": [
+            22
+          ],
+          "HD95": [
+            22
+          ],
+          "Jaccard": [
+            22
+          ],
+          "TPR": [
+            22
+          ]
+        },
+        "2C": {
+          "Dice": [
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "HD95": [
+            45
+          ],
+          "Jaccard": [],
+          "TPR": [
+            44,
+            45,
+            46
+          ]
+        },
+        "2D": {
+          "Dice": [
+            43
+          ],
+          "HD95": [
+            42
+          ],
+          "Jaccard": [
+            41,
+            42,
+            43
+          ],
+          "TPR": [
+            41,
+            42,
+            43
+          ]
+        },
+        "3C": {
+          "Dice": [],
+          "HD95": [
+            39
+          ],
+          "Jaccard": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "TPR": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        "3D": {
+          "Dice": [
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "HD95": [
+            31
+          ],
+          "Jaccard": [
+            30,
+            31
+          ],
+          "TPR": [
+            30,
+            31,
+            32
+          ]
+        }
+      }
+    }
+  },
+  "matching_cells": {
+    "1": 32,
+    "2": 16,
+    "3": 32
+  },
+  "source_pdf_sha256": {
+    "brats": "077197931a4aebd1b093281db9924369aa870f84ba55e313f268c61ebac5ec8e",
+    "fu": "dfd67a94dce27856b553f1852030de12ac229e2f1dc7d282abf0c71da7c5c3aa",
+    "hans": "85704f47fc0307f93d9e2fd2221ad59ced8fc2df7fad52edc8580f928d0f726d",
+    "jmir": "64fca179bacafb363136ac1e4c8d08336b0138aeabefb812d359ff1b12510c9f",
+    "methods": "e9822d897002f6a6ff9cc2ffb7e6f1c84d726a574d6fd56e1b9eedebe64c456e"
+  }
+}
