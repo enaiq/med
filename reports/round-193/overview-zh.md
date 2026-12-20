@@ -5,6 +5,9 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [PORT‑C 与 Lung ART 组列及分析口径](portc-lungart-population-and-endpoint-lineage/report-zh.md) | PORT‑C基线两分区的组列冲突可逐格核对；随机总数和mITT分母分列。 |
+| [原发精囊腺癌的病理标签与生存分母](seminal-vesicle-adenocarcinoma-denominator-and-citation-audit/report-zh.md) | 同篇表1列PSAP阳性1/18，讨论写全部阴性；血清与组织分母另列。 |
+| [额颞叶变性前期诊断与失语随访](ftld-ppa-referral-and-progression-audit/report-zh.md) | 同摘要两项既往诊断率分别对应39和34；另核三亚型随访标签。 |
+| [CLEOPATRA 与 PUFFIN 终点和分母](cleopatra-puffin-endpoint-lineage/report-zh.md) | CSCO转引总生存置信上限改为同文另一臂数值；PUFFIN摘要和正文P相差十倍。 |
 
 ## 证据边界
 
