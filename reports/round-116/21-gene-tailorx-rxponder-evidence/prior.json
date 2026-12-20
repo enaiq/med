@@ -1,0 +1,109 @@
+{
+  "scope_date_utc": "2026-12-20",
+  "repository_scope": {
+    "branch": "review/med-audits",
+    "fixed_pin": "93a17d57a11844ceb50893a95e4e14fbb41c112258e02c1e82fc73214d5cf80d",
+    "entry_count": 5375,
+    "truncated": false,
+    "tree_json_sha256": "1e6ef74008c5d61840746840d594d885643804eb7923dbc55da2f496d50e7f12",
+    "checked_neighbor_reports": [
+      {
+        "path": "reports/round-47/breast-cdk46-table-timepoint-eligibility/README.md",
+        "blob": "61ec89315f1bbe0f58bbdc709996158b13dc9d550b553e055219d1c6f37d096a",
+        "match_count": 0
+      },
+      {
+        "path": "reports/round-104/breast-parp-trial-lineage/report-zh.md",
+        "blob": "fce803fdb0cb2ac2a09c187857875ecc47d86c97940c791e7da5828447aa0e5a",
+        "match_count": 0
+      },
+      {
+        "path": "reports/round-110/destiny-breast04-06-eligibility/report-zh.md",
+        "blob": "b2b90568aa53de9b6e201f3572a496e1834e5779f449cc03173d95b7b5151f6d",
+        "match_count": 0
+      },
+      {
+        "path": "reports/round-115/bolero-evidence-lineage/report-zh.md",
+        "blob": "8835e0221a6c803c48745605aa3d0db3eb6d3749e4fd116f1533226a06c90f68",
+        "match_count": 0
+      },
+      {
+        "path": "reports/round-53/breast-axillary-deescalation/report-zh.md",
+        "blob": "14782ece9065ef9377bf09d9d047e29965d7117bca68d9b7396ba1d98af57519",
+        "match_count": 0
+      },
+      {
+        "path": "reports/round-81/breast-rt-omission/report-zh.md",
+        "blob": "2d943e187b3d186cae4f76d332d9d35454ad94e7401e101cacafb7709f267eaf",
+        "match_count": 0
+      }
+    ]
+  },
+  "identifier_search": [
+    "10.12019/j.issn.1671-5144.2019.03.007",
+    "10.1056/NEJMoa1804710",
+    "10.1056/NEJMoa1904819",
+    "10.1056/EVIDoa2300267",
+    "10.1093/jnci/djaa148",
+    "10.1158/1538-7445.SABCS18-GS4-07",
+    "10.3760/cma.j.cn112152-20230627-00266",
+    "10.3760/cma.j.cn112152-20250304-00086",
+    "10.1056/NEJMoa2108873",
+    "NCT00310180",
+    "NCT01272037"
+  ],
+  "offline_snapshots": [
+    {
+      "filename": "blacklight.csv",
+      "count": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "matched_rows": 0
+    },
+    {
+      "filename": "msorng.csv",
+      "count": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "matched_rows": 0
+    },
+    {
+      "filename": "msosupp.csv",
+      "count": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "matched_rows": 0
+    }
+  ],
+  "web_scope": {
+    "sources": [
+      "刊方当前HTML、NLM作者存档及临床登记",
+      "PubPeer、Retraction Watch 与 Blacklight 索引关键词及 DOI",
+      "中文正式出版页和题名检索"
+    ],
+    "queries": [
+      "site:pubpeer.com \"10.1056/NEJMoa1804710\" OR \"10.1056/NEJMoa2108873\" OR \"10.12019/j.issn.1671-5144.2019.03.007\"",
+      "\"10.1056/NEJMoa2108873\" \"September 29, 2022\" \"Table 2\" correction",
+      "\"TAILORx\" \"远处复发率更低\" \"0.004\" 6711",
+      "\"9179\" \"6711\" TAILORx 中国 乳腺 期刊",
+      "site:pubpeer.com OR site:blacklight-data.github.io OR site:retractionwatch.com \"NEJMoa2108873\" \"NEJMoa1804710\" OR \"20250304-00086\" TAILORx"
+    ],
+    "note": "检索命中其他期刊 `.2019.03.007` 的勘误及不同医疗领域的通用勘误，均按DOI和篇名排除。"
+  },
+  "existing_findings": [
+    {
+      "source": "NEJM 10.1056/NEJMoa2108873 Notes",
+      "scope": "刊方明确最后更新日期2022‑09‑29，现版表2已有不同列数；本轮交叉核验重复与移动的精确形状，不作为新纠正已改现刊。"
+    },
+    {
+      "source": "2018部分医生署名资讯、2018医师报道与正式论文",
+      "scope": "可找见远处百分数曾以不同中文标签呈现，本轮新增首要中文刊的分母、P和错标组合与2023/2025正式出版位点；正确院方说明另列。"
+    }
+  ],
+  "incremental_findings": [
+    "国内2019分母9719/9179和69%唯一比例检验",
+    "远处复发自由率变为远处复发率，三项同文正控",
+    "iDFS九格交互P进入≤50/RS16–25远处复发组间",
+    "国内2023评分25的双栏冲突和RxPONDER筛查、计划随机分离",
+    "国内2025后绝经标签套用全随机94.5/95.0",
+    "同DOI RxPONDER早期印刷与更新HTML的后绝经表2行移七对和相邻行对照"
+  ],
+  "originality_boundary": "以上限定查过的具体字段、载体、公开索引和锁定Git树，不推定文献史中的首次发现。"
+}
