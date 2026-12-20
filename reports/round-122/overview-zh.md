@@ -8,6 +8,8 @@
 | [卵巢癌 OCS 注册与共识](ovarian-ocs-denominators/report-zh.md) | 共识把良性附件包块比较的 90.2% 写为 1,448 人总体特异度；器审总体为 85.5%。 |
 | [南京社区脑电认知筛查](qeeg-mci-screening-audit/report-zh.md) | 原图相容操作点准确率约 .80，刊 .81；另一研究的概率界与联合截断的 35/40 不同。 |
 | [套细胞淋巴瘤维持治疗](mcl-maintenance-shine-triangle/report-zh.md) | 表1骨髓受累 37/67 实为 55.22%，刊 46.2%；只改末格为 31 可复现总数和 P 值。 |
+| [肛管鳞癌国内队列](anal-scc-cohort-outcomes/report-zh.md) | 原刊血红蛋白 t＝3.723 超出独立样本复算上界；11 人组的 90.09% 位于标准 KM 相邻可行值之间。 |
+| [CDR-SB 分期和诊断](cdr-staging-and-validation/report-zh.md) | 国内文献把分期的 94% 一致率写成诊断正确率；婚姻组比较的公开计数与正文方向相反。 |
 
 ## 证据边界
 

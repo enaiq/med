@@ -1,0 +1,92 @@
+{
+  "checked_utc_date": "2026-12-20",
+  "package_scope": "Public journal aggregates, stable publication landings, official staging rule, and offline reproducibility. No case records or original panels are included.",
+  "sources": [
+    {
+      "id": "wang2024",
+      "doi": "10.3969/j.issn.1006-3110.2024.06.017",
+      "landing": "https://www.syyfyx.com/CN/10.3969/j.issn.1006-3110.2024.06.017",
+      "edition": "Pract Prev Med, 31(6):720–723; formal journal record and indexed publisher PDF pages.",
+      "locators": [
+        "Printed pp. 720–723: Wang Yanna, Xu Chunyun, Wang Yunshan. §1.1 and §1.2.4: diagnosed cohort, clinical CDR-SB scale, [13–14], 94% and .91.",
+        "Printed p. 721: §1.3 single-factor Pearson chi-square description, §2.2 directions and Table 1.",
+        "Printed p. 722: continued Table 1; §2.3 significant univariate selection, and Table 2.",
+        "Printed p. 723: continued Table 2 and the appropriate paper's references [13] O'Bryant and [14] Hughes; page 720 also contains a previous-paper reference column, excluded."
+      ]
+    },
+    {
+      "id": "nacc2010",
+      "doi": "10.1001/archneurol.2010.115",
+      "landing": "https://jamanetwork.com/journals/jamaneurology/fullarticle/800433",
+      "alternate_landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2888493/",
+      "edition": "Archives of Neurology 2010; 67(6):746–749. Publisher-formatted copy corroborated against the NIH author manuscript, and the typography directly inspected.",
+      "locators": [
+        "Printed p. 747 Table 1: counts of global strata and combined means. Methods describe age >=55 and available CDR for inclusion.",
+        "Printed p. 748 Table 2: subtype n; VaD/PPA repeated age mean & SD, FTD/other repeated CDR-SB mean & SD; two pairs inspected on rendered publisher page.",
+        "Printed p. 748 Table 3: overall percent 93.78 and kappa 0.91 measure staging agreement against global CDR.",
+        "Printed p. 748 Table 4: CDR-GS=0.5 diagnostic comparison, eight rows, sensitivity and specificity CIs; Results text with 1211 and 2132.",
+        "Public archive of publisher layout, USPTO Patent Trial and Appeal Board PGR2022-00051, Exhibit 1051: PDF page 2 corresponds to p. 747 and page 3 to p. 748. The archive identifier locates the inspected edition."
+      ],
+      "public_copy_fingerprint": {
+        "format": "publisher-formatted PDF in public archive",
+        "bytes": 698693,
+        "sha256": "19929bc529703bbbe9567c8b1e8448965519d88b3b8d1600368ea0a818379512"
+      },
+      "render_checks": [
+        "Physical PDF page 3 (zero-based page index 2)",
+        "Text-baseline clips around y=135 and y=251 PDF points; RGB 2.2x; visible table shows 80.21 (8.53) twice and 8.65 (5.11) twice. The figures are not included."
+      ]
+    },
+    {
+      "id": "tarc2008",
+      "doi": "10.1001/archneur.65.8.1091",
+      "landing": "https://doi.org/10.1001/archneur.65.8.1091",
+      "alternate_landing": "https://pubmed.ncbi.nlm.nih.gov/18695059/",
+      "edition": "Arch Neurol 65(8):1091–1095, original TARC derivation, not a new incident in the audit.",
+      "locators": [
+        "Methods: cohort of 1577 and division into derivation and validation, independent use of global stage.",
+        "Table 2 and Results/Comment: 93.0% staging statistic and separate 0.5-global AD/MCI analysis.",
+        "Fig. 2, AUC .85 for the separate clinical comparison."
+      ]
+    },
+    {
+      "id": "cdrrule",
+      "landing": "https://knightadrc.wustl.edu/professionals-clinicians/cdr-dementia-staging-instrument/cdr-scoring-rules/",
+      "edition": "Official Washington University Knight ADRC public current CDR scoring rule.",
+      "locators": [
+        "Global score differs from simple sum; Memory=.5 condition for other categories; six-domain formal rule."
+      ]
+    },
+    {
+      "id": "hughes1982",
+      "doi": "10.1192/bjp.140.6.566",
+      "landing": "https://doi.org/10.1192/bjp.140.6.566",
+      "edition": "Br J Psychiatry 140:566–572 original clinical staging scale.",
+      "locators": [
+        "Reference [14] of Wang et al.; scope is staging instrument development."
+      ]
+    },
+    {
+      "id": "guide2018",
+      "doi": "10.3760/cma.j.issn.0376-2491.2018.15.002",
+      "landing": "https://doi.org/10.3760/cma.j.issn.0376-2491.2018.15.002",
+      "edition": "中华医学杂志 98(15):1125–1129; Chinese guideline part three.",
+      "locators": [
+        "§四 临床痴呆评定量表: global score vs. sum-of-boxes; five bands; [12] O'Bryant et al. 2010."
+      ]
+    }
+  ],
+  "prior_screening": {
+    "repository": "enaiq/med review/med-audits @ 125e3a24ee48db82f746f15d00f912d4f80f2a6aa64e9b49293b0b4d97b8ea33",
+    "checked_related_rounds": "05, 06, 11, 24, 36, 55–57, 73, 76, 82, 95, 119–121; specifically R36 and R56 main reports and R56 source list.",
+    "known_distinct": "The previously audited R56 reports (sleep intervention and PSQI trial means) and R24 FTD-specific assessment are separate comparison families. TARC 2008 is used only as a prior interpretive anchor.",
+    "field_queries": [
+      "10.3969/j.issn.1006-3110.2024.06.017 勘误 36 77 王燕娜",
+      "10.1001/archneurol.2010.115 80.21 8.65 error correction",
+      "10.1001/archneurol.2010.115 .73 .75 sensitivity 841 correction",
+      "DOI/title plus PubPeer, Blacklight, and indexed publisher correction terms."
+    ],
+    "handmer_landing": "https://science.caseyhandmer.com/alzheimers/",
+    "bounded_result": "No reviewed indexed record addressed these same named fields in the 2010 or 2024 documents; audit dates and local repository baseline apply."
+  }
+}
