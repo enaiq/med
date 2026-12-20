@@ -8,6 +8,7 @@
 | [中文 Barthel 指数验证](barthel-psychometrics-age-columns/report-zh.md) | 海南两年龄组20格完全相同，百岁组总α超出删项边界；另复核广州样本流和四川回归表。 |
 | [AT/RT 与髓母细胞瘤 MRI](atrt-medulloblastoma-roc-audit/report-zh.md) | ADC和增强的有效分母不同，ROC图表正类互换；同院伴随原刊离散量按标准误闭合。 |
 | [肺原发 MALT 淋巴瘤](pulmonary-malt-cohort-evidence/report-zh.md) | 综述以预筛127人标记最终123人的结局；另核国内术式计数、Cox区间及影像表的聚合分母。 |
+| [晚期乳腺癌口服 SERD 证据](esr1-oral-serd-evidence/report-zh.md) | EMBER‑3 中国亚组注射反应用了全组分母；复核比较层级、同版总生存与署名转载。 |
 
 ## 证据边界
 
