@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [早期乳腺癌短程放疗](fast-forward-breast-radiotherapy-lineage/report-zh.md) | 国内解读把两项五年HR写作P并交换试验组；十年原刊一项7.5百分点落在印载自身区间之外。 |
+| [SACHI／SAVANNAH 肺癌证据](sachi-savannah-met-biomarker-lineage/report-zh.md) | SACHI 疾病控制89%位于刊载区间之外；SAVANNAH 108人高MET为两检测并集，原刊主要疗效集另有定义。 |
 
 ## 证据边界
 
