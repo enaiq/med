@@ -1,0 +1,360 @@
+{
+  "schema": "r146-geino-text-aggregate-v1",
+  "asco_2021": {
+    "source": "asco21",
+    "screened_total_reported": null,
+    "randomized": 159,
+    "arms_control_and_extended": [
+      79,
+      80
+    ],
+    "deaths_pct": "82.4",
+    "progression_pct": "89.9",
+    "total_LTS_pct": "49.7",
+    "lts_from_diagnosis_months": 30,
+    "OS_median_months": [
+      "22.0",
+      "18.2"
+    ],
+    "OS_24m_pct": [
+      "62",
+      "61"
+    ],
+    "OS_Cox": [
+      "0.957",
+      "0.806",
+      "1.136",
+      "0.615"
+    ],
+    "OS_time_origin": "randomization"
+  },
+  "swedish_2024": {
+    "source": "sw24",
+    "registry_total": 1458,
+    "diagnosis_years": [
+      2018,
+      2021
+    ],
+    "publications": "2024",
+    "table1_top_size": ">6 cm",
+    "table1_top_size_n": 182,
+    "table3_top_size": ">4 cm",
+    "table3_mid_size": "4–6 cm",
+    "table3_PS_1to2": [
+      "0.957",
+      "0.806",
+      "1.136",
+      "0.616"
+    ],
+    "table3_PS_3to4": [
+      "1.493",
+      "1.144",
+      "1.950",
+      "0.003"
+    ]
+  },
+  "cox_ci_rows": [
+    {
+      "id": "GEINO2019 randomized PFS",
+      "source": "eano19",
+      "hr": "1.02",
+      "low": "0.85",
+      "high": "1.21",
+      "p": "0.82",
+      "upper_events": 159
+    },
+    {
+      "id": "GEINO2019 randomized OS",
+      "source": "eano19",
+      "hr": "0.90",
+      "low": "0.73",
+      "high": "1.11",
+      "p": "0.34",
+      "upper_events": 159
+    },
+    {
+      "id": "GEINO2020 randomized OS",
+      "source": "geino20",
+      "hr": "1.30",
+      "low": "0.90",
+      "high": "1.88",
+      "p": "0.16",
+      "upper_events": 115
+    },
+    {
+      "id": "GEINO2021 randomized OS",
+      "source": "asco21",
+      "hr": "0.957",
+      "low": "0.806",
+      "high": "1.136",
+      "p": "0.615",
+      "upper_events": 131
+    },
+    {
+      "id": "Bruhn2024 WHO status 1–2 vs 0",
+      "source": "sw24",
+      "hr": "0.957",
+      "low": "0.806",
+      "high": "1.136",
+      "p": "0.616",
+      "upper_events": 1458
+    }
+  ],
+  "early_mgmt": {
+    "source": "eano19",
+    "hr": "0.29",
+    "low": "0.46",
+    "high": "0.95",
+    "p": "0.029"
+  },
+  "geino_2020": {
+    "source": "geino20",
+    "arms_control_and_extended": [
+      79,
+      80
+    ],
+    "screened": 166,
+    "deaths": 115,
+    "outcome_OS_median": [
+      "23.3",
+      "18.2"
+    ],
+    "outcome_PFS_median": [
+      "7.7",
+      "9.5"
+    ],
+    "outcome_6m_PFS_pct": [
+      "55.7",
+      "61.3"
+    ],
+    "pfs_hr": [
+      "0.99",
+      "0.71",
+      "1.38",
+      "0.95"
+    ],
+    "safety_table": [
+      {
+        "id": "hospitalization",
+        "counts": [
+          5,
+          10
+        ],
+        "percent": [
+          "5.0",
+          "10.0"
+        ],
+        "p": "0.233"
+      },
+      {
+        "id": "thrombocytopenia",
+        "counts": [
+          17,
+          38
+        ],
+        "percent": [
+          "21.5",
+          "47.5"
+        ],
+        "p": "<0.001"
+      },
+      {
+        "id": "leukopenia",
+        "counts": [
+          20,
+          30
+        ],
+        "percent": [
+          "25.3",
+          "37.5"
+        ],
+        "p": "0.098"
+      }
+    ]
+  },
+  "xu_2016": {
+    "source": "xu16",
+    "total": 93,
+    "groups_long_and_6": [
+      45,
+      48
+    ],
+    "os_median": [
+      "39",
+      "28"
+    ],
+    "pfs_median": [
+      "29",
+      "21"
+    ],
+    "aggregate_toxicity": [
+      {
+        "label": "platelets",
+        "count": 6,
+        "pct": "6.45"
+      },
+      {
+        "label": "white_blood_cells",
+        "count": 9,
+        "pct": "9.68"
+      },
+      {
+        "label": "gastrointestinal",
+        "count": 5,
+        "pct": "5.21"
+      }
+    ],
+    "period": "within first six cycles, all 93 described together; outcomes grouped by subsequent total cycles",
+    "baseline": [
+      {
+        "id": "sex",
+        "cells": [
+          11,
+          34,
+          19,
+          29
+        ],
+        "printed_p": "0.119"
+      },
+      {
+        "id": "complete_resection",
+        "cells": [
+          39,
+          6,
+          38,
+          10
+        ],
+        "printed_p": "0.338"
+      },
+      {
+        "id": "intraoperative_MRI",
+        "cells": [
+          31,
+          14,
+          25,
+          23
+        ],
+        "printed_p": "0.805"
+      },
+      {
+        "id": "WHO_grade",
+        "cells": [
+          16,
+          29,
+          23,
+          25
+        ],
+        "printed_p": "0.227"
+      },
+      {
+        "id": "concurrent_chemoradiotherapy",
+        "cells": [
+          29,
+          16,
+          24,
+          24
+        ],
+        "printed_p": "0.160"
+      }
+    ]
+  },
+  "xu_2017": {
+    "source": "xu17",
+    "rows": [
+      {
+        "id": "Seiz",
+        "count_and_total_6_count_and_total_long": [
+          33,
+          55,
+          10,
+          59
+        ]
+      },
+      {
+        "id": "Freyschlag",
+        "count_and_total_6_count_and_total_long": [
+          7,
+          11,
+          5,
+          31
+        ]
+      },
+      {
+        "id": "Darlix",
+        "count_and_total_6_count_and_total_long": [
+          3,
+          38,
+          2,
+          20
+        ]
+      },
+      {
+        "id": "Barbagallo",
+        "count_and_total_6_count_and_total_long": [
+          4,
+          18,
+          0,
+          19
+        ]
+      },
+      {
+        "id": "Weilin (Xu 2016)",
+        "count_and_total_6_count_and_total_long": [
+          20,
+          48,
+          0,
+          45
+        ]
+      }
+    ],
+    "printed_combined_events": 84,
+    "printed_mantel_haenszel_RR": [
+      "4.47",
+      "2.78",
+      "7.20"
+    ]
+  },
+  "compare": {
+    "r0525": {
+      "registered": 1173,
+      "randomized": 833,
+      "OS_median_standard_and_dense": [
+        "16.6",
+        "14.9"
+      ],
+      "OS_HR": "1.03",
+      "OS_p": "0.63",
+      "reported_QOL_n": 182
+    },
+    "blumenthal": {
+      "n": 624,
+      "six": 333,
+      "extended": 291,
+      "enrollment_landmark_day_from_cycle_6_start": 28,
+      "OS": [
+        "0.92",
+        "0.71",
+        "1.19",
+        "0.52"
+      ],
+      "PFS": [
+        "0.80",
+        "0.65",
+        "0.98",
+        "0.03"
+      ]
+    },
+    "cn_anhui": {
+      "n": 78,
+      "english_results_explicit_OS": [
+        "KPS"
+      ],
+      "chinese_results_explicit_OS": [
+        "KPS",
+        "extent of resection",
+        "cycles"
+      ],
+      "adjusted_PFS_p_cycles": "0.109"
+    }
+  }
+}

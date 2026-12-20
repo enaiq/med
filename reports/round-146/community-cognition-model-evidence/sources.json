@@ -1,0 +1,69 @@
+{
+  "checked_utc": "2026-12-20",
+  "scope": "公开正式HTML、摘要、表格及项目公告；图像、附件与个体级调查记录均未纳入。",
+  "primary": [
+    {
+      "key": "Zhao2025",
+      "authors": "赵晓晴等",
+      "title": "社区老年人认知障碍风险预测模型的构建与验证研究",
+      "doi": "10.12114/j.issn.1007-9572.2024.0451",
+      "journal": "中国全科医学",
+      "volume_issue_pages": "28(22):2776–2783（期刊站引用行）",
+      "online_date": "2025-06-30",
+      "issue_date": "2025-08-05",
+      "publisher_landing": "https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2024.0451",
+      "official_abstract_landing": "https://www.chinagp.net/CN/abstract/abstract8607.shtml",
+      "bytes": 178666,
+      "sha256": "f4386fc97776ef528752a914901e191e61947459bff95f18a881131d0c58ef04",
+      "institutional_abstract_landing": "https://cjournal.hep.com.cn/1007-9572/CN/1189606053350134141",
+      "locators": [
+        "中英文摘要 Methods/Results，2020波次与各公示统计",
+        "表1 训练/验证：全部13项",
+        "表2 认知状态和婚姻等变量赋值",
+        "表3 14行单系数及独立年龄/ADL/抑郁字段",
+        "参考文献[16] Wang et al. 10.3389/fnagi.2022.977034"
+      ]
+    },
+    {
+      "key": "Wang2022",
+      "authors": "Shuojia Wang et al.",
+      "title": "Using machine learning algorithms for predicting cognitive impairment and identifying modifiable factors among Chinese elderly people",
+      "doi": "10.3389/fnagi.2022.977034",
+      "journal": "Frontiers in Aging Neuroscience",
+      "volume_pages": "14:977034",
+      "online_date": "2022-08-11",
+      "publisher_landing": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2022.977034/full",
+      "pubmed_record": "https://pubmed.ncbi.nlm.nih.gov/36034140/",
+      "bytes": 945709,
+      "sha256": "c3e96ec9f25b5e4bc39f6dfa1ab69a464f7b6d87c14082d7e05d911b466f13a4",
+      "locators": [
+        "Table 1：12280人、1199和11081结局类别",
+        "Methods Social/entertainment activities: 原5档",
+        "Methods Assessment of cognitive impairment / Study design: 4时间窗，总22920记录与12280人，2/3及1/3",
+        "Statistical analysis: binary coding=0 never/rarely, 1 otherwise；ML class_weight定义分别记录",
+        "Results Prediction models, Table 3: 算法七行",
+        "Results Association between features and cognitive impairment: 二元电视/广播 .90 [.89,.90]；同文 Table 4 变化变量 .67 [.59,.77]"
+      ]
+    },
+    {
+      "key": "CHARLS_wave5",
+      "organization": "北京大学中国健康与养老追踪调查",
+      "date": "2023-11-16",
+      "landing": "https://charls.pku.edu.cn/info/1131/1812.htm",
+      "bytes": 11096,
+      "sha256": "8edc67e17354a849b7e4e32ff6b8d9745dcc00addc017456d1e6de8ee1fa4309",
+      "locators": [
+        "标题及发布公告，明确调查为第5期（2020）"
+      ]
+    },
+    {
+      "key": "scikit_024_SVM",
+      "organization": "scikit-learn",
+      "landing": "https://scikit-learn.org/0.24/modules/svm.html",
+      "locators": [
+        "Scores and probabilities: classify via predict, probability calibration and 0.5 threshold can yield different labels"
+      ]
+    }
+  ],
+  "replay": "python3 verify.py | diff -u results.json -"
+}
