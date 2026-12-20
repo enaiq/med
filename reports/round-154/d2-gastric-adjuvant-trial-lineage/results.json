@@ -1,0 +1,302 @@
+{
+  "recalculation": {
+    "design": {
+      "one_arm_normal_n": 470.733235351,
+      "two_arm_ceiling_n": 942,
+      "ordinary_two_sided_normal_power_no_loss": {
+        "516": 0.5446101658,
+        "620": 0.6224913681,
+        "942": 0.8002236683
+      },
+      "exact_neyman_pearson_upper_power": {
+        "258/258": {
+          "upper_power": 0.6668992401,
+          "type_I": 0.05,
+          "boundary_randomization_probability": 0.8284028645,
+          "boundary_cell": [
+            187,
+            203
+          ],
+          "cells": 67081
+        },
+        "310/310": {
+          "upper_power": 0.7361355652,
+          "type_I": 0.05,
+          "boundary_randomization_probability": 0.394616809,
+          "boundary_cell": [
+            220,
+            238
+          ],
+          "cells": 96721
+        },
+        "311/309": {
+          "upper_power": 0.7360882195,
+          "type_I": 0.05,
+          "boundary_randomization_probability": 0.0465665459,
+          "boundary_cell": [
+            226,
+            242
+          ],
+          "cells": 96720
+        }
+      },
+      "retain_at_20pct_loss": 496,
+      "target_to_retain_reported_required_n": 645,
+      "add_20pct_to_reported_required_n": 619.2
+    },
+    "safety_denominator_checks": [
+      {
+        "field": "any_SOX",
+        "n": 211,
+        "published_pct": 67.8,
+        "named_ITT_n": 311,
+        "other_ITT_n": 309,
+        "at_named_ITT_pct": 67.845659164,
+        "at_other_ITT_pct": 68.284789644,
+        "all_compatible_integer_denominators_le_1000": [
+          311
+        ]
+      },
+      {
+        "field": "any_SOX_RT",
+        "n": 228,
+        "published_pct": 73.8,
+        "named_ITT_n": 309,
+        "other_ITT_n": 311,
+        "at_named_ITT_pct": 73.786407767,
+        "at_other_ITT_pct": 73.3118971061,
+        "all_compatible_integer_denominators_le_1000": [
+          309
+        ]
+      },
+      {
+        "field": "leukopenia_SOX",
+        "n": 104,
+        "published_pct": 33.7,
+        "named_ITT_n": 311,
+        "other_ITT_n": 309,
+        "at_named_ITT_pct": 33.4405144695,
+        "at_other_ITT_pct": 33.6569579288,
+        "all_compatible_integer_denominators_le_1000": [
+          309
+        ]
+      },
+      {
+        "field": "leukopenia_SOX_RT",
+        "n": 97,
+        "published_pct": 31.2,
+        "named_ITT_n": 309,
+        "other_ITT_n": 311,
+        "at_named_ITT_pct": 31.3915857605,
+        "at_other_ITT_pct": 31.1897106109,
+        "all_compatible_integer_denominators_le_1000": [
+          311
+        ]
+      },
+      {
+        "field": "nausea_SOX_RT",
+        "n": 97,
+        "published_pct": 31.2,
+        "named_ITT_n": 309,
+        "other_ITT_n": 311,
+        "at_named_ITT_pct": 31.3915857605,
+        "at_other_ITT_pct": 31.1897106109,
+        "all_compatible_integer_denominators_le_1000": [
+          311
+        ]
+      }
+    ],
+    "public_lock_versions": {
+      "astro_2024": {
+        "n": 620,
+        "required_n": 516,
+        "n_dfs_events": 263,
+        "stage_III_pct": 72,
+        "stage_edition": 8,
+        "dfs_3y": [
+          71.4,
+          71.7
+        ],
+        "dfs_5y": [
+          59.2,
+          60.2
+        ],
+        "os_3y": [
+          79.8,
+          81.1
+        ],
+        "os_5y": [
+          73.2,
+          74.9
+        ]
+      },
+      "jama_2026": {
+        "n": 620,
+        "n_dfs_events": 273,
+        "stage_III_pct": 70.3,
+        "stage_edition": 7,
+        "dfs_3y": [
+          69.3,
+          70.5
+        ],
+        "dfs_5y": [
+          57.3,
+          60
+        ],
+        "os_3y": [
+          78.4,
+          80.8
+        ],
+        "os_5y": [
+          71.4,
+          73.7
+        ],
+        "primary_dfs_hr": [
+          0.98,
+          0.73,
+          1.33
+        ],
+        "primary_dfs_p": 0.93,
+        "os_hr": [
+          0.86,
+          0.6,
+          1.23
+        ],
+        "os_p": 0.41,
+        "convenience_os_T4a_hr": [
+          0.65,
+          0.43,
+          0.98
+        ],
+        "convenience_os_T4a_interaction_p": 0.11
+      }
+    },
+    "artist_initial_and_followup": {
+      "groups": [
+        "XPRT",
+        "XP"
+      ],
+      "random_n": [
+        230,
+        228
+      ],
+      "p_3y": 0.0862,
+      "correct_dfs_3y_in_named_groups": [
+        78.2,
+        74.2
+      ],
+      "china_oncology_2024_p242_in_named_sequence": [
+        74.2,
+        78.2
+      ],
+      "china_retrospective_2017_discussion_in_named_groups": [
+        78.2,
+        74.2
+      ],
+      "final_dfs_hr": [
+        0.74,
+        0.52,
+        1.05
+      ],
+      "final_dfs_p": 0.0922,
+      "guide_au_final_dfs_p": 0.922,
+      "final_primary_initial_dfs_p": 0.0862,
+      "wjgo_2015_table_4_dfs_3y": [
+        74.2,
+        78.2
+      ]
+    },
+    "artist2": {
+      "reverse_HR_if_it_named_control_first": [
+        1.4450867052,
+        1.3812154696
+      ],
+      "published_ID_digit_count": 7,
+      "expected_ID_digit_count": 8,
+      "conditional_log_Wald_checks": {
+        "SOX_vs_S1": {
+          "se": 0.2247375182,
+          "log_center_back_transformed": 0.6353605276,
+          "approx_p_given_published_point_and_width": 0.1027229404,
+          "smallest_p_over_independent_print_rounding": 0.1013758983
+        },
+        "SOXRT_vs_S1": {
+          "se": 0.1813153068,
+          "log_center_back_transformed": 0.7233422426,
+          "approx_p_given_published_point_and_width": 0.0748752245,
+          "smallest_p_over_independent_print_rounding": 0.0736569407
+        },
+        "SOXRT_vs_SOX": {
+          "se": 0.1944783537,
+          "log_center_back_transformed": 0.9706302076,
+          "approx_p_given_published_point_and_width": 0.879721889,
+          "smallest_p_over_independent_print_rounding": 0.8774568606
+        }
+      },
+      "lower_limit_if_point_and_upper_symmetric_log_Wald": 0.4865744681
+    },
+    "seom_repeated_OS_fields": 4,
+    "classic_actual_OS": {
+      "OS5": [
+        69,
+        78
+      ],
+      "OS_HR": 0.66,
+      "OS_p": 0.0015,
+      "OS_events": [
+        141,
+        103
+      ],
+      "assigned_n": [
+        515,
+        520
+      ],
+      "DFS5": [
+        53,
+        68
+      ],
+      "DFS_HR": 0.58
+    },
+    "capital_safety_control": {
+      "actual_safety_set_pct": [
+        24.9283667622,
+        12.9682997118,
+        12.6074498567,
+        6.6282420749
+      ],
+      "randomized_set_pct": [
+        24.0331491713,
+        12.4309392265,
+        12.1546961326,
+        6.3535911602
+      ],
+      "printed_integer_pct": [
+        25,
+        13,
+        13,
+        7
+      ],
+      "number_closing_safety_set": 4,
+      "number_closing_randomized_set": 0
+    }
+  },
+  "public_prior_snapshot": {
+    "fixed_repository": "3d6eab5705b4b25541af518b27505b6a78304aeaf295961a183f81a65f592969",
+    "neighbor_files_read": 28,
+    "catalogues": {
+      "blacklight.csv": {
+        "records": 500,
+        "hits": []
+      },
+      "msosupp.csv": {
+        "records": 26,
+        "hits": []
+      }
+    },
+    "partial_public_catalogue": {
+      "origin": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+      "advertised_papers": 415,
+      "scan_scope": "Accessible project landing text; find terms 16154 / goag010 absent. CSV access failed; stopped; this is not a full tabular enumeration."
+    }
+  }
+}
