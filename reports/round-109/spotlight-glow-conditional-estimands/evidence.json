@@ -1,0 +1,420 @@
+{
+  "review_date": "2026-12-20 UTC",
+  "unit": "published aggregate counts and reported model summaries",
+  "order": [
+    "zolbetuximab plus trial-specific chemotherapy",
+    "placebo plus the same trial-specific chemotherapy"
+  ],
+  "sources": {
+    "CCO": {
+      "doi": "10.21037/cco-2025-1-170",
+      "url": "https://cco.amegroups.org/article/view/152905/html",
+      "locator": "CLDN18.2-targeted therapies for G/GEJ cancers, consecutive FAST, SPOTLIGHT and GLOW paragraphs; Tables 1–2"
+    },
+    "SPOTLIGHT": {
+      "doi": "10.1016/S0140-6736(23)00620-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37068504/",
+      "locator": "Findings; Lancet 401:1655–1668",
+      "registry": "https://clinicaltrials.gov/study/NCT03504397"
+    },
+    "GLOW": {
+      "doi": "10.1038/s41591-023-02465-7",
+      "url": "https://www.nature.com/articles/s41591-023-02465-7",
+      "mirror": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10427418/",
+      "locator": "Patients and treatment; Fig. 1; Radiographic response; Table 2; Extended Data Table 2",
+      "registry": "https://clinicaltrials.gov/study/NCT03653507"
+    },
+    "SCREENING": {
+      "doi": "10.1007/s10120-024-01518-1",
+      "url": "https://link.springer.com/article/10.1007/s10120-024-01518-1",
+      "locator": "Results, Prevalence of CLDN18.2 positivity in patients with HER2-negative tumors and Prevalence of PD-L1 CPS ≥5; Supplementary Table S3"
+    },
+    "CONSENSUS": {
+      "doi": "10.1016/j.xinn.2026.101305",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666675826000524",
+      "locator": "Advanced GC patients with co-expression clusters, CLDN18.2 and PD-L1, article p. 8; Table 4"
+    },
+    "ESMO1438P": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(24)03023-0/fulltext",
+      "locator": "Annals of Oncology suppl. S895, Results, Table 1438P; pooled final OS analysis",
+      "doi": "10.1016/j.annonc.2024.08.1504"
+    },
+    "POOLED_FINAL": {
+      "doi": "10.1056/NEJMc2409512",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMc2409512",
+      "locator": "Pooled final follow-up letter"
+    },
+    "PROPHYLAXIS": {
+      "doi": "10.1016/j.esmoop.2025.105931",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2059702925018010",
+      "locator": "Abstract Results; Materials and methods; Correlation of nausea/vomiting with efficacy; Usage of antiemetics; Fig. 2A/B (p. 5), Table 1 (p. 6)",
+      "archive_pdf_sha256": "1a5f93412a57c7d29c176431864b43bb8a6f25707c775ca490364e543d30952a"
+    },
+    "INTERVIEW": {
+      "url": "https://news.medlive.cn/all/info-progress/show-247096_53.html",
+      "locator": "Expert interview, adverse events management paragraph citing ref. 10"
+    },
+    "PRIOR_JCO": {
+      "doi": "10.1200/JCO-26-01002",
+      "url": "https://ascopubs.org/doi/10.1200/JCO-26-01002",
+      "locator": "Discussion of geographic/racial representation and adverse-event discontinuation"
+    },
+    "ERRATUM_2023": {
+      "doi": "10.1016/S0140-6736(23)01481-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37481269/",
+      "locator": "Lancet indexed erratum to SPOTLIGHT"
+    },
+    "ERRATUM_2024": {
+      "doi": "10.1016/S0140-6736(23)02762-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38101428/",
+      "locator": "Lancet indexed erratum to SPOTLIGHT"
+    }
+  },
+  "trials": {
+    "SPOTLIGHT": {
+      "randomized": [
+        283,
+        282
+      ],
+      "pfs_hr": 0.75,
+      "pfs_ci": [
+        0.6,
+        0.94
+      ],
+      "pfs_p": 0.0066,
+      "os_hr": 0.75,
+      "os_ci": [
+        0.6,
+        0.94
+      ],
+      "os_p": 0.0053,
+      "median_os": [
+        18.23,
+        15.54
+      ],
+      "cps_lt_5": [
+        270,
+        311
+      ],
+      "cps_ge_5": [
+        41,
+        311
+      ]
+    },
+    "GLOW": {
+      "randomized": [
+        254,
+        253
+      ],
+      "screening_cldn_assessed": 2104,
+      "screening_cldn_positive": 808,
+      "screening_cldn_positive_her2_negative": 729,
+      "pfs_hr": 0.687,
+      "pfs_ci": [
+        0.544,
+        0.866
+      ],
+      "pfs_p": 0.0007,
+      "os_hr": 0.771,
+      "os_ci": [
+        0.615,
+        0.965
+      ],
+      "os_p": 0.0118,
+      "cps_lt_5": [
+        225,
+        288
+      ],
+      "cps_ge_5": [
+        63,
+        288
+      ],
+      "itt_response": {
+        "numerators": [
+          108,
+          102
+        ],
+        "denominators": [
+          254,
+          253
+        ],
+        "ci_pct": [
+          [
+            36.36,
+            48.85
+          ],
+          [
+            34.22,
+            46.64
+          ]
+        ]
+      },
+      "measurable_response": {
+        "numerators": [
+          105,
+          100
+        ],
+        "denominators": [
+          195,
+          205
+        ],
+        "ci_pct": [
+          [
+            46.58,
+            60.99
+          ],
+          [
+            41.76,
+            55.84
+          ]
+        ]
+      },
+      "screening_her2negative_valid_cldn": 1701
+    }
+  },
+  "cco_fields": {
+    "SPOTLIGHT": {
+      "os_hr_text": 0.55,
+      "os_ci_text": [
+        0.6,
+        0.94
+      ],
+      "os_p_text": 0.005,
+      "median_os_text": [
+        18.2,
+        15.5
+      ],
+      "pfs_hr_text": 0.75,
+      "pfs_p_text": 0.007,
+      "randomized_table2": 565
+    },
+    "GLOW": {
+      "screening_assayed_text": 2104,
+      "screening_cldn_positive_text": 808,
+      "enrolled_text": 729,
+      "randomized_table2": 507,
+      "orr_text": [
+        52.5,
+        40.3
+      ],
+      "orr_ci_text": [
+        [
+          36.4,
+          48.9
+        ],
+        [
+          34.2,
+          46.6
+        ]
+      ],
+      "orr_table2": [
+        53.8,
+        48.8
+      ],
+      "pfs_hr_text": 0.69
+    },
+    "FAST": {
+      "os_hr_text": 0.55,
+      "os_ci_text": [
+        0.39,
+        0.77
+      ]
+    },
+    "cps_table1_low": {
+      "SPOTLIGHT": [
+        270,
+        311
+      ],
+      "GLOW": [
+        225,
+        288
+      ]
+    }
+  },
+  "consensus_fields": {
+    "spotlight_cps_lt_5_printed_pct": 87,
+    "glow_cps_lt_5_printed_numerator": 225,
+    "glow_cps_lt_5_printed_denominator": 288,
+    "glow_denominator_label": "enrolled patients"
+  },
+  "pooled": {
+    "randomized": [
+      537,
+      535
+    ],
+    "cutoff_dates": {
+      "SPOTLIGHT": "2023-09-08",
+      "GLOW": "2024-01-12"
+    },
+    "censored_rule_counts": [
+      53,
+      3
+    ],
+    "primary_final": {
+      "pfs_median": [
+        9.2,
+        8.2
+      ],
+      "pfs_hr": 0.71,
+      "pfs_events": [
+        312,
+        369
+      ],
+      "os_median": [
+        16.4,
+        13.7
+      ],
+      "os_median_ci": [
+        [
+          15,
+          17.9
+        ],
+        [
+          12.3,
+          15.3
+        ]
+      ],
+      "os_hr": 0.77,
+      "os_events": [
+        377,
+        424
+      ]
+    },
+    "posthoc_censoring": {
+      "pfs_n0": [
+        537,
+        535
+      ],
+      "os_n0": [
+        537,
+        535
+      ],
+      "pfs_median": [
+        10.4,
+        8.2
+      ],
+      "pfs_hr": 0.65,
+      "pfs_events": [
+        287,
+        367
+      ],
+      "os_median": [
+        17.9,
+        13.7
+      ],
+      "os_median_ci": [
+        [
+          16.4,
+          19.5
+        ],
+        [
+          12.4,
+          15.3
+        ]
+      ],
+      "os_hr": 0.69,
+      "os_events": [
+        336,
+        421
+      ],
+      "pfs_hr_ci_text": [
+        0.56,
+        0.76
+      ],
+      "pfs_hr_ci_figure2A": [
+        0.55,
+        0.76
+      ],
+      "rule_relative_exposure_threshold": 0.75,
+      "rule_early_discontinuation_days": 63
+    },
+    "interview_median_os_treatment_pre_post_months": [
+      13.7,
+      17.9
+    ]
+  },
+  "first_infusion": {
+    "n": 529,
+    "experienced_vomiting": 217,
+    "experienced_nausea": 246,
+    "triplet_n": 97,
+    "triplet_vomiting_n": 24,
+    "triplet_no_vomiting_n": 73,
+    "triplet_nausea_n": 38,
+    "triplet_no_nausea_n": 59,
+    "abstract_printed_higher_use_pct": [
+      75.3,
+      24.7
+    ]
+  },
+  "prior_check": {
+    "repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "review_tree": "480b1f18b5baf7b5f5d8fb4d9516e57072ea1e2f94a3ec95c847ed5e3ea35504",
+    "tree_entries": 5057,
+    "tree_truncated": false,
+    "exact_path_query": "SPOTLIGHT|GLOW|zolbetu|cldn18|NCT03504397|NCT03653507",
+    "exact_path_matches": [],
+    "cached_inventory_row_counts_and_matches": {
+      "Blacklight": [
+        500,
+        0
+      ],
+      "Metascience Observatory RNG": [
+        418,
+        0
+      ],
+      "Metascience Observatory supplementary scan": [
+        26,
+        0
+      ]
+    },
+    "inventory_query_terms": [
+      "NCT03504397",
+      "NCT03653507",
+      "s41591-023-02465-7",
+      "S0140-6736(23)00620-7",
+      "j.xinn.2026.101305",
+      "esmoop.2025.105931",
+      "NEJMc2409512",
+      "s10120-024-01518-1",
+      "cco-2025-1-170",
+      "zolbetuximab",
+      "SPOTLIGHT",
+      "Claudin 18.2"
+    ],
+    "public_query_patterns": [
+      "DOI or NCT + PubPeer",
+      "DOI + correction or corrigendum or erratum or retraction",
+      "73/97 + 24/97 + paper title",
+      "52.5 + 36.4 + 48.9 + 254 and article DOI",
+      "13.7 + 17.9 + 袁响林"
+    ],
+    "indexed_prior": [
+      "ERRATUM_2023",
+      "ERRATUM_2024",
+      "PRIOR_JCO"
+    ],
+    "neighboring_repo_scope_checked": [
+      {
+        "path": "reports/round-06/gastric-guideline-rules/report-zh.md",
+        "scope": "gastric screening guidelines and response/endoscopy criteria"
+      },
+      {
+        "path": "reports/round-46/gastric-perioperative-enrollment-endpoints/README.md",
+        "scope": "perioperative ASTRUM-006 NCT04139135 and MATTERHORN"
+      },
+      {
+        "path": "reports/round-63/overview-zh.md",
+        "scope": "preoperative dMMR imaging validation"
+      }
+    ],
+    "crossref_registry_confirmed_errata_targets": [
+      "10.1016/S0140-6736(23)01481-2",
+      "10.1016/S0140-6736(23)02762-9"
+    ],
+    "crossref_single_record_lookup_rate_limited": [
+      "10.1007/s10120-024-01518-1"
+    ]
+  }
+}
