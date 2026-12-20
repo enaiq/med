@@ -11,6 +11,7 @@
 | [补核：肺黏液腺癌 STAS 单因素合并](pulmonary-ima-grading-stas/addendum-stas-unadjusted-zh.md) | 原三行复得 P=.0155；仅留一个共同母队列条目时，两种 95% 区间均跨 1。 |
 | [致密乳腺 MRI：荟萃图文与 DENSE 两轮](dense-breast-mri-evidence-lineage/report-zh.md) | 合并灵敏度图文差 17 个百分点，两轮总人数至少重计 3,436。 |
 | [INDIGO：年龄、PFS 与跨版曲线](indigo-age-pfs-evidence-lineage/report-zh.md) | 实际入组 16–71 岁；27.7／11.1 月为中位数，早期曲线尾部与后续版分读。 |
+| [补核：胃与胃食管交界、终点截点和 P 值](keynote811-source-chain/supplement-eac-labels-zh.md) | 综述 EAC 栏使用胃＋交界总体响应；同表两项 P 列数来自风险比。 |
 
 ## 证据边界
 
