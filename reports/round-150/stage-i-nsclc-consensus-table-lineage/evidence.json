@@ -1,0 +1,289 @@
+{
+  "title": "重庆2025年Ⅰ期NSCLC围术期共识表2：对照、分期和检验归属",
+  "audit_date_utc": "2026-12-20",
+  "repository_baseline": {
+    "ref": "review/med-audits",
+    "commit": "6ab0a67adffb286a7f964119be0bca7d5ac9c819843467dba3050740a5c9de60",
+    "tree_entries": 6943,
+    "tree_truncated": false,
+    "adjacent_read": [
+      [
+        "reports/round-123/alk-adjuvant-population-endpoints/report-zh.md",
+        "ALINA肿瘤尺寸、36月组序、CNS复合、ELEVATE，全部排除为本轮新证"
+      ],
+      [
+        "reports/round-138/nsclc-adjuvant-chemotherapy-provenance/report-zh.md",
+        "JBR.10、LACE、CALGB与化疗版次；无本轮具体表格归属"
+      ]
+    ]
+  },
+  "sources": {
+    "cplog": {
+      "doi": "10.13406/j.cnki.cyxb.003852",
+      "url": "https://cjournal.hep.com.cn/0253-3626/CN/10.13406/j.cnki.cyxb.003852",
+      "locator": "《重庆医科大学学报》2025;50(6):703–713；印p709表2，印p706共识五，印p712参考[31] [32] [36] [38]。"
+    },
+    "corin": {
+      "doi": "10.1016/j.eclinm.2023.101839",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9932314/",
+      "locator": "Methods (Study design and participants, Outcomes, Statistical analysis) 和 Results (Efficacy), Figure 2A/2B；锁库2022-07-30"
+    },
+    "corin_registration": {
+      "id": "NCT02264210",
+      "url": "https://clinicaltrials.gov/study/NCT02264210",
+      "locator": "2024-09-25版，官方题名；Participation Criteria 中一条分期；Study Plan两臂；Results 的3-year Disease-Free Survival"
+    },
+    "alina": {
+      "doi": "10.1056/NEJMoa2310532",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2310532",
+      "registration": "https://clinicaltrials.gov/study/NCT03456076",
+      "locator": "Methods Trial Design and Treatment；Results及Fig.1B；首报截止2023-06-26"
+    },
+    "radiant": {
+      "doi": "10.1200/JCO.2015.61.8918",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2015.61.8918",
+      "author_institution": "https://escholarship.org/uc/item/2nv2v0wk",
+      "registration": "https://clinicaltrials.gov/study/NCT00373425",
+      "locator": "JCO 33(34):4007–4014，Results、Table 2、Appendix Figures A1A/A1B及Publisher's Note；原表2截至2013-04-06，勘误于2015-09-21实施"
+    },
+    "adaura_primary": {
+      "doi": "10.1056/NEJMoa2027071",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2027071",
+      "locator": "NEJM首报整体及II–IIIA分层DFS"
+    },
+    "adaura_dfs": {
+      "doi": "10.1200/JCO.22.02186",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.22.02186",
+      "locator": "JCO 41(10):1830–1840，Methods/Statistical Analysis，Results/Fig.1B；截止2022-04-11"
+    },
+    "adaura_os": {
+      "doi": "10.1200/JCO.2023.41.17_suppl.LBA3",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2023.41.17_suppl.LBA3",
+      "registration": "https://clinicaltrials.gov/study/NCT02511106",
+      "locator": "国内表2[36]归属；摘要Methods/Results 主报计划OS截止2023-01-27"
+    }
+  },
+  "aggregate": {
+    "corin": {
+      "printed_table": {
+        "drug": "erlotinib",
+        "comparator": "placebo",
+        "all_n": 128,
+        "stageib_n": 128,
+        "staging_edition": 8,
+        "dfs": [
+          0.25,
+          0.07,
+          0.87,
+          0.018
+        ]
+      },
+      "printed_prose": {
+        "drug": "icotinib",
+        "comparator": "observation",
+        "staging_edition": 8,
+        "km_3y_pct": [
+          96.1,
+          84
+        ],
+        "landmark_p": 0.041,
+        "relative_hazard_reduction_pct": 77
+      },
+      "publication_stage7": {
+        "arms": [
+          63,
+          65
+        ],
+        "n": 128,
+        "km_3y_pct": [
+          96.1,
+          84
+        ],
+        "landmark_p": 0.041,
+        "dfs": [
+          0.23,
+          0.07,
+          0.81,
+          0.013
+        ],
+        "status": "randomized ITT and prespecified 3-year DFS endpoint"
+      },
+      "publication_stage8": {
+        "stage_ib_n": 123,
+        "stage_iia_n": 5,
+        "km_3y_pct": [
+          95.9,
+          83
+        ],
+        "landmark_p": 0.041,
+        "dfs": [
+          0.25,
+          0.07,
+          0.87,
+          0.018
+        ],
+        "status": "exploratory restaging"
+      },
+      "registry": {
+        "official_title_stage": "IB",
+        "eligibility_stage": "IIA–IIIA",
+        "experimental": "icotinib",
+        "comparator": "observation",
+        "masking": "open-label",
+        "n": 128,
+        "km_3y_pct": [
+          96.1,
+          84
+        ]
+      }
+    },
+    "alina": {
+      "printed_table_comparator": "placebo",
+      "printed_prose_comparator": "platinum-based chemotherapy",
+      "trial_comparator": "platinum-based chemotherapy",
+      "arm_n": [
+        130,
+        127
+      ],
+      "dfs_itt_events": [
+        15,
+        50
+      ],
+      "dfs_itt": [
+        0.24,
+        0.13,
+        0.43
+      ],
+      "dfs_stage_ii_iiia": [
+        0.24,
+        0.13,
+        0.45
+      ],
+      "stage_ii_iiia_n": [
+        116,
+        115
+      ]
+    },
+    "radiant": {
+      "printed_itt_dfs": [
+        0.9,
+        0.74,
+        1.1,
+        0.324
+      ],
+      "printed_general_os": [
+        1.09,
+        0.55,
+        2.16
+      ],
+      "printed_ib_dfs": [
+        0.98,
+        0.71,
+        1.35,
+        0.324
+      ],
+      "trial_itt": {
+        "n": 973,
+        "dfs": [
+          0.9,
+          0.741,
+          1.104,
+          0.324
+        ],
+        "os": [
+          1.13,
+          0.881,
+          1.448,
+          0.335
+        ]
+      },
+      "trial_mutation_subset": {
+        "n": 161,
+        "os": [
+          1.09,
+          0.545,
+          2.161,
+          0.815
+        ]
+      },
+      "trial_stage_ib": {
+        "n": 496,
+        "dfs": [
+          0.98,
+          0.71,
+          1.352
+        ],
+        "p_status": "not printed for this row"
+      }
+    },
+    "adaura": {
+      "printed_mdfs": [
+        [
+          65.8,
+          61.7,
+          null
+        ],
+        [
+          28.1,
+          22.1,
+          35
+        ]
+      ],
+      "printed_dfs_p": "<.01",
+      "printed_cited_study": "2023 LBA3 planned OS",
+      "original_dfs_followup": {
+        "n": 682,
+        "cutoff": "2022-04-11",
+        "mdfs": [
+          [
+            65.8,
+            61.7,
+            null
+          ],
+          [
+            28.1,
+            22.1,
+            35
+          ]
+        ],
+        "dfs_itt": [
+          0.27,
+          0.21,
+          0.34
+        ],
+        "formal_testing": false,
+        "active_upper_ci_label": "NC"
+      },
+      "planned_os_cutoff": "2023-01-27",
+      "original_dfs_primary_itt": [
+        0.2,
+        0.14,
+        0.3
+      ],
+      "original_dfs_primary_itt_confidence_pct": 99.12,
+      "printed_active_upper_ci_label": "NR"
+    }
+  },
+  "prior_screen": {
+    "search_date": "2026-12-20 UTC",
+    "exact_keys": [
+      "10.13406/j.cnki.cyxb.003852",
+      "NCT02264210",
+      "10.1016/j.eclinm.2023.101839",
+      "NCT03456076",
+      "10.1056/NEJMoa2310532",
+      "NCT00373425",
+      "10.1200/JCO.2015.61.8918",
+      "NCT02511106",
+      "10.1200/JCO.22.02186"
+    ],
+    "indexed_queries": [
+      "CPLoG DOI / CORIN + ALINA + table and erlotinib",
+      "DOI with correction/勘误",
+      "PubPeer exact DOI/IDs",
+      "Blacklight, Metascience Observatory and Retraction Watch with consensus DOI"
+    ],
+    "identified_prior": "ASCO原刊Publisher’s Note更正RADIANT若干P的初刊排印。R123审阅已查ALINA其他字段；本包范围是本册共识的表格对照和CORIN、RADIANT、ADAURA的逐字段版次验证。"
+  },
+  "scope": "Only published aggregate statements and deterministic offline checking"
+}
