@@ -1,0 +1,499 @@
+{
+  "mamot_2015_original_pet2_local_positivity_pct": 60.1449275362,
+  "paired_timing_comparison_211_shared_patients_bounds_if_same_reference_status_at_both_timings": {
+    "OS": {
+      "all_n_conjunction_table_tn_fn_tp_fp": {
+        "accuracy_percentage_point_difference_range": [
+          -7.5829383886,
+          10.9004739336
+        ],
+        "correct_count_pet4_minus_pet2_in_common_group_range": [
+          -16,
+          23
+        ],
+        "same_endpoint_positive_in_common_group_range": [
+          2,
+          27
+        ]
+      },
+      "peking_full_n_table_tn_fn_tp_fp": {
+        "accuracy_percentage_point_difference_range": [
+          -13.7440758294,
+          15.1658767773
+        ],
+        "correct_count_pet4_minus_pet2_in_common_group_range": [
+          -29,
+          32
+        ],
+        "same_endpoint_positive_in_common_group_range": [
+          2,
+          27
+        ]
+      }
+    },
+    "PFS": {
+      "all_n_conjunction_table_tn_fn_tp_fp": {
+        "accuracy_percentage_point_difference_range": [
+          -9.4786729858,
+          9.0047393365
+        ],
+        "correct_count_pet4_minus_pet2_in_common_group_range": [
+          -20,
+          19
+        ],
+        "same_endpoint_positive_in_common_group_range": [
+          38,
+          63
+        ]
+      },
+      "peking_full_n_table_tn_fn_tp_fp": {
+        "accuracy_percentage_point_difference_range": [
+          -11.8483412322,
+          14.691943128
+        ],
+        "correct_count_pet4_minus_pet2_in_common_group_range": [
+          -25,
+          31
+        ],
+        "same_endpoint_positive_in_common_group_range": [
+          38,
+          63
+        ]
+      }
+    }
+  },
+  "qiao_2024_binary_bound_and_four_grade_positive_control": [
+    {
+      "joint_synthetic_4grade_witness": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "maximum_kappa_if_binary_unweighted": 0.8544378698,
+      "mr_recoding": "PR",
+      "synthetic_kappa_from_same_recoding_base": 0.8553791887
+    },
+    {
+      "joint_synthetic_4grade_witness": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          46,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "maximum_kappa_if_binary_unweighted": 0.8067177372,
+      "mr_recoding": "SD",
+      "synthetic_kappa_from_same_recoding_base": 0.8105141537
+    }
+  ],
+  "rounding_audit": {
+    "rates_direct_nearest_1dp_match": 76,
+    "rates_double_rounding_match": 80,
+    "specific_differences": [
+      {
+        "double_rounding_matches": true,
+        "exact_pct": 69.0476190476,
+        "method": "Deauville",
+        "nearest_1dp_pct": 69.0,
+        "printed_pct": 69.1,
+        "rate": "accuracy_pct",
+        "time_endpoint": "PET2_OS"
+      },
+      {
+        "double_rounding_matches": true,
+        "exact_pct": 31.746031746,
+        "method": "Peking",
+        "nearest_1dp_pct": 31.7,
+        "printed_pct": 31.8,
+        "rate": "sensitivity_pct",
+        "time_endpoint": "PET4_PFS"
+      },
+      {
+        "double_rounding_matches": true,
+        "exact_pct": 85.549132948,
+        "method": "Deauville",
+        "nearest_1dp_pct": 85.5,
+        "printed_pct": 85.6,
+        "rate": "specificity_pct",
+        "time_endpoint": "PET4_PFS"
+      },
+      {
+        "double_rounding_matches": true,
+        "exact_pct": 48.1481481481,
+        "method": "SUV_reduction",
+        "nearest_1dp_pct": 48.1,
+        "printed_pct": 48.2,
+        "rate": "sensitivity_pct",
+        "time_endpoint": "PET4_OS"
+      }
+    ]
+  },
+  "same_registry_as_cited_in_both_papers": true,
+  "yuan_2022_flags": {
+    "male_n_yielding_printed_51_7_pct_in_n_300": [
+      155
+    ],
+    "printed_sex_sum": 299,
+    "sel_and_full_sensitivity_audit": {
+      "PET2_OS": {
+        "accuracy_single_same_sign_and_or_pct": [
+          83.3333333333,
+          89.0173410405,
+          86.1111111111,
+          67.4603174603
+        ],
+        "all_n_conjunction_table_tn_fn_tp_fp": [
+          205,
+          23,
+          12,
+          12
+        ],
+        "all_n_disjunction_table_tn_fn_tp_fp": [
+          142,
+          7,
+          28,
+          75
+        ],
+        "all_n_mtv_alone_table_tn_fn_tp_fp": [
+          151,
+          9,
+          26,
+          66
+        ],
+        "coverage_pct": 68.6507936508,
+        "different_sign_event_rate_pct": 20.253164557,
+        "different_sign_n": 79,
+        "different_sign_peking_table_tn_fn_tp_fp": [
+          54,
+          14,
+          2,
+          9
+        ],
+        "full_n": 252,
+        "peking_full_n_table_tn_fn_tp_fp": [
+          196,
+          21,
+          14,
+          21
+        ],
+        "peking_in_same_sign_subset_and_published_combined": [
+          142,
+          7,
+          12,
+          12
+        ],
+        "reference_outcome_by_public_flag_classes_order_event_nonevent": {
+          "both_negative": [
+            7,
+            142
+          ],
+          "both_positive": [
+            12,
+            12
+          ],
+          "peking_negative_mtv_positive": [
+            14,
+            54
+          ],
+          "peking_positive_mtv_negative": [
+            2,
+            9
+          ]
+        },
+        "same_sign_event_rate_pct": 10.9826589595,
+        "same_sign_n": 173,
+        "selected_but_unclassified_assigned_worst_or_best_full_n_accuracy_pct": [
+          61.1111111111,
+          92.4603174603
+        ],
+        "sensitivity_peking_deauville_combined_selected_pct": [
+          40.0,
+          54.2857142857,
+          63.1578947368
+        ]
+      },
+      "PET2_PFS": {
+        "accuracy_single_same_sign_and_or_pct": [
+          74.2063492063,
+          80.9248554913,
+          73.8095238095,
+          68.6507936508
+        ],
+        "all_n_conjunction_table_tn_fn_tp_fp": [
+          168,
+          60,
+          18,
+          6
+        ],
+        "all_n_disjunction_table_tn_fn_tp_fp": [
+          122,
+          27,
+          51,
+          52
+        ],
+        "all_n_mtv_alone_table_tn_fn_tp_fp": [
+          127,
+          33,
+          45,
+          47
+        ],
+        "coverage_pct": 68.6507936508,
+        "different_sign_event_rate_pct": 41.7721518987,
+        "different_sign_n": 79,
+        "different_sign_peking_table_tn_fn_tp_fp": [
+          41,
+          27,
+          6,
+          5
+        ],
+        "full_n": 252,
+        "peking_full_n_table_tn_fn_tp_fp": [
+          163,
+          54,
+          24,
+          11
+        ],
+        "peking_in_same_sign_subset_and_published_combined": [
+          122,
+          27,
+          18,
+          6
+        ],
+        "reference_outcome_by_public_flag_classes_order_event_nonevent": {
+          "both_negative": [
+            27,
+            122
+          ],
+          "both_positive": [
+            18,
+            6
+          ],
+          "peking_negative_mtv_positive": [
+            27,
+            41
+          ],
+          "peking_positive_mtv_negative": [
+            6,
+            5
+          ]
+        },
+        "same_sign_event_rate_pct": 26.0115606936,
+        "same_sign_n": 173,
+        "selected_but_unclassified_assigned_worst_or_best_full_n_accuracy_pct": [
+          55.5555555556,
+          86.9047619048
+        ],
+        "sensitivity_peking_deauville_combined_selected_pct": [
+          30.7692307692,
+          47.4358974359,
+          40.0
+        ]
+      },
+      "PET4_OS": {
+        "accuracy_single_same_sign_and_or_pct": [
+          86.8644067797,
+          92.5925925926,
+          91.5254237288,
+          66.9491525424
+        ],
+        "all_n_conjunction_table_tn_fn_tp_fp": [
+          205,
+          16,
+          11,
+          4
+        ],
+        "all_n_disjunction_table_tn_fn_tp_fp": [
+          139,
+          8,
+          19,
+          70
+        ],
+        "all_n_mtv_alone_table_tn_fn_tp_fp": [
+          150,
+          8,
+          19,
+          59
+        ],
+        "coverage_pct": 68.6440677966,
+        "different_sign_event_rate_pct": 10.8108108108,
+        "different_sign_n": 74,
+        "different_sign_peking_table_tn_fn_tp_fp": [
+          55,
+          8,
+          0,
+          11
+        ],
+        "full_n": 236,
+        "peking_full_n_table_tn_fn_tp_fp": [
+          194,
+          16,
+          11,
+          15
+        ],
+        "peking_in_same_sign_subset_and_published_combined": [
+          139,
+          8,
+          11,
+          4
+        ],
+        "reference_outcome_by_public_flag_classes_order_event_nonevent": {
+          "both_negative": [
+            8,
+            139
+          ],
+          "both_positive": [
+            11,
+            4
+          ],
+          "peking_negative_mtv_positive": [
+            8,
+            55
+          ],
+          "peking_positive_mtv_negative": [
+            0,
+            11
+          ]
+        },
+        "same_sign_event_rate_pct": 11.7283950617,
+        "same_sign_n": 162,
+        "selected_but_unclassified_assigned_worst_or_best_full_n_accuracy_pct": [
+          63.5593220339,
+          94.9152542373
+        ],
+        "sensitivity_peking_deauville_combined_selected_pct": [
+          40.7407407407,
+          55.5555555556,
+          57.8947368421
+        ]
+      },
+      "PET4_PFS": {
+        "accuracy_single_same_sign_and_or_pct": [
+          79.2372881356,
+          83.3333333333,
+          77.9661016949,
+          67.7966101695
+        ],
+        "all_n_conjunction_table_tn_fn_tp_fp": [
+          171,
+          50,
+          13,
+          2
+        ],
+        "all_n_disjunction_table_tn_fn_tp_fp": [
+          122,
+          25,
+          38,
+          51
+        ],
+        "all_n_mtv_alone_table_tn_fn_tp_fp": [
+          126,
+          32,
+          31,
+          47
+        ],
+        "coverage_pct": 68.6440677966,
+        "different_sign_event_rate_pct": 33.7837837838,
+        "different_sign_n": 74,
+        "different_sign_peking_table_tn_fn_tp_fp": [
+          45,
+          18,
+          7,
+          4
+        ],
+        "full_n": 236,
+        "peking_full_n_table_tn_fn_tp_fp": [
+          167,
+          43,
+          20,
+          6
+        ],
+        "peking_in_same_sign_subset_and_published_combined": [
+          122,
+          25,
+          13,
+          2
+        ],
+        "reference_outcome_by_public_flag_classes_order_event_nonevent": {
+          "both_negative": [
+            25,
+            122
+          ],
+          "both_positive": [
+            13,
+            2
+          ],
+          "peking_negative_mtv_positive": [
+            18,
+            45
+          ],
+          "peking_positive_mtv_negative": [
+            7,
+            4
+          ]
+        },
+        "same_sign_event_rate_pct": 23.4567901235,
+        "same_sign_n": 162,
+        "selected_but_unclassified_assigned_worst_or_best_full_n_accuracy_pct": [
+          57.2033898305,
+          88.5593220339
+        ],
+        "sensitivity_peking_deauville_combined_selected_pct": [
+          31.746031746,
+          41.2698412698,
+          34.2105263158
+        ]
+      }
+    },
+    "sex_percents_from_n_300": [
+      57.3333333333,
+      42.3333333333
+    ]
+  },
+  "yuan_2022_serial_audit": {
+    "n_both": 211,
+    "n_either": 277,
+    "n_pet2_only": 41,
+    "n_pet4_only": 25,
+    "n_with_neither_of_two_reported_interim_timings_among_baseline": 23
+  }
+}
