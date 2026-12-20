@@ -1,0 +1,356 @@
+{
+  "ROC_controls": {
+    "U_to_Z_scale_no_ties": 35.24120184801176,
+    "binary_high_burden_AUC_from_counts": 0.7945254796302318,
+    "binary_high_burden_Pearson_P": 2.6951786090641837e-34,
+    "binary_high_burden_Pearson_X2": 149.1233071580535,
+    "same_pool_rate_pairs": {
+      "ApoA": {
+        "AUC_inferred_from_asymptotic_Z_ignoring_ties": 0.6406024692736054,
+        "AUC_reported": 0.641,
+        "FN": 67,
+        "FP": 95,
+        "TN": 114,
+        "TP": 139
+      },
+      "CysC": {
+        "AUC_inferred_from_asymptotic_Z_ignoring_ties": 0.6492287358042161,
+        "AUC_reported": 0.649,
+        "FN": 75,
+        "FP": 81,
+        "TN": 128,
+        "TP": 131
+      },
+      "Hcy": {
+        "AUC_inferred_from_asymptotic_Z_ignoring_ties": 0.6761006910821383,
+        "AUC_reported": 0.676,
+        "FN": 77,
+        "FP": 63,
+        "TN": 146,
+        "TP": 129
+      },
+      "TyG": {
+        "AUC_inferred_from_asymptotic_Z_ignoring_ties": 0.7343847419172513,
+        "AUC_reported": 0.734,
+        "FN": 109,
+        "FP": 26,
+        "TN": 183,
+        "TP": 97
+      },
+      "high_CSVD_burden": {
+        "AUC_inferred_from_asymptotic_Z_ignoring_ties": null,
+        "AUC_reported": 0.795,
+        "FN": 61,
+        "FP": 24,
+        "TN": 185,
+        "TP": 145
+      }
+    }
+  },
+  "calibration": {
+    "integer_df_brackets": {
+      "10": 3.364136028458837e-08,
+      "66": 0.8344804152710765,
+      "67": 0.8558575586186056,
+      "68": 0.8751958942028992,
+      "69": 0.892560586796849,
+      "8": 4.715072206340099e-09
+    },
+    "max_P_for_integer_df_at_most_67": 0.8558687660549603,
+    "min_P_for_integer_df_at_least_68": 0.8751857150746031,
+    "published_p": 0.86,
+    "published_statistic": 54.853,
+    "standard_df8_statistic_if_P_point_860": 3.9679888612590193
+  },
+  "downstream_control": {
+    "backtransformed_CI_compatibility_control": [
+      0.854965745810216,
+      0.9173891509145732
+    ],
+    "review_Figure_5_Wang_Y_AUC": 0.89,
+    "review_Figure_5_printed_CI": [
+      0.85,
+      0.92
+    ],
+    "se_delta_on_logit_scale": 0.1615589087299723
+  },
+  "logistic_controls": {
+    "Wald_rows": {
+      "ApoA": {
+        "Wald_P_from_printed_stat": 0.009898901653232619,
+        "Wald_reported": 6.653,
+        "Wald_rounding_outer_bounds": [
+          6.632214601432711,
+          6.662612165948852
+        ],
+        "beta": -1.565,
+        "se": 0.607
+      },
+      "CysC": {
+        "Wald_P_from_printed_stat": 0.029281273507556174,
+        "Wald_reported": 4.751,
+        "Wald_rounding_outer_bounds": [
+          4.733613606757068,
+          4.756691877648944
+        ],
+        "beta": 1.307,
+        "se": 0.6
+      },
+      "Hcy": {
+        "Wald_P_from_printed_stat": 0.006336600109163386,
+        "Wald_reported": 7.452,
+        "Wald_rounding_outer_bounds": [
+          6.914951989026061,
+          8.526399999999999
+        ],
+        "beta": 0.036,
+        "se": 0.013
+      },
+      "TyG": {
+        "Wald_P_from_printed_stat": 6.959835679213037e-09,
+        "Wald_reported": 33.546,
+        "Wald_rounding_outer_bounds": [
+          33.49453704815415,
+          33.71970380740113
+        ],
+        "beta": 2.029,
+        "se": 0.35
+      },
+      "high_CSVD_burden": {
+        "Wald_P_from_printed_stat": 2.0533829854767414e-19,
+        "Wald_reported": 81.187,
+        "Wald_rounding_outer_bounds": [
+          80.69674305913,
+          81.30485483035152
+        ],
+        "beta": 2.664,
+        "se": 0.296
+      }
+    },
+    "illustrative_constant_unit_shift": 1.593421441925327,
+    "illustrative_nomogram_points_shift": 39.83553604813317,
+    "illustrative_shifted_cutoff": 8.733421441925326,
+    "nomogram_span_controls": {
+      "ApoA": {
+        "drawn_span": 221,
+        "pixel_endpoints": [
+          145,
+          366
+        ],
+        "span_from_reported_coefficients": 220.2106949236077
+      },
+      "CysC": {
+        "drawn_span": 220,
+        "pixel_endpoints": [
+          146,
+          366
+        ],
+        "span_from_reported_coefficients": 220.68910793494328
+      },
+      "Hcy": {
+        "drawn_span": 205,
+        "pixel_endpoints": [
+          145,
+          350
+        ],
+        "span_from_reported_coefficients": 202.62198127156233
+      },
+      "TyG": {
+        "drawn_span": 571,
+        "pixel_endpoints": [
+          146,
+          717
+        ],
+        "span_from_reported_coefficients": 571.0
+      },
+      "high_CSVD_burden": {
+        "drawn_span": 187,
+        "pixel_endpoints": [
+          146,
+          333
+        ],
+        "span_from_reported_coefficients": 187.42533267619518
+      }
+    }
+  },
+  "unit_and_threshold": {
+    "impaired": {
+      "FBG_Q1_lower": 3.62,
+      "N": 206,
+      "TG_Q1_lower": 0.51,
+      "TyG_Q3_upper_from_print": 7.75,
+      "TyG_lower_for_overlap": 7.294147249731625,
+      "TyG_printed_median": 7.1,
+      "median_lower_bound_if_majority": null,
+      "medians_product_double_glucose_factor_example": 6.994676551912518,
+      "medians_product_with_standard_units_example": 8.588097993837845,
+      "minimum_gap_in_test_positives": 5,
+      "per_variable_minimum_at_or_above_Q1": 154,
+      "quantile_method_lower_counts": {
+        "averaged_inverted_cdf": 155,
+        "closest_observation": 155,
+        "hazen": 155,
+        "higher": 154,
+        "interpolated_inverted_cdf": 155,
+        "inverted_cdf": 155,
+        "linear": 154,
+        "lower": 155,
+        "median_unbiased": 155,
+        "midpoint": 154,
+        "nearest": 155,
+        "normal_unbiased": 155,
+        "weibull": 155
+      },
+      "subset_fraction_pairs": [
+        [
+          191,
+          90
+        ],
+        [
+          189,
+          89
+        ],
+        [
+          187,
+          88
+        ],
+        [
+          174,
+          82
+        ],
+        [
+          172,
+          81
+        ],
+        [
+          170,
+          80
+        ],
+        [
+          157,
+          74
+        ],
+        [
+          155,
+          73
+        ],
+        [
+          153,
+          72
+        ],
+        [
+          140,
+          66
+        ],
+        [
+          138,
+          65
+        ],
+        [
+          136,
+          64
+        ],
+        [
+          121,
+          57
+        ],
+        [
+          119,
+          56
+        ],
+        [
+          104,
+          49
+        ],
+        [
+          102,
+          48
+        ],
+        [
+          87,
+          41
+        ],
+        [
+          85,
+          40
+        ],
+        [
+          70,
+          33
+        ],
+        [
+          68,
+          32
+        ],
+        [
+          51,
+          24
+        ],
+        [
+          34,
+          16
+        ],
+        [
+          17,
+          8
+        ]
+      ],
+      "subset_minimum_number_outside": 15,
+      "subset_only_maximum_N": 191,
+      "subset_rate_numerator_at_maximum": 90,
+      "test_positive_from_printed_rate": 97,
+      "two_margins_overlap_minimum": 102
+    },
+    "normal": {
+      "FBG_Q1_lower": 3.96,
+      "N": 209,
+      "TG_Q1_lower": 0.49,
+      "TyG_Q3_upper_from_print": 7.23,
+      "TyG_lower_for_overlap": 7.343911914546635,
+      "TyG_printed_median": 6.66,
+      "median_lower_bound_if_majority": 7.343911914546635,
+      "medians_product_double_glucose_factor_example": 6.661324165032405,
+      "medians_product_with_standard_units_example": 8.254745606957732,
+      "minimum_gap_in_test_positives": 79,
+      "per_variable_minimum_at_or_above_Q1": 157,
+      "quantile_method_lower_counts": {
+        "averaged_inverted_cdf": 157,
+        "closest_observation": 158,
+        "hazen": 157,
+        "higher": 157,
+        "interpolated_inverted_cdf": 157,
+        "inverted_cdf": 157,
+        "linear": 157,
+        "lower": 157,
+        "median_unbiased": 157,
+        "midpoint": 157,
+        "nearest": 157,
+        "normal_unbiased": 157,
+        "weibull": 157
+      },
+      "subset_fraction_pairs": [
+        [
+          113,
+          99
+        ],
+        [
+          105,
+          92
+        ],
+        [
+          97,
+          85
+        ],
+        [
+          89,
+          78
+        ]
+      ],
+      "subset_minimum_number_outside": 96,
+      "subset_only_maximum_N": 113,
+      "subset_rate_numerator_at_maximum": 99,
+      "test_positive_from_printed_rate": 26,
+      "two_margins_overlap_minimum": 105
+    }
+  }
+}
