@@ -1,0 +1,348 @@
+{
+  "audit_utc": "2026-12-20",
+  "repository_dedupe": {
+    "commit": "6f5552878bcc8f9822cd8a894cd37bc25fb16fa17c4e97da365554f7ee446348",
+    "recursive_entries": 6068,
+    "checked_reports": [
+      "round-92/niagara-pathology",
+      "round-106/checkmate274-payer-audit",
+      "round-119/ev302-safety-grade-lineage",
+      "round-22/pout-utuc-chain",
+      "round-79/upper-tract-urothelial",
+      "round-127/urothelial-nmp22-fish-provenance"
+    ]
+  },
+  "sources": {
+    "cco": {
+      "doi": "10.21037/cco-24-67",
+      "url": "https://cco.amegroups.org/article/view/132757/html",
+      "location": "Table 2 rows Siefker-Radtke [63] and Sternberg [65]; §FGFR, refs 63, 65",
+      "published_online": "2024-12-26",
+      "html_snapshot_sha256": "002358d50c7d7089614cbc738d2bbf34254b60e909078fcaa1624ceecdb2bcb1"
+    },
+    "fort_jco": {
+      "doi": "10.1200/JCO.21.02303",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.21.02303",
+      "location": "Methods—Outcomes/Statistical Analyses; Results—Patients, Efficacy, Safety; Table 1 (p.632), Table 2 (p.633), Figure 1B (p.634), Tables 4–5; Publisher's Note (2022-12-07)",
+      "pmc_text_xml_snapshot_sha256": "8ce94259a2b0de6865196771d54399ad3ac23da9e1c88b3f149a06f986d215a1"
+    },
+    "fort_registry": {
+      "id": "NCT03410693",
+      "url": "https://clinicaltrials.gov/study/NCT03410693?tab=results",
+      "first_posted": "2018-01-25",
+      "last_update_posted": "2022-09-28",
+      "location": "Outcome Measures: Progression-free Survival (PFS) – Central Assessment and Duration of Response (DOR) – Central Assessment; overall arms",
+      "snapshot_sha256": "2278e0b500e2817b76bbb1657791dbc0fda58111401da35586cb1bb46fd7baa6"
+    },
+    "thor_ann_oncol": {
+      "doi": "10.1016/j.annonc.2023.10.003",
+      "url": "https://doi.org/10.1016/j.annonc.2023.10.003",
+      "location": "Abstract; Results—Efficacy; Figures 2/3; 15 January 2023 cut",
+      "cutoff": "2023-01-15"
+    },
+    "thor_nejm": {
+      "doi": "10.1056/NEJMoa2308849",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2308849",
+      "location": "Results/Table 2, 15 January 2023 interim cutoff, chemotherapy comparator",
+      "cutoff": "2023-01-15"
+    },
+    "thor_full": {
+      "doi": "10.1016/j.esmoop.2026.108583",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13654028/",
+      "location": "§Statistical analysis, efficacy, Table 1; 2024-04-15 cutoff, 2024-06-07 final DB lock",
+      "cutoff": "2024-04-15",
+      "database_lock": "2024-06-07"
+    },
+    "thor_registry": {
+      "id": "NCT03390504",
+      "url": "https://clinicaltrials.gov/study/NCT03390504?tab=results",
+      "first_posted": "2018-01-04",
+      "last_update_posted": "2026-11-03",
+      "location": "Participant Flow Started cohorts 1/2; Overall Survival (OS); Objective Response Rate per RECIST v1.1",
+      "snapshot_sha256": "8b33532401ae023a6d10fdf87637efa32a87805e79f66f9ac491890872ca11b3"
+    },
+    "fda": {
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-erdafitinib-locally-advanced-or-metastatic-urothelial-carcinoma",
+      "location": "2024-01-19 FDA announcement, BLC3001 cohort 1 confirmed ORR"
+    },
+    "prior_review": {
+      "doi": "10.1007/s12254-024-00964-y",
+      "url": "https://link.springer.com/article/10.1007/s12254-024-00964-y",
+      "location": "Bladder cancer section, paragraph reporting the 351-patient THOR analysis; source [16]"
+    }
+  },
+  "fort_1": {
+    "arm_names": [
+      "rogaratinib",
+      "chemotherapy"
+    ],
+    "randomized": [
+      87,
+      88
+    ],
+    "analyzed_as_treated": [
+      86,
+      82
+    ],
+    "ccoj_table_pfs_months": [
+      4.9,
+      5.8
+    ],
+    "ccoj_table_dor_months": [
+      4.9,
+      5.8
+    ],
+    "ccoj_table_pfs_hr": 1.23,
+    "ccoj_table_pfs_ci95": [
+      0.84,
+      1.8
+    ],
+    "ccoj_table_pfs_p": 0.86,
+    "jco_figure1b_pfs_months": [
+      2.7,
+      3.2
+    ],
+    "jco_figure1b_pfs_median_ci95": [
+      [
+        1.6,
+        4.6
+      ],
+      [
+        2.7,
+        4.4
+      ]
+    ],
+    "jco_figure1b_pfs_hr": 1.23,
+    "jco_figure1b_pfs_ci95": [
+      0.84,
+      1.8
+    ],
+    "jco_figure1b_pfs_one_sided_p": 0.86,
+    "jco_dor_months": [
+      4.9,
+      5.8
+    ],
+    "jco_dor_ci95": [
+      [
+        3.5,
+        9.1
+      ],
+      [
+        3.5,
+        7.7
+      ]
+    ],
+    "jco_orr_events": [
+      18,
+      17
+    ],
+    "jco_os_months": [
+      8.3,
+      9.8
+    ],
+    "jco_os_hr": 1.11,
+    "registry_pfs_months": [
+      2.7,
+      3.2
+    ],
+    "registry_dor_months": [
+      4.9,
+      5.8
+    ],
+    "registry_pfs_hr": 1.226,
+    "registry_pfs_ci95": [
+      0.853,
+      1.762
+    ],
+    "registry_pfs_p": 0.8672,
+    "jco_prose_pik3ca_ras_percent": [
+      7.4,
+      10.9,
+      17.7
+    ],
+    "jco_table1_pik3ca_ras_status": [
+      "activating_mutation_absent",
+      "present",
+      "unknown"
+    ],
+    "jco_table1_pik3ca_ras_arm_counts": [
+      [
+        62,
+        9,
+        16
+      ],
+      [
+        63,
+        10,
+        15
+      ]
+    ],
+    "jco_table1_pik3ca_ras_percent": [
+      71.4,
+      10.9,
+      17.7
+    ],
+    "wild_type_planned_phase2_orr_n": 116,
+    "cco_prose_rogaratinib_grade3_trAE_percent": 43,
+    "jco_grade3_TEAE_events": [
+      37,
+      32
+    ],
+    "jco_grade4_TEAE_events": [
+      4,
+      15
+    ],
+    "jco_grade3_drug_related_TEAE_events": [
+      28,
+      26
+    ],
+    "jco_grade4_drug_related_TEAE_events": [
+      4,
+      8
+    ]
+  },
+  "thor_2": {
+    "arm_names": [
+      "erdafitinib",
+      "pembrolizumab"
+    ],
+    "randomized": [
+      175,
+      176
+    ],
+    "cr": [
+      11,
+      8
+    ],
+    "pr": [
+      59,
+      30
+    ],
+    "orr_percent": [
+      40,
+      21.6
+    ],
+    "investigator_confirmed_orr_percent": [
+      29.1,
+      20.5
+    ],
+    "rr": 1.85,
+    "confirmed_rr": 1.42,
+    "ann_oncol_rr_ci95": [
+      1.32,
+      2.59
+    ],
+    "ann_oncol_confirmed_rr_ci95": [
+      0.98,
+      2.06
+    ],
+    "os_months": [
+      10.9,
+      11.1
+    ],
+    "ann_oncol_os_hr": 1.18,
+    "ann_oncol_os_ci95": [
+      0.92,
+      1.51
+    ],
+    "ann_oncol_os_p": 0.18,
+    "cco_table_os_hr": 1.18,
+    "cco_table_os_ci95": [
+      0.9,
+      1.5
+    ],
+    "cco_prose_os_ci95": [
+      0.92,
+      1.51
+    ],
+    "cco_table_rr_ci95": [
+      1.32,
+      2.39
+    ],
+    "prior_review_rr_ci95": [
+      1.32,
+      2.39
+    ],
+    "registry_os_hr": 1.16,
+    "registry_os_ci95": [
+      0.92,
+      1.48
+    ],
+    "registry_os_p": 0.2121
+  },
+  "thor_1": {
+    "comparators": [
+      "erdafitinib",
+      "docetaxel or vinflunine"
+    ],
+    "initial_randomized": [
+      136,
+      130
+    ],
+    "full_randomized": [
+      143,
+      135
+    ],
+    "initial_os_months": [
+      12.1,
+      7.8
+    ],
+    "initial_os_hr": 0.64,
+    "initial_os_ci95": [
+      0.47,
+      0.88
+    ],
+    "initial_os_p": 0.005,
+    "initial_orr_events": [
+      62,
+      15
+    ],
+    "initial_orr_pct": [
+      45.6,
+      11.5
+    ],
+    "fda_confirmed_orr_pct": [
+      35.3,
+      8.5
+    ],
+    "fuller_os_months": [
+      12.1,
+      8.7
+    ],
+    "fuller_os_hr": 0.65,
+    "fuller_os_ci95": [
+      0.48,
+      0.86
+    ],
+    "fuller_os_p": 0.0031,
+    "fuller_orr_events": [
+      67,
+      17
+    ],
+    "fuller_orr_pct": [
+      46.9,
+      12.6
+    ],
+    "fuller_confirmed_orr_pct": [
+      39.2,
+      10.4
+    ],
+    "fuller_reported_crossover": 6,
+    "registry_total_enrollment": 629
+  },
+  "prior_checks": {
+    "keywords": [
+      "10.21037/cco-24-67",
+      "10.1200/jco.21.02303",
+      "10.1016/j.annonc.2023.10.003",
+      "10.1056/nejmoa2308849",
+      "10.1016/j.esmoop.2026.108583",
+      "FORT-1 PFS DoR 4.9 5.8",
+      "FORT-1 PIK3CA RAS 7.4 71.4"
+    ],
+    "blacklight_public_first_release_rows": 500,
+    "blacklight_exact_doi_hits": 0,
+    "metascience_public_findings_html_doi_string_hits": 0,
+    "already_printed": "THOR cohort 2 RR interval [1.32, 2.39] in Springer 10.1007/s12254-024-00964-y and CCO; JCO Publisher's Note concerns the contributor appendix"
+  }
+}
