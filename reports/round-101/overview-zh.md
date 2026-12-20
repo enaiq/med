@@ -8,6 +8,7 @@
 | [软组织肉瘤：曲线标签与 Cox 区间](cinsarculator-risk-curve-audit/REPORT.md) | 两张平滑肌肉瘤附图在险数都对应三组轮换；八项区间所需标准误显著低于常规模型下界。 |
 | [混合型肝癌：不同年期的校准图层](chcc-cca-lineage/report-zh.md) | 十二面板66对中，两对不同年期的红蓝图层近乎重合；其他64对双色较低匹配值最高12.75%。 |
 | [胶质瘤 MGMT：官方标签定义与论文 ROC](mgmt-radiogenomics/report-zh.md) | 同一官方映射283条中，31条临床阳性在竞赛二分中为0；另一外验表四个比率对应准确率.810，原刊列.968。 |
+| [转移性肾癌减瘤切除：试验方向、分母及转引](renal-cytoreduction-source-chain/report-zh.md) | SURTIME 刊载的单侧 .61 在同一公开整数表对应预设反方向；国内综述把周28率和全程PFS合列。 |
 
 ## 证据边界
 
