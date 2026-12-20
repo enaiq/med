@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [胶质肉瘤术后生存：双语时点和中位](gliosarcoma-survival-clock-audit/report-zh.md) | 301同组半年生存率中英印78.8%与8.8%；两篇同曲线条件下的刊载中位晚于已低于50%的时点。 |
+| [中文版DEMQoL-Proxy：原始引文与分域统计](c-demqol-proxy-reference-and-score-aggregation/report-zh.md) | 香港原刊把患者自评写为代理量表；被引验证分列自评／代评，并将中高一致性归于另篇综览。 |
 
 ## 证据边界
 
