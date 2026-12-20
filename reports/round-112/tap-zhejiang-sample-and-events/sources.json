@@ -1,0 +1,94 @@
+{
+  "audit_id": "R112-TAP-Zhejiang",
+  "checked_utc": "2026-12-20",
+  "prior_repo": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "6a39f7cd24208c8d74129855077d2ca5a6914270e67c8fe242f729633e127e9a",
+    "compared": [
+      "R53 CST",
+      "R100 WHELD",
+      "R103 START",
+      "R105 REACH",
+      "R111 pain"
+    ],
+    "identity_keys": [
+      "10.1186/s12912-026-05671-z",
+      "ChiCTR2500114438",
+      "10.1186/s12877-021-02511-4",
+      "NCT01892579",
+      "10.3969/j.issn.1672-1756.2019.09.003"
+    ],
+    "external_check_scope": [
+      "journal correction and erratum terms",
+      "exact DOI or registration ID with Blacklight and PubPeer",
+      "search for the US printed event and percentage combination"
+    ]
+  },
+  "sources": [
+    {
+      "id": "ZH-2026",
+      "identifier": "10.1186/s12912-026-05671-z",
+      "version": "Article in Press accepted manuscript — 2026-11-16, PDF 18 pages",
+      "landing": "https://link.springer.com/article/10.1186/s12912-026-05671-z",
+      "anchors": {
+        "design": "PDF pp. 3–4, study design and sample; p. 6, control during weeks 0–12",
+        "sample": "PDF p. 4, sample and sample-size paragraphs; pp. 10–11 results and Table 2",
+        "baseline": "PDF p. 11, Table 2, all / waitlist control / TAP",
+        "longitudinal": "PDF p. 12, Table 3, time and fixed effects",
+        "ref_usa": "PDF p. 16, [18]",
+        "ref_cn": "PDF p. 16, [22]",
+        "ref_formula": "PDF p. 16, [21]"
+      }
+    },
+    {
+      "id": "REG-ZH",
+      "identifier": "ChiCTR2500114438",
+      "version": "retrospective, initial entry v1.0 from 2025-12-11",
+      "landing": "https://www.chictr.org.cn/showproj.html?proj=268495",
+      "history_landing": "https://www.chictr.org.cn/historyversionpub.html?regno=ChiCTR2500114438",
+      "who_landing": "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2500114438",
+      "anchors": {
+        "registration": "registration status/date, recruiting time, ethics approval date",
+        "trial_arms": "interventions and target sample sizes",
+        "outcomes": "outcomes and primary/secondary flags"
+      }
+    },
+    {
+      "id": "CN-2019",
+      "identifier": "10.3969/j.issn.1672-1756.2019.09.003",
+      "version": "中国护理管理 2019;19(9):1289–1294",
+      "landing": "https://www.zghlgl.com/CN/10.3969/j.issn.1672-1756.2019.09.003",
+      "layout_observed": {
+        "pages": 6,
+        "byte_length": 3231508,
+        "sha256": "29241e094aca8e7f7d36e5f10691e0a664ac89dab90349f7d00ba84c0f1934a6"
+      },
+      "anchors": {
+        "domestic": "official article landing and printed p. 1289: bibliographic identity, abstract and localization"
+      }
+    },
+    {
+      "id": "US-2021",
+      "identifier": "10.1186/s12877-021-02511-4",
+      "version": "BMC Geriatrics 21, 581 (2021), Version of Record",
+      "landing": "https://link.springer.com/article/10.1186/s12877-021-02511-4",
+      "anchors": {
+        "primary": "abstract, Results; 3-month NPI-C agitation/aggression",
+        "randomized": "Results, Study sample",
+        "baseline_phq": "Results, baseline caregiver characteristics, before treatment receipt",
+        "health_counts": "Results, paragraph on health-related events; compare Abstract and Discussion",
+        "phq_followup": "Results, final health-event paragraph; Discussion, caregiver elevated symptom paragraph"
+      }
+    },
+    {
+      "id": "REG-US",
+      "identifier": "NCT01892579",
+      "version": "ClinicalTrials.gov public record",
+      "landing": "https://clinicaltrials.gov/study/NCT01892579",
+      "anchors": {
+        "identity": "study title / outcome measures, agitation or aggressive behavior"
+      }
+    }
+  ]
+}
