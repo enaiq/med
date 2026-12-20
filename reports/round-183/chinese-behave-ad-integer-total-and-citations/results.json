@@ -1,0 +1,136 @@
+{
+  "rows": [
+    {
+      "arm": "对照",
+      "time": "治疗前",
+      "sum_score_window_at_44": [
+        887.26,
+        887.7
+      ],
+      "mean_candidates_at_44": 0,
+      "square_audit_if_mean_compatible": [],
+      "necessary_n_2_through_44": [
+        18,
+        29,
+        30,
+        35,
+        36,
+        40,
+        42
+      ]
+    },
+    {
+      "arm": "对照",
+      "time": "治疗后",
+      "sum_score_window_at_44": [
+        841.5,
+        841.94
+      ],
+      "mean_candidates_at_44": 0,
+      "square_audit_if_mean_compatible": [],
+      "necessary_n_2_through_44": [
+        23,
+        31,
+        32,
+        39,
+        40
+      ]
+    },
+    {
+      "arm": "观察",
+      "time": "治疗前",
+      "sum_score_window_at_44": [
+        883.3,
+        883.74
+      ],
+      "mean_candidates_at_44": 0,
+      "square_audit_if_mean_compatible": [],
+      "necessary_n_2_through_44": [
+        12,
+        13,
+        24,
+        25,
+        36,
+        37,
+        40
+      ]
+    },
+    {
+      "arm": "观察",
+      "time": "治疗后",
+      "sum_score_window_at_44": [
+        806.74,
+        807.18
+      ],
+      "mean_candidates_at_44": 1,
+      "square_audit_if_mean_compatible": [
+        {
+          "sum_score": 807,
+          "sum_squared_window": [
+            14935.068311,
+            14936.590511
+          ],
+          "integer_square_sums_before_parity": [
+            14936
+          ],
+          "after_parity_count": 0
+        }
+      ],
+      "necessary_n_2_through_44": [
+        32,
+        38,
+        41
+      ]
+    }
+  ],
+  "shared_pre_post_n_by_arm": {
+    "control": [
+      40
+    ],
+    "observation": []
+  },
+  "tests": [
+    {
+      "time": "治疗前",
+      "printed_t": 0.187,
+      "printed_P": 0.852,
+      "same_printed_N_positive_control": {
+        "t_from_printed_moments": 0.209852,
+        "t_allowing_rounding": [
+          0.186073,
+          0.23375
+        ]
+      },
+      "candidate_pairs_after_necessary_tests": 49,
+      "allowing_smaller_or_unequal_n_pooled": {
+        "max": 0.222699,
+        "rounded_matches": 0
+      },
+      "allowing_smaller_or_unequal_n_Welch": {
+        "max": 0.222699,
+        "rounded_matches": 1
+      }
+    },
+    {
+      "time": "治疗后",
+      "printed_t": 2.052,
+      "printed_P": 0.043,
+      "same_printed_N_positive_control": {
+        "t_from_printed_moments": 2.052483,
+        "t_allowing_rounding": [
+          2.020906,
+          2.084235
+        ]
+      },
+      "candidate_pairs_after_necessary_tests": 15,
+      "allowing_smaller_or_unequal_n_pooled": {
+        "max": 1.952468,
+        "rounded_matches": 0
+      },
+      "allowing_smaller_or_unequal_n_Welch": {
+        "max": 1.951482,
+        "rounded_matches": 0
+      }
+    }
+  ]
+}
