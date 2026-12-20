@@ -1,0 +1,90 @@
+{
+  "scope": "R101 classic Hodgkin lymphoma, HD21 randomized assignment and safety, regulator death table, China CACA 2026 evidence transmission",
+  "checked_utc_date": "2026-12-20",
+  "default_arm_order": ["BrECADD", "eBEACOPP"],
+  "sources": {
+    "caca": {
+      "doi": "10.12354/j.issn.1000-8179.2026.20260820",
+      "url": "https://castjournals.cast.org.cn/joweb/zgzllc/CN/10.12354/j.issn.1000-8179.2026.20260820",
+      "locator": "2026, 53(14):705–721, §3.2.2 text citing [53]; §3.2.3 paragraphs with [56]–[58] and Recommendation 7"
+    },
+    "hd21_article": {
+      "doi": "10.1016/S0140-6736(24)01315-1",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0140673624013151",
+      "publisher_url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01315-1/fulltext",
+      "locators": ["abstract Findings and main Results first paragraph", "Figure 1", "Tables 1–3", "Primary efficacy text", "Methods Statistical analysis"]
+    },
+    "hd21_abstract": {"url": "https://pubmed.ncbi.nlm.nih.gov/38971175/"},
+    "hd21_corrigendum": {"doi": "10.1016/S0140-6736(24)02571-6", "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)02571-6/fulltext", "locator": "Correction online 28 November 2024; dexamethasone unit"},
+    "hd21_figure1": {"file": "hd21-fig1.jpg", "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0140673624013151-gr1_lrg.jpg", "sha256": "f0ceed336d2d30b1ee4d730dc45542085ccee266b8356f0133fe985ca6a0a5c3"},
+    "hd21_figure2": {"file": "hd21-fig2.jpg", "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0140673624013151-gr2_lrg.jpg", "sha256": "c29b56591936f844b65bb6a19101efe47bba7599aa646454d2908f1571c69538"},
+    "hd21_app1": {
+      "file": "hd21-app1.pdf",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0140673624013151-mmc1.pdf",
+      "publisher_url": "https://www.thelancet.com/cms/10.1016/S0140-6736%2824%2901315-1/attachment/2b33c065-8ab2-4d45-b1b6-6ba8d8ec5bf2/mmc1.pdf",
+      "locator": "PDF p7, printed p6, Supplementary Fig S1A and S1B",
+      "sha256": "bfd29812bcb27c9339ce7c9842b3f26c9c2c0d680461e1d5cfef9aac8e7365e9"
+    },
+    "hd21_protocol_v10": {"file": "hd21-app2.pdf", "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0140673624013151-mmc2.pdf", "locator": "version 10.0, 8 December 2023, December amendment; read with original paper statistical analysis", "sha256": "e4afc491b117a6b19590d6f1762a99948d2a35a1afdbd262b8e5d65a09651d81"},
+    "hd21_reg": {"file": "ct-NCT02661503.json", "url": "https://clinicaltrials.gov/api/v2/studies/NCT02661503", "sha256": "95cd2300de53d98218b8502a764ad98bb5e9da9c2f9c22c50ff5780d2082b6c9"},
+    "ema": {
+      "file": "ema-hd21-assessment.pdf",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/adcetris-h-c-002455-ii-0111-epar-assessment-report-variation_en.pdf",
+      "locator": "EMA/324858/2025 (2025-04-25), p28 and p67 ITT counts, pp76–77 safety and Table 33, p80 Table 36 and text (2023-10-31 cutoff)",
+      "sha256": "3dada7c8283324db8b8741b9455267bc3ef5c05f432b94986e81816ac78c0433"
+    },
+    "hd21_2024_asco": {"doi": "10.1200/JCO.2024.42.17_suppl.LBA7000", "url": "https://ascopubs.org/doi/10.1200/JCO.2024.42.17_suppl.LBA7000", "locator": "Original 4-year results; CACA reference 58"},
+    "hd21_2025_ash": {"url": "https://ashpublications.org/blood/article/146/Supplement%201/152/553060/Final-analysis-of-the-Phase-III-GHSG-HD21-trial", "locator": "Original 5-year results; Blood 146(Suppl 1):152"},
+    "s1826_nejm": {"doi": "10.1056/NEJMoa2405888", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11488644/", "locator": "Results and Figure 1"},
+    "s1826_reg": {"file": "ct-NCT03907488.json", "url": "https://clinicaltrials.gov/api/v2/studies/NCT03907488", "sha256": "5b3ffc0e823a4459c6997f1945db4dd995dc04d1b7c05d561446024719beae49"},
+    "s1826_three_year": {"doi": "10.1182/blood-2025-151", "url": "https://www.sciencedirect.com/science/article/pii/S0006497125027260", "locator": "2025-07-01 data lock; CACA reference 56"},
+    "echelon_primary": {"doi": "10.1056/NEJMoa1708984", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5819601/"},
+    "echelon_reg": {"file": "ct-NCT01712490.json", "url": "https://clinicaltrials.gov/api/v2/studies/NCT01712490", "sha256": "2f7820364f86e4bedbf2c031555fa937eacbc77016a9a98448b66028ed61fe2f"},
+    "echelon_7_yr": {"doi": "10.1200/JCO.2024.42.16_suppl.7053", "url": "https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.7053", "locator": "PFS and OS at seven years; CACA reference 57"}
+  },
+  "counts": {
+    "lancet_abstract_random": [749, 751],
+    "figure1_random": [751, 749],
+    "figure1_pathology_revision": [9, 9],
+    "figure1_itt": [742, 740],
+    "figure1_further_excluded_from_safety": [4, 8],
+    "figure1_safety": [738, 732],
+    "lancet_table1_by_arm": [{"men": 419, "women": 323}, {"men": 419, "women": 321}],
+    "lancet_abstract_by_sex": [838, 644],
+    "lancet_abstract_sex_percent": [56, 44],
+    "lancet_figs1a_by_sex": [826, 656],
+    "lancet_figs1b_by_sex": [822, 648],
+    "lancet_table1_stage_2a": [2, 0],
+    "lancet_table1_stage_2b": [115, 117],
+    "lancet_figs1a_stage_2_n": 234,
+    "lancet_table2_pfs_events": [44, 65],
+    "lancet_table2_all_deaths": [12, 12]
+  },
+  "endpoints": {
+    "caca_3_2_2_reported_infection_percent": [6.6, 11.8],
+    "caca_3_2_2_reported_treatment_related_death_percent": [0.3, 1.3],
+    "lancet_table3_infection_grade3_up": {"x": [150, 138], "n": [737, 732]},
+    "lancet_table3_neutropenic_fever_grade3_up": {"x": [193, 141], "n": [681, 677]},
+    "lancet_table3_trmb": {"x": [312, 430], "n": [738, 732]},
+    "lancet_table3_hematologic_trmb_grade4": {"x": [231, 382], "n": [738, 732]},
+    "lancet_table2_study_treatment_toxicity_primary_cause": {"x": [0, 3], "n": [742, 740], "separate_sponsor_footnote_possible": [2, null]},
+    "ema_table33_treatment_related_infection_grade3_up": {"x": [197, 143], "n": [747, 741]},
+    "ema_table36": {"n": [751, 749], "x_all_deaths": [12, 13], "x_deaths_within_30d": [4, 2], "x_deaths_after_30d": [8, 11], "printed_percent_all": [1.6, 1.7], "printed_percent_within_30d": [0.5, 0.3], "printed_percent_after_30d": [0.9, 1.3], "text_on_study_treatment_related_attributions": [3, 2]},
+    "hd21_superiority_4_year": {"trmb_layer_reported_p": "<0.0001", "pfs_hr_ci": [0.66, 0.45, 0.97], "pfs_percent": [94.3, 90.9], "reported_p": 0.035, "lancet_alpha": 0.0392, "ascoconference_alpha": 0.047},
+    "hd21_noninferiority": {"five_year_base": 0.905, "allowed_absolute_loss": 0.06, "published_hr_margin": 1.69},
+    "hd21_asco_4year_os": [98.5, 98.2],
+    "hd21_ash_5year_pfs": [93.6, 90.6],
+    "hd21_ash_5year_os": [98, 98],
+    "s1826_three_year_control": {"arm_order": ["N-AVD", "BV-AVD"], "random": [496, 498], "mitt": [487, 483], "pfs_percent": [91, 82], "pfs_hr_ci": [0.48, 0.34, 0.69], "os_percent": [98, 97], "os_hr_ci": [0.48, 0.20, 1.15], "os_p": 0.092},
+    "echelon_7year_control": {"arm_order": ["A+AVD", "ABVD"], "random": [664, 670], "pfs_percent": [82.3, 74.5], "pfs_hr_ci": [0.68, 0.53, 0.86], "os_percent": [93.5, 88.8], "os_hr_ci": [0.62, 0.42, 0.90]}
+  },
+  "novelty": {
+    "catalogs": [
+      {"url": "https://blacklight.science/posts/papers-report-rng-data/", "rows_matches": [500, 0], "csv_sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"},
+      {"url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings", "main_rows_matches": [418, 0], "supplement_rows_matches": [26, 0], "main_sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf", "supplement_sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"}
+    ],
+    "terms": ["10.1016/S0140-6736(24)01315-1", "10.1016/S0140-6736(24)02571-6", "10.12354/j.issn.1000-8179.2026.20260820", "10.1056/NEJMoa2405888", "10.1056/NEJMoa1708984", "NCT02661503", "NCT03907488", "NCT01712490", "BrECADD", "ECHELON-1"],
+    "searched_public": ["HD21 749 751 abstract figure 1 BrECADD error", "HD21 826 838 correction sex", "PubPeer 10.1016/S0140-6736(24)01315-1", "HD21 6.6 11.8 infection", "CACA 2026 20260820 勘误"],
+    "known_prior": "Lancet corrigendum concerns a dosage unit. ECHELON-1 mPFS definition and original p-value had prior published methodological discussion (PMC6745994); they serve here as controls."
+  }
+}
