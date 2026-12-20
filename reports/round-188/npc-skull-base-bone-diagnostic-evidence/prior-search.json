@@ -1,0 +1,120 @@
+{
+  "checked_on_utc": "2026-12-20",
+  "repository": "enaiq/med",
+  "reference": "review/med-audits",
+  "fixed_commit": "6b42f2ecc445efdf848e2837ef9999d83eccea6ddef5e4ae09a614d845220eaa",
+  "fixed_recursive_tree_entries": 8548,
+  "fixed_recursive_tree_truncated": false,
+  "reports_actually_read": [
+    "reports/round-109/head-neck-postoperative-provenance/report-zh.md",
+    "reports/round-12/pro-npc-001/report-zh.md",
+    "reports/round-122/npc-adjuvant-arm-provenance/report-zh.md",
+    "reports/round-133/skull-base-mri-validation/report-zh.md",
+    "reports/round-149/npc-metastasis-stage-and-metrics/report-zh.md",
+    "reports/round-154/nasopharyngeal-ni-rads-recurrence-evidence/report-zh.md",
+    "reports/round-186/npc-0099-9902-survival-provenance/report-zh.md",
+    "reports/round-38/npc-forest-and-covariate-audit/report-zh.md",
+    "reports/round-38/npc-jupiter-captain-provenance/report-zh.md",
+    "reports/round-50/npc-proteomic-subtype-survival-audit/report-zh.md"
+  ],
+  "distinction": [
+    {
+      "round": 12,
+      "field": "PRO-NPC-001筛查"
+    },
+    {
+      "rounds": [
+        38,
+        50
+      ],
+      "field": "免疫随机、标志物或预后"
+    },
+    {
+      "round": 109,
+      "field": "广义头颈癌术后证据"
+    },
+    {
+      "round": 122,
+      "field": "NPC辅助药物/放疗随机"
+    },
+    {
+      "round": 133,
+      "field": "颅底脊索瘤 vs 软骨肉瘤MRI，39人测试，解剖位置相同、病种和效能均不同"
+    },
+    {
+      "round": 149,
+      "field": "鼻咽癌远处转移模型"
+    },
+    {
+      "round": 154,
+      "field": "鼻咽放疗后复发与NI-RADS，非初诊骨侵犯"
+    },
+    {
+      "round": 186,
+      "field": "鼻咽NPC-0099/9902随机与生存出处"
+    }
+  ],
+  "exact_source_fields": [
+    [
+      "10.12122/j.issn.1674-4500.2023.05.13",
+      "共同130人的Sp配对边界、分层阳性检出/准确率"
+    ],
+    [
+      "10.12015/issn.1674-8034.2020.12.019",
+      "100%特异度实引[10]的题名；两项检出率与共同参照；70人年龄范围与±定义边界"
+    ],
+    [
+      "10.3969/j.issn.1672-0512.2021.01.013",
+      "52人两种部位、表1同人特异度/准确度试算口径"
+    ]
+  ],
+  "public_index_queries": [
+    {
+      "index": "PubPeer",
+      "queries": [
+        "site:pubpeer.com \"10.12122/j.issn.1674-4500.2023.05.13\"",
+        "site:pubpeer.com \"10.12015/issn.1674-8034.2020.12.019\"",
+        "site:pubpeer.com \"10.3969/j.issn.1672-0512.2021.01.013\""
+      ],
+      "result": "公开限定索引无本组选定 DOI 的对应命中。"
+    },
+    {
+      "index": "Blacklight",
+      "queries": [
+        "site:blacklight.science \"10.12122/j.issn.1674-4500.2023.05.13\"",
+        "site:blacklight.science \"10.12015/issn.1674-8034.2020.12.019\"",
+        "site:blacklight.science \"10.3969/j.issn.1672-0512.2021.01.013\""
+      ],
+      "result": "公开限定索引无本组选定 DOI 的对应命中。"
+    },
+    {
+      "index": "Metascience Observatory",
+      "queries": [
+        "site:metascienceobservatory.org \"10.12122/j.issn.1674-4500.2023.05.13\"",
+        "site:metascienceobservatory.org \"10.12015/issn.1674-8034.2020.12.019\"",
+        "site:metascienceobservatory.org \"10.3969/j.issn.1672-0512.2021.01.013\""
+      ],
+      "result": "公开限定索引无本组选定 DOI 的对应命中。"
+    },
+    {
+      "index": "Retraction Watch",
+      "queries": [
+        "site:retractionwatch.com \"10.12122/j.issn.1674-4500.2023.05.13\"",
+        "site:retractionwatch.com \"10.12015/issn.1674-8034.2020.12.019\"",
+        "site:retractionwatch.com \"10.3969/j.issn.1672-0512.2021.01.013\""
+      ],
+      "result": "公开限定索引无本组选定 DOI 的对应命中。"
+    },
+    {
+      "index": "中文/英文常用更正字段及精确DOI",
+      "queries": [
+        "\"10.12122/j.issn.1674-4500.2023.05.13\" 勘误 更正 correction 90.62 张健楠",
+        "\"10.12015/issn.1674-8034.2020.12.019\" 勘误 更正 erratum 100% 李少朋",
+        "\"10.3969/j.issn.1672-0512.2021.01.013\" 勘误 更正 correction 尧麒"
+      ],
+      "result": "可见结果为原刊、目录或邻近记录；本次回显未核到同字段专门更正。"
+    }
+  ],
+  "excluded_due_to_access": "张刊HTML直开仅动态占位，目录后续读取报错；保留此前可见的正式作者摘要。李2020参考[10]对应2017原刊规范DOI解析失败，只按李刊书目题名核对。2024鼻咽颅底坏死候选正式网页无可读正文，未得其准确[33]并停，同题不同范围候选未纳。另一个2025年69人项目仅公开摘要、全文登录，未纳。没有绕行重取。",
+  "originality_scope": "计算及精确字段比对可重跑；只能报告上述固定审阅树和有限外界索引的查重。"
+}

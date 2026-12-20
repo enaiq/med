@@ -1,0 +1,190 @@
+{
+  "Li_2016_distinct_CT_negative_cohort_comparator_percent": {
+    "MRI": {
+      "SEN": 78.947368421053,
+      "SPE": 90.123456790123
+    },
+    "SPECT_CT": {
+      "SEN": 85.964912280702,
+      "SPE": 81.481481481481
+    },
+    "combined": {
+      "SEN": 100.0,
+      "SPE": 71.604938271605
+    }
+  },
+  "Li_2020_age_spread_definition_checks": {
+    "ordinary_SD_lower_with_integer_year_rounding": 2.89427220458,
+    "ordinary_mean_SE_upper_if_age_endpoints_exact": 2.106752429001,
+    "printed_spread_rounding_interval_years": [
+      2.115,
+      2.125
+    ]
+  },
+  "Li_2020_invasion_ref_negative_n_if_positive_only_eligibility_applied_literally": 0,
+  "Li_2020_positive_detection_percent": {
+    "CT": 34.285714285714,
+    "MRI": 72.857142857143
+  },
+  "Yao_two_separate_clinical_reference_endpoints": {
+    "bone": {
+      "ACC_exact_two_sided_p_range": [
+        0.00390625,
+        0.0224609375
+      ],
+      "SEN_exact_two_sided_p_range": [
+        0.0078125,
+        0.021484375
+      ],
+      "SPE_asymptotic_uncorrected_p_minimum": 0.317310507863,
+      "SPE_exact_two_sided_p_range": [
+        1.0,
+        1.0
+      ],
+      "SPE_possible_all_CT_only_and_MRI_only_true_negative_counts_with_exact_p": [
+        {
+          "CT_only": 1,
+          "MRI_only": 2,
+          "p": 1.0
+        },
+        {
+          "CT_only": 0,
+          "MRI_only": 1,
+          "p": 1.0
+        }
+      ],
+      "public_derived_rates_percent": {
+        "CT": {
+          "ACC_percent": 78.846153846154,
+          "SEN_percent": 76.923076923077,
+          "SPE_percent": 84.615384615385,
+          "screen_pos_percent": 61.538461538462
+        },
+        "MRI": {
+          "ACC_percent": 96.153846153846,
+          "SEN_percent": 97.435897435897,
+          "SPE_percent": 92.307692307692,
+          "screen_pos_percent": 75.0
+        }
+      },
+      "screen_pos_exact_two_sided_p_range": [
+        0.0390625,
+        0.09228515625
+      ]
+    },
+    "muscle": {
+      "ACC_exact_two_sided_p_range": [
+        0.0009765625,
+        0.012725830078
+      ],
+      "SEN_exact_two_sided_p_range": [
+        0.015625,
+        0.0654296875
+      ],
+      "SPE_asymptotic_uncorrected_p_minimum": 0.045500263896,
+      "SPE_exact_two_sided_p_range": [
+        0.125,
+        0.21875
+      ],
+      "SPE_possible_all_CT_only_and_MRI_only_true_negative_counts_with_exact_p": [
+        {
+          "CT_only": 1,
+          "MRI_only": 5,
+          "p": 0.21875
+        },
+        {
+          "CT_only": 0,
+          "MRI_only": 4,
+          "p": 0.125
+        }
+      ],
+      "public_derived_rates_percent": {
+        "CT": {
+          "ACC_percent": 73.076923076923,
+          "SEN_percent": 78.048780487805,
+          "SPE_percent": 54.545454545455,
+          "screen_pos_percent": 71.153846153846
+        },
+        "MRI": {
+          "ACC_percent": 94.230769230769,
+          "SEN_percent": 95.121951219512,
+          "SPE_percent": 90.909090909091,
+          "screen_pos_percent": 76.923076923077
+        }
+      },
+      "screen_pos_exact_two_sided_p_range": [
+        0.548828125,
+        0.629058837891
+      ]
+    }
+  },
+  "Zhang_exact_pairs_stratified_on_fixed_reference_margins": {
+    "ACC_exact_two_sided_p_range": [
+      9.53674e-07,
+      0.000508260448
+    ],
+    "SEN_exact_two_sided_p_range": [
+      3.814697e-06,
+      0.000310748816
+    ],
+    "SPE_asymptotic_uncorrected_p_minimum": 0.15729920705,
+    "SPE_exact_two_sided_p_range": [
+      0.5,
+      0.7265625
+    ],
+    "SPE_possible_all_CT_only_and_MRI_only_true_negative_counts_with_exact_p": [
+      {
+        "CT_only": 3,
+        "MRI_only": 5,
+        "p": 0.7265625
+      },
+      {
+        "CT_only": 2,
+        "MRI_only": 4,
+        "p": 0.6875
+      },
+      {
+        "CT_only": 1,
+        "MRI_only": 3,
+        "p": 0.625
+      },
+      {
+        "CT_only": 0,
+        "MRI_only": 2,
+        "p": 0.5
+      }
+    ],
+    "public_derived_rates_percent": {
+      "CT": {
+        "ACC_percent": 78.461538461538,
+        "SEN_percent": 76.530612244898,
+        "SPE_percent": 84.375,
+        "screen_pos_percent": 61.538461538462
+      },
+      "MRI": {
+        "ACC_percent": 94.615384615385,
+        "SEN_percent": 95.918367346939,
+        "SPE_percent": 90.625,
+        "screen_pos_percent": 74.615384615385
+      }
+    },
+    "screen_pos_exact_two_sided_p_range": [
+      0.000221252441,
+      0.005988120567
+    ]
+  },
+  "Zhang_unique_per_modality_counts_TP_FN_FP_TN": {
+    "CT": [
+      75,
+      23,
+      5,
+      27
+    ],
+    "MRI": [
+      94,
+      4,
+      3,
+      29
+    ]
+  }
+}
