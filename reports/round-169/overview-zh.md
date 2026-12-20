@@ -6,6 +6,7 @@
 | --- | --- |
 | [HIMALAYA 肝癌随机试验的分析集与转引](himalaya-arm-survivor-lineage/report-zh.md) | 北肿刊载中位总生存 6.43 月，首报为 16.43 月；1,324 人是四臂总数，首报三臂合计 1,171 人。 |
 | [乳腺非典型导管增生的病理升级证据](breast-adh-upgrade-evidence/report-zh.md) | 复旦原刊在同一阈值刊阴性预测值334.8%，由同行率复得34.81%；国内综述所引27.7%对应混合病理分母。 |
+| [恶性外周神经鞘瘤的随访与再次复发](mpnst-recurrence-clock-audit/report-zh.md) | 同济最长随访刊160月，同一确诊时钟至刊期最多149月30日；BJS原刊同组再复发正文分子为8，表为4。 |
 
 ## 证据边界
 
