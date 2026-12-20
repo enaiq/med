@@ -1,0 +1,400 @@
+{
+  "ajnr": {
+    "group_n": [
+      77,
+      103
+    ],
+    "single_feeder_binary_variance_bound": {
+      "information_upper_bound": 8.681944444444444,
+      "n1_n0": [
+        47,
+        133
+      ],
+      "se_min_ignoring_margin": 0.29814239699997197,
+      "se_min_with_margins": 0.3393841053270589
+    },
+    "table_2_tests": {
+      "deep_venous_drainage": {
+        "fisher_probability_ordering": 0.03499748609136055,
+        "pearson": 0.03277068314505513,
+        "printed_p": ".035",
+        "unruptured_ruptured_counts": [
+          17,
+          38
+        ],
+        "yates": 0.04868285594939371
+      },
+      "diffuse_nidus": {
+        "fisher_probability_ordering": 0.013193752698808061,
+        "pearson": 0.011216990801300116,
+        "printed_p": ".01",
+        "unruptured_ruptured_counts": [
+          15,
+          38
+        ],
+        "yates": 0.017759122512213475
+      },
+      "flow_related_aneurysm": {
+        "fisher_probability_ordering": 0.0010992034425202268,
+        "pearson": 0.000771766784344019,
+        "printed_p": ".001",
+        "unruptured_ruptured_counts": [
+          14,
+          43
+        ],
+        "yates": 0.0013704765970988368
+      },
+      "single_vein": {
+        "fisher_probability_ordering": 0.00993998784196212,
+        "pearson": 0.00695547093730924,
+        "printed_p": ".07",
+        "unruptured_ruptured_counts": [
+          33,
+          65
+        ],
+        "yates": 0.010842979153763286
+      },
+      "stenosis": {
+        "fisher_probability_ordering": 0.0650222988140727,
+        "pearson": 0.05236573168745987,
+        "printed_p": ".07",
+        "unruptured_ruptured_counts": [
+          11,
+          27
+        ],
+        "yates": 0.07916743913557696
+      }
+    },
+    "table_3_printed_interval_checks": {
+      "deep_architecture": {
+        "center": 2.6593318709781224,
+        "ci_log_center_range": [
+          2.658583034249636,
+          2.660080590884419
+        ],
+        "implied_upper_if_point_and_lower_kept": 5.264464636542239,
+        "log_se": 0.48992481717287556,
+        "log_se_upper_under_rounding": 0.49006850622071996,
+        "log_wald_p_using_printed_point_and_width": 0.08664929405372097,
+        "point_print_range": [
+          2.3145,
+          2.3155
+        ]
+      },
+      "diffuse_architecture": {
+        "center": 2.8631206750676785,
+        "ci_log_center_range": [
+          2.862411002983324,
+          2.8638302585872646
+        ],
+        "implied_upper_if_point_and_lower_kept": 6.946414406779661,
+        "log_se": 0.452252053409337,
+        "log_se_upper_under_rounding": 0.4523785326558102,
+        "log_wald_p_using_printed_point_and_width": 0.02002660284577174,
+        "point_print_range": [
+          2.8625,
+          2.8635
+        ]
+      },
+      "single_artery_combined": {
+        "center": 1.1112803426678617,
+        "ci_log_center_range": [
+          1.110745808004694,
+          1.111814845196807
+        ],
+        "implied_upper_if_point_and_lower_kept": 1.6100833333333338,
+        "log_se": 0.1885128304448541,
+        "log_se_upper_under_rounding": 0.18875828154346572,
+        "log_wald_p_using_printed_point_and_width": 0.5733356529752772,
+        "point_print_range": [
+          1.1115000000000002,
+          1.1125
+        ]
+      }
+    }
+  },
+  "cohort_and_comparator": {
+    "auroc_r2ed": {
+      "derivation": "0.72",
+      "external": "0.66",
+      "survival": "0.58"
+    },
+    "auroc_r2ed_survival_caption": 0.579,
+    "auroc_vale": {
+      "derivation": "0.77",
+      "external": "0.85",
+      "survival": "0.73"
+    },
+    "conservative_prose_printed_percent": 22.9,
+    "conservative_reported_all_annual_percent": 0.84,
+    "conservative_subgroup_counts_and_percent": {
+      "prospective": [
+        235,
+        1028,
+        22.859922178988327
+      ],
+      "retrospective": [
+        793,
+        1028,
+        77.14007782101167
+      ]
+    },
+    "presenting_or_followup_counts_and_percent": {
+      "derivation_at_presentation": [
+        2189,
+        3585,
+        61.05997210599721
+      ],
+      "external_at_presentation": [
+        225,
+        377,
+        59.681697612732094
+      ],
+      "survival_observed": [
+        36,
+        1028,
+        3.501945525291829
+      ]
+    },
+    "refitted_r2ed_derivation": 0.73,
+    "reported_gap_aligned_by_cohort": {
+      "external": {
+        "comparison_value_in_review": "0.72",
+        "original_cohort_at_that_display_value": "derivation",
+        "review_visible_gap": "0.13",
+        "same_cohort_gap": "0.19",
+        "same_cohort_original_r2ed": "0.66"
+      },
+      "survival": {
+        "comparison_value_in_review": "0.66",
+        "original_cohort_at_that_display_value": "external",
+        "review_visible_gap": "0.07",
+        "same_cohort_gap": "0.15",
+        "same_cohort_original_r2ed": "0.58"
+      }
+    }
+  },
+  "different_drainage_predicates": {
+    "any_vs_exclusive_by_cohort": [
+      {
+        "any": 1415,
+        "exclusive": 850,
+        "mixed_if_nested": 565,
+        "raw_denom": 3528
+      },
+      {
+        "any": 170,
+        "exclusive": 107,
+        "mixed_if_nested": 63,
+        "raw_denom": 377
+      },
+      {
+        "any": 305,
+        "exclusive": 92,
+        "mixed_if_nested": 213,
+        "raw_denom": 1028
+      }
+    ],
+    "rough_derivation_or_positive_controls": {
+      "E_completed": 4.513509616340818,
+      "L": 2.7701470588235293,
+      "V": 4.113415922404687
+    },
+    "synthetic_both_drains_deep_compare_E_present_with_single_test_E_absent": [
+      {
+        "E_absent": [
+          0,
+          "moderate"
+        ],
+        "E_present": [
+          2,
+          "high"
+        ],
+        "V_A_L": [
+          0,
+          0,
+          0
+        ],
+        "stratum_changes": true
+      },
+      {
+        "E_absent": [
+          1,
+          "moderate"
+        ],
+        "E_present": [
+          3,
+          "high"
+        ],
+        "V_A_L": [
+          0,
+          0,
+          1
+        ],
+        "stratum_changes": true
+      },
+      {
+        "E_absent": [
+          -4,
+          "low"
+        ],
+        "E_present": [
+          -2,
+          "moderate"
+        ],
+        "V_A_L": [
+          0,
+          1,
+          0
+        ],
+        "stratum_changes": true
+      },
+      {
+        "E_absent": [
+          -3,
+          "low"
+        ],
+        "E_present": [
+          -1,
+          "moderate"
+        ],
+        "V_A_L": [
+          0,
+          1,
+          1
+        ],
+        "stratum_changes": true
+      },
+      {
+        "E_absent": [
+          2,
+          "high"
+        ],
+        "E_present": [
+          4,
+          "high"
+        ],
+        "V_A_L": [
+          1,
+          0,
+          0
+        ],
+        "stratum_changes": false
+      },
+      {
+        "E_absent": [
+          3,
+          "high"
+        ],
+        "E_present": [
+          5,
+          "high"
+        ],
+        "V_A_L": [
+          1,
+          0,
+          1
+        ],
+        "stratum_changes": false
+      },
+      {
+        "E_absent": [
+          -2,
+          "moderate"
+        ],
+        "E_present": [
+          0,
+          "moderate"
+        ],
+        "V_A_L": [
+          1,
+          1,
+          0
+        ],
+        "stratum_changes": false
+      },
+      {
+        "E_absent": [
+          -1,
+          "moderate"
+        ],
+        "E_present": [
+          1,
+          "moderate"
+        ],
+        "V_A_L": [
+          1,
+          1,
+          1
+        ],
+        "stratum_changes": false
+      }
+    ]
+  },
+  "he": {
+    "chi_square_1df_positive_controls": {
+      "14.29": 0.00015669510921779875,
+      "17.37": 3.076437189266263e-05,
+      "24.7": 6.698417436913149e-07,
+      "27.8": 1.3452611174866656e-07
+    },
+    "conditional_wald_interval_checks": {
+      "aneurysm_like": {
+        "center": 4.3325742924963215,
+        "ci_log_center_range": [
+          4.32644484536669,
+          4.338700842418155
+        ],
+        "implied_upper_if_point_and_lower_kept": 8.370044642857142,
+        "log_se": 0.3365806869498832,
+        "log_se_upper_under_rounding": 0.3373029243493785,
+        "log_wald_p_using_printed_point_and_width": 1.3350318856580727e-05,
+        "point_print_range": [
+          4.325,
+          4.335
+        ]
+      },
+      "deep_venous": {
+        "center": 3.454272716506327,
+        "ci_log_center_range": [
+          3.4483510552146517,
+          3.460191468690714
+        ],
+        "implied_upper_if_point_and_lower_kept": 6.3008421052631585,
+        "log_se": 0.30498419964289947,
+        "log_se_upper_under_rounding": 0.3058594476645904,
+        "log_wald_p_using_printed_point_and_width": 4.7024455858908824e-05,
+        "point_print_range": [
+          3.455,
+          3.465
+        ]
+      },
+      "single_venous": {
+        "center": 4.8670319497615795,
+        "ci_log_center_range": [
+          4.860907837019748,
+          4.873153496453811
+        ],
+        "implied_upper_if_point_and_lower_kept": 9.066825396825397,
+        "log_se": 0.33583545364522577,
+        "log_se_upper_under_rounding": 0.33647777959318337,
+        "log_wald_p_using_printed_point_and_width": 3.1874720439145685e-06,
+        "point_print_range": [
+          4.775,
+          4.785
+        ]
+      }
+    },
+    "group_n": [
+      223,
+      101
+    ],
+    "p_one_sided": 0.0029797632350545573,
+    "p_two_sided": 0.0059595264701091145,
+    "two_sided_p_range_under_Z_rounding": [
+      0.005869213546929663,
+      0.006051089770017508
+    ],
+    "univariate_age_Z_printed": 2.75
+  }
+}
