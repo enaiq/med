@@ -1,0 +1,247 @@
+{
+  "schema": "published-aggregate-contrast-and-lineage-v1",
+  "trial": "TITAN",
+  "registry": "NCT02489318",
+  "arm_order": [
+    "apalutamide plus ADT",
+    "placebo plus ADT"
+  ],
+  "repository_dedup": {
+    "repository": "enaiq/med",
+    "pinned_commit": "1589f56ab378f40ce28d2a1855dfb6d34102cf69c36a0cc349580b61a390260e",
+    "paths": 8261,
+    "truncated": false,
+    "neighbor_reports_read": [
+      42,
+      98,
+      113,
+      140,
+      155,
+      171,
+      176
+    ],
+    "old_trial_same_parent_distinct_fields": "R98 covers overall interim 24-month OS cross-attribution to ARASENS; R98 report, source-values, results, sources and prior read."
+  },
+  "sources": {
+    "CN_PRINT": {
+      "doi": "10.19401/j.cnki.1007-3639.2026.09.010",
+      "url": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2026.09.010/",
+      "location": "2026;36(9):911–968; p913 guideline registration; p940, physical PDF 30, public text L1115–1117",
+      "printed_publication": "2026-09-30",
+      "journal_portal_update": "2026-10-23"
+    },
+    "CN_REGISTERED_TEXT": {
+      "url": "https://www.guidelines-registry.cn/pp/uploads/2026/08/11/%E7%BB%88CACA%E5%89%8D%E5%88%97%E8%85%BA%E7%99%8C%E8%AF%8A%E6%B2%BB%E6%8C%87%E5%8D%97-2026%E7%89%88.pdf#page=70",
+      "registry_entrance": "https://www.guidelines-registry.cn/",
+      "registered_guide_number_printed_in_journal": "PREPARE-2026CN1960",
+      "location": "Public 125-page CACA text, physical p70, §3.2.2.2.3, public text L2108–2115; public document and journal printed version listed separately"
+    },
+    "TITAN_REGISTRY": {
+      "url": "https://clinicaltrials.gov/study/NCT02489318",
+      "registration": "NCT02489318"
+    },
+    "JCO_FINAL": {
+      "doi": "10.1200/JCO.20.03488",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.20.03488",
+      "location": "2021;39:2294–2303. Results/Study Population and OS public HTML L133–147; Methods L123–129"
+    },
+    "NEJM_FIRST": {
+      "doi": "10.1056/NEJMoa1903307",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31150574/",
+      "location": "Public first primary rPFS analysis, 2018-11-23 cutoff; original abstract indexed and same result preserved in JCO Final Introduction"
+    },
+    "ASIA_FIRST": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34259202/",
+      "pmid": "34259202",
+      "location": "Primary author's abstract and Efficacy, public native index read earlier; later challenged entry kept stopped"
+    },
+    "ASIA_FINAL": {
+      "doi": "10.4103/aja202320",
+      "url": "https://www.asiaandro.com/Abstract.asp?doi=10.4103%2Faja202320",
+      "metadata": "https://pubmed.ncbi.nlm.nih.gov/37322621/",
+      "location": "Asian J Androl 2023;25:653–661, abstract and Efficacy, public original index acquired before later access challenge; later challenged entry kept stopped"
+    },
+    "TITAN_PSA": {
+      "doi": "10.1016/j.annonc.2023.02.009",
+      "url": "https://doi.org/10.1016/j.annonc.2023.02.009",
+      "location": "Ann Oncol 2023, Table 1 overall best confirmed PSA decline, public HTML L636–648"
+    },
+    "EARLY_PSA_REPORTED": {
+      "url": "https://www.urotoday.com/conference-highlights/asco-2019-annual-meeting/asco-2019-press-releases/112891-asco-2019-titan-apalutamide-meets-dual-primary-endpoints-shows-good-tolerability-in-hormone-sensitive-prostate-cancer.html",
+      "location": "public meeting report, overall TITAN; prior reported 68/29 pairing, not treated as an Asian final result"
+    },
+    "PRIOR_REGIONAL_REVIEW": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41353294/",
+      "pmid": "41353294",
+      "location": "Published review abstract correctly lists early regional rPFS and final regional OS separately"
+    }
+  },
+  "guides": {
+    "journal": {
+      "source": "CN_PRINT",
+      "global_os_48m_pct": [
+        "72",
+        "52"
+      ],
+      "asian_followup_months": "42.5",
+      "asian_os": [
+        "0.68",
+        "0.43",
+        "1.07"
+      ],
+      "asian_os_description": "有改善趋势",
+      "asian_rpfs": [
+        "0.48",
+        "0.31",
+        "0.74"
+      ],
+      "asian_para_psa_threshold_pct": [
+        68,
+        29
+      ]
+    },
+    "registry_text": {
+      "source": "CN_REGISTERED_TEXT",
+      "global_os_48m_pct": [
+        "65.2",
+        "37.9"
+      ],
+      "asian_followup_months": "42.5",
+      "asian_os": [
+        "0.68",
+        "0.43",
+        "1.07"
+      ],
+      "asian_os_description": "可显著改善",
+      "asian_rpfs": [
+        "0.48",
+        "0.31",
+        "0.74"
+      ],
+      "asian_para_psa_threshold_pct": [
+        68,
+        29
+      ]
+    }
+  },
+  "global": {
+    "randomized": [
+      525,
+      527
+    ],
+    "first": {
+      "source": "NEJM_FIRST",
+      "cutoff": "2018-11-23",
+      "followup_months": "22.7",
+      "rpfs": [
+        "0.48",
+        "0.39",
+        "0.60"
+      ],
+      "rpfs_p": "<0.001"
+    },
+    "last": {
+      "source": "JCO_FINAL",
+      "cutoff": "2020-09-07",
+      "followup_months": "44.0",
+      "randomized_deaths": [
+        170,
+        235
+      ],
+      "control_crossovers": 208,
+      "itt_os_hr": [
+        "0.65",
+        "0.53",
+        "0.79"
+      ],
+      "itt_48month_os_pct": [
+        "65.1",
+        "51.8"
+      ],
+      "ipcw_48month_os_pct": [
+        "65.2",
+        "37.9"
+      ]
+    },
+    "psa_controls": {
+      "source": "TITAN_PSA",
+      "best_confirmed_psa_at_most_0_2_counts": [
+        356,
+        166
+      ],
+      "best_confirmed_decline_at_least_90pct_counts": [
+        385,
+        150
+      ],
+      "union_counts": [
+        447,
+        228
+      ],
+      "intersection_counts": [
+        294,
+        88
+      ],
+      "best_confirmed_psa_at_most_0_2_printed_pct": [
+        68,
+        32
+      ],
+      "best_confirmed_decline_at_least_90pct_printed_pct": [
+        73,
+        29
+      ]
+    }
+  },
+  "asian": {
+    "regions_as_reported": [
+      "Japan",
+      "China",
+      "South Korea"
+    ],
+    "first": {
+      "source": "ASIA_FIRST",
+      "cutoff": "2018-11-23",
+      "rpfs": [
+        "0.506",
+        "0.302",
+        "0.849"
+      ],
+      "rpfs_p": "0.009",
+      "rpfs_24month_pct": [
+        "76.1",
+        "52.3"
+      ]
+    },
+    "last": {
+      "source": "ASIA_FINAL",
+      "randomized": [
+        111,
+        110
+      ],
+      "followup_months": "42.5",
+      "randomized_deaths": [
+        27,
+        37
+      ],
+      "control_crossovers": 47,
+      "standard_os": [
+        "0.68",
+        "0.42",
+        "1.13"
+      ],
+      "standard_os_p": "0.1335",
+      "ipcw_os": [
+        "0.54",
+        "0.30",
+        "0.96"
+      ],
+      "ipcw_os_p": "0.0349",
+      "pfs2": [
+        "0.76",
+        "0.44",
+        "1.29"
+      ],
+      "pfs2_p": "0.3022",
+      "scope": "post hoc regional analysis, no formal multiplicity-adjusted inference"
+    }
+  }
+}

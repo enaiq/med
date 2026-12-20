@@ -1,0 +1,174 @@
+{
+  "schema": "med-clinical-aggregate-audit/v1",
+  "round": 181,
+  "references": {
+    "D": "D’Alonzo et al., Springer 2019, Abstract, Methods: Statistical analysis, first Results paragraphs",
+    "M": "Mariscotti et al., Clinical Radiology 2018, original journal abstract Methods and Results",
+    "W": "文洁等《磁共振成像》2023，双语摘要、§1.4、§2.1–2.3（仅文字）、§3.1–3.4及参考文献",
+    "L": "Liao et al., Medicine 2017, Abstract, Results and Discussion; formal erratum is separate",
+    "C": "Cho et al., Clinical Imaging 2016, author Abstract, reproduced as [20] by W"
+  },
+  "dalonzo": {
+    "source": "D",
+    "unit": "participants / primary tumor evaluation",
+    "entered": 77,
+    "evaluable": 72,
+    "reference_positive": 23,
+    "reference_negative": 49,
+    "auc_body_auto": "0.76",
+    "auc_abstract_auto": "0.77",
+    "auc_manual": "0.72",
+    "auc_comparison_p": "0.431",
+    "rows": [
+      {
+        "label": "3D_automatic_best",
+        "digits": 1,
+        "se": "78.3",
+        "sp": "71.4",
+        "ppv_label": "87.5",
+        "npv_label": "56.3",
+        "threshold_mm_from_results": 30
+      },
+      {
+        "label": "2D_manual_best",
+        "digits": 1,
+        "se": "73.9",
+        "sp": "61.2",
+        "ppv_label": "47.2",
+        "npv_label": "83.3",
+        "threshold_mm_from_results": 21
+      }
+    ]
+  },
+  "mariscotti": {
+    "source": "M",
+    "downstream": "W §3.1 [27]",
+    "unit": "surgical treatments",
+    "people": 195,
+    "unit_count": 200,
+    "disease_units": 71,
+    "reference_other": 129,
+    "threshold_mm": 10,
+    "auc": "0.82",
+    "auc_95_ci": [
+      "0.76",
+      "0.88"
+    ],
+    "se_printed": "82",
+    "sp_printed": "72",
+    "accuracy_printed": "79",
+    "printed_digits": 0
+  },
+  "wen": {
+    "source": "W",
+    "unit": "participants",
+    "unit_count": 179,
+    "reference_positive": 40,
+    "reference_negative": 139,
+    "cutoff_features": [
+      {
+        "label": "TND_at_0.75_cm",
+        "digits": 2,
+        "se": "75.00",
+        "sp": "89.93",
+        "published_auc": "0.862",
+        "source_note": "§2.2工作点；摘要连至阈值，§2.3公开ROC说明给TND名称"
+      },
+      {
+        "label": "nipple_retraction",
+        "digits": 2,
+        "se": "55.00",
+        "sp": "92.81",
+        "published_auc": "0.739",
+        "source_note": "§3.2工作点；摘要及§2.3公开ROC说明"
+      },
+      {
+        "label": "continuous_enhancement",
+        "digits": 2,
+        "se": "65.00",
+        "sp": "94.96",
+        "published_auc": "0.800",
+        "source_note": "§3.3工作点；摘要及§2.3公开ROC说明"
+      }
+    ],
+    "other_published_auc_in_same_order": [
+      "0.696",
+      "0.711"
+    ],
+    "printed_mismatched_reference_test": {
+      "results_note_ref": 15,
+      "results_note_section": "§3.4",
+      "printed_total": 107,
+      "positive": 36,
+      "negative": 71,
+      "se": "86.11",
+      "sp": "83.10",
+      "digits": 2,
+      "reference_15_elsewhere": {
+        "section": "§3.3",
+        "total": 242,
+        "positive": 47,
+        "negative": 195
+      },
+      "reference_19_elsewhere": {
+        "section": "§3.1",
+        "total": 107,
+        "positive": 36,
+        "negative": 71
+      }
+    }
+  },
+  "liao": {
+    "source": "L",
+    "downstream": "W §3.4 [30]",
+    "unit": "participants",
+    "total_original": 704,
+    "total_in_downstream": 714,
+    "reference_positive": 56,
+    "reference_negative": 648,
+    "or": "4.86",
+    "ci": [
+      "1.76",
+      "13.80"
+    ],
+    "p_label": "≤.01",
+    "explicitly_assumed_negative_in_original_limitations": 329,
+    "observers": [
+      {
+        "label": "reader_1",
+        "digits": 1,
+        "se": "71.4",
+        "sp": "81.6",
+        "ppv_label": "25.2",
+        "npv_label": "97.1",
+        "accuracy_label": "80.8"
+      },
+      {
+        "label": "reader_2",
+        "digits": 1,
+        "se": "78.6",
+        "sp": "88.1",
+        "ppv_label": "36.4",
+        "npv_label": "97.9",
+        "accuracy_label": "87.4"
+      }
+    ]
+  },
+  "cho": {
+    "source": "C",
+    "downstream": "W §3.3 [20]",
+    "unit": "participants",
+    "total": 403,
+    "reference_positive": 43,
+    "reference_negative": 360,
+    "row": {
+      "label": "original_abstract",
+      "digits": 1,
+      "se": "60.5",
+      "sp": "87.5",
+      "ppv_label": "36.6",
+      "npv_label": "94.9",
+      "accuracy_label": "84.6"
+    }
+  }
+}

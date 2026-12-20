@@ -1,0 +1,126 @@
+{
+  "schema": "R181 public aggregate checks, no case-level rows",
+  "china_2022": {
+    "source": "CN22",
+    "printed_B06_intake_followed_by_randomization": 1851,
+    "printed_milan_n": 701,
+    "milan_maximum_cm": 2,
+    "milan_boundary": "strictly less"
+  },
+  "B06": {
+    "source": "F02",
+    "randomized": 2163,
+    "unavailable_followup": 58,
+    "followup_cohort": 2105,
+    "ineligible": 81,
+    "eligible_with_followup": 2024,
+    "declined_assignment": 165,
+    "nodal_status_unknown": 8,
+    "primary_analysis": 1851,
+    "arms_analysis_order": [
+      "total mastectomy",
+      "lumpectomy",
+      "lumpectomy plus irradiation"
+    ],
+    "analysis_arm_n": [
+      589,
+      634,
+      628
+    ],
+    "five_year_life_table_n": 1843,
+    "five_year_source": "F85",
+    "ipsilateral_first_recurrence": {
+      "source_location": "Methods statistical analysis; Results recurrence subsection, text, and published caption",
+      "arms_order": [
+        "lumpectomy",
+        "lumpectomy plus irradiation"
+      ],
+      "positive_margin_n": [
+        64,
+        61
+      ],
+      "negative_margin_n": [
+        570,
+        567
+      ],
+      "first_cumulative_incidence_20year_pct_tenths": [
+        392,
+        143
+      ],
+      "first_recurrence_among_three_time_bins_pct_tenths": [
+        [
+          732,
+          182,
+          86
+        ],
+        [
+          397,
+          295,
+          308
+        ]
+      ]
+    },
+    "primary_analysis_pairs_bct_vs_total_mastectomy": [
+      {
+        "endpoint": "DFS",
+        "hr": "0.94",
+        "limits": [
+          "0.82",
+          "1.09"
+        ],
+        "p": "0.41"
+      },
+      {
+        "endpoint": "DDFS",
+        "hr": "1.01",
+        "limits": [
+          "0.86",
+          "1.18"
+        ],
+        "p": "0.95"
+      },
+      {
+        "endpoint": "OS",
+        "hr": "0.97",
+        "limits": [
+          "0.83",
+          "1.14"
+        ],
+        "p": "0.74"
+      }
+    ],
+    "dfs_20yr_print_bct_all_and_lumpectomy_pair": [
+      35,
+      36
+    ],
+    "ddfs_20yr_print_bct_all_and_margin_negative_pair": [
+      46,
+      47
+    ]
+  },
+  "Milan_I": {
+    "source": "M02",
+    "n_randomized": 701,
+    "arm_n_radical_and_conservation": [
+      349,
+      352
+    ],
+    "maximum_cm": 2,
+    "boundary": "less than or equal",
+    "twenty_year_cumulative_incidence_conservation_and_radical_pct_tenths": [
+      88,
+      23
+    ]
+  },
+  "NCI_precedent": {
+    "source": "NCI",
+    "eligible_other_centers": 1809,
+    "patients_audited": 1554,
+    "all_items": 7770,
+    "counts_verified_unverified_discrepant": [
+      7577,
+      123,
+      70
+    ]
+  }
+}
