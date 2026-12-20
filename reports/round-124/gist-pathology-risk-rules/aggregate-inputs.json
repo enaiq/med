@@ -1,0 +1,420 @@
+{
+  "scope_grid": {
+    "size_tenth_cm": [
+      1,
+      200
+    ],
+    "mitoses": [
+      0,
+      30
+    ],
+    "sites": [
+      "gastric",
+      "nongastric"
+    ],
+    "rupture": false
+  },
+  "schema": [
+    "audit_row",
+    "risk_grade",
+    "min_tenth_cm_inclusive",
+    "max_tenth_cm_inclusive",
+    "min_count_inclusive",
+    "max_count_inclusive",
+    "location_or_rupture"
+  ],
+  "journal_2020_table3": [
+    [
+      "L0",
+      "very_low",
+      1,
+      20,
+      0,
+      5,
+      "any"
+    ],
+    [
+      "L1",
+      "low",
+      21,
+      50,
+      0,
+      5,
+      "any"
+    ],
+    [
+      "M0",
+      "intermediate",
+      21,
+      50,
+      6,
+      10,
+      "gastric"
+    ],
+    [
+      "M1",
+      "intermediate",
+      1,
+      49,
+      6,
+      10,
+      "any"
+    ],
+    [
+      "H0",
+      "high",
+      51,
+      100,
+      0,
+      5,
+      "gastric"
+    ],
+    [
+      "H1",
+      "high",
+      1,
+      null,
+      0,
+      null,
+      "rupture"
+    ],
+    [
+      "H2",
+      "high",
+      101,
+      null,
+      0,
+      null,
+      "any"
+    ],
+    [
+      "H3",
+      "high",
+      1,
+      null,
+      11,
+      null,
+      "any"
+    ],
+    [
+      "H4",
+      "high",
+      51,
+      null,
+      6,
+      null,
+      "any"
+    ],
+    [
+      "H5",
+      "high",
+      21,
+      50,
+      6,
+      null,
+      "nongastric"
+    ],
+    [
+      "H6",
+      "high",
+      51,
+      100,
+      0,
+      5,
+      "nongastric"
+    ]
+  ],
+  "pathology_2022_table2": [
+    [
+      "L0",
+      "very_low",
+      1,
+      20,
+      0,
+      5,
+      "any"
+    ],
+    [
+      "L1",
+      "low",
+      21,
+      50,
+      0,
+      5,
+      "any"
+    ],
+    [
+      "M0",
+      "intermediate",
+      1,
+      20,
+      6,
+      10,
+      "any"
+    ],
+    [
+      "M1",
+      "intermediate",
+      21,
+      50,
+      6,
+      10,
+      "gastric"
+    ],
+    [
+      "M2",
+      "intermediate",
+      51,
+      100,
+      0,
+      5,
+      "gastric"
+    ],
+    [
+      "H1",
+      "high",
+      1,
+      null,
+      0,
+      null,
+      "rupture"
+    ],
+    [
+      "H2",
+      "high",
+      101,
+      null,
+      0,
+      null,
+      "any"
+    ],
+    [
+      "H3",
+      "high",
+      1,
+      null,
+      11,
+      null,
+      "any"
+    ],
+    [
+      "H4",
+      "high",
+      51,
+      null,
+      6,
+      null,
+      "any"
+    ],
+    [
+      "H5",
+      "high",
+      21,
+      50,
+      6,
+      null,
+      "nongastric"
+    ],
+    [
+      "H6",
+      "high",
+      51,
+      100,
+      0,
+      5,
+      "nongastric"
+    ]
+  ],
+  "proof_points": [
+    {
+      "site": "nongastric",
+      "size_tenth_cm": 30,
+      "count": 8
+    },
+    {
+      "site": "gastric",
+      "size_tenth_cm": 70,
+      "count": 4
+    },
+    {
+      "site": "gastric",
+      "size_tenth_cm": 40,
+      "count": 5
+    },
+    {
+      "site": "gastric",
+      "size_tenth_cm": 40,
+      "count": 6
+    },
+    {
+      "site": "nongastric",
+      "size_tenth_cm": 40,
+      "count": 5
+    },
+    {
+      "site": "nongastric",
+      "size_tenth_cm": 40,
+      "count": 6
+    },
+    {
+      "site": "nongastric",
+      "size_tenth_cm": 50,
+      "count": 8
+    },
+    {
+      "site": "gastric",
+      "size_tenth_cm": 20,
+      "count": 8
+    },
+    {
+      "site": "nongastric",
+      "size_tenth_cm": 20,
+      "count": 8
+    },
+    {
+      "site": "gastric",
+      "size_tenth_cm": 20,
+      "count": 5
+    },
+    {
+      "site": "nongastric",
+      "size_tenth_cm": 20,
+      "count": 11
+    }
+  ],
+  "field_geometry": {
+    "field_numbers_mm": [
+      18,
+      20,
+      22
+    ],
+    "objective": 40,
+    "nominal_count_area_mm2": 5,
+    "legacy_fields": 50,
+    "reassessment_published_area_mm2": [
+      7.95,
+      9.8,
+      11.85
+    ],
+    "reassessment_risk_reassigned_out_of_100": [
+      10,
+      28,
+      41
+    ]
+  },
+  "afip_comparison": {
+    "row": "rectal, size ≤2 cm, >5 mitoses",
+    "csco_2020_appendix3_pct": 57,
+    "miettinen_2013_table2_pct": 54,
+    "geis_2023_table2_pct": 54,
+    "csco_adjacent_rectal_low_mitotic_gt10_pct": 57,
+    "csco_appendix3_short_denominator": 1055,
+    "csco_appendix3_anatomical_counts": {
+      "gastric": 1055,
+      "small_intestine": 629,
+      "duodenal": 144,
+      "rectal": 111
+    }
+  },
+  "nhc_2025_table32_1": [
+    [
+      "L0",
+      "very_low",
+      1,
+      20,
+      0,
+      5,
+      "any"
+    ],
+    [
+      "L1",
+      "low",
+      21,
+      50,
+      0,
+      5,
+      "any"
+    ],
+    [
+      "M0",
+      "intermediate",
+      1,
+      19,
+      6,
+      10,
+      "any"
+    ],
+    [
+      "M1",
+      "intermediate",
+      21,
+      50,
+      6,
+      10,
+      "gastric"
+    ],
+    [
+      "M2",
+      "intermediate",
+      51,
+      100,
+      0,
+      5,
+      "gastric"
+    ],
+    [
+      "H1",
+      "high",
+      1,
+      null,
+      0,
+      null,
+      "rupture"
+    ],
+    [
+      "H2",
+      "high",
+      101,
+      null,
+      0,
+      null,
+      "any"
+    ],
+    [
+      "H3",
+      "high",
+      1,
+      null,
+      11,
+      null,
+      "any"
+    ],
+    [
+      "H4",
+      "high",
+      51,
+      null,
+      6,
+      null,
+      "any"
+    ],
+    [
+      "H5",
+      "high",
+      21,
+      50,
+      6,
+      null,
+      "nongastric"
+    ],
+    [
+      "H6",
+      "high",
+      51,
+      100,
+      0,
+      5,
+      "nongastric"
+    ]
+  ]
+}

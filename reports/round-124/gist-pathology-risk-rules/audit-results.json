@@ -1,0 +1,481 @@
+{
+  "afip": {
+    "all_sites_minus_short_footnote": 884,
+    "all_sites_note_sum": 1939,
+    "csco_2020_appendix3_pct": 57,
+    "csco_adjacent_rectal_low_mitotic_gt10_pct": 57,
+    "csco_appendix3_anatomical_counts": {
+      "duodenal": 144,
+      "gastric": 1055,
+      "rectal": 111,
+      "small_intestine": 629
+    },
+    "csco_appendix3_short_denominator": 1055,
+    "geis_2023_table2_pct": 54,
+    "miettinen_2013_table2_pct": 54,
+    "rectal_csco_minus_author_source_pp": 3,
+    "row": "rectal, size ≤2 cm, >5 mitoses"
+  },
+  "field_geometry": {
+    "comparisons": [
+      {
+        "field_number_mm": 18,
+        "idealized_50_fields_area_mm2": 7.952156404,
+        "idealized_field_area_mm2": 0.159043128,
+        "idealized_fields_for_5_mm2": 31.43801345,
+        "study_nominal_50_field_comparator_area_mm2": 7.95,
+        "study_observed_risk_category_changes_out_of_100": 10
+      },
+      {
+        "field_number_mm": 20,
+        "idealized_50_fields_area_mm2": 9.817477042,
+        "idealized_field_area_mm2": 0.196349541,
+        "idealized_fields_for_5_mm2": 25.464790895,
+        "study_nominal_50_field_comparator_area_mm2": 9.8,
+        "study_observed_risk_category_changes_out_of_100": 28
+      },
+      {
+        "field_number_mm": 22,
+        "idealized_50_fields_area_mm2": 11.879147221,
+        "idealized_field_area_mm2": 0.237582944,
+        "idealized_fields_for_5_mm2": 21.045281731,
+        "study_nominal_50_field_comparator_area_mm2": 11.85,
+        "study_observed_risk_category_changes_out_of_100": 41
+      }
+    ],
+    "idealized_FN22_area_for_21_fields_mm2": 4.989241833
+  },
+  "rules": {
+    "2025_uncovered_grid_margins": {
+      "counts": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sites": [
+        "gastric",
+        "nongastric"
+      ],
+      "size_tenth_cm": [
+        20
+      ]
+    },
+    "2025_uncovered_synthetic_combinations": 10,
+    "ambiguous_input_margins": {
+      "counts": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sites": [
+        "nongastric"
+      ],
+      "size_tenth_cm": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    },
+    "counts": {
+      "2020_distinct_grade_overlap": 145,
+      "2020_no_match": 0,
+      "2020_same_grade_duplicate_rows": 7745,
+      "2022_distinct_grade_overlap": 0,
+      "2022_no_match": 0,
+      "2025_distinct_grade_overlap": 0,
+      "highest_grade_priority_differences": 300,
+      "literal_grade_sets_differ": 445,
+      "lowest_grade_priority_differences": 445,
+      "synthetic_input_combinations": 12400
+    },
+    "cross_version_changes": {
+      "highest_priority:gastric:high->intermediate": 300,
+      "lowest_priority:gastric:high->intermediate": 300,
+      "lowest_priority:nongastric:intermediate->high": 145
+    },
+    "examples": [
+      {
+        "2020_printed_grade_set": [
+          "intermediate",
+          "high"
+        ],
+        "2020_rows": [
+          [
+            "M1",
+            "intermediate"
+          ],
+          [
+            "H5",
+            "high"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "high"
+        ],
+        "2022_rows": [
+          [
+            "H5",
+            "high"
+          ]
+        ],
+        "2025_printed_grade_set": [
+          "high"
+        ],
+        "2025_rows": [
+          [
+            "H5",
+            "high"
+          ]
+        ],
+        "count": 8,
+        "site": "nongastric",
+        "size_tenth_cm": 30
+      },
+      {
+        "2020_printed_grade_set": [
+          "high"
+        ],
+        "2020_rows": [
+          [
+            "H0",
+            "high"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "intermediate"
+        ],
+        "2022_rows": [
+          [
+            "M2",
+            "intermediate"
+          ]
+        ],
+        "2025_printed_grade_set": [
+          "intermediate"
+        ],
+        "2025_rows": [
+          [
+            "M2",
+            "intermediate"
+          ]
+        ],
+        "count": 4,
+        "site": "gastric",
+        "size_tenth_cm": 70
+      },
+      {
+        "2020_printed_grade_set": [
+          "low"
+        ],
+        "2020_rows": [
+          [
+            "L1",
+            "low"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "low"
+        ],
+        "2022_rows": [
+          [
+            "L1",
+            "low"
+          ]
+        ],
+        "2025_printed_grade_set": [
+          "low"
+        ],
+        "2025_rows": [
+          [
+            "L1",
+            "low"
+          ]
+        ],
+        "count": 5,
+        "site": "gastric",
+        "size_tenth_cm": 40
+      },
+      {
+        "2020_printed_grade_set": [
+          "intermediate"
+        ],
+        "2020_rows": [
+          [
+            "M0",
+            "intermediate"
+          ],
+          [
+            "M1",
+            "intermediate"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "intermediate"
+        ],
+        "2022_rows": [
+          [
+            "M1",
+            "intermediate"
+          ]
+        ],
+        "2025_printed_grade_set": [
+          "intermediate"
+        ],
+        "2025_rows": [
+          [
+            "M1",
+            "intermediate"
+          ]
+        ],
+        "count": 6,
+        "site": "gastric",
+        "size_tenth_cm": 40
+      },
+      {
+        "2020_printed_grade_set": [
+          "low"
+        ],
+        "2020_rows": [
+          [
+            "L1",
+            "low"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "low"
+        ],
+        "2022_rows": [
+          [
+            "L1",
+            "low"
+          ]
+        ],
+        "2025_printed_grade_set": [
+          "low"
+        ],
+        "2025_rows": [
+          [
+            "L1",
+            "low"
+          ]
+        ],
+        "count": 5,
+        "site": "nongastric",
+        "size_tenth_cm": 40
+      },
+      {
+        "2020_printed_grade_set": [
+          "intermediate",
+          "high"
+        ],
+        "2020_rows": [
+          [
+            "M1",
+            "intermediate"
+          ],
+          [
+            "H5",
+            "high"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "high"
+        ],
+        "2022_rows": [
+          [
+            "H5",
+            "high"
+          ]
+        ],
+        "2025_printed_grade_set": [
+          "high"
+        ],
+        "2025_rows": [
+          [
+            "H5",
+            "high"
+          ]
+        ],
+        "count": 6,
+        "site": "nongastric",
+        "size_tenth_cm": 40
+      },
+      {
+        "2020_printed_grade_set": [
+          "high"
+        ],
+        "2020_rows": [
+          [
+            "H5",
+            "high"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "high"
+        ],
+        "2022_rows": [
+          [
+            "H5",
+            "high"
+          ]
+        ],
+        "2025_printed_grade_set": [
+          "high"
+        ],
+        "2025_rows": [
+          [
+            "H5",
+            "high"
+          ]
+        ],
+        "count": 8,
+        "site": "nongastric",
+        "size_tenth_cm": 50
+      },
+      {
+        "2020_printed_grade_set": [
+          "intermediate"
+        ],
+        "2020_rows": [
+          [
+            "M1",
+            "intermediate"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "intermediate"
+        ],
+        "2022_rows": [
+          [
+            "M0",
+            "intermediate"
+          ]
+        ],
+        "2025_printed_grade_set": [],
+        "2025_rows": [],
+        "count": 8,
+        "site": "gastric",
+        "size_tenth_cm": 20
+      },
+      {
+        "2020_printed_grade_set": [
+          "intermediate"
+        ],
+        "2020_rows": [
+          [
+            "M1",
+            "intermediate"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "intermediate"
+        ],
+        "2022_rows": [
+          [
+            "M0",
+            "intermediate"
+          ]
+        ],
+        "2025_printed_grade_set": [],
+        "2025_rows": [],
+        "count": 8,
+        "site": "nongastric",
+        "size_tenth_cm": 20
+      },
+      {
+        "2020_printed_grade_set": [
+          "very_low"
+        ],
+        "2020_rows": [
+          [
+            "L0",
+            "very_low"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "very_low"
+        ],
+        "2022_rows": [
+          [
+            "L0",
+            "very_low"
+          ]
+        ],
+        "2025_printed_grade_set": [
+          "very_low"
+        ],
+        "2025_rows": [
+          [
+            "L0",
+            "very_low"
+          ]
+        ],
+        "count": 5,
+        "site": "gastric",
+        "size_tenth_cm": 20
+      },
+      {
+        "2020_printed_grade_set": [
+          "high"
+        ],
+        "2020_rows": [
+          [
+            "H3",
+            "high"
+          ]
+        ],
+        "2022_printed_grade_set": [
+          "high"
+        ],
+        "2022_rows": [
+          [
+            "H3",
+            "high"
+          ]
+        ],
+        "2025_printed_grade_set": [
+          "high"
+        ],
+        "2025_rows": [
+          [
+            "H3",
+            "high"
+          ]
+        ],
+        "count": 11,
+        "site": "nongastric",
+        "size_tenth_cm": 20
+      }
+    ]
+  }
+}
