@@ -1,0 +1,277 @@
+{
+  "confidence_interval_comparison": {
+    "CLLC_publication_abstract_ci": {
+      "coverage_pct": 50,
+      "display_auc": 0.89,
+      "interval": [
+        0.78,
+        0.99
+      ]
+    },
+    "CN_if_printed_spread_is_normal_standard_error": {
+      "center": 0.888,
+      "corresponding_50_as_printed": [
+        "0.85",
+        "0.92"
+      ],
+      "corresponding_95_as_printed": [
+        "0.78",
+        "0.99"
+      ],
+      "normal_50": [
+        0.8515775535,
+        0.9244224465
+      ],
+      "normal_95": [
+        0.7821619448,
+        0.9938380552
+      ],
+      "spread": 0.054
+    },
+    "conditional_DeLong_bound": {
+      "low_auc_compatible_with_rounding": 0.885,
+      "max_normal_50_width": 0.1164822041,
+      "max_standard_error": 0.0863483871,
+      "max_variance": 0.007456044,
+      "n_pos_neg": [
+        40,
+        22
+      ],
+      "printed_interval_minimum_width_with_rounding": 0.2
+    }
+  },
+  "downstream_fingerprint": {
+    "cq_external_validation": {
+      "AUC_95_CI": [
+        0.697,
+        0.812
+      ],
+      "denominator_positive_negative": [
+        82,
+        397
+      ],
+      "integer_check": {
+        "TP_FP_FN_TN": [
+          57,
+          105,
+          25,
+          292
+        ],
+        "formatted": [
+          "69.51",
+          "73.55",
+          "35.19",
+          "92.11"
+        ],
+        "n": 479,
+        "n_negative": 397,
+        "n_positive": 82,
+        "percent": {
+          "negative_predictive_value": 92.1135646688,
+          "positive_predictive_value": 35.1851851852,
+          "sensitivity": 69.512195122,
+          "specificity": 73.5516372796
+        }
+      },
+      "model_result": [
+        "0.754",
+        "69.51",
+        "73.55"
+      ],
+      "positive_reference_r4_in_this_repository": true,
+      "window": [
+        "2018-06",
+        "2019-06"
+      ]
+    },
+    "field_order": [
+      "AUC",
+      "sensitivity_pct",
+      "specificity_pct"
+    ],
+    "frontiers_ref_18_publication_text": "(!!! INVALID CITATION!!! (18))",
+    "frontiers_tab1_combined_study_dates": [
+      "2000-01",
+      "2010-05"
+    ],
+    "frontiers_tab1_n_reported": 62,
+    "pkuph_chongqing_minus_2011_printed_values": [
+      -0.134,
+      -22.99,
+      -8.25
+    ],
+    "prose_matches_2011_fields": 0,
+    "prose_matches_cq_fields": 3,
+    "table_matches_2011_fields": 3,
+    "table_matches_cq_fields": 0
+  },
+  "publication_windows_and_denominators": {
+    "2011_CN_auc_rounding_grid_possible_twice_concordance_over_1760": [
+      1562,
+      1563
+    ],
+    "2011_cn_and_cllc_n_reported": 62,
+    "2011_cn_cllc_validation_window": [
+      "2009-10",
+      "2010-03"
+    ],
+    "2011_cn_original_training_malignant_candidates_rounding_53_1": [
+      197
+    ],
+    "2011_four_rates_printed": [
+      "92.5",
+      "81.8",
+      "90.2",
+      "85.7"
+    ],
+    "2012_en_training_malignant_candidates_rounding_54_and_46": [
+      199,
+      200,
+      201,
+      202
+    ],
+    "2012_wjs_validation_window": [
+      "2009-10",
+      "2011-05"
+    ],
+    "2021_wang_n_described_for_2011_auc": 67,
+    "cllc_development_exact_article_fields": {
+      "abstract_percent_candidates_benign": [
+        169,
+        170,
+        171,
+        172
+      ],
+      "abstract_percent_candidates_malignant": [
+        195,
+        196,
+        197,
+        198
+      ],
+      "abstract_printed_rounded_percent_malignant_benign": [
+        53,
+        46
+      ],
+      "clinical_data_reviewed": 405,
+      "delta_positive_from_2011_cn_abstract": 32,
+      "included": 371,
+      "removed_incomplete_and_prior_malignancy": [
+        9,
+        25
+      ],
+      "results_table2_n_malignant_benign": [
+        229,
+        142
+      ],
+      "results_table2_percent_malignant_benign": [
+        61.7250673854,
+        38.2749326146
+      ]
+    },
+    "development_date_window_2011_cn_en_2012": [
+      "2000-01",
+      "2009-09"
+    ],
+    "difference_from_wjs_n_under_single_table": 14,
+    "same_development_report": [
+      371,
+      197,
+      174
+    ],
+    "six_coefficients_2021_wang_back_to_CN_2011": {
+      "age": {
+        "OR_Li_2011": "1.073",
+        "OR_estimated": 1.0725081813,
+        "beta_Wang_2021": 0.07,
+        "exact_3dp": true
+      },
+      "calcification": {
+        "OR_Li_2011": ".199",
+        "OR_estimated": 0.1988906704,
+        "beta_Wang_2021": -1.615,
+        "exact_3dp": true
+      },
+      "clear_border": {
+        "OR_Li_2011": ".245",
+        "OR_estimated": 0.2446320583,
+        "beta_Wang_2021": -1.408,
+        "exact_3dp": true
+      },
+      "diameter": {
+        "OR_Li_2011": "1.966",
+        "OR_estimated": 1.9659979913,
+        "beta_Wang_2021": 0.676,
+        "exact_3dp": true
+      },
+      "family_tumour_history": {
+        "OR_Li_2011": "3.550",
+        "OR_estimated": 3.5501860125,
+        "beta_Wang_2021": 1.267,
+        "exact_3dp": true
+      },
+      "spiculation": {
+        "OR_Li_2011": "2.088",
+        "OR_estimated": 2.0875685176,
+        "beta_Wang_2021": 0.736,
+        "exact_3dp": true
+      }
+    },
+    "solution_max_total_67": [
+      {
+        "TP_FP_FN_TN": [
+          37,
+          4,
+          3,
+          18
+        ],
+        "formatted": [
+          "92.5",
+          "81.8",
+          "90.2",
+          "85.7"
+        ],
+        "n": 62,
+        "n_negative": 22,
+        "n_positive": 40,
+        "percent": {
+          "negative_predictive_value": 85.7142857143,
+          "positive_predictive_value": 90.243902439,
+          "sensitivity": 92.5,
+          "specificity": 81.8181818182
+        }
+      }
+    ],
+    "wjs_four_rates_printed": [
+      "94.5",
+      "70.0",
+      "87.8",
+      "84.8"
+    ],
+    "wjs_public_abstract_group_B_n": 145,
+    "wjs_solution_max_total_145": [
+      {
+        "TP_FP_FN_TN": [
+          86,
+          12,
+          5,
+          28
+        ],
+        "formatted": [
+          "94.5",
+          "70.0",
+          "87.8",
+          "84.8"
+        ],
+        "n": 131,
+        "n_negative": 40,
+        "n_positive": 91,
+        "percent": {
+          "negative_predictive_value": 84.8484848485,
+          "positive_predictive_value": 87.7551020408,
+          "sensitivity": 94.5054945055,
+          "specificity": 70.0
+        }
+      }
+    ]
+  }
+}
