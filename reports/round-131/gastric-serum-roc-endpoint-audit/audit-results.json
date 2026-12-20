@@ -1,0 +1,543 @@
+{
+  "jiaxing": {
+    "A": {
+      "ag": {
+        "AUC": 0.6746069652,
+        "FN": 89,
+        "FP": 82,
+        "N": 576,
+        "PPV": 0.5773195876,
+        "TN": 293,
+        "TP": 112,
+        "linear_by_linear_X2": 69.6397549399,
+        "pearson_X2_df2": 70.7412355065,
+        "positive_n": 201,
+        "sensitivity": 0.5572139303,
+        "specificity": 0.7813333333
+      },
+      "ca": {
+        "AUC": 0.8195921986,
+        "FN": 1,
+        "FP": 183,
+        "N": 576,
+        "PPV": 0.0567010309,
+        "TN": 381,
+        "TP": 11,
+        "linear_by_linear_X2": 23.8583044591,
+        "pearson_X2_df2": 24.7110563597,
+        "positive_n": 12,
+        "sensitivity": 0.9166666667,
+        "specificity": 0.6755319149
+      }
+    },
+    "B": {
+      "ag": {
+        "AUC": 0.7955887231,
+        "FN": 41,
+        "FP": 80,
+        "N": 576,
+        "PPV": 0.6666666667,
+        "TN": 295,
+        "TP": 160,
+        "linear_by_linear_X2": 166.6793815237,
+        "pearson_X2_df2": 183.8440948151,
+        "positive_n": 201,
+        "sensitivity": 0.7960199005,
+        "specificity": 0.7866666667
+      },
+      "ca": {
+        "AUC": 0.8155289598,
+        "FN": 1,
+        "FP": 229,
+        "N": 576,
+        "PPV": 0.0458333333,
+        "TN": 335,
+        "TP": 11,
+        "linear_by_linear_X2": 24.1559105448,
+        "pearson_X2_df2": 31.5143895026,
+        "positive_n": 12,
+        "sensitivity": 0.9166666667,
+        "specificity": 0.5939716312
+      }
+    },
+    "paired": {
+      "atrophy_sensitivity_exact_P_bounds": [
+        7.105427357601002e-15,
+        3.092192388382927e-05
+      ],
+      "ca_sensitivity_exact_P_bounds": [
+        1.0,
+        1.0
+      ],
+      "ca_specificity_exact_P_bounds": [
+        2.842170943040401e-14,
+        0.02650352507669355
+      ]
+    }
+  },
+  "sichuan": {
+    "binary_ROC_target_fingerprint": {
+      "CA199": {
+        "CI": [
+          0.589,
+          0.77
+        ],
+        "all_Hp_statuses_noncancer_controls": {
+          "AUC_lower": 0.8111111111,
+          "TN": 438,
+          "n": 440,
+          "specificity": 0.9954545455
+        },
+        "any_single_complete_Hp_plus_control_group_min_AUC_lower": 0.7951807229,
+        "clinically_distinct_Hp_plus_controls": {
+          "AUC_lower": 0.8090968161,
+          "TN": 283,
+          "n": 285,
+          "specificity": 0.9929824561
+        },
+        "printed_AUC": 0.685,
+        "within_cancer_Hp_target": {
+          "FN": 15,
+          "FP": 8,
+          "TN": 20,
+          "TP": 66
+        }
+      },
+      "CA724": {
+        "CI": [
+          0.667,
+          0.836
+        ],
+        "all_Hp_statuses_noncancer_controls": {
+          "AUC_lower": 0.7883277217,
+          "TN": 439,
+          "n": 440,
+          "specificity": 0.9977272727
+        },
+        "any_single_complete_Hp_plus_control_group_min_AUC_lower": 0.7806038971,
+        "clinically_distinct_Hp_plus_controls": {
+          "AUC_lower": 0.7873510938,
+          "TN": 284,
+          "n": 285,
+          "specificity": 0.9964912281
+        },
+        "printed_AUC": 0.759,
+        "within_cancer_Hp_target": {
+          "FN": 17,
+          "FP": 6,
+          "TN": 22,
+          "TP": 64
+        }
+      },
+      "CEA": {
+        "CI": [
+          0.707,
+          0.867
+        ],
+        "all_Hp_statuses_noncancer_controls": {
+          "AUC_lower": 0.776010101,
+          "TN": 439,
+          "n": 440,
+          "specificity": 0.9977272727
+        },
+        "any_single_complete_Hp_plus_control_group_min_AUC_lower": 0.7684069612,
+        "clinically_distinct_Hp_plus_controls": {
+          "AUC_lower": 0.7750487329,
+          "TN": 284,
+          "n": 285,
+          "specificity": 0.9964912281
+        },
+        "printed_AUC": 0.795,
+        "within_cancer_Hp_target": {
+          "FN": 18,
+          "FP": 7,
+          "TN": 21,
+          "TP": 63
+        }
+      },
+      "PGR": {
+        "CI": [
+          0.743,
+          0.893
+        ],
+        "all_Hp_statuses_noncancer_controls": {
+          "AUC_lower": 0.7313411897,
+          "TN": 401,
+          "n": 440,
+          "specificity": 0.9113636364
+        },
+        "any_single_complete_Hp_plus_control_group_min_AUC_lower": 0.6625035889,
+        "clinically_distinct_Hp_plus_controls": {
+          "AUC_lower": 0.7039202946,
+          "TN": 250,
+          "n": 285,
+          "specificity": 0.8771929825
+        },
+        "printed_AUC": 0.828,
+        "within_cancer_Hp_target": {
+          "FN": 16,
+          "FP": 7,
+          "TN": 21,
+          "TP": 65
+        }
+      }
+    },
+    "combined_on_81_28": [
+      0.7530864198,
+      0.9642857143
+    ],
+    "low_grade_percent": {
+      "Hp_if_printed_text_n115": 74.7826086957,
+      "Hp_in_low_grade_if_n112": 76.7857142857,
+      "table5_PGR_using_n86": [
+        82.5581395349,
+        17.4418604651
+      ],
+      "using_adjacent_n83": [
+        85.5421686747,
+        18.0722891566
+      ]
+    },
+    "paired_specificity_exact_comparison_if_same_28": {
+      "CA199": {
+        "possible_exact_two_sided_P_range": [
+          0.015625,
+          0.0390625
+        ]
+      },
+      "CA724": {
+        "possible_exact_two_sided_P_range": [
+          0.0625,
+          0.125
+        ]
+      },
+      "CEA": {
+        "possible_exact_two_sided_P_range": [
+          0.03125,
+          0.0703125
+        ]
+      },
+      "PGR": {
+        "possible_exact_two_sided_P_range": [
+          0.03125,
+          0.0703125
+        ]
+      }
+    },
+    "table2_vs_3": {
+      "anova": {
+        "CA199": {
+          "F": 1998.6756936305,
+          "printed_F": 3709.426,
+          "rounding_safe_upper_F": 2000.2783255791
+        },
+        "CA724": {
+          "F": 3355.6718639168,
+          "printed_F": 5316.842,
+          "rounding_safe_upper_F": 3361.1437155014
+        },
+        "CEA": {
+          "F": 3364.6195658587,
+          "printed_F": 5016.006,
+          "rounding_safe_upper_F": 3369.6077409519
+        },
+        "PG I": {
+          "F": 255.5912010624,
+          "printed_F": 4189.499,
+          "rounding_safe_upper_F": 255.8324706632
+        },
+        "PG II": {
+          "F": 386.6475025997,
+          "printed_F": 3976.748,
+          "rounding_safe_upper_F": 388.4325802557
+        },
+        "PGR": {
+          "F": 637.5718707389,
+          "printed_F": 4008.428,
+          "rounding_safe_upper_F": 644.1956635793
+        }
+      },
+      "between_only_sd_fails": [
+        [
+          "benign_AG",
+          "PG II",
+          2.68,
+          3.5586319782
+        ],
+        [
+          "benign_AG",
+          "PGR",
+          1.58,
+          2.6762238159
+        ],
+        [
+          "benign_AG",
+          "CEA",
+          0.6,
+          0.8326950263
+        ],
+        [
+          "benign_AG",
+          "CA199",
+          2.35,
+          2.8750763595
+        ],
+        [
+          "benign_AG",
+          "CA724",
+          0.66,
+          1.006691002
+        ],
+        [
+          "low_grade",
+          "PG II",
+          2.37,
+          3.8889712679
+        ],
+        [
+          "low_grade",
+          "PGR",
+          1.24,
+          1.5521957296
+        ],
+        [
+          "high_grade",
+          "PG II",
+          2.45,
+          4.0503423212
+        ],
+        [
+          "gastric_cancer",
+          "PG II",
+          5.37,
+          5.8553414805
+        ],
+        [
+          "gastric_cancer",
+          "CEA",
+          11.46,
+          27.6746087215
+        ],
+        [
+          "gastric_cancer",
+          "CA199",
+          24.38,
+          33.2797594491
+        ],
+        [
+          "gastric_cancer",
+          "CA724",
+          10.57,
+          18.6062912562
+        ]
+      ],
+      "mean_fails": [
+        [
+          "healthy",
+          "PGR",
+          11.25,
+          11.32
+        ],
+        [
+          "benign_AG",
+          "PGR",
+          8.57,
+          9.2565217391
+        ],
+        [
+          "low_grade",
+          "PG I",
+          103.29,
+          103.3908928571
+        ],
+        [
+          "low_grade",
+          "PG II",
+          14.81,
+          14.8389285714
+        ],
+        [
+          "low_grade",
+          "PGR",
+          6.97,
+          7.3719642857
+        ],
+        [
+          "high_grade",
+          "PGR",
+          5.73,
+          5.9513761468
+        ],
+        [
+          "gastric_cancer",
+          "PGR",
+          2.1,
+          2.1675229358
+        ],
+        [
+          "gastric_cancer",
+          "CEA",
+          69.72,
+          70.5911009174
+        ],
+        [
+          "gastric_cancer",
+          "CA199",
+          126.47,
+          129.140733945
+        ],
+        [
+          "gastric_cancer",
+          "CA724",
+          65.08,
+          66.3582568807
+        ]
+      ]
+    },
+    "threshold_moment_violations": [
+      {
+        "Hp": "plus",
+        "group": "healthy",
+        "marker": "PGR",
+        "maximum_crossers": {
+          "population": 1,
+          "sample": 1
+        },
+        "minimum_sample_SD": 2.3109774267,
+        "n": 26,
+        "printed_SD": 2.02,
+        "printed_threshold_crossers": 2
+      },
+      {
+        "Hp": "plus",
+        "group": "benign_AG",
+        "marker": "PGR",
+        "maximum_crossers": {
+          "population": 5,
+          "sample": 5
+        },
+        "minimum_sample_SD": 1.6120381035,
+        "n": 90,
+        "printed_SD": 1.41,
+        "printed_threshold_crossers": 7
+      },
+      {
+        "Hp": "plus",
+        "group": "low_grade",
+        "marker": "PGR",
+        "maximum_crossers": {
+          "population": 7,
+          "sample": 7
+        },
+        "minimum_sample_SD": 1.9371811788,
+        "n": 86,
+        "printed_SD": 1.33,
+        "printed_threshold_crossers": 15
+      },
+      {
+        "Hp": "plus",
+        "group": "high_grade",
+        "marker": "PGR",
+        "maximum_crossers": {
+          "population": 10,
+          "sample": 10
+        },
+        "minimum_sample_SD": 1.2308540299,
+        "n": 83,
+        "printed_SD": 1.21,
+        "printed_threshold_crossers": 11
+      },
+      {
+        "Hp": "plus",
+        "group": "high_grade",
+        "marker": "CEA",
+        "maximum_crossers": {
+          "population": 0,
+          "sample": 0
+        },
+        "minimum_sample_SD": 6.4128564169,
+        "n": 83,
+        "printed_SD": 1.69,
+        "printed_threshold_crossers": 1
+      },
+      {
+        "Hp": "plus",
+        "group": "high_grade",
+        "marker": "CA199",
+        "maximum_crossers": {
+          "population": 0,
+          "sample": 0
+        },
+        "minimum_sample_SD": 12.8037152597,
+        "n": 83,
+        "printed_SD": 6.04,
+        "printed_threshold_crossers": 2
+      },
+      {
+        "Hp": "plus",
+        "group": "high_grade",
+        "marker": "CA724",
+        "maximum_crossers": {
+          "population": 0,
+          "sample": 0
+        },
+        "minimum_sample_SD": 3.8530467869,
+        "n": 83,
+        "printed_SD": 1.57,
+        "printed_threshold_crossers": 1
+      },
+      {
+        "Hp": "minus",
+        "group": "high_grade",
+        "marker": "PGR",
+        "maximum_crossers": {
+          "population": 1,
+          "sample": 1
+        },
+        "minimum_sample_SD": 1.5278946299,
+        "n": 26,
+        "printed_SD": 1.28,
+        "printed_threshold_crossers": 2
+      },
+      {
+        "Hp": "plus",
+        "group": "gastric_cancer",
+        "marker": "CA724",
+        "maximum_crossers": {
+          "population": 12,
+          "sample": 12
+        },
+        "minimum_sample_SD": 17.1345233739,
+        "n": 81,
+        "printed_SD": 14.39,
+        "printed_threshold_crossers": 17
+      },
+      {
+        "Hp": "minus",
+        "group": "gastric_cancer",
+        "marker": "CEA",
+        "maximum_crossers": {
+          "population": 0,
+          "sample": 0
+        },
+        "minimum_sample_SD": 25.428609823,
+        "n": 28,
+        "printed_SD": 4.16,
+        "printed_threshold_crossers": 7
+      },
+      {
+        "Hp": "minus",
+        "group": "gastric_cancer",
+        "marker": "CA199",
+        "maximum_crossers": {
+          "population": 3,
+          "sample": 3
+        },
+        "minimum_sample_SD": 24.1844976364,
+        "n": 28,
+        "printed_SD": 14.08,
+        "printed_threshold_crossers": 8
+      }
+    ]
+  }
+}

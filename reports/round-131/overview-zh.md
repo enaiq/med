@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [尿路上皮癌 FGFR 随机证据](fgfr-urothelial-fort1-thor/report-zh.md) | FORT‑1 中位 PFS 2.7/3.2 月与缓解持续时间4.9/5.8月分列；原刊野生型比例和综述不良事件归因、THOR 区间复核。 |
+| [胃癌血清筛查](gastric-serum-roc-endpoint-audit/report-zh.md) | 原刊八项判别率同时重现于癌内 Hp 阳性81对阴性28；同Hp非癌对照的AUC下界、11组矩界及嘉兴576人筛查分层复算。 |
 
 ## 证据边界
 
