@@ -9,6 +9,7 @@
 | [Wilson病脂肪肝模型](wilson-steatosis-validation/report-zh.md) | 图示1296/566与表2指标1305/557分母；同一训练ROC最大Youden条件下六条AUC越界。 |
 | [默克尔细胞癌免疫治疗](merkel-immunotherapy-evidence/report-zh.md) | 核对JAVELIN国内转述版次、给药与安全字段；POD1UM同截止DOR/PFS和36月曲线。 |
 | [普通话牛津认知筛查](ocs-putonghua-validation-lineage/report-zh.md) | 四项全体均值与亚组不闭合；核图片命名分母、福建P值和结局编码。 |
+| [直肠癌术前治疗与手术等待证据](rectal-treatment-interval-evidence/report-zh.md) | 核对Polish II风险比、Stockholm III统计标签、13行分母及Lyon随机时点和病理分期。 |
 
 ## 证据边界
 
