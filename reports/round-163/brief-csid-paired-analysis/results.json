@@ -1,0 +1,195 @@
+{
+  "wei2022": {
+    "count_and_positive_rebuild": {
+      "n": 2668,
+      "brief": 730,
+      "mmse": 590,
+      "both": 222,
+      "either": 1098,
+      "both_negative": 1570,
+      "paired_disagreements": 876,
+      "included_pct_of_wave_total": "13.54"
+    },
+    "tests_by_null_hypothesis": {
+      "pearson_independence_chi_square": 40.16731946850678,
+      "pearson_independence_p": 2.331155530874319e-10,
+      "mcnemar_marginal_equality_chi_square": 22.374429223744293,
+      "mcnemar_marginal_equality_p": 2.243411336080549e-06,
+      "mcnemar_continuity_corrected_chi_square": 22.05593607305936,
+      "mcnemar_continuity_corrected_p": 2.648194540550255e-06,
+      "mcnemar_exact_conditional_two_sided_p": 2.527874745735462e-06,
+      "ordinary_unpaired_rates_pearson_chi_square_for_comparison_only": 19.728962936134252
+    },
+    "agreement_and_marginal_difference": {
+      "reproduction_rounded": {
+        "chi_square": "40.167",
+        "kappa": "0.121",
+        "brief_positive_pct": "27.36",
+        "mmse_positive_pct": "22.11",
+        "positive_jaccard_pct": "20.22"
+      },
+      "observed_whole_sample_agreement_pct": "67.17",
+      "chance_expected_agreement": 0.626260707727096,
+      "cohen_kappa": 0.12148431039408207,
+      "brief_minus_mmse_positive_risk_difference_pp": 5.247376311844078,
+      "wald_paired_unweighted_95_ci_pp": [
+        3.0818323690604124,
+        7.4129202546277435
+      ]
+    },
+    "clinical_reference_boundary": {
+      "OR_rule_positive_count_pct": [
+        1098,
+        "41.15"
+      ],
+      "AND_rule_positive_count_pct": [
+        222,
+        "8.32"
+      ],
+      "by_margins_only_accuracy_difference_sharp_bounds_pp": [
+        -32.8335832083958,
+        32.8335832083958
+      ]
+    },
+    "table3_checks": {
+      "partitions": {
+        "sex": {
+          "n": 2668,
+          "brief_positive": 730,
+          "mmse_positive": 590,
+          "both_positive": 222,
+          "either_positive": 1098
+        },
+        "age": {
+          "n": 2668,
+          "brief_positive": 730,
+          "mmse_positive": 590,
+          "both_positive": 222,
+          "either_positive": 1098
+        },
+        "location": {
+          "n": 2668,
+          "brief_positive": 730,
+          "mmse_positive": 590,
+          "both_positive": 222,
+          "either_positive": 1098
+        },
+        "education": {
+          "n": 2668,
+          "brief_positive": 730,
+          "mmse_positive": 590,
+          "both_positive": 222,
+          "either_positive": 1098
+        },
+        "marital": {
+          "n": 2668,
+          "brief_positive": 730,
+          "mmse_positive": 590,
+          "both_positive": 222,
+          "either_positive": 1098
+        }
+      },
+      "published_percentage_cells": 51,
+      "rounded_half_up_matches": 49,
+      "uniform_truncate_matches": 38,
+      "rounding_differences": [
+        {
+          "partition": "location",
+          "row": "城或镇中心区",
+          "field": "both_over_either",
+          "printed": "17.52",
+          "numerator": 44,
+          "denominator": 251,
+          "computed_rounded": "17.53",
+          "exact_pct_decimal_12dp": "17.529880478088"
+        },
+        {
+          "partition": "education",
+          "row": "小学",
+          "field": "brief_over_n",
+          "printed": "33.71",
+          "numerator": 265,
+          "denominator": 786,
+          "computed_rounded": "33.72",
+          "exact_pct_decimal_12dp": "33.715012722646"
+        }
+      ]
+    }
+  },
+  "prince2011_youden_cognitive_controls": [
+    {
+      "region": "China",
+      "threshold_lt": 6,
+      "printed": "0.75",
+      "method_as_printed_recalculation": "-0.764",
+      "standard_recalculation": "0.764",
+      "standard_rounding_at_2dp": "0.76",
+      "standard_bound_from_printed_rates": [
+        "0.763",
+        "0.765"
+      ],
+      "print_rounding_interval": [
+        "0.745",
+        "0.755"
+      ],
+      "compatible_after_input_rounding": false
+    },
+    {
+      "region": "China",
+      "threshold_lt": 7,
+      "printed": "0.62",
+      "method_as_printed_recalculation": "-0.619",
+      "standard_recalculation": "0.619",
+      "standard_rounding_at_2dp": "0.62",
+      "standard_bound_from_printed_rates": [
+        "0.618",
+        "0.62"
+      ],
+      "print_rounding_interval": [
+        "0.615",
+        "0.625"
+      ],
+      "compatible_after_input_rounding": true
+    },
+    {
+      "region": "Nigeria",
+      "threshold_lt": 6,
+      "printed": "0.92",
+      "method_as_printed_recalculation": "-0.924",
+      "standard_recalculation": "0.924",
+      "standard_rounding_at_2dp": "0.92",
+      "standard_bound_from_printed_rates": [
+        "0.923",
+        "0.925"
+      ],
+      "print_rounding_interval": [
+        "0.915",
+        "0.925"
+      ],
+      "compatible_after_input_rounding": true
+    },
+    {
+      "region": "Nigeria",
+      "threshold_lt": 7,
+      "printed": "0.97",
+      "method_as_printed_recalculation": "-0.972",
+      "standard_recalculation": "0.972",
+      "standard_rounding_at_2dp": "0.97",
+      "standard_bound_from_printed_rates": [
+        "0.971",
+        "0.9725"
+      ],
+      "print_rounding_interval": [
+        "0.965",
+        "0.975"
+      ],
+      "compatible_after_input_rounding": true
+    }
+  ],
+  "score_versions_check": {
+    "combined_wei_inclusive_upper": 4,
+    "combined_prince_integer_strict_upper": 5,
+    "chan_hong_kong_full_version_total": 120,
+    "liu_taiwan_full_version_total": 127
+  }
+}
