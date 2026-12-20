@@ -1,0 +1,30 @@
+{
+  "checked_date_utc": "2026-12-20",
+  "internal": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "immutable_commit": "71b241aff3bba6e825ba927dc11edc475d0c099c44d6a6cc060cb94b59f5e71b",
+    "tree_size": 8384,
+    "reports": [
+      "reports/round-106/dcare-outcome-multiplicity/report-zh.md",
+      "reports/round-125/csdd-validation-and-reuse/report-zh.md",
+      "reports/round-126/npi-q-adni-score-and-validation/report-zh.md",
+      "reports/round-127/zarit-chinese-validation-moments/report-zh.md",
+      "reports/round-170/chinese-mbic-bvftd-roc-audit/report-zh.md",
+      "reports/round-179/chinese-qualidem-domain-alpha-bounds/report-zh.md",
+      "reports/round-180/chinese-qualid-direction-and-expert-grid/report-zh.md",
+      "reports/round-182/chinese-cmai-content-validity-and-version-chain/report-zh.md",
+      "reports/round-183/chinese-behave-ad-integer-total-and-citations/report-zh.md"
+    ],
+    "matched_fields": "eaap2525、国家期刊平台条目号、ABS原题、HK-ABS、Abe's BPSD精确标识在以上9篇邻近证文中未命中。R183针对BEHAVE-AD整数总分，与本案HK-ABS球形检验不同。"
+  },
+  "external": {
+    "queries": [
+      "\"eaap2525\" \"Bartlett\" (erratum OR correction OR corrigendum OR 撤稿 OR 勘误)",
+      "\"eaap2525\" (PubPeer OR Blacklight OR \"Evidence Guide\" OR \"Casey Handmer\" OR \"Metascience Observatory\" OR \"Retraction Watch\")",
+      "\"HK-ABS\" \"Bartlett\" \"0.78\" (audit OR discrepancy OR 勘误)",
+      "\"痴呆病人精神行为症状照顾者问卷\" (更正 OR 勘误 OR 撤回 OR PubPeer OR Blacklight)"
+    ],
+    "result": "公开结果未见对该刊文字或同矩阵数学边界的本案定点先行说明。仅为有界搜索，非数据库完整覆盖。"
+  }
+}
