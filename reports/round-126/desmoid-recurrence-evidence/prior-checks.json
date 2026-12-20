@@ -1,0 +1,75 @@
+{
+  "checked_utc": "2026-12-20",
+  "fixed_repository": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "183b4c00f905f0b710fa07a0908ff6268ebd1bb6ca81c2c7c727d5050752e0d3",
+    "file_count_streamed": 4917,
+    "coverage": "Exact case-insensitive full strings in archived text files (.md/.json/.csv/.py/.txt/.tsv up to 3,000,000 bytes); filename scan desmoid|fibromatosis|纤维瘤病|硬纤维瘤; repeated on same snapshot for Peng DOI.",
+    "topic_filename_hits": 0,
+    "exact_doi_path_counts": {
+      "10.1097/cm9.0000000000001333": 0,
+      "10.21203/rs.3.rs-41652/v1": 0,
+      "10.3389/fonc.2025.1677325": 0,
+      "10.1245/s10434-014-3618-5": 0,
+      "10.1097/md.0000000000018081": 0,
+      "10.19538/j.cjps.issn1005-2208.2025.10.17": 0,
+      "10.1016/j.asjsur.2024.05.061": 0,
+      "10.18053/jctres.08.202205.001": 0,
+      "10.3724/zdxbyxb-2023-0117": 0,
+      "10.1016/j.ejso.2015.04.016": 0
+    }
+  },
+  "issue_catalogs": [
+    {
+      "catalog": "Blacklight",
+      "snapshot_rows": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "exact_doi_hits": 0,
+      "positive_control_doi": "10.1371/journal.pone.0344573",
+      "positive_control_rows": 1
+    },
+    {
+      "catalog": "Metascience Observatory RNG",
+      "snapshot_rows": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "exact_doi_hits": 0,
+      "positive_control_doi": "10.1038/s41467-024-50072-y",
+      "positive_control_rows": 1
+    },
+    {
+      "catalog": "Metascience Observatory Supplements",
+      "snapshot_rows": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "exact_doi_hits": 0,
+      "positive_control_doi": "10.1038/s41586-022-05374-w",
+      "positive_control_rows": 1
+    }
+  ],
+  "catalog_test_dois": [
+    "10.1097/cm9.0000000000001333",
+    "10.21203/rs.3.rs-41652/v1",
+    "10.3389/fonc.2025.1677325",
+    "10.1245/s10434-014-3618-5",
+    "10.1097/md.0000000000018081",
+    "10.19538/j.cjps.issn1005-2208.2025.10.17",
+    "10.1016/j.asjsur.2024.05.061"
+  ],
+  "web": {
+    "mode": "Published article/DOI, indexed correction, retraction, and PubPeer searches; targeted searches for reverse assignment 2/66 and 10/47, 23.1%, recurrent HR 3.557, and 81/29 case series. PubMed and publisher landing pages checked where accessible; public search is bounded and is not a review of every index.",
+    "queries": [
+      "\"10.1097/CM9.0000000000001333\" correction erratum PubPeer Retraction Watch recurrence Zhou",
+      "\"10.1097/CM9.0000000000001333\" retracted OR corrigendum OR erratum OR \"admission status\" \"3.557\"",
+      "\"10.21203/rs.3.rs-41652/v1\" \"admission status\" \"3.557\" PubPeer Blacklight OR erratum",
+      "site:pubpeer.com \"10.1097/CM9.0000000000001333\" OR \"10.21203/rs.3.rs-41652/v1\" desmoid",
+      "\"10.3389/fonc.2025.1677325\" erratum correction PubPeer Blacklight desmoid evidence",
+      "site:pubpeer.com \"10.1097/MD.0000000000018081\" OR \"10.1016/j.asjsur.2024.05.061\" fibromatosis",
+      "\"10.19538/j.cjps.issn1005-2208.2025.10.17\" PubPeer Blacklight correction 更正 撤稿"
+    ],
+    "prior_public_occurrences": [
+      "Both author postings display the opposing anatomic assignments, which are primary source occurrences and not separate reports by independent investigators.",
+      "Peng cites the Chinese Medical Journal paper in reference 24. The audits of their own denominators and Cox descriptions are independent checks; its citation is not evidence of republication of patient data."
+    ],
+    "same_specific_independent_flag_found_in_visible_results": false
+  }
+}

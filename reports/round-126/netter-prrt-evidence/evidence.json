@@ -1,0 +1,1286 @@
+{
+  "as_of": "2026-12-20",
+  "repository": {
+    "branch": "review/med-audits",
+    "snapshot": "183b4c00f905f0b710fa07a0908ff6268ebd1bb6ca81c2c7c727d5050752e0d3",
+    "tree_paths": 5837,
+    "prior_reports_read": [
+      "reports/round-80/pancreatic-acinar/report-zh.md",
+      "reports/round-99/lcnec-lineage/report-zh.md",
+      "reports/round-118/caps-pancreatic-screening-lineage/report-zh.md",
+      "reports/round-123/vision-psmafore-endpoints/report-zh.md"
+    ]
+  },
+  "sources": {
+    "caca25": {
+      "doi": "10.19401/j.cnki.1007-3639.2025.01.010",
+      "url": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2025.01.010/",
+      "locator": "《中国癌症杂志》35(1)，印页114–115 §4.3.1.2.1、第119页 §4.3.1.2.4，文献18、217、277"
+    },
+    "netter1": {
+      "id": "NCT01578239",
+      "url": "https://clinicaltrials.gov/study/NCT01578239",
+      "locator": "Study Overview, Treatment Arms and Outcome Measures"
+    },
+    "netter1_primary": {
+      "doi": "10.1056/NEJMoa1607427",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895095/",
+      "locator": "2017 NEJM, Methods, §Efficacy, Figure 1A and Table 2"
+    },
+    "netter1_final": {
+      "doi": "10.1016/S1470-2045(21)00572-6",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1470204521005726",
+      "locator": "Lancet Oncology 2021;22:1752–1763, corrected online 2022-01-31; Methods and printed pp. 1756–1759, Figures 1–4, RMST table"
+    },
+    "netter1_correction": {
+      "pmid": 35114131,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35114131/",
+      "locator": "Correction to Lancet Oncol 2021;22:1752–63. Figures 2 and 4, at risk at 0 months in Lu-Dotatate group =117."
+    },
+    "netter1_updates": {
+      "url": "https://nanets.net/abstracts-archive/2021-1",
+      "locator": "NANETS 2021 Virtual Symposium, programme C32, abstract 142, Kunz et al., Results"
+    },
+    "fda": {
+      "application": 208700,
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208700",
+      "locator": "Original Multi-Discipline Review, printed pp. 82–85, Tables 22–23; 2018 initial application"
+    },
+    "label": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72d1a024-00b7-418a-b36e-b2cb48f2ab55",
+      "locator": "LUTATHERA, §14.1, Table 9 PFS and ORR by IRC"
+    },
+    "netter2": {
+      "id": "NCT03972488",
+      "url": "https://clinicaltrials.gov/study/NCT03972488",
+      "locator": "Eligibility criteria and Results, Overall Response Rate (ORR) Per Central Assessment (Key Secondary)"
+    },
+    "netter2_primary": {
+      "doi": "10.1016/S0140-6736(24)00701-3",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0140673624007013",
+      "locator": "Lancet 2024, Summary, Methods, Participants and Results"
+    },
+    "netter2_subgroups": {
+      "pmid": 42604001,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13476574/",
+      "locator": "Methods; Fig 1 and Results (preplanned grade or primary site; post-hoc cross-classification)"
+    },
+    "caca22": {
+      "doi": "10.19401/j.cnki.1007-3639.2022.06.010",
+      "url": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2022.06.010/",
+      "locator": "《中国癌症杂志》32(6):545–579，印页568（PDF第24页），§4.4 PRRT，NETTER‑1随机对照试验段"
+    },
+    "seom18": {
+      "doi": "10.1007/s12094-018-1980-7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6339660/",
+      "locator": "SEOM guidance (2018), Table 2 NETTER‑1 row and reference 24 (NEJM 2017 primary publication)"
+    },
+    "ema": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lutathera",
+      "locator": "Initial CHMP assessment EMA/506460/2017 pp.68–70, Tables 25–26; later EU Product Information §5.1 Tables 6–7"
+    }
+  },
+  "orientation": [
+    "Lu-Dotatate + standard-dose octreotide LAR",
+    "high-dose octreotide LAR"
+  ],
+  "netter1_primary": {
+    "data_cutoff": "2015-07-24",
+    "n_randomised": [
+      116,
+      113
+    ],
+    "pfs_events": [
+      23,
+      68
+    ],
+    "pfs_median_mo": [
+      null,
+      8.4
+    ],
+    "pfs_hr": [
+      0.21,
+      0.13,
+      0.33
+    ],
+    "pfs_20_mo_pct": [
+      65.2,
+      10.8
+    ],
+    "n_response_evaluable": [
+      101,
+      100
+    ],
+    "responders": [
+      18,
+      3
+    ],
+    "orr_printed_pct": [
+      18,
+      3
+    ]
+  },
+  "netter1_fda": {
+    "n_randomised": [
+      116,
+      113
+    ],
+    "pfs_events": [
+      27,
+      78
+    ],
+    "pfs_events_progression": [
+      15,
+      61
+    ],
+    "pfs_events_death": [
+      12,
+      17
+    ],
+    "pfs_median_mo": [
+      null,
+      8.5
+    ],
+    "pfs_hr": [
+      0.21,
+      0.13,
+      0.32
+    ],
+    "responders": [
+      15,
+      4
+    ],
+    "orr_printed_pct": [
+      13,
+      4
+    ],
+    "fisher_p_printed": 0.0148,
+    "notes": "FDA review’s primary PFS reanalysis (PFS4 in dossier); the source notes evaluation after missed visits, toxicity-related discontinuation or starting new therapy without progression and no substitution/imputation of dates. Not a new trial."
+  },
+  "netter1_updates": [
+    {
+      "cutoff": "2017-08-31",
+      "review": "central, post hoc",
+      "pfs_median_mo": [
+        28.4,
+        8.5
+      ],
+      "pfs_hr": [
+        0.21,
+        0.14,
+        0.33
+      ]
+    },
+    {
+      "cutoff": "2017-08-31",
+      "review": "investigator, post hoc",
+      "pfs_median_mo": [
+        26,
+        8.5
+      ],
+      "pfs_hr": [
+        0.31,
+        0.21,
+        0.45
+      ]
+    },
+    {
+      "cutoff": "2021-01-18",
+      "review": "investigator, post hoc",
+      "pfs_median_mo": [
+        25,
+        8.5
+      ],
+      "pfs_hr": [
+        0.3,
+        0.21,
+        0.44
+      ],
+      "n": [
+        117,
+        114
+      ],
+      "pfs_events": [
+        54,
+        73
+      ]
+    }
+  ],
+  "netter1_final_os": {
+    "cutoff": "2021-01-18",
+    "n_randomised": [
+      117,
+      114
+    ],
+    "n_received": [
+      111,
+      112
+    ],
+    "n_long_term": [
+      101,
+      99
+    ],
+    "os_events": [
+      73,
+      69
+    ],
+    "os_hr": [
+      0.84,
+      0.6,
+      1.17
+    ],
+    "os_p_two_sided": 0.3,
+    "os_median_mo": [
+      48,
+      36.3
+    ],
+    "control_received_any_prrt": 41,
+    "control_received_same_prrt": 36,
+    "rpsft_os_hr": [
+      0.73,
+      0.4,
+      1.34
+    ],
+    "rpsft_control_os_median_mo": 30.9,
+    "fig2_time_month": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96
+    ],
+    "fig2_risk": [
+      [
+        117,
+        114
+      ],
+      [
+        98,
+        84
+      ],
+      [
+        79,
+        61
+      ],
+      [
+        63,
+        45
+      ],
+      [
+        48,
+        33
+      ],
+      [
+        35,
+        25
+      ],
+      [
+        25,
+        21
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "fig2_cumulative_censor": [
+      [
+        0,
+        0
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        13,
+        18
+      ],
+      [
+        16,
+        23
+      ],
+      [
+        17,
+        26
+      ],
+      [
+        22,
+        27
+      ],
+      [
+        35,
+        39
+      ],
+      [
+        44,
+        45
+      ]
+    ],
+    "rmst_deaths_at_24_36_48_60": [
+      [
+        26,
+        39
+      ],
+      [
+        41,
+        51
+      ],
+      [
+        53,
+        58
+      ],
+      [
+        65,
+        63
+      ]
+    ],
+    "rmst_effect_months_24_36_48_60": [
+      1.9,
+      3.7,
+      4.6,
+      5.1
+    ],
+    "schoenfeld_ph_test_p": 0.03
+  },
+  "netter1_figure3": {
+    "age_rows_order": [
+      "age <65",
+      "age >=65",
+      "age <75",
+      "age >=75"
+    ],
+    "age_printed_deaths_n_pct": [
+      [
+        [
+          34,
+          65,
+          55
+        ],
+        [
+          29,
+          57,
+          51
+        ]
+      ],
+      [
+        [
+          39,
+          55,
+          71
+        ],
+        [
+          40,
+          57,
+          70
+        ]
+      ],
+      [
+        [
+          62,
+          104,
+          60
+        ],
+        [
+          58,
+          98,
+          59
+        ]
+      ],
+      [
+        [
+          11,
+          13,
+          85
+        ],
+        [
+          11,
+          16,
+          69
+        ]
+      ]
+    ],
+    "ki67_printed_deaths_n_pct": [
+      [
+        [
+          41,
+          77,
+          53
+        ],
+        [
+          44,
+          81,
+          54
+        ]
+      ],
+      [
+        [
+          32,
+          40,
+          80
+        ],
+        [
+          25,
+          33,
+          76
+        ]
+      ]
+    ],
+    "hr_cols": [
+      "figure row",
+      "printed HR",
+      "printed lower 95% CI",
+      "printed upper 95% CI"
+    ],
+    "hr_rows": [
+      [
+        "const dose octreotide <=6 mo",
+        0.62,
+        0.32,
+        1.23
+      ],
+      [
+        ">6 mo",
+        0.93,
+        0.63,
+        1.35
+      ],
+      [
+        "highest uptake grade 2",
+        1.59,
+        0.59,
+        4.26
+      ],
+      [
+        "highest uptake grade 3",
+        0.66,
+        0.35,
+        1.21
+      ],
+      [
+        "highest uptake grade 4",
+        0.83,
+        0.54,
+        1.27
+      ],
+      [
+        "age <65",
+        0.86,
+        0.53,
+        1.42
+      ],
+      [
+        "age >=65",
+        0.87,
+        0.56,
+        1.36
+      ],
+      [
+        "age <75",
+        0.83,
+        0.58,
+        1.18
+      ],
+      [
+        "age >=75",
+        1.07,
+        0.46,
+        2.48
+      ],
+      [
+        "female",
+        0.7,
+        0.44,
+        1.14
+      ],
+      [
+        "male",
+        1,
+        0.63,
+        1.59
+      ],
+      [
+        "BMI <=21",
+        0.66,
+        0.3,
+        1.48
+      ],
+      [
+        "BMI 22–27",
+        0.69,
+        0.42,
+        1.13
+      ],
+      [
+        "BMI >27",
+        1.28,
+        0.67,
+        2.46
+      ],
+      [
+        "Europe",
+        0.88,
+        0.5,
+        1.55
+      ],
+      [
+        "USA",
+        0.84,
+        0.56,
+        1.27
+      ],
+      [
+        "race white",
+        0.91,
+        0.63,
+        1.3
+      ],
+      [
+        "race other",
+        0.64,
+        0.29,
+        1.43
+      ],
+      [
+        "mean uptake grade 2",
+        0.97,
+        0.46,
+        2.03
+      ],
+      [
+        "mean uptake grade 3",
+        0.8,
+        0.5,
+        1.27
+      ],
+      [
+        "mean uptake grade 4",
+        0.84,
+        0.45,
+        1.58
+      ],
+      [
+        "limited burden",
+        0.94,
+        0.66,
+        1.35
+      ],
+      [
+        "moderate burden",
+        0.28,
+        0.1,
+        0.8
+      ],
+      [
+        "extensive burden",
+        0.81,
+        0.07,
+        9.16
+      ],
+      [
+        "prior chemotherapy",
+        0.59,
+        0.16,
+        2.17
+      ],
+      [
+        "prior radiotherapy",
+        1.34,
+        0.29,
+        6.21
+      ],
+      [
+        "prior surgery",
+        0.77,
+        0.53,
+        1.12
+      ],
+      [
+        "KPS <=80",
+        0.45,
+        0.26,
+        0.78
+      ],
+      [
+        "KPS 90",
+        1.04,
+        0.61,
+        1.77
+      ],
+      [
+        "KPS 100",
+        0.89,
+        0.45,
+        1.79
+      ],
+      [
+        "baseline CgA <=2 ULN",
+        0.36,
+        0.07,
+        1.85
+      ],
+      [
+        "baseline CgA >2 ULN",
+        1.08,
+        0.72,
+        1.63
+      ],
+      [
+        "baseline 5-HIAA <=2 ULN",
+        0.88,
+        0.42,
+        1.85
+      ],
+      [
+        "baseline 5-HIAA >2 ULN",
+        0.86,
+        0.55,
+        1.33
+      ],
+      [
+        "baseline Ki-67 <=2",
+        0.8,
+        0.52,
+        1.38
+      ],
+      [
+        "baseline Ki-67 3–20",
+        0.81,
+        0.48,
+        1.37
+      ],
+      [
+        "all patients",
+        0.84,
+        0.6,
+        1.17
+      ]
+    ],
+    "digitised_axis": {
+      "coordinates_pdf_points": [
+        407.875,
+        452.039
+      ],
+      "ticks": [
+        0.5,
+        2
+      ],
+      "centres_ki67_low_high_all": [
+        422.877,
+        423.1495,
+        424.2395
+      ],
+      "note": "Bounding-box centres of the filled circles (not graph reconstruction or individual record)."
+    },
+    "absolute_count_cols": [
+      "deaths",
+      "n",
+      "rounded_percent"
+    ],
+    "absolute_count_rows": [
+      [
+        [
+          17,
+          31,
+          55
+        ],
+        [
+          17,
+          29,
+          59
+        ]
+      ],
+      [
+        [
+          56,
+          86,
+          65
+        ],
+        [
+          52,
+          85,
+          61
+        ]
+      ],
+      [
+        [
+          8,
+          11,
+          73
+        ],
+        [
+          8,
+          13,
+          62
+        ]
+      ],
+      [
+        [
+          20,
+          35,
+          57
+        ],
+        [
+          21,
+          34,
+          62
+        ]
+      ],
+      [
+        [
+          45,
+          71,
+          63
+        ],
+        [
+          40,
+          67,
+          60
+        ]
+      ],
+      [
+        [
+          34,
+          65,
+          55
+        ],
+        [
+          29,
+          57,
+          51
+        ]
+      ],
+      [
+        [
+          39,
+          55,
+          71
+        ],
+        [
+          40,
+          57,
+          70
+        ]
+      ],
+      [
+        [
+          62,
+          104,
+          60
+        ],
+        [
+          58,
+          98,
+          59
+        ]
+      ],
+      [
+        [
+          11,
+          13,
+          85
+        ],
+        [
+          11,
+          16,
+          69
+        ]
+      ],
+      [
+        [
+          31,
+          54,
+          57
+        ],
+        [
+          37,
+          60,
+          62
+        ]
+      ],
+      [
+        [
+          42,
+          63,
+          67
+        ],
+        [
+          32,
+          54,
+          59
+        ]
+      ],
+      [
+        [
+          10,
+          14,
+          71
+        ],
+        [
+          18,
+          21,
+          86
+        ]
+      ],
+      [
+        [
+          34,
+          55,
+          62
+        ],
+        [
+          31,
+          47,
+          66
+        ]
+      ],
+      [
+        [
+          20,
+          35,
+          57
+        ],
+        [
+          17,
+          39,
+          44
+        ]
+      ],
+      [
+        [
+          28,
+          50,
+          56
+        ],
+        [
+          22,
+          44,
+          50
+        ]
+      ],
+      [
+        [
+          45,
+          67,
+          67
+        ],
+        [
+          47,
+          70,
+          67
+        ]
+      ],
+      [
+        [
+          60,
+          93,
+          65
+        ],
+        [
+          58,
+          96,
+          60
+        ]
+      ],
+      [
+        [
+          13,
+          24,
+          54
+        ],
+        [
+          11,
+          18,
+          61
+        ]
+      ],
+      [
+        [
+          12,
+          20,
+          60
+        ],
+        [
+          17,
+          27,
+          63
+        ]
+      ],
+      [
+        [
+          38,
+          56,
+          68
+        ],
+        [
+          35,
+          56,
+          63
+        ]
+      ],
+      [
+        [
+          23,
+          41,
+          56
+        ],
+        [
+          17,
+          31,
+          55
+        ]
+      ],
+      [
+        [
+          64,
+          100,
+          64
+        ],
+        [
+          58,
+          99,
+          59
+        ]
+      ],
+      [
+        [
+          6,
+          13,
+          46
+        ],
+        [
+          10,
+          13,
+          77
+        ]
+      ],
+      [
+        [
+          3,
+          4,
+          75
+        ],
+        [
+          1,
+          2,
+          50
+        ]
+      ],
+      [
+        [
+          4,
+          10,
+          40
+        ],
+        [
+          6,
+          15,
+          40
+        ]
+      ],
+      [
+        [
+          4,
+          4,
+          100
+        ],
+        [
+          3,
+          6,
+          50
+        ]
+      ],
+      [
+        [
+          55,
+          94,
+          59
+        ],
+        [
+          58,
+          95,
+          61
+        ]
+      ],
+      [
+        [
+          26,
+          32,
+          81
+        ],
+        [
+          28,
+          33,
+          85
+        ]
+      ],
+      [
+        [
+          30,
+          51,
+          59
+        ],
+        [
+          25,
+          49,
+          51
+        ]
+      ],
+      [
+        [
+          16,
+          33,
+          49
+        ],
+        [
+          16,
+          31,
+          52
+        ]
+      ],
+      [
+        [
+          2,
+          18,
+          11
+        ],
+        [
+          5,
+          19,
+          26
+        ]
+      ],
+      [
+        [
+          47,
+          61,
+          77
+        ],
+        [
+          46,
+          66,
+          70
+        ]
+      ],
+      [
+        [
+          15,
+          34,
+          44
+        ],
+        [
+          13,
+          28,
+          46
+        ]
+      ],
+      [
+        [
+          42,
+          55,
+          76
+        ],
+        [
+          40,
+          61,
+          66
+        ]
+      ],
+      [
+        [
+          41,
+          77,
+          53
+        ],
+        [
+          44,
+          81,
+          54
+        ]
+      ],
+      [
+        [
+          32,
+          40,
+          80
+        ],
+        [
+          25,
+          33,
+          76
+        ]
+      ],
+      [
+        [
+          73,
+          117,
+          62
+        ],
+        [
+          69,
+          114,
+          61
+        ]
+      ]
+    ]
+  },
+  "netter2": {
+    "screening_n": 261,
+    "screen_failures_n": 35,
+    "n_randomised": [
+      151,
+      75
+    ],
+    "n_treated": [
+      147,
+      73
+    ],
+    "ki67_g2_bounds_pct": [
+      10,
+      20
+    ],
+    "ki67_g3_bounds_pct": [
+      20,
+      55
+    ],
+    "g3_lower_exclusive": true,
+    "sstr_requirement": "all target lesions positive at screening",
+    "pfs_events_at_primary": 101,
+    "pfs_median_mo": [
+      22.8,
+      8.5
+    ],
+    "pfs_stratified_hr": [
+      0.276,
+      0.182,
+      0.418
+    ],
+    "responders": [
+      65,
+      7
+    ],
+    "orr_cn_pct": [
+      43,
+      9.3
+    ],
+    "os_interim_2_cutoff": "2024-05-24",
+    "os_interim_2_status": "immature"
+  },
+  "positive_controls": {
+    "caca25_final_os_rounded_mo": [
+      48,
+      36
+    ],
+    "caca25_final_os_printed_p": 0.3
+  },
+  "netter1_ema": {
+    "early": {
+      "cutoff": "2015-07-24",
+      "n_randomised": [
+        116,
+        113
+      ],
+      "pfs_events": [
+        21,
+        70
+      ],
+      "pfs_median_mo": [
+        null,
+        8.5
+      ],
+      "pfs_hr": [
+        0.177,
+        0.108,
+        0.289
+      ]
+    },
+    "update": {
+      "cutoff": "2016-06-30",
+      "review": "central, post hoc",
+      "n_randomised": [
+        117,
+        114
+      ],
+      "pfs_events": [
+        30,
+        78
+      ],
+      "pfs_censored": [
+        87,
+        36
+      ],
+      "pfs_median_mo": [
+        28.4,
+        8.5
+      ],
+      "pfs_hr": [
+        0.214,
+        0.139,
+        0.331
+      ]
+    }
+  },
+  "citation_lineage": [
+    {
+      "year": 2018,
+      "source": "seom18",
+      "printed_n": 229,
+      "printed_pfs": [
+        28.4,
+        8.5
+      ],
+      "printed_orr_pct": [
+        18,
+        3
+      ],
+      "printed_pfs_hr_ci": [
+        0.214,
+        0.139,
+        0.331
+      ],
+      "reference": 24,
+      "reference_target": "netter1_primary"
+    },
+    {
+      "year": 2022,
+      "source": "caca22",
+      "printed_n": 229,
+      "printed_pfs": [
+        28.4,
+        8.5
+      ],
+      "printed_orr_pct": [
+        18,
+        3
+      ],
+      "reference": null,
+      "section": "4.4"
+    },
+    {
+      "year": 2025,
+      "source": "caca25",
+      "printed_pfs": [
+        28.4,
+        8.5
+      ],
+      "printed_orr_pct": [
+        18,
+        3
+      ],
+      "reference": 217,
+      "reference_target": "netter1_primary"
+    }
+  ]
+}
