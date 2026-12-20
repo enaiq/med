@@ -1,0 +1,1299 @@
+{
+  "Table1_working_points": {
+    "by_column": [
+      {
+        "label": "逆转和稳定",
+        "published": {
+          "ACC": "91.36",
+          "B-ACC": "90.84",
+          "SEN": "87.90",
+          "SPE": "93.79",
+          "PPV": "90.83",
+          "NPV": "91.71",
+          "F1": ".913",
+          "AUC": ".908"
+        },
+        "denominator": [
+          124,
+          177
+        ],
+        "party_positive": "逆转",
+        "first_stage_TP_FN_TN_FP": [
+          109,
+          15,
+          166,
+          11
+        ],
+        "first_stage_n_correct": 275,
+        "metrics": {
+          "ACC": 0.9136212625,
+          "B-ACC": 0.9084426827,
+          "SEN": 0.8790322581,
+          "SPE": 0.9378531073,
+          "PPV": 0.9083333333,
+          "NPV": 0.9171270718,
+          "F1-standard-positive": 0.893442623,
+          "F1-harmonic-predictive-values": 0.9127090217,
+          "F1-macro": 0.9104084623,
+          "F1-micro": 0.9136212625,
+          "F1-weighted": 0.9133958028,
+          "AUC-hard-call": 0.9084426827,
+          "AUC-score-rank-min-for-same-threshold": 0.8244031347,
+          "AUC-score-rank-max-for-same-threshold": 0.9924822307
+        },
+        "standard_working_point_matches": {
+          "SEN": true,
+          "SPE": true,
+          "PPV": true,
+          "NPV": true,
+          "B-ACC": true
+        },
+        "support_balanced_10fold_macro_SEN_size_aggregate_solutions": 0,
+        "final_printed_ACC_count_candidates": [
+          275
+        ],
+        "final_above_first_ceiling_by_cases": 0,
+        "max_final_equal_weight_10fold_score_pooled_first_stage_and_balanced_case_fold_sizes": 0.9166112957,
+        "harmonic_from_printed_PPV_NPV": 0.9126787882,
+        "summary_matches": {
+          "F1-standard-positive": false,
+          "F1-harmonic-predictive-values": true,
+          "F1-macro": false,
+          "F1-micro": false,
+          "F1-weighted": true,
+          "BA_as_hard_call_AUC": true,
+          "harmonic_on_published_percentages": true
+        }
+      },
+      {
+        "label": "稳定和进展",
+        "published": {
+          "ACC": "68.86",
+          "B-ACC": "61.69",
+          "SEN": "85.88",
+          "SPE": "37.50",
+          "PPV": "71.70",
+          "NPV": "59.02",
+          "F1": ".647",
+          "AUC": ".617"
+        },
+        "denominator": [
+          177,
+          96
+        ],
+        "party_positive": "稳定",
+        "first_stage_TP_FN_TN_FP": [
+          152,
+          25,
+          36,
+          60
+        ],
+        "first_stage_n_correct": 188,
+        "metrics": {
+          "ACC": 0.6886446886,
+          "B-ACC": 0.6168785311,
+          "SEN": 0.8587570621,
+          "SPE": 0.375,
+          "PPV": 0.7169811321,
+          "NPV": 0.5901639344,
+          "F1-standard-positive": 0.7814910026,
+          "F1-harmonic-predictive-values": 0.6474207288,
+          "F1-macro": 0.6200448643,
+          "F1-micro": 0.6886446886,
+          "F1-weighted": 0.6679464658,
+          "AUC-hard-call": 0.6168785311,
+          "AUC-score-rank-min-for-same-threshold": 0.3220338983,
+          "AUC-score-rank-max-for-same-threshold": 0.9117231638
+        },
+        "standard_working_point_matches": {
+          "SEN": true,
+          "SPE": true,
+          "PPV": true,
+          "NPV": true,
+          "B-ACC": true
+        },
+        "support_balanced_10fold_macro_SEN_size_aggregate_solutions": 2,
+        "final_printed_ACC_count_candidates": [
+          188
+        ],
+        "final_above_first_ceiling_by_cases": 0,
+        "max_final_equal_weight_10fold_score_pooled_first_stage_and_balanced_case_fold_sizes": 0.6963369963,
+        "harmonic_from_printed_PPV_NPV": 0.6474501224,
+        "summary_matches": {
+          "F1-standard-positive": false,
+          "F1-harmonic-predictive-values": true,
+          "F1-macro": false,
+          "F1-micro": false,
+          "F1-weighted": false,
+          "BA_as_hard_call_AUC": true,
+          "harmonic_on_published_percentages": true
+        }
+      },
+      {
+        "label": "逆转和进展",
+        "published": {
+          "ACC": "90.45",
+          "B-ACC": "90.36",
+          "SEN": "91.13",
+          "SPE": "89.58",
+          "PPV": "91.87",
+          "NPV": "88.66",
+          "F1": ".902",
+          "AUC": ".904"
+        },
+        "denominator": [
+          124,
+          96
+        ],
+        "party_positive": "逆转",
+        "first_stage_TP_FN_TN_FP": [
+          113,
+          11,
+          86,
+          10
+        ],
+        "first_stage_n_correct": 199,
+        "metrics": {
+          "ACC": 0.9045454545,
+          "B-ACC": 0.903561828,
+          "SEN": 0.9112903226,
+          "SPE": 0.8958333333,
+          "PPV": 0.918699187,
+          "NPV": 0.8865979381,
+          "F1-standard-positive": 0.9149797571,
+          "F1-harmonic-predictive-values": 0.9023631552,
+          "F1-macro": 0.9030857335,
+          "F1-micro": 0.9045454545,
+          "F1-weighted": 0.9045995183,
+          "AUC-hard-call": 0.903561828,
+          "AUC-score-rank-min-for-same-threshold": 0.8163642473,
+          "AUC-score-rank-max-for-same-threshold": 0.9907594086
+        },
+        "standard_working_point_matches": {
+          "SEN": true,
+          "SPE": true,
+          "PPV": true,
+          "NPV": true,
+          "B-ACC": true
+        },
+        "support_balanced_10fold_macro_SEN_size_aggregate_solutions": 0,
+        "final_printed_ACC_count_candidates": [
+          199
+        ],
+        "final_above_first_ceiling_by_cases": 0,
+        "max_final_equal_weight_10fold_score_pooled_first_stage_and_balanced_case_fold_sizes": 0.9045454545,
+        "harmonic_from_printed_PPV_NPV": 0.9023646153,
+        "summary_matches": {
+          "F1-standard-positive": false,
+          "F1-harmonic-predictive-values": true,
+          "F1-macro": false,
+          "F1-micro": false,
+          "F1-weighted": false,
+          "BA_as_hard_call_AUC": true,
+          "harmonic_on_published_percentages": true
+        }
+      },
+      {
+        "label": "逆转→稳定→进展",
+        "published": {
+          "ACC": "72.29",
+          "B-ACC": "87.58",
+          "SEN": "80.65",
+          "SPE": "94.51",
+          "PPV": "86.96",
+          "NPV": "91.49",
+          "F1": ".892",
+          "AUC": ".876"
+        },
+        "denominator": [
+          124,
+          273
+        ],
+        "party_positive": "逆转",
+        "first_stage_TP_FN_TN_FP": [
+          100,
+          24,
+          258,
+          15
+        ],
+        "first_stage_n_correct": 358,
+        "metrics": {
+          "ACC": 0.9017632242,
+          "B-ACC": 0.875753279,
+          "SEN": 0.8064516129,
+          "SPE": 0.9450549451,
+          "PPV": 0.8695652174,
+          "NPV": 0.914893617,
+          "F1-standard-positive": 0.8368200837,
+          "F1-harmonic-predictive-values": 0.8916537066,
+          "F1-macro": 0.8832749067,
+          "F1-micro": 0.9017632242,
+          "F1-weighted": 0.9007100922,
+          "AUC-hard-call": 0.875753279,
+          "AUC-score-rank-min-for-same-threshold": 0.7621410847,
+          "AUC-score-rank-max-for-same-threshold": 0.9893654732
+        },
+        "standard_working_point_matches": {
+          "SEN": true,
+          "SPE": true,
+          "PPV": true,
+          "NPV": true,
+          "B-ACC": true
+        },
+        "support_balanced_10fold_macro_SEN_size_aggregate_solutions": 0,
+        "final_printed_ACC_count_candidates": [
+          287
+        ],
+        "final_above_first_ceiling_by_cases": -71,
+        "max_final_equal_weight_10fold_score_pooled_first_stage_and_balanced_case_fold_sizes": 0.9070528967,
+        "harmonic_from_printed_PPV_NPV": 0.8916750238,
+        "summary_matches": {
+          "F1-standard-positive": false,
+          "F1-harmonic-predictive-values": true,
+          "F1-macro": false,
+          "F1-micro": false,
+          "F1-weighted": false,
+          "BA_as_hard_call_AUC": true,
+          "harmonic_on_published_percentages": true
+        }
+      },
+      {
+        "label": "稳定→逆转→进展",
+        "published": {
+          "ACC": "84.38",
+          "B-ACC": "72.63",
+          "SEN": "75.71",
+          "SPE": "69.55",
+          "PPV": "66.67",
+          "NPV": "78.06",
+          "F1": ".719",
+          "AUC": ".726"
+        },
+        "denominator": [
+          177,
+          220
+        ],
+        "party_positive": "稳定",
+        "first_stage_TP_FN_TN_FP": [
+          134,
+          43,
+          153,
+          67
+        ],
+        "first_stage_n_correct": 287,
+        "metrics": {
+          "ACC": 0.7229219144,
+          "B-ACC": 0.7262583462,
+          "SEN": 0.7570621469,
+          "SPE": 0.6954545455,
+          "PPV": 0.6666666667,
+          "NPV": 0.7806122449,
+          "F1-standard-positive": 0.708994709,
+          "F1-harmonic-predictive-values": 0.7191539365,
+          "F1-macro": 0.722285816,
+          "F1-micro": 0.7229219144,
+          "F1-weighted": 0.723725407,
+          "AUC-hard-call": 0.7262583462,
+          "AUC-score-rank-min-for-same-threshold": 0.5265023112,
+          "AUC-score-rank-max-for-same-threshold": 0.9260143811
+        },
+        "standard_working_point_matches": {
+          "SEN": true,
+          "SPE": true,
+          "PPV": true,
+          "NPV": true,
+          "B-ACC": true
+        },
+        "support_balanced_10fold_macro_SEN_size_aggregate_solutions": 0,
+        "final_printed_ACC_count_candidates": [
+          335
+        ],
+        "final_above_first_ceiling_by_cases": 48,
+        "max_final_equal_weight_10fold_score_pooled_first_stage_and_balanced_case_fold_sizes": 0.7282115869,
+        "harmonic_from_printed_PPV_NPV": 0.7191681338,
+        "summary_matches": {
+          "F1-standard-positive": false,
+          "F1-harmonic-predictive-values": true,
+          "F1-macro": false,
+          "F1-micro": false,
+          "F1-weighted": false,
+          "BA_as_hard_call_AUC": true,
+          "harmonic_on_published_percentages": true
+        }
+      },
+      {
+        "label": "进展→逆转→稳定",
+        "published": {
+          "ACC": "73.80",
+          "B-ACC": "54.23",
+          "SEN": "18.75",
+          "SPE": "89.70",
+          "PPV": "36.74",
+          "NPV": "77.59",
+          "F1": ".499",
+          "AUC": ".542"
+        },
+        "denominator": [
+          96,
+          301
+        ],
+        "party_positive": "进展",
+        "first_stage_TP_FN_TN_FP": [
+          18,
+          78,
+          270,
+          31
+        ],
+        "first_stage_n_correct": 288,
+        "metrics": {
+          "ACC": 0.725440806,
+          "B-ACC": 0.5422549834,
+          "SEN": 0.1875,
+          "SPE": 0.8970099668,
+          "PPV": 0.3673469388,
+          "NPV": 0.775862069,
+          "F1-standard-positive": 0.2482758621,
+          "F1-harmonic-predictive-values": 0.4986149584,
+          "F1-macro": 0.5401625843,
+          "F1-micro": 0.725440806,
+          "F1-weighted": 0.6908849472,
+          "AUC-hard-call": 0.5422549834,
+          "AUC-score-rank-min-for-same-threshold": 0.1681893688,
+          "AUC-score-rank-max-for-same-threshold": 0.916320598
+        },
+        "standard_working_point_matches": {
+          "SEN": true,
+          "SPE": true,
+          "PPV": false,
+          "NPV": true,
+          "B-ACC": true
+        },
+        "support_balanced_10fold_macro_SEN_size_aggregate_solutions": 0,
+        "final_printed_ACC_count_candidates": [
+          293
+        ],
+        "final_above_first_ceiling_by_cases": 5,
+        "max_final_equal_weight_10fold_score_pooled_first_stage_and_balanced_case_fold_sizes": 0.7307304786,
+        "harmonic_from_printed_PPV_NPV": 0.4986716697,
+        "summary_matches": {
+          "F1-standard-positive": false,
+          "F1-harmonic-predictive-values": true,
+          "F1-macro": false,
+          "F1-micro": false,
+          "F1-weighted": false,
+          "BA_as_hard_call_AUC": true,
+          "harmonic_on_published_percentages": true
+        }
+      }
+    ],
+    "exact_formula_counts": {
+      "F1-standard-positive": 0,
+      "F1-harmonic-predictive-values": 6,
+      "F1-macro": 0,
+      "F1-micro": 0,
+      "F1-weighted": 1,
+      "BA_as_hard_call_AUC": 6,
+      "harmonic_on_published_percentages": 6
+    },
+    "tier_label_permutation_count": 6,
+    "compatible_same_cohort_hard_path_permutations": [],
+    "fold_mean_score_minus_pooled_max_balanced_39_40": 0.0052896725,
+    "printed_67_58_simple_pool_correct_counts": [],
+    "printed_67_58_unweighted_10fold_macro_examples": [
+      [
+        12,
+        258,
+        270,
+        67.5769230769
+      ],
+      [
+        13,
+        257,
+        270,
+        67.5833333333
+      ],
+      [
+        51,
+        218,
+        269,
+        67.5769230769
+      ],
+      [
+        52,
+        217,
+        269,
+        67.5833333333
+      ],
+      [
+        90,
+        178,
+        268,
+        67.5769230769
+      ],
+      [
+        91,
+        177,
+        268,
+        67.5833333333
+      ]
+    ],
+    "english_stable_printed_count": 77,
+    "cohort_stable_count": 177,
+    "english_printed_77_pct_if_n397": 19.395465995,
+    "legal_synthetic_route": {
+      "first_stage_correct": 83,
+      "final_correct": [
+        62,
+        83
+      ]
+    }
+  },
+  "likelihood_n": {
+    "published": {
+      "D": 478.587,
+      "AIC": 530.587,
+      "BIC": 634.17,
+      "CoxSnell": 0.605,
+      "Nagelkerke": 0.686,
+      "McFadden": 0.435
+    },
+    "feasible_k_n_with_three_decimal_rounding": [
+      [
+        26,
+        397
+      ]
+    ],
+    "full_candidate": {
+      "n": 397,
+      "counts": [
+        124,
+        177,
+        96
+      ],
+      "null_deviance": 847.1037205026,
+      "parameters26_BIC_at_printed_deviance": 634.1693432979,
+      "CoxSnell": 0.6047566801,
+      "Nagelkerke": 0.6859692726,
+      "McFadden": 0.4350314036
+    },
+    "corrected_hearing_only_candidate": {
+      "n": 393,
+      "counts": [
+        120,
+        177,
+        96
+      ],
+      "null_deviance": 837.7044785686,
+      "parameters26_BIC_at_printed_deviance": 633.9060499086,
+      "CoxSnell": 0.5989964235,
+      "Nagelkerke": 0.6796363888,
+      "McFadden": 0.4286923226
+    },
+    "search_n_inclusive": [
+      1,
+      2000
+    ],
+    "search_k_inclusive": [
+      1,
+      100
+    ]
+  },
+  "corrected_hearing": {
+    "table2": [
+      [
+        120,
+        0
+      ],
+      [
+        150,
+        27
+      ],
+      [
+        88,
+        8
+      ]
+    ],
+    "recorded_n": 393,
+    "outside_printed_two_hearing_cells": [
+      4,
+      0,
+      0
+    ],
+    "number_wearing_hearing_aids": 82,
+    "SE_published": 0.001,
+    "SE_largest_rounding_compatible": 0.0015,
+    "ordinary_SE_floor_if_at_most_397_with_intercept": 0.2007542453,
+    "ordinary_SE_floor_using_table2_topline": 0.3542017767,
+    "plausible_recodings_of_four_missing_aggregate_cells": [
+      {
+        "four_other_reversions_to_normal": 0,
+        "chi2_if_all_four_assigned": 12.2265925161,
+        "zero_cell_persists": false,
+        "information_SE_floor": 0.3372495914
+      },
+      {
+        "four_other_reversions_to_normal": 1,
+        "chi2_if_all_four_assigned": 14.1019940222,
+        "zero_cell_persists": false,
+        "information_SE_floor": 0.3411820909
+      },
+      {
+        "four_other_reversions_to_normal": 2,
+        "chi2_if_all_four_assigned": 16.2011412041,
+        "zero_cell_persists": false,
+        "information_SE_floor": 0.3452813624
+      },
+      {
+        "four_other_reversions_to_normal": 3,
+        "chi2_if_all_four_assigned": 18.5416343391,
+        "zero_cell_persists": false,
+        "information_SE_floor": 0.3495589271
+      },
+      {
+        "four_other_reversions_to_normal": 4,
+        "chi2_if_all_four_assigned": 21.143097044,
+        "zero_cell_persists": true,
+        "information_SE_floor": 0.3540274538
+      }
+    ],
+    "matching_full_chi2_recodings": [
+      {
+        "four_other_reversions_to_normal": 4,
+        "chi2_if_all_four_assigned": 21.143097044,
+        "zero_cell_persists": true,
+        "information_SE_floor": 0.3540274538
+      }
+    ],
+    "likelihood_paths": {
+      "printed_hearing_cells": [
+        {
+          "increase_normal_contrast_by": 0,
+          "loglik": -420.7680529758,
+          "p_reversion_in_abnormal": 0.381625442
+        },
+        {
+          "increase_normal_contrast_by": 2,
+          "loglik": -406.7524845353,
+          "p_reversion_in_abnormal": 0.0770831278
+        },
+        {
+          "increase_normal_contrast_by": 5,
+          "loglik": -404.0901585401,
+          "p_reversion_in_abnormal": 0.00414105621
+        },
+        {
+          "increase_normal_contrast_by": 10,
+          "loglik": -403.9459012704,
+          "p_reversion_in_abnormal": 2.80174574e-05
+        },
+        {
+          "increase_normal_contrast_by": 20,
+          "loglik": -403.9449206902,
+          "p_reversion_in_abnormal": 1.27202623e-09
+        },
+        {
+          "increase_normal_contrast_by": 30,
+          "loglik": -403.9449206457,
+          "p_reversion_in_abnormal": 5.77499018e-14
+        }
+      ],
+      "refilled_124_normal": [
+        {
+          "increase_normal_contrast_by": 0,
+          "loglik": -425.5389651454,
+          "p_reversion_in_abnormal": 0.389392882
+        },
+        {
+          "increase_normal_contrast_by": 2,
+          "loglik": -411.1707900617,
+          "p_reversion_in_abnormal": 0.0794484276
+        },
+        {
+          "increase_normal_contrast_by": 5,
+          "loglik": -408.4234799872,
+          "p_reversion_in_abnormal": 0.00427850083
+        },
+        {
+          "increase_normal_contrast_by": 10,
+          "loglik": -408.2744245057,
+          "p_reversion_in_abnormal": 2.89513456e-05
+        },
+        {
+          "increase_normal_contrast_by": 20,
+          "loglik": -408.27341124,
+          "p_reversion_in_abnormal": 1.31442711e-09
+        },
+        {
+          "increase_normal_contrast_by": 30,
+          "loglik": -408.273411194,
+          "p_reversion_in_abnormal": 5.96748985e-14
+        }
+      ]
+    }
+  },
+  "Table4_checks": {
+    "rows": [
+      {
+        "term": "70~79",
+        "endpoint": "进展",
+        "published": [
+          "-0.737",
+          "0.382",
+          "0.478",
+          "0.226",
+          "1.012"
+        ],
+        "exp_beta": 0.478547406429,
+        "exp_negative_beta": 2.08965713024,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "70~79",
+        "endpoint": "逆转",
+        "published": [
+          "-0.991",
+          "0.569",
+          "0.371",
+          "0.122",
+          "1.132"
+        ],
+        "exp_beta": 0.371205300057,
+        "exp_negative_beta": 2.69392705289,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "≥80",
+        "endpoint": "进展",
+        "published": [
+          "-1.348",
+          "0.405",
+          "0.260",
+          "0.117",
+          "0.574"
+        ],
+        "exp_beta": 0.259759259994,
+        "exp_negative_beta": 3.84971838935,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "≥80",
+        "endpoint": "逆转",
+        "published": [
+          "-1.243",
+          "0.588",
+          "0.289",
+          "0.091",
+          "0.914"
+        ],
+        "exp_beta": 0.288517366213,
+        "exp_negative_beta": 3.46599587098,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "肥胖",
+        "endpoint": "进展",
+        "published": [
+          "-0.097",
+          "0.361",
+          "0.908",
+          "0.447",
+          "1.841"
+        ],
+        "exp_beta": 0.907556006133,
+        "exp_negative_beta": 1.10186037362,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "肥胖",
+        "endpoint": "逆转",
+        "published": [
+          "-1.442",
+          "0.582",
+          "0.236",
+          "0.075",
+          "0.740"
+        ],
+        "exp_beta": 0.236454376705,
+        "exp_negative_beta": 4.22914565565,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "超重",
+        "endpoint": "进展",
+        "published": [
+          "0.391",
+          "0.333",
+          "1.479",
+          "0.769",
+          "2.843"
+        ],
+        "exp_beta": 1.47845851341,
+        "exp_negative_beta": 0.676380156039,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "超重",
+        "endpoint": "逆转",
+        "published": [
+          "-0.428",
+          "0.452",
+          "0.652",
+          "0.269",
+          "1.579"
+        ],
+        "exp_beta": 0.651811414799,
+        "exp_negative_beta": 1.53418608097,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "矫正听力：正常",
+        "endpoint": "进展",
+        "published": [
+          "0.390",
+          "0.470",
+          "0.677",
+          "0.270",
+          "1.699"
+        ],
+        "exp_beta": 1.47698079388,
+        "exp_negative_beta": 0.677056874498,
+        "exp_beta_matches_printed": false,
+        "exp_negative_beta_matches_printed": true,
+        "ordinary_lower_marginally_matches": false,
+        "ordinary_upper_marginally_matches": false
+      },
+      {
+        "term": "矫正听力：正常",
+        "endpoint": "逆转",
+        "published": [
+          "-21.148",
+          "0.001",
+          "6.543E-10",
+          "6.542E-10",
+          "6.544E-10"
+        ],
+        "exp_beta": 6.53943604396e-10,
+        "exp_negative_beta": 1529183852.06,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": false,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "卒中：有",
+        "endpoint": "进展",
+        "published": [
+          "1.063",
+          "0.382",
+          "2.896",
+          "1.370",
+          "6.122"
+        ],
+        "exp_beta": 2.8950431039,
+        "exp_negative_beta": 0.345418000392,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "卒中：有",
+        "endpoint": "逆转",
+        "published": [
+          "-0.152",
+          "0.617",
+          "0.859",
+          "0.256",
+          "2.879"
+        ],
+        "exp_beta": 0.858988280741,
+        "exp_negative_beta": 1.16416023643,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "大便失禁：有",
+        "endpoint": "进展",
+        "published": [
+          "1.880",
+          "0.663",
+          "6.556",
+          "1.787",
+          "24.047"
+        ],
+        "exp_beta": 6.55350486219,
+        "exp_negative_beta": 0.152590105757,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "大便失禁：有",
+        "endpoint": "逆转",
+        "published": [
+          "1.241",
+          "1.073",
+          "3.458",
+          "0.423",
+          "28.293"
+        ],
+        "exp_beta": 3.45907080661,
+        "exp_negative_beta": 0.289094978365,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "自报认知障碍：有",
+        "endpoint": "进展",
+        "published": [
+          "-1.222",
+          "0.382",
+          "0.295",
+          "0.139",
+          "0.623"
+        ],
+        "exp_beta": 0.294640296657,
+        "exp_negative_beta": 3.39396888798,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "自报认知障碍：有",
+        "endpoint": "逆转",
+        "published": [
+          "-1.241",
+          "0.491",
+          "0.289",
+          "0.111",
+          "0.757"
+        ],
+        "exp_beta": 0.289094978365,
+        "exp_negative_beta": 3.45907080661,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "CDR得分",
+        "endpoint": "进展",
+        "published": [
+          "-1.514",
+          "0.444",
+          "0.220",
+          "0.092",
+          "0.525"
+        ],
+        "exp_beta": 0.220028102973,
+        "exp_negative_beta": 4.54487397967,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "CDR得分",
+        "endpoint": "逆转",
+        "published": [
+          "-4.203",
+          "0.912",
+          "0.015",
+          "0.003",
+          "0.089"
+        ],
+        "exp_beta": 0.0149506575027,
+        "exp_negative_beta": 66.8866904229,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "FAQ得分",
+        "endpoint": "进展",
+        "published": [
+          "0.047",
+          "0.022",
+          "1.048",
+          "1.003",
+          "1.095"
+        ],
+        "exp_beta": 1.04812200908,
+        "exp_negative_beta": 0.95408739759,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "FAQ得分",
+        "endpoint": "逆转",
+        "published": [
+          "-0.082",
+          "0.051",
+          "0.921",
+          "0.834",
+          "1.017"
+        ],
+        "exp_beta": 0.921271958696,
+        "exp_negative_beta": 1.08545580983,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "MMSE得分",
+        "endpoint": "进展",
+        "published": [
+          "-0.043",
+          "0.041",
+          "0.958",
+          "0.885",
+          "1.038"
+        ],
+        "exp_beta": 0.957911390067,
+        "exp_negative_beta": 1.04393789485,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "MMSE得分",
+        "endpoint": "逆转",
+        "published": [
+          "0.535",
+          "0.091",
+          "1.708",
+          "1.428",
+          "2.043"
+        ],
+        "exp_beta": 1.70744824225,
+        "exp_negative_beta": 0.585669290145,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "动物命名正确数",
+        "endpoint": "进展",
+        "published": [
+          "-0.055",
+          "0.032",
+          "0.946",
+          "0.888",
+          "1.008"
+        ],
+        "exp_beta": 0.946485147953,
+        "exp_negative_beta": 1.05654061468,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      },
+      {
+        "term": "动物命名正确数",
+        "endpoint": "逆转",
+        "published": [
+          "0.130",
+          "0.043",
+          "1.139",
+          "1.046",
+          "1.240"
+        ],
+        "exp_beta": 1.13882838332,
+        "exp_negative_beta": 0.878095430921,
+        "exp_beta_matches_printed": true,
+        "exp_negative_beta_matches_printed": false,
+        "ordinary_lower_marginally_matches": true,
+        "ordinary_upper_marginally_matches": true
+      }
+    ],
+    "exp_beta_compatible_count": 23,
+    "printed_CDR_one_point_decrease_progression_OR": 4.5454545455,
+    "printed_CDR_one_point_decrease_progression_CI": [
+      1.9047619048,
+      10.8695652174
+    ],
+    "hearing_progression_negative_beta_WaldCI": [
+      0.2695010284,
+      1.7009434585
+    ],
+    "hearing_reversion_SE_implied_by_printed_CI_span": 7.79785206935e-05
+  },
+  "Table2_positive_controls": {
+    "年龄": {
+      "published_chi2_P": [
+        "12.626",
+        ".013"
+      ],
+      "n": 397,
+      "df": 4,
+      "counts": [
+        [
+          35,
+          49,
+          40
+        ],
+        [
+          26,
+          71,
+          80
+        ],
+        [
+          25,
+          42,
+          29
+        ]
+      ],
+      "computed_chi2": 12.626300254,
+      "computed_P": 0.0132537332,
+      "chi2_matches_three_places": true,
+      "p_matches": true
+    },
+    "性别": {
+      "published_chi2_P": [
+        "7.084",
+        ".029"
+      ],
+      "n": 397,
+      "df": 2,
+      "counts": [
+        [
+          72,
+          52
+        ],
+        [
+          83,
+          94
+        ],
+        [
+          39,
+          57
+        ]
+      ],
+      "computed_chi2": 7.0840327414,
+      "computed_P": 0.0289548844,
+      "chi2_matches_three_places": true,
+      "p_matches": true
+    },
+    "受教育年限": {
+      "published_chi2_P": [
+        "15.802",
+        ".003"
+      ],
+      "n": 397,
+      "df": 4,
+      "counts": [
+        [
+          22,
+          51,
+          51
+        ],
+        [
+          47,
+          68,
+          62
+        ],
+        [
+          37,
+          39,
+          20
+        ]
+      ],
+      "computed_chi2": 15.8016436381,
+      "computed_P": 0.00329721137,
+      "chi2_matches_three_places": true,
+      "p_matches": true
+    },
+    "婚姻状况": {
+      "published_chi2_P": [
+        "6.588",
+        ".037"
+      ],
+      "n": 397,
+      "df": 2,
+      "counts": [
+        [
+          60,
+          64
+        ],
+        [
+          60,
+          117
+        ],
+        [
+          36,
+          60
+        ]
+      ],
+      "computed_chi2": 6.5879732139,
+      "computed_P": 0.0371056286,
+      "chi2_matches_three_places": true,
+      "p_matches": true
+    },
+    "听力未矫正": {
+      "published_chi2_P": [
+        "2.881",
+        ".237"
+      ],
+      "n": 397,
+      "df": 2,
+      "counts": [
+        [
+          89,
+          35
+        ],
+        [
+          113,
+          64
+        ],
+        [
+          69,
+          27
+        ]
+      ],
+      "computed_chi2": 2.8806857935,
+      "computed_P": 0.236846531,
+      "chi2_matches_three_places": true,
+      "p_matches": true
+    },
+    "佩戴助听器": {
+      "published_chi2_P": [
+        "1.366",
+        ".505"
+      ],
+      "n": 397,
+      "df": 2,
+      "counts": [
+        [
+          22,
+          102
+        ],
+        [
+          41,
+          136
+        ],
+        [
+          19,
+          77
+        ]
+      ],
+      "computed_chi2": 1.3655169718,
+      "computed_P": 0.505221422,
+      "chi2_matches_three_places": true,
+      "p_matches": true
+    },
+    "矫正听力": {
+      "published_chi2_P": [
+        "21.143",
+        "<.001"
+      ],
+      "n": 393,
+      "df": 2,
+      "counts": [
+        [
+          120,
+          0
+        ],
+        [
+          150,
+          27
+        ],
+        [
+          88,
+          8
+        ]
+      ],
+      "computed_chi2": 20.5635640564,
+      "computed_P": 3.42514373e-05,
+      "chi2_matches_three_places": false,
+      "p_matches": true
+    },
+    "卒中": {
+      "published_chi2_P": [
+        "17.686",
+        "<.001"
+      ],
+      "n": 397,
+      "df": 2,
+      "counts": [
+        [
+          9,
+          115
+        ],
+        [
+          20,
+          157
+        ],
+        [
+          25,
+          71
+        ]
+      ],
+      "computed_chi2": 17.6860521336,
+      "computed_P": 0.000144385166,
+      "chi2_matches_three_places": true,
+      "p_matches": true
+    },
+    "他人报告认知障碍": {
+      "published_chi2_P": [
+        "116.166",
+        "<.001"
+      ],
+      "n": 397,
+      "df": 2,
+      "counts": [
+        [
+          43,
+          81
+        ],
+        [
+          160,
+          17
+        ],
+        [
+          78,
+          18
+        ]
+      ],
+      "computed_chi2": 116.1655700133,
+      "computed_P": 5.95616854e-26,
+      "chi2_matches_three_places": true,
+      "p_matches": true
+    }
+  }
+}
