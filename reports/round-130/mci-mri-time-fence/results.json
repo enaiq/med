@@ -1,0 +1,936 @@
+{
+  "Deng_test_set_threshold_rounding_controls": {
+    "TabPFN_T4_minus_T3_TP_TN": [
+      2,
+      -5
+    ],
+    "direct_vs_staged_TabPFN_T4_ACC": {
+      "gap_to_breakpoint": 4.201680672268908e-06,
+      "input": 0.7394957983193278,
+      "rounded_4_then_3": ".740",
+      "rounded_direct_to_3": ".739"
+    },
+    "n": [
+      60,
+      59
+    ],
+    "reported_T4_thresholds_LR_and_TabPFN": [
+      0.258,
+      0.353
+    ],
+    "rows": [
+      {
+        "AUC_half_win_count_times_two": [
+          5618,
+          5619,
+          5620,
+          5621,
+          5622,
+          5623,
+          5624,
+          5625
+        ],
+        "TP_FN_TN_FP": [
+          48,
+          12,
+          44,
+          15
+        ],
+        "fraction_Accuracy": "92/119",
+        "match_ACC_Se_Sp_PPV_FPR_FNR": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "name": "T3_SVM",
+        "printed_ACC_Se_Sp_PPV_FPR_FNR_AUC": [
+          ".773",
+          ".800",
+          ".746",
+          ".762",
+          ".254",
+          ".200",
+          ".794"
+        ]
+      },
+      {
+        "AUC_half_win_count_times_two": [
+          5661,
+          5662,
+          5663,
+          5664,
+          5665,
+          5666,
+          5667
+        ],
+        "TP_FN_TN_FP": [
+          40,
+          20,
+          42,
+          17
+        ],
+        "fraction_Accuracy": "82/119",
+        "match_ACC_Se_Sp_PPV_FPR_FNR": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "name": "T3_XGBoost",
+        "printed_ACC_Se_Sp_PPV_FPR_FNR_AUC": [
+          ".689",
+          ".667",
+          ".712",
+          ".702",
+          ".288",
+          ".333",
+          ".800"
+        ]
+      },
+      {
+        "AUC_half_win_count_times_two": [
+          5463,
+          5464,
+          5465,
+          5466,
+          5467,
+          5468,
+          5469
+        ],
+        "TP_FN_TN_FP": [
+          40,
+          20,
+          44,
+          15
+        ],
+        "fraction_Accuracy": "12/17",
+        "match_ACC_Se_Sp_PPV_FPR_FNR": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "name": "T3_LightGBM",
+        "printed_ACC_Se_Sp_PPV_FPR_FNR_AUC": [
+          ".706",
+          ".667",
+          ".746",
+          ".727",
+          ".254",
+          ".333",
+          ".772"
+        ]
+      },
+      {
+        "AUC_half_win_count_times_two": [
+          5824,
+          5825,
+          5826,
+          5827,
+          5828,
+          5829,
+          5830
+        ],
+        "TP_FN_TN_FP": [
+          48,
+          12,
+          43,
+          16
+        ],
+        "fraction_Accuracy": "13/17",
+        "match_ACC_Se_Sp_PPV_FPR_FNR": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "name": "T3_TabPFN",
+        "printed_ACC_Se_Sp_PPV_FPR_FNR_AUC": [
+          ".765",
+          ".800",
+          ".729",
+          ".750",
+          ".271",
+          ".200",
+          ".823"
+        ]
+      },
+      {
+        "AUC_half_win_count_times_two": [
+          5767,
+          5768,
+          5769,
+          5770,
+          5771,
+          5772,
+          5773
+        ],
+        "TP_FN_TN_FP": [
+          52,
+          8,
+          35,
+          24
+        ],
+        "fraction_Accuracy": "87/119",
+        "match_ACC_Se_Sp_PPV_FPR_FNR": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "name": "T4_LR_LASSO",
+        "printed_ACC_Se_Sp_PPV_FPR_FNR_AUC": [
+          ".731",
+          ".867",
+          ".593",
+          ".684",
+          ".407",
+          ".133",
+          ".815"
+        ]
+      },
+      {
+        "AUC_half_win_count_times_two": [
+          5824,
+          5825,
+          5826,
+          5827,
+          5828,
+          5829,
+          5830
+        ],
+        "TP_FN_TN_FP": [
+          50,
+          10,
+          38,
+          21
+        ],
+        "fraction_Accuracy": "88/119",
+        "match_ACC_Se_Sp_PPV_FPR_FNR": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "name": "T4_TabPFN",
+        "printed_ACC_Se_Sp_PPV_FPR_FNR_AUC": [
+          ".740",
+          ".833",
+          ".644",
+          ".704",
+          ".356",
+          ".167",
+          ".823"
+        ]
+      }
+    ]
+  },
+  "Hong_Table4_and_Table6_BH_reference": {
+    "AI_group": {
+      "BH_all_printed_roundings_witness_input": [
+        0.58,
+        2.245,
+        3.138,
+        3.168,
+        0.807,
+        1.403
+      ],
+      "BH_all_printed_roundings_witness_output": [
+        0.559898366565402,
+        0.21185508074709072,
+        0.13010835036331472,
+        0.13010835036331472,
+        0.5354335731435258,
+        0.36878742244089724
+      ],
+      "BH_at_printed_F": [
+        0.559898366565402,
+        0.21185508074709072,
+        0.13010835036331472,
+        0.13010835036331472,
+        0.5354335731435258,
+        0.36878742244089724
+      ],
+      "match_at_center": 6,
+      "numerator_df": 2,
+      "printed_F": [
+        0.58,
+        2.245,
+        3.138,
+        3.168,
+        0.807,
+        1.403
+      ],
+      "printed_P": [
+        ".560",
+        ".212",
+        ".130",
+        ".130",
+        ".535",
+        ".369"
+      ]
+    },
+    "AI_interaction": {
+      "BH_all_printed_roundings_witness_input": [
+        4.257,
+        0.406,
+        0.959,
+        0.712,
+        0.568,
+        2.516
+      ],
+      "BH_all_printed_roundings_witness_output": [
+        0.08498839758812012,
+        0.6663101674248864,
+        0.6663101674248864,
+        0.6663101674248864,
+        0.6663101674248864,
+        0.24234626913743784
+      ],
+      "BH_at_printed_F": [
+        0.08498839758812012,
+        0.6663101674248864,
+        0.6663101674248864,
+        0.6663101674248864,
+        0.6663101674248864,
+        0.24234626913743784
+      ],
+      "match_at_center": 6,
+      "numerator_df": 2,
+      "printed_F": [
+        4.257,
+        0.406,
+        0.959,
+        0.712,
+        0.568,
+        2.516
+      ],
+      "printed_P": [
+        ".085",
+        ".666",
+        ".666",
+        ".666",
+        ".666",
+        ".242"
+      ]
+    },
+    "AI_time": {
+      "BH_all_printed_roundings_witness_input": [
+        1.857,
+        2.405,
+        1.355,
+        2.821,
+        5.554,
+        4.393
+      ],
+      "BH_all_printed_roundings_witness_output": [
+        0.20756573150924904,
+        0.18142218646896865,
+        0.2444059084253034,
+        0.18142218646896865,
+        0.10826028631967681,
+        0.10826028631967681
+      ],
+      "BH_at_printed_F": [
+        0.20756573150924904,
+        0.18142218646896865,
+        0.2444059084253034,
+        0.18142218646896865,
+        0.10826028631967681,
+        0.10826028631967681
+      ],
+      "match_at_center": 6,
+      "numerator_df": 1,
+      "printed_F": [
+        1.857,
+        2.405,
+        1.355,
+        2.821,
+        5.554,
+        4.393
+      ],
+      "printed_P": [
+        ".208",
+        ".181",
+        ".244",
+        ".181",
+        ".108",
+        ".108"
+      ]
+    },
+    "group": {
+      "BH_all_printed_roundings_witness_input": [
+        4.39,
+        1.038,
+        0.878,
+        1.875,
+        0.963,
+        1.339,
+        2.945,
+        0.562,
+        1.49,
+        1.875,
+        0.901,
+        1.094
+      ],
+      "BH_all_printed_roundings_witness_output": [
+        0.14880875064532087,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.31561235889764305,
+        0.5700677873780134,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146
+      ],
+      "BH_at_printed_F": [
+        0.14880875064532087,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.31561235889764305,
+        0.5700677873780134,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146,
+        0.4533963355899146
+      ],
+      "match_at_center": 12,
+      "numerator_df": 2,
+      "printed_F": [
+        4.39,
+        1.038,
+        0.878,
+        1.875,
+        0.963,
+        1.339,
+        2.945,
+        0.562,
+        1.49,
+        1.875,
+        0.901,
+        1.094
+      ],
+      "printed_P": [
+        ".149",
+        ".453",
+        ".453",
+        ".453",
+        ".453",
+        ".453",
+        ".316",
+        ".570",
+        ".453",
+        ".453",
+        ".453",
+        ".453"
+      ]
+    },
+    "interaction": {
+      "BH_all_printed_roundings_witness_input": [
+        7.474,
+        2.442,
+        5.256,
+        4.293,
+        3.555,
+        1.64,
+        2.148,
+        1.3234,
+        4.407,
+        1.842,
+        2.415,
+        0.633
+      ],
+      "BH_all_printed_roundings_witness_output": [
+        0.006811837644520365,
+        0.15320115243729118,
+        0.03129676533293907,
+        0.04099161639603225,
+        0.06859529979907489,
+        0.2327760507490703,
+        0.17507603881912406,
+        0.29043118279940067,
+        0.04099161639603225,
+        0.21133347823721108,
+        0.15320115243729118,
+        0.5309964198721143
+      ],
+      "BH_at_printed_F": [
+        0.006811837644520365,
+        0.15320115243729118,
+        0.03129676533293907,
+        0.04099161639603225,
+        0.06859529979907489,
+        0.2327760507490703,
+        0.17507603881912406,
+        0.2905473785101133,
+        0.04099161639603225,
+        0.21133347823721108,
+        0.15320115243729118,
+        0.5309964198721143
+      ],
+      "match_at_center": 11,
+      "numerator_df": 2,
+      "printed_F": [
+        7.474,
+        2.442,
+        5.256,
+        4.293,
+        3.555,
+        1.64,
+        2.148,
+        1.323,
+        4.407,
+        1.842,
+        2.415,
+        0.633
+      ],
+      "printed_P": [
+        ".007",
+        ".153",
+        ".031",
+        ".041",
+        ".069",
+        ".233",
+        ".175",
+        ".290",
+        ".041",
+        ".211",
+        ".153",
+        ".531"
+      ]
+    },
+    "time": {
+      "BH_all_printed_roundings_witness_input": [
+        22.504,
+        15.395,
+        23.45,
+        17.35,
+        15.877,
+        4.719,
+        52.747,
+        5.411,
+        20.836,
+        6.753,
+        1.535,
+        0.0084
+      ],
+      "BH_all_printed_roundings_witness_output": [
+        8.388258553696756e-06,
+        0.00014951789555803975,
+        7.692163412920921e-06,
+        7.461558487718553e-05,
+        0.00013519043084046767,
+        0.03579730391742169,
+        4.552829003708103e-12,
+        0.026680333192650618,
+        1.5010082864850375e-05,
+        0.014038528718101302,
+        0.23494208971043012,
+        0.9269749214770503
+      ],
+      "BH_at_printed_F": [
+        8.388258553696756e-06,
+        0.00014951789555803975,
+        7.692163412920921e-06,
+        7.461558487718553e-05,
+        0.00013519043084046767,
+        0.03579730391742169,
+        4.552829003708103e-12,
+        0.026680333192650618,
+        1.5010082864850375e-05,
+        0.014038528718101302,
+        0.23494208971043012,
+        0.9287300745648026
+      ],
+      "match_at_center": 11,
+      "numerator_df": 1,
+      "printed_F": [
+        22.504,
+        15.395,
+        23.45,
+        17.35,
+        15.877,
+        4.719,
+        52.747,
+        5.411,
+        20.836,
+        6.753,
+        1.535,
+        0.008
+      ],
+      "printed_P": [
+        "<.001",
+        "<.001",
+        "<.001",
+        "<.001",
+        "<.001",
+        ".036",
+        "<.001",
+        ".027",
+        "<.001",
+        ".014",
+        ".235",
+        ".927"
+      ]
+    }
+  },
+  "Hong_Table7": {
+    "LOO_if_pooled_on_38_subjects_half_wins_twice": 366,
+    "all_rows": [
+      {
+        "J": 0.5378151260504201,
+        "TN": 14,
+        "TP": 15,
+        "auc_half_wins_twice_candidates": [
+          596
+        ],
+        "feature": "combined",
+        "printed_AUC_Se_Sp_Youden": [
+          ".835",
+          ".714",
+          ".824",
+          ".538"
+        ]
+      },
+      {
+        "J": 0.38375350140056025,
+        "TN": 13,
+        "TP": 13,
+        "auc_half_wins_twice_candidates": [
+          474
+        ],
+        "feature": "entorhinal_L",
+        "printed_AUC_Se_Sp_Youden": [
+          ".664",
+          ".619",
+          ".765",
+          ".384"
+        ]
+      },
+      {
+        "J": 0.4677871148459384,
+        "TN": 12,
+        "TP": 16,
+        "auc_half_wins_twice_candidates": [
+          514
+        ],
+        "feature": "entorhinal_R",
+        "printed_AUC_Se_Sp_Youden": [
+          ".720",
+          ".762",
+          ".706",
+          ".468"
+        ]
+      },
+      {
+        "J": 0.19607843137254902,
+        "TN": 9,
+        "TP": 14,
+        "auc_half_wins_twice_candidates": [
+          372
+        ],
+        "feature": "entorhinal_AI",
+        "printed_AUC_Se_Sp_Youden": [
+          ".521",
+          ".667",
+          ".529",
+          ".196"
+        ]
+      },
+      {
+        "J": 0.3473389355742297,
+        "TN": 14,
+        "TP": 11,
+        "auc_half_wins_twice_candidates": [
+          420
+        ],
+        "feature": "parahippocampal_L",
+        "printed_AUC_Se_Sp_Youden": [
+          ".588",
+          ".524",
+          ".824",
+          ".347"
+        ]
+      },
+      {
+        "J": 0.12324929971988796,
+        "TN": 11,
+        "TP": 10,
+        "auc_half_wins_twice_candidates": [
+          362
+        ],
+        "feature": "parahippocampal_R",
+        "printed_AUC_Se_Sp_Youden": [
+          ".507",
+          ".476",
+          ".647",
+          ".123"
+        ]
+      },
+      {
+        "J": 0.26330532212885155,
+        "TN": 15,
+        "TP": 8,
+        "auc_half_wins_twice_candidates": [
+          436
+        ],
+        "feature": "parahippocampal_AI",
+        "printed_AUC_Se_Sp_Youden": [
+          ".611",
+          ".381",
+          ".882",
+          ".263"
+        ]
+      },
+      {
+        "J": 0.26330532212885155,
+        "TN": 15,
+        "TP": 8,
+        "auc_half_wins_twice_candidates": [
+          384
+        ],
+        "feature": "superior_temporal_L",
+        "printed_AUC_Se_Sp_Youden": [
+          ".538",
+          ".381",
+          ".882",
+          ".263"
+        ]
+      },
+      {
+        "J": 0.226890756302521,
+        "TN": 16,
+        "TP": 6,
+        "auc_half_wins_twice_candidates": [
+          380
+        ],
+        "feature": "superior_temporal_R",
+        "printed_AUC_Se_Sp_Youden": [
+          ".532",
+          ".286",
+          ".941",
+          ".227"
+        ]
+      },
+      {
+        "J": 0.18207282913165265,
+        "TN": 12,
+        "TP": 10,
+        "auc_half_wins_twice_candidates": [
+          372
+        ],
+        "feature": "superior_temporal_AI",
+        "printed_AUC_Se_Sp_Youden": [
+          ".521",
+          ".476",
+          ".706",
+          ".182"
+        ]
+      },
+      {
+        "J": 0.32212885154061627,
+        "TN": 16,
+        "TP": 8,
+        "auc_half_wins_twice_candidates": [
+          436
+        ],
+        "feature": "middle_temporal_L",
+        "printed_AUC_Se_Sp_Youden": [
+          ".611",
+          ".381",
+          ".941",
+          ".322"
+        ]
+      },
+      {
+        "J": 0.226890756302521,
+        "TN": 16,
+        "TP": 6,
+        "auc_half_wins_twice_candidates": [
+          370
+        ],
+        "feature": "middle_temporal_R",
+        "printed_AUC_Se_Sp_Youden": [
+          ".518",
+          ".286",
+          ".941",
+          ".227"
+        ]
+      },
+      {
+        "J": 0.32492997198879553,
+        "TN": 12,
+        "TP": 13,
+        "auc_half_wins_twice_candidates": [
+          450
+        ],
+        "feature": "middle_temporal_AI",
+        "printed_AUC_Se_Sp_Youden": [
+          ".630",
+          ".619",
+          ".706",
+          ".325"
+        ]
+      },
+      {
+        "J": 0.1792717086834734,
+        "TN": 16,
+        "TP": 5,
+        "auc_half_wins_twice_candidates": [
+          382
+        ],
+        "feature": "inferior_temporal_L",
+        "printed_AUC_Se_Sp_Youden": [
+          ".535",
+          ".238",
+          ".941",
+          ".179"
+        ]
+      },
+      {
+        "J": 0.24369747899159663,
+        "TN": 9,
+        "TP": 15,
+        "auc_half_wins_twice_candidates": [
+          368
+        ],
+        "feature": "inferior_temporal_R",
+        "printed_AUC_Se_Sp_Youden": [
+          ".515",
+          ".714",
+          ".529",
+          ".244"
+        ]
+      },
+      {
+        "J": 0.3585434173669468,
+        "TN": 15,
+        "TP": 10,
+        "auc_half_wins_twice_candidates": [
+          428
+        ],
+        "feature": "inferior_temporal_AI",
+        "printed_AUC_Se_Sp_Youden": [
+          ".599",
+          ".476",
+          ".882",
+          ".359"
+        ]
+      },
+      {
+        "J": 0.22969187675070027,
+        "TN": 12,
+        "TP": 11,
+        "auc_half_wins_twice_candidates": [
+          398
+        ],
+        "feature": "transverse_temporal_L",
+        "printed_AUC_Se_Sp_Youden": [
+          ".557",
+          ".524",
+          ".706",
+          ".230"
+        ]
+      },
+      {
+        "J": 0.1792717086834734,
+        "TN": 16,
+        "TP": 5,
+        "auc_half_wins_twice_candidates": [
+          370
+        ],
+        "feature": "transverse_temporal_R",
+        "printed_AUC_Se_Sp_Youden": [
+          ".518",
+          ".238",
+          ".941",
+          ".179"
+        ]
+      },
+      {
+        "J": 0.24649859943977592,
+        "TN": 5,
+        "TP": 20,
+        "auc_half_wins_twice_candidates": [
+          410
+        ],
+        "feature": "transverse_temporal_AI",
+        "printed_AUC_Se_Sp_Youden": [
+          ".574",
+          ".952",
+          ".294",
+          ".246"
+        ]
+      }
+    ],
+    "apparent_AUC": 0.834733893557423,
+    "apparent_half_wins_twice": 596,
+    "cases": 21,
+    "controls": 17,
+    "gap_apparent_minus_LOO": 0.32212885154061627,
+    "loo_pooled_AUC": 0.5126050420168067,
+    "paper_bootstrap_corrected_numeric_not_an_integer_target": 0.697
+  },
+  "Hong_matching": {
+    "all_dropped_anchors_n_upper_bound": 3,
+    "min_extra_female_anchors_if_earlier_controls_retained": 3,
+    "minimum_female_anchors_at_cap3": 6,
+    "minimum_female_outside_stated_capacity": 7,
+    "normal_sex_capacity_if_strict_1to3_on_final_anchors": [
+      42,
+      9
+    ],
+    "paper_APOE_Pearson_control": {
+      "chi2": 7.154759046475736,
+      "p": 0.027948841668204386
+    },
+    "paper_sex_Pearson_control": {
+      "chi2": 1.6203671944968465,
+      "p": 0.44477639900321153
+    },
+    "prefilter_normal_stable_progress": [
+      106,
+      20,
+      24
+    ],
+    "retained_male_female": [
+      [
+        33,
+        16
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        16,
+        5
+      ]
+    ],
+    "retained_normal_stable_progress": [
+      49,
+      17,
+      21
+    ]
+  }
+}
