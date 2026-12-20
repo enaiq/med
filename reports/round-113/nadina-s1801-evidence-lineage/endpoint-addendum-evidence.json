@@ -1,0 +1,223 @@
+{
+  "checked_utc": "2026-12-20",
+  "scope": "美国团队美国期刊述评，为R113国内报告的独立传播对照；只用公开聚合和曲线风险表。",
+  "sources": {
+    "wilson_accepted": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13343491/",
+      "doi": "10.1016/j.amjsurg.2025.116207",
+      "locator": "正文引用5之NADINA，引用6之NCT02519322；表1 Intervention / Event-free survival 两行；作者机构 University of Michigan"
+    },
+    "wilson_journal": {
+      "url": "https://www.americanjournalofsurgery.com/article/S0002-9610%2825%2900029-7/fulltext",
+      "locator": "书目、期刊类别 My Thoughts / My Surgical Practice，卷244 116207，2025年6月"
+    },
+    "wilson_pubmed": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39863477/",
+      "locator": "期刊国家、在线发表2025-01-21、机构"
+    },
+    "nadina": {
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2402604",
+      "locator": "印1696 Abstract，1697 Trial Design and Treatment，1699–1701 ITT；1702 表2和病理分层 RFS，1703–1704 图表",
+      "sha256_published_version": "e8d07bfa7693b127fda9bb9b6735ddd238403bc0ed58a892e1d752aee28c7919"
+    },
+    "nadina_register": {
+      "url": "https://clinicaltrials.gov/study/NCT04949113",
+      "locator": "Study Design / Arms"
+    },
+    "nadina_lba2": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2024.42.17_suppl.LBA2",
+      "locator": "2024 ASCO Results，2024-01-12"
+    },
+    "nadina_lba57": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2825%2904839-2/fulltext",
+      "doi": "10.1016/j.annonc.2025.09.069",
+      "locator": "2025 ESMO Results，2025-04-14"
+    },
+    "amaria": {
+      "url": "https://www.nature.com/articles/s41586-022-05368-8",
+      "locator": "Clinical activity、Fig. 3a/c、Extended Data Figs. 1, 2a/b、Methods Statistical analyses",
+      "figure3_public_lw685_sha256": "19e3d5b5b222fa2a81c25ef45a7712d2c67aefbf825bc4a19174a5dc14c17d93"
+    },
+    "amaria_register": {
+      "url": "https://clinicaltrials.gov/study/NCT02519322",
+      "locator": "Study Plan / Arms"
+    },
+    "s1801": {
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2211437",
+      "locator": "Efficacy/Figure 1"
+    }
+  },
+  "nadina": {
+    "interim_cut": "2024-01-12",
+    "twelve_month_efs_KM_percent": [
+      83.7,
+      57.2
+    ],
+    "CI_99_9": [
+      [
+        73.8,
+        94.8
+      ],
+      [
+        45.1,
+        72.7
+      ]
+    ],
+    "wilson_12mo_EFS_percent": [
+      73.8,
+      57.2
+    ],
+    "randomized": [
+      212,
+      211
+    ],
+    "surgical_pathology_denominator": 198,
+    "local_pCR_near_pCR_MPR": [
+      97,
+      23,
+      120
+    ],
+    "central_pCR_near_pCR_MPR": [
+      100,
+      25,
+      125
+    ],
+    "central_RFS_path_layers": [
+      125,
+      17,
+      56
+    ],
+    "central_RFS_12mo_percent": [
+      95.1,
+      76.1,
+      57
+    ],
+    "wilson_EFS_12mo_table_percent": [
+      95,
+      76,
+      57
+    ],
+    "later_cut": "2025-04-14",
+    "later_EFS_24mo_percent": [
+      77.3,
+      55.7
+    ],
+    "later_HR": 0.4,
+    "later_CI_95": [
+      0.28,
+      0.57
+    ]
+  },
+  "amaria": {
+    "pCR_near_pCR_pPR_pNR": [
+      17,
+      2,
+      2,
+      8
+    ],
+    "all_systemically_treated": 30,
+    "landmark_RFS": {
+      "any_response": [
+        100,
+        92
+      ],
+      "none": [
+        88,
+        55
+      ],
+      "pCR": [
+        100,
+        91
+      ],
+      "not_pCR": [
+        92,
+        69
+      ]
+    },
+    "all_30_landmark_EFS": [
+      90,
+      81
+    ],
+    "paper_logrank_p_any_vs_none": 0.005,
+    "paper_logrank_p_pCR_vs_not": 0.1,
+    "fig3c_risk_row_at_0_5_10_15_20_25_30_35": {
+      "any_response": [
+        21,
+        21,
+        19,
+        16,
+        12,
+        7,
+        1,
+        0
+      ],
+      "none": [
+        8,
+        7,
+        7,
+        5,
+        5,
+        1,
+        0,
+        0
+      ]
+    },
+    "approx_fig3c_failure_step_months": [
+      0.8,
+      13.1,
+      16.3,
+      22.2,
+      25.7
+    ],
+    "coarse_risk_intervals_before_five_failure_steps": {
+      "any_response": [
+        [
+          21,
+          21
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "none": [
+        8,
+        6,
+        5,
+        4,
+        1
+      ],
+      "event_in_any_response": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "step_level_pos_before_after": [
+      1,
+      0.9231
+    ],
+    "step_level_neg_progression": [
+      1,
+      0.875,
+      0.7292,
+      0.5469,
+      0
+    ]
+  },
+  "limitations": "病例级数据与正式试验脚本均未用；图版复算是每阶单一事件的条件相容性检查，不是原试验复现。作者稿所见正文和正式书目分列。"
+}

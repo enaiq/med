@@ -10,6 +10,7 @@
 | [黑色素瘤新辅助免疫：S1801 与 NADINA](nadina-s1801-evidence-lineage/report-zh.md) | 国内转引把另一个 37 人回顾队列标成 S1801；原始材料仅沿用该试验的 EFS 定义。 |
 | [局限性前列腺癌放疗：剂量试验和 PACE-B](prostate-radiotherapy-evidence-lineage/report-zh.md) | 荷兰试验 664 人被列为 843；国内转引的 PACE-B 两臂方向互换。 |
 | [十二指肠间质瘤：术式结局和随访起点](duodenal-gist-survival-clock/report-zh.md) | 摘要两格互换后最大图文差从 8.406 降为 0.218 个百分点；表3系数与 HR 方向相反。 |
+| [补核：NADINA 点估计与术后分流](nadina-s1801-evidence-lineage/endpoint-addendum-zh.md) | 美国述评将 73.8% 区间下限用作点估计，术后分流阈值亦与原方案不同。 |
 
 ## 证据边界
 
