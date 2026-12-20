@@ -1,0 +1,109 @@
+{
+  "checked_utc": "2026-12-20",
+  "journal_sources": [
+    {
+      "id": "LIN2023",
+      "role": "主证：ROC几何、三指标及参考诊断",
+      "doi": "10.7655/NYDXBNS20230915",
+      "article_landing": "http://jnmu.njmu.edu.cn/zr/aumn/article/abstract/20230915",
+      "title": "基于T1WI增强影像组学在鉴别高级别胶质瘤复发与假性进展中的应用价值",
+      "version": "《南京医科大学学报（自然科学版）》2023;43(9):1279–1284",
+      "locators": [
+        "印页1279中英文摘要",
+        "印页1280 §1.1",
+        "印页1281 §§1.2.3–1.2.5",
+        "印页1281–1282 §2.3",
+        "印页1283 图3，原件第5页"
+      ],
+      "observations": [
+        {
+          "form": "正式HTML落地页",
+          "bytes": 54361,
+          "sha256": "e00eb3ecee0cd8640b3dad52ac1d35b16a51c24d1b4be8e8e4a1c5c75ab0a96a"
+        },
+        {
+          "form": "同一落地页列出的正式印版PDF",
+          "bytes": 1589802,
+          "sha256": "2131dcb7bbad6ac52f13125c54cc66cfc8af9c6febf330dca4dad7351ef8df53"
+        }
+      ]
+    },
+    {
+      "id": "HE2026",
+      "role": "同院后续论文：参考诊断、标签和印刷统计列",
+      "doi": "10.12015/issn.1674-8034.2026.02.010",
+      "article_landing": "https://www.med-sci.cn/cgzcx/articlexml.asp?doi=10.12015%2Fissn.1674-8034.2026.02.010&html=",
+      "title": "常规磁共振成像及灌注成像在鉴别脑胶质瘤术后复发与假性进展中的价值",
+      "version": "《磁共振成像》2026;17(2):66–72",
+      "locators": [
+        "引言及编号16书目",
+        "§1.1和§1.5",
+        "§2.1 图2/图3双语题注",
+        "§2.2 表3、表4和表5"
+      ],
+      "observations": [
+        {
+          "form": "中文期刊全文HTML",
+          "bytes": 96828,
+          "sha256": "42ebf9f09ad32ba2316bbbcee95c7e16945c4f9d064d367f81707ac6173e7d6a"
+        },
+        {
+          "form": "表3原件（仅版本指纹）",
+          "bytes": 199563,
+          "sha256": "fb7cd8bd95b0946c471748eba5b835c1d68e7ceae096023b33123575681b63f9"
+        },
+        {
+          "form": "表4原件（仅版本指纹）",
+          "bytes": 139192,
+          "sha256": "70bf6d9d496db1d8f2b6ab2c559852b777a6d3375dc785b9428bb3a01f3d0658"
+        },
+        {
+          "form": "表5原件（仅版本指纹）",
+          "bytes": 90222,
+          "sha256": "fa9ad5263a37a5c2d7766275b9f3e98f02b3a1f310be5ed8d3a2a7e612326689"
+        }
+      ]
+    },
+    {
+      "id": "QIN2025",
+      "role": "异机构同舍入AUC、不同ROC负对照及可闭合工作点正对照",
+      "doi": "10.3969/j.issn.1006-5725.2025.11.019",
+      "article_landing": "https://www.syyxzz.com/CN/10.3969/j.issn.1006-5725.2025.11.019",
+      "title": "多模态功能磁共振成像联合磁共振波谱对脑胶质瘤术后复发与假性进展鉴别诊断价值",
+      "version": "《实用医学杂志》2025;41(11):1736–1741",
+      "locators": [
+        "摘要",
+        "表1分级、表4建模",
+        "图2 验证ROC"
+      ],
+      "observations": [
+        {
+          "form": "正式HTML落地页",
+          "bytes": 92553,
+          "sha256": "fbc7711241e1e2734e052519e48a5cc865fb8cf65b09556514032bb51f05a9ec"
+        },
+        {
+          "form": "图2作者正式全尺寸图",
+          "width_px": 827,
+          "height_px": 827
+        }
+      ]
+    }
+  ],
+  "reference_standard": [
+    {
+      "doi": "10.1200/JCO.2009.26.3541",
+      "article_landing": "https://ascopubs.org/doi/10.1200/JCO.2009.26.3541",
+      "locator": "2010 original RANO-HGG"
+    },
+    {
+      "doi": "10.1200/JCO.23.01059",
+      "article_landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10860967/",
+      "locator": "RANO 2.0 Abstract/Results，首次放疗后MRI作为基线"
+    }
+  ],
+  "replay": {
+    "command": "python3 verify.py | diff -u results.json -",
+    "scope": "Published aggregate statistics and figure geometry; offline and standard library only."
+  }
+}
