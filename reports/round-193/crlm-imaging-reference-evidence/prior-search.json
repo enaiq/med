@@ -1,0 +1,95 @@
+{
+  "captured_utc": "2026-12-20",
+  "repository": {
+    "name": "enaiq/med",
+    "branch": "review/med-audits",
+    "fixed_commit": "09ec12276589a3e2ce1dfa845454ccc9447d4d42d4e013751196b235108fd13b",
+    "tracked_tree_count": 8753,
+    "tree_truncated": false,
+    "search_path_patterns": [
+      "crlm",
+      "liver",
+      "metasta",
+      "hepatic",
+      "rectal",
+      "colorectal",
+      "colon"
+    ],
+    "read_original_prior_reports": [
+      {
+        "path": "reports/round-107/colorectal-serrated-lineage/report-zh.md",
+        "headline": "# 结直肠锯齿状病变：上海效应量、无锡风险分层和芜湖组织计数",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-107/crlm-endpoints/report-zh.md",
+        "headline": "# 结直肠癌肝转移 CT：复发终点、测试分母与随访单位",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-129/crlm-perioperative-provenance/report-zh.md",
+        "headline": "# 结直肠癌肝转移随机证据核查：JCOG0603、EORTC 40983 与 New EPOC",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-156/hepatic-carcinosarcoma-denominator-lineage/report-zh.md",
+        "headline": "# 原发性肝癌肉瘤：文献计数、病理分项与预后模型分母复核",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-156/stage-ii-colon-adjuvant-model-lineage/report-zh.md",
+        "headline": "# 高危Ⅱ期结肠癌辅助治疗证据：人数、终点与经济模型",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-170/rectal-lateral-node-mri-evidence/report-zh.md",
+        "headline": "# 中低位直肠癌侧方淋巴结：两组四格、外验分母和指南解剖部位",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-45/foxc1-crlm-figure-and-expression-audit/report-zh.md",
+        "headline": "# 结肠癌肝转移模块：图 2A 的相关检验、图 7A 的组别和公开芯片记录",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-84/colorectal-surveillance-intensity/report-zh.md",
+        "headline": "# 结直肠癌术后随访证据：人群沿用、绝对效应与随机分母",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-172/lung-bone-metastasis-imaging-evidence/report-zh.md",
+        "headline": "# 肺癌骨转移影像：同病灶配对、原刊假阳性与联合判定分母",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-176/adrenal-metastasis-ct-polarity/report-zh.md",
+        "headline": "# 肾上腺转移与乏脂腺瘤：诊断四格、阳性方向及原刊用语",
+        "read_ok": true
+      },
+      {
+        "path": "reports/round-21/liver-surveillance-evidence/report-zh.md",
+        "headline": "# 中国人群肝癌筛查指南：死亡效果、比较人群与原始表格核查",
+        "read_ok": true
+      }
+    ],
+    "boundaries": "R45 原发结肠与肝转移公开芯片/图版；R107 2017母源与2024数据说明的肝内复发CT；R129 JCOG0603／EORTC40983／New EPOC围术期治疗；R84术后监测频次；R170盆腔结节；R21肝细胞癌人群筛查。分别核实所见锚点与字段；本轮限肝转移诊断/分期影像、读者或病灶统计。"
+  },
+  "public_index": {
+    "queries": [
+      "(\"10.13609/j.cnki.1000-0313.2020.05.013\" OR \"10.3389/fonc.2021.714948\" OR \"10.12015/issn.1674-8034.2021.10.029\") (site:pubpeer.com OR \"Blacklight\" OR \"Metascience Observatory\" OR \"Retraction Watch\" OR \"Evidence Guide\")",
+      "(\"10.1002/bjs.9465\" OR \"10.1186/s12876-019-1036-7\" OR \"10.1002/jmri.25852\") (site:pubpeer.com OR \"Blacklight\" OR \"Metascience Observatory\" OR \"Retraction Watch\" OR \"Evidence Guide\" OR \"erratum\" OR \"corrigendum\")",
+      "\"汤彪\" \"217\" \"224\" \"87.50%\" 勘误 复算 结直肠癌 肝转移",
+      "\"10.1007/s00330-013-2824-z\" histopathological colorectal liver metastases \"10 mm\" Scharitzer 3 readers"
+    ],
+    "checked_stable_fields": [
+      "Tang 224/217及大小分档",
+      "Zhou 6(58.3%)",
+      "Huang→Choi 81.2/82.1",
+      "Granata 89.8/489及引文[19–22]",
+      "Zech VALUE领域元数据及正式勘误"
+    ],
+    "found_known": "10.1002/bjs.9594 正式更正 VALUE 主文表4的‘Lower’栏为4/34；明确从本轮新证剥离。Granata 已引用的 Scharitzer 是另研究，由原刊作者摘要按实际病理子组复核。",
+    "result_for_other_fields": "所查公开索引命中原文、题录和转引；上述其余特定复算未找到先行披露。Blacklight、PubPeer、Metascience Observatory、Retraction Watch、Evidence Guide仅经公开索引针对所列标识查找，不能代表其完整收录或历史。"
+  },
+  "omitted_from_evidence": "汤等只采用正式已可读摘要，未复取不可达全文；Granata 只用已正常打开正式正文，不以不可达表3子页替代；另一随访论文触发验证、另一术前论文正文不可达，均未纳入或续取。无病例、临床图、操作、附件。"
+}

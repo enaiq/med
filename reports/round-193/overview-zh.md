@@ -9,6 +9,7 @@
 | [额颞叶变性前期诊断与失语随访](ftld-ppa-referral-and-progression-audit/report-zh.md) | 同摘要两项既往诊断率分别对应39和34；另核三亚型随访标签。 |
 | [CLEOPATRA 与 PUFFIN 终点和分母](cleopatra-puffin-endpoint-lineage/report-zh.md) | CSCO转引总生存置信上限改为同文另一臂数值；PUFFIN摘要和正文P相差十倍。 |
 | [中文版 EFCD：长沙两篇应用与引用年次](chinese-efcd-cohort-and-version-audit/report-zh.md) | 同窗同样本量的五个报告统计一致，招募与照护时长分层各异；另一均值超出刊载量程。 |
+| [结直肠癌肝转移影像证据](crlm-imaging-reference-evidence/report-zh.md) | 两个互斥小灶组同口径至少漏8灶，全组刊漏7；CT灵敏度原刊82.1%被引作81.2%。 |
 
 ## 证据边界
 
