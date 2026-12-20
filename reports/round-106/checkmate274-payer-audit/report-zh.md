@@ -6,6 +6,8 @@
 2. **同一申报材料另外三栏改变了试验字段。** 类型4的 CheckMate 743 把对应 OS HR 0.48 的 **52%** 写成“疾病进展风险”；类型8的 CheckMate 649 把实际化疗对照填成“安慰剂”，并在全球比较 1,581 人的介绍后列中国比较 **208人** 的中位 OS；类型9的 CheckMate 816 填“随机、双盲”，原试验为**随机、开放标签**，独立终点评审采用盲法。见[企业公示第8、9页](https://www.nhsa.gov.cn/attach/Ypsn2025/YPSW202500532/YPSW202500532.pdf#page=9)、[743 四年分层图第65页](https://files.mkon.nu/fmfiles/file/Malignt%20mesoteliom%2C%20lungcancer%20kursen.pdf#page=65)、[649 原刊](https://doi.org/10.1016/S0140-6736(21)00797-2)、[816 原刊](https://doi.org/10.1056/NEJMoa2202170)。
 3. **国内专业门户称 274 的总生存“显著改善”，所援引原刊把这组结果列为期中分析。** JCO 报告 ITT OS HR **0.76**（名义 95% CI 0.61–0.96）及 PD-L1≥1% OS HR **0.56**（0.36–0.86）；两项期中比较的正式判定均是「预设界值尚待达到」。报告会议图分别列出最低随访 **31.6** 和 **11.4** 个月。五年更新的全随机 OS HR 为 **0.83**（0.67–1.02），仍属期中分析。另有中国团队发表于《Frontiers in Oncology》的综述：同一表1行的终点列写 **PFS**，结果列写 **DFS**。见[“泌尿时讯”2025-02-25 编者按](https://www.urology.com.cn/Home/Detail?id=148)、[JCO 印17页](https://ascopubs.org/doi/pdfdirect/10.1200/JCO.24.00340#page=3)、[试验组 EAU 2024 演讲第7–8页](https://medcomms.project.mimsit.net/wp-content/uploads/sites/6/2024/05/Galsky-et-al.-Bladder.-CA209-274.-Extended-follow-up-plus-OS.-EAU2024.-Oral.pdf#page=7)、[五年原刊](https://doi.org/10.1016/j.annonc.2025.09.139)、[综述表1](https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2024.1483454/full#T1)。
 
+4. **同一截点的试验登记同时采用了两种 DFS 定义的数值。** ITT 的 20.76／10.84 月和 P=.0008 对应澳大利亚 TGA 原表的主定义；同样标为主要终点的 PD-L1≥1% 登记结果（HR .54、98.72% CI .35–.84、治疗侧中位区间下界 22.01 月）整束对应该表次定义。原刊同一阳性层主定义为 HR .55、98.72% CI .35–.85、下界 21.19 月。见[试验登记公布结果](https://clinicaltrials.gov/study/NCT02632409?tab=results)、[TGA 印17页表3](https://www.tga.gov.au/sites/default/files/2023-06/auspar-opdivo-230606.pdf#page=17)、[CADTH 明细表14](https://www.ncbi.nlm.nih.gov/books/NBK601741/table/tr82698680670272_ch01_t14/?report=objectonly)。
+
 ## 固定分母与对照字段校验
 
 以一个正式企业申报文件的“有效性信息”为抽样框。PDF 的10个编号在第4–7页、第7–10页各出现一遍；按编号合一，第2项为匹配调整间接比较，其余9项为随机试验。逐一校验刊载人群、主动对照和试验本身是否设盲；数值特征只在上列四个重点项作扩展比较。本样本是申办企业的汇总材料，公示站点和材料来源各自标识。PDF两条官方挂载路径所取文件逐字节相同。
@@ -28,12 +30,22 @@
 
 **双主要 DFS 和 OS 层级分开。** 公开 [SAP v2.0，印25–27页](https://cdn.clinicaltrials.gov/large-docs/09/NCT02632409/SAP_001.pdf#page=26)给出 LAN–DeMets/O’Brien–Fleming α 支出计划并分别在两个人群内实施层级检验，主终点为 ITT DFS、PD-L1≥1% DFS。2019版计划下 ITT OS 第二次间期和阳性组第一次间期的预计名义界值分别为 .007260 和 .001515；这是计划信息量下的值，实际界值以试验正式输出为准。澳大利亚[评审印17页](https://www.tga.gov.au/sites/default/files/2023-06/auspar-opdivo-230606.pdf#page=17)记录 2021-02-01 截点阳性组已观察 84/166 个死亡事件；JCO 图2B 的阳性组 OS 合计同为 32＋52＝84，ITT 图1B 则为 138＋166＝304。EAU 幻灯明确阳性层 DFS 最低随访 32.1 个月，OS 为11.4个月；两个终点的同名阳性组也取不同信息窗。JCO 两项 OS 预设界值判定见原文 Methods。五年原刊 Methods 把 OS 分别列为 ITT 第三次、阳性组第二次期中分析；ITT 名义区间 0.67–1.02，PD-L1≥1%为 0.63（0.44–0.90），作者续作随访。
 
-**登记和原刊的 PD-L1 阳性 DFS 有两套小幅不同的刊载数。** 加拿大 CADTH [印49页](https://www.ncbi.nlm.nih.gov/books/NBK601744/pdf/Bookshelf_NBK601744.pdf#page=49)已披露，因 DFS 和 NUTRFS 的分析错误，2021-04-13 在 2020-08-27 同数据截点做限制性重新锁库，并有申办方临床研究报告勘误。其采用该勘误的明细表14列 0.55（98.72% CI .35–.85）、P=.0005、治疗侧中位区间下界21.19月，与原刊和FDA侧的报告链一致。 [ClinicalTrials.gov API](https://clinicaltrials.gov/api/v2/studies/NCT02632409)的第二条主要结果显示 140/142，HR .54（98.72% CI .35–.84），P=.0005；治疗组中位 DFS 点标 NA，95% CI 下界 22.01 月。[TGA 原件第16–17页](https://www.tga.gov.au/sites/default/files/2023-06/auspar-opdivo-230606.pdf#page=17)把相应表置于 2020-08-27 首次分析的背景，并列 .54 及 22.01 月。[NEJM 首发](https://doi.org/10.1056/NEJMoa2034442)同一计划人群给 .55（98.72% CI .35–.85），[FDA 说明书表57](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125554s097lbl.pdf#page=105)给 .55（常规95% CI .39–.77）、P=.0005，治疗组中位点 NR、95% CI 下界21.2。登记 ITT 20.76／10.84月四舍五入与首发的20.8／10.8相符，同为 HR .70（98.22% CI .55–.90）。两套阳性层数值作为同一数据截点的公开版本并列；CADTH 已披露重锁库，公开表对登记所用重锁版号仍未作直接映射。正式 DFS 检验结论一致。表2的分母错误与表中 HR 数字的已知重锁版本分开校验。NEJM 后来的[明确勘误](https://doi.org/10.1056/NEJMx210012)更正一例致死事件的药物归因，是已披露的独立数据项。
+**同一试验登记混用了同一更正表内两套 DFS 定义的数值。** [TGA 原件印17页表3](https://www.tga.gov.au/sites/default/files/2023-06/auspar-opdivo-230606.pdf#page=17)将两种定义并排，来源同为临床研究报告（CSR）勘误表 4.6-1，数据截点同为 2020-08-27。脚注区分后续抗癌治疗、新非尿路上皮原发癌以及对后续抗癌治疗开始当日或之后的疾病评估所作处理。按研究药物／对照顺序：
+
+| 字段 | TGA 主定义 | TGA 次定义 | 登记标为 PRIMARY |
+|---|---|---|---|
+| ITT 中位 DFS（月）；P值 | 20.76／10.84；.0008 | 20.80／10.84；.0006 | 20.76／10.84；.0008 |
+| ITT 事件（例） | 170／204 | 170／205 | 见监管原表的对照差一例 |
+| PD-L1≥1% HR、98.72%区间、P值 | .55 (.35–.85)；.0005 | .54 (.35–.84)；.0005 | .54 (.35–.84)；.0005 |
+| 阳性治疗组中位数、95%区间下界（月） | 未及；21.19 | 未及；22.01 | 未及；22.01 |
+| 阳性组事件（例） | 55／81 | 55／81 | 两定义事件总数相同 |
+
+[试验登记 API](https://clinicaltrials.gov/api/v2/studies/NCT02632409)的两条结果名称和类型均标 DFS 主要终点。阳性层这组数与次定义逐项相同，而全随机层的 P 与中位数由主定义同时解释。加拿大 CADTH [印49页](https://www.ncbi.nlm.nih.gov/books/NBK601744/pdf/Bookshelf_NBK601744.pdf#page=49)已另行披露 DFS 和 NUTRFS 的计算更正：固定 2020-08-27 截点，2021-04-13 限制性重新锁库。源件显示两种定义均出自同一更正表，定义差异与披露的重锁分开。[NEJM 首发](https://doi.org/10.1056/NEJMoa2034442)和[CADTH 表14](https://www.ncbi.nlm.nih.gov/books/NBK601741/table/tr82698680670272_ch01_t14/?report=objectonly)复得主定义；[FDA 说明书表57](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125554s097lbl.pdf#page=105)列常规 95% CI .39–.77、P=.0005、治疗组中位区间下界 21.2。FDA 两项计划检验的界值为 .01784（ITT）与 .01282（阳性）；所刊 P=.0008 与 .0005 均达到界值。NEJM 后来的[明确勘误](https://doi.org/10.1056/NEJMx210012)更正一例致死事件的药物归因，是已披露的独立数据项。
 
 **国内正控与临床外推。** 《中华泌尿外科杂志》[2024 年综述摘要，DOI 10.3760/cma.j.cn112330-20231207-00173](https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112330-20231207-00173)把支持的结局写为 DFS；[国内 EAU 报道](https://m.medlive.cn/cms/research/210635)也保留 OS 预设阈值限定。试验纳入根治术后高复发风险的肌层浸润性尿路上皮癌；中国企业公告记[2023-01-19 获批用于该术后适应证](https://www.bms.com/cn/media/press-release-listing/02022023.html)。与已转移疾病三线治疗分别归档。建议在使用本试验时逐项附上随机分母、对照、终点、截点和期中判定。
 
-[可复算证据与源件哈希](evidence.json)；同目录运行 python3 verify.py。固定原件范围后逐格追溯，保留同表正确行与已校正版本。用登记号、各 DOI、申报编号及原句检索期刊更正、PubPeer、[Blacklight](https://blacklight.science/posts/papers-report-rng-data/)和[Metascience Observatory](https://metascienceobservatory.org/scaling-forensic-metascience/findings)。三份公开索引快照分别为500、418和26行，按所列精确标识各0命中。42个月之后的信息增长及文献既有 DFS/OS 定义为已公开背景；本报告逐项连接国内申报字段、同表正控和可定位转引。
+[可复算证据与源件哈希](evidence.json)；同目录运行 python3 verify.py。固定原件范围后逐格追溯，保留同表正确行与已校正版本。用登记号、各 DOI、申报编号及原句检索期刊更正、PubPeer、[Blacklight](https://blacklight.science/posts/papers-report-rng-data/)和[Metascience Observatory](https://metascienceobservatory.org/scaling-forensic-metascience/findings)。三份公开索引快照分别为500、418和26行，按所列精确标识各0命中。延长随访、监管表内两套口径和重锁说明为已公开背景；本报告逐项连接国内申报字段、同表正控和可定位转引。
 
 ## 证据范围
 
-公开汇总支持字段核查，不能由差异推断作者意图。企业公示不是医保部门评价或支付决定。不同 OS 随访窗中的 HR 及嵌套人群不能替代预设交互；名义 95% CI 不等同序贯检验，文中未据比值推断额外临床获益。登记与 FDA 说明书的分析数据级差别应由锁库、删失日志和统计输出确认。本报告不是个体治疗建议。
+公开汇总支持字段核查，不能由差异推断作者意图。企业公示不是医保部门评价或支付决定。不同 OS 随访窗中的 HR 及嵌套人群不能替代预设交互；名义 95% CI 不等同序贯检验，文中未据比值推断额外临床获益。分析口径经已公开数值束交叉定位；登记提交时的选表过程与患者级删失仍待提交方原始统计输出确认。本报告不是个体治疗建议。

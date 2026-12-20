@@ -28,7 +28,11 @@
       ],
       "results_first_submit": "2021-07-16",
       "results_first_post": "2021-12-01",
-      "last_update_of_snapshot": "2026-07-30"
+      "last_update_of_snapshot": "2026-07-30",
+      "outcome_types": [
+        "PRIMARY",
+        "PRIMARY"
+      ]
     },
     "cm274_protocol": {
       "url": "https://cdn.clinicaltrials.gov/large-docs/09/NCT02632409/Prot_000.pdf",
@@ -53,7 +57,7 @@
     },
     "cm274_tga": {
       "url": "https://www.tga.gov.au/sites/default/files/2023-06/auspar-opdivo-230606.pdf#page=17",
-      "locators": "AusPAR PM-2021-02518-1-4 pp15–18; Table 3 primary DFS; p17 Feb1 2021 OS event count"
+      "locators": "AusPAR PM-2021-02518-1-4 printed p17/PDF p17, Table 3 (primary and secondary DFS definitions from one CSR Erratum Table 4.6-1); same page February 1 2021 OS events"
     },
     "cm274_fda_original": {
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125554s097lbl.pdf#page=105",
@@ -457,7 +461,73 @@
       "fda_pdl1_events": [
         55,
         81
-      ]
+      ],
+      "pdl1_tga_definitions": {
+        "primary": {
+          "hr_ci_98_72": [
+            0.55,
+            0.35,
+            0.85
+          ],
+          "p": 0.0005,
+          "nivolumab_median_lower_95": 21.19,
+          "events": [
+            55,
+            81
+          ],
+          "six_month_percent": [
+            74.5,
+            55.7
+          ]
+        },
+        "secondary": {
+          "hr_ci_98_72": [
+            0.54,
+            0.35,
+            0.84
+          ],
+          "p": 0.0005,
+          "nivolumab_median_lower_95": 22.01,
+          "events": [
+            55,
+            81
+          ],
+          "six_month_percent": [
+            74.6,
+            55.7
+          ]
+        }
+      },
+      "itt_tga_definitions": {
+        "primary": {
+          "median_months": [
+            20.76,
+            10.84
+          ],
+          "p": 0.0008,
+          "events": [
+            170,
+            204
+          ]
+        },
+        "secondary": {
+          "median_months": [
+            20.8,
+            10.84
+          ],
+          "p": 0.0006,
+          "events": [
+            170,
+            205
+          ]
+        }
+      },
+      "tga_provenance": {
+        "printed_page": 17,
+        "source_on_table": "Study CA209274 CSR Erratum Table 4.6-1",
+        "definition_footnote_paraphrase": "Primary definition accounts for subsequent anticancer therapy and new non-urothelial primary cancer; secondary accounts for disease assessments occurring on or after start of subsequent anticancer therapy.",
+        "interpretation": "Registry first PRIMARY row matches the primary definition ITT; second PRIMARY row exactly matches the secondary definition PD-L1 estimate/adjusted limits/median lower limit and shared p-value. Does not establish the registry submission process."
+      }
     },
     "os_interim_2024_report": {
       "itt": {
@@ -636,7 +706,8 @@
     ],
     "explicit_prior": [
       "NEJMx210012 corrected attribution of one fatal event, not a new finding; publication survival follow-up limitations; numerical registry estimate has also been summarized independently",
-      "CADTH disclosed error/correction in the primary CSR for DFS/NUTRFS, restricted DBL 2021-04-13 with unchanged 2020-08-27 data cutoff; regulatory summary heading and China filing are observed comparisons."
+      "CADTH disclosed error/correction in the primary CSR for DFS/NUTRFS, restricted DBL 2021-04-13 with unchanged 2020-08-27 data cutoff; regulatory summary heading and China filing are observed comparisons.",
+      "TGA published both definitions side by side in the same CSR Erratum table. The numeric definition match to the registry is cross-source; the definitions and relock are not new findings."
     ],
     "repo_head_read": "882ca1b2d6dd6820a3df384c9999c54589c8c82dc9c63e700d047bcdae0940ec",
     "repo_tree_entries_read": 4911,

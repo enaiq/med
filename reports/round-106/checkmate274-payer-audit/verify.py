@@ -34,6 +34,12 @@ def verify_registry(d, f):
         assert [ns["Nivolumab"], ns["Placebo"]] == expected_arms
         ar = item["analyses"][0]
         assert [float(ar[k]) for k in ["paramValue", "ciLowerLimit", "ciUpperLimit"]] == expected_result
+    assert [v["type"] for v in o[:2]] == d["sources"]["trial_registry"]["outcome_types"]
+    ids = {entry["id"]: entry["title"] for entry in o[0]["groups"]}
+    median = {ids[m["groupId"]]: float(m["value"])
+              for m in o[0]["classes"][0]["categories"][0]["measurements"]}
+    assert [median["Nivolumab"], median["Placebo"]] == dfs["itt_registry_median_months"]
+    assert float(o[0]["analyses"][0]["pValue"]) == dfs["p_value_itt"]
     assert float(o[1]["analyses"][0]["ciPctValue"]) == dfs["pdl1_pctci"]
     assert float(o[1]["analyses"][0]["pValue"]) == dfs["p_value_pdl1"]
     v = next(m for m in o[1]["classes"][0]["categories"][0]["measurements"] if m["value"] == "NA")
@@ -133,6 +139,19 @@ def audit(d):
     assert dfs["p_value_itt"] < dfs["fda_dfs_boundary_itt"]
     assert dfs["p_value_pdl1"] < dfs["fda_dfs_boundary_pdl1"]
     print("Primary DFS positive-control: both FDA log-rank thresholds met; event components reconcile")
+    itt = dfs["itt_tga_definitions"]
+    pos = dfs["pdl1_tga_definitions"]
+    assert (dfs["itt_registry_median_months"], dfs["p_value_itt"]) == (
+        itt["primary"]["median_months"], itt["primary"]["p"])
+    assert (dfs["itt_registry_median_months"], dfs["p_value_itt"]) != (
+        itt["secondary"]["median_months"], itt["secondary"]["p"])
+    match = (dfs["pdl1_reg_hr_ci"], dfs["pdl1_reg_nivolumab_median_lower_95"], dfs["p_value_pdl1"])
+    assert match == (pos["secondary"]["hr_ci_98_72"], pos["secondary"]["nivolumab_median_lower_95"], pos["secondary"]["p"])
+    assert match != (pos["primary"]["hr_ci_98_72"], pos["primary"]["nivolumab_median_lower_95"], pos["primary"]["p"])
+    assert pos["primary"]["hr_ci_98_72"] == dfs["pdl1_nejm_hr_ci"]
+    assert pos["primary"]["nivolumab_median_lower_95"] == case["cadth_table2"]["corrected_pdl1_dfs_median_ci_lower"]
+    assert pos["primary"]["events"] == pos["secondary"]["events"] == dfs["fda_pdl1_events"]
+    print("TGA Table 3 / ClinicalTrials.gov PRIMARY rows: ITT matches primary definition; PD-L1 matches secondary definition (HR, adjusted CI, median lower limit and p)")
     a = case["os_interim_2024_report"]
     assert (sum(a["itt"]["event_arms"]), sum(a["pdl1"]["event_arms"])) == (304, 84)
     assert sum(a["pdl1"]["event_arms"]) == a["tga_early_observed_pdl1_os_events"]
