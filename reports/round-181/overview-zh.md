@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文PAIC15：评分者标签和区间](chinese-paic15-rater-label-and-kappa/report-zh.md) | 全六名评分者同一ICC在结果与讨论分别称跨文化和同文化；普通未截尾Wald复得κ的六个区间端点。 |
+| [前庭性偏头痛和梅尼埃病：表项与验证](vestibular-migraine-meniere-diagnostic-audit/report-zh.md) | 贵阳眼震行χ²逐位对应同文测听行；武汉模型准确率高于同一行灵敏度和特异度。 |
 
 ## 证据边界
 
