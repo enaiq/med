@@ -1,0 +1,612 @@
+{
+  "huang": {
+    "all_sites_by_abstract_regions": 644,
+    "all_sites_by_analysed_subgroups": 644,
+    "all_sites_by_sides_not_persons": 644,
+    "internal_iliac_partition_by_cross_summary": [
+      [
+        {
+          "FN": 2,
+          "FP": 59,
+          "TN": 78,
+          "TP": 44,
+          "negative": 137,
+          "positive": 46
+        },
+        {
+          "FN": 11,
+          "FP": 28,
+          "TN": 122,
+          "TP": 59,
+          "negative": 150,
+          "positive": 70
+        }
+      ]
+    ],
+    "matched_reported_numeric_HR_CI_P_fields": [
+      12,
+      12
+    ],
+    "obturator_edges_given_that_partition": {
+      "after": {
+        "SeSp_candidates": [
+          {
+            "cells": {
+              "FN": 2,
+              "FP": 7,
+              "TN": 70,
+              "TP": 32,
+              "negative": 77,
+              "positive": 34
+            },
+            "rates": {
+              "Acc": 0.918918918918919,
+              "F1": 0.8767123287671232,
+              "NPV": 0.9722222222222222,
+              "PPV": 0.8205128205128205,
+              "Se": 0.9411764705882353,
+              "Sp": 0.9090909090909091
+            }
+          }
+        ],
+        "TN_matches_Sp": [
+          70
+        ],
+        "TP_matches_Se": [
+          32
+        ],
+        "obturator_negative": 77,
+        "obturator_positive": 34
+      },
+      "without": {
+        "SeSp_candidates": [],
+        "TN_matches_Sp": [],
+        "TP_matches_Se": [
+          32
+        ],
+        "obturator_negative": 96,
+        "obturator_positive": 34
+      }
+    },
+    "pathology_positive_index_units": 184,
+    "printed_bayes_both_conventions": {
+      "nearest": {
+        "from_NPV": [
+          0.39190974015945124,
+          0.4023199543790271
+        ],
+        "from_PPV": [
+          0.29818148394304056,
+          0.3021120822996342
+        ],
+        "separation_pp": 8.9797657859817
+      },
+      "truncated": {
+        "from_NPV": [
+          0.3909677419354839,
+          0.40147634829768003
+        ],
+        "from_PPV": [
+          0.29760746936393695,
+          0.30154938146420607
+        ],
+        "separation_pp": 8.941836047127783
+      }
+    },
+    "within_group_integer_solutions": {
+      "after": {
+        "internal_iliac": [
+          {
+            "FN": 2,
+            "FP": 59,
+            "TN": 78,
+            "TP": 44,
+            "negative": 137,
+            "positive": 46
+          },
+          {
+            "FN": 3,
+            "FP": 90,
+            "TN": 119,
+            "TP": 67,
+            "negative": 209,
+            "positive": 70
+          }
+        ],
+        "obturator": []
+      },
+      "without": {
+        "internal_iliac": [
+          {
+            "FN": 11,
+            "FP": 28,
+            "TN": 122,
+            "TP": 59,
+            "negative": 150,
+            "positive": 70
+          }
+        ],
+        "obturator": []
+      }
+    }
+  },
+  "ogura_restaging": {
+    "fraction_of_parent": 0.609375,
+    "parent_minus_two_exclusions": 741,
+    "sum_treatment_groups": 741
+  },
+  "xiao": {
+    "difference_vs_sample_count": 3,
+    "external": {
+      "common_denominators_for_non_SVM": [
+        [
+          41,
+          63
+        ]
+      ],
+      "model_options": {
+        "KNN": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.7668275749674055,
+            0.7678277994791667
+          ],
+          "as_Acc_all_four": [
+            {
+              "FN": 10,
+              "FP": 13,
+              "TN": 50,
+              "TP": 31,
+              "negative": 63,
+              "positive": 41
+            }
+          ],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 10,
+                "FP": 13,
+                "TN": 50,
+                "TP": 31,
+                "negative": 63,
+                "positive": 41
+              },
+              "rates": {
+                "Acc": 0.7788461538461539,
+                "F1": 0.7294117647058823,
+                "NPV": 0.8333333333333334,
+                "PPV": 0.7045454545454546,
+                "Se": 0.7560975609756098,
+                "Sp": 0.7936507936507936
+              }
+            }
+          ],
+          "as_PPV": []
+        },
+        "LR": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.8224562310030396,
+            0.8234562841530054
+          ],
+          "as_Acc_all_four": [
+            {
+              "FN": 7,
+              "FP": 12,
+              "TN": 51,
+              "TP": 34,
+              "negative": 63,
+              "positive": 41
+            }
+          ],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 7,
+                "FP": 12,
+                "TN": 51,
+                "TP": 34,
+                "negative": 63,
+                "positive": 41
+              },
+              "rates": {
+                "Acc": 0.8173076923076923,
+                "F1": 0.7816091954022989,
+                "NPV": 0.8793103448275862,
+                "PPV": 0.7391304347826086,
+                "Se": 0.8292682926829268,
+                "Sp": 0.8095238095238095
+              }
+            }
+          ],
+          "as_PPV": []
+        },
+        "RF": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.8153516247700797,
+            0.8163518064911206
+          ],
+          "as_Acc_all_four": [
+            {
+              "FN": 8,
+              "FP": 10,
+              "TN": 53,
+              "TP": 33,
+              "negative": 63,
+              "positive": 41
+            }
+          ],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 8,
+                "FP": 10,
+                "TN": 53,
+                "TP": 33,
+                "negative": 63,
+                "positive": 41
+              },
+              "rates": {
+                "Acc": 0.8269230769230769,
+                "F1": 0.7857142857142857,
+                "NPV": 0.8688524590163934,
+                "PPV": 0.7674418604651163,
+                "Se": 0.8048780487804879,
+                "Sp": 0.8412698412698413
+              }
+            }
+          ],
+          "as_PPV": []
+        },
+        "SVM": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.7975711152882206,
+            0.7985716520650814
+          ],
+          "as_Acc_all_four": [],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 9,
+                "FP": 10,
+                "TN": 53,
+                "TP": 32,
+                "negative": 63,
+                "positive": 41
+              },
+              "rates": {
+                "Acc": 0.8173076923076923,
+                "F1": 0.7710843373493976,
+                "NPV": 0.8548387096774194,
+                "PPV": 0.7619047619047619,
+                "Se": 0.7804878048780488,
+                "Sp": 0.8412698412698413
+              }
+            }
+          ],
+          "as_PPV": []
+        },
+        "XGBoost": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.8059972084367245,
+            0.8069972118959108
+          ],
+          "as_Acc_all_four": [
+            {
+              "FN": 8,
+              "FP": 12,
+              "TN": 51,
+              "TP": 33,
+              "negative": 63,
+              "positive": 41
+            }
+          ],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 8,
+                "FP": 12,
+                "TN": 51,
+                "TP": 33,
+                "negative": 63,
+                "positive": 41
+              },
+              "rates": {
+                "Acc": 0.8076923076923077,
+                "F1": 0.7674418604651163,
+                "NPV": 0.864406779661017,
+                "PPV": 0.7333333333333333,
+                "Se": 0.8048780487804879,
+                "Sp": 0.8095238095238095
+              }
+            }
+          ],
+          "as_PPV": []
+        }
+      }
+    },
+    "test": {
+      "common_denominators_for_non_SVM": [
+        [
+          46,
+          58
+        ]
+      ],
+      "model_options": {
+        "KNN": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.6800807158509862,
+            0.6810871626549964
+          ],
+          "as_Acc_all_four": [
+            {
+              "FN": 17,
+              "FP": 10,
+              "TN": 48,
+              "TP": 29,
+              "negative": 58,
+              "positive": 46
+            }
+          ],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 17,
+                "FP": 10,
+                "TN": 48,
+                "TP": 29,
+                "negative": 58,
+                "positive": 46
+              },
+              "rates": {
+                "Acc": 0.7403846153846154,
+                "F1": 0.6823529411764706,
+                "NPV": 0.7384615384615385,
+                "PPV": 0.7435897435897436,
+                "Se": 0.6304347826086957,
+                "Sp": 0.8275862068965517
+              }
+            }
+          ],
+          "as_PPV": []
+        },
+        "LR": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.6970724482512491,
+            0.6980773342836778
+          ],
+          "as_Acc_all_four": [
+            {
+              "FN": 8,
+              "FP": 5,
+              "TN": 24,
+              "TP": 15,
+              "negative": 29,
+              "positive": 23
+            },
+            {
+              "FN": 16,
+              "FP": 10,
+              "TN": 48,
+              "TP": 30,
+              "negative": 58,
+              "positive": 46
+            }
+          ],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 8,
+                "FP": 5,
+                "TN": 24,
+                "TP": 15,
+                "negative": 29,
+                "positive": 23
+              },
+              "rates": {
+                "Acc": 0.75,
+                "F1": 0.6976744186046512,
+                "NPV": 0.75,
+                "PPV": 0.75,
+                "Se": 0.6521739130434783,
+                "Sp": 0.8275862068965517
+              }
+            },
+            {
+              "cells": {
+                "FN": 16,
+                "FP": 10,
+                "TN": 48,
+                "TP": 30,
+                "negative": 58,
+                "positive": 46
+              },
+              "rates": {
+                "Acc": 0.75,
+                "F1": 0.6976744186046512,
+                "NPV": 0.75,
+                "PPV": 0.75,
+                "Se": 0.6521739130434783,
+                "Sp": 0.8275862068965517
+              }
+            }
+          ],
+          "as_PPV": [
+            {
+              "FN": 8,
+              "FP": 5,
+              "TN": 24,
+              "TP": 15,
+              "negative": 29,
+              "positive": 23
+            },
+            {
+              "FN": 16,
+              "FP": 10,
+              "TN": 48,
+              "TP": 30,
+              "negative": 58,
+              "positive": 46
+            }
+          ]
+        },
+        "RF": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.7737645348837209,
+            0.7747648387096774
+          ],
+          "as_Acc_all_four": [
+            {
+              "FN": 11,
+              "FP": 11,
+              "TN": 47,
+              "TP": 35,
+              "negative": 58,
+              "positive": 46
+            }
+          ],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 11,
+                "FP": 11,
+                "TN": 47,
+                "TP": 35,
+                "negative": 58,
+                "positive": 46
+              },
+              "rates": {
+                "Acc": 0.7884615384615384,
+                "F1": 0.7608695652173914,
+                "NPV": 0.8103448275862069,
+                "PPV": 0.7608695652173914,
+                "Se": 0.7608695652173914,
+                "Sp": 0.8103448275862069
+              }
+            }
+          ],
+          "as_PPV": []
+        },
+        "SVM": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.6884164866810655,
+            0.6894252336448599
+          ],
+          "as_Acc_all_four": [],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 17,
+                "FP": 8,
+                "TN": 50,
+                "TP": 29,
+                "negative": 58,
+                "positive": 46
+              },
+              "rates": {
+                "Acc": 0.7596153846153846,
+                "F1": 0.6987951807228916,
+                "NPV": 0.746268656716418,
+                "PPV": 0.7837837837837838,
+                "Se": 0.6304347826086957,
+                "Sp": 0.8620689655172413
+              }
+            }
+          ],
+          "as_PPV": []
+        },
+        "XGBoost": {
+          "F1_bounds_if_first_column_is_same_positive_class_PPV": [
+            0.7849920382165605,
+            0.785992048346056
+          ],
+          "as_Acc_all_four": [
+            {
+              "FN": 5,
+              "FP": 6,
+              "TN": 23,
+              "TP": 18,
+              "negative": 29,
+              "positive": 23
+            },
+            {
+              "FN": 10,
+              "FP": 12,
+              "TN": 46,
+              "TP": 36,
+              "negative": 58,
+              "positive": 46
+            }
+          ],
+          "as_Acc_other_three": [
+            {
+              "cells": {
+                "FN": 5,
+                "FP": 6,
+                "TN": 23,
+                "TP": 18,
+                "negative": 29,
+                "positive": 23
+              },
+              "rates": {
+                "Acc": 0.7884615384615384,
+                "F1": 0.7659574468085106,
+                "NPV": 0.8214285714285714,
+                "PPV": 0.75,
+                "Se": 0.782608695652174,
+                "Sp": 0.7931034482758621
+              }
+            },
+            {
+              "cells": {
+                "FN": 10,
+                "FP": 12,
+                "TN": 46,
+                "TP": 36,
+                "negative": 58,
+                "positive": 46
+              },
+              "rates": {
+                "Acc": 0.7884615384615384,
+                "F1": 0.7659574468085106,
+                "NPV": 0.8214285714285714,
+                "PPV": 0.75,
+                "Se": 0.782608695652174,
+                "Sp": 0.7931034482758621
+              }
+            }
+          ],
+          "as_PPV": []
+        }
+      }
+    },
+    "unilateral_bilateral_if_one_per_side": 517
+  },
+  "zhou_xie": {
+    "conditional_overlap_bounds_if_same_485_parent": [
+      115,
+      213
+    ],
+    "zhou_exclusion_extra_memberships_if_98_unique": 18,
+    "zhou_exclusion_labels_sum": 116,
+    "zhou_hr_wald_check": {
+      "by_row": {
+        "N1": {
+          "P_using_HR_and_CI_width": 0.00011838343136152307,
+          "approximately_compatible_P_interval_allowing_2decimal_rounding": [
+            0.00011017823676670517,
+            0.00012712160286272565
+          ],
+          "printed_p": 0.138
+        },
+        "N2": {
+          "P_using_HR_and_CI_width": 0.1386633532054114,
+          "approximately_compatible_P_interval_allowing_2decimal_rounding": [
+            0.13563578632537937,
+            0.1417299639991023
+          ],
+          "printed_p": 0.027
+        }
+      }
+    },
+    "zhou_total_analysed_from_unique_excluded": 387
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "scope": "Published, non-person-level clinical aggregates. The reconstructed matrices are conditional integer solutions rather than reproductions of participant labels.",
+  "huang_2024": {
+    "patient_counts": {
+      "total": 566,
+      "single_side": 488,
+      "two_sides": 78,
+      "path_positive": 161
+    },
+    "abstract_index_by_compartment": {
+      "internal_iliac": 403,
+      "obturator": 241
+    },
+    "ordered_rates_by_section": {
+      "after": {
+        "patients": 258,
+        "nodes": 294,
+        "node_positive": 80,
+        "internal_iliac": {
+          "mm": 4,
+          "se_sp_ppv_npv_pct10": [
+            957,
+            569,
+            427,
+            975
+          ],
+          "auc": 0.763
+        },
+        "obturator": {
+          "mm": 7,
+          "se_sp_ppv_npv_pct10": [
+            941,
+            909,
+            816,
+            959
+          ],
+          "auc": 0.91
+        }
+      },
+      "without": {
+        "patients": 308,
+        "nodes": 350,
+        "node_positive": 104,
+        "internal_iliac": {
+          "mm": 6,
+          "se_sp_ppv_npv_pct10": [
+            843,
+            813,
+            678,
+            917
+          ],
+          "auc": 0.828
+        },
+        "obturator": {
+          "mm": 9,
+          "se_sp_ppv_npv_pct10": [
+            941,
+            909,
+            816,
+            959
+          ],
+          "auc": 0.978
+        }
+      }
+    },
+    "discussion_outcome_triplets": {
+      "obturator_vs_internal_iliac": {
+        "DM": [
+          2.9,
+          1.54,
+          5.44,
+          0.001
+        ],
+        "CSS": [
+          3.76,
+          1.04,
+          13.55,
+          0.043
+        ],
+        "OS": [
+          3.83,
+          1.4,
+          10.47,
+          0.009
+        ]
+      },
+      "pN1_2_of_all_nodal_regions": {
+        "DM": [
+          2.9,
+          1.54,
+          5.44,
+          0.001
+        ],
+        "CSS": [
+          3.76,
+          1.04,
+          13.55,
+          0.043
+        ],
+        "OS": [
+          3.83,
+          1.4,
+          10.47,
+          0.009
+        ]
+      }
+    }
+  },
+  "xiao_2025": {
+    "participant_counts": {
+      "total": 381,
+      "bilateral": 136,
+      "unilateral": 245,
+      "samples": 520
+    },
+    "counts": {
+      "external": {
+        "positive": 43,
+        "negative": 66,
+        "n": 109
+      },
+      "development_test_combined": {
+        "positive": 174,
+        "negative": 237,
+        "n": 411
+      }
+    },
+    "test_size_cap_for_near_quarter_demonstration": 105,
+    "fields": [
+      "precision_label",
+      "F1",
+      "Se",
+      "Sp"
+    ],
+    "table2_values_times1000": {
+      "external": {
+        "RF": [
+          827,
+          786,
+          805,
+          841
+        ],
+        "LR": [
+          817,
+          782,
+          829,
+          810
+        ],
+        "XGBoost": [
+          808,
+          767,
+          805,
+          810
+        ],
+        "KNN": [
+          779,
+          729,
+          756,
+          794
+        ],
+        "SVM": [
+          817,
+          771,
+          780,
+          794
+        ]
+      },
+      "test": {
+        "RF": [
+          788,
+          761,
+          761,
+          810
+        ],
+        "LR": [
+          750,
+          698,
+          652,
+          828
+        ],
+        "XGBoost": [
+          788,
+          766,
+          783,
+          793
+        ],
+        "KNN": [
+          740,
+          682,
+          630,
+          828
+        ],
+        "SVM": [
+          760,
+          699,
+          630,
+          828
+        ]
+      }
+    }
+  },
+  "zhou_2022": {
+    "start_pool": 485,
+    "analysed": 387,
+    "path_pos": 91,
+    "path_neg": 296,
+    "declared_excluded": 98,
+    "exclusion_breakdown": [
+      12,
+      14,
+      4,
+      32,
+      5,
+      49
+    ],
+    "local_recurrence_free_survival_univariate": [
+      [
+        "N1",
+        3.16,
+        1.76,
+        5.68,
+        0.138
+      ],
+      [
+        "N2",
+        1.98,
+        0.8,
+        4.88,
+        0.027
+      ]
+    ]
+  },
+  "xie_2024": {
+    "start_pool": 485,
+    "analysed": 213,
+    "matched_pairs": 83
+  },
+  "ogura_restaging_public_abstract": {
+    "parent_cohort": 1216,
+    "restaging": 741,
+    "no_neoadjuvant_excluded": 248,
+    "missing_restaging_excluded": 227,
+    "tme": 651,
+    "tme_llnd": 90,
+    "risk_only_initial_threshold_mm": 7
+  }
+}
