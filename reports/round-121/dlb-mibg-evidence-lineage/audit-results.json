@@ -1,0 +1,400 @@
+{
+  "nihashi_models_and_lius_quote": {
+    "delayed": {
+      "modeled_pathology_pct": {
+        "sensitivity": 92,
+        "specificity": 80
+      },
+      "modeled_typical_syndrome_pct": {
+        "sensitivity": 93,
+        "specificity": 90
+      },
+      "quoted_equals_modeled_pathology": true,
+      "syndrome_minus_pathology_percentage_points": {
+        "sensitivity": 1,
+        "specificity": 10
+      }
+    },
+    "early": {
+      "modeled_pathology_pct": {
+        "sensitivity": 87,
+        "specificity": 80
+      },
+      "modeled_typical_syndrome_pct": {
+        "sensitivity": 85,
+        "specificity": 96
+      },
+      "quoted_equals_modeled_pathology": true,
+      "syndrome_minus_pathology_percentage_points": {
+        "sensitivity": -2,
+        "specificity": 16
+      }
+    }
+  },
+  "published_citation_positive_controls": {
+    "2021_guide_69_87_recovers_majority_vote_integer_pct": true,
+    "2021_guide_77_94_recovers_mild_delayed_integer_pct": true,
+    "2023_review_68_9_89_1_recovers_full_roi_printed_pct": true,
+    "2026_guide_10_6_5_recovers_author_aggregate": true
+  },
+  "shimizu_2016": {
+    "CMJ_integer_quote": [
+      96,
+      90
+    ],
+    "candidate_matrices_under_common_n_AD": {
+      "dat_spect": {
+        "accuracy_pct": 88.46153846,
+        "fn": 9,
+        "fp": 6,
+        "n": 130,
+        "npv_pct": 84.21052632,
+        "ppv_pct": 91.78082192,
+        "sensitivity_pct": 88.15789474,
+        "specificity_pct": 88.88888889,
+        "tn": 48,
+        "tp": 67
+      },
+      "mibg_delayed": {
+        "accuracy_pct": 81.53846154,
+        "fn": 21,
+        "fp": 3,
+        "n": 130,
+        "npv_pct": 70.83333333,
+        "ppv_pct": 94.82758621,
+        "sensitivity_pct": 72.36842105,
+        "specificity_pct": 94.44444444,
+        "tn": 51,
+        "tp": 55
+      },
+      "product": {
+        "accuracy_pct": 93.84615385,
+        "fn": 3,
+        "fp": 5,
+        "n": 130,
+        "npv_pct": 94.23076923,
+        "ppv_pct": 93.58974359,
+        "sensitivity_pct": 96.05263158,
+        "specificity_pct": 90.74074074,
+        "tn": 49,
+        "tp": 73
+      }
+    },
+    "common_n_AD_at_most_print_n": [
+      54
+    ],
+    "delayed_DAT_and_product_at_printed_denominators": {
+      "dat_spect": {
+        "tn_candidates_at_printed_n_AD": [],
+        "tp_candidates_at_printed_n_DLB": [
+          67
+        ]
+      },
+      "mibg_delayed": {
+        "tn_candidates_at_printed_n_AD": [],
+        "tp_candidates_at_printed_n_DLB": [
+          55
+        ]
+      },
+      "product": {
+        "tn_candidates_at_printed_n_AD": [],
+        "tp_candidates_at_printed_n_DLB": [
+          73
+        ]
+      }
+    },
+    "primary_product_nearest_integer_pct": [
+      96,
+      91
+    ]
+  },
+  "source_lineage": {
+    "baseline_diagnoses_2015": {
+      "possible_dlb": 26,
+      "probable_ad": 46,
+      "probable_dlb": 61
+    },
+    "baseline_possible_completion_pct": 38.46153846,
+    "baseline_possible_followed_and_missing": [
+      10,
+      16
+    ],
+    "baseline_possible_share_pct": 19.54887218,
+    "baseline_possible_stated_in_2023_review": 133,
+    "baseline_probable_vs_probable_denominator": 107,
+    "baseline_total": 133,
+    "difference_2023_label_count": 107,
+    "final_probable_vs_probable_denominator": 61,
+    "followed_possible_endpoint_sensitivity": {
+      "probable_at_3y_excluding_still_possible": {
+        "matrix": {
+          "accuracy_pct": 87.5,
+          "fn": 1,
+          "fp": 0,
+          "n": 8,
+          "npv_pct": 66.66666667,
+          "ppv_pct": 100.0,
+          "sensitivity_pct": 83.33333333,
+          "specificity_pct": 100.0,
+          "tn": 2,
+          "tp": 5
+        },
+        "sensitivity_exact95_pct": [
+          35.8765421,
+          99.57892555
+        ],
+        "specificity_exact95_pct": [
+          15.8113883,
+          100
+        ]
+      },
+      "probable_at_3y_in_all_followed_possible": {
+        "matrix": {
+          "accuracy_pct": 70.0,
+          "fn": 1,
+          "fp": 2,
+          "n": 10,
+          "npv_pct": 66.66666667,
+          "ppv_pct": 71.42857143,
+          "sensitivity_pct": 83.33333333,
+          "specificity_pct": 50.0,
+          "tn": 2,
+          "tp": 5
+        },
+        "sensitivity_exact95_pct": [
+          35.8765421,
+          99.57892555
+        ],
+        "specificity_exact95_pct": [
+          6.75859865,
+          93.24140135
+        ]
+      },
+      "probable_or_possible_at_3y_vs_other": {
+        "matrix": {
+          "accuracy_pct": 90.0,
+          "fn": 1,
+          "fp": 0,
+          "n": 10,
+          "npv_pct": 66.66666667,
+          "ppv_pct": 100.0,
+          "sensitivity_pct": 87.5,
+          "specificity_pct": 100.0,
+          "tn": 2,
+          "tp": 7
+        },
+        "sensitivity_exact95_pct": [
+          47.34903291,
+          99.68402765
+        ],
+        "specificity_exact95_pct": [
+          15.8113883,
+          100
+        ]
+      }
+    },
+    "full_possible_three_year_conversion_count_bounds": [
+      6,
+      22
+    ],
+    "full_possible_three_year_conversion_pct_bounds": [
+      23.07692308,
+      84.61538462
+    ],
+    "known_conversion_among_completed_pct": 60.0,
+    "same_baseline_imaging_3y_complete": 65,
+    "same_baseline_imaging_3y_complete_pct": 48.87218045,
+    "three_year_roc_by_phase": {
+      "delayed": {
+        "cutoff": "2.20",
+        "matrix": {
+          "accuracy_pct": 86.8852459,
+          "fn": 7,
+          "fp": 1,
+          "n": 61,
+          "npv_pct": 81.08108108,
+          "ppv_pct": 95.83333333,
+          "sensitivity_pct": 76.66666667,
+          "specificity_pct": 96.77419355,
+          "tn": 30,
+          "tp": 23
+        }
+      },
+      "early": {
+        "cutoff": "2.51",
+        "matrix": {
+          "accuracy_pct": 85.24590164,
+          "fn": 7,
+          "fp": 2,
+          "n": 61,
+          "npv_pct": 80.55555556,
+          "ppv_pct": 92.0,
+          "sensitivity_pct": 76.66666667,
+          "specificity_pct": 93.5483871,
+          "tn": 29,
+          "tp": 23
+        }
+      }
+    }
+  },
+  "yoshita_2015": {
+    "arithmetic_mean_readers_nonmajority_sensitivity_pct": 67.75956284,
+    "fig4": {
+      "caption_over_results_p": 10.0,
+      "caption_p": "0.007",
+      "results_p": "0.0007",
+      "same_printed_auc": "0.747"
+    },
+    "moderate_severe_if_common_cutpoint": {
+      "accuracy_pct": 73.33333333,
+      "fn": 12,
+      "fp": 4,
+      "n": 60,
+      "npv_pct": 68.42105263,
+      "ppv_pct": 81.81818182,
+      "sensitivity_pct": 60.0,
+      "specificity_pct": 86.66666667,
+      "tn": 26,
+      "tp": 18
+    },
+    "moderate_severe_neighboring_sensitivity_pct": [
+      56.66666667,
+      60.0
+    ],
+    "moderate_severe_printed_minus_conditional_tn": -1,
+    "p9_mild_roi": {
+      "accuracy_pct": 82.9787234,
+      "fn": 7,
+      "fp": 1,
+      "n": 47,
+      "npv_pct": 68.18181818,
+      "ppv_pct": 96.0,
+      "sensitivity_pct": 77.41935484,
+      "specificity_pct": 93.75,
+      "tn": 15,
+      "tp": 24
+    },
+    "p9_moderate_severe_printed_grids": {
+      "tn": [
+        25
+      ],
+      "tp": []
+    },
+    "quantitative_p_thresholds": {
+      "comparison_under_cut": {
+        "all_probable_ad_vs_possible_dlb_delayed_p": true,
+        "all_probable_ad_vs_possible_dlb_early_p": false,
+        "mild_probable_ad_vs_possible_dlb_delayed_p": false
+      },
+      "p_cut": "0.01"
+    },
+    "table3_all_roi": {
+      "matrix": {
+        "accuracy_pct": 77.57009346,
+        "fn": 19,
+        "fp": 5,
+        "n": 107,
+        "npv_pct": 68.33333333,
+        "ppv_pct": 89.36170213,
+        "sensitivity_pct": 68.85245902,
+        "specificity_pct": 89.13043478,
+        "tn": 41,
+        "tp": 42
+      },
+      "roundtrip_fields": {
+        "accuracy": true,
+        "npv": true,
+        "ppv": true,
+        "sensitivity": true,
+        "specificity": true
+      }
+    },
+    "table3_early_delayed_rows_match": true,
+    "visual_table2": {
+      "majority_vote": {
+        "matrix": {
+          "accuracy_pct": 76.63551402,
+          "fn": 19,
+          "fp": 6,
+          "n": 107,
+          "npv_pct": 67.79661017,
+          "ppv_pct": 87.5,
+          "sensitivity_pct": 68.85245902,
+          "specificity_pct": 86.95652174,
+          "tn": 40,
+          "tp": 42
+        },
+        "roundtrip_fields": {
+          "accuracy": true,
+          "npv": true,
+          "ppv": true,
+          "sensitivity": true,
+          "specificity": true
+        }
+      },
+      "reader_a": {
+        "matrix": {
+          "accuracy_pct": 74.76635514,
+          "fn": 21,
+          "fp": 6,
+          "n": 107,
+          "npv_pct": 65.57377049,
+          "ppv_pct": 86.95652174,
+          "sensitivity_pct": 65.57377049,
+          "specificity_pct": 86.95652174,
+          "tn": 40,
+          "tp": 40
+        },
+        "roundtrip_fields": {
+          "accuracy": true,
+          "npv": true,
+          "ppv": true,
+          "sensitivity": true,
+          "specificity": true
+        }
+      },
+      "reader_b": {
+        "matrix": {
+          "accuracy_pct": 76.63551402,
+          "fn": 19,
+          "fp": 6,
+          "n": 107,
+          "npv_pct": 67.79661017,
+          "ppv_pct": 87.5,
+          "sensitivity_pct": 68.85245902,
+          "specificity_pct": 86.95652174,
+          "tn": 40,
+          "tp": 42
+        },
+        "roundtrip_fields": {
+          "accuracy": true,
+          "npv": true,
+          "ppv": true,
+          "sensitivity": true,
+          "specificity": true
+        }
+      },
+      "reader_c": {
+        "matrix": {
+          "accuracy_pct": 76.63551402,
+          "fn": 19,
+          "fp": 6,
+          "n": 107,
+          "npv_pct": 67.79661017,
+          "ppv_pct": 87.5,
+          "sensitivity_pct": 68.85245902,
+          "specificity_pct": 86.95652174,
+          "tn": 40,
+          "tp": 42
+        },
+        "roundtrip_fields": {
+          "accuracy": true,
+          "npv": true,
+          "ppv": true,
+          "sensitivity": true,
+          "specificity": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "audit_date_utc": "2026-12-20",
+  "scope": "限定正文、表图、词组、DOI；将同队列跟踪和既报道比值归为已知。",
+  "doi_targets": [
+    "10.7507/1001-5515.202204082",
+    "10.3760/cma.j.issn.0254-9026.2021.12.001",
+    "10.3969/j.issn.1672-6731.2026.08.002",
+    "10.1097/CM9.0000000000001754",
+    "10.1371/journal.pone.0120540",
+    "10.1136/jnnp-2017-317398",
+    "10.1007/s00259-019-04480-8",
+    "10.1007/s00259-015-3146-y"
+  ],
+  "queries": [
+    "\"10.1371/journal.pone.0120540\" \"correction\" Yoshita PLOS corrigendum update MIBG journal",
+    "Yoshita MIBG \"59.6\" \"83.3\" OR \"0.0007\" DLB error correction stratified sensitivity PLOS",
+    "\"10.7507/1001-5515.202204082\" \"133\" Komatsu 26 错误 更正 可能的DLB PubPeer",
+    "\"10.1007/s00259-015-3146-y\" \"54\" \"94.4\" specificity DAT MIBG corrected error PubPeer",
+    "\"10.3760/cma.j.issn.0254-9026.2021.12.001\" OR \"10.3969/j.issn.1672-6731.2026.08.002\" MIBG 勘误 撤稿",
+    "\"10.7507/1001-5515.202204082\" OR \"10.1007/s00259-019-04480-8\" PubPeer correction retraction MIBG",
+    "site:pubpeer.com \"Diagnostic Accuracy of 123I-Meta-Iodobenzylguanidine\" OR \"123I-MIBG myocardial scintigraphy for the diagnosis of DLB\"",
+    "site:retractionwatch.com \"123I-MIBG\" \"Yoshita\" OR \"Komatsu\" OR \"Shimizu\" OR \"Nihashi\"",
+    "site:evidenceguide.org \"yoshita\" \"komatsu\" \"nihashi\" \"shimizu\" 123 mIBG",
+    "site:science.caseyhandmer.com/alzheimers Yoshita OR Komatsu OR Nihashi OR Shimizu MIBG DLB"
+  ],
+  "public_indexes": [
+    {
+      "source": "Blacklight (RNG公开索引)",
+      "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+      "snapshot_characters": 457812,
+      "doi_exact_occurrence_each": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "source": "Metascience Observatory Europe PMC RNG公开索引",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+      "snapshot_characters": 1380404,
+      "doi_exact_occurrence_each": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "source": "PubPeer 站点精确标题及 DOI 词检索",
+      "landing": "https://pubpeer.com/",
+      "observed": "本次索引搜索返回原文或空结果；直接搜索页面访问不完整。"
+    },
+    {
+      "source": "Retraction Watch 站点词检索",
+      "landing": "https://retractionwatch.com/",
+      "observed": "作者词与靶点交叉检索范围内未见本文列出的差异。"
+    },
+    {
+      "source": "Casey Handmer Alzheimer's 项目",
+      "landing": "https://science.caseyhandmer.com/alzheimers/",
+      "observed": "作者词＋MIBG/DLB 站点检索结果为空。"
+    },
+    {
+      "source": "Evidence Guide 站点及出版方勘误查询",
+      "landing": "https://evidenceguide.org/",
+      "observed": "作者／DOI／关键数值组合检索保留原文和转引记录，未见同一差异的命中；索引覆盖有限。"
+    }
+  ],
+  "repository": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "d9898010c1daf13e613015595fd0bc87e501884ac247ff9c19b16d3129d03d3b",
+    "recursive_entries": 5602,
+    "overlapping_reports_read": [
+      {
+        "path": "reports/round-23/dlb-guideline-source-chain/report-zh.md",
+        "known": "同两版中文指南另行核过DAT 78/90与诊断层级，2021 CMJ另核患病率；排除这些旧字段。"
+      },
+      {
+        "path": "reports/round-66/shin-irbd-dlb-imaging/REPORT.md",
+        "known": "韩国前驱DLB的影像诊断谱系，与本心肌系列不同。"
+      },
+      {
+        "path": "reports/round-77/dlb-neuropathology/report-zh.md",
+        "known": "尸检分型与多库混合病理，和本心肌H/M及临床重新判定区分。"
+      },
+      {
+        "path": "reports/round-90/dlb-guideline-behavior/report-zh.md",
+        "known": "中文指南精神行为及药物证据，排除这些旧字段。"
+      }
+    ]
+  },
+  "previously_disclosed": [
+    "Yoshita 2015 PLOS首报的133与三类构成，以及Komatsu 2018原摘要已披露重用基础心肌影像。",
+    "2017 DLB Consortium转引69/87和77/94，注明probable DLB与probable AD。",
+    "Yamada等2020作者综述已刊随访10人的3年诊断分流与分组H/M状态；本轮复算的是不同终点的聚合诊断格。",
+    "Nihashi 2020原文已列病理与综合征两个目标，分别引用而非声称首次建模。"
+  ],
+  "new_comparisons": [
+    "2023刘等133例可能DLB相对原队列的26人，以及与2021/2026指南版本的人群和观察子分母对应。",
+    "2023刘等双时相数值对应Nihashi所估病理目标，与其临床估计的逐时相差。",
+    "Yoshita中重组59.6/83.3在同阈值条件下的整数及分层核算，图4同项P印刷差。",
+    "CMJ组合诊断的Shimizu来源，三项特异度共同整数分母及DLB阳性正对照。"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "audit_date_utc": "2026-12-20",
+  "yoshita_2015": {
+    "baseline": {
+      "probable_dlb": 61,
+      "possible_dlb": 26,
+      "probable_ad": 46
+    },
+    "severity_groups": {
+      "mild": {
+        "probable_dlb": 31,
+        "possible_dlb": 8,
+        "probable_ad": 16
+      },
+      "moderate_severe": {
+        "probable_dlb": 30,
+        "possible_dlb": 18,
+        "probable_ad": 30
+      }
+    },
+    "visual_table2": {
+      "reader_a": {
+        "sensitivity": "65.6",
+        "specificity": "87.0",
+        "accuracy": "74.8",
+        "ppv": "87.0",
+        "npv": "65.6"
+      },
+      "reader_b": {
+        "sensitivity": "68.9",
+        "specificity": "87.0",
+        "accuracy": "76.6",
+        "ppv": "87.5",
+        "npv": "67.8"
+      },
+      "reader_c": {
+        "sensitivity": "68.9",
+        "specificity": "87.0",
+        "accuracy": "76.6",
+        "ppv": "87.5",
+        "npv": "67.8"
+      },
+      "majority_vote": {
+        "sensitivity": "68.9",
+        "specificity": "87.0",
+        "accuracy": "76.6",
+        "ppv": "87.5",
+        "npv": "67.8"
+      }
+    },
+    "roi_table3_and_results": {
+      "all_early": {
+        "cutoff": "2.10",
+        "sensitivity": "68.9",
+        "specificity": "89.1",
+        "accuracy": "77.6",
+        "ppv": "89.4",
+        "npv": "68.3"
+      },
+      "all_delayed": {
+        "cutoff": "2.10",
+        "sensitivity": "68.9",
+        "specificity": "89.1",
+        "accuracy": "77.6",
+        "ppv": "89.4",
+        "npv": "68.3"
+      },
+      "mild_delayed": {
+        "cutoff": "2.10",
+        "sensitivity": "77.4",
+        "specificity": "93.8"
+      },
+      "moderate_severe_in_results": {
+        "cutoff": "2.10",
+        "sensitivity": "59.6",
+        "specificity": "83.3"
+      }
+    },
+    "fig4_moderate_severe_delayed": {
+      "auc": "0.747",
+      "results_p": "0.0007",
+      "caption_p": "0.007"
+    },
+    "quantitative_wording": {
+      "declared_alpha": "0.01",
+      "all_probable_ad_vs_possible_dlb_early_p": "0.0200",
+      "all_probable_ad_vs_possible_dlb_delayed_p": "0.00414",
+      "mild_probable_ad_vs_possible_dlb_delayed_p": "0.0317"
+    }
+  },
+  "komatsu_2018": {
+    "parent_baseline_n": 133,
+    "complete_3y_n": 65,
+    "adjudicated_3y": {
+      "probable_dlb": 30,
+      "possible_dlb": 3,
+      "probable_ad": 31,
+      "depression": 1
+    },
+    "roi_at_baseline_vs_3y": {
+      "early": {
+        "cutoff": "2.51",
+        "sensitivity": "77",
+        "specificity": "94"
+      },
+      "delayed": {
+        "cutoff": "2.20",
+        "sensitivity": "77",
+        "specificity": "97"
+      }
+    },
+    "baseline_possible_followup_published_by_yamada_2020": [
+      {
+        "adjudication": "probable_dlb",
+        "count": 6,
+        "low_HM": 5
+      },
+      {
+        "adjudication": "possible_dlb",
+        "count": 2,
+        "low_HM": 2
+      },
+      {
+        "adjudication": "probable_ad_or_depression",
+        "count": 2,
+        "low_HM": 0
+      }
+    ]
+  },
+  "nihashi_2020": {
+    "modeled_alpha_synuclein_pathology": {
+      "early": {
+        "sensitivity": 87,
+        "specificity": 80
+      },
+      "delayed": {
+        "sensitivity": 92,
+        "specificity": 80
+      }
+    },
+    "typical_clinical_syndrome": {
+      "early": {
+        "sensitivity": 85,
+        "specificity": 96
+      },
+      "delayed": {
+        "sensitivity": 93,
+        "specificity": 90
+      }
+    }
+  },
+  "shimizu_2016": {
+    "probable_ad_n": 57,
+    "probable_dlb_n": 36,
+    "possible_dlb_n": 40,
+    "results": {
+      "mibg_delayed": {
+        "sensitivity": "72.4",
+        "specificity": "94.4"
+      },
+      "dat_spect": {
+        "sensitivity": "88.2",
+        "specificity": "88.9"
+      },
+      "product": {
+        "sensitivity": "96.1",
+        "specificity": "90.7"
+      }
+    },
+    "figure3_results_DLB_groups": {
+      "both_reduced": 46,
+      "only_dat_reduced": 21,
+      "only_mibg_reduced": 9
+    }
+  },
+  "chinese_citations": {
+    "liu_2023_sections_1_3_and_2": {
+      "komatsu_points_described_as_possible_dlb": 133,
+      "komatsu_later_probable_with_low_HM": [
+        5,
+        6
+      ],
+      "yoshita_all_sensitivity_specificity": [
+        68.9,
+        89.1
+      ],
+      "yoshita_mild_sensitivity_specificity": [
+        77.4,
+        93.8
+      ],
+      "nihashi": {
+        "early": [
+          87,
+          80
+        ],
+        "delayed": [
+          92,
+          80
+        ]
+      }
+    },
+    "chinese_geriatrics_2021_reference_41": {
+      "all_sensitivity_specificity": [
+        69,
+        87
+      ],
+      "mild_sensitivity_specificity": [
+        77,
+        94
+      ]
+    },
+    "chinese_neurology_2026_reference_31": {
+      "baseline_possible_with_three_year_followup": 10,
+      "converted_to_probable": 6,
+      "converted_with_low_baseline_HM": 5
+    },
+    "chinese_medical_journal_2021_reference_8": {
+      "sensitivity_specificity": [
+        96,
+        90
+      ]
+    }
+  }
+}
