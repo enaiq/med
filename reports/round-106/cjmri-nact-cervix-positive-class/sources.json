@@ -1,0 +1,527 @@
+{
+  "title": "Henan post-neoadjuvant cervical cancer: two published endpoint models",
+  "status": "Published 2024 issue 15(8), Chinese Journal of Magnetic Resonance Imaging",
+  "papers": {
+    "003": {
+      "doi": "10.12015/issn.1674-8034.2024.08.003",
+      "title": "治疗前多参数MRI影像组学特征预测晚期宫颈鳞癌患者新辅助化疗后淋巴结转移",
+      "publisher": "https://www.med-sci.cn/cgzcx/articlexml.asp?doi=10.12015%2Fissn.1674-8034.2024.08.003&html=",
+      "pages": "17–24",
+      "endpoint": "pathological positive LNp",
+      "hospital_1": "河南省人民医院",
+      "hospital_2": "河南省肿瘤医院",
+      "period": [
+        "2013-01",
+        "2022-02"
+      ],
+      "ethics": [
+        "2021150",
+        "20150315"
+      ],
+      "cohorts": {
+        "train": {
+          "positive": 43,
+          "negative": 124,
+          "cycles": [
+            40,
+            104,
+            23
+          ],
+          "age": [
+            {
+              "positive": false,
+              "n": 124,
+              "mean": 52.056,
+              "sd": 7.665
+            },
+            {
+              "positive": true,
+              "n": 43,
+              "mean": 47.977,
+              "sd": 11.215
+            }
+          ],
+          "age_printed_p": "0.031",
+          "binary_lnr": {
+            "tp": 24,
+            "tn": 102,
+            "fp": 22,
+            "fn": 19
+          }
+        },
+        "external": {
+          "positive": 26,
+          "negative": 72,
+          "cycles": [
+            9,
+            76,
+            13
+          ],
+          "age": [
+            {
+              "positive": false,
+              "n": 72,
+              "mean": 50.861,
+              "sd": 9.633
+            },
+            {
+              "positive": true,
+              "n": 26,
+              "mean": 48.269,
+              "sd": 11.868
+            }
+          ],
+          "age_printed_p": "0.272",
+          "binary_lnr": {
+            "tp": 17,
+            "tn": 61,
+            "fp": 11,
+            "fn": 9
+          }
+        }
+      },
+      "metric_columns": [
+        "SEN",
+        "SPE",
+        "PPV",
+        "NPV",
+        "ACC",
+        "J"
+      ]
+    },
+    "004": {
+      "doi": "10.12015/issn.1674-8034.2024.08.004",
+      "title": "基于治疗前多参数MRI影像组学特征预测局部晚期宫颈癌患者新辅助化疗后脉管浸润",
+      "publisher": "https://www.med-sci.cn/cgzcx/articlexml.asp?doi=10.12015%2Fissn.1674-8034.2024.08.004&html=",
+      "pages": "25–30,45",
+      "endpoint": "pathological positive LVSI",
+      "hospital_1": "河南省人民医院",
+      "hospital_2": "河南省肿瘤医院",
+      "period": [
+        "2013-01",
+        "2022-06"
+      ],
+      "ethics": [
+        "2021150",
+        "20150315"
+      ],
+      "cohorts": {
+        "train": {
+          "positive": 73,
+          "negative": 114,
+          "squamous": [
+            65,
+            102
+          ],
+          "other": [
+            8,
+            12
+          ],
+          "cycles": [
+            49,
+            114,
+            24
+          ]
+        },
+        "external": {
+          "positive": 31,
+          "negative": 82,
+          "squamous": [
+            28,
+            70
+          ],
+          "other": [
+            3,
+            12
+          ],
+          "cycles": [
+            14,
+            85,
+            14
+          ]
+        }
+      },
+      "metric_columns": [
+        "SEN",
+        "SPE",
+        "NPV",
+        "PPV",
+        "ACC",
+        "J"
+      ]
+    }
+  },
+  "tables": {
+    "003": {
+      "train": [
+        [
+          "Sag_T1C",
+          "0.816",
+          "89.5",
+          "62.8",
+          "67.5",
+          "87.4",
+          "82.6",
+          "0.523"
+        ],
+        [
+          "Sag_T2WI",
+          "0.779",
+          "65.1",
+          "69.4",
+          "37.7",
+          "100",
+          "68.3",
+          "0.345"
+        ],
+        [
+          "Ax_DWI",
+          "0.782",
+          "88.7",
+          "51.2",
+          "61.1",
+          "84.0",
+          "79.0",
+          "0.398"
+        ],
+        [
+          "LNr",
+          "0.690",
+          "82.3",
+          "55.8",
+          "84.3",
+          "52.2",
+          "75.4",
+          "0.381"
+        ],
+        [
+          "Combined",
+          "0.848",
+          "78.2",
+          "74.4",
+          "89.8",
+          "54.2",
+          "77.2",
+          "0.526"
+        ]
+      ],
+      "external": [
+        [
+          "Sag_T1C",
+          "0.715",
+          "65.3",
+          "73.1",
+          "87.0",
+          "43.2",
+          "67.3",
+          "0.384"
+        ],
+        [
+          "Sag_T2WI",
+          "0.698",
+          "65.4",
+          "65.3",
+          "87.8",
+          "40.8",
+          "65.3",
+          "0.307"
+        ],
+        [
+          "Ax_DWI",
+          "0.757",
+          "70.8",
+          "73.1",
+          "87.9",
+          "47.5",
+          "71.4",
+          "0.439"
+        ],
+        [
+          "LNr",
+          "0.751",
+          "65.4",
+          "84.7",
+          "87.1",
+          "60.7",
+          "79.6",
+          "0.501"
+        ],
+        [
+          "Combined",
+          "0.827",
+          "80.8",
+          "69.4",
+          "93.1",
+          "55.0",
+          "72.4",
+          "0.596"
+        ]
+      ]
+    },
+    "004": {
+      "train": [
+        [
+          "Ax_DWI",
+          "0.773",
+          "60.3",
+          "84.2",
+          "76.8",
+          "71.0",
+          "74.9",
+          "0.445"
+        ],
+        [
+          "Sag_T1C",
+          "0.793",
+          "79.5",
+          "78.1",
+          "85.6",
+          "69.9",
+          "78.6",
+          "0.576"
+        ],
+        [
+          "Sag_T2WI",
+          "0.779",
+          "89.0",
+          "62.3",
+          "89.9",
+          "60.2",
+          "72.7",
+          "0.513"
+        ],
+        [
+          "Ax_DWI+Sag_T2WI",
+          "0.847",
+          "69.9",
+          "86.0",
+          "81.7",
+          "76.1",
+          "79.7",
+          "0.558"
+        ],
+        [
+          "Ax_DWI+Sag_T1C",
+          "0.871",
+          "83.6",
+          "76.3",
+          "87.9",
+          "69.3",
+          "79.1",
+          "0.599"
+        ],
+        [
+          "Sag_T2WI+Sag_T1C",
+          "0.850",
+          "72.6",
+          "84.2",
+          "82.8",
+          "74.7",
+          "79.7",
+          "0.568"
+        ],
+        [
+          "Combined",
+          "0.913",
+          "82.2",
+          "86.8",
+          "88.4",
+          "80.0",
+          "85.0",
+          "0.690"
+        ]
+      ],
+      "external": [
+        [
+          "Ax_DWI",
+          "0.717",
+          "75.6",
+          "67.7",
+          "51.2",
+          "86.1",
+          "73.5",
+          "0.434"
+        ],
+        [
+          "Sag_T1C",
+          "0.733",
+          "73.2",
+          "74.2",
+          "51.1",
+          "88.2",
+          "73.5",
+          "0.474"
+        ],
+        [
+          "Sag_T2WI",
+          "0.734",
+          "75.6",
+          "67.7",
+          "51.2",
+          "86.1",
+          "73.5",
+          "0.434"
+        ],
+        [
+          "Ax_DWI+Sag_T2WI",
+          "0.763",
+          "80.5",
+          "61.3",
+          "84.6",
+          "54.3",
+          "75.2",
+          "0.418"
+        ],
+        [
+          "Ax_DWI+Sag_T1C",
+          "0.786",
+          "85.4",
+          "61.3",
+          "61.3",
+          "85.4",
+          "78.7",
+          "0.467"
+        ],
+        [
+          "Sag_T2WI+Sag_T1C",
+          "0.815",
+          "61.0",
+          "90.3",
+          "46.7",
+          "94.3",
+          "69.0",
+          "0.513"
+        ],
+        [
+          "Combined",
+          "0.829",
+          "68.3",
+          "83.9",
+          "50.0",
+          "91.8",
+          "72.6",
+          "0.522"
+        ]
+      ]
+    }
+  },
+  "significance_004": {
+    "alpha": "0.05",
+    "printed_range": [
+      "0.015",
+      "0.047"
+    ],
+    "three_named": [
+      "Ax_DWI",
+      "Sag_T2WI",
+      "Ax_DWI+Sag_T2WI"
+    ],
+    "reported_label_zh": "差异无统计学意义",
+    "comparisons_under_combined_family": 6
+  },
+  "files": [
+    {
+      "name": "003-T003.png",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202408/images/1674-8034-15-08-003-T003.png",
+      "bytes": 353120,
+      "sha256": "311cd88cad69d4baecaefa4c53b2d74c634bc83a8f52fc5f2326743a5d457d77",
+      "place": "Table 3 on publisher website"
+    },
+    {
+      "name": "003-T002.png",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202408/images/1674-8034-15-08-003-T002.png",
+      "bytes": 248899,
+      "sha256": "f60bfe79c8caa3708691d35a6d52f7b75b53908994829278a8d5a64383694d53",
+      "place": "Table 2 published clinical aggregate source"
+    },
+    {
+      "name": "003-F004.png",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202408/images/1674-8034-15-08-003-F004.png",
+      "bytes": 172361,
+      "sha256": "8f0e469482a96e9518a8f8a20b18a295113804a918bd3c74044d874940014246",
+      "place": "published Figure 4 ROC"
+    },
+    {
+      "name": "004-T003.png",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202408/images/1674-8034-15-08-004-T003.png",
+      "bytes": 420341,
+      "sha256": "8ae8f0a38318a65b8a9053e77c5c20c054c2330946a20b2de8d6071bd2054c1c",
+      "place": "Table 3 on publisher website"
+    },
+    {
+      "name": "004-T002.png",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202408/images/1674-8034-15-08-004-T002.png",
+      "bytes": 248952,
+      "sha256": "713f190882cd5ecc72c8e86aa371d82689ae6c2d6ae9d2e8cb7ec010edc3b3c6",
+      "place": "Table 2 published clinical aggregate source"
+    },
+    {
+      "name": "003-pdf.pdf",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202408/1674-8034-15-08-003s.pdf",
+      "bytes": 848324,
+      "sha256": "cf262e9231008d29bb3c36d8576628f8e53266ab155c78dd891faa4231610028",
+      "place": "printed pp.17,18,21; Figure 4 and Tables 2–3"
+    },
+    {
+      "name": "004-pdf.pdf",
+      "url": "https://www.med-sci.cn/cgzcx/article/cjmri-202408/1674-8034-15-08-004s.pdf",
+      "bytes": 909320,
+      "sha256": "7905302d5f2f178d5850fcef54d41be01065753e817e5906722d820a194bc3ee",
+      "place": "printed pp.25,27–29; Tables 2–3"
+    }
+  ],
+  "comparison_sources": {
+    "DeLong": "https://pubmed.ncbi.nlm.nih.gov/3203132/"
+  },
+  "figure4_geometry": {
+    "native_dims": [
+      1123,
+      475
+    ],
+    "frames": {
+      "train": [
+        75,
+        548,
+        28,
+        381
+      ],
+      "external": [
+        630,
+        1103,
+        28,
+        380
+      ]
+    },
+    "frozen_residuals": {
+      "train": {
+        "positive": {
+          "median_px": 18.920814113,
+          "mean_px": 19.99141243,
+          "n_within_3_px": 30,
+          "n_sampled": 292
+        },
+        "negative": {
+          "median_px": 2.828427125,
+          "mean_px": 2.894899094,
+          "n_within_3_px": 210,
+          "n_sampled": 268
+        }
+      },
+      "external": {
+        "positive": {
+          "median_px": 18.357559751,
+          "mean_px": 19.462982137,
+          "n_within_3_px": 25,
+          "n_sampled": 300
+        },
+        "negative": {
+          "median_px": 2.236067977,
+          "mean_px": 2.73417952,
+          "n_within_3_px": 207,
+          "n_sampled": 282
+        }
+      }
+    },
+    "method": "Coordinates from axes; 300 uniform x samples in [0.08,0.95], truncate the bottom area with legend and compare each hypothetical binary ROC polyline to the nearest publisher orange pixel."
+  }
+}

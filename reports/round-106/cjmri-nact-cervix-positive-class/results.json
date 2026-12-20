@@ -1,0 +1,2945 @@
+{
+  "003_Figure4_orange_axis_replay": {
+    "external": {
+      "negative": {
+        "mean_px": 2.73417952,
+        "median_px": 2.236067977,
+        "n_sampled": 282,
+        "n_within_3_px": 207
+      },
+      "positive": {
+        "mean_px": 19.462982137,
+        "median_px": 18.357559751,
+        "n_sampled": 300,
+        "n_within_3_px": 25
+      }
+    },
+    "train": {
+      "negative": {
+        "mean_px": 2.894899094,
+        "median_px": 2.828427125,
+        "n_sampled": 268,
+        "n_within_3_px": 210
+      },
+      "positive": {
+        "mean_px": 19.99141243,
+        "median_px": 18.920814113,
+        "n_sampled": 292,
+        "n_within_3_px": 30
+      }
+    }
+  },
+  "003_LNr_independent_from_table2": {
+    "external": {
+      "AUC_both_orientations": 0.750534188,
+      "case_counts": {
+        "FN": 9,
+        "FP": 11,
+        "TN": 61,
+        "TP": 17
+      },
+      "clinical_positive_metrics": {
+        "ACC": 79.591836735,
+        "J": 0.501068376,
+        "NPV": 87.142857143,
+        "PPV": 60.714285714,
+        "SEN": 65.384615385,
+        "SPE": 84.722222222
+      },
+      "pathology_negative_corner_FPR_TPR": [
+        0.346153846,
+        0.847222222
+      ],
+      "pathology_positive_corner_FPR_TPR": [
+        0.152777778,
+        0.653846154
+      ]
+    },
+    "train": {
+      "AUC_both_orientations": 0.69036009,
+      "case_counts": {
+        "FN": 19,
+        "FP": 22,
+        "TN": 102,
+        "TP": 24
+      },
+      "clinical_positive_metrics": {
+        "ACC": 75.449101796,
+        "J": 0.38072018,
+        "NPV": 84.297520661,
+        "PPV": 52.173913043,
+        "SEN": 55.813953488,
+        "SPE": 82.258064516
+      },
+      "pathology_negative_corner_FPR_TPR": [
+        0.441860465,
+        0.822580645
+      ],
+      "pathology_positive_corner_FPR_TPR": [
+        0.177419355,
+        0.558139535
+      ]
+    }
+  },
+  "003_age_comparison": {
+    "external": {
+      "Welch": {
+        "df": 37.561807059,
+        "p_two_sided": 0.323269561,
+        "t": 1.000921373
+      },
+      "pooled": {
+        "df": 96.0,
+        "p_two_sided": 0.272382117,
+        "t": 1.103931828
+      },
+      "printed_p": "0.272"
+    },
+    "train": {
+      "Welch": {
+        "df": 56.205125185,
+        "p_two_sided": 0.031009457,
+        "t": 2.212526863
+      },
+      "pooled": {
+        "df": 165.0,
+        "p_two_sided": 0.008905398,
+        "t": 2.647092051
+      },
+      "printed_p": "0.031"
+    }
+  },
+  "003_external_combined_two_operating_points": {
+    "clinical_positive_counts_from_SEN_SPE_ACC": {
+      "FN": 5,
+      "FP": 22,
+      "TN": 50,
+      "TP": 21
+    },
+    "clinical_positive_counts_from_swapped_PPV_NPV_Youden": {
+      "FN": 4,
+      "FP": 18,
+      "TN": 54,
+      "TP": 22
+    },
+    "second_strictly_dominates_first": true
+  },
+  "004_unadjusted_alpha_and_alternate_family": {
+    "all_three_named_comparisons_below_paper_alpha": true,
+    "illustrative_6_comparison_Bonferroni_raw_threshold": 0.008333333,
+    "paper_alpha": 0.05,
+    "reported_P_range": [
+      "0.015",
+      "0.047"
+    ]
+  },
+  "cross_paper_squamous_counts_not_individual_linkage": {
+    "external": {
+      "003_all_squamous_total": 98,
+      "004_other_count": 15,
+      "004_squamous_count": 98,
+      "NACT_cycle_counts_delta_004_minus_003": [
+        5,
+        9,
+        1
+      ]
+    },
+    "train": {
+      "003_all_squamous_total": 167,
+      "004_other_count": 20,
+      "004_squamous_count": 167,
+      "NACT_cycle_counts_delta_004_minus_003": [
+        9,
+        10,
+        1
+      ]
+    }
+  },
+  "papers": {
+    "003": {
+      "external": {
+        "fully_recovered_orientation_count": {
+          "both": 2,
+          "neither": 0,
+          "predictive_only": 1,
+          "rates_only": 0
+        },
+        "normative_group_sizes": {
+          "negative": 72,
+          "positive": 26
+        },
+        "number_of_rows": 5,
+        "rates_and_accuracy_orientation_count": {
+          "clinical": 3,
+          "flipped": 2
+        },
+        "rates_only_orientation_count": {
+          "clinical": 3,
+          "flipped": 2
+        },
+        "table": {
+          "Ax_DWI": {
+            "AUC": "0.757",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 21,
+                  "TN": 51,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 71.428571429,
+                  "J": 0.439102564,
+                  "NPV": 87.931034483,
+                  "PPV": 47.5,
+                  "SEN": 73.076923077,
+                  "SPE": 70.833333333
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 21,
+                  "TN": 51,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 71.428571429,
+                  "J": 0.439102564,
+                  "NPV": 87.931034483,
+                  "PPV": 47.5,
+                  "SEN": 73.076923077,
+                  "SPE": 70.833333333
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 21,
+                  "TN": 51,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 71.428571429,
+                  "J": 0.439102564,
+                  "NPV": 87.931034483,
+                  "PPV": 47.5,
+                  "SEN": 73.076923077,
+                  "SPE": 70.833333333
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 21,
+                  "TN": 51,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 71.428571429,
+                  "J": 0.439102564,
+                  "NPV": 87.931034483,
+                  "PPV": 47.5,
+                  "SEN": 73.076923077,
+                  "SPE": 70.833333333
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 21,
+                  "TN": 51,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 71.428571429,
+                  "J": 0.439102564,
+                  "NPV": 87.931034483,
+                  "PPV": 47.5,
+                  "SEN": 73.076923077,
+                  "SPE": 70.833333333
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 21,
+                  "TN": 51,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 71.428571429,
+                  "J": 0.439102564,
+                  "NPV": 87.931034483,
+                  "PPV": 47.5,
+                  "SEN": 73.076923077,
+                  "SPE": 70.833333333
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "71.4",
+              "J": "0.439",
+              "NPV": "47.5",
+              "PPV": "87.9",
+              "SEN": "70.8",
+              "SPE": "73.1"
+            }
+          },
+          "Combined": {
+            "AUC": "0.827",
+            "by_all_except_Youden": [],
+            "by_all_except_accuracy": [],
+            "by_all_fields": [],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 4,
+                  "FP": 18,
+                  "TN": 54,
+                  "TP": 22
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 77.551020408,
+                  "J": 0.596153846,
+                  "NPV": 93.103448276,
+                  "PPV": 55.0,
+                  "SEN": 84.615384615,
+                  "SPE": 75.0
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 5,
+                  "FP": 22,
+                  "TN": 50,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.448979592,
+                  "J": 0.502136752,
+                  "NPV": 90.909090909,
+                  "PPV": 48.837209302,
+                  "SEN": 80.769230769,
+                  "SPE": 69.444444444
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 5,
+                  "FP": 22,
+                  "TN": 50,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.448979592,
+                  "J": 0.502136752,
+                  "NPV": 90.909090909,
+                  "PPV": 48.837209302,
+                  "SEN": 80.769230769,
+                  "SPE": 69.444444444
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "72.4",
+              "J": "0.596",
+              "NPV": "55.0",
+              "PPV": "93.1",
+              "SEN": "80.8",
+              "SPE": "69.4"
+            }
+          },
+          "LNr": {
+            "AUC": "0.751",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 9,
+                  "FP": 11,
+                  "TN": 61,
+                  "TP": 17
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.591836735,
+                  "J": 0.501068376,
+                  "NPV": 87.142857143,
+                  "PPV": 60.714285714,
+                  "SEN": 65.384615385,
+                  "SPE": 84.722222222
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 9,
+                  "FP": 11,
+                  "TN": 61,
+                  "TP": 17
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.591836735,
+                  "J": 0.501068376,
+                  "NPV": 87.142857143,
+                  "PPV": 60.714285714,
+                  "SEN": 65.384615385,
+                  "SPE": 84.722222222
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 9,
+                  "FP": 11,
+                  "TN": 61,
+                  "TP": 17
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.591836735,
+                  "J": 0.501068376,
+                  "NPV": 87.142857143,
+                  "PPV": 60.714285714,
+                  "SEN": 65.384615385,
+                  "SPE": 84.722222222
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 9,
+                  "FP": 11,
+                  "TN": 61,
+                  "TP": 17
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.591836735,
+                  "J": 0.501068376,
+                  "NPV": 87.142857143,
+                  "PPV": 60.714285714,
+                  "SEN": 65.384615385,
+                  "SPE": 84.722222222
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 9,
+                  "FP": 11,
+                  "TN": 61,
+                  "TP": 17
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.591836735,
+                  "J": 0.501068376,
+                  "NPV": 87.142857143,
+                  "PPV": 60.714285714,
+                  "SEN": 65.384615385,
+                  "SPE": 84.722222222
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 9,
+                  "FP": 11,
+                  "TN": 61,
+                  "TP": 17
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.591836735,
+                  "J": 0.501068376,
+                  "NPV": 87.142857143,
+                  "PPV": 60.714285714,
+                  "SEN": 65.384615385,
+                  "SPE": 84.722222222
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "79.6",
+              "J": "0.501",
+              "NPV": "60.7",
+              "PPV": "87.1",
+              "SEN": "65.4",
+              "SPE": "84.7"
+            }
+          },
+          "Sag_T1C": {
+            "AUC": "0.715",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 25,
+                  "TN": 47,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 67.346938776,
+                  "J": 0.383547009,
+                  "NPV": 87.037037037,
+                  "PPV": 43.181818182,
+                  "SEN": 73.076923077,
+                  "SPE": 65.277777778
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 25,
+                  "TN": 47,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 67.346938776,
+                  "J": 0.383547009,
+                  "NPV": 87.037037037,
+                  "PPV": 43.181818182,
+                  "SEN": 73.076923077,
+                  "SPE": 65.277777778
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 25,
+                  "TN": 47,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 67.346938776,
+                  "J": 0.383547009,
+                  "NPV": 87.037037037,
+                  "PPV": 43.181818182,
+                  "SEN": 73.076923077,
+                  "SPE": 65.277777778
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 25,
+                  "TN": 47,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 67.346938776,
+                  "J": 0.383547009,
+                  "NPV": 87.037037037,
+                  "PPV": 43.181818182,
+                  "SEN": 73.076923077,
+                  "SPE": 65.277777778
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 25,
+                  "TN": 47,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 67.346938776,
+                  "J": 0.383547009,
+                  "NPV": 87.037037037,
+                  "PPV": 43.181818182,
+                  "SEN": 73.076923077,
+                  "SPE": 65.277777778
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 7,
+                  "FP": 25,
+                  "TN": 47,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 67.346938776,
+                  "J": 0.383547009,
+                  "NPV": 87.037037037,
+                  "PPV": 43.181818182,
+                  "SEN": 73.076923077,
+                  "SPE": 65.277777778
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "67.3",
+              "J": "0.384",
+              "NPV": "43.2",
+              "PPV": "87.0",
+              "SEN": "65.3",
+              "SPE": "73.1"
+            }
+          },
+          "Sag_T2WI": {
+            "AUC": "0.698",
+            "by_all_except_Youden": [],
+            "by_all_except_accuracy": [],
+            "by_all_fields": [],
+            "by_predictive_values_and_Youden": [],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 9,
+                  "FP": 25,
+                  "TN": 47,
+                  "TP": 17
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 65.306122449,
+                  "J": 0.306623932,
+                  "NPV": 83.928571429,
+                  "PPV": 40.476190476,
+                  "SEN": 65.384615385,
+                  "SPE": 65.277777778
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 9,
+                  "FP": 25,
+                  "TN": 47,
+                  "TP": 17
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 65.306122449,
+                  "J": 0.306623932,
+                  "NPV": 83.928571429,
+                  "PPV": 40.476190476,
+                  "SEN": 65.384615385,
+                  "SPE": 65.277777778
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "65.3",
+              "J": "0.307",
+              "NPV": "40.8",
+              "PPV": "87.8",
+              "SEN": "65.4",
+              "SPE": "65.3"
+            }
+          }
+        }
+      },
+      "train": {
+        "fully_recovered_orientation_count": {
+          "both": 2,
+          "neither": 0,
+          "predictive_only": 0,
+          "rates_only": 1
+        },
+        "normative_group_sizes": {
+          "negative": 124,
+          "positive": 43
+        },
+        "number_of_rows": 5,
+        "rates_and_accuracy_orientation_count": {
+          "clinical": 1,
+          "flipped": 4
+        },
+        "rates_only_orientation_count": {
+          "clinical": 1,
+          "flipped": 4
+        },
+        "table": {
+          "Ax_DWI": {
+            "AUC": "0.782",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 21,
+                  "FP": 14,
+                  "TN": 110,
+                  "TP": 22
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.041916168,
+                  "J": 0.398724681,
+                  "NPV": 83.969465649,
+                  "PPV": 61.111111111,
+                  "SEN": 51.162790698,
+                  "SPE": 88.709677419
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [],
+            "by_all_fields": [],
+            "by_predictive_values_and_Youden": [],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 21,
+                  "FP": 14,
+                  "TN": 110,
+                  "TP": 22
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.041916168,
+                  "J": 0.398724681,
+                  "NPV": 83.969465649,
+                  "PPV": 61.111111111,
+                  "SEN": 51.162790698,
+                  "SPE": 88.709677419
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 21,
+                  "FP": 14,
+                  "TN": 110,
+                  "TP": 22
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.041916168,
+                  "J": 0.398724681,
+                  "NPV": 83.969465649,
+                  "PPV": 61.111111111,
+                  "SEN": 51.162790698,
+                  "SPE": 88.709677419
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "79.0",
+              "J": "0.398",
+              "NPV": "84.0",
+              "PPV": "61.1",
+              "SEN": "88.7",
+              "SPE": "51.2"
+            }
+          },
+          "Combined": {
+            "AUC": "0.848",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 11,
+                  "FP": 27,
+                  "TN": 97,
+                  "TP": 32
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 77.245508982,
+                  "J": 0.526444111,
+                  "NPV": 89.814814815,
+                  "PPV": 54.237288136,
+                  "SEN": 74.418604651,
+                  "SPE": 78.225806452
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 11,
+                  "FP": 27,
+                  "TN": 97,
+                  "TP": 32
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 77.245508982,
+                  "J": 0.526444111,
+                  "NPV": 89.814814815,
+                  "PPV": 54.237288136,
+                  "SEN": 74.418604651,
+                  "SPE": 78.225806452
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 11,
+                  "FP": 27,
+                  "TN": 97,
+                  "TP": 32
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 77.245508982,
+                  "J": 0.526444111,
+                  "NPV": 89.814814815,
+                  "PPV": 54.237288136,
+                  "SEN": 74.418604651,
+                  "SPE": 78.225806452
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 11,
+                  "FP": 27,
+                  "TN": 97,
+                  "TP": 32
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 77.245508982,
+                  "J": 0.526444111,
+                  "NPV": 89.814814815,
+                  "PPV": 54.237288136,
+                  "SEN": 74.418604651,
+                  "SPE": 78.225806452
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 11,
+                  "FP": 27,
+                  "TN": 97,
+                  "TP": 32
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 77.245508982,
+                  "J": 0.526444111,
+                  "NPV": 89.814814815,
+                  "PPV": 54.237288136,
+                  "SEN": 74.418604651,
+                  "SPE": 78.225806452
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 11,
+                  "FP": 27,
+                  "TN": 97,
+                  "TP": 32
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 77.245508982,
+                  "J": 0.526444111,
+                  "NPV": 89.814814815,
+                  "PPV": 54.237288136,
+                  "SEN": 74.418604651,
+                  "SPE": 78.225806452
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "77.2",
+              "J": "0.526",
+              "NPV": "54.2",
+              "PPV": "89.8",
+              "SEN": "78.2",
+              "SPE": "74.4"
+            }
+          },
+          "LNr": {
+            "AUC": "0.690",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 19,
+                  "FP": 22,
+                  "TN": 102,
+                  "TP": 24
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.449101796,
+                  "J": 0.38072018,
+                  "NPV": 84.297520661,
+                  "PPV": 52.173913043,
+                  "SEN": 55.813953488,
+                  "SPE": 82.258064516
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 19,
+                  "FP": 22,
+                  "TN": 102,
+                  "TP": 24
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.449101796,
+                  "J": 0.38072018,
+                  "NPV": 84.297520661,
+                  "PPV": 52.173913043,
+                  "SEN": 55.813953488,
+                  "SPE": 82.258064516
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 19,
+                  "FP": 22,
+                  "TN": 102,
+                  "TP": 24
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.449101796,
+                  "J": 0.38072018,
+                  "NPV": 84.297520661,
+                  "PPV": 52.173913043,
+                  "SEN": 55.813953488,
+                  "SPE": 82.258064516
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 19,
+                  "FP": 22,
+                  "TN": 102,
+                  "TP": 24
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.449101796,
+                  "J": 0.38072018,
+                  "NPV": 84.297520661,
+                  "PPV": 52.173913043,
+                  "SEN": 55.813953488,
+                  "SPE": 82.258064516
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 19,
+                  "FP": 22,
+                  "TN": 102,
+                  "TP": 24
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.449101796,
+                  "J": 0.38072018,
+                  "NPV": 84.297520661,
+                  "PPV": 52.173913043,
+                  "SEN": 55.813953488,
+                  "SPE": 82.258064516
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 19,
+                  "FP": 22,
+                  "TN": 102,
+                  "TP": 24
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.449101796,
+                  "J": 0.38072018,
+                  "NPV": 84.297520661,
+                  "PPV": 52.173913043,
+                  "SEN": 55.813953488,
+                  "SPE": 82.258064516
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "75.4",
+              "J": "0.381",
+              "NPV": "52.2",
+              "PPV": "84.3",
+              "SEN": "82.3",
+              "SPE": "55.8"
+            }
+          },
+          "Sag_T1C": {
+            "AUC": "0.816",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 16,
+                  "FP": 13,
+                  "TN": 111,
+                  "TP": 27
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 82.634730539,
+                  "J": 0.523068267,
+                  "NPV": 87.401574803,
+                  "PPV": 67.5,
+                  "SEN": 62.790697674,
+                  "SPE": 89.516129032
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 16,
+                  "FP": 13,
+                  "TN": 111,
+                  "TP": 27
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 82.634730539,
+                  "J": 0.523068267,
+                  "NPV": 87.401574803,
+                  "PPV": 67.5,
+                  "SEN": 62.790697674,
+                  "SPE": 89.516129032
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 16,
+                  "FP": 13,
+                  "TN": 111,
+                  "TP": 27
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 82.634730539,
+                  "J": 0.523068267,
+                  "NPV": 87.401574803,
+                  "PPV": 67.5,
+                  "SEN": 62.790697674,
+                  "SPE": 89.516129032
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 16,
+                  "FP": 13,
+                  "TN": 111,
+                  "TP": 27
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 82.634730539,
+                  "J": 0.523068267,
+                  "NPV": 87.401574803,
+                  "PPV": 67.5,
+                  "SEN": 62.790697674,
+                  "SPE": 89.516129032
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 16,
+                  "FP": 13,
+                  "TN": 111,
+                  "TP": 27
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 82.634730539,
+                  "J": 0.523068267,
+                  "NPV": 87.401574803,
+                  "PPV": 67.5,
+                  "SEN": 62.790697674,
+                  "SPE": 89.516129032
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 16,
+                  "FP": 13,
+                  "TN": 111,
+                  "TP": 27
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 82.634730539,
+                  "J": 0.523068267,
+                  "NPV": 87.401574803,
+                  "PPV": 67.5,
+                  "SEN": 62.790697674,
+                  "SPE": 89.516129032
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "82.6",
+              "J": "0.523",
+              "NPV": "87.4",
+              "PPV": "67.5",
+              "SEN": "89.5",
+              "SPE": "62.8"
+            }
+          },
+          "Sag_T2WI": {
+            "AUC": "0.779",
+            "by_all_except_Youden": [],
+            "by_all_except_accuracy": [],
+            "by_all_fields": [],
+            "by_predictive_values_and_Youden": [],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 15,
+                  "FP": 38,
+                  "TN": 86,
+                  "TP": 28
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 68.263473054,
+                  "J": 0.344711178,
+                  "NPV": 85.148514851,
+                  "PPV": 42.424242424,
+                  "SEN": 65.11627907,
+                  "SPE": 69.35483871
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 15,
+                  "FP": 38,
+                  "TN": 86,
+                  "TP": 28
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 68.263473054,
+                  "J": 0.344711178,
+                  "NPV": 85.148514851,
+                  "PPV": 42.424242424,
+                  "SEN": 65.11627907,
+                  "SPE": 69.35483871
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "68.3",
+              "J": "0.345",
+              "NPV": "100",
+              "PPV": "37.7",
+              "SEN": "65.1",
+              "SPE": "69.4"
+            }
+          }
+        }
+      }
+    },
+    "004": {
+      "external": {
+        "fully_recovered_orientation_count": {
+          "both": 5,
+          "neither": 0,
+          "predictive_only": 0,
+          "rates_only": 1
+        },
+        "normative_group_sizes": {
+          "negative": 82,
+          "positive": 31
+        },
+        "number_of_rows": 7,
+        "rates_and_accuracy_orientation_count": {
+          "clinical": 0,
+          "flipped": 6
+        },
+        "rates_only_orientation_count": {
+          "clinical": 0,
+          "flipped": 7
+        },
+        "table": {
+          "Ax_DWI": {
+            "AUC": "0.717",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "73.5",
+              "J": "0.434",
+              "NPV": "51.2",
+              "PPV": "86.1",
+              "SEN": "75.6",
+              "SPE": "67.7"
+            }
+          },
+          "Ax_DWI+Sag_T1C": {
+            "AUC": "0.786",
+            "by_all_except_Youden": [],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 12,
+                  "TN": 70,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 78.761061947,
+                  "J": 0.466561762,
+                  "NPV": 85.365853659,
+                  "PPV": 61.290322581,
+                  "SEN": 61.290322581,
+                  "SPE": 85.365853659
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 12,
+                  "TN": 70,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 78.761061947,
+                  "J": 0.466561762,
+                  "NPV": 85.365853659,
+                  "PPV": 61.290322581,
+                  "SEN": 61.290322581,
+                  "SPE": 85.365853659
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 12,
+                  "TN": 70,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 78.761061947,
+                  "J": 0.466561762,
+                  "NPV": 85.365853659,
+                  "PPV": 61.290322581,
+                  "SEN": 61.290322581,
+                  "SPE": 85.365853659
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [],
+            "printed": {
+              "ACC": "78.7",
+              "J": "0.467",
+              "NPV": "61.3",
+              "PPV": "85.4",
+              "SEN": "85.4",
+              "SPE": "61.3"
+            }
+          },
+          "Ax_DWI+Sag_T2WI": {
+            "AUC": "0.763",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 16,
+                  "TN": 66,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.221238938,
+                  "J": 0.417781275,
+                  "NPV": 84.615384615,
+                  "PPV": 54.285714286,
+                  "SEN": 61.290322581,
+                  "SPE": 80.487804878
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 16,
+                  "TN": 66,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.221238938,
+                  "J": 0.417781275,
+                  "NPV": 84.615384615,
+                  "PPV": 54.285714286,
+                  "SEN": 61.290322581,
+                  "SPE": 80.487804878
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 16,
+                  "TN": 66,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.221238938,
+                  "J": 0.417781275,
+                  "NPV": 84.615384615,
+                  "PPV": 54.285714286,
+                  "SEN": 61.290322581,
+                  "SPE": 80.487804878
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 16,
+                  "TN": 66,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.221238938,
+                  "J": 0.417781275,
+                  "NPV": 84.615384615,
+                  "PPV": 54.285714286,
+                  "SEN": 61.290322581,
+                  "SPE": 80.487804878
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 16,
+                  "TN": 66,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.221238938,
+                  "J": 0.417781275,
+                  "NPV": 84.615384615,
+                  "PPV": 54.285714286,
+                  "SEN": 61.290322581,
+                  "SPE": 80.487804878
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 16,
+                  "TN": 66,
+                  "TP": 19
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 75.221238938,
+                  "J": 0.417781275,
+                  "NPV": 84.615384615,
+                  "PPV": 54.285714286,
+                  "SEN": 61.290322581,
+                  "SPE": 80.487804878
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "75.2",
+              "J": "0.418",
+              "NPV": "84.6",
+              "PPV": "54.3",
+              "SEN": "80.5",
+              "SPE": "61.3"
+            }
+          },
+          "Combined": {
+            "AUC": "0.829",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 5,
+                  "FP": 26,
+                  "TN": 56,
+                  "TP": 26
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.566371681,
+                  "J": 0.521636507,
+                  "NPV": 91.803278689,
+                  "PPV": 50.0,
+                  "SEN": 83.870967742,
+                  "SPE": 68.292682927
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 5,
+                  "FP": 26,
+                  "TN": 56,
+                  "TP": 26
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.566371681,
+                  "J": 0.521636507,
+                  "NPV": 91.803278689,
+                  "PPV": 50.0,
+                  "SEN": 83.870967742,
+                  "SPE": 68.292682927
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 5,
+                  "FP": 26,
+                  "TN": 56,
+                  "TP": 26
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.566371681,
+                  "J": 0.521636507,
+                  "NPV": 91.803278689,
+                  "PPV": 50.0,
+                  "SEN": 83.870967742,
+                  "SPE": 68.292682927
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 5,
+                  "FP": 26,
+                  "TN": 56,
+                  "TP": 26
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.566371681,
+                  "J": 0.521636507,
+                  "NPV": 91.803278689,
+                  "PPV": 50.0,
+                  "SEN": 83.870967742,
+                  "SPE": 68.292682927
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 5,
+                  "FP": 26,
+                  "TN": 56,
+                  "TP": 26
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.566371681,
+                  "J": 0.521636507,
+                  "NPV": 91.803278689,
+                  "PPV": 50.0,
+                  "SEN": 83.870967742,
+                  "SPE": 68.292682927
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 5,
+                  "FP": 26,
+                  "TN": 56,
+                  "TP": 26
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.566371681,
+                  "J": 0.521636507,
+                  "NPV": 91.803278689,
+                  "PPV": 50.0,
+                  "SEN": 83.870967742,
+                  "SPE": 68.292682927
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "72.6",
+              "J": "0.522",
+              "NPV": "50.0",
+              "PPV": "91.8",
+              "SEN": "68.3",
+              "SPE": "83.9"
+            }
+          },
+          "Sag_T1C": {
+            "AUC": "0.733",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 22,
+                  "TN": 60,
+                  "TP": 23
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.473642801,
+                  "NPV": 88.235294118,
+                  "PPV": 51.111111111,
+                  "SEN": 74.193548387,
+                  "SPE": 73.170731707
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 22,
+                  "TN": 60,
+                  "TP": 23
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.473642801,
+                  "NPV": 88.235294118,
+                  "PPV": 51.111111111,
+                  "SEN": 74.193548387,
+                  "SPE": 73.170731707
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 22,
+                  "TN": 60,
+                  "TP": 23
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.473642801,
+                  "NPV": 88.235294118,
+                  "PPV": 51.111111111,
+                  "SEN": 74.193548387,
+                  "SPE": 73.170731707
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 22,
+                  "TN": 60,
+                  "TP": 23
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.473642801,
+                  "NPV": 88.235294118,
+                  "PPV": 51.111111111,
+                  "SEN": 74.193548387,
+                  "SPE": 73.170731707
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 22,
+                  "TN": 60,
+                  "TP": 23
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.473642801,
+                  "NPV": 88.235294118,
+                  "PPV": 51.111111111,
+                  "SEN": 74.193548387,
+                  "SPE": 73.170731707
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 22,
+                  "TN": 60,
+                  "TP": 23
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.473642801,
+                  "NPV": 88.235294118,
+                  "PPV": 51.111111111,
+                  "SEN": 74.193548387,
+                  "SPE": 73.170731707
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "73.5",
+              "J": "0.474",
+              "NPV": "51.1",
+              "PPV": "88.2",
+              "SEN": "73.2",
+              "SPE": "74.2"
+            }
+          },
+          "Sag_T2WI": {
+            "AUC": "0.734",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 10,
+                  "FP": 20,
+                  "TN": 62,
+                  "TP": 21
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 73.451327434,
+                  "J": 0.433516916,
+                  "NPV": 86.111111111,
+                  "PPV": 51.219512195,
+                  "SEN": 67.741935484,
+                  "SPE": 75.609756098
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "73.5",
+              "J": "0.434",
+              "NPV": "51.2",
+              "PPV": "86.1",
+              "SEN": "75.6",
+              "SPE": "67.7"
+            }
+          },
+          "Sag_T2WI+Sag_T1C": {
+            "AUC": "0.815",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 3,
+                  "FP": 32,
+                  "TN": 50,
+                  "TP": 28
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 69.026548673,
+                  "J": 0.512981904,
+                  "NPV": 94.339622642,
+                  "PPV": 46.666666667,
+                  "SEN": 90.322580645,
+                  "SPE": 60.975609756
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 3,
+                  "FP": 32,
+                  "TN": 50,
+                  "TP": 28
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 69.026548673,
+                  "J": 0.512981904,
+                  "NPV": 94.339622642,
+                  "PPV": 46.666666667,
+                  "SEN": 90.322580645,
+                  "SPE": 60.975609756
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 3,
+                  "FP": 32,
+                  "TN": 50,
+                  "TP": 28
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 69.026548673,
+                  "J": 0.512981904,
+                  "NPV": 94.339622642,
+                  "PPV": 46.666666667,
+                  "SEN": 90.322580645,
+                  "SPE": 60.975609756
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 3,
+                  "FP": 32,
+                  "TN": 50,
+                  "TP": 28
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 69.026548673,
+                  "J": 0.512981904,
+                  "NPV": 94.339622642,
+                  "PPV": 46.666666667,
+                  "SEN": 90.322580645,
+                  "SPE": 60.975609756
+                },
+                "swap_PPV_NPV": true,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 3,
+                  "FP": 32,
+                  "TN": 50,
+                  "TP": 28
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 69.026548673,
+                  "J": 0.512981904,
+                  "NPV": 94.339622642,
+                  "PPV": 46.666666667,
+                  "SEN": 90.322580645,
+                  "SPE": 60.975609756
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 3,
+                  "FP": 32,
+                  "TN": 50,
+                  "TP": 28
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 69.026548673,
+                  "J": 0.512981904,
+                  "NPV": 94.339622642,
+                  "PPV": 46.666666667,
+                  "SEN": 90.322580645,
+                  "SPE": 60.975609756
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": true
+              }
+            ],
+            "printed": {
+              "ACC": "69.0",
+              "J": "0.513",
+              "NPV": "46.7",
+              "PPV": "94.3",
+              "SEN": "61.0",
+              "SPE": "90.3"
+            }
+          }
+        }
+      },
+      "train": {
+        "fully_recovered_orientation_count": {
+          "both": 0,
+          "neither": 5,
+          "predictive_only": 0,
+          "rates_only": 0
+        },
+        "normative_group_sizes": {
+          "negative": 114,
+          "positive": 73
+        },
+        "number_of_rows": 7,
+        "rates_and_accuracy_orientation_count": {
+          "clinical": 7,
+          "flipped": 0
+        },
+        "rates_only_orientation_count": {
+          "clinical": 7,
+          "flipped": 0
+        },
+        "table": {
+          "Ax_DWI": {
+            "AUC": "0.773",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 29,
+                  "FP": 18,
+                  "TN": 96,
+                  "TP": 44
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 74.86631016,
+                  "J": 0.444844989,
+                  "NPV": 76.8,
+                  "PPV": 70.967741935,
+                  "SEN": 60.273972603,
+                  "SPE": 84.210526316
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 29,
+                  "FP": 18,
+                  "TN": 96,
+                  "TP": 44
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 74.86631016,
+                  "J": 0.444844989,
+                  "NPV": 76.8,
+                  "PPV": 70.967741935,
+                  "SEN": 60.273972603,
+                  "SPE": 84.210526316
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 29,
+                  "FP": 18,
+                  "TN": 96,
+                  "TP": 44
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 74.86631016,
+                  "J": 0.444844989,
+                  "NPV": 76.8,
+                  "PPV": 70.967741935,
+                  "SEN": 60.273972603,
+                  "SPE": 84.210526316
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 29,
+                  "FP": 18,
+                  "TN": 96,
+                  "TP": 44
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 74.86631016,
+                  "J": 0.444844989,
+                  "NPV": 76.8,
+                  "PPV": 70.967741935,
+                  "SEN": 60.273972603,
+                  "SPE": 84.210526316
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 29,
+                  "FP": 18,
+                  "TN": 96,
+                  "TP": 44
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 74.86631016,
+                  "J": 0.444844989,
+                  "NPV": 76.8,
+                  "PPV": 70.967741935,
+                  "SEN": 60.273972603,
+                  "SPE": 84.210526316
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 29,
+                  "FP": 18,
+                  "TN": 96,
+                  "TP": 44
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 74.86631016,
+                  "J": 0.444844989,
+                  "NPV": 76.8,
+                  "PPV": 70.967741935,
+                  "SEN": 60.273972603,
+                  "SPE": 84.210526316
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "74.9",
+              "J": "0.445",
+              "NPV": "76.8",
+              "PPV": "71.0",
+              "SEN": "60.3",
+              "SPE": "84.2"
+            }
+          },
+          "Ax_DWI+Sag_T1C": {
+            "AUC": "0.871",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 27,
+                  "TN": 87,
+                  "TP": 61
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.144385027,
+                  "J": 0.598774333,
+                  "NPV": 87.878787879,
+                  "PPV": 69.318181818,
+                  "SEN": 83.561643836,
+                  "SPE": 76.315789474
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 27,
+                  "TN": 87,
+                  "TP": 61
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.144385027,
+                  "J": 0.598774333,
+                  "NPV": 87.878787879,
+                  "PPV": 69.318181818,
+                  "SEN": 83.561643836,
+                  "SPE": 76.315789474
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 27,
+                  "TN": 87,
+                  "TP": 61
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.144385027,
+                  "J": 0.598774333,
+                  "NPV": 87.878787879,
+                  "PPV": 69.318181818,
+                  "SEN": 83.561643836,
+                  "SPE": 76.315789474
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 27,
+                  "TN": 87,
+                  "TP": 61
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.144385027,
+                  "J": 0.598774333,
+                  "NPV": 87.878787879,
+                  "PPV": 69.318181818,
+                  "SEN": 83.561643836,
+                  "SPE": 76.315789474
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 27,
+                  "TN": 87,
+                  "TP": 61
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.144385027,
+                  "J": 0.598774333,
+                  "NPV": 87.878787879,
+                  "PPV": 69.318181818,
+                  "SEN": 83.561643836,
+                  "SPE": 76.315789474
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 12,
+                  "FP": 27,
+                  "TN": 87,
+                  "TP": 61
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.144385027,
+                  "J": 0.598774333,
+                  "NPV": 87.878787879,
+                  "PPV": 69.318181818,
+                  "SEN": 83.561643836,
+                  "SPE": 76.315789474
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "79.1",
+              "J": "0.599",
+              "NPV": "87.9",
+              "PPV": "69.3",
+              "SEN": "83.6",
+              "SPE": "76.3"
+            }
+          },
+          "Ax_DWI+Sag_T2WI": {
+            "AUC": "0.847",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 22,
+                  "FP": 16,
+                  "TN": 98,
+                  "TP": 51
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.679144385,
+                  "J": 0.55827926,
+                  "NPV": 81.666666667,
+                  "PPV": 76.119402985,
+                  "SEN": 69.863013699,
+                  "SPE": 85.964912281
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 22,
+                  "FP": 16,
+                  "TN": 98,
+                  "TP": 51
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.679144385,
+                  "J": 0.55827926,
+                  "NPV": 81.666666667,
+                  "PPV": 76.119402985,
+                  "SEN": 69.863013699,
+                  "SPE": 85.964912281
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 22,
+                  "FP": 16,
+                  "TN": 98,
+                  "TP": 51
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.679144385,
+                  "J": 0.55827926,
+                  "NPV": 81.666666667,
+                  "PPV": 76.119402985,
+                  "SEN": 69.863013699,
+                  "SPE": 85.964912281
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 22,
+                  "FP": 16,
+                  "TN": 98,
+                  "TP": 51
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.679144385,
+                  "J": 0.55827926,
+                  "NPV": 81.666666667,
+                  "PPV": 76.119402985,
+                  "SEN": 69.863013699,
+                  "SPE": 85.964912281
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 22,
+                  "FP": 16,
+                  "TN": 98,
+                  "TP": 51
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.679144385,
+                  "J": 0.55827926,
+                  "NPV": 81.666666667,
+                  "PPV": 76.119402985,
+                  "SEN": 69.863013699,
+                  "SPE": 85.964912281
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 22,
+                  "FP": 16,
+                  "TN": 98,
+                  "TP": 51
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.679144385,
+                  "J": 0.55827926,
+                  "NPV": 81.666666667,
+                  "PPV": 76.119402985,
+                  "SEN": 69.863013699,
+                  "SPE": 85.964912281
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "79.7",
+              "J": "0.558",
+              "NPV": "81.7",
+              "PPV": "76.1",
+              "SEN": "69.9",
+              "SPE": "86.0"
+            }
+          },
+          "Combined": {
+            "AUC": "0.913",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 13,
+                  "FP": 15,
+                  "TN": 99,
+                  "TP": 60
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 85.026737968,
+                  "J": 0.690338861,
+                  "NPV": 88.392857143,
+                  "PPV": 80.0,
+                  "SEN": 82.191780822,
+                  "SPE": 86.842105263
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 13,
+                  "FP": 15,
+                  "TN": 99,
+                  "TP": 60
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 85.026737968,
+                  "J": 0.690338861,
+                  "NPV": 88.392857143,
+                  "PPV": 80.0,
+                  "SEN": 82.191780822,
+                  "SPE": 86.842105263
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 13,
+                  "FP": 15,
+                  "TN": 99,
+                  "TP": 60
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 85.026737968,
+                  "J": 0.690338861,
+                  "NPV": 88.392857143,
+                  "PPV": 80.0,
+                  "SEN": 82.191780822,
+                  "SPE": 86.842105263
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 13,
+                  "FP": 15,
+                  "TN": 99,
+                  "TP": 60
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 85.026737968,
+                  "J": 0.690338861,
+                  "NPV": 88.392857143,
+                  "PPV": 80.0,
+                  "SEN": 82.191780822,
+                  "SPE": 86.842105263
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 13,
+                  "FP": 15,
+                  "TN": 99,
+                  "TP": 60
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 85.026737968,
+                  "J": 0.690338861,
+                  "NPV": 88.392857143,
+                  "PPV": 80.0,
+                  "SEN": 82.191780822,
+                  "SPE": 86.842105263
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 13,
+                  "FP": 15,
+                  "TN": 99,
+                  "TP": 60
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 85.026737968,
+                  "J": 0.690338861,
+                  "NPV": 88.392857143,
+                  "PPV": 80.0,
+                  "SEN": 82.191780822,
+                  "SPE": 86.842105263
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "85.0",
+              "J": "0.690",
+              "NPV": "88.4",
+              "PPV": "80.0",
+              "SEN": "82.2",
+              "SPE": "86.8"
+            }
+          },
+          "Sag_T1C": {
+            "AUC": "0.793",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 15,
+                  "FP": 25,
+                  "TN": 89,
+                  "TP": 58
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 78.609625668,
+                  "J": 0.575222302,
+                  "NPV": 85.576923077,
+                  "PPV": 69.879518072,
+                  "SEN": 79.452054795,
+                  "SPE": 78.070175439
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_except_accuracy": [],
+            "by_all_fields": [],
+            "by_predictive_values_and_Youden": [],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 15,
+                  "FP": 25,
+                  "TN": 89,
+                  "TP": 58
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 78.609625668,
+                  "J": 0.575222302,
+                  "NPV": 85.576923077,
+                  "PPV": 69.879518072,
+                  "SEN": 79.452054795,
+                  "SPE": 78.070175439
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 15,
+                  "FP": 25,
+                  "TN": 89,
+                  "TP": 58
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 78.609625668,
+                  "J": 0.575222302,
+                  "NPV": 85.576923077,
+                  "PPV": 69.879518072,
+                  "SEN": 79.452054795,
+                  "SPE": 78.070175439
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "78.6",
+              "J": "0.576",
+              "NPV": "85.6",
+              "PPV": "69.9",
+              "SEN": "79.5",
+              "SPE": "78.1"
+            }
+          },
+          "Sag_T2WI": {
+            "AUC": "0.779",
+            "by_all_except_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 43,
+                  "TN": 71,
+                  "TP": 65
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.727272727,
+                  "J": 0.513217976,
+                  "NPV": 89.873417722,
+                  "PPV": 60.185185185,
+                  "SEN": 89.04109589,
+                  "SPE": 62.280701754
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_except_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 43,
+                  "TN": 71,
+                  "TP": 65
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.727272727,
+                  "J": 0.513217976,
+                  "NPV": 89.873417722,
+                  "PPV": 60.185185185,
+                  "SEN": 89.04109589,
+                  "SPE": 62.280701754
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_all_fields": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 43,
+                  "TN": 71,
+                  "TP": 65
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.727272727,
+                  "J": 0.513217976,
+                  "NPV": 89.873417722,
+                  "PPV": 60.185185185,
+                  "SEN": 89.04109589,
+                  "SPE": 62.280701754
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_predictive_values_and_Youden": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 43,
+                  "TN": 71,
+                  "TP": 65
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.727272727,
+                  "J": 0.513217976,
+                  "NPV": 89.873417722,
+                  "PPV": 60.185185185,
+                  "SEN": 89.04109589,
+                  "SPE": 62.280701754
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 43,
+                  "TN": 71,
+                  "TP": 65
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.727272727,
+                  "J": 0.513217976,
+                  "NPV": 89.873417722,
+                  "PPV": 60.185185185,
+                  "SEN": 89.04109589,
+                  "SPE": 62.280701754
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 8,
+                  "FP": 43,
+                  "TN": 71,
+                  "TP": 65
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 72.727272727,
+                  "J": 0.513217976,
+                  "NPV": 89.873417722,
+                  "PPV": 60.185185185,
+                  "SEN": 89.04109589,
+                  "SPE": 62.280701754
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "72.7",
+              "J": "0.513",
+              "NPV": "89.9",
+              "PPV": "60.2",
+              "SEN": "89.0",
+              "SPE": "62.3"
+            }
+          },
+          "Sag_T2WI+Sag_T1C": {
+            "AUC": "0.850",
+            "by_all_except_Youden": [],
+            "by_all_except_accuracy": [],
+            "by_all_fields": [],
+            "by_predictive_values_and_Youden": [],
+            "by_rates": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 20,
+                  "FP": 18,
+                  "TN": 96,
+                  "TP": 53
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.679144385,
+                  "J": 0.56813266,
+                  "NPV": 82.75862069,
+                  "PPV": 74.647887324,
+                  "SEN": 72.602739726,
+                  "SPE": 84.210526316
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "by_rates_and_accuracy": [
+              {
+                "clinical_positive_confusion": {
+                  "FN": 20,
+                  "FP": 18,
+                  "TN": 96,
+                  "TP": 53
+                },
+                "clinical_positive_exact_metrics": {
+                  "ACC": 79.679144385,
+                  "J": 0.56813266,
+                  "NPV": 82.75862069,
+                  "PPV": 74.647887324,
+                  "SEN": 72.602739726,
+                  "SPE": 84.210526316
+                },
+                "swap_PPV_NPV": false,
+                "swap_SEN_SPE": false
+              }
+            ],
+            "printed": {
+              "ACC": "79.7",
+              "J": "0.568",
+              "NPV": "82.8",
+              "PPV": "74.7",
+              "SEN": "72.6",
+              "SPE": "84.2"
+            }
+          }
+        }
+      }
+    }
+  },
+  "table_004_external_AxDWI_and_SagT2WI_printed_point_metrics_identical": true
+}
