@@ -8,6 +8,8 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import time
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as E
 
@@ -44,8 +46,16 @@ def verify(m):
     if opts.cache_dir:
         b = (opts.cache_dir/m['cache_name']).read_bytes()
     else:
-        with urlopen(Request(m['machine_url'],headers={'User-Agent':'Mozilla/5.0'}),timeout=20) as fh:
-            b=fh.read()
+        for attempt in range(3):
+            try:
+                with urlopen(Request(m['machine_url'],headers={'User-Agent':'Mozilla/5.0'}),timeout=22) as fh:
+                    b=fh.read()
+                break
+            except HTTPError as exc:
+                if exc.code not in (429, 502, 503, 504) or attempt==2:
+                    raise RuntimeError(f'{id} fetch: HTTP {exc.code}; use the public source URL and --cache-dir') from exc
+                wait=exc.headers.get('Retry-After','')
+                time.sleep(min(40, max(3*(2**attempt), int(wait) if wait.isdigit() else 0)))
     sha=hashlib.sha256(b).hexdigest()
     checks=[]
     if id=='three_country':
@@ -97,6 +107,14 @@ def verify(m):
         raise AssertionError(id)
     return {'id':id,'sha256':sha,'same_as_captured':sha==m['sha256'],'checks':checks}
 
-with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-    rows=list(ex.map(verify,[m for m in meta['sources'] if 'machine_url' in m]))
+machine=[m for m in meta['sources'] if 'machine_url' in m]
+if opts.online:
+    rows=[]
+    for m in machine:
+        if rows:
+            time.sleep(1.15)
+        rows.append(verify(m))
+else:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        rows=list(ex.map(verify,machine))
 print(json.dumps({'machine_verified':rows,'manual_anchors_in_sources_json':True},ensure_ascii=False,indent=2))
