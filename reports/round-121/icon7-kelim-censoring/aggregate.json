@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-20",
+  "sources": {
+    "kelim": {
+      "doi": "10.1093/jncics/pkaa026",
+      "url": "https://academic.oup.com/jncics/article/4/3/pkaa026/5815987",
+      "archived_edition": "https://discovery.ucl.ac.uk/id/eprint/10123745/",
+      "locators": [
+        "p.1 first main-text paragraph and analysis method",
+        "p.2 paragraph immediately above Table 1, and Table 1",
+        "Supplementary Table 3, p.3"
+      ]
+    },
+    "parent": {
+      "doi": "10.1016/S1470-2045(15)00086-8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4648090/",
+      "locator": "Table 1, high-risk group OS median and restricted mean"
+    }
+  },
+  "arm_order": [
+    "bevacizumab",
+    "control"
+  ],
+  "report_landmark_days": 100,
+  "reported_cohort_n": 1386,
+  "reported_deaths_n": 651,
+  "reported_censored_n": 735,
+  "rows": [
+    {
+      "risk": "low",
+      "kelim": "favorable",
+      "n": [
+        296,
+        287
+      ],
+      "table1_deaths": [
+        98,
+        81
+      ],
+      "s3_deaths": [
+        98,
+        81
+      ],
+      "km_median_mo": [
+        65,
+        null
+      ],
+      "s3_median_mo": [
+        33,
+        32
+      ],
+      "table1_logrank_p": 0.3,
+      "table1_cox_p": 0.28,
+      "s3_wilcoxon_p": 0.57
+    },
+    {
+      "risk": "low",
+      "kelim": "unfavorable",
+      "n": [
+        178,
+        167
+      ],
+      "table1_deaths": [
+        89,
+        83
+      ],
+      "s3_deaths": [
+        89,
+        83
+      ],
+      "km_median_mo": [
+        52.8,
+        49.8
+      ],
+      "s3_median_mo": [
+        21,
+        26
+      ],
+      "table1_logrank_p": 0.7,
+      "table1_cox_p": 0.75,
+      "s3_wilcoxon_p": 0.07
+    },
+    {
+      "risk": "high",
+      "kelim": "favorable",
+      "n": [
+        118,
+        96
+      ],
+      "table1_deaths": [
+        62,
+        55
+      ],
+      "s3_deaths": [
+        62,
+        55
+      ],
+      "km_median_mo": [
+        48.2,
+        46.6
+      ],
+      "s3_median_mo": [
+        27,
+        27
+      ],
+      "table1_logrank_p": 0.7,
+      "table1_cox_p": 0.7,
+      "s3_wilcoxon_p": 0.73
+    },
+    {
+      "risk": "high",
+      "kelim": "unfavorable",
+      "n": [
+        117,
+        127
+      ],
+      "table1_deaths": [
+        87,
+        96
+      ],
+      "s3_deaths": [
+        87,
+        96
+      ],
+      "km_median_mo": [
+        29.7,
+        20.6
+      ],
+      "s3_median_mo": [
+        22,
+        17
+      ],
+      "table1_logrank_p": 0.1,
+      "table1_cox_p": 0.09,
+      "s3_wilcoxon_p": 0.004
+    }
+  ],
+  "high_unfavorable_control_ci": {
+    "table1": [
+      17.6,
+      23.9
+    ],
+    "body": [
+      17.6,
+      23.2
+    ]
+  },
+  "kelim_std_definition": {
+    "raw_cutoff_per_day": 0.06,
+    "printed_std_medians_low_high": [
+      1.14,
+      0.96
+    ],
+    "printed_std_units": "day^-1"
+  },
+  "prior_estimates": {
+    "original_km_mo": [
+      39.7,
+      30.2
+    ],
+    "original_rmst_mo": [
+      39.3,
+      34.5
+    ],
+    "kelim_introduction_labeled_median_mo": [
+      39.3,
+      34.5
+    ]
+  }
+}
