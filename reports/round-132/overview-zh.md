@@ -6,6 +6,7 @@
 | --- | --- |
 | [INSCOC营养与恶液质](inscoc-cachexia-validation/report-zh.md) | 表10三套分母，参照定义、表3区间及外部验证阶段复核。 |
 | [胸膜间皮瘤一线证据](mesothelioma-surgery-immunotherapy-evidence/report-zh.md) | BEAT-meso截点、IND.227登记终点与MARS2试验证据核对。 |
+| [正常压力脑积水 MRI](inph-roc-orientation/report-zh.md) | 八行 ROC 以健康者为正类，原图复得541/572；五组量表矩与六项相关统计指向18人。 |
 
 ## 证据边界
 
