@@ -1,0 +1,429 @@
+{
+  "hong_2026": {
+    "patient_class_n_benign_malignant": [
+      102,
+      66
+    ],
+    "table_1_menopause_pre_post": [
+      [
+        77,
+        25
+      ],
+      [
+        38,
+        28
+      ]
+    ],
+    "table_1_CA125_35_or_less_other": [
+      [
+        84,
+        18
+      ],
+      [
+        18,
+        48
+      ]
+    ],
+    "table_1_age_mean_sd": [
+      [
+        "39.7",
+        "13.9"
+      ],
+      [
+        "49.3",
+        "14.1"
+      ]
+    ],
+    "table_1_reported_menopause_chi2": "22.01",
+    "table_1_reported_CA125_chi2": "50.97",
+    "table_1_reported_age_t": "4.441",
+    "methods_patients_benign_malignant_train_valid_test": [
+      [
+        71,
+        46
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        21,
+        14
+      ]
+    ],
+    "methods_images_train_valid_test": [
+      655,
+      72,
+      209
+    ],
+    "performance_headings": [
+      "AUC",
+      "accuracy",
+      "sensitivity",
+      "specificity"
+    ],
+    "table_2_typical": {
+      "VGG19_bn": [
+        "0.906",
+        "0.800",
+        "0.786",
+        "0.810"
+      ],
+      "DenseNet121": [
+        "0.828",
+        "0.771",
+        "0.714",
+        "0.810"
+      ],
+      "Swin Transformer-Tiny": [
+        "0.798",
+        "0.771",
+        "0.714",
+        "0.810"
+      ],
+      "ConvNeXt-Tiny": [
+        "0.823",
+        "0.743",
+        "0.714",
+        "0.762"
+      ],
+      "MobileNetV2": [
+        "0.850",
+        "0.714",
+        "0.786",
+        "0.667"
+      ],
+      "ResNet101": [
+        "0.746",
+        "0.686",
+        "0.714",
+        "0.667"
+      ]
+    },
+    "table_3_random": {
+      "VGG19_bn": [
+        "0.704",
+        "0.657",
+        "0.786",
+        "0.571"
+      ],
+      "DenseNet121": [
+        "0.888",
+        "0.829",
+        "0.786",
+        "0.857"
+      ],
+      "Swin Transformer-Tiny": [
+        "0.857",
+        "0.829",
+        "0.714",
+        "0.905"
+      ],
+      "ConvNeXt-Tiny": [
+        "0.800",
+        "0.771",
+        "0.929",
+        "0.667"
+      ],
+      "MobileNetV2": [
+        "0.724",
+        "0.686",
+        "0.571",
+        "0.762"
+      ],
+      "ResNet101": [
+        "0.833",
+        "0.743",
+        "0.643",
+        "0.810"
+      ]
+    },
+    "table_4_readers": {
+      "Senior": [
+        "0.738",
+        "0.714",
+        "0.857",
+        "0.619"
+      ],
+      "Intermediate": [
+        "0.726",
+        "0.743",
+        "0.643",
+        "0.810"
+      ],
+      "Junior": [
+        "0.738",
+        "0.714",
+        "0.857",
+        "0.619"
+      ]
+    }
+  },
+  "mmotu_preprint_v4": {
+    "figure_2_category_order": [
+      "chocolate cyst",
+      "serous cystadenoma",
+      "teratoma",
+      "theca cell tumor",
+      "simple cyst",
+      "normal ovary",
+      "mucinous cystadenoma",
+      "high grade serous"
+    ],
+    "figure_2": {
+      "OTU_2d_train": [
+        226,
+        153,
+        228,
+        57,
+        47,
+        180,
+        71,
+        38
+      ],
+      "OTU_2d_test": [
+        110,
+        66,
+        108,
+        31,
+        19,
+        87,
+        33,
+        15
+      ],
+      "OTU_CEUS_train": [
+        18,
+        16,
+        11,
+        14,
+        4,
+        0,
+        2,
+        5
+      ],
+      "OTU_CEUS_test": [
+        17,
+        24,
+        21,
+        17,
+        14,
+        0,
+        3,
+        4
+      ]
+    },
+    "table_1_images_by_group_in_figure_order": [
+      1000,
+      469,
+      70,
+      100
+    ],
+    "table_1_patients_by_group_in_figure_order": [
+      171,
+      76,
+      20,
+      27
+    ],
+    "table_10_OTU2D_8class_EfficientNetV2_M_top1_pct": "80.60"
+  },
+  "mmotu_public_code": {
+    "version": "be8455e70d2f73bdc9143236eacce4b5b38b604c",
+    "derived_from_static_configs": {
+      "2d_direct": {
+        "train": "OTU_2d/train.txt",
+        "val": "OTU_2d/val.txt",
+        "test": "OTU_2d/val.txt"
+      },
+      "2d_to_ceus": {
+        "train": "OTU_2d/train.txt",
+        "train_second_domain": "OTU_3d/train.txt",
+        "val": "OTU_3d/val.txt",
+        "test": "OTU_3d/val.txt"
+      }
+    },
+    "2d_to_ceus_published_example_total_iter_interval": [
+      40000,
+      800
+    ]
+  },
+  "pmffnet_2024": {
+    "table_1_OTU_2D_train_valid_test_images": [
+      656,
+      164,
+      382
+    ],
+    "table_1_CEUS_generalization_images": 170,
+    "Eq_6_accuracy_denominator_terms": [
+      "TP",
+      "TN",
+      "FP",
+      "TN"
+    ],
+    "IoU_Dice_percent": {
+      "2d_table_2": {
+        "UNet": [
+          "79.78",
+          "74.46"
+        ],
+        "UNet++": [
+          "83.62",
+          "79.07"
+        ],
+        "ResUNet++": [
+          "85.03",
+          "80.02"
+        ],
+        "TransUnet": [
+          "88.28",
+          "84.10"
+        ],
+        "PMFFNet": [
+          "91.15",
+          "87.25"
+        ]
+      },
+      "2d_table_4": {
+        "M2SNet": [
+          "89.29",
+          "85.33"
+        ],
+        "FCBFormer": [
+          "90.26",
+          "86.61"
+        ],
+        "SegFormer": [
+          "89.86",
+          "86.80"
+        ],
+        "SSFormer": [
+          "90.08",
+          "86.35"
+        ],
+        "PMFFNet": [
+          "91.15",
+          "87.25"
+        ]
+      },
+      "2d_table_6": {
+        "ViTAEv2+VSA": [
+          "87.30",
+          "82.91"
+        ],
+        "ViTAEv2+VSA+decoder": [
+          "90.06",
+          "86.09"
+        ],
+        "PMFFNet": [
+          "91.15",
+          "87.25"
+        ]
+      },
+      "ceus_table_3": {
+        "UNet": [
+          "62.16",
+          "60.40"
+        ],
+        "UNet++": [
+          "56.21",
+          "58.77"
+        ],
+        "ResUNet++": [
+          "69.47",
+          "66.91"
+        ],
+        "TransUnet": [
+          "71.26",
+          "72.23"
+        ],
+        "PMFFNet": [
+          "77.03",
+          "78.02"
+        ]
+      },
+      "ceus_table_5": {
+        "M2SNet": [
+          "72.18",
+          "73.50"
+        ],
+        "FCBFormer": [
+          "73.85",
+          "74.74"
+        ],
+        "SegFormer": [
+          "75.40",
+          "75.57"
+        ],
+        "SSFormer": [
+          "75.54",
+          "76.01"
+        ],
+        "PMFFNet": [
+          "77.03",
+          "78.02"
+        ]
+      },
+      "ceus_table_7": {
+        "ViTAEv2+VSA": [
+          "69.95",
+          "68.74"
+        ],
+        "ViTAEv2+VSA+decoder": [
+          "74.69",
+          "73.70"
+        ],
+        "PMFFNet": [
+          "77.03",
+          "78.02"
+        ]
+      }
+    }
+  },
+  "um_tota_2026": {
+    "reported_OTU_2D_patients": 294,
+    "table_2_comparison_3class_image_cv_accuracy_percent": [
+      "90.88",
+      "80.60"
+    ],
+    "table_4_patient_disjoint_test_images": 469,
+    "table_4_imageCV_and_patientDisjoint_accuracy_percent": {
+      "eight_class": [
+        "80.26",
+        "78.46"
+      ],
+      "three_class": [
+        "90.88",
+        "89.13"
+      ]
+    },
+    "table_3_paired_folds": 5,
+    "table_3_8class_mean_sd_percentage": {
+      "CNN-MTL": [
+        "79.31",
+        "2.96"
+      ],
+      "UM-TOTA": [
+        "80.26",
+        "1.10"
+      ]
+    },
+    "table_3_8class_printed_p": "0.178",
+    "table_7_same_folds_printed_t_p_controls": [
+      [
+        "-0.43",
+        "0.692"
+      ],
+      [
+        "1.85",
+        "0.139"
+      ],
+      [
+        "-0.85",
+        "0.445"
+      ],
+      [
+        "1.61",
+        "0.182"
+      ]
+    ]
+  }
+}
