@@ -1,0 +1,278 @@
+{
+  "schema": "med.aggregate.se-scale-lineage.v1",
+  "round": 185,
+  "audit_date_utc": "2026-12-20",
+  "repo": {
+    "pin": "10dcf542b4efe63613c4214a889f09bed13a512df92737dbcd67aac9214f2067",
+    "paths": 8425,
+    "truncated": false,
+    "reports_read": [
+      "reports/round-37/anlotinib-sts-provenance/report-zh.md",
+      "reports/round-37/anlotinib-sts-provenance/evidence.json",
+      "reports/round-135/scalp-angiosarcoma-endpoint-lineage/report-zh.md",
+      "reports/round-146/pulmonary-synovial-sarcoma-lineage/report-zh.md",
+      "reports/round-179/myxoid-liposarcoma-endpoint-citations/report-zh.md",
+      "reports/round-180/ivc-leiomyosarcoma-endpoint-and-citation-audit/report-zh.md",
+      "reports/round-182/primary-breast-angiosarcoma-source-audit/report-zh.md",
+      "reports/round-184/uterine-sarcoma-cox-and-denominator-audit/report-zh.md"
+    ]
+  },
+  "sources": {
+    "pool": {
+      "doi": "10.3389/fonc.2021.762288",
+      "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2021.762288/full",
+      "where": "Wang等华中科技、上海、安徽团队；原刊 Statistical Analysis、Efficacy、Table 1、正式排印第4页图2A–C的数字、列名和题注；仅公开文字与数值"
+    },
+    "judson": {
+      "doi": "10.1016/S1470-2045(14)70063-4",
+      "url": "https://doi.org/10.1016/S1470-2045%2814%2970063-4",
+      "where": "Lancet Oncology 2014，EORTC62012/NCT00061984、正式摘要 Findings；初次正常公开索引，后续直开不可取，已停"
+    },
+    "eortc": {
+      "url": "https://www.eortc.org/blog/2014/03/25/should-first-line-treatment-for-advanced-or-metastatic-soft-tissue-sarcoma-be-doxorubicin-alone-or-with-ifosfamide",
+      "where": "研究协作组织EORTC 2014 公布原试验临床汇总，分组、OS 95.5%CI、PFS 95%CI"
+    },
+    "csco": {
+      "url": "https://www.csco.org.cn/cn/ncontent.aspx?oid=4593",
+      "where": "中国临床肿瘤学会官网2014转述，EORTC62012主要OS与PFS作为临床出版阳控"
+    },
+    "santoro": {
+      "doi": "10.1200/JCO.1995.13.7.1537",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.1995.13.7.1537",
+      "where": "三臂试验的正式题目/摘要；本复算两CI为Meta作者自报对两臂生存曲线的重建，不把它们称Santoro原文直接发表HR"
+    },
+    "maurel": {
+      "doi": "10.1200/JCO.2008.19.2930",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19273704/",
+      "where": "原JCO正式摘要/著录，随机二期；未取得用于这里的原始HR区间，敏感性中原样保留Meta seTE"
+    }
+  },
+  "arm_order": [
+    "AI",
+    "ADM"
+  ],
+  "studies_order": [
+    "Santoro 1995",
+    "Maurel 2009",
+    "Judson 2014"
+  ],
+  "published": {
+    "randomized_selected_arms": [
+      [
+        258,
+        263
+      ],
+      [
+        65,
+        67
+      ],
+      [
+        227,
+        228
+      ]
+    ],
+    "os": {
+      "hr": [
+        1.01,
+        1.41,
+        0.83
+      ],
+      "te": [
+        0.01,
+        0.34,
+        -0.19
+      ],
+      "se_te": [
+        0.34,
+        1.34,
+        0.36
+      ],
+      "row_ci": [
+        [
+          0.52,
+          1.97
+        ],
+        [
+          0.1,
+          19.49
+        ],
+        [
+          0.41,
+          1.68
+        ]
+      ],
+      "weight_pct": [
+        51.1,
+        3.3,
+        45.6
+      ],
+      "pooled": [
+        0.93,
+        0.58,
+        1.5
+      ],
+      "p": 0.78,
+      "tau_sq": 0
+    },
+    "pfs": {
+      "hr": [
+        0.94,
+        0.97,
+        0.74
+      ],
+      "te": [
+        -0.06,
+        -0.03,
+        -0.3
+      ],
+      "se_te": [
+        0.29,
+        0.73,
+        0.3
+      ],
+      "row_ci": [
+        [
+          0.53,
+          1.66
+        ],
+        [
+          0.23,
+          4.06
+        ],
+        [
+          0.41,
+          1.33
+        ]
+      ],
+      "weight_pct": [
+        47.8,
+        7.5,
+        44.7
+      ],
+      "pooled": [
+        0.85,
+        0.57,
+        1.25
+      ],
+      "p": 0.41,
+      "tau_sq": 0
+    },
+    "orr": {
+      "rows": [
+        [
+          65,
+          258,
+          56,
+          263
+        ],
+        [
+          15,
+          62,
+          15,
+          64
+        ],
+        [
+          60,
+          227,
+          31,
+          228
+        ]
+      ],
+      "column_order": [
+        "AI_events",
+        "AI_n",
+        "ADM_events",
+        "ADM_n"
+      ],
+      "fig_caption": "odds ratio",
+      "body_label": "risk ratio",
+      "row_rr": [
+        1.18,
+        1.03,
+        1.94
+      ],
+      "common": [
+        1.39,
+        1.11,
+        1.75
+      ],
+      "random": [
+        1.37,
+        0.94,
+        1.99
+      ],
+      "random_tau_sq": 0.062
+    }
+  },
+  "comparison": {
+    "source_intervals": {
+      "os": [
+        {
+          "level": 0.95,
+          "interval": [
+            0.85,
+            1.19
+          ],
+          "scope": "Wang §Efficacy 自报重建"
+        },
+        null,
+        {
+          "level": 0.955,
+          "interval": [
+            0.67,
+            1.03
+          ],
+          "scope": "原刊/EORTC首要OS所印95.5%CI"
+        }
+      ],
+      "pfs": [
+        {
+          "level": 0.95,
+          "interval": [
+            0.81,
+            1.1
+          ],
+          "scope": "Wang §Efficacy 自报重建"
+        },
+        null,
+        {
+          "level": 0.95,
+          "interval": [
+            0.6,
+            0.9
+          ],
+          "scope": "原刊/EORTC PFS"
+        }
+      ]
+    },
+    "judson_clinical": {
+      "randomized": [
+        227,
+        228
+      ],
+      "os_med_months": [
+        14.3,
+        12.8
+      ],
+      "os_nominal_p": 0.076,
+      "pfs_med_months": [
+        7.4,
+        4.6
+      ],
+      "pfs_p": 0.003,
+      "responders": [
+        60,
+        31
+      ]
+    },
+    "sensitivity": "在六行中只替换四条来源已锁定的seTE，估计取log(刊图HR)，Maurel两SE照旧。以相应双侧正态分位数反推log区间SE，独立性假设下计算普通逆方差固定和DerSimonian–Laird随机；方法演示非校正版。"
+  },
+  "prior": {
+    "queries": [
+      "10.3389/fonc.2021.762288 / NCT00061984 / 10.1016/S1470-2045(14)70063-4 + PubPeer, Blacklight, Metascience Observatory, exact correction/retraction",
+      "Wang 762288 standard error 0.3600 Santoro Judson pooled HR corrigendum",
+      "62012正式原源和CSCO引文及同院各研究关键词"
+    ],
+    "known": "EORTC、CSCO及后续综述长期披露原OS与PFS差异；本件为2021合并研究四行的量纲及区间复验。受限的Lancet直开与Maurel原刊后续全文/等价入口停止，仅保留先前公开聚合。"
+  }
+}
