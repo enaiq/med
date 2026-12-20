@@ -6,6 +6,8 @@
 | --- | --- |
 | [中文快速痴呆评分系统](qdrs-chinese-validation-lineage/report-zh.md) | 表2两域观察上限11、12，同行总分上限29；表5客观细微认知下降诊断区间复得48/129分母，对照方法40/127。 |
 | [RATIONALE‑306 食管鳞癌证据](rationale306-escc-evidence/report-zh.md) | 三年随访同版OS区间上限摘要.80、正文及图1a .83；国内引文所用缓解阈值与RECIST 1.1分离，表6四个KPS组均值超出标准计分格点。 |
+| [FH 缺陷型肾细胞癌](fh-rcc-pathology-riskset-audit/report-zh.md) | 30人随访均值刊7.5月，同印中位与范围给普通均值下界17.50月；2SC单项阳性预测值由15/40复得37.5%。 |
+| [初治晚期卵巢癌减瘤时机](ovarian-neoadjuvant-resection-evidence/report-zh.md) | SCORPION 原表初始手术R0为40/84，国内刊46.7%；ASCO正文以OS风险比1.12重复填PFS，原试验为1.05。 |
 
 ## 证据边界
 
