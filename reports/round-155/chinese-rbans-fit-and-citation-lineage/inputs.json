@@ -1,0 +1,149 @@
+{
+  "sources_for_inputs": {
+    "beijing08": [
+      "ZHANG08",
+      "ZHANG08DOI"
+    ],
+    "shanghai11": [
+      "CHENG11",
+      "NLMCHENG11"
+    ],
+    "dialysis25": [
+      "CAP25"
+    ],
+    "mdd26": [
+      "NIE26"
+    ],
+    "urban21": [
+      "SHEN21"
+    ]
+  },
+  "beijing08": {
+    "n": 451,
+    "n_criterion": 97,
+    "n_retest": 41,
+    "criterion_r_range": [
+      ".21",
+      ".59"
+    ],
+    "criterion_p_upper": ".01",
+    "retest_r_range": [
+      ".53",
+      ".90"
+    ],
+    "chi_square_df": "4.13",
+    "cfi": ".91",
+    "nnfi": ".93",
+    "rmsea": ".079"
+  },
+  "shanghai11": {
+    "n": 236,
+    "total_scaled_mean": "86.02",
+    "total_scaled_sd": "14.19",
+    "cronbach_alpha": ".806",
+    "mmse_pearson": ".594",
+    "mmse_pearson_p_upper": ".001"
+  },
+  "dialysis25": {
+    "n": 84,
+    "chi_square_df": "1.587",
+    "cfi": ".967",
+    "tli": ".947",
+    "rmsea": ".084",
+    "reference_cheng": 9
+  },
+  "mdd26": {
+    "n_cases": 209,
+    "n_control": 51,
+    "class_counts": [
+      16,
+      57,
+      136
+    ],
+    "reference_zhang": 8,
+    "criterion_cells": {
+      "2": [
+        "8561.267",
+        "8704.744",
+        "8654.048"
+      ],
+      "3": [
+        "8557.598",
+        "8631.129",
+        "8561.422"
+      ],
+      "4": [
+        "8513.252",
+        "8606.837",
+        "8518.118"
+      ],
+      "5": [
+        "8494.537",
+        "8608.176",
+        "8500.446"
+      ]
+    }
+  },
+  "urban21": {
+    "n": 644,
+    "partitions": {
+      "age": {
+        "n": [
+          243,
+          258,
+          132,
+          11
+        ],
+        "mmse_mean": [
+          "27.79",
+          "27.38",
+          "24.49",
+          "19.27"
+        ],
+        "mmse_parenthesis": [
+          ".23",
+          ".22",
+          ".31",
+          "1.07"
+        ],
+        "mmse_f": "43.63",
+        "mmse_eta_sq": ".17",
+        "rbans_mean": [
+          "89.12",
+          "91.31",
+          "76.75",
+          "63.36"
+        ],
+        "rbans_parenthesis": [
+          "13.41",
+          "15.54",
+          "18.83",
+          "14.37"
+        ],
+        "rbans_f": "35.74",
+        "rbans_eta_sq": ".14"
+      },
+      "sex": {
+        "n": [
+          231,
+          413
+        ],
+        "rbans_mean": [
+          "86.82",
+          "87.16"
+        ],
+        "rbans_parenthesis": [
+          "15.72",
+          "17.28"
+        ],
+        "rbans_t": "-.25"
+      }
+    },
+    "overall": {
+      "mmse_mean": "26.80",
+      "mmse_sd": "3.89",
+      "rbans_mean": "87.04",
+      "rbans_sd": "16.73"
+    }
+  }
+}
