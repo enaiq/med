@@ -10,6 +10,7 @@
 | [中文 SCD‑Q9 计分与信度](scd-q9-scoring-and-transport/report-zh.md) | 反向选项编号复得原刊整表 α=.886；两篇后续论文将删项范围 .870–.881 引作整表 α。 |
 | [胃神经内分泌肿瘤 CT 预后](gnens-ct-risk-validation-audit/report-zh.md) | 同一模型出现三套风险分母；正文六个中位生存数与表列随访时长逐一相同。 |
 | [子宫内膜癌 PORTEC‑3 与 GOG‑258](endometrial-adjuvant-portec-gog/report-zh.md) | PORTEC‑3 长期报告有／无 LVSI 在一臂对调；中国指南将 GOG‑258 的 707 名受药者写作纳入人数。 |
+| [TRUCE04 响应分母补证](ev302-safety-grade-lineage/truce04-supplement-zh.md) | 国内共识并列 19 例和 16 例完全缓解、8 例疾病稳定；两项刊载比例均对应 24 例。 |
 
 ## 证据边界
 
