@@ -1,0 +1,334 @@
+{
+  "scope": {
+    "repo": "enaiq/med",
+    "ref": "review/med-audits",
+    "snapshot": "20ef303df8f2ff27ee8c151a6cd003d704bd18af7aed6d07ef63a6f03d165c50",
+    "locally_read_candidate_reports": 290,
+    "date_utc": "2026-12-20"
+  },
+  "hong": {
+    "case_n": 100,
+    "older_control_n": 60,
+    "younger_control_n": 60,
+    "subgroup_n": [
+      14,
+      16,
+      42,
+      28
+    ],
+    "subgroup_order": [
+      "hemorrhage/left hemiplegia",
+      "hemorrhage/right hemiplegia",
+      "ischemia/left hemiplegia",
+      "ischemia/right hemiplegia"
+    ],
+    "row_columns": [
+      "test",
+      "table7_mean",
+      "table7_sd",
+      "table7_P",
+      "table2_mean",
+      "table2_sd",
+      "table8_auc",
+      "table6_auc",
+      "section3.6_auc"
+    ],
+    "rows": [
+      [
+        "naming",
+        [
+          2.43,
+          2,
+          2.69,
+          1.86
+        ],
+        [
+          1.09,
+          1.03,
+          1.16,
+          1.24
+        ],
+        0.022,
+        2.4,
+        1.2,
+        [
+          0.864,
+          0.975,
+          0.797,
+          0.94
+        ],
+        0.86,
+        0.864
+      ],
+      [
+        "numeric",
+        [
+          5.71,
+          4.19,
+          5.55,
+          5.43
+        ],
+        [
+          1.68,
+          2.04,
+          1.85,
+          1.67
+        ],
+        0.06,
+        5.4,
+        1.8,
+        [
+          0.709,
+          0.934,
+          0.769,
+          0.817
+        ],
+        0.79,
+        0.79
+      ],
+      [
+        "praxis",
+        [
+          8.79,
+          8.38,
+          9.36,
+          8.86
+        ],
+        [
+          1.89,
+          2.63,
+          1.9,
+          2.35
+        ],
+        0.439,
+        9.1,
+        2.1,
+        [
+          0.877,
+          0.852,
+          0.823,
+          0.85
+        ],
+        0.84,
+        null
+      ],
+      [
+        "memory",
+        [
+          5.79,
+          5.19,
+          6.83,
+          5.71
+        ],
+        [
+          2.01,
+          1.97,
+          1.31,
+          1.72
+        ],
+        0.003,
+        6.2,
+        1.7,
+        [
+          0.872,
+          0.922,
+          0.754,
+          0.878
+        ],
+        0.83,
+        null
+      ]
+    ],
+    "table8_numeric_third_cell_as_printed": "0769",
+    "picture_naming": {
+      "score_min": 0,
+      "score_max": 4,
+      "case_positive_at_most": 3,
+      "controls_mean": 3.9,
+      "controls_sd": 0.3,
+      "controls_specificity_percent": 86.7,
+      "case_quartiles": [
+        2,
+        2,
+        2
+      ]
+    },
+    "table6_columns": [
+      "test",
+      "sensitivity",
+      "specificity",
+      "OR",
+      "CI_lower",
+      "CI_upper"
+    ],
+    "table6": [
+      [
+        "naming",
+        0.79,
+        0.87,
+        24.45,
+        10.08,
+        59.33
+      ],
+      [
+        "numeric",
+        0.59,
+        0.98,
+        84.9,
+        11.3,
+        637.67
+      ],
+      [
+        "praxis",
+        0.71,
+        0.85,
+        13.87,
+        6.05,
+        31.81
+      ],
+      [
+        "memory",
+        0.71,
+        0.92,
+        26.93,
+        9.79,
+        74.11
+      ]
+    ],
+    "table3_columns": [
+      "dimension",
+      "alpha",
+      "item_total_r",
+      "table2_sd",
+      "subscales"
+    ],
+    "table3": [
+      [
+        "attention",
+        0.3,
+        [
+          -0.72,
+          0.32,
+          0.31
+        ],
+        [
+          0.5,
+          6.4,
+          3.4
+        ],
+        [
+          "visual field test",
+          "hearts correct targets",
+          "executive mixed"
+        ]
+      ],
+      [
+        "memory",
+        0.52,
+        [
+          0.46,
+          0.46
+        ],
+        [
+          0.8,
+          1.7
+        ],
+        [
+          "orientation",
+          "delayed recall and recognition total"
+        ]
+      ],
+      [
+        "language",
+        0.44,
+        [
+          0.34,
+          0.66,
+          0.64
+        ],
+        null,
+        [
+          "semantics",
+          "sentence reading",
+          "picture naming"
+        ]
+      ]
+    ],
+    "attention_alternative_sd": [
+      0.5,
+      6.4,
+      3.2
+    ],
+    "executive_mixed_quartiles_as_labeled": [
+      8,
+      6,
+      12
+    ]
+  },
+  "lin": {
+    "analysis_n": 153,
+    "model5_exec": {
+      "beta": 1.156,
+      "se": 0.489,
+      "or": 3.176,
+      "ci": [
+        1.218,
+        8.278
+      ],
+      "table4_p": 0.018,
+      "figure1_p": 0.018,
+      "abstract_and_section3_4_p_lt": 0.001
+    },
+    "figure2_auc": 0.839,
+    "figure2_auc_ci": [
+      0.777,
+      0.902
+    ],
+    "figure3_C_ROC": 0.896,
+    "figure3_Dxy": 0.792,
+    "adl_code_methods": {
+      "0": [
+        60,
+        100
+      ],
+      "1": [
+        0,
+        60
+      ]
+    },
+    "adl_code_fig4": {
+      "0": [
+        0,
+        60
+      ],
+      "1": [
+        60,
+        100
+      ]
+    },
+    "fig4_exec_code": {
+      "0": "abnormal",
+      "1": "normal"
+    }
+  },
+  "propagation": {
+    "official_translation_site": {
+      "english": [
+        100,
+        60,
+        60
+      ],
+      "chinese": [
+        100,
+        60,
+        100
+      ],
+      "column_order": [
+        "poststroke",
+        "younger controls",
+        "older controls"
+      ]
+    },
+    "review_ref": 16
+  }
+}
