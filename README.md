@@ -131,5 +131,6 @@
 - [第一百二十九轮核查报告与证据索引](reports/round-129/overview-zh.md)
 - [第一百三十轮核查报告与证据索引](reports/round-130/overview-zh.md)
 - [第一百三十一轮核查报告与证据索引](reports/round-131/overview-zh.md)
+- [第一百三十二轮核查报告与证据索引](reports/round-132/overview-zh.md)
 
 报告以已核实的问题或筛查结果开头；每项附原始出处和仓库内的复核入口。证据边界与说明统一放在各报告末尾。
