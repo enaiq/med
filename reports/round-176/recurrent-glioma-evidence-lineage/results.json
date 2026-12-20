@@ -1,0 +1,194 @@
+{
+  "kunming_single_variable": {
+    "age_P_in_valid_probability_range": false,
+    "admission_score_HR_in_reported_interval": false,
+    "admission_score_reported_HR_equals_reported_P": true,
+    "admission_score_log_CI_center_if_symmetrical": 0.9207681575727953
+  },
+  "kunming_multivariable_standard_Wald": {
+    "admission score": {
+      "HR": 0.967538559589032,
+      "ordinary_95_Wald_CI": [
+        0.8998576746616587,
+        1.040309918614184
+      ],
+      "ordinary_two_sided_Wald_P": 0.3724508810052055,
+      "P_closure_with_printed_three_decimal_beta_and_SE": [
+        0.35871927847367174,
+        0.3861246742838139
+      ],
+      "printed_P_three_decimal_interval": [
+        0.3675,
+        0.3685
+      ]
+    },
+    "histology row 1": {
+      "HR": 0.26767010719674456,
+      "ordinary_95_Wald_CI": [
+        0.06338211667904814,
+        1.1304022339538045
+      ],
+      "ordinary_two_sided_Wald_P": 0.07294138504297148,
+      "P_closure_with_printed_three_decimal_beta_and_SE": [
+        0.07263797481689906,
+        0.07324541691654561
+      ],
+      "printed_P_three_decimal_interval": [
+        0.0695,
+        0.07050000000000001
+      ]
+    },
+    "histology row 2 (ODG)": {
+      "HR": 0.13506488316034912,
+      "ordinary_95_Wald_CI": [
+        0.03339148602328011,
+        0.5463225760722451
+      ],
+      "ordinary_two_sided_Wald_P": 0.004987281057326154,
+      "P_closure_with_printed_three_decimal_beta_and_SE": [
+        0.004946054398322542,
+        0.005028759772442348
+      ],
+      "printed_P_three_decimal_interval": [
+        0.0495,
+        0.0505
+      ]
+    }
+  },
+  "kunming_selected_categorical_controls": {
+    "ORR": {
+      "closest_by_expected_count_rule": "pearson",
+      "pearson": {
+        "min_expected": 5.419354838709677,
+        "chi2": 6.41891493439481,
+        "P_df1": 0.011291112942225219
+      },
+      "yates": {
+        "min_expected": 5.419354838709677,
+        "chi2": 4.678935389945452,
+        "P_df1": 0.030534666175562608
+      },
+      "both_fields_match_at_three_decimals": true
+    },
+    "DCR": {
+      "closest_by_expected_count_rule": "yates",
+      "pearson": {
+        "min_expected": 1.935483870967742,
+        "chi2": 1.1389676113360323,
+        "P_df1": 0.28587058215221345
+      },
+      "yates": {
+        "min_expected": 1.935483870967742,
+        "chi2": 0.3203019568151147,
+        "P_df1": 0.5714262364674407
+      },
+      "both_fields_match_at_three_decimals": true
+    },
+    "nausea_vomiting": {
+      "closest_by_expected_count_rule": "pearson",
+      "pearson": {
+        "min_expected": 5.032258064516129,
+        "chi2": 0.5229419703103914,
+        "P_df1": 0.46958941217521655
+      },
+      "yates": {
+        "min_expected": 5.032258064516129,
+        "chi2": 0.1221650547308442,
+        "P_df1": 0.7266980734907365
+      },
+      "both_fields_match_at_three_decimals": true
+    },
+    "fatigue": {
+      "closest_by_expected_count_rule": "yates",
+      "pearson": {
+        "min_expected": 2.7096774193548385,
+        "chi2": 0.39170843776106934,
+        "P_df1": 0.5314027387408782
+      },
+      "yates": {
+        "min_expected": 2.7096774193548385,
+        "chi2": 0.03419355680868839,
+        "P_df1": 0.8532957064687604
+      },
+      "both_fields_match_at_three_decimals": true
+    },
+    "diarrhea": {
+      "closest_by_expected_count_rule": "yates",
+      "pearson": {
+        "min_expected": 1.1612903225806452,
+        "chi2": 0.04046574770258981,
+        "P_df1": 0.8405726860255809
+      },
+      "yates": {
+        "min_expected": 1.1612903225806452,
+        "chi2": 0.0,
+        "P_df1": 1.0
+      },
+      "both_fields_match_at_three_decimals": true
+    },
+    "platelet_decrease": {
+      "closest_by_expected_count_rule": "pearson",
+      "pearson": {
+        "min_expected": 5.806451612903226,
+        "chi2": 5.552467105263158,
+        "P_df1": 0.018454657331525667
+      },
+      "yates": {
+        "min_expected": 5.806451612903226,
+        "chi2": 3.949922331871345,
+        "P_df1": 0.046873531185952555
+      },
+      "both_fields_match_at_three_decimals": true
+    },
+    "white_cell_decrease": {
+      "closest_by_expected_count_rule": "yates",
+      "pearson": {
+        "min_expected": 4.645161290322581,
+        "chi2": 7.6146314250538625,
+        "P_df1": 0.0057896591320839704
+      },
+      "yates": {
+        "min_expected": 4.645161290322581,
+        "chi2": 5.6689317867036015,
+        "P_df1": 0.017267968149698523
+      },
+      "both_fields_match_at_three_decimals": true
+    }
+  },
+  "eortc26101_populations": {
+    "original_randomized_total": 437,
+    "regulatory_ITT_total": 432,
+    "arm_count_difference_original_minus_regulatory": [
+      5,
+      0
+    ],
+    "fda_table7_treated_PP_total": 365,
+    "fda_table8_treated_total": 425,
+    "fda_table8_minus_table7_by_arm": [
+      35,
+      25
+    ],
+    "fda_table8_total_minus_table7_total": 60,
+    "fda_table8_reconstruction": [
+      278,
+      147
+    ],
+    "original_and_regulatory_deaths": [
+      329,
+      327
+    ],
+    "chinese_label_agrees_with_fda_on_each_key": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "independent_regorafenib_snapshot": {
+    "regoma_overall_randomized": 119,
+    "GBM_AGILE_recurrent_randomized": 255,
+    "GBM_AGILE_recurrent_probability": 0.312
+  }
+}
