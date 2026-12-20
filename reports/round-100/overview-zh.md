@@ -6,6 +6,8 @@
 | --- | --- |
 | [胃肠间质瘤：随机试验主终点与引用](gist-randomized-evidence/report-zh.md) | 同一 IMADGIST 主要终点在摘要报 P=.0008、原图报 .0083；共识所引泛 exon11 主要PFS为 P=.3598。 |
 | [食管原发小细胞癌：生存、匹配与组织标签](scec-lineage/report-zh.md) | 261例原刊放化组中位生存正文为15.0、图为26.3个月；112例原刊表文把同一组织标志阳性写成11.5%和88.5%。 |
+| [痴呆簇随机照护：森林图与原试验](wheld-cluster-palliative-meta/report-zh.md) | 国内森林图六个标准差可反推两份原试验的模型标准误，三格超出个体原分上界。 |
+| [IMADGIST 补证：43个事件的检验条件界](gist-randomized-evidence/imadgist-test-bounds-zh.md) | 已刊43个事件和HR的显示精度给出两种常见同资料检验的条件下界。 |
 
 ## 证据边界
 
