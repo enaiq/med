@@ -1,0 +1,48 @@
+{
+  "checked_utc": "2026-12-20",
+  "pinned": {
+    "repo": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "96f172107a928af96ef455a00c854b8373140184518eb017e30c60e1886e8f83",
+    "tree_entries": 7161,
+    "truncated": false
+  },
+  "close_old_reports_read": [
+    {
+      "path": "reports/round-108/nsclc-radiogenomics/report-zh.md",
+      "sha": "a24eabea16b8e55a05a2c5939eed814ce4d035a232cb1503584d3c3d38505f4e"
+    },
+    {
+      "path": "reports/round-113/lung-breath-diagnostic-audit/report-zh.md",
+      "sha": "5960c7d0be739adcbd295a27d35fb7b7314bf186c116e7f5171b709a4a1ed96e"
+    },
+    {
+      "path": "reports/round-139/mediastinal-gct-dss-km/report-zh.md",
+      "sha": "ed3db71bc1fe575ab0506ebde31312ae8a4e74358a25f49328491eec91a3de6f"
+    },
+    {
+      "path": "reports/round-31/ncc-lung-screening/report-zh.md",
+      "sha": "32259eb8bae6f9abde97f58fbb45e06a32931e16dcf78df6d4cd23fb0466a533"
+    }
+  ],
+  "overlap": "实读R108肺放射基因组、R113呼出气、R139纵隔原发肿瘤、R31人群风险筛查，按DOI与关键统计字段不同。ASTER多个公开发表源为同一随机研究；本轮新增为对发表版两套分母/检验的比对，另有独立非劣MEDIASTrial。此前同病种影像微分级、组织分型各有不同源。",
+  "checks": [
+    {
+      "query": "\"10.3877/cma.j.issn.1674-6902.2024.05.002\" OR \"10.1097/JTO.0000000000000388\" (site:pubpeer.com OR site:blacklight.science OR site:metascienceobservatory.org OR site:retractionwatch.com)",
+      "observation": "有限公开检索未得到核查事项的同格先例；原始论文与期刊索引单列"
+    },
+    {
+      "query": "\"10.3310/hta16180\" \"0.26\" \"0.18\" correction ASTER PubPeer Blacklight \"66/77\" staging",
+      "observation": "正式项目材料含摘要、表6、印页21；公开索引未见对两类分母重算的已有报告"
+    },
+    {
+      "query": "\"10.1097/JTO.0000000000000388\" \"0.0039\" correction OR PubPeer OR \"McNemar\"",
+      "observation": "原刊方法及表3，未见逐格已纠正的公开记录"
+    },
+    {
+      "query": "\"10.1200/JCO.22.01728\" MEDIASTrial 纵隔镜 中国 \"8.8%\" 诊断 EBUS",
+      "observation": "正式原刊与同业转述，用作独立人群、指定非劣边界的对照"
+    }
+  ],
+  "limit": "仅搜索可公开得到的正式著录、元数据及索引；访问限制处停止，不使用个体、图像、附件、登录或替代取件。"
+}
