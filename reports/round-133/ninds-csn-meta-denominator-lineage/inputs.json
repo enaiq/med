@@ -1,0 +1,379 @@
+{
+  "schema": "r133-public-aggregate-v1",
+  "order_for_local_four_cells": [
+    "TP",
+    "FP",
+    "FN",
+    "TN"
+  ],
+  "china_meta": {
+    "source": "ma2024",
+    "printed_header_html": [
+      "真阳性（例）",
+      "真阴性（例）",
+      "假阴性（例）",
+      "真阴性（例）"
+    ],
+    "sample_figure": 1217,
+    "published_pooled": {
+      "sensitivity": "0.83",
+      "specificity": "0.69",
+      "lr_positive": "2.6",
+      "lr_negative": "0.25",
+      "dor": "11",
+      "sroc_auc": "0.85",
+      "confidence_intervals": {
+        "sensitivity": [
+          "0.78",
+          "0.87"
+        ],
+        "specificity": [
+          "0.60",
+          "0.76"
+        ],
+        "lr_positive": [
+          "2.0",
+          "3.5"
+        ],
+        "lr_negative": [
+          "0.18",
+          "0.34"
+        ],
+        "dor": [
+          "6",
+          "18"
+        ],
+        "sroc_auc": [
+          "0.81",
+          "0.88"
+        ]
+      }
+    },
+    "ninds_rows": [
+      {
+        "source": "feng2021",
+        "ref": 18,
+        "printed_page": 4070,
+        "n": 81,
+        "cells": [
+          24,
+          10,
+          3,
+          44
+        ],
+        "rates": [
+          ".889",
+          ".815"
+        ],
+        "original_endpoint": "NCSE<65 in stroke vs stroke"
+      },
+      {
+        "source": "lim2017",
+        "ref": 29,
+        "printed_page": 4070,
+        "n": 308,
+        "cells": [
+          41,
+          85,
+          9,
+          173
+        ],
+        "rates": [
+          ".820",
+          ".670"
+        ],
+        "original_endpoint": "post-stroke dementia at 3 months; probe within 2 weeks"
+      },
+      {
+        "source": "lin2016",
+        "ref": 35,
+        "printed_page": 4070,
+        "n": 83,
+        "cells": [
+          34,
+          19,
+          8,
+          22
+        ],
+        "rates": [
+          ".860",
+          ".548"
+        ],
+        "original_endpoint": "informant/clinical research VCI after stroke; 5-minute A"
+      },
+      {
+        "source": "dong2016",
+        "ref": 36,
+        "printed_page": 4070,
+        "n": 291,
+        "cells": [
+          41,
+          59,
+          15,
+          176
+        ],
+        "rates": [
+          ".730",
+          ".750"
+        ],
+        "original_endpoint": "moderate–severe VCI at 1 year; probe at baseline"
+      },
+      {
+        "source": "oxford2013",
+        "ref": 47,
+        "printed_page": 4071,
+        "n": 68,
+        "cells": [
+          22,
+          21,
+          5,
+          20
+        ],
+        "rates": [
+          ".830",
+          ".480"
+        ],
+        "original_endpoint": "any MCI and multidomain MCI in different source columns; telephone short <10"
+      },
+      {
+        "source": "bocti2013",
+        "ref": 49,
+        "printed_page": 4071,
+        "n": 386,
+        "cells": [
+          184,
+          45,
+          28,
+          129
+        ],
+        "rates": [
+          ".870",
+          ".740"
+        ],
+        "original_endpoint": "global MoCA threshold reference"
+      }
+    ],
+    "other_feng_rows": [
+      {
+        "tool": "MoCA 5-min/30",
+        "cells": [
+          27,
+          10,
+          0,
+          44
+        ]
+      },
+      {
+        "tool": "full MoCA/30",
+        "cells": [
+          27,
+          8,
+          0,
+          46
+        ]
+      }
+    ],
+    "other_oxford_rows": [
+      {
+        "tool_in_meta": "TICS-m",
+        "cells": [
+          23,
+          18,
+          4,
+          23
+        ],
+        "rates": [
+          ".850",
+          ".560"
+        ]
+      },
+      {
+        "tool_in_meta": "MoCA",
+        "cells": [
+          22,
+          17,
+          5,
+          24
+        ],
+        "rates": [
+          ".810",
+          ".590"
+        ]
+      }
+    ]
+  },
+  "lin2016": {
+    "n_stroke": 83,
+    "clinical_vci": 42,
+    "clinical_other": 41,
+    "healthy_controls": 53,
+    "rounding_half_percentage_points": "0.05",
+    "reported_columns": [
+      "Se percentage",
+      "Sp percentage",
+      "PPV percentage",
+      "NPV percentage"
+    ],
+    "profiles": [
+      {
+        "tool": "60-min",
+        "cutoff": "z=-0.85",
+        "percentages": [
+          "73.8",
+          "75.6",
+          "75.6",
+          "73.8"
+        ]
+      },
+      {
+        "tool": "30-min",
+        "cutoff": "z=-1.15",
+        "percentages": [
+          "71.4",
+          "68.3",
+          "69.8",
+          "70.0"
+        ]
+      },
+      {
+        "tool": "5-minute A",
+        "cutoff": "14/15",
+        "percentages": [
+          "80.6",
+          "54.8",
+          "67.4",
+          "70.8"
+        ]
+      },
+      {
+        "tool": "5-minute B",
+        "cutoff": "10/11",
+        "percentages": [
+          "75.0",
+          "61.3",
+          "69.2",
+          "67.9"
+        ]
+      }
+    ],
+    "auc_by_section": {
+      "results_in_stroke": [
+        ".78",
+        ".80",
+        ".75",
+        ".73"
+      ],
+      "discussion_in_stroke": [
+        ".85",
+        ".88",
+        ".82"
+      ],
+      "results_stroke_v_healthy": [
+        ".78",
+        ".85",
+        ".78",
+        ".83"
+      ]
+    }
+  },
+  "feng2021": {
+    "sample_total": 81,
+    "stroke_total": 54,
+    "healthy_controls": 27,
+    "ncse_pos": 27,
+    "ncse_neg": 27,
+    "criterion": "NCSE<65/82",
+    "figure_2b_profiles": [
+      {
+        "tool": "NINDS-CSN 5-min/12",
+        "cutoff": "8",
+        "se_sp_percent": [
+          "88.89",
+          "81.48"
+        ],
+        "auc": ".925"
+      },
+      {
+        "tool": "MoCA 5-min/30",
+        "cutoff": "21.5",
+        "se_sp_percent": [
+          "100.00",
+          "81.48"
+        ],
+        "auc": ".948"
+      },
+      {
+        "tool": "full MoCA/30",
+        "cutoff": "22",
+        "se_sp_percent": [
+          "100.00",
+          "85.19"
+        ],
+        "auc": ".984"
+      }
+    ],
+    "figure_2a_auc_in_same_order": [
+      ".656",
+      ".675",
+      ".618"
+    ]
+  },
+  "oxford2013": {
+    "n_face": 91,
+    "n_telephone": 73,
+    "n_with_telephone_and_battery": 68,
+    "clinically_any_mci": 27,
+    "clinically_multi_mci": 12,
+    "source_table_rows": [
+      {
+        "tool": "T-MoCA-Short/12",
+        "target": "any MCI",
+        "cutoff": "<10",
+        "percentages": [
+          70,
+          51,
+          49,
+          72
+        ]
+      },
+      {
+        "tool": "T-MoCA-Short/12",
+        "target": "multi-domain MCI",
+        "cutoff": "<10",
+        "percentages": [
+          83,
+          48,
+          26,
+          93
+        ]
+      },
+      {
+        "tool": "TICS-m/39",
+        "target": "any MCI",
+        "cutoff": "<25",
+        "percentages": [
+          85,
+          56,
+          56,
+          85
+        ]
+      },
+      {
+        "tool": "T-MoCA/22",
+        "target": "any MCI",
+        "cutoff": "<18",
+        "percentages": [
+          81,
+          59,
+          56,
+          83
+        ]
+      }
+    ]
+  },
+  "known_distinct_analyses": {
+    "prior_round": "12",
+    "present_fields": "Lin short-score denominators and meta row; Feng diagnostic arm expansion in Ma; Oxford <10 MCI strata and Ma input; pooled model sensitivity"
+  },
+  "redistribution": "Only published aggregates and aggregate integer reconstructions"
+}

@@ -9,6 +9,7 @@
 | [胰腺癌术前随机试验证据](pancreatic-neoadjuvant-rct-provenance/report-zh.md) | 核查ESPAC5药物组、NUPAT‑01随机分组与R0、PREOPANC及NEONAX发表数字。 |
 | [颅底脊索瘤与软骨肉瘤MRI](skull-base-mri-validation/report-zh.md) | 摘要87%，图2C为36/39；表1骨纤维间隔检验与图3净收益复核。 |
 | [皮肤鳞癌免疫治疗证据](cscc-immunotherapy-evidence/report-zh.md) | 区分KEYNOTE‑629两次FDA批准人群、EMPOWER分母、头颈黏膜适应证及C‑POST终点。 |
+| [NINDS-CSN五分钟筛查证据](ninds-csn-meta-denominator-lineage/report-zh.md) | 两组分母变化精确复得八格，三项阴性计数翻倍，复算合并与敏感性结果。 |
 
 ## 证据边界
 
