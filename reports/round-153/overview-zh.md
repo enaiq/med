@@ -9,6 +9,7 @@
 | [INTERLACE：复发部位与国内临床转引](interlace-cervical-estimand-lineage/report-zh.md) | 随机比较是诱导策略；局部/盆腔复发与仅远处复发应分列。 |
 | [小肠腺癌：分母与生存时钟](small-bowel-adenocarcinoma-denominator-lineage/report-zh.md) | 国内18中心症状六格的检验统计量可由另一分母复得；早期241例的120月晚于刊载随访上限。 |
 | [眼眶 MALT 与 IgG4 相关眼病：外验精度和分母](orbital-malt-igg4-validation/report-zh.md) | 公开区间与标准模型条件界分离；单一静态混淆矩阵的 F1 边界另复算。 |
+| [骨肉瘤指南：功能评分、感染率与引文](osteosarcoma-guideline-citation-provenance/report-zh.md) | 中英文指南在相同位置错引其他疾病研究；国内147例另有中位无瘤生存与区间差异。 |
 
 ## 证据边界
 

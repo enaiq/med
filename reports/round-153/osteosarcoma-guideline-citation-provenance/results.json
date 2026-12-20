@@ -1,0 +1,288 @@
+{
+  "recalculation": {
+    "guide_reference_shifts": {
+      "14": 1,
+      "22": 1,
+      "57": 3,
+      "61": 3,
+      "68": 3,
+      "69": 3,
+      "71": 3
+    },
+    "same_infection_bundle_published_twice": [
+      18,
+      72,
+      12
+    ],
+    "reference_infection_rates_pct": {
+      "control_original_infection_over_all_60": 18.3333333333,
+      "removed_over_all_60": 81.6666666667,
+      "endoprosthesis_over_all_60": 28.3333333333,
+      "recurrence_over_all_41_second_reconstructions": 34.1463414634,
+      "recurrence_over_24_second_allografts": 50,
+      "recurrence_over_17_endoprosthesis_only": 11.7647058824
+    },
+    "yu_original": {
+      "recruitment_years": 10,
+      "public_followup_mean_months": 82,
+      "public_followup_range_months": [
+        60,
+        126
+      ],
+      "mean_msts_pct": 85.3333333333
+    },
+    "qiao": {
+      "nondegenerate_tables": 66418,
+      "ordinary_df2_pearson_tail_if_same_statistic": {
+        "initial_metastasis": 0.0006704912,
+        "chemotherapy_response": 0.0361528318,
+        "locoregional_recurrence": 0.018269907,
+        "distant_metastasis": 0.034944297
+      },
+      "search_results": {
+        "initial_metastasis": {
+          "Pearson": [],
+          "Likelihood_ratio": []
+        },
+        "chemotherapy_response": {
+          "Pearson": [],
+          "Likelihood_ratio": []
+        },
+        "locoregional_recurrence": {
+          "Pearson": [
+            {
+              "integer_candidate": [
+                17,
+                23,
+                26
+              ],
+              "statistic": 8.0052380581,
+              "stated_direction_matches": true,
+              "two_sided_probability_order_fisher": 0.0195568979,
+              "printed_fisher_p_matches": false
+            },
+            {
+              "integer_candidate": [
+                27,
+                12,
+                14
+              ],
+              "statistic": 8.0052380581,
+              "stated_direction_matches": false,
+              "two_sided_probability_order_fisher": 0.0195568979,
+              "printed_fisher_p_matches": false
+            }
+          ],
+          "Likelihood_ratio": [
+            {
+              "integer_candidate": [
+                14,
+                4,
+                4
+              ],
+              "statistic": 8.0049133187,
+              "stated_direction_matches": false,
+              "two_sided_probability_order_fisher": 0.0217357592,
+              "printed_fisher_p_matches": false
+            },
+            {
+              "integer_candidate": [
+                30,
+                31,
+                36
+              ],
+              "statistic": 8.0049133187,
+              "stated_direction_matches": true,
+              "two_sided_probability_order_fisher": 0.0217357592,
+              "printed_fisher_p_matches": false
+            }
+          ]
+        },
+        "distant_metastasis": {
+          "Pearson": [
+            {
+              "integer_candidate": [
+                12,
+                15,
+                22
+              ],
+              "statistic": 6.7082189239,
+              "stated_direction_matches": true,
+              "two_sided_probability_order_fisher": 0.037466745,
+              "printed_fisher_p_matches": true
+            },
+            {
+              "integer_candidate": [
+                20,
+                18,
+                29
+              ],
+              "statistic": 6.7080334777,
+              "stated_direction_matches": true,
+              "two_sided_probability_order_fisher": 0.034518953,
+              "printed_fisher_p_matches": false
+            },
+            {
+              "integer_candidate": [
+                24,
+                17,
+                11
+              ],
+              "statistic": 6.7080334777,
+              "stated_direction_matches": false,
+              "two_sided_probability_order_fisher": 0.034518953,
+              "printed_fisher_p_matches": false
+            },
+            {
+              "integer_candidate": [
+                32,
+                20,
+                18
+              ],
+              "statistic": 6.7082189239,
+              "stated_direction_matches": false,
+              "two_sided_probability_order_fisher": 0.037466745,
+              "printed_fisher_p_matches": true
+            }
+          ],
+          "Likelihood_ratio": []
+        }
+      },
+      "reported_stratum_order": [
+        "homogeneous",
+        "progressive",
+        "longitudinal"
+      ],
+      "n": 119,
+      "baseline_percentages_from_published_counts": [
+        36.974789916,
+        29.4117647059,
+        33.6134453782
+      ],
+      "per_english_percent_possible_integer_denominators": [
+        [
+          118,
+          119,
+          120
+        ],
+        [
+          115,
+          116,
+          117,
+          118
+        ],
+        [
+          120,
+          121,
+          122,
+          123
+        ]
+      ],
+      "common_denominators_for_english_percentages": []
+    },
+    "song": {
+      "dfs_point_to_lower_ci_gap_months": 38.9,
+      "minimum_gap_under_independent_print_rounding_months": 38.35,
+      "os_positive_control_point_inside_own_interval": true,
+      "dfs_3_and_5_year_percentages": [
+        46,
+        38
+      ]
+    },
+    "zhang_fixed_denominators": {
+      "training_fixed_denominator_pct": [
+        88.188976378,
+        63.188976378,
+        48.6220472441
+      ],
+      "training_at_print_precision_matches": [
+        true,
+        true,
+        true
+      ],
+      "validation_fixed_denominator_pct": [
+        85.3211009174,
+        64.6788990826,
+        48.1651376147
+      ],
+      "validation_at_print_precision_matches": [
+        true,
+        false,
+        true
+      ]
+    },
+    "trial_analysis_axes": {
+      "COG_initial": {
+        "n": 677,
+        "target_year": 3,
+        "measure": "EFS",
+        "four_arm_pct": [
+          71,
+          68,
+          61,
+          78
+        ]
+      },
+      "COG_later": {
+        "eligible_n": 662,
+        "os_report_year": 6,
+        "two_mtp_comparison_pct": [
+          70,
+          78
+        ]
+      },
+      "EURAMOS_registered_good_random_poor_random": [
+        2260,
+        716,
+        618
+      ],
+      "EURAMOS_poor": {
+        "arms": [
+          310,
+          308
+        ],
+        "primary_efs_3y_pct": [
+          55,
+          53
+        ],
+        "efs_hr": [
+          0.98,
+          0.78,
+          1.23
+        ],
+        "overall_cox_p": 0.86,
+        "proportionality_p": 0.0003,
+        "rmst_diff_months": [
+          0.8,
+          -3.3,
+          4.9
+        ],
+        "rmst_p": 0.69
+      },
+      "EURAMOS_registered": {
+        "efs_5y_pct": 54,
+        "os_5y_pct": 71,
+        "time_origin": "diagnostic biopsy",
+        "n_registered": 2260
+      }
+    }
+  },
+  "public_prior_snapshot": {
+    "fixed_repository": "b859f78a6803a8e8497434ba1937526d247fc3feef21d7c5630c5ffbb301a79a",
+    "neighbor_files_read": 14,
+    "catalogues": {
+      "blacklight.csv": {
+        "records": 500,
+        "hits": []
+      },
+      "msorng.csv": {
+        "records": 418,
+        "hits": []
+      },
+      "msosupp.csv": {
+        "records": 26,
+        "hits": []
+      }
+    }
+  }
+}
