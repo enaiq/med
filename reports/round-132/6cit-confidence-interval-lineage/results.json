@@ -1,0 +1,665 @@
+{
+  "brooke_severity_positive_control": {
+    "all_dementia_true_positives": 137,
+    "milder_npv_percent": 83.33333333333333,
+    "milder_true_positives": 55
+  },
+  "fei_rounding_check": {
+    "closest_ordinary_raw_CUI": 0.716781796017879,
+    "rounded_components_exhibit_CUI": 0.7189,
+    "same_n_compatible_se_sp_count": 37,
+    "same_n_compatible_se_sp_raw_cui_count": 0,
+    "same_n_compatible_when_rounding_components_first_count": 2
+  },
+  "germany_positive_control": {
+    "completed_metrics": {
+      "10/11": {
+        "se_sp_acc_ppv_npv": [
+          0.884444444444,
+          0.945851528384,
+          0.935766423358,
+          0.76245210728,
+          0.976555455365
+        ],
+        "tp_fn_tn_fp": [
+          199,
+          26,
+          1083,
+          62
+        ]
+      },
+      "7/8": {
+        "se_sp_acc_ppv_npv": [
+          0.964444444444,
+          0.823580786026,
+          0.846715328467,
+          0.517899761337,
+          0.991587802313
+        ],
+        "tp_fn_tn_fp": [
+          217,
+          8,
+          943,
+          202
+        ]
+      }
+    },
+    "completion_rates": [
+      0.8333333333333334,
+      0.9786324786324786
+    ],
+    "severity_completion": {
+      "mild": 0.95,
+      "moderate": 0.9381443298969072,
+      "severe": 0.5342465753424658
+    },
+    "subset_sizes": [
+      225,
+      1145
+    ]
+  },
+  "uk_ci_width_summary": {
+    "all_three_shared_logwidth_comparisons": 5,
+    "dor_lrplus_shared_logwidth_comparisons": 6,
+    "uk_6cit_lrminus_dor_exact_endpoint_reproduction": 12
+  },
+  "uk_delong_auc_lower_bound": {
+    "auc_rounding_box": [
+      0.845,
+      0.855
+    ],
+    "case_and_control_jensen_coefficients": [
+      "1/329",
+      "41/1716"
+    ],
+    "control_group_mean_offset_slope": [
+      "7/8",
+      "67/328"
+    ],
+    "delong_95_halfwidth_min_relaxed": 0.05117249064448023,
+    "delong_se_min_relaxed": 0.026108893351164775,
+    "halfwidth_max_from_reported_ci_rounding": 0.03,
+    "sample": [
+      48,
+      67
+    ]
+  },
+  "uk_metric_intervals": {
+    "6cit-dementia-v-all": {
+      "lr_positive_negative_dor": [
+        4.008720930233,
+        0.159902597403,
+        25.06976744186
+      ],
+      "ordinary_log_se": [
+        0.145450549321,
+        0.383732586178,
+        0.469281909861
+      ],
+      "ordinary_log_wald_95_ci": [
+        [
+          3.014380638028,
+          5.331059818311
+        ],
+        [
+          0.075374032189,
+          0.339226122225
+        ],
+        [
+          9.993021444713,
+          62.89321433624
+        ]
+      ],
+      "ordinary_se_compatibility_by_metric": [
+        true,
+        false,
+        false
+      ],
+      "published_all_three_have_common_width": true,
+      "published_common_width_bounds": [
+        0.145107993285,
+        0.145549832285
+      ],
+      "published_lr_positive_and_dor_have_common_width": true,
+      "published_rounding_compatible_log_se": [
+        [
+          0.145107993285,
+          0.146434149121
+        ],
+        [
+          0.126200339837,
+          0.159621785068
+        ],
+        [
+          0.143433971238,
+          0.145549832285
+        ]
+      ],
+      "se_sp_acc_ppv_npv": [
+        0.875,
+        0.781725888325,
+        0.8,
+        0.494117647059,
+        0.9625
+      ],
+      "tp_fn_tn_fp": [
+        42,
+        6,
+        154,
+        43
+      ],
+      "using_positive_lr_log_se_95_ci": [
+        [
+          3.014380638028,
+          5.331059818311
+        ],
+        [
+          0.120239672945,
+          0.212648953792
+        ],
+        [
+          18.851355056093,
+          33.339419777457
+        ]
+      ],
+      "using_positive_lr_log_se_matching_endpoints_by_metric": [
+        2,
+        2,
+        2
+      ],
+      "youden": 0.6567258883248731
+    },
+    "6cit-dementia-v-mci": {
+      "lr_positive_negative_dor": [
+        2.254807692308,
+        0.204268292683,
+        11.038461538462
+      ],
+      "ordinary_log_se": [
+        0.162826152087,
+        0.394078931309,
+        0.503316970547
+      ],
+      "ordinary_log_wald_95_ci": [
+        [
+          1.638745966743,
+          3.102468492658
+        ],
+        [
+          0.094354010502,
+          0.442223231144
+        ],
+        [
+          4.116085303697,
+          29.602795896057
+        ]
+      ],
+      "ordinary_se_compatibility_by_metric": [
+        true,
+        false,
+        false
+      ],
+      "published_all_three_have_common_width": true,
+      "published_common_width_bounds": [
+        0.162104729462,
+        0.163618034845
+      ],
+      "published_lr_positive_and_dor_have_common_width": true,
+      "published_rounding_compatible_log_se": [
+        [
+          0.16123957555,
+          0.163618034845
+        ],
+        [
+          0.146264417425,
+          0.17238975899
+        ],
+        [
+          0.162104729462,
+          0.164101157487
+        ]
+      ],
+      "se_sp_acc_ppv_npv": [
+        0.875,
+        0.611940298507,
+        0.721739130435,
+        0.617647058824,
+        0.872340425532
+      ],
+      "tp_fn_tn_fp": [
+        42,
+        6,
+        41,
+        26
+      ],
+      "using_positive_lr_log_se_95_ci": [
+        [
+          1.638745966743,
+          3.102468492658
+        ],
+        [
+          0.148457822771,
+          0.281059863446
+        ],
+        [
+          8.022517568531,
+          15.188203964059
+        ]
+      ],
+      "using_positive_lr_log_se_matching_endpoints_by_metric": [
+        2,
+        2,
+        2
+      ],
+      "youden": 0.4869402985074627
+    },
+    "6cit-mci-v-no-impairment": {
+      "lr_positive_negative_dor": [
+        2.189054726368,
+        0.490405117271,
+        4.463768115942
+      ],
+      "ordinary_log_se": [
+        0.160469989536,
+        0.178464537183,
+        0.320679856285
+      ],
+      "ordinary_log_wald_95_ci": [
+        [
+          1.598322143594,
+          2.998119380527
+        ],
+        [
+          0.345657276587,
+          0.695767731032
+        ],
+        [
+          2.380885100441,
+          8.368831317905
+        ]
+      ],
+      "ordinary_se_compatibility_by_metric": [
+        true,
+        false,
+        false
+      ],
+      "published_all_three_have_common_width": true,
+      "published_common_width_bounds": [
+        0.159658123764,
+        0.160858183735
+      ],
+      "published_lr_positive_and_dor_have_common_width": true,
+      "published_rounding_compatible_log_se": [
+        [
+          0.159140800521,
+          0.161585579313
+        ],
+        [
+          0.153035895508,
+          0.163930283022
+        ],
+        [
+          0.159658123764,
+          0.160858183735
+        ]
+      ],
+      "se_sp_acc_ppv_npv": [
+        0.65671641791,
+        0.7,
+        0.685279187817,
+        0.530120481928,
+        0.798245614035
+      ],
+      "tp_fn_tn_fp": [
+        44,
+        23,
+        91,
+        39
+      ],
+      "using_positive_lr_log_se_95_ci": [
+        [
+          1.598322143594,
+          2.998119380527
+        ],
+        [
+          0.358065675026,
+          0.671656614469
+        ],
+        [
+          3.25918732759,
+          6.113556475943
+        ]
+      ],
+      "using_positive_lr_log_se_matching_endpoints_by_metric": [
+        2,
+        2,
+        2
+      ],
+      "youden": 0.3567164179104478
+    },
+    "mmse-dementia-v-all": {
+      "lr_positive_negative_dor": [
+        3.980861244019,
+        0.480400333611,
+        8.286549707602
+      ],
+      "ordinary_log_se": [
+        0.276202118775,
+        0.258879079076,
+        0.499840053325
+      ],
+      "ordinary_log_wald_95_ci": [
+        [
+          2.316719053335,
+          6.840387582309
+        ],
+        [
+          0.289231126254,
+          0.797924080727
+        ],
+        [
+          3.111065215719,
+          22.071831123824
+        ]
+      ],
+      "ordinary_se_compatibility_by_metric": [
+        false,
+        false,
+        false
+      ],
+      "published_all_three_have_common_width": true,
+      "published_common_width_bounds": [
+        0.272889076224,
+        0.274343313089
+      ],
+      "published_lr_positive_and_dor_have_common_width": true,
+      "published_rounding_compatible_log_se": [
+        [
+          0.272873826616,
+          0.274343313089
+        ],
+        [
+          0.268040367389,
+          0.280263386811
+        ],
+        [
+          0.272889076224,
+          0.275211603346
+        ]
+      ],
+      "se_sp_acc_ppv_npv": [
+        0.590909090909,
+        0.8515625,
+        0.813333333333,
+        0.40625,
+        0.923728813559
+      ],
+      "tp_fn_tn_fp": [
+        13,
+        9,
+        109,
+        19
+      ],
+      "using_positive_lr_log_se_95_ci": [
+        [
+          2.316719053335,
+          6.840387582309
+        ],
+        [
+          0.279575834947,
+          0.825480787985
+        ],
+        [
+          4.822475946092,
+          14.238931790258
+        ]
+      ],
+      "using_positive_lr_log_se_matching_endpoints_by_metric": [
+        0,
+        1,
+        1
+      ],
+      "youden": 0.4424715909090909
+    },
+    "mmse-dementia-v-mci": {
+      "lr_positive_negative_dor": [
+        2.309917355372,
+        0.549715909091,
+        4.20202020202
+      ],
+      "ordinary_log_se": [
+        0.31483616124,
+        0.271386719836,
+        0.556949978852
+      ],
+      "ordinary_log_wald_95_ci": [
+        [
+          1.246256440193,
+          4.28139668255
+        ],
+        [
+          0.322948678044,
+          0.935713942345
+        ],
+        [
+          1.410527164977,
+          12.517996261681
+        ]
+      ],
+      "ordinary_se_compatibility_by_metric": [
+        true,
+        false,
+        false
+      ],
+      "published_all_three_have_common_width": true,
+      "published_common_width_bounds": [
+        0.313837081341,
+        0.315288381145
+      ],
+      "published_lr_positive_and_dor_have_common_width": true,
+      "published_rounding_compatible_log_se": [
+        [
+          0.312671186683,
+          0.315308095425
+        ],
+        [
+          0.306723012349,
+          0.317728423853
+        ],
+        [
+          0.313837081341,
+          0.315288381145
+        ]
+      ],
+      "se_sp_acc_ppv_npv": [
+        0.590909090909,
+        0.744186046512,
+        0.692307692308,
+        0.541666666667,
+        0.780487804878
+      ],
+      "tp_fn_tn_fp": [
+        13,
+        9,
+        32,
+        11
+      ],
+      "using_positive_lr_log_se_95_ci": [
+        [
+          1.246256440193,
+          4.28139668255
+        ],
+        [
+          0.296585066296,
+          1.018890075895
+        ],
+        [
+          2.267091818852,
+          7.788380528463
+        ]
+      ],
+      "using_positive_lr_log_se_matching_endpoints_by_metric": [
+        2,
+        2,
+        2
+      ],
+      "youden": 0.33509513742071884
+    },
+    "mmse-mci-v-no-impairment": {
+      "lr_positive_negative_dor": [
+        2.070874861573,
+        0.648619186047,
+        3.192743764172
+      ],
+      "ordinary_log_se": [
+        0.240942053693,
+        0.167998594587,
+        0.395370257724
+      ],
+      "ordinary_log_wald_95_ci": [
+        [
+          1.291408403971,
+          3.320810580996
+        ],
+        [
+          0.466647698155,
+          0.901551320559
+        ],
+        [
+          1.471039355594,
+          6.929530950276
+        ]
+      ],
+      "ordinary_se_compatibility_by_metric": [
+        true,
+        false,
+        false
+      ],
+      "published_all_three_have_common_width": false,
+      "published_common_width_bounds": [
+        0.240191492417,
+        0.238233218304
+      ],
+      "published_lr_positive_and_dor_have_common_width": true,
+      "published_rounding_compatible_log_se": [
+        [
+          0.239786785854,
+          0.242532761637
+        ],
+        [
+          0.229304129347,
+          0.238233218304
+        ],
+        [
+          0.240191492417,
+          0.241971693961
+        ]
+      ],
+      "se_sp_acc_ppv_npv": [
+        0.511627906977,
+        0.752941176471,
+        0.671875,
+        0.511627906977,
+        0.752941176471
+      ],
+      "tp_fn_tn_fp": [
+        22,
+        21,
+        64,
+        21
+      ],
+      "using_positive_lr_log_se_95_ci": [
+        [
+          1.291408403971,
+          3.320810580996
+        ],
+        [
+          0.40448231971,
+          1.040111836803
+        ],
+        [
+          1.991011724217,
+          5.119815528796
+        ]
+      ],
+      "using_positive_lr_log_se_matching_endpoints_by_metric": [
+        2,
+        1,
+        2
+      ],
+      "youden": 0.26456908344733243
+    }
+  },
+  "uk_paired_sensitivity_positive_control": {
+    "dementia-v-all": {
+      "exact_paired_mcnemar_p_bounds_all_overlaps": [
+        0.125,
+        0.4239501953125
+      ],
+      "net_detected_per_1000_shared_set_cost_0_1": [
+        22.0,
+        22.666666666667
+      ],
+      "positive_negative_N": [
+        22,
+        128
+      ],
+      "printed_mixed_denominator_difference": 0.29,
+      "printed_same_denominator_difference": 0.18,
+      "sensitivity_6cit_mmse_exact": [
+        0.772727272727,
+        0.590909090909
+      ],
+      "sensitivity_6cit_nonpaired_subgroup": 0.9615384615384616
+    },
+    "dementia-v-mci": {
+      "exact_paired_mcnemar_p_bounds_all_overlaps": [
+        0.125,
+        0.4239501953125
+      ],
+      "net_detected_per_1000_shared_set_cost_0_1": [
+        55.384615384615
+      ],
+      "positive_negative_N": [
+        22,
+        43
+      ],
+      "printed_mixed_denominator_difference": 0.29,
+      "printed_same_denominator_difference": 0.18,
+      "sensitivity_6cit_mmse_exact": [
+        0.772727272727,
+        0.590909090909
+      ],
+      "sensitivity_6cit_nonpaired_subgroup": 0.9615384615384616
+    },
+    "mci-v-no-impairment": {
+      "exact_paired_mcnemar_p_bounds_all_overlaps": [
+        0.5,
+        0.8746293123804207
+      ],
+      "net_detected_per_1000_shared_set_cost_0_1": [
+        12.5
+      ],
+      "positive_negative_N": [
+        43,
+        85
+      ],
+      "printed_mixed_denominator_difference": 0.15,
+      "printed_same_denominator_difference": 0.05,
+      "sensitivity_6cit_mmse_exact": [
+        0.558139534884,
+        0.511627906977
+      ],
+      "sensitivity_6cit_nonpaired_subgroup": 0.8333333333333334
+    }
+  },
+  "uk_threshold_consistency": {
+    "if_10_and_above_versus_5_through_9_disjoint_counts": [
+      26,
+      44
+    ],
+    "mci_reference_count": 67,
+    "minimum_excess": 3,
+    "positive_set_containment_check_if_dementia_rule_GT4_excess": 18
+  }
+}

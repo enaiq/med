@@ -1,0 +1,356 @@
+{
+  "domestic": {
+    "id": "1004-1257(2023)05-0715-06",
+    "published_pages": [
+      715,
+      720
+    ],
+    "table_page": 716,
+    "listed_target": "阿尔茨海默症患者",
+    "references": [
+      {
+        "index": 9,
+        "doi": "10.1002/gps.4514",
+        "target": "all-cause dementia; DSM-IV; general-hospital inpatients aged 65 or older"
+      },
+      {
+        "index": 10,
+        "doi": "10.1017/S1041610214002932",
+        "target": "all-cause dementia and MCI; consecutive memory-clinic referrals aged 16–94"
+      }
+    ]
+  },
+  "britain": {
+    "referred": 257,
+    "prior_6cit": 12,
+    "all_n": 245,
+    "both_n": 150,
+    "all_groups": [
+      48,
+      67,
+      130
+    ],
+    "both_groups": [
+      22,
+      43,
+      85
+    ],
+    "min_max_age": [
+      16,
+      94
+    ],
+    "printed_dementia_cutoff_results": "≤4",
+    "printed_dementia_cutoff_discussion": "≥10",
+    "printed_mci_band_discussion": [
+      5,
+      9
+    ],
+    "rows": [
+      {
+        "id": "6cit-dementia-v-all",
+        "instrument": "6CIT",
+        "positive": 48,
+        "negative": 197,
+        "se": "0.88",
+        "sp": "0.78",
+        "youden": "0.66",
+        "auc": [
+          "0.90",
+          "0.85",
+          "0.95"
+        ],
+        "lr_text": [
+          "4.00",
+          "0.16",
+          "25.1"
+        ],
+        "ci": [
+          [
+            "3.01",
+            "5.33"
+          ],
+          [
+            "0.12",
+            "0.21"
+          ],
+          [
+            "18.9",
+            "33.3"
+          ]
+        ]
+      },
+      {
+        "id": "6cit-dementia-v-mci",
+        "instrument": "6CIT",
+        "positive": 48,
+        "negative": 67,
+        "se": "0.88",
+        "sp": "0.61",
+        "youden": "0.49",
+        "auc": [
+          "0.85",
+          "0.82",
+          "0.87"
+        ],
+        "lr_text": [
+          "2.25",
+          "0.20",
+          "11.0"
+        ],
+        "ci": [
+          [
+            "1.64",
+            "3.10"
+          ],
+          [
+            "0.15",
+            "0.28"
+          ],
+          [
+            "8.02",
+            "15.2"
+          ]
+        ]
+      },
+      {
+        "id": "6cit-mci-v-no-impairment",
+        "instrument": "6CIT",
+        "positive": 67,
+        "negative": 130,
+        "se": "0.66",
+        "sp": "0.70",
+        "youden": "0.36",
+        "auc": [
+          "0.71",
+          "0.64",
+          "0.79"
+        ],
+        "lr_text": [
+          "2.19",
+          "0.49",
+          "4.46"
+        ],
+        "ci": [
+          [
+            "1.60",
+            "3.00"
+          ],
+          [
+            "0.36",
+            "0.67"
+          ],
+          [
+            "3.26",
+            "6.11"
+          ]
+        ]
+      },
+      {
+        "id": "mmse-dementia-v-all",
+        "instrument": "MMSE",
+        "positive": 22,
+        "negative": 128,
+        "se": "0.59",
+        "sp": "0.85",
+        "youden": "0.44",
+        "auc": [
+          "0.83",
+          "0.74",
+          "0.92"
+        ],
+        "lr_text": [
+          "3.98",
+          "0.48",
+          "8.29"
+        ],
+        "ci": [
+          [
+            "2.33",
+            "6.81"
+          ],
+          [
+            "0.28",
+            "0.82"
+          ],
+          [
+            "4.85",
+            "14.2"
+          ]
+        ]
+      },
+      {
+        "id": "mmse-dementia-v-mci",
+        "instrument": "MMSE",
+        "positive": 22,
+        "negative": 43,
+        "se": "0.59",
+        "sp": "0.74",
+        "youden": "0.33",
+        "auc": [
+          "0.74",
+          "0.61",
+          "0.87"
+        ],
+        "lr_text": [
+          "2.31",
+          "0.55",
+          "4.20"
+        ],
+        "ci": [
+          [
+            "1.25",
+            "4.28"
+          ],
+          [
+            "0.30",
+            "1.02"
+          ],
+          [
+            "2.27",
+            "7.79"
+          ]
+        ]
+      },
+      {
+        "id": "mmse-mci-v-no-impairment",
+        "instrument": "MMSE",
+        "positive": 43,
+        "negative": 85,
+        "se": "0.51",
+        "sp": "0.75",
+        "youden": "0.26",
+        "auc": [
+          "0.69",
+          "0.60",
+          "0.79"
+        ],
+        "lr_text": [
+          "2.07",
+          "0.65",
+          "3.19"
+        ],
+        "ci": [
+          [
+            "1.29",
+            "3.32"
+          ],
+          [
+            "0.40",
+            "1.00"
+          ],
+          [
+            "1.99",
+            "5.12"
+          ]
+        ]
+      }
+    ],
+    "paired": [
+      [
+        "dementia-v-all",
+        22,
+        128,
+        "0.77",
+        "0.80",
+        "0.59",
+        "0.85"
+      ],
+      [
+        "dementia-v-mci",
+        22,
+        43,
+        "0.77",
+        "0.65",
+        "0.59",
+        "0.74"
+      ],
+      [
+        "mci-v-no-impairment",
+        43,
+        85,
+        "0.56",
+        "0.71",
+        "0.51",
+        "0.75"
+      ]
+    ],
+    "paired_relative_fp_cost": "0.1"
+  },
+  "germany": {
+    "recruited_after_exclusions": 1440,
+    "non_dementia": 1170,
+    "dementia": 270,
+    "hospitals": 33,
+    "n_completed_controls": 1145,
+    "n_completed_dementia": 225,
+    "threshold_rows": [
+      [
+        "7/8",
+        217,
+        202,
+        [
+          "0.96",
+          "0.82",
+          "0.85",
+          "0.52",
+          "0.99"
+        ]
+      ],
+      [
+        "10/11",
+        199,
+        62,
+        [
+          "0.88",
+          "0.95",
+          "0.94",
+          "0.76",
+          "0.98"
+        ]
+      ]
+    ],
+    "severity": {
+      "mild": [
+        95,
+        100
+      ],
+      "moderate": [
+        91,
+        97
+      ],
+      "severe": [
+        39,
+        73
+      ]
+    }
+  },
+  "brooke": {
+    "cohort": [
+      135,
+      70,
+      82
+    ],
+    "milder_comparison_control": 75,
+    "cutoff": "7/8",
+    "milder_sensitivity_percent": "78.57",
+    "all_cases_sensitivity_percent": "90.1",
+    "specificity_percent": "100.0",
+    "milder_npv_percent": "83.33"
+  },
+  "fei": {
+    "total": 232,
+    "low_education_n": 130,
+    "short_form": "5-CIT",
+    "sensitivity": "0.65",
+    "specificity": "0.79",
+    "cui_negative": "0.719",
+    "auc": "0.752"
+  },
+  "lineage": {
+    "early_bomc_doi": "10.1176/ajp.140.6.734",
+    "short_form_items": 6,
+    "short_form_max_weighted_errors": 28,
+    "shanghai_cimc_doi": "10.1037/0882-7974.4.4.471",
+    "shanghai_probability_sample": 5055
+  }
+}
