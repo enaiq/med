@@ -1,0 +1,218 @@
+{
+  "domestic": {
+    "source_keys": [
+      "cn2018",
+      "teng1994",
+      "lin2002",
+      "lin2012",
+      "gao1996"
+    ],
+    "review_compiler": "Strauss et al. [38], OUP 2006 3rd-edition test compendium",
+    "first_publication": "Teng et al., 1994",
+    "review_cutoff_reference": "Lin 2012 [40]; adjacent [39] is Lin 2002",
+    "zhou_reference_only": "[11] 周燕、郭起浩、洪震，中国临床神经科学2009;17(1):49–53，10.3969/j.issn.1008-0678.2009.01.011",
+    "review_target": "AD vs normal",
+    "lin2002_target": "DSM-III-R/IV dementia vs normal",
+    "lin2012_target": "dementia vs normal",
+    "lin2002_sample": {
+      "dementia": 918,
+      "normal": 1178,
+      "total": 2096
+    },
+    "education_and_split": [
+      {
+        "education": "0",
+        "split": [
+          49,
+          50
+        ],
+        "lin2002_sens": "0.83",
+        "lin2002_spec": "0.85"
+      },
+      {
+        "education": "1–5",
+        "split": [
+          67,
+          68
+        ],
+        "lin2002_sens": "0.83",
+        "lin2002_spec": "0.91"
+      },
+      {
+        "education": "≥6",
+        "split": [
+          79,
+          80
+        ],
+        "lin2002_sens": "0.89",
+        "lin2002_spec": "0.90"
+      }
+    ],
+    "lin2012_high_band_english": "more than 6"
+  },
+  "roc": {
+    "sources": [
+      "lin2002",
+      "lyu2024"
+    ],
+    "same_score_gate": {
+      "illiterate_all": [
+        49,
+        50
+      ],
+      "younger_lin_age_variant": [
+        51,
+        52
+      ],
+      "older_lin_age_variant": [
+        46,
+        47
+      ],
+      "score_orientation": "lower is screen-positive"
+    },
+    "rows": [
+      {
+        "key": "younger_illiterate",
+        "published_split": [
+          64,
+          65
+        ],
+        "auc": "0.72",
+        "sensitivity": "0.81",
+        "specificity": "0.56",
+        "same_score_gate_options": [
+          "illiterate_all",
+          "younger_lin_age_variant"
+        ]
+      },
+      {
+        "key": "older_illiterate",
+        "published_split": [
+          62,
+          63
+        ],
+        "auc": "0.73",
+        "sensitivity": "0.67",
+        "specificity": "0.68",
+        "same_score_gate_options": [
+          "illiterate_all",
+          "older_lin_age_variant"
+        ]
+      },
+      {
+        "key": "all_illiterate",
+        "published_split": [
+          64,
+          65
+        ],
+        "auc": "0.74",
+        "sensitivity": "0.67",
+        "specificity": "0.71",
+        "same_score_gate_options": [
+          "illiterate_all"
+        ]
+      }
+    ]
+  },
+  "cox": {
+    "source": "lyu2024",
+    "rows": [
+      {
+        "key": "DAT_short_term_memory",
+        "b": "0.41",
+        "hr": "1.30"
+      },
+      {
+        "key": "DAT_mental_manipulation",
+        "b": "0.35",
+        "hr": "1.28"
+      },
+      {
+        "key": "DAT_orientation",
+        "b": "0.40",
+        "hr": "1.49"
+      },
+      {
+        "key": "all_dementia_long_term_memory",
+        "b": "1.26",
+        "hr": "3.53"
+      },
+      {
+        "key": "all_dementia_short_term_memory",
+        "b": "1.03",
+        "hr": "2.81"
+      },
+      {
+        "key": "VaD_language",
+        "b": "0.46",
+        "hr": "1.58"
+      }
+    ]
+  },
+  "mdc": {
+    "source": "chiu2019",
+    "n": 52,
+    "rows": [
+      {
+        "key": "total",
+        "max": 100,
+        "mdc": "11.6",
+        "percent": "12.9"
+      },
+      {
+        "key": "long_term_memory",
+        "max": 10,
+        "mdc": "2.8",
+        "percent": "23.2"
+      },
+      {
+        "key": "short_term_memory",
+        "max": 12,
+        "mdc": "4.5",
+        "percent": "41.2"
+      },
+      {
+        "key": "attention",
+        "max": 8,
+        "mdc": "3.4",
+        "percent": "42.1"
+      },
+      {
+        "key": "mental_manipulation",
+        "max": 10,
+        "mdc": "4.9",
+        "percent": "49.2"
+      },
+      {
+        "key": "orientation",
+        "max": 18,
+        "mdc": "5.3",
+        "percent": "29.2"
+      },
+      {
+        "key": "abstraction_judgment",
+        "max": 12,
+        "mdc": "3.4",
+        "percent": "28.8"
+      },
+      {
+        "key": "language",
+        "max": 10,
+        "mdc": "2.2",
+        "percent": "22.3"
+      },
+      {
+        "key": "visual_construction",
+        "max": 10,
+        "mdc": "3.2",
+        "percent": "32.1"
+      },
+      {
+        "key": "list_generating_fluency",
+        "max": 10,
+        "mdc": "3.1",
+        "percent": "30.7"
+      }
+    ]
+  }
+}

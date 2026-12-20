@@ -1,0 +1,359 @@
+{
+  "cox": [
+    {
+      "key": "DAT_short_term_memory",
+      "exp_point": 1.50681779,
+      "exp_b_rounding_range": [
+        1.4993025,
+        1.51437074
+      ],
+      "printed_hr_rounding_range": [
+        1.295,
+        1.305
+      ],
+      "closed_intersection": "disjoint"
+    },
+    {
+      "key": "DAT_mental_manipulation",
+      "exp_point": 1.41906755,
+      "exp_b_rounding_range": [
+        1.41198992,
+        1.42618065
+      ],
+      "printed_hr_rounding_range": [
+        1.275,
+        1.285
+      ],
+      "closed_intersection": "disjoint"
+    },
+    {
+      "key": "DAT_orientation",
+      "exp_point": 1.4918247,
+      "exp_b_rounding_range": [
+        1.48438419,
+        1.4993025
+      ],
+      "printed_hr_rounding_range": [
+        1.485,
+        1.495
+      ],
+      "closed_intersection": "interior"
+    },
+    {
+      "key": "all_dementia_long_term_memory",
+      "exp_point": 3.52542149,
+      "exp_b_rounding_range": [
+        3.50783837,
+        3.54309274
+      ],
+      "printed_hr_rounding_range": [
+        3.525,
+        3.535
+      ],
+      "closed_intersection": "interior"
+    },
+    {
+      "key": "all_dementia_short_term_memory",
+      "exp_point": 2.80106583,
+      "exp_b_rounding_range": [
+        2.78709546,
+        2.81510624
+      ],
+      "printed_hr_rounding_range": [
+        2.805,
+        2.815
+      ],
+      "closed_intersection": "interior"
+    },
+    {
+      "key": "VaD_language",
+      "exp_point": 1.58407398,
+      "exp_b_rounding_range": [
+        1.57617338,
+        1.59201419
+      ],
+      "printed_hr_rounding_range": [
+        1.575,
+        1.585
+      ],
+      "closed_intersection": "interior"
+    }
+  ],
+  "roc": [
+    {
+      "key": "younger_illiterate",
+      "same_score_literal_gate_options": {
+        "illiterate_all": [
+          49,
+          50
+        ],
+        "younger_lin_age_variant": [
+          51,
+          52
+        ]
+      },
+      "same_score_literal_gate_implied_auc": 1,
+      "same_score_literal_gate_implied_sensitivity": 1,
+      "printed_auc_rounding_range": [
+        0.715,
+        0.725
+      ],
+      "printed_sensitivity_rounding_range": [
+        0.805,
+        0.815
+      ],
+      "operating_point_alone_generic_auc_range_at_printed_points": [
+        0.4536,
+        0.9164
+      ],
+      "operating_point_alone_contains_printed_auc": true,
+      "mci_cases_above_published_cutoff_lower_bound_conditional": 0.185
+    },
+    {
+      "key": "older_illiterate",
+      "same_score_literal_gate_options": {
+        "illiterate_all": [
+          49,
+          50
+        ],
+        "older_lin_age_variant": [
+          46,
+          47
+        ]
+      },
+      "same_score_literal_gate_implied_auc": 1,
+      "same_score_literal_gate_implied_sensitivity": 1,
+      "printed_auc_rounding_range": [
+        0.725,
+        0.735
+      ],
+      "printed_sensitivity_rounding_range": [
+        0.665,
+        0.675
+      ],
+      "operating_point_alone_generic_auc_range_at_printed_points": [
+        0.4556,
+        0.8944
+      ],
+      "operating_point_alone_contains_printed_auc": true,
+      "mci_cases_above_published_cutoff_lower_bound_conditional": 0.325
+    },
+    {
+      "key": "all_illiterate",
+      "same_score_literal_gate_options": {
+        "illiterate_all": [
+          49,
+          50
+        ]
+      },
+      "same_score_literal_gate_implied_auc": 1,
+      "same_score_literal_gate_implied_sensitivity": 1,
+      "printed_auc_rounding_range": [
+        0.735,
+        0.745
+      ],
+      "printed_sensitivity_rounding_range": [
+        0.665,
+        0.675
+      ],
+      "operating_point_alone_generic_auc_range_at_printed_points": [
+        0.4757,
+        0.9043
+      ],
+      "operating_point_alone_contains_printed_auc": true,
+      "mci_cases_above_published_cutoff_lower_bound_conditional": 0.325
+    }
+  ],
+  "mdc": [
+    {
+      "key": "total",
+      "range_of_theoretical_max_rate_percent": [
+        11.55,
+        11.65
+      ],
+      "range_of_printed_percent": [
+        12.85,
+        12.95
+      ],
+      "closed_intersection": "disjoint",
+      "implied_normalizer_range": [
+        89.18918919,
+        90.6614786
+      ],
+      "compatible_integer_normalizers": [
+        90
+      ]
+    },
+    {
+      "key": "long_term_memory",
+      "range_of_theoretical_max_rate_percent": [
+        27.5,
+        28.5
+      ],
+      "range_of_printed_percent": [
+        23.15,
+        23.25
+      ],
+      "closed_intersection": "disjoint",
+      "implied_normalizer_range": [
+        11.82795699,
+        12.31101512
+      ],
+      "compatible_integer_normalizers": [
+        12
+      ]
+    },
+    {
+      "key": "short_term_memory",
+      "range_of_theoretical_max_rate_percent": [
+        37.08333333,
+        37.91666667
+      ],
+      "range_of_printed_percent": [
+        41.15,
+        41.25
+      ],
+      "closed_intersection": "disjoint",
+      "implied_normalizer_range": [
+        10.78787879,
+        11.05710814
+      ],
+      "compatible_integer_normalizers": [
+        11
+      ]
+    },
+    {
+      "key": "attention",
+      "range_of_theoretical_max_rate_percent": [
+        41.875,
+        43.125
+      ],
+      "range_of_printed_percent": [
+        42.05,
+        42.15
+      ],
+      "closed_intersection": "interior",
+      "implied_normalizer_range": [
+        7.94780546,
+        8.20451843
+      ],
+      "compatible_integer_normalizers": [
+        8
+      ]
+    },
+    {
+      "key": "mental_manipulation",
+      "range_of_theoretical_max_rate_percent": [
+        48.5,
+        49.5
+      ],
+      "range_of_printed_percent": [
+        49.15,
+        49.25
+      ],
+      "closed_intersection": "interior",
+      "implied_normalizer_range": [
+        9.84771574,
+        10.07121058
+      ],
+      "compatible_integer_normalizers": [
+        10
+      ]
+    },
+    {
+      "key": "orientation",
+      "range_of_theoretical_max_rate_percent": [
+        29.16666667,
+        29.72222222
+      ],
+      "range_of_printed_percent": [
+        29.15,
+        29.25
+      ],
+      "closed_intersection": "interior",
+      "implied_normalizer_range": [
+        17.94871795,
+        18.35334477
+      ],
+      "compatible_integer_normalizers": [
+        18
+      ]
+    },
+    {
+      "key": "abstraction_judgment",
+      "range_of_theoretical_max_rate_percent": [
+        27.91666667,
+        28.75
+      ],
+      "range_of_printed_percent": [
+        28.75,
+        28.85
+      ],
+      "closed_intersection": "touching",
+      "implied_normalizer_range": [
+        11.6117851,
+        12.0
+      ],
+      "compatible_integer_normalizers": [
+        12
+      ]
+    },
+    {
+      "key": "language",
+      "range_of_theoretical_max_rate_percent": [
+        21.5,
+        22.5
+      ],
+      "range_of_printed_percent": [
+        22.25,
+        22.35
+      ],
+      "closed_intersection": "interior",
+      "implied_normalizer_range": [
+        9.6196868,
+        10.11235955
+      ],
+      "compatible_integer_normalizers": [
+        10
+      ]
+    },
+    {
+      "key": "visual_construction",
+      "range_of_theoretical_max_rate_percent": [
+        31.5,
+        32.5
+      ],
+      "range_of_printed_percent": [
+        32.05,
+        32.15
+      ],
+      "closed_intersection": "interior",
+      "implied_normalizer_range": [
+        9.79782271,
+        10.14040562
+      ],
+      "compatible_integer_normalizers": [
+        10
+      ]
+    },
+    {
+      "key": "list_generating_fluency",
+      "range_of_theoretical_max_rate_percent": [
+        30.5,
+        31.5
+      ],
+      "range_of_printed_percent": [
+        30.65,
+        30.75
+      ],
+      "closed_intersection": "interior",
+      "implied_normalizer_range": [
+        9.91869919,
+        10.27732463
+      ],
+      "compatible_integer_normalizers": [
+        10
+      ]
+    }
+  ]
+}
