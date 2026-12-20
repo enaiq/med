@@ -1,0 +1,419 @@
+{
+  "dong": {
+    "auc_grid": {
+      "CSF": {
+        "compatible_no_tie_integer_credit": [
+          1587
+        ],
+        "compatible_twice_Mann_Whitney_credit": [
+          3174
+        ],
+        "distinct_pairs": 1680,
+        "n_positive_negative": [
+          80,
+          21
+        ]
+      },
+      "serum_all": {
+        "compatible_no_tie_integer_credit": [],
+        "compatible_twice_Mann_Whitney_credit": [
+          5301
+        ],
+        "distinct_pairs": 2751,
+        "n_positive_negative": [
+          131,
+          21
+        ]
+      },
+      "serum_paired": {
+        "compatible_no_tie_integer_credit": [
+          1606
+        ],
+        "compatible_twice_Mann_Whitney_credit": [
+          3212
+        ],
+        "distinct_pairs": 1680,
+        "n_positive_negative": [
+          80,
+          21
+        ]
+      }
+    },
+    "events_sum": 38,
+    "events_total_printed": 38,
+    "implied_serum_only_auc_if_same_scores_and_controls": [
+      0.9752567694
+    ],
+    "table1": {
+      "baseline_BMI": {
+        "complete_counts_mean": 22.8794656489,
+        "complete_counts_sample_sd": 2.4804059261,
+        "complete_group_counts": [
+          80,
+          51,
+          131
+        ],
+        "pooled_mean_interval_any_positive_within_group_counts": [
+          22.855617284,
+          22.9140384615
+        ],
+        "pooled_mean_interval_complete_case_counts": [
+          22.8744656489,
+          22.8844656489
+        ],
+        "same_unweighted_mean_full_counts_compatible": false,
+        "same_unweighted_mean_partial_counts_compatible": true,
+        "total_duplicates_serum_only_printed_mean_and_sd": false,
+        "total_rounding_interval": [
+          22.905,
+          22.915
+        ]
+      },
+      "baseline_FVC": {
+        "complete_counts_mean": 81.0180916031,
+        "complete_counts_sample_sd": 24.5058017499,
+        "complete_group_counts": [
+          80,
+          51,
+          131
+        ],
+        "pooled_mean_interval_any_positive_within_group_counts": [
+          78.7588271605,
+          84.56
+        ],
+        "pooled_mean_interval_complete_case_counts": [
+          81.0130916031,
+          81.0230916031
+        ],
+        "same_unweighted_mean_full_counts_compatible": false,
+        "same_unweighted_mean_partial_counts_compatible": false,
+        "total_duplicates_serum_only_printed_mean_and_sd": true,
+        "total_rounding_interval": [
+          84.665,
+          84.675
+        ]
+      },
+      "disease_progression_rate": {
+        "complete_counts_mean": 0.9761068702,
+        "complete_counts_sample_sd": 0.7724118795,
+        "complete_group_counts": [
+          80,
+          51,
+          131
+        ],
+        "pooled_mean_interval_any_positive_within_group_counts": [
+          0.9651923077,
+          0.9848765432
+        ],
+        "pooled_mean_interval_complete_case_counts": [
+          0.9711068702,
+          0.9811068702
+        ],
+        "same_unweighted_mean_full_counts_compatible": false,
+        "same_unweighted_mean_partial_counts_compatible": false,
+        "total_duplicates_serum_only_printed_mean_and_sd": false,
+        "total_rounding_interval": [
+          0.925,
+          0.935
+        ]
+      }
+    }
+  },
+  "li": {
+    "all_NfL": {
+      "FN": 2,
+      "FP": 14,
+      "TN": 18,
+      "TP": 51,
+      "mimic_specificity_sharp_pct_bounds": [
+        0.0,
+        100.0
+      ],
+      "point_estimate_differences_from_2016_meta_Se_Sp_AUC": [
+        15.2,
+        -28.7,
+        -0.125
+      ],
+      "pooled_sensitivity_pct": 96.2264150943,
+      "pooled_specificity_pct": 56.25
+    },
+    "all_pNfH": {
+      "FN": 0,
+      "FP": 10,
+      "TN": 22,
+      "TP": 53,
+      "mimic_specificity_sharp_pct_bounds": [
+        0.0,
+        100.0
+      ],
+      "point_estimate_differences_from_2016_meta_Se_Sp_AUC": [
+        15,
+        -16.2,
+        -0.003
+      ],
+      "pooled_sensitivity_pct": 100.0,
+      "pooled_specificity_pct": 68.75
+    },
+    "early_NfL": {
+      "FN": 3,
+      "FP": 13,
+      "TN": 19,
+      "TP": 32,
+      "mimic_specificity_sharp_pct_bounds": [
+        0.0,
+        100.0
+      ],
+      "pooled_sensitivity_pct": 91.4285714286,
+      "pooled_specificity_pct": 59.375
+    },
+    "early_pNfH": {
+      "FN": 6,
+      "FP": 4,
+      "TN": 28,
+      "TP": 29,
+      "mimic_specificity_sharp_pct_bounds": [
+        42.8571428571,
+        100.0
+      ],
+      "pooled_sensitivity_pct": 82.8571428571,
+      "pooled_specificity_pct": 87.5
+    }
+  },
+  "shi": {
+    "cox": {
+      "CSF_NfL": {
+        "ci": [
+          0.913,
+          9.85
+        ],
+        "geometric_ci_center": 2.998841443,
+        "hr": 2.999,
+        "model": "same two-sided normal log-Wald for interval and test",
+        "p_from_ci_width": 0.0702888938,
+        "p_from_ci_width_rounded_box": [
+          0.07017574,
+          0.0704021824
+        ],
+        "printed_p": 0.04,
+        "se_log_hr_from_ci_width": 0.6067690203
+      },
+      "CSF_pNfH": {
+        "ci": [
+          1.03,
+          11.697
+        ],
+        "geometric_ci_center": 3.4710099395,
+        "hr": 3.471,
+        "model": "same two-sided normal log-Wald for interval and test",
+        "p_from_ci_width": 0.0446808943,
+        "p_from_ci_width_rounded_box": [
+          0.0446098167,
+          0.0447520607
+        ],
+        "printed_p": 0.045,
+        "se_log_hr_from_ci_width": 0.6198515931
+      },
+      "serum_NfL": {
+        "ci": [
+          1.538,
+          8.551
+        ],
+        "geometric_ci_center": 3.6264911416,
+        "hr": 3.626,
+        "model": "same two-sided normal log-Wald for interval and test",
+        "p_from_ci_width": 0.0032476187,
+        "p_from_ci_width_rounded_box": [
+          0.0032374228,
+          0.0032578416
+        ],
+        "printed_p": 0.003,
+        "se_log_hr_from_ci_width": 0.4376522675
+      },
+      "serum_pNfH": {
+        "ci": [
+          1.569,
+          8.698
+        ],
+        "geometric_ci_center": 3.6942065454,
+        "hr": 3.694,
+        "model": "same two-sided normal log-Wald for interval and test",
+        "p_from_ci_width": 0.0027824707,
+        "p_from_ci_width_rounded_box": [
+          0.0027736747,
+          0.0027912903
+        ],
+        "printed_p": 0.003,
+        "se_log_hr_from_ci_width": 0.4369097223
+      }
+    },
+    "roc_counts": {
+      "CSF_NfL": {
+        "cutoff_pg_ml": 647,
+        "sensitivity": {
+          "denominator": 37,
+          "first_fit_any_denominator_event_and_n": [
+            36,
+            37
+          ],
+          "numerator_candidates": [
+            36
+          ],
+          "printed_percent": 97.3,
+          "strict_subset_has_any_fit": true
+        },
+        "specificity": {
+          "denominator": 30,
+          "first_fit_any_denominator_event_and_n": [
+            29,
+            30
+          ],
+          "numerator_candidates": [
+            29
+          ],
+          "printed_percent": 96.7,
+          "strict_subset_has_any_fit": true
+        }
+      },
+      "CSF_pNfH": {
+        "cutoff_pg_ml": 474,
+        "sensitivity": {
+          "denominator": 37,
+          "first_fit_any_denominator_event_and_n": [
+            44,
+            45
+          ],
+          "numerator_candidates": [],
+          "printed_percent": 97.8,
+          "strict_subset_has_any_fit": false
+        },
+        "specificity": {
+          "denominator": 30,
+          "first_fit_any_denominator_event_and_n": [
+            35,
+            36
+          ],
+          "numerator_candidates": [],
+          "printed_percent": 97.2,
+          "strict_subset_has_any_fit": false
+        }
+      },
+      "serum_NfL": {
+        "cutoff_pg_ml": 500,
+        "sensitivity": {
+          "denominator": 52,
+          "first_fit_any_denominator_event_and_n": [
+            23,
+            26
+          ],
+          "numerator_candidates": [
+            46
+          ],
+          "printed_percent": 88.5,
+          "strict_subset_has_any_fit": true
+        },
+        "specificity": {
+          "denominator": 30,
+          "first_fit_any_denominator_event_and_n": [
+            5,
+            6
+          ],
+          "numerator_candidates": [
+            25
+          ],
+          "printed_percent": 83.3,
+          "strict_subset_has_any_fit": true
+        }
+      },
+      "serum_pNfH": {
+        "cutoff_pg_ml": 408,
+        "sensitivity": {
+          "denominator": 52,
+          "first_fit_any_denominator_event_and_n": [
+            1,
+            1
+          ],
+          "numerator_candidates": [
+            52
+          ],
+          "printed_percent": 100,
+          "strict_subset_has_any_fit": true
+        },
+        "specificity": {
+          "denominator": 30,
+          "first_fit_any_denominator_event_and_n": [
+            5,
+            6
+          ],
+          "numerator_candidates": [
+            25
+          ],
+          "printed_percent": 83.3,
+          "strict_subset_has_any_fit": true
+        }
+      }
+    }
+  },
+  "sichuan_provenance": {
+    "CSF_tuple_matches_Sha_2024_mimic_stratum": true,
+    "CSF_tuple_matches_Sha_2024_other_control_stratum": false,
+    "Vacchiano_CSF_minus_plasma_auc": 0.051,
+    "blood_diff_cn_minus_Sha_2024_pct_points": {
+      "sens": -5.5,
+      "spec": -2.5
+    },
+    "blood_diff_cn_minus_Vacchiano_plasma_mimic_pct_points": {
+      "sens": 1.8,
+      "spec": 4.2
+    }
+  },
+  "sugimoto": {
+    "sample_age_median_gap_years": 33,
+    "two_sided_exact_95_ci_sensitivity_percent_if_all_observed_correct": [
+      88.4296691778,
+      100
+    ],
+    "two_sided_exact_95_ci_specificity_percent_if_all_observed_correct": [
+      83.1566529017,
+      100
+    ]
+  },
+  "sun": {
+    "combined": {
+      "compatible_no_tie_integer_credit": [
+        177
+      ],
+      "compatible_twice_Mann_Whitney_credit": [
+        354
+      ],
+      "distinct_pairs": 209,
+      "n_positive_negative": [
+        11,
+        19
+      ]
+    },
+    "neurophysiological_index": {
+      "compatible_no_tie_integer_credit": [
+        165
+      ],
+      "compatible_twice_Mann_Whitney_credit": [
+        330
+      ],
+      "distinct_pairs": 209,
+      "n_positive_negative": [
+        11,
+        19
+      ]
+    },
+    "serum_NfL": {
+      "compatible_no_tie_integer_credit": [],
+      "compatible_twice_Mann_Whitney_credit": [
+        317
+      ],
+      "distinct_pairs": 209,
+      "n_positive_negative": [
+        11,
+        19
+      ]
+    }
+  }
+}

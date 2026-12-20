@@ -1,0 +1,334 @@
+{
+  "schema": "public-clinical-aggregate-provenance/v1",
+  "checked": "2026-12-20",
+  "repository_dedup": {
+    "ref": "review/med-audits",
+    "fixed": "656f1851b4352098da6696951b78e19dad6cbd69e73820d327f30b07f399706a",
+    "entries": 6480,
+    "truncated": false,
+    "closest_reports": [
+      "round-27/astrum-005-sclc-chain",
+      "round-49/sclc-proteomics-ici-survival-audit",
+      "round-64/sclc-cranial-evidence",
+      "round-111/adriatic-safety-pci"
+    ],
+    "keys": [
+      "NCT05740566",
+      "NCT05060016",
+      "10.1056/NEJMoa2502099",
+      "10.1056/NEJMoa2307980",
+      "10.3779/j.issn.1009-3419.2026.106.10",
+      "DeLLphi-304",
+      "DeLLphi-301",
+      "tarlatamab"
+    ]
+  },
+  "sources": {
+    "consensus": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13314048/",
+      "doi": "10.3779/j.issn.1009-3419.2026.106.10",
+      "location": "2026;29:233–250; §3.1 references [25],[26],[32]; §3.2 p.238 refs [26],[38]; §4 and Table 4 p.240; ref list [25]–[27],[32],[38],[51]"
+    },
+    "r304": {
+      "url": "https://clinicaltrials.gov/study/NCT05740566",
+      "location": "Interventions; study and record identifiers"
+    },
+    "r301": {
+      "url": "https://clinicaltrials.gov/study/NCT05060016",
+      "location": "Study Design, Outcome Measures"
+    },
+    "nejm304": {
+      "url": "https://doi.org/10.1056/NEJMoa2502099",
+      "location": "Methods; randomized result and safety, DCO 2025-01-29"
+    },
+    "nejm301": {
+      "url": "https://doi.org/10.1056/NEJMoa2307980",
+      "location": "Methods, Trial Design; Results, parts 1 and 2 target dose and CNS pre-treatment"
+    },
+    "asco301": {
+      "url": "https://www.asco.org/abstracts-presentations/232383",
+      "doi": "10.1200/JCO.2024.42.16_suppl.8015",
+      "location": "ASCO 2024, 8015, online abstract Results/Table; oral slides 7–9, aggregate text"
+    },
+    "asco301_written": {
+      "url": "https://ascopubs.org/doi/10.1200/EDBK-25-472794",
+      "location": "Taking a Bite Out of Small Cell Lung Cancer, paragraph on the DeLLphi-301 extension presented at ASCO 2024, same 10/17 and 16/17"
+    },
+    "asco304": {
+      "url": "https://www.asco.org/abstracts-presentations/253286",
+      "doi": "10.1200/JCO.2025.43.17_suppl.LBA8008",
+      "location": "ASCO 2025, online LBA8008 Results, non-rounded effect distinguished from PFS in the domestic consensus"
+    },
+    "ncoda304": {
+      "url": "https://ncoda.org/nohma/2025ifs-a56p56/",
+      "doi": "10.67209/ZBFH8014",
+      "location": "Rudin et al. A56/P56 (abstract Results and linked author poster Progression-free survival section; 3.2 version in abstract; 3.7 version in the poster)"
+    },
+    "asia301": {
+      "url": "https://link.springer.com/article/10.1007/s40487-025-00372-0",
+      "location": "Methods/Results, Tables 1–2 and Figure 1B/C; efficacy parts 1 and 2, safety 1 to 3; reported cutoffs"
+    },
+    "asco304cns": {
+      "url": "https://www.asco.org/abstracts-presentations/259319/",
+      "location": "ASCO 2026 abstract 8006, Methods/Results/Table; aggregate groups only"
+    },
+    "fda304": {
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-tarlatamab-dlle-extensive-stage-small-cell-lung-cancer",
+      "location": "2025-11-19 regular approval and investigator PFS of 4.2/3.2"
+    },
+    "fda_label": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782",
+      "location": "§5.1–5.2 preferred terms and broader signs; §6.1 actual arm; §14.1 historic/current brain metastases and Table 18"
+    },
+    "fda_review": {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761344",
+      "location": "BLA 761344/S-001, Reference ID 5698193, §8.1.2 efficacy, review package PDF physical pages 139–141; applicant's analysis plus FDA's assessment"
+    },
+    "name_distinction": {
+      "url": "https://clinicaltrials.gov/study/NCT00132054",
+      "location": "Interventions, amrubicin and irinotecan listed as distinct drugs"
+    }
+  },
+  "trial304": {
+    "cutoff": "2025-01-29",
+    "primary_randomised": [
+      254,
+      255
+    ],
+    "as_treated": [
+      252,
+      244
+    ],
+    "randomized_comparators": [
+      "topotecan",
+      "lurbinectedin",
+      "amrubicin"
+    ],
+    "comparator_treated": {
+      "topotecan": 176,
+      "lurbinectedin": 45,
+      "amrubicin": 23
+    },
+    "consensus_printed_comparator_examples": [
+      "拓扑替康",
+      "伊利替康",
+      "芦比替定"
+    ],
+    "primary_OS": {
+      "medians": [
+        13.6,
+        8.3
+      ],
+      "HR": 0.6,
+      "ci": [
+        0.47,
+        0.77
+      ],
+      "p": "<.001",
+      "events": [
+        111,
+        152
+      ]
+    },
+    "ORR": [
+      89,
+      52
+    ],
+    "grade_ge3_trae": [
+      67,
+      152
+    ],
+    "earlier_brain_previous_or_current": [
+      113,
+      115
+    ],
+    "earlier_brain_OS_HR": [
+      0.45,
+      0.31,
+      0.65
+    ],
+    "later_current_brain": [
+      98,
+      99
+    ],
+    "later_cns_fas": [
+      67,
+      56
+    ],
+    "later_measurable_cns": [
+      16,
+      13
+    ],
+    "later_shrinkage_ge30pct": [
+      9,
+      5
+    ],
+    "later_cns_cr": [
+      10,
+      3
+    ],
+    "later_cns_pfs": [
+      0.4,
+      0.24,
+      0.66
+    ],
+    "later_current_brain_OS": [
+      0.51,
+      0.34,
+      0.74
+    ],
+    "pfs_consensus_and_author_encore": {
+      "median_months": [
+        4.2,
+        3.7
+      ],
+      "HR": 0.71,
+      "ci": [
+        0.59,
+        0.86
+      ],
+      "p": ".002",
+      "p_field_author": "Two-sided P for 12-month restricted mean survival time (RMST), not an HR coefficient test",
+      "restricted_mean_months_at_12": [
+        5.3,
+        4.3
+      ]
+    },
+    "pfs_asco_online_abstract_and_fda_label": {
+      "median_months": [
+        4.2,
+        3.2
+      ],
+      "HR": 0.72,
+      "ci": [
+        0.59,
+        0.88
+      ],
+      "p": "<.001",
+      "p_field_fda_label": "Stratified log-rank"
+    },
+    "pfs_same_cutoff_fda_review": {
+      "event_counts": [
+        191,
+        205
+      ],
+      "HR": 0.716,
+      "ci": [
+        0.586,
+        0.875
+      ],
+      "medians": [
+        4.2,
+        3.2
+      ],
+      "p": "<.001"
+    },
+    "or_r_formal_testing_source": "Author poster P56 states between-arm ORR difference was not formally tested. Clinical numbers are descriptive; the audit's Fisher P is explicitly a crude, post hoc 2x2 calculation."
+  },
+  "trial301": {
+    "asco_written_abs": {
+      "dco": "2023-06-27 as printed",
+      "dose_10mg_groups": [
+        22,
+        77
+      ],
+      "dose_10mg_systemic_ORR_pct_brain": 54.5,
+      "dose_10mg_OS_median_months_brain": 14.3,
+      "reported_total_treated": 186,
+      "brain_treated_in_prose": 54,
+      "outcome_table_measurable": 185,
+      "outcome_table_brain": 53
+    },
+    "oral_8015_slide_7": {
+      "dose_10mg_groups": [
+        23,
+        77
+      ],
+      "brain_systemic_ORR_pct": 52,
+      "brain_OS_median_months": 14.3,
+      "dco": "2023-06-27",
+      "population": "10 mg parts 1 and 2 intention-to-treat; slide 8 treated set 22 (BM) +77 (no BM)"
+    },
+    "oral_8015_slide_9": {
+      "measurable_by_dose": [
+        3,
+        14
+      ],
+      "all": 17,
+      "shrinkage_threshold_pct": 30,
+      "shrinkage_at_or_above": 10,
+      "intracranial_disease_control": 16,
+      "intracranial_disease_control_reported_ci_pct": [
+        71.3,
+        99.9
+      ]
+    },
+    "asia": {
+      "definition": "Enrolled at sites in Asia",
+      "parts123_safety": 43,
+      "parts12_efficacy": 41,
+      "part3": 2,
+      "complete_responses": 2,
+      "partial_responses": 17,
+      "ORR_pct": 46.3,
+      "ORR_ci_pct": [
+        30.7,
+        62.6
+      ],
+      "median_DOR_months": 7.2,
+      "median_OS_months": 19,
+      "dco_ORR_DOR_PFS": "2024-01-12",
+      "dco_OS": "2024-05-16"
+    }
+  },
+  "pooled_safety": {
+    "total": 473,
+    "by_trial": [
+      88,
+      133,
+      252
+    ],
+    "table_all_grade_threshold_pct": 15,
+    "consensus_dyspnea": {
+      "any": [
+        52,
+        11
+      ],
+      "ge3": [
+        10,
+        2.1
+      ]
+    },
+    "consensus_CRS": {
+      "any": [
+        268,
+        56.7
+      ],
+      "ge3": [
+        9,
+        1.9
+      ]
+    },
+    "consensus_ICANS_any_pct": 4.7,
+    "consensus_ICANS_ge3_pct": 0.2,
+    "fda_label_preferred_term_ICANS_pct": 4.7,
+    "fda_label_broad_ICANS_consistent_pct": 10
+  },
+  "prior": {
+    "domains": [
+      "PubPeer",
+      "Blacklight",
+      "Retraction Watch",
+      "journal updates and published author material"
+    ],
+    "related_already_public": "FDA OPDP non-labelling claim about depicting stable disease and depth of response using DeLLphi-301, 2025-09-09, BLA 761344/MA 54, Ref ID 5655744. The 2025 ASCO Educational Book already publishes the 10/17 and 16/17 event numerators.",
+    "query_keys": [
+      "10.3779/j.issn.1009-3419.2026.106.10 + 勘误",
+      "DeLLphi-304 + 伊利替康",
+      "DeLLphi-301 + 颅内ORR达到30%",
+      "10.1056/NEJMoa2502099 + PFS 3.2 3.7"
+    ],
+    "report_on_pfs_and_orr": "https://kolpulse.com/kol-pulse-trial-profile-dellphi-304",
+    "boundary": "This independent public trial profile already describes PFS edition and RMST versus descriptive ORR. The report audits the particular domestic consensus quotations and the other documented numerator/denominator and drug identities."
+  }
+}

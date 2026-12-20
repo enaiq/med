@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-20 UTC",
+  "baseline": {
+    "repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "656f1851b4352098da6696951b78e19dad6cbd69e73820d327f30b07f399706a",
+    "tree_records": 6480
+  },
+  "fixed_tree_reads": {
+    "reports/round-11/esecc/report-zh.md": "前候选已覆盖同一ESECC主要来源，故停在排重，不将既有指标重复登记。",
+    "reports/round-43/als-lineage/report-zh.md": "旧ALS线为血液母子GEO暨人源尸检双转录技术；此处只审体液临床蛋白刊表、终点和引用。",
+    "reports/round-127/als-afq-svm-audit/report-zh.md": "旧ALS线为磁共振AFQ/SVM，数值与本轮蛋白群体独立。"
+  },
+  "default_branch_search_hits": {
+    "10.12182/20250760205": 0,
+    "10.1111/jcmm.17100": 0,
+    "10.1002/brb3.70256": 0,
+    "10.3389/fneur.2018.00726": 0,
+    "10.3389/fneur.2020.579094": 0,
+    "10.12467/j.issn.2096-3882.20260333": 0
+  },
+  "public_search": {
+    "indexes_and_targets": [
+      "PubPeer 可见索引",
+      "Blacklight 项目公开搜索",
+      "Metascience Observatory 公开索引",
+      "Retraction Watch",
+      "期刊勘误与 PubMed 可见索引"
+    ],
+    "queries": [
+      "10.12182/20250760205 确诊前 Abu-Rumeileh 勘误",
+      "10.1111/jcmm.17100 97.8% 97.2% neurofilament cutoff correction",
+      "10.1002/brb3.70256 78.69 84.67 FVC correction",
+      "上述DOI逐一及组合限定同行讨论/更正站点",
+      "ALS 86.5% 87.5% neurofilament sensitivity specificity"
+    ],
+    "result": "可访问线索指向原刊、引文、书目和周边研究。未检到同篇正式更正或他人已逐一发出的具体矩阵/形态校验；检索限可索引公开结果，不断言数据库内部无记录。"
+  },
+  "known_prior_control": "NfL是神经轴突损伤标志物早有报道；Shahim正式讨论分层对照与体液，Smith为既有诊断前血液研究，Li及其他临床群体是既刊原文。新增只限本文所列具体中外刊的引文、同表整数和均值边界及离线再现。",
+  "release_scope": "仅公开的文章级聚合、正式落地和离线验证；无患者行、实体映射、个体图、附件直链、受限取件和联网脚本。"
+}
