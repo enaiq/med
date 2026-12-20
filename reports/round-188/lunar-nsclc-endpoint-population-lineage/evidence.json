@@ -1,0 +1,370 @@
+{
+  "schema": "clinical-aggregate-provenance-v1",
+  "audit_date_utc": "2026-12-20",
+  "trial": {
+    "name": "LUNAR NSCLC",
+    "registry": "NCT02973789",
+    "disease": "metastatic non-small-cell lung cancer, prior platinum",
+    "arms": [
+      "TTFields + investigator-selected SOC",
+      "investigator-selected SOC"
+    ],
+    "same_acronym_distinct_trial": "NCT05496959 (prostate cancer)"
+  },
+  "frozen_repository": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "6b42f2ecc445efdf848e2837ef9999d83eccea6ddef5e4ae09a614d845220eaa",
+    "recursive_paths": 8548,
+    "truncated": false,
+    "exact_identity_path_matches": 0,
+    "reviewed_main_reports": {
+      "reports/round-85/ovarian-second-cytoreduction/report-zh.md": "DESKTOP III, GOG-0213, SOC-1 exactly, excluded before pivot",
+      "reports/round-96/flipi-gallium-provenance/report-zh.md": "GALLIUM exactly, excluded before pivot",
+      "reports/round-138/nsclc-adjuvant-chemotherapy-provenance/report-zh.md": "post-resection NSCLC chemotherapy",
+      "reports/round-160/codebreak-krystal-safety-response-lineage/report-zh.md": "CodeBreaK 200/KRYSTAL-12, different trials",
+      "reports/round-170/r-alps-stage-comparator-lineage/report-zh.md": "R-ALPS stage III consolidation",
+      "reports/round-172/lung-bone-metastasis-imaging-evidence/report-zh.md": "lung metastases imaging, patient-level materials excluded from this audit",
+      "reports/round-176/recurrent-glioma-evidence-lineage/report-zh.md": "EORTC 26101, recurrent glioma",
+      "reports/round-184/mariposa-brain-history-os-lineage/report-zh.md": "MARIPOSA EGFR prior-brain-metastasis analysis",
+      "reports/round-187/study244-bone-sre-estimands/report-zh.md": "denosumab Study 244 estimands, a different trial and question"
+    }
+  },
+  "sources": {
+    "econ": {
+      "title": "Pei Z, Xiao N and Yang P. Cost-effectiveness analysis of Tumor Treating Fields treatment in Chinese patients with metastatic non-small cell lung cancer.",
+      "date": "2024-10-22",
+      "doi": "10.3389/fpubh.2024.1276049",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2024.1276049/full",
+      "access": "available native publisher index and before-gate NLM-indexed excerpts; later full-text CAPTCHA route and equivalents stopped",
+      "locator": [
+        "Introduction second sentence of the LUNAR passage [14]",
+        "§2.1 Patients and interventions, 276 passage [9,14]",
+        "§2.3 Utility and cost inputs [19]",
+        "reference [14] Leal 2023 formally identified by DOI"
+      ]
+    },
+    "lancet": {
+      "doi": "10.1016/S1470-2045(23)00344-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37657460/",
+      "access": "publication's public structured abstract, Methods and Findings; ScienceDirect further full-text access limited and not used"
+    },
+    "asco": {
+      "doi": "10.1200/JCO.2023.41.17_suppl.LBA9005",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2023.41.17_suppl.LBA9005",
+      "locator": "Original investigator meeting abstract LBA9005, Methods, Results, June 2023"
+    },
+    "esmo": {
+      "doi": "10.1016/j.annonc.2023.09.2449",
+      "url": "https://doi.org/10.1016/j.annonc.2023.09.2449",
+      "locator": "Kotecha et al. Annals of Oncology (2023), ESMO 1418P, Methods and Results, original formal investigator abstract and publisher index"
+    },
+    "fda": {
+      "url": "https://www.accessdata.fda.gov/SCRIPTS/cdrh/devicesatfda/index.cfm?db=pma&id=543501",
+      "date": "2024-10-15",
+      "id": "P230042",
+      "locators": {
+        "study_size": "SSED printed pp12–13, DMC recommendation, data collected through 2023-10-03 and disposition",
+        "followup": "pp20–21, dispositions by assigned arm, §X B and Table 7",
+        "baseline": "pp21–23, §X C and Table 8 (native PDF text cross-check)",
+        "safety": "pp24–25 and Table 10, as-treated",
+        "survival": "pp25–29, Endpoints and pooled ITT OS, key secondary OS by SOC, PFS and ORR",
+        "qol": "p32 §XIII A, quality of life paragraph"
+      }
+    },
+    "china_comment": {
+      "doi": "10.12019/j.issn.1671-5144.202412017",
+      "url": "https://www.jebm.cn/cn/article/doi/10.12019/j.issn.1671-5144.202412017",
+      "locator": "《循证医学》2025, 25(2), printed pp77–78 from official PDF, reference [4] printed p79"
+    },
+    "china_consensus": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10918247/",
+      "locator": "《中国肺癌杂志》2024;27:81–87, §4, reference [26]"
+    },
+    "lancet_comment_2023": {
+      "doi": "10.1016/S1470-2045(23)00474-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38039995/",
+      "field": "published prior comparison of 91 and 92 deaths, separate from newly audited fields"
+    },
+    "lancet_reply_2023": {
+      "doi": "10.1016/S1470-2045(23)00584-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38039996/",
+      "field": "formal authors' reply bibliographic confirmation"
+    },
+    "design_critique_2025": {
+      "doi": "10.1016/j.tranon.2025.102397",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40245752/",
+      "field": "sample size, censoring and applicability, prior work excluded"
+    },
+    "lancet_erratum": {
+      "doi": "10.1016/S1470-2045(24)00221-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38821096/",
+      "field": "published correction indexed, full content not accessible at attempted publisher route, scope not assumed"
+    },
+    "blacklight": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "field": "public landing and exact-index query; linked CSV inaccessible via tool, no complete-file verification"
+    },
+    "metascience": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+      "field": "public project index and exact term checks; linked CSV inaccessible via tool, no complete-file verification"
+    }
+  },
+  "economics": {
+    "theoretical_total": 276,
+    "arm_n": [
+      137,
+      139
+    ],
+    "printed_percent": [
+      "49.6",
+      "56.4"
+    ],
+    "literal_arm_label": "underwent treatment",
+    "literature_for_pfs_and_os": "[14] Leal 2023 randomized original",
+    "pfs_and_os_scope": "described both as significantly prolonged",
+    "qol_collection_statement_scope": "described LUNAR as not having collected data related to patient quality of life",
+    "borrowed_state_utility": [
+      "0.804",
+      "0.321"
+    ],
+    "utility_reference_label": "[19]"
+  },
+  "aggregates": {
+    "lancet": {
+      "randomized": [
+        137,
+        139
+      ],
+      "safety": [
+        133,
+        134
+      ],
+      "serious_any_cause": [
+        70,
+        51
+      ],
+      "os_median_months": [
+        13.2,
+        9.9
+      ],
+      "os_hr": 0.74,
+      "os_ci_95": [
+        0.56,
+        0.98
+      ],
+      "os_p": 0.035
+    },
+    "asco": {
+      "randomized": [
+        137,
+        139
+      ],
+      "os_median_months": [
+        13.2,
+        10
+      ],
+      "os_hr": 0.74,
+      "os_ci_95": [
+        0.56,
+        0.98
+      ],
+      "os_p": 0.037,
+      "pfs_median_months": [
+        4.8,
+        4.1
+      ],
+      "pfs_hr": 0.87,
+      "pfs_ci_95": [
+        0.67,
+        1.14
+      ]
+    },
+    "esmo": {
+      "baseline_qol": [
+        134,
+        136
+      ],
+      "global_health_deterioration_months": [
+        4.4,
+        4
+      ],
+      "global_health_deterioration_p": 0.91,
+      "tool": "EORTC QLQ-C30"
+    },
+    "china_comment": {
+      "randomized": [
+        137,
+        139
+      ],
+      "os_median_months": [
+        13.2,
+        9.9
+      ],
+      "os_p": 0.035,
+      "ici": [
+        66,
+        68
+      ],
+      "ici_os_median_months": [
+        18.5,
+        10.8
+      ],
+      "ici_os_hr": 0.63,
+      "ici_os_p": 0.03,
+      "docetaxel": [
+        71,
+        71
+      ],
+      "docetaxel_os_median_months": [
+        11.1,
+        8.7
+      ],
+      "docetaxel_os_hr": 0.81,
+      "docetaxel_os_p": 0.28
+    },
+    "fda": {
+      "initial_target": 534,
+      "revised_target": 276,
+      "randomized": [
+        145,
+        146
+      ],
+      "entered_treatment_by_randomized_arm": [
+        142,
+        140
+      ],
+      "safety_as_treated": [
+        141,
+        141
+      ],
+      "serious_all_cause": [
+        77,
+        55
+      ],
+      "os_median_months": [
+        13.2,
+        9.9
+      ],
+      "os_hr": 0.76,
+      "os_ci_95": [
+        0.58,
+        0.99
+      ],
+      "printed_hr_p": 0.042,
+      "printed_primary_alpha_at_final": 0.04994,
+      "ici": [
+        70,
+        71
+      ],
+      "ici_os_months": [
+        19,
+        10.8
+      ],
+      "ici_os_hr": 0.63,
+      "ici_os_ci": [
+        0.42,
+        0.95
+      ],
+      "ici_printed_hr_p": 0.026,
+      "ici_log_rank_p": 0.024,
+      "docetaxel": [
+        75,
+        75
+      ],
+      "table_7": {
+        "at_baseline": [
+          145,
+          146
+        ],
+        "at_6_expected": [
+          114,
+          103
+        ],
+        "censored_to_6": [
+          10,
+          2
+        ],
+        "at_6_available": [
+          104,
+          101
+        ],
+        "at_12_expected": [
+          82,
+          63
+        ],
+        "censored_6_to_12": [
+          3,
+          1
+        ],
+        "at_12_available": [
+          69,
+          60
+        ],
+        "at_12_narrative_percent": [
+          84,
+          94
+        ],
+        "at_12_table_percent": [
+          84,
+          95
+        ]
+      },
+      "table_8": {
+        "denominators": [
+          145,
+          146,
+          291
+        ],
+        "liver_metastasis_cells": [
+          22,
+          23,
+          45
+        ],
+        "liver_metastasis_printed_total_percent": "15.5",
+        "liver_metastasis_narrative_percent": 31,
+        "brain_metastasis_cells": [
+          0,
+          2,
+          4
+        ],
+        "brain_metastasis_printed_total_percent": "1.4",
+        "tps_stratum_total_counts": [
+          47,
+          80,
+          29
+        ],
+        "tps_unknown": 135,
+        "tps_printed_percent": [
+          "16.2",
+          "27.5",
+          "10.0"
+        ]
+      }
+    }
+  },
+  "scoped_prior_queries": {
+    "labels": [
+      "NCT02973789",
+      "10.1016/S1470-2045(23)00344-3",
+      "10.3389/fpubh.2024.1276049",
+      "10.12019/j.issn.1671-5144.202412017",
+      "P230042"
+    ],
+    "fields": [
+      "139 (56.4%)",
+      "significantly prolonged PFS and OS",
+      "QoL data collection",
+      "liver 31 percent",
+      "brain baseline arm/total"
+    ],
+    "indexes": [
+      "Blacklight",
+      "Metascience Observatory",
+      "PubPeer",
+      "Retraction Watch",
+      "PubMed and journal correction records"
+    ],
+    "result": "prior comments and trial erratum exist; scoped exact-field queries did not identify a prior notice of these specific domestic/regulatory statements; complete CSV lists were not available"
+  }
+}
