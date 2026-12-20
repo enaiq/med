@@ -10,6 +10,7 @@
 | [北京 ICOPE 试验](icope-beijing-adl-swap/report-zh.md) | 招募流程差1,000、高风险两臂年龄落在 ADL 基线行，核对摘要区间及国内转引。 |
 | [头颈鳞癌术后证据](head-neck-postoperative-provenance/report-zh.md) | 全国预测单位、RTOG 0234 的一臂百分比、DOI 路由及匹配表精确复算。 |
 | [系统型间变性大细胞淋巴瘤](alcl-pathology-lineage/report-zh.md) | 四刊复核 BCL-2 风险集、完全缓解人数、KM 图注时间和 ALK 分组。 |
+| [膀胱 MRI 训练区间补证](bladder-t2wi-training-ci/training-ci-zh.md) | 按刊印精度复算训练率区间的候选分母，并与独立测试阳性对照比较。 |
 
 ## 证据边界
 

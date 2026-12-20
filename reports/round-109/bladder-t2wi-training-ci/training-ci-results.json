@@ -1,0 +1,207 @@
+{
+  "conditional_AUC_beta_continuous_shape": {
+    "exact_plot_AUC_controls": {
+      "external": {
+        "N": 55,
+        "absolute_limits_N_with_exact_AUC": [
+          55
+        ],
+        "auc_from_fig2": 0.8140495867768595,
+        "interval": [
+          0.68622304135,
+          0.906171335076
+        ]
+      },
+      "internal": {
+        "N": 47,
+        "absolute_limits_N_with_exact_AUC": [
+          47
+        ],
+        "auc_from_fig2": 0.8563218390804598,
+        "interval": [
+          0.723219160076,
+          0.941417316554
+        ]
+      }
+    },
+    "external": {
+      "N_if_using_any_AUC_in_print_rounding_cell": [
+        55
+      ],
+      "N_if_using_printed_AUC_at_center": [
+        55
+      ],
+      "interval_at_published_n": [
+        0.686166404181,
+        0.90613476231
+      ],
+      "printed": [
+        0.814,
+        0.686,
+        0.906
+      ]
+    },
+    "internal": {
+      "N_if_using_any_AUC_in_print_rounding_cell": [
+        47
+      ],
+      "N_if_using_printed_AUC_at_center": [
+        47
+      ],
+      "interval_at_published_n": [
+        0.722833875588,
+        0.941206708372
+      ],
+      "printed": [
+        0.856,
+        0.723,
+        0.941
+      ]
+    },
+    "train": {
+      "N_if_using_any_AUC_in_print_rounding_cell": [
+        153,
+        154,
+        155,
+        156,
+        157,
+        158
+      ],
+      "N_if_using_printed_AUC_at_center": [
+        155,
+        156,
+        157
+      ],
+      "interval_at_published_n": [
+        0.783914777441,
+        0.921362137301
+      ],
+      "printed": [
+        0.863,
+        0.799,
+        0.913
+      ]
+    }
+  },
+  "conditional_same_threshold_same_pool_if_using_CP_for_SEN_and_SPE": {
+    "ACC_Wald_only_fingerprint": [
+      151,
+      180
+    ],
+    "accuracy_95pct_wald_using_both_CP_margins": [
+      0.788210495083,
+      0.902112085562
+    ],
+    "accuracy_from_both_CP_margins": 0.845161290323,
+    "pooled_P_N_TP_TN": [
+      63,
+      92,
+      50,
+      81
+    ]
+  },
+  "max_N": 259,
+  "max_N_primary_all_published_lesions": 211,
+  "num_all_k_n_pairs": 33929,
+  "print_scale": "Probability times 1000; inclusive rounding uncertainty 0.0005",
+  "reported_training_lesions": 109,
+  "results": {
+    "ACC": {
+      "agresti_coull": {
+        "all_matches": [],
+        "point_matching_pairs": 33
+      },
+      "clopper_pearson": {
+        "all_matches": [],
+        "point_matching_pairs": 33
+      },
+      "jeffreys": {
+        "all_matches": [],
+        "point_matching_pairs": 33
+      },
+      "wald": {
+        "all_matches": [
+          [
+            151,
+            180,
+            [
+              0.838888888889,
+              0.78518140754,
+              0.892596370238
+            ]
+          ]
+        ],
+        "point_matching_pairs": 33
+      },
+      "wilson": {
+        "all_matches": [],
+        "point_matching_pairs": 33
+      }
+    },
+    "SEN": {
+      "agresti_coull": {
+        "all_matches": [],
+        "point_matching_pairs": 33
+      },
+      "clopper_pearson": {
+        "all_matches": [
+          [
+            50,
+            63,
+            [
+              0.793650793651,
+              0.673026670532,
+              0.885297786684
+            ]
+          ]
+        ],
+        "point_matching_pairs": 33
+      },
+      "jeffreys": {
+        "all_matches": [],
+        "point_matching_pairs": 33
+      },
+      "wald": {
+        "all_matches": [],
+        "point_matching_pairs": 33
+      },
+      "wilson": {
+        "all_matches": [],
+        "point_matching_pairs": 33
+      }
+    },
+    "SPE": {
+      "agresti_coull": {
+        "all_matches": [],
+        "point_matching_pairs": 35
+      },
+      "clopper_pearson": {
+        "all_matches": [
+          [
+            81,
+            92,
+            [
+              0.880434782609,
+              0.796128202373,
+              0.938776663656
+            ]
+          ]
+        ],
+        "point_matching_pairs": 35
+      },
+      "jeffreys": {
+        "all_matches": [],
+        "point_matching_pairs": 35
+      },
+      "wald": {
+        "all_matches": [],
+        "point_matching_pairs": 35
+      },
+      "wilson": {
+        "all_matches": [],
+        "point_matching_pairs": 35
+      }
+    }
+  },
+  "source": "Huang et al., CJMRI 2024; Table 3 training row (p.128); Table 2 sample counts"
+}
