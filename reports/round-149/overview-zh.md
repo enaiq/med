@@ -6,6 +6,8 @@
 | --- | --- |
 | [脾边缘区淋巴瘤 POD24](splenic-marginal-zone-pod24-lineage/report-zh.md) | 瑞金单因素回归的计数约束、天津三层百分比与三年总生存引文分开复核。 |
 | [innovaTV 301 大陆扩展](innovatv-301-china-extension-lineage/report-zh.md) | 74名由全球8与扩展66构成；区分正式登记的另一研究及全球、大陆公开估计。 |
+| [肾囊性病变 Bosniak 诊断](bosniak-cystic-renal-diagnostic-evidence/report-zh.md) | 在同一工作点复核八项准确率、瑞金55/54及CT/MRI置信区间。 |
+| [鼻咽癌远处转移 MRI](npc-metastasis-stage-and-metrics/report-zh.md) | 第8版 IVB 与排除定义分开，六项准确率的类别权重及区间可复算。 |
 
 ## 证据边界
 

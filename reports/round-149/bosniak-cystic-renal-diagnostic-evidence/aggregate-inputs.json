@@ -1,0 +1,519 @@
+{
+  "checked_date_utc": "2026-12-20",
+  "he_2024": {
+    "segmentation_totals_training_validation_external_sources": [
+      477,
+      226,
+      44,
+      74,
+      121
+    ],
+    "setd_table_1_benign_by_source": [
+      129,
+      72,
+      26,
+      36,
+      83
+    ],
+    "setd_table_1_malignant_by_source": [
+      55,
+      11,
+      5,
+      8,
+      4
+    ],
+    "row_order": [
+      "model",
+      "TP",
+      "P",
+      "TN",
+      "N",
+      "accuracy_printed_at_3_dp",
+      "CI_low",
+      "CI_high",
+      "AUC"
+    ],
+    "validation": [
+      [
+        "SETD",
+        11,
+        11,
+        65,
+        72,
+        "0.916",
+        "0.914",
+        "0.917",
+        "0.973"
+      ],
+      [
+        "Blending",
+        10,
+        11,
+        66,
+        72,
+        "0.940",
+        "0.938",
+        "0.941",
+        "0.902"
+      ],
+      [
+        "Lightgbm",
+        10,
+        11,
+        56,
+        72,
+        "0.928",
+        "0.926",
+        "0.929",
+        "0.891"
+      ],
+      [
+        "Decision tree",
+        10,
+        11,
+        47,
+        72,
+        "0.687",
+        "0.682",
+        "0.692",
+        "0.783"
+      ],
+      [
+        "XGBoost",
+        9,
+        11,
+        63,
+        72,
+        "0.904",
+        "0.902",
+        "0.906",
+        "0.897"
+      ],
+      [
+        "Bosniak 2019",
+        11,
+        11,
+        49,
+        72,
+        "0.723",
+        "0.718",
+        "0.728",
+        "0.840"
+      ]
+    ],
+    "external_test": [
+      [
+        "SETD",
+        17,
+        17,
+        141,
+        145,
+        "0.988",
+        "0.988",
+        "0.988",
+        "0.998"
+      ],
+      [
+        "Blending",
+        13,
+        17,
+        136,
+        145,
+        "0.889",
+        "0.888",
+        "0.890",
+        "0.951"
+      ],
+      [
+        "Lightgbm",
+        16,
+        17,
+        94,
+        145,
+        "0.883",
+        "0.881",
+        "0.884",
+        "0.968"
+      ],
+      [
+        "Decision tree",
+        17,
+        17,
+        93,
+        145,
+        "0.840",
+        "0.838",
+        "0.841",
+        "0.902"
+      ],
+      [
+        "XGBoost",
+        16,
+        17,
+        131,
+        145,
+        "0.883",
+        "0.881",
+        "0.884",
+        "0.939"
+      ],
+      [
+        "Bosniak 2019",
+        15,
+        17,
+        124,
+        145,
+        "0.858",
+        "0.857",
+        "0.859",
+        "0.869"
+      ]
+    ],
+    "yuan_2026_comparator": {
+      "order": [
+        "model",
+        "sensitivity_decimal",
+        "specificity_decimal",
+        "accuracy_decimal"
+      ],
+      "validation_n_malignant_benign": [
+        20,
+        80
+      ],
+      "external_n_malignant_benign": [
+        18,
+        121
+      ],
+      "fixed_model_threshold": 0.5,
+      "validation": [
+        [
+          "SETD",
+          "0.950",
+          "0.825",
+          "0.850"
+        ],
+        [
+          "UP",
+          "0.850",
+          "0.925",
+          "0.910"
+        ],
+        [
+          "CP",
+          "0.800",
+          "0.950",
+          "0.920"
+        ],
+        [
+          "NP",
+          "0.650",
+          "0.975",
+          "0.910"
+        ],
+        [
+          "TPC",
+          "0.900",
+          "0.950",
+          "0.940"
+        ],
+        [
+          "Bosniak 2019",
+          "1.000",
+          "0.775",
+          "0.820"
+        ]
+      ],
+      "external_test": [
+        [
+          "SETD",
+          "0.833",
+          "0.934",
+          "0.921"
+        ],
+        [
+          "UP",
+          "0.889",
+          "0.893",
+          "0.892"
+        ],
+        [
+          "CP",
+          "0.778",
+          "0.967",
+          "0.942"
+        ],
+        [
+          "NP",
+          "0.667",
+          "0.950",
+          "0.914"
+        ],
+        [
+          "TPC",
+          "0.944",
+          "0.967",
+          "0.964"
+        ],
+        [
+          "Bosniak 2019",
+          "1.000",
+          "0.769",
+          "0.799"
+        ]
+      ]
+    }
+  },
+  "ren_2021": {
+    "n_lesions": 347,
+    "n_participants": 316,
+    "pathology_n": 58,
+    "followup_label_benign_n": 289,
+    "ref_benign_total": 308,
+    "ref_malignant_total": 39,
+    "order_categories": [
+      "I",
+      "II",
+      "IIF",
+      "III",
+      "IV"
+    ],
+    "positive_from_index": 3,
+    "rows": [
+      {
+        "method": "CT-informed CEUS",
+        "full_grade_n": [
+          198,
+          45,
+          50,
+          26,
+          28
+        ],
+        "pathology_benign_grade_n": [
+          3,
+          0,
+          6,
+          9,
+          1
+        ],
+        "pathology_malignant_grade_n": [
+          0,
+          1,
+          2,
+          12,
+          24
+        ],
+        "published_TP_FP_FN_TN": [
+          36,
+          18,
+          3,
+          290
+        ],
+        "reported_kappa": 0.74
+      },
+      {
+        "method": "Ruijin CEUS",
+        "full_grade_n": [
+          198,
+          28,
+          66,
+          28,
+          27
+        ],
+        "pathology_benign_grade_n": [
+          0,
+          0,
+          8,
+          10,
+          1
+        ],
+        "pathology_malignant_grade_n": [
+          0,
+          0,
+          1,
+          12,
+          26
+        ],
+        "published_TP_FP_FN_TN": [
+          38,
+          16,
+          1,
+          292
+        ],
+        "reported_kappa": 0.79
+      }
+    ]
+  },
+  "almalki_2023": {
+    "recruited_people": 63,
+    "initial_lesions": 67,
+    "analysis_malignant": 41,
+    "analysis_benign": 19,
+    "metric_order": [
+      "sensitivity",
+      "specificity",
+      "accuracy"
+    ],
+    "percentages_decimals": 1,
+    "groups": [
+      {
+        "method": "MRI",
+        "rates": [
+          "87.8",
+          "84.2",
+          "86.7"
+        ],
+        "intervals": [
+          [
+            "73.8",
+            "95.9"
+          ],
+          [
+            "60.4",
+            "96.6"
+          ],
+          [
+            "64.0",
+            "86.6"
+          ]
+        ]
+      },
+      {
+        "method": "CT",
+        "rates": [
+          "75.6",
+          "78.9",
+          "76.7"
+        ],
+        "intervals": [
+          [
+            "59.7",
+            "87.6"
+          ],
+          [
+            "54.4",
+            "93.9"
+          ],
+          [
+            "75.4",
+            "94.1"
+          ]
+        ]
+      }
+    ]
+  },
+  "chen_2025": {
+    "table_4_categories": [
+      "I",
+      "II",
+      "IIF",
+      "III",
+      "IV"
+    ],
+    "source_n": [
+      62,
+      31,
+      15,
+      22,
+      58
+    ],
+    "dest_n": [
+      65,
+      38,
+      13,
+      13,
+      59
+    ],
+    "source_malignant": [
+      0,
+      2,
+      3,
+      10,
+      48
+    ],
+    "dest_malignant": [
+      0,
+      1,
+      2,
+      8,
+      52
+    ],
+    "source_row_downgraded": [
+      0,
+      9,
+      9,
+      8,
+      6
+    ],
+    "source_row_unchanged": [
+      56,
+      18,
+      4,
+      7,
+      52
+    ],
+    "source_row_upgraded": [
+      6,
+      4,
+      2,
+      7,
+      0
+    ],
+    "removed_cyst_n": 88,
+    "positive_from_index": 3,
+    "table_3_rates_order": [
+      "sensitivity",
+      "specificity",
+      "accuracy",
+      "PPV",
+      "NPV"
+    ],
+    "full": [
+      {
+        "group": "US",
+        "percent": [
+          "92.06",
+          "82.40",
+          "85.64",
+          "72.50",
+          "95.37"
+        ],
+        "auc": "0.872"
+      },
+      {
+        "group": "CEUS",
+        "percent": [
+          "95.24",
+          "90.40",
+          "92.02",
+          "83.33",
+          "97.41"
+        ],
+        "auc": "0.928"
+      }
+    ],
+    "restricted": [
+      {
+        "group": "US",
+        "percent": [
+          "92.06",
+          "40.54",
+          "73.00",
+          "72.50",
+          "75.00"
+        ],
+        "auc": "0.663"
+      },
+      {
+        "group": "CEUS",
+        "percent": [
+          "95.24",
+          "67.57",
+          "85.00",
+          "83.33",
+          "89.29"
+        ],
+        "auc": "0.814"
+      }
+    ]
+  }
+}

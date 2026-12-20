@@ -1,0 +1,681 @@
+{
+  "almalki_2023": [
+    {
+      "CI_match_in_printed_order": [
+        true,
+        true,
+        false
+      ],
+      "cells_TP_FP_FN_TN": [
+        36,
+        3,
+        5,
+        16
+      ],
+      "correct": 52,
+      "exact_CP_intervals_sensitivity_specificity_accuracy": [
+        [
+          0.7379553244517,
+          0.9591932737526
+        ],
+        [
+          0.6042154487333,
+          0.9661737509982
+        ],
+        [
+          0.7540777788696,
+          0.9406355772946
+        ]
+      ],
+      "method": "MRI",
+      "n": 60,
+      "printed_CI_same_order": [
+        [
+          "73.8",
+          "95.9"
+        ],
+        [
+          "60.4",
+          "96.6"
+        ],
+        [
+          "64.0",
+          "86.6"
+        ]
+      ]
+    },
+    {
+      "CI_match_in_printed_order": [
+        true,
+        true,
+        false
+      ],
+      "cells_TP_FP_FN_TN": [
+        31,
+        4,
+        10,
+        15
+      ],
+      "correct": 46,
+      "exact_CP_intervals_sensitivity_specificity_accuracy": [
+        [
+          0.5969537633763,
+          0.8763675116042
+        ],
+        [
+          0.5443469181085,
+          0.9394754622907
+        ],
+        [
+          0.6396172128942,
+          0.8661626561112
+        ]
+      ],
+      "method": "CT",
+      "n": 60,
+      "printed_CI_same_order": [
+        [
+          "59.7",
+          "87.6"
+        ],
+        [
+          "54.4",
+          "93.9"
+        ],
+        [
+          "75.4",
+          "94.1"
+        ]
+      ]
+    }
+  ],
+  "chen_2025": {
+    "binary_table_3_results": [
+      {
+        "all_five_target_metrics_match": true,
+        "binary_AUC": 0.8723174603175,
+        "cells_TP_FP_FN_TN": [
+          58,
+          22,
+          5,
+          103
+        ],
+        "cohort_n": 188,
+        "group": "US",
+        "table_3_metrics": {
+          "NPV": 0.9537037037037,
+          "PPV": 0.725,
+          "accuracy": 0.8563829787234,
+          "sensitivity": 0.9206349206349,
+          "specificity": 0.824
+        }
+      },
+      {
+        "all_five_target_metrics_match": true,
+        "binary_AUC": 0.6630201630202,
+        "cells_TP_FP_FN_TN": [
+          58,
+          22,
+          5,
+          15
+        ],
+        "cohort_n": 100,
+        "group": "US",
+        "table_3_metrics": {
+          "NPV": 0.75,
+          "PPV": 0.725,
+          "accuracy": 0.73,
+          "sensitivity": 0.9206349206349,
+          "specificity": 0.4054054054054
+        }
+      },
+      {
+        "all_five_target_metrics_match": true,
+        "binary_AUC": 0.9281904761905,
+        "cells_TP_FP_FN_TN": [
+          60,
+          12,
+          3,
+          113
+        ],
+        "cohort_n": 188,
+        "group": "CEUS",
+        "table_3_metrics": {
+          "NPV": 0.9741379310345,
+          "PPV": 0.8333333333333,
+          "accuracy": 0.9202127659574,
+          "sensitivity": 0.952380952381,
+          "specificity": 0.904
+        }
+      },
+      {
+        "all_five_target_metrics_match": true,
+        "binary_AUC": 0.8140283140283,
+        "cells_TP_FP_FN_TN": [
+          60,
+          12,
+          3,
+          25
+        ],
+        "cohort_n": 100,
+        "group": "CEUS",
+        "table_3_metrics": {
+          "NPV": 0.8928571428571,
+          "PPV": 0.8333333333333,
+          "accuracy": 0.85,
+          "sensitivity": 0.952380952381,
+          "specificity": 0.6756756756757
+        }
+      }
+    ],
+    "delong_full_grade_N_P_at_least_0p05": 15,
+    "full_binary_AUC_delta": 0.05587301587302,
+    "full_grade_AUC_by_method": [
+      0.9262222222222,
+      0.9575238095238
+    ],
+    "full_grade_AUC_delta": 0.03130158730159,
+    "ordinary_paired_P_ranges": {
+      "delong_binary": [
+        0.0007098753156046,
+        0.02175073499974
+      ],
+      "delong_full_grade": [
+        0.002028577152966,
+        0.05083996325055
+      ],
+      "pair_accuracy": [
+        0.00048828125,
+        0.01181793212891
+      ],
+      "pair_sensitivity": [
+        0.5,
+        0.6875
+      ],
+      "pair_specificity": [
+        0.001953125,
+        0.0308837890625
+      ]
+    },
+    "possible_full_grade_transition_tables": 379,
+    "possible_pathology_stratified_tables": 8266
+  },
+  "he_2024": {
+    "accuracy_mismatch_n": 8,
+    "external_SETD_ACC_0p988_on_segmentation_n": [],
+    "external_test": [
+      {
+        "compatible_correct_count_from_ACC": [
+          160
+        ],
+        "correct_count": 158,
+        "exact_CI_from_actual_counts": [
+          0.9379893362369,
+          0.9932323651506
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.9561165531476,
+            0.9985013684487
+          ]
+        ],
+        "exact_accuracy": 0.9753086419753,
+        "matches_at_3dp": false,
+        "model": "SETD",
+        "n": 162,
+        "shown_ACC_interval": [
+          "0.988",
+          "0.988"
+        ],
+        "shown_accuracy": "0.988"
+      },
+      {
+        "compatible_correct_count_from_ACC": [
+          144
+        ],
+        "correct_count": 149,
+        "exact_CI_from_actual_counts": [
+          0.8666846092586,
+          0.9565802638555
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.8300889301065,
+            0.9328040930989
+          ]
+        ],
+        "exact_accuracy": 0.9197530864198,
+        "matches_at_3dp": false,
+        "model": "Blending",
+        "n": 162,
+        "shown_ACC_interval": [
+          "0.888",
+          "0.890"
+        ],
+        "shown_accuracy": "0.889"
+      },
+      {
+        "compatible_correct_count_from_ACC": [
+          143
+        ],
+        "correct_count": 110,
+        "exact_CI_from_actual_counts": [
+          0.6012371798604,
+          0.7500968362119
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.8229173121557,
+            0.9278903247957
+          ]
+        ],
+        "exact_accuracy": 0.679012345679,
+        "matches_at_3dp": false,
+        "model": "Lightgbm",
+        "n": 162,
+        "shown_ACC_interval": [
+          "0.881",
+          "0.884"
+        ],
+        "shown_accuracy": "0.883"
+      },
+      {
+        "compatible_correct_count_from_ACC": [
+          136
+        ],
+        "correct_count": 110,
+        "exact_CI_from_actual_counts": [
+          0.6012371798604,
+          0.7500968362119
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.7737494135506,
+            0.8924011159081
+          ]
+        ],
+        "exact_accuracy": 0.679012345679,
+        "matches_at_3dp": false,
+        "model": "Decision tree",
+        "n": 162,
+        "shown_ACC_interval": [
+          "0.838",
+          "0.841"
+        ],
+        "shown_accuracy": "0.840"
+      },
+      {
+        "compatible_correct_count_from_ACC": [
+          143
+        ],
+        "correct_count": 147,
+        "exact_CI_from_actual_counts": [
+          0.851882908522,
+          0.9472465221004
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.8229173121557,
+            0.9278903247957
+          ]
+        ],
+        "exact_accuracy": 0.9074074074074,
+        "matches_at_3dp": false,
+        "model": "XGBoost",
+        "n": 162,
+        "shown_ACC_interval": [
+          "0.881",
+          "0.884"
+        ],
+        "shown_accuracy": "0.883"
+      },
+      {
+        "binary_auc": 0.8687626774848,
+        "compatible_correct_count_from_ACC": [
+          139
+        ],
+        "correct_count": 139,
+        "exact_CI_from_actual_counts": [
+          0.794620378958,
+          0.907822254601
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.794620378958,
+            0.907822254601
+          ]
+        ],
+        "exact_accuracy": 0.858024691358,
+        "matches_at_3dp": true,
+        "model": "Bosniak 2019",
+        "n": 162,
+        "shown_ACC_interval": [
+          "0.857",
+          "0.859"
+        ],
+        "shown_accuracy": "0.858"
+      }
+    ],
+    "validation": [
+      {
+        "compatible_correct_count_from_ACC": [
+          76
+        ],
+        "correct_count": 76,
+        "exact_CI_from_actual_counts": [
+          0.8339233952442,
+          0.9654177096214
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.8339233952442,
+            0.9654177096214
+          ]
+        ],
+        "exact_accuracy": 0.9156626506024,
+        "matches_at_3dp": true,
+        "model": "SETD",
+        "n": 83,
+        "shown_ACC_interval": [
+          "0.914",
+          "0.917"
+        ],
+        "shown_accuracy": "0.916"
+      },
+      {
+        "compatible_correct_count_from_ACC": [
+          78
+        ],
+        "correct_count": 76,
+        "exact_CI_from_actual_counts": [
+          0.8339233952442,
+          0.9654177096214
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.8649917603158,
+            0.9801526787583
+          ]
+        ],
+        "exact_accuracy": 0.9156626506024,
+        "matches_at_3dp": false,
+        "model": "Blending",
+        "n": 83,
+        "shown_ACC_interval": [
+          "0.938",
+          "0.941"
+        ],
+        "shown_accuracy": "0.940"
+      },
+      {
+        "compatible_correct_count_from_ACC": [
+          77
+        ],
+        "correct_count": 66,
+        "exact_CI_from_actual_counts": [
+          0.6924442079336,
+          0.8759194574004
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.8492701986233,
+            0.9730100965241
+          ]
+        ],
+        "exact_accuracy": 0.7951807228916,
+        "matches_at_3dp": false,
+        "model": "Lightgbm",
+        "n": 83,
+        "shown_ACC_interval": [
+          "0.926",
+          "0.929"
+        ],
+        "shown_accuracy": "0.928"
+      },
+      {
+        "compatible_correct_count_from_ACC": [
+          57
+        ],
+        "correct_count": 57,
+        "exact_CI_from_actual_counts": [
+          0.5755747763908,
+          0.7841390016707
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.5755747763908,
+            0.7841390016707
+          ]
+        ],
+        "exact_accuracy": 0.6867469879518,
+        "matches_at_3dp": true,
+        "model": "Decision tree",
+        "n": 83,
+        "shown_ACC_interval": [
+          "0.682",
+          "0.692"
+        ],
+        "shown_accuracy": "0.687"
+      },
+      {
+        "compatible_correct_count_from_ACC": [
+          75
+        ],
+        "correct_count": 72,
+        "exact_CI_from_actual_counts": [
+          0.7752282599357,
+          0.9319426324621
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.8188869719416,
+            0.9574618267385
+          ]
+        ],
+        "exact_accuracy": 0.8674698795181,
+        "matches_at_3dp": false,
+        "model": "XGBoost",
+        "n": 83,
+        "shown_ACC_interval": [
+          "0.902",
+          "0.906"
+        ],
+        "shown_accuracy": "0.904"
+      },
+      {
+        "binary_auc": 0.8402777777778,
+        "compatible_correct_count_from_ACC": [
+          60
+        ],
+        "correct_count": 60,
+        "exact_CI_from_actual_counts": [
+          0.613751868062,
+          0.8155439376236
+        ],
+        "exact_CI_from_shown_accuracy_numerator": [
+          [
+            0.613751868062,
+            0.8155439376236
+          ]
+        ],
+        "exact_accuracy": 0.7228915662651,
+        "matches_at_3dp": true,
+        "model": "Bosniak 2019",
+        "n": 83,
+        "shown_ACC_interval": [
+          "0.718",
+          "0.728"
+        ],
+        "shown_accuracy": "0.723"
+      }
+    ],
+    "yuan_2026_count_check": {
+      "external_test": [
+        {
+          "TN": 113,
+          "TP": 15,
+          "model": "SETD",
+          "n": 139,
+          "pooled_accuracy": 0.9208633093525
+        },
+        {
+          "TN": 108,
+          "TP": 16,
+          "model": "UP",
+          "n": 139,
+          "pooled_accuracy": 0.8920863309353
+        },
+        {
+          "TN": 117,
+          "TP": 14,
+          "model": "CP",
+          "n": 139,
+          "pooled_accuracy": 0.9424460431655
+        },
+        {
+          "TN": 115,
+          "TP": 12,
+          "model": "NP",
+          "n": 139,
+          "pooled_accuracy": 0.9136690647482
+        },
+        {
+          "TN": 117,
+          "TP": 17,
+          "model": "TPC",
+          "n": 139,
+          "pooled_accuracy": 0.9640287769784
+        },
+        {
+          "TN": 93,
+          "TP": 18,
+          "model": "Bosniak 2019",
+          "n": 139,
+          "pooled_accuracy": 0.7985611510791
+        }
+      ],
+      "validation": [
+        {
+          "TN": 66,
+          "TP": 19,
+          "model": "SETD",
+          "n": 100,
+          "pooled_accuracy": 0.85
+        },
+        {
+          "TN": 74,
+          "TP": 17,
+          "model": "UP",
+          "n": 100,
+          "pooled_accuracy": 0.91
+        },
+        {
+          "TN": 76,
+          "TP": 16,
+          "model": "CP",
+          "n": 100,
+          "pooled_accuracy": 0.92
+        },
+        {
+          "TN": 78,
+          "TP": 13,
+          "model": "NP",
+          "n": 100,
+          "pooled_accuracy": 0.91
+        },
+        {
+          "TN": 76,
+          "TP": 18,
+          "model": "TPC",
+          "n": 100,
+          "pooled_accuracy": 0.94
+        },
+        {
+          "TN": 62,
+          "TP": 20,
+          "model": "Bosniak 2019",
+          "n": 100,
+          "pooled_accuracy": 0.82
+        }
+      ]
+    }
+  },
+  "ren_2021": {
+    "CT-informed CEUS": {
+      "followup_aggregate_negative_under_rule": 281,
+      "grade_count_reconstructed_cells_TP_FP_FN_TN": [
+        36,
+        18,
+        3,
+        290
+      ],
+      "grade_positive_N": 54,
+      "pathology_only_cells_TP_FP_FN_TN": [
+        36,
+        10,
+        3,
+        9
+      ],
+      "pathology_only_metrics": {
+        "NPV": 0.75,
+        "PPV": 0.7826086956522,
+        "accuracy": 0.7758620689655,
+        "sensitivity": 0.9230769230769,
+        "specificity": 0.4736842105263
+      },
+      "published_cells_TP_FP_FN_TN": [
+        36,
+        18,
+        3,
+        290
+      ],
+      "published_positive_N": 54,
+      "whole_reconstructed_kappa": 0.740297230835,
+      "whole_reconstructed_metrics": {
+        "NPV": 0.9897610921502,
+        "PPV": 0.6666666666667,
+        "accuracy": 0.9394812680115,
+        "sensitivity": 0.9230769230769,
+        "specificity": 0.9415584415584
+      }
+    },
+    "Ruijin CEUS": {
+      "followup_aggregate_negative_under_rule": 283,
+      "grade_count_reconstructed_cells_TP_FP_FN_TN": [
+        38,
+        17,
+        1,
+        291
+      ],
+      "grade_positive_N": 55,
+      "pathology_only_cells_TP_FP_FN_TN": [
+        38,
+        11,
+        1,
+        8
+      ],
+      "pathology_only_metrics": {
+        "NPV": 0.8888888888889,
+        "PPV": 0.7755102040816,
+        "accuracy": 0.7931034482759,
+        "sensitivity": 0.974358974359,
+        "specificity": 0.4210526315789
+      },
+      "published_cells_TP_FP_FN_TN": [
+        38,
+        16,
+        1,
+        292
+      ],
+      "published_positive_N": 54,
+      "whole_reconstructed_kappa": 0.779511437447,
+      "whole_reconstructed_metrics": {
+        "NPV": 0.9965753424658,
+        "PPV": 0.6909090909091,
+        "accuracy": 0.9481268011527,
+        "sensitivity": 0.974358974359,
+        "specificity": 0.9448051948052
+      }
+    }
+  }
+}
