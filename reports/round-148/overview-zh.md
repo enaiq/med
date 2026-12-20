@@ -7,6 +7,7 @@
 | [甲状腺透明变梁状肿瘤](thyroid-hyalinizing-trabecular-evidence/report-zh.md) | 原刊摘要全检出与正文15/19分开，核对检测分母及标记引文范围。 |
 | [甲状腺 C-TIRADS 诊断统计](ctirads-thyroid-diagnostic-coherence/report-zh.md) | 五院配对检验下界、微小结节阴性预测值补数，以及4A入组计数。 |
 | [索米妥昔单抗卵巢癌证据](mirasol-soraya-folate-evidence-lineage/report-zh.md) | 三篇综述重现人数百分号与不同评估分母；另区分 MIRASOL 安全归因及对应书目。 |
+| [结直肠癌腹膜随机证据](crc-peritoneal-randomized-endpoint-lineage/report-zh.md) | 核对 CAIRO6 并发症组序、PROPHYLOCHIP 风险集与 PRODIGE 7 亚组分母。 |
 
 ## 证据边界
 
