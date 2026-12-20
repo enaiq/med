@@ -11,6 +11,7 @@
 | [D-CARE 照护结局](dcare-outcome-multiplicity/report-zh.md) | 同一自我效能比较正文 P=.004，表和登记 P=.01；登记定义九次校正。 |
 | [CheckMate 274 医保材料与正式结局](checkmate274-payer-audit/report-zh.md) | 企业公示所写353是治疗臂，试验实际随机709；加拿大表头把全组分母列给阳性层。 |
 | [补核：D-CARE 国内原刊引文](dcare-outcome-multiplicity/addendum-domestic-reference-zh.md) | 中国主办期刊正文与表格保留主、次结局层级。 |
+| [补核：CAA 正式图与附表](caa-lineage/publisher-version-addendum.md) | 正式图1锚定双病98人，两张附表独立对应 AD 组 ECog 三档128／5／43。 |
 
 ## 证据边界
 
