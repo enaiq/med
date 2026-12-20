@@ -46,7 +46,7 @@ ESMO 的 449 位于 CRT 段首句，同段下一句明确二次随机 269；JAMA
 
 ## 复算与在先检索
 
-在两项经指南或国内专业刊引用的 III 期试验中，锁定同一试验的登记、早期摘要、正式输出及其引文，按显示精度对每项发表数字换用预先可定位的分母，并保留同源正控。[证据字段和逐项位置](evidence.json)；同目录运行 `python3 verify.py` 即可重算。基于仓库审阅快照 `55eba13c6bbba7311febfbcd98ce746ee6542e73fe00252d9616dbc8a542fbb9` 的路径、既有胰腺专题报告及两个试验号、文章 DOI 的定向检索，覆盖 R8、R16、R23、R80、R99 相关报告；有限 Blacklight 快照查 500 条图像、418 条 RNG、26 条补充记录，对本报告所列八个 DOI/注册标识的精确命中数均为零。定向 PubPeer、Retraction Watch 和勘误查询区分了 CONKO-007 已披露的终点调整及 2026 年的图 4 勘误，与上列新复算项目分列。
+在两项经指南或国内专业刊引用的 III 期试验中，锁定同一试验的登记、早期摘要、正式输出及其引文，按显示精度对每项发表数字换用预先可定位的分母，并保留同源正控。[证据字段和逐项位置](evidence.json)；同目录运行 `python3 verify.py` 即可重算。基于仓库审阅快照 `55eba13c6bbba7311febfbcd98ce746ee6542e73fe00252d9616dbc8a542fbb9` 的路径、既有胰腺专题报告及两个试验号、文章 DOI 的定向检索，覆盖 R8、R16、R23、R80、R99 相关报告；有限公开快照查 [Blacklight 的 500 条随机数生成器数据发表记录](https://blacklight.science/posts/papers-report-rng-data/)、Metascience Observatory 的 418 条记录及 26 条补充记录，对本报告所列八个 DOI/注册标识的精确命中数均为零。定向 PubPeer、Retraction Watch 和勘误查询区分了 CONKO-007 已披露的终点调整及 2026 年的图 4 勘误，与上列新复算项目分列。
 
 ## 证据边界
 
