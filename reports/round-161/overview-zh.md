@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [胸膜孤立性纤维瘤风险量表与影像](pleural-sft-risk-and-ct-audit/report-zh.md) | 下游评分把核分裂 ≥4 改为 >4、坏死 10% 改为有／无；郑大 50 例直径条件样本 SD 下界 3.67860，刊为 3.18。 |
+| [宫颈阴道镜与组织病理阈值](colposcopy-histology-threshold-evidence/report-zh.md) | 华西 CIN3+ 栏四率吻合 CIN2+ 病理分母；天津 κ=.980 对应混合的一致口径；深圳原摘要 64.47% 对应阳性检查中的假阳性。 |
 
 ## 证据边界
 

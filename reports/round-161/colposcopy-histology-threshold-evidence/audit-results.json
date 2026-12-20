@@ -1,0 +1,443 @@
+{
+  "Bai": {
+    "any_disagreement": 343,
+    "cells": [
+      108,
+      147,
+      196,
+      679
+    ],
+    "correct": 787,
+    "fdr": 0.6447368421052632,
+    "fnr": 0.5764705882352941,
+    "fpr": 0.224,
+    "fraction_agreement": 0.6964601769911505,
+    "n": 1130,
+    "npv": 0.8220338983050848,
+    "ppv": 0.35526315789473684,
+    "reference_negative": 875,
+    "reference_positive": 255,
+    "se": 0.4235294117647059,
+    "sp": 0.776,
+    "youden": 0.19952941176470587
+  },
+  "Fan": {
+    "diagnostic_controls": {
+      "HSIL": {
+        "any_disagreement": 212,
+        "cells": [
+          452,
+          179,
+          33,
+          1598
+        ],
+        "correct": 2050,
+        "fdr": 0.06804123711340206,
+        "fnr": 0.2836767036450079,
+        "fpr": 0.02023298589822195,
+        "n": 2262,
+        "npv": 0.899268429938098,
+        "ppv": 0.931958762886598,
+        "reference_negative": 1631,
+        "reference_positive": 631,
+        "se": 0.716323296354992,
+        "sp": 0.979767014101778,
+        "youden": 0.6960903104567702
+      },
+      "LSIL": {
+        "any_disagreement": 560,
+        "cells": [
+          1262,
+          309,
+          251,
+          440
+        ],
+        "correct": 1702,
+        "fdr": 0.1658955717118308,
+        "fnr": 0.19669000636537237,
+        "fpr": 0.36324167872648333,
+        "n": 2262,
+        "npv": 0.5874499332443258,
+        "ppv": 0.8341044282881692,
+        "reference_negative": 691,
+        "reference_positive": 1571,
+        "se": 0.8033099936346276,
+        "sp": 0.6367583212735166,
+        "youden": 0.44006831490814424
+      }
+    },
+    "max_for_common_monotone_distance_weights": 0.978232627962701,
+    "mixed_observed_within_one_expected_exact": 0.9800084550153413,
+    "n": 2262,
+    "thresholds": {
+      "1": {
+        "expected_agreement": 0.33658956925672373,
+        "expected_disagreement_numerator": 3394435,
+        "kappa": 0.48021983039887345,
+        "observed_agreement": 0.6551724137931034,
+        "observed_disagreement_count": 780
+      },
+      "2": {
+        "expected_agreement": 0.8143474511808912,
+        "expected_disagreement_numerator": 949918,
+        "kappa": 0.9285622548472605,
+        "observed_agreement": 0.986737400530504,
+        "observed_disagreement_count": 30
+      },
+      "3": {
+        "expected_agreement": 0.979690398628476,
+        "expected_disagreement_numerator": 103917,
+        "kappa": 0.978232627962701,
+        "observed_agreement": 0.9995579133510168,
+        "observed_disagreement_count": 1
+      }
+    },
+    "transformation_zones": {
+      "total": 2262,
+      "type1_or_2": 1892,
+      "type3": 370,
+      "type3_divided_by_cited_denominator": 0.19556025369978858,
+      "type3_share_full": 0.16357206012378425
+    }
+  },
+  "Luo": {
+    "max_ppv_if_any_false_positive": 0.995049504950495,
+    "table3_controls": {
+      "exact": 117,
+      "over": 22,
+      "under": 63
+    },
+    "table4_alt_false_positive_counts": [
+      {
+        "any_disagreement": 44,
+        "cells": [
+          138,
+          40,
+          4,
+          20
+        ],
+        "correct": 158,
+        "fdr": 0.028169014084507043,
+        "fnr": 0.2247191011235955,
+        "fpr": 0.16666666666666666,
+        "n": 202,
+        "npv": 0.3333333333333333,
+        "ppv": 0.971830985915493,
+        "reference_negative": 24,
+        "reference_positive": 178,
+        "se": 0.7752808988764045,
+        "sp": 0.8333333333333334,
+        "youden": 0.6086142322097379
+      }
+    ],
+    "table4_bayes": {
+      "L1": {
+        "from_npv": [
+          0.9085704672668509,
+          0.9110274311472706
+        ],
+        "from_ppv": [
+          0.8204375841382285,
+          0.8224037054033649
+        ],
+        "separated": true
+      },
+      "PD-L1": {
+        "from_npv": [
+          0.8179383054983604,
+          0.8232611631153731
+        ],
+        "from_ppv": [
+          0.7120682768299791,
+          0.7137815054148977
+        ],
+        "separated": true
+      },
+      "colposcopy": {
+        "from_npv": [
+          0.8805730958459822,
+          0.8816872154611964
+        ],
+        "from_ppv": [
+          0.9276050299055992,
+          0.9303404686759006
+        ],
+        "separated": true
+      },
+      "three_test": {
+        "from_npv": [
+          0.9635137161116218,
+          0.9640439706021133
+        ],
+        "from_ppv": [
+          0.9897073822418226,
+          0.9965865341036492
+        ],
+        "separated": true
+      },
+      "two_test": {
+        "from_npv": [
+          0.9388026239777589,
+          0.9398897534937669
+        ],
+        "from_ppv": [
+          0.9409457861618125,
+          0.9435789345063539
+        ],
+        "separated": true
+      }
+    },
+    "table5_candidate_matrices_at_n202": {
+      "L1": [],
+      "PD-L1": [
+        [
+          122,
+          22,
+          29,
+          29
+        ]
+      ],
+      "colposcopy": [
+        [
+          125,
+          53,
+          0,
+          24
+        ]
+      ],
+      "three_test": [],
+      "two_test": []
+    },
+    "table5_colposcopy_matches": {
+      "index_2_ref_2": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "index_2_ref_3": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "index_3_ref_2": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "index_3_ref_3": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    "threshold_folds": {
+      "index_2_ref_2": {
+        "any_disagreement": 47,
+        "cells": [
+          138,
+          40,
+          7,
+          17
+        ],
+        "correct": 155,
+        "fdr": 0.04827586206896552,
+        "fnr": 0.2247191011235955,
+        "fpr": 0.2916666666666667,
+        "n": 202,
+        "npv": 0.2982456140350877,
+        "ppv": 0.9517241379310345,
+        "reference_negative": 24,
+        "reference_positive": 178,
+        "se": 0.7752808988764045,
+        "sp": 0.7083333333333334,
+        "youden": 0.4836142322097378
+      },
+      "index_2_ref_3": {
+        "any_disagreement": 30,
+        "cells": [
+          133,
+          18,
+          12,
+          39
+        ],
+        "correct": 172,
+        "fdr": 0.08275862068965517,
+        "fnr": 0.11920529801324503,
+        "fpr": 0.23529411764705882,
+        "n": 202,
+        "npv": 0.6842105263157895,
+        "ppv": 0.9172413793103448,
+        "reference_negative": 51,
+        "reference_positive": 151,
+        "se": 0.8807947019867549,
+        "sp": 0.7647058823529411,
+        "youden": 0.6455005843396961
+      },
+      "index_3_ref_2": {
+        "any_disagreement": 53,
+        "cells": [
+          125,
+          53,
+          0,
+          24
+        ],
+        "correct": 149,
+        "fdr": 0.0,
+        "fnr": 0.29775280898876405,
+        "fpr": 0.0,
+        "n": 202,
+        "npv": 0.3116883116883117,
+        "ppv": 1.0,
+        "reference_negative": 24,
+        "reference_positive": 178,
+        "se": 0.702247191011236,
+        "sp": 1.0,
+        "youden": 0.702247191011236
+      },
+      "index_3_ref_3": {
+        "any_disagreement": 26,
+        "cells": [
+          125,
+          26,
+          0,
+          51
+        ],
+        "correct": 176,
+        "fdr": 0.0,
+        "fnr": 0.17218543046357615,
+        "fpr": 0.0,
+        "n": 202,
+        "npv": 0.6623376623376623,
+        "ppv": 1.0,
+        "reference_negative": 51,
+        "reference_positive": 151,
+        "se": 0.8278145695364238,
+        "sp": 1.0,
+        "youden": 0.8278145695364238
+      }
+    },
+    "total": 202
+  },
+  "Zhang": {
+    "binary": {
+      "HSIL": {
+        "disease_high": {
+          "any_disagreement": 219,
+          "cells": [
+            485,
+            130,
+            89,
+            1134
+          ],
+          "correct": 1619,
+          "fdr": 0.15505226480836237,
+          "fnr": 0.21138211382113822,
+          "fpr": 0.07277187244480784,
+          "n": 1838,
+          "npv": 0.8971518987341772,
+          "ppv": 0.8449477351916377,
+          "reference_negative": 1223,
+          "reference_positive": 615,
+          "se": 0.7886178861788617,
+          "sp": 0.9272281275551921,
+          "youden": 0.715846013734054
+        },
+        "low_class_positive": {
+          "any_disagreement": 219,
+          "cells": [
+            1134,
+            89,
+            130,
+            485
+          ],
+          "correct": 1619,
+          "fdr": 0.10284810126582279,
+          "fnr": 0.07277187244480784,
+          "fpr": 0.21138211382113822,
+          "n": 1838,
+          "npv": 0.8449477351916377,
+          "ppv": 0.8971518987341772,
+          "reference_negative": 615,
+          "reference_positive": 1223,
+          "se": 0.9272281275551921,
+          "sp": 0.7886178861788617,
+          "youden": 0.715846013734054
+        },
+        "printed_rates_match_high": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "printed_rates_match_low": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "LSIL": {
+        "disease_high": {
+          "any_disagreement": 436,
+          "cells": [
+            1150,
+            105,
+            331,
+            252
+          ],
+          "correct": 1402,
+          "fdr": 0.22349763673193787,
+          "fnr": 0.08366533864541832,
+          "fpr": 0.5677530017152659,
+          "n": 1838,
+          "npv": 0.7058823529411765,
+          "ppv": 0.7765023632680621,
+          "reference_negative": 583,
+          "reference_positive": 1255,
+          "se": 0.9163346613545816,
+          "sp": 0.4322469982847341,
+          "youden": 0.3485816596393158
+        },
+        "low_class_positive": {
+          "any_disagreement": 436,
+          "cells": [
+            252,
+            331,
+            105,
+            1150
+          ],
+          "correct": 1402,
+          "fdr": 0.29411764705882354,
+          "fnr": 0.5677530017152659,
+          "fpr": 0.08366533864541832,
+          "n": 1838,
+          "npv": 0.7765023632680621,
+          "ppv": 0.7058823529411765,
+          "reference_negative": 1255,
+          "reference_positive": 583,
+          "se": 0.4322469982847341,
+          "sp": 0.9163346613545816,
+          "youden": 0.3485816596393158
+        },
+        "printed_rates_match_high": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "printed_rates_match_low": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "inadequate_proportion": 0.07997823721436344,
+    "transformation_zone_share_3": 0.8182807399347116
+  }
+}
