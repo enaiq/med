@@ -8,6 +8,7 @@
 | [中文版CMAI：内容效度及版本](chinese-cmai-content-validity-and-version-chain/report-zh.md) | 原刊将单项效度定义为人数比例，结果却印负下端；相邻汇总及不同中文版引文逐项核对。 |
 | [上尿路尿路上皮癌术后模型](utuc-postoperative-risk-and-calibration/report-zh.md) | 临沂表2位置项的β／SE、Wald与OR分离；长沙另一结局的院外校准P落在相邻整数自由度尾率之间。 |
 | [RTOG 0617：安全性与随访统计](rtog0617-safety-statistic-lineage/report-zh.md) | 国内转引的肺炎方向与首报分臂计数相反；首报两项随访中位均低于所印四分位下端。 |
+| [SPARTAN：终点和终末总生存](spartan-nmcrpc-endpoint-lineage/report-zh.md) | 国内早刊把同组PFS数值配给两个终点；正式终末对照中位59.9月，国内指南印59.0月。 |
 
 ## 证据边界
 
