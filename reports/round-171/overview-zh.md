@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文版 TICS-m 的早期验证与阈值分母](chinese-tics-m-denominator-lineage/report-zh.md) | 原摘要99%灵敏度按常规等权取整至少需要67个阳性观察，原刊病例共64；后续一张随访表出现19／48与20／47两组分母。 |
+| [HER2CLIMB 的总体生存与脑转移亚组引证](her2climb-brain-os-citation-lineage/report-zh.md) | 复旦综述把全随机612人的24.7／19.2月列为脑转移亚组；两版CSCO把脑转移随机结果引到独立一期论文。 |
 
 ## 证据边界
 

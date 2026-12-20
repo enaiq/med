@@ -1,0 +1,346 @@
+{
+  "round": 171,
+  "checked_utc": "2026-12-20",
+  "baseline": {
+    "repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "401c7bd91b387ebdb43667f7f415a893587b130b59dbbc6de08ae469f21b8f33",
+    "tree_paths": 7857,
+    "truncated": false
+  },
+  "domestic": {
+    "fudan": {
+      "doi": "10.3969/j.issn.1672-8467.2023.01.020",
+      "title": "抗HER2靶向药物治疗HER2阳性乳腺癌脑转移的研究进展",
+      "issue": "2023;50(1):140–146",
+      "online_first": "2022-11-23",
+      "location": "期刊原生全文，图卡替尼一节第三段、参考文献[31]；另第二段[30]",
+      "claimed_population": "脑转移亚组",
+      "claimed_median_os_months": [
+        24.7,
+        19.2
+      ],
+      "p": 0.004,
+      "cited_label": 31,
+      "cited_qol_doi": "10.1016/j.annonc.2020.08.377",
+      "second_progression_labeled_pfs_months": [
+        15.9,
+        9.7
+      ]
+    },
+    "csco": [
+      {
+        "doi": "10.21037/tbcr-22-30",
+        "display_edition": "2022",
+        "published": "2022-07-30",
+        "label": "phase III",
+        "brain_n": 291,
+        "cns_pfs_mo": [
+          9.9,
+          4.2
+        ],
+        "os_mo": [
+          18.1,
+          12
+        ],
+        "claim_ref": 83,
+        "lin_ref": 64,
+        "location": "anti-HER2 targeted therapy > TKIs; References 64 and 83"
+      },
+      {
+        "doi": "10.21037/tbcr-25-51",
+        "display_edition": "2025",
+        "published": "2026-04-28",
+        "label": "phase III",
+        "brain_n": 291,
+        "cns_pfs_mo": [
+          9.9,
+          4.2
+        ],
+        "os_mo": [
+          18.1,
+          12
+        ],
+        "claim_ref": 96,
+        "lin_ref": 95,
+        "location": "Anti-HER2 treatment > TKIs; references 95 and 96"
+      }
+    ],
+    "csco02": {
+      "ref": 100,
+      "location": "2025 title edition, Anti-HER2 therapy > ADC-TKI combination",
+      "estimate": {
+        "medians_mo": [
+          7.8,
+          5.7
+        ],
+        "hr": 0.64
+      },
+      "cited_design_doi": "10.1016/j.annonc.2020.08.455",
+      "cited_publication_type": "353TiP trial-in-progress design abstract",
+      "results_doi": "10.1016/j.annonc.2025.11.005"
+    }
+  },
+  "trials": {
+    "her2climb": {
+      "nct": "NCT02614794",
+      "phase_current": "PHASE2",
+      "phase_historical": "Phase 2",
+      "history_version": 24,
+      "history_date": "2017-07-18",
+      "randomized_n": 612,
+      "randomized_arms": [
+        410,
+        202
+      ],
+      "first_primary_pfs_n": 480,
+      "first_primary_pfs": {
+        "medians_mo": [
+          7.8,
+          5.6
+        ],
+        "hr": 0.54
+      },
+      "brain_n": 291,
+      "brain_arms": [
+        198,
+        93
+      ],
+      "enrollment_analyzed": {
+        "all_612_os": {
+          "median_mo": [
+            24.7,
+            19.2
+          ],
+          "hr": 0.73,
+          "ci": [
+            0.59,
+            0.9
+          ],
+          "p": 0.004,
+          "followup_mo": 29.6
+        },
+        "initial_brain_291": {
+          "cns_pfs_med_mo": [
+            9.9,
+            4.2
+          ],
+          "cns_pfs_hr": 0.32,
+          "cns_pfs_ci": [
+            0.22,
+            0.48
+          ],
+          "os_med_mo": [
+            18.1,
+            12
+          ],
+          "os_hr": 0.58,
+          "os_ci": [
+            0.4,
+            0.85
+          ],
+          "os_p": 0.005
+        },
+        "updated_brain_291": {
+          "data_cutoff": "2021-02-08",
+          "online_date": "2022-12-01",
+          "followup_mo": 29.6,
+          "os_med_mo": [
+            21.6,
+            12.5
+          ],
+          "os_hr": 0.6,
+          "os_ci": [
+            0.44,
+            0.81
+          ],
+          "os_p_display": "<.001",
+          "cns_pfs_med_mo": [
+            9.9,
+            4.2
+          ],
+          "cns_pfs_hr": 0.39,
+          "cns_pfs_ci": [
+            0.27,
+            0.56
+          ],
+          "cns_pfs_p_display": "<.001"
+        },
+        "updated_active_brain_os": {
+          "median_mo": [
+            21.4,
+            11.8
+          ],
+          "hr": 0.52,
+          "ci": [
+            0.36,
+            0.77
+          ],
+          "p_display": "<.001"
+        },
+        "updated_stable_brain_os": {
+          "median_mo": [
+            21.6,
+            16.4
+          ],
+          "hr": 0.7,
+          "ci": [
+            0.42,
+            1.16
+          ],
+          "p": 0.16
+        }
+      },
+      "selected_after_first_progression": {
+        "n": 30,
+        "source_endpoint": "Time from original randomization to second progression or death",
+        "median_mo": [
+          15.9,
+          9.7
+        ],
+        "hr": 0.29
+      },
+      "updated_brain_confirmed_response": {
+        "population": "active brain metastases with measurable intracranial lesions at baseline",
+        "denominators": [
+          55,
+          20
+        ],
+        "responders": [
+          26,
+          4
+        ],
+        "printed_percent": [
+          47.3,
+          20
+        ]
+      }
+    },
+    "moulder": {
+      "doi": "10.1158/1078-0432.CCR-16-1496",
+      "phase": "I",
+      "number_treated": 50,
+      "number_her2_positive_mbc": 43
+    },
+    "her2climb02": {
+      "nct": "NCT03975647",
+      "phase_current": "PHASE3",
+      "randomized_n": 466,
+      "brain_median_pfs_mo": [
+        7.8,
+        5.7
+      ],
+      "brain_hr": 0.64,
+      "brain_ci": [
+        0.46,
+        0.89
+      ],
+      "overall_median_pfs_mo": [
+        9.5,
+        7.4
+      ],
+      "overall_hr": 0.76,
+      "overall_ci": [
+        0.61,
+        0.95
+      ],
+      "overall_p": 0.0163
+    }
+  },
+  "sources": {
+    "fudan_article": {
+      "url": "https://jms.fudan.edu.cn/fileup/1672-8467/HTML/2023-50-01-020.htm",
+      "position": "图卡替尼部分，刊载全文；L66–67/参考[30–31]"
+    },
+    "fudan_record": {
+      "url": "https://jms.fudan.edu.cn/CN/10.3969/j.issn.1672-8467.2023.01.020",
+      "position": "原期刊题录与出版纪年"
+    },
+    "csco22": {
+      "url": "https://tbcr.amegroups.org/article/view/66990/html",
+      "position": "L220, L381, L400"
+    },
+    "csco25": {
+      "url": "https://tbcr.amegroups.org/article/view/116927/html",
+      "position": "L76, L257–258, L263–264, L495–496, L500"
+    },
+    "trial1": {
+      "url": "https://clinicaltrials.gov/study/NCT02614794",
+      "position": "Study Details, Study Phase and Enrollment (actual)"
+    },
+    "trial1history": {
+      "url": "https://clinicaltrials.gov/study/NCT02614794?a=24&tab=history",
+      "position": "2017-07-18 historical Official Title"
+    },
+    "trial2": {
+      "url": "https://clinicaltrials.gov/study/NCT03975647",
+      "position": "Study Details, Study Phase and Enrollment (actual)"
+    },
+    "phase1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28053022/",
+      "position": "Moulder 2017 Abstract / Results; original DOI below"
+    },
+    "initial_cns": {
+      "url": "https://doi.org/10.1200/JCO.20.00775",
+      "position": "Lin et al., JCO 2020 Abstract / Results; initial public index and independently read abstract, later access restriction respected"
+    },
+    "separate_early_conference": {
+      "url": "https://academic.oup.com/noa/article/2/Supplement_2/ii11/5877607",
+      "doi": "10.1093/noajnl/vdaa073.041",
+      "position": "Lin et al., conference abstract 53, Results; 291, first CNS-PFS and n=30 second progression analyses"
+    },
+    "initial_fda": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f27eb1b9-b7fc-424e-988f-84dd7bb195a3",
+      "position": "Clinical Studies §14.1, HER2CLIMB subsection, primary-PFS footnote (n=480; current public label)"
+    },
+    "full_final_abstract": {
+      "url": "https://doi.org/10.1016/j.annonc.2021.12.005",
+      "position": "Curigliano et al., Ann Oncol 2022, abstract Results, overall 612"
+    },
+    "full_final_meeting": {
+      "url": "https://doi.org/10.1200/JCO.2021.39.15_suppl.1043",
+      "position": "Curigliano et al., ASCO 2021 #1043; author results and overall survival update"
+    },
+    "cns_final": {
+      "url": "https://doi.org/10.1001/jamaoncol.2022.5610",
+      "text_url": "https://cdn.jamanetwork.com/article-minimal/2799133",
+      "position": "2022-12-01 online; Methods, Results All Patients With BM at Baseline, Figure 2 legend and responder table"
+    },
+    "qol": {
+      "url": "https://doi.org/10.1016/j.annonc.2020.08.377",
+      "position": "Müller et al., ESMO 2020 abstract 275O, journal S349–S350; HRQoL title"
+    },
+    "design02": {
+      "url": "https://doi.org/10.1016/j.annonc.2020.08.455",
+      "position": "Hurvitz et al., 353TiP, S390"
+    },
+    "results02": {
+      "url": "https://doi.org/10.1016/j.annonc.2025.11.005",
+      "position": "Hurvitz et al., results in initial journal-public index, baseline brain metastasis subgroup, Figure 3 heading; later unavailable was not pursued"
+    },
+    "independent_cn_early": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/11875.html",
+      "position": "2020 named Lin result and real DOI"
+    },
+    "correction1": {
+      "url": "https://doi.org/10.1200/JCO.20.00775",
+      "position": "Publisher's correction note at the original article: Table 1 placebo arm North America row, 61 (56.6) as original incorrect display; not an efficacy field"
+    },
+    "correction2": {
+      "url": "https://doi.org/10.1016/j.annonc.2022.12.005",
+      "position": "2023 Corrigendum, publicly indexed correction abstract identifies author affiliations"
+    }
+  },
+  "dup_checks": {
+    "near_repos": [
+      "R11 breast HER2 tissue source",
+      "R50 adjuvant HER2 endpoints",
+      "R104 brain metastasis measurement",
+      "R110 DESTINY-Breast04/06",
+      "R124 DESTINY-Breast09/PHILA",
+      "R155 adjuvant trastuzumab duration",
+      "R170 latest reports by fixed complete path verification"
+    ],
+    "public_scope": "Three target DOIs, trial IDs, source phrases, corrections plus bounded public indexing of PubPeer, Blacklight, Retraction Watch and Metascience Observatory"
+  }
+}
