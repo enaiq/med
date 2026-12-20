@@ -9,6 +9,7 @@
 | [膀胱癌根治术后生存模型](mibc-cystectomy-survival-coherence/report-zh.md) | 训练202/31 LVI阳下两条Cox区间至少需41/34起阳性死亡；被引五年ROC两率给出更高的面积下界。 |
 | [晚期胃肠道间质瘤疗效表](gist-late-line-table-lineage/report-zh.md) | 两刊五栏14数字及5引文同序；上海四线阿伐替尼栏的三项数字对应 INVICTUS 瑞派替尼。 |
 | [BVMT‑R 汉语视觉记忆测验](bvmt-r-forms-and-diagnostic-lineage/report-zh.md) | 两格均值与SD排除标准整数汇总；被引诊断研究24个率按71/52全部闭合，方法段另列72/51。 |
+| [胆囊腺鳞癌生存表](gallbladder-squamous-source-lineage/report-zh.md) | 华西生存表三对标签按相邻表回接；湘雅两刊176个临床统计值与19个χ²逐项相同。 |
 
 ## 证据边界
 
