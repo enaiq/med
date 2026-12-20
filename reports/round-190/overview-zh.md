@@ -9,6 +9,7 @@
 | [胆囊癌与黄色肉芽肿性胆囊炎鉴别](xgc-gallbladder-differential-evidence/report-zh.md) | 两套指标指向不同正类；另核同刊年龄对调及独立研究检查人次。 |
 | [真性红细胞增多症的试验结局与分母](polycythemia-cytopv-response-lineage/report-zh.md) | 国内解读把两套 CYTO‑PV 复合结局分别简写为死亡与表浅血栓；ECLAP 原始随机518。 |
 | [FIRE‑3 与 CALGB 80405 的引文和分组](fire3-calgb80405-provenance/report-zh.md) | 国内评述把早期 FIRE‑3 数值附在另一综述，另有表格调换同一版的 PFS 组别。 |
+| [阑尾来源腹膜假黏液瘤的生存统计](appendiceal-pmp-tsr-and-survival-model-audit/report-zh.md) | 济南训练 AUC 在同刊三时点各异，验证三值均相同；北京中位生存高于刊区间。 |
 
 ## 证据边界
 
