@@ -1,0 +1,57 @@
+{
+  "checked_on": "2026-12-20 UTC",
+  "fixed_repository": {
+    "repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "fa4fce0ea28309048316a8bd95b4f5b7e8eeb8a267625ced1511b7568feee423",
+    "recursive_tree_paths": 6570,
+    "truncated": false
+  },
+  "fixed_nearby_reports": [
+    {
+      "path": "reports/round-10/target-c/report-zh.md",
+      "overlap": "同一《协和》TARGET-C 原刊作为被引底本；旧发现涉及两版 P 值、非劣界、随机软件、FIT分母与单位。新证限定山东 DOI 讨论[26]的最佳阈值转引。"
+    },
+    {
+      "path": "reports/round-107/colorectal-serrated-lineage/report-zh.md",
+      "overlap": "锯齿状病变风险评分与队列分母，主题邻接，出版锚和本轮具体字段分开。"
+    },
+    {
+      "path": "reports/round-116/crc-stool-dna-evidence-lineage/report-zh.md",
+      "overlap": "体检计数、国际一般风险初筛及不同版本的同人测量；本轮限定黄等一级亲属的年龄、术式转引、依据及检出分母。"
+    },
+    {
+      "path": "reports/round-141/postpolypectomy-surveillance-evidence/report-zh.md",
+      "overlap": "切除后监测；同刊同卷期尾号外形相似，但 DOI 年份2026，黄等本文为2022；对象和比较阶段不同。"
+    }
+  ],
+  "repo_default_branch_exact_code_search_count": {
+    "10.3877/cma.j.issn.2095-3224.2022.02.008": 0,
+    "10.11847/zgggws1147002": 0,
+    "TARGET-C": 0
+  },
+  "repo_default_branch_search_boundary": "默认分支搜索不覆盖审阅分支，新旧划分采用固定递归树以及相关全文；TARGET-C 在审阅头 R10 明确存在。",
+  "public_checks": [
+    {
+      "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+      "scope": "对两主锚 DOI 作公开定域索引检索，返回结果无相关记录；目录 CSV 403，停止抓取、未穷举。"
+    },
+    {
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+      "scope": "公开索引以两 DOI 定域检索未定位相同问题；目录 CSV 403，未穷举。"
+    },
+    {
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan",
+      "scope": "公开索引以两 DOI 定域检索未定位相同问题；目录 CSV 403，未穷举。"
+    },
+    {
+      "landing": "https://pubpeer.com/",
+      "scope": "两主锚 DOI 和黄等英文全题定域检索，未定位相同问题。"
+    },
+    {
+      "landing": "https://retractionwatch.com/",
+      "scope": "两主锚 DOI、勘误／更正／撤回与期刊公开记录联合检索，未定位相同问题。"
+    }
+  ],
+  "known_before": "既有技术源明确区分经典及修改 APCS；原山东方法主动声明同人六法和阳性转诊分母；原TARGET-C的风险评分名称和年龄权重曾有来信与回复，见旧R10核查。此轮针对确切2022、2026新发表数表、同人整数统计、引文用途，而非首次说明筛查工具、各中心数据或同人设计。"
+}
