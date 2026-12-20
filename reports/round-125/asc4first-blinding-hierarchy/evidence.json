@@ -1,0 +1,379 @@
+{
+  "as_of": "2026-12-20",
+  "repository": {
+    "branch": "review/med-audits",
+    "snapshot": "3e5d9f91a0c6c71a9eef810718b5bc30a94a655dad79a124697f52019e00d877",
+    "tree_entries": 5792,
+    "prior_reports_read": [
+      "reports/round-50/cml-lineage/report-zh.md",
+      "reports/round-79/cml-treatment-free-remission/report-zh.md",
+      "reports/round-40/apl16-ni-apl2012-provenance/README.md",
+      "reports/round-120/cll14-fish-ttnt/report-zh.md"
+    ]
+  },
+  "sources": {
+    "nhsa": {
+      "url": "https://www.nhsa.gov.cn/art/2025/8/12/art_152_17558.html",
+      "locator": "YPSW202500494 盐酸阿思尼布片；企业信息摘要第7页与药品信息第4–5页；北京诺华制药有限公司的企业申报材料"
+    },
+    "cn_guideline": {
+      "doi": "10.3760/cma.j.cn121090-20250923-00437",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790979/",
+      "locator": "中华血液学杂志 2025;46:1081–1093，CML慢性期一线治疗及表1，文献18和29"
+    },
+    "first": {
+      "doi": "10.1056/NEJMoa2400858",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2400858",
+      "locator": "Hochhaus et al. N Engl J Med 2024;391:885–898, Methods and Results"
+    },
+    "conference": {
+      "doi": "10.1200/JCO.2024.42.17_suppl.LBA6500",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2024.42.17_suppl.LBA6500",
+      "locator": "Original 2024 ASCO Annual Meeting abstract LBA6500, methods/results"
+    },
+    "followup": {
+      "doi": "10.1182/blood.2025029210",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13123421/",
+      "locator": "Blood 2026, Methods, Tables 1/2/4/5, Figure 2, Discussion"
+    },
+    "registry": {
+      "url": "https://clinicaltrials.gov/study/NCT04971226",
+      "locator": "Study Design → Masking; Primary Outcome Measures; study documents Amended Protocol Version 02, Objectives/statistical methods"
+    },
+    "cda_table": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK622523/table/tr8269868067040582_ch01_t15/",
+      "locator": "Table 15, ASC4FIRST six columns; MMR at Week 48/96 and MR4/4.5; cumulative incidence of first MMR up to 48 weeks"
+    },
+    "cda_text": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK622523/",
+      "locator": "Clinical Review, Efficacy: Major Molecular Response, week 48 cumulative incidence; MR4.5"
+    },
+    "cda_project": {
+      "url": "https://www.cda-amc.ca/asciminib-0",
+      "locator": "First line CDA-AMC PC0405, Combined Report"
+    },
+    "asia": {
+      "doi": "10.1002/cam4.72019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13291802/",
+      "locator": "Methods—Statistical Analysis, Table 1, Figure 1A/D, Asian and non-Asian population; data cutoff 2024-10-22"
+    },
+    "score_original": {
+      "doi": "10.1182/blood.2024024761",
+      "url": "https://doi.org/10.1182/blood.2024024761",
+      "locator": "Zhang et al., Blood, multivariable Fine–Gray model table and subsection Identifying cutoffs for the predictive model"
+    }
+  },
+  "masking": {
+    "nhsa_company": "北京诺华制药有限公司",
+    "nhsa_project_id": "YPSW202500494",
+    "nhsa_slide_page": 7,
+    "nhsa_written": "全球III期、随机、双盲研究（ASC4FIRST）",
+    "registry_id": "NCT04971226",
+    "registry_design": "open label; randomized",
+    "registry_first_posted": "2021-07-21",
+    "trial_publication_design": "phase 3, open-label, randomized"
+  },
+  "group_order": [
+    "all_asciminib",
+    "all_IS_TKI",
+    "imatinib_stratum_asciminib",
+    "imatinib_comparator",
+    "second_generation_stratum_asciminib",
+    "second_generation_comparator"
+  ],
+  "analysis_n": [
+    201,
+    204,
+    101,
+    102,
+    100,
+    102
+  ],
+  "comparator_2g": {
+    "nilotinib": 49,
+    "dasatinib": 42,
+    "bosutinib": 11
+  },
+  "on_visit_48": {
+    "cutoff": "2023-11-28",
+    "mmr": [
+      136,
+      100,
+      70,
+      41,
+      66,
+      59
+    ],
+    "mmr_cmh_rd_ci_pp": [
+      [
+        18.88,
+        9.59,
+        28.17
+      ],
+      [
+        29.55,
+        16.91,
+        42.18
+      ],
+      [
+        8.17,
+        -5.14,
+        21.47
+      ]
+    ],
+    "mr4": [
+      78,
+      42,
+      43,
+      15,
+      35,
+      27
+    ],
+    "mr4_cmh_rd_ci_pp": [
+      [
+        18.38,
+        9.96,
+        26.79
+      ],
+      [
+        28.22,
+        16.81,
+        39.63
+      ],
+      [
+        8.49,
+        -3.58,
+        20.56
+      ]
+    ],
+    "mr45": [
+      34,
+      18,
+      18,
+      5,
+      16,
+      13
+    ],
+    "mr45_cmh_rd_ci_pp": [
+      [
+        8.2,
+        1.78,
+        14.62
+      ],
+      [
+        13.13,
+        4.69,
+        21.56
+      ],
+      [
+        3.24,
+        -6.34,
+        12.83
+      ]
+    ],
+    "second_gen_mmr_cmh_nominal_p_one_sided": 0.116,
+    "primary_confirmatory_indices": [
+      0,
+      1
+    ],
+    "imputed_mmr_responders_overall": [
+      1,
+      2
+    ],
+    "followup_median_months_asc_is": [
+      16.3,
+      15.7
+    ],
+    "early_arterial_occlusive_reported_pct_as_treated": [
+      1,
+      0,
+      2
+    ]
+  },
+  "on_visit_96": {
+    "cutoff": "2024-10-22",
+    "mmr": [
+      149,
+      106,
+      77,
+      48,
+      72,
+      58
+    ],
+    "mmr_reported_rd_ci_pp_Blood": [
+      [
+        22.4,
+        13.6,
+        31.3
+      ],
+      [
+        29.7,
+        17.6,
+        41.8
+      ],
+      [
+        15.1,
+        2.3,
+        28
+      ]
+    ],
+    "second_gen_mmr_cmh_nominal_p_one_sided": 0.011,
+    "mr4": [
+      98,
+      56,
+      53,
+      24,
+      45,
+      32
+    ],
+    "mr45": [
+      62,
+      36,
+      36,
+      12,
+      26,
+      24
+    ],
+    "by_96_mmr": [
+      163,
+      125,
+      81,
+      57,
+      82,
+      68
+    ],
+    "safety_population_all_asc_imatinib_2G": [
+      200,
+      99,
+      102
+    ],
+    "safety_ae_TTDAE_2g_allasc_n": [
+      200,
+      102
+    ],
+    "safety_ae_TTDAE_HR_CI": [
+      0.46,
+      0.215,
+      0.997
+    ],
+    "arterial_occlusive_n": [
+      4,
+      0,
+      3
+    ],
+    "continued_treatment_all_asc_and_IS": [
+      164,
+      123
+    ],
+    "prior_2g_mmr_retained_pct": [
+      92.4,
+      84.7
+    ],
+    "new_mmr_at_w96_pct_of_2g_fas": [
+      11,
+      7.8
+    ]
+  },
+  "cumulative_first_48": {
+    "points": [
+      66.5,
+      46.3,
+      69.1,
+      38,
+      64,
+      54.5
+    ],
+    "table95": [
+      [
+        59.5,
+        72.6
+      ],
+      [
+        39.2,
+        53
+      ],
+      [
+        58.8,
+        77.2
+      ],
+      [
+        28.5,
+        47.5
+      ],
+      [
+        53.7,
+        2.6
+      ],
+      [
+        44.2,
+        63.6
+      ]
+    ],
+    "narrative_2g_asc95": [
+      53.7,
+      72.6
+    ],
+    "kind": "Cumulative incidence of time to first MMR up to 48 weeks since randomization; not proportion in MMR at scheduled Week 48 visit"
+  },
+  "east_asia": {
+    "corporate_week48_pct": [
+      64.9,
+      45.3
+    ],
+    "corporate_p": 0.007,
+    "later_paper_cutoff": "2024-10-22",
+    "later_paper_subgroup_testing": "descriptive only; no hypothesis testing",
+    "n_asia": [
+      74,
+      64
+    ],
+    "n_elsewhere": [
+      127,
+      140
+    ],
+    "week48_elsewhere": [
+      88,
+      71
+    ],
+    "week96_asia": [
+      57,
+      37
+    ],
+    "week96_elsewhere": [
+      92,
+      69
+    ],
+    "week48_common_rd_ci_pp": [
+      19.5,
+      4.3,
+      34.7
+    ],
+    "week96_common_rd_pp": 20,
+    "week48_asia": [
+      48,
+      29
+    ]
+  },
+  "optional_cutoff_check": {
+    "cn_lower_risk_rule": "<1.3115",
+    "source_lower_risk_rule": "<=1.3115",
+    "exact_crossing_score": "1.3115",
+    "artificial_no_person_inputs": {
+      "age": 48,
+      "hb_g_per_litre": 100,
+      "blasts_percent": 0.9,
+      "spleen_cm": 1.9,
+      "high_risk_aca": 0,
+      "male": 0
+    },
+    "coef": [
+      "0.1919",
+      "1.6160",
+      "0.3105",
+      "0.1087",
+      "0.0671",
+      "0.5461"
+    ],
+    "source_development_low_risk_n": 716
+  }
+}
