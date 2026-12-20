@@ -7,6 +7,7 @@
 | [原发膀胱腺癌证据](primary-bladder-adenocarcinoma-lineage/report-zh.md) | 复核全组随访与生存率、两张回归表的治疗标签及总生存引文。 |
 | [神经内分泌瘤 PROMID 与 CLARINET](promid-clarinet-evidence-lineage/report-zh.md) | 分开核心随机期与开放延伸，核对企业申报、亚组人数与终点。 |
 | [ALS Gold Coast 诊断证据](als-gold-coast-diagnostic-evidence/report-zh.md) | 按同人参照边际复核五项特异度检验、Awaji阳性数及国内共识的公开转述。 |
+| [中文 Stroop 色词测验](stroop-correlation-matrix-lineage/report-zh.md) | 重算信度与相关矩阵，区分主观认知下降与 MCI，并核分层统计。 |
 
 ## 证据边界
 
