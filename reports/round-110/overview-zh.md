@@ -9,6 +9,7 @@
 | [2型糖尿病认知 MRI](t2dm-hippocampal-radiomics-validation/report-zh.md) | 测试图与表复得共同分母，核对资格、分折和模型指标。 |
 | [DESTINY-Breast04／06](destiny-breast04-06-eligibility/report-zh.md) | 低／超低亚组的估计与正式终点、国内资格转述与计划人数分开。 |
 | [HPV 相关口咽癌降阶证据](hpv-oropharynx-deintensification/report-zh.md) | 对照失败分母、原刊图面索引和毒性百分比方向。 |
+| [肺原发淋巴上皮癌](plec-pathology-lineage/report-zh.md) | 多中心分期与原图风险人数闭合，核对随访轴、受检率和国内转引分母。 |
 
 ## 证据边界
 
