@@ -1,0 +1,69 @@
+{
+  "date_utc": "2026-12-20",
+  "repo": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "fixed_commit": "a8dbc3d02aef800fe22869f12fa5d13a6f770e69a90b7a01672d6974c77d4079",
+    "tree_size": 7815,
+    "complete": true,
+    "inspected": [
+      {
+        "path": "reports/round-142/epilepsy-cognition-nhanes-audit/report-zh.md",
+        "separation": "NHANES心理测验和认知二分类；非术后发作或同DOI。"
+      },
+      {
+        "path": "reports/round-19/misich-hemorrhage-trial-chain/report-zh.md",
+        "separation": "自发性脑出血随机试验的六个月死亡，而非癫痫术后。"
+      },
+      {
+        "path": "reports/round-32/nmosd-measurement/report-zh.md",
+        "separation": "视神经脊髓炎谱系的量化测量，不同疾病及原刊。"
+      },
+      {
+        "path": "reports/round-169/cognistat-ncse-early-stroke-lineage/report-zh.md",
+        "separation": "NCSE指神经行为认知测验与卒中，不是癫痫发作结局。"
+      }
+    ],
+    "path_terms": "epilep, seizure, ictal, temporal, stroke, hemorrhag, nmosd, neuroimaging, relapse; excludes frozen scope",
+    "bounded_result": "固定树题名及邻案阅读全文，可见范围内尚未见三个本次精确DOI / 首发组字段的旧报告。"
+  },
+  "public_prior": {
+    "identifiers": [
+      "10.1186/s42494-024-00190-3",
+      "10.3389/fped.2026.1869297",
+      "10.3892/etm.2015.2753",
+      "PMID 25043072"
+    ],
+    "site_queries": [
+      "精确DOI + PubPeer/correction/erratum/retraction",
+      "site:pubpeer.com 精确后缀",
+      "site:blacklight.science 精确后缀",
+      "site:metascienceobservatory.org 精确DOI"
+    ],
+    "direct_visible_checks": [
+      {
+        "url": "https://blacklight.science/",
+        "terms": [
+          "s42494-024-00190-3",
+          "1869297",
+          "etm.2015.2753"
+        ],
+        "match": false,
+        "surface": "可见首页文字，非完整内部记录数据库"
+      },
+      {
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "terms": [
+          "s42494-024-00190-3",
+          "1869297",
+          "etm.2015.2753"
+        ],
+        "match": false,
+        "surface": "可见 Findings 页面"
+      }
+    ],
+    "bounded_result": "公开索引返回原刊/书目及相邻信息，所见结果未出现针对这些字段的订正或早先评论；未作任何数据库完整性保证。"
+  },
+  "accessibility": "仅已读取的正式开放聚合文本及国内主办记录。接触到明确试读/不可达路径当场停止；变更为不同原件，报告不复述受阻正文、不处理下载图件、个体数据或补充材料。",
+  "authorship": "数字复算和条件证明是本次独立工作；正式刊载的计数和书目均归原来源。"
+}
