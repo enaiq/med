@@ -9,6 +9,7 @@
 | [肺黏液表皮样癌：三期生存与分组](pulmonary-mec-km-lineage/report-zh.md) | 年龄与性别的两组生存值和区间逐位复现；五个分区反推事件上限各为2，正文列4例。 |
 | [线条方向测验的计分、分母和引文](line-orientation-score-and-citation-provenance/report-zh.md) | 原稿组头合116，计数均值共同对应112；两篇不同线方向原研究共指同一社论 DOI。 |
 | [家族高风险乳腺筛查：MRI 联合阳性与原刊分母](familial-breast-mri-source-evidence/report-zh.md) | 意大利原刊共8癌，荟萃对应联合栏为40；MARIBS联合阳性原刊461。 |
+| [儿童SMA大腿MRI：引文、分型相关与评分分母](sma-thigh-mri-denominators/report-zh.md) | 肌少症综述同段两项引文分别来自儿童常规MRI与脑梗死DTI；总体相关不能确定分型方向。 |
 
 ## 证据边界
 
