@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [INSCOC营养与恶液质](inscoc-cachexia-validation/report-zh.md) | 表10三套分母，参照定义、表3区间及外部验证阶段复核。 |
+| [胸膜间皮瘤一线证据](mesothelioma-surgery-immunotherapy-evidence/report-zh.md) | BEAT-meso截点、IND.227登记终点与MARS2试验证据核对。 |
 
 ## 证据边界
 
