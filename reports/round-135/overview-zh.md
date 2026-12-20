@@ -8,6 +8,8 @@
 | [增殖型肝细胞癌CT模型](proliferative-hcc-ct-threshold/report-zh.md) | 固定训练阈值的外站特异度上界72.73%；核对ROC正控和图表权重。 |
 | [头皮血管肉瘤终点与引文](scalp-angiosarcoma-endpoint-lineage/report-zh.md) | 核对复发预测中的时间口径、肿瘤形态人数、切缘效应区间与引文分母。 |
 | [子宫内膜癌术后放疗证据](portec-postoperative-evidence/report-zh.md) | 核对PORTEC‑2两臂死亡计数、国内复发人群与GOG‑99区间标签。 |
+| [正常压力脑积水分流预测](inph-tap-shunt-denominators/report-zh.md) | 叶文ROC整数分母、回归区间与引文；方文31/55病例层区分。 |
+| [晚期基底细胞癌系统治疗](advanced-bcc-systemic-evidence/report-zh.md) | BOLT荟总分母与缓解规则、FDA两病种批准时点及安全归因。 |
 
 ## 证据边界
 
