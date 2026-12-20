@@ -10,6 +10,7 @@
 | [肺原发 MALT 淋巴瘤](pulmonary-malt-cohort-evidence/report-zh.md) | 综述以预筛127人标记最终123人的结局；另核国内术式计数、Cox区间及影像表的聚合分母。 |
 | [晚期乳腺癌口服 SERD 证据](esr1-oral-serd-evidence/report-zh.md) | EMBER‑3 中国亚组注射反应用了全组分母；复核比较层级、同版总生存与署名转载。 |
 | [林奇综合征妇科监测](lynch-gynecologic-surveillance-evidence/report-zh.md) | 具名转载把荷兰164人写作芬兰；复核原刊人年和手术分母，区分早期家系证据。 |
+| [Barthel 年龄组不变性补证](barthel-age-invariance-addendum/report-zh.md) | 载荷模型 CFI 降幅 0.010–0.012 与严格阈值相离，NFI 和 RMSEA 差值列与拟合值复算不合；后续养老机构研究的两项组内 F 在舍入内闭合。 |
 
 ## 证据边界
 
