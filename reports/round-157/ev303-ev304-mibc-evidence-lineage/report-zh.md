@@ -1,0 +1,28 @@
+# 膀胱癌围手术期关键试验复核：EV-303、EV-304 与基础化疗证据
+
+## 核实问题
+
+1. **EV-304 的全因高级别事件被标成治疗相关。** 《Translational Cancer Research》综述把 **75.7%／67.2%** 写为 EV-304 的 ≥3 级治疗相关不良事件；其所引《NEJM》原刊明确写的是 **≥3 级全因不良事件**。原会议摘要则将同一对数列作治疗期间出现的不良事件。[TCR 原文](https://tcr.amegroups.org/article/view/127442/html)（EVP 节末句、引文［9］［10］）；[NEJM 正式摘要](https://pubmed.ncbi.nlm.nih.gov/42485627/)；[ASCO 原摘要 LBA630](https://ascopubs.org/doi/10.1200/JCO.2026.44.7_suppl.LBA630)。
+2. **SWOG 8710 已于 2003 年勘正的“下降 33%”在 2026 年综述再次出现。** 《NEJM》勘误把联合组的死亡危险降幅改为 **25%**。原 Results 的 HR **1.33［1.00，1.76］** 方向是手术组／联合组；倒数为 **0.752**。同一综述把 **317** 写成随机总数，给出的两组是 **153＋154＝307**；原刊区分 317 人入组、10 人判为不合格、307 人进入发表比较。[TCR 化疗节及表1](https://tcr.amegroups.org/article/view/127442/html)；[SWOG 8710 原刊](https://www.nejm.org/doi/full/10.1056/NEJMoa022148)（摘要、Results: Survival）；[NEJM 正式勘误](https://www.nejm.org/doi/10.1056/NEJM200311063491928)。
+3. **BA06/30894 的结果行链接到另一母试验。** TCR 化疗节首段将 BA06/30894 置于“转移性尿路上皮癌”，表1将其 **976 人、HR 0.84、10 年 OS 36%／30%** 绑定至引文［5］。［5］实际是晚期疾病试验 **EORTC 30924**；同文下一段的［11］才是 **BA06/30894**，原刊 Methods 明定 **N0/X、M0**，且原刊结果与表中数值一致。[TCR 化疗节、表1、引文［5］和［11］](https://tcr.amegroups.org/article/view/127442/html)；[BA06/30894 原刊](https://pmc.ncbi.nlm.nih.gov/articles/PMC3107740/)；[EORTC 30924 原刊](<https://www.ejcancer.com/article/S0959-8049(05)00874-9/abstract>)。
+4. **EV-303 的两臂分析人数出现在三臂设计行的“总人数”栏。** TCR 表1列三臂，人数栏 **344（170／174）** 对应 2025-06-06 的 ITT2 C 对 B 主要比较。2026-06-30 发布的登记结果中，三臂基线人数是 **166＋259＋170＝595**。EMA 在同一时期审评中分别展示总入组和这项两臂效力分析。[TCR 表1](https://tcr.amegroups.org/article/view/127442/html)；[NCT03924895 登记结果](https://clinicaltrials.gov/study/NCT03924895?tab=results)（Baseline Characteristics）；[EV-303 原刊](https://pubmed.ncbi.nlm.nih.gov/41707170/)；[EMA 审评入口](https://www.ema.europa.eu/en/medicines/human/EPAR/padcev)（EMADOC-1700519818-3005526，Study EV-303、表23）。
+5. **2025 年的中文媒体标题将 EV-303 的入组条件写成当时 FDA 批准条件。** 良医汇标题把“顺铂不适合或拒绝”并列为获批人群，导语则只写“顺铂不适合”。**2025-11-21** FDA 公告同页分别写明：当时批准限顺铂不适用人群；支持该批准的 EV-303 两臂效力分析纳入不适用或拒绝者。**2026-07-10** 的扩展许可另以 **EV-304** 为依据。[良医汇原文](https://www-search.liangyihui.net/doc/158805)；[FDA 2025 年公告](https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer)；[FDA 2026 年公告](https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-enfortumab-vedotin)。
+
+## 安全与分析集定位
+
+- **EV-304（NCT04700124）：** 为顺铂适用层的独立随机比较，作者 LBA630 的数据锁为 2025-10-27，原刊随机组为 **405／403**。TCR 用 **TRAE**（治疗相关）代指全因结果，改变了事件归因；ASCO 会摘的 **TEAE**（治疗期间出现）也是时间口径。TCR 相邻的 **EV-303** 段称 **71.3%／45.9%** 为全因 ≥3 级，是其所引另一项试验的同文正对照。[TCR EVP 两段及引文［8］–［10］](https://tcr.amegroups.org/article/view/127442/html)；[EV-303 NEJM](https://pubmed.ncbi.nlm.nih.gov/41707170/)；[EV-304 NEJM](https://pubmed.ncbi.nlm.nih.gov/42485627/)；[EV-304 ASCO](https://ascopubs.org/doi/10.1200/JCO.2026.44.7_suppl.LBA630)。分母 405／403 是随机人数；这里以原刊自己报告的安全率及标签作比较。
+- **EV-303（NCT03924895）：** 登记 A 是围手术期帕博利珠单抗加手术，B 是手术随机对照，C 是联合方案加手术。EMA 设计叙述记录首阶段 A/B、第二阶段加入 C，以及修订8后 A 停止新入组（法国例外）；EMA 表23 的 344 是第二阶段 B/C 的 ITT2。登记的 B=259 是跨阶段该臂基线计数；ITT2 的 B=174 是效力分析分母。两者相差 **85**，加上全登记 A 的 **166**，与两个公开总数相差 **251** 闭合。三臂列举和 344 两臂结果各有来源，问题在栏名与分析集的连接。[ClinicalTrials.gov 结果及设计](https://clinicaltrials.gov/study/NCT03924895?tab=results)；[EMA 审评入口](https://www.ema.europa.eu/en/medicines/human/EPAR/padcev)（上述文号、EV-303 设计及表23）。
+- **同一 EV-303 锁库的对照治疗与删失。** ITT2 手术对照随机分配 174 人；EMA 表22 记载 **29/174＝16.67%** 后续接受辅助纳武利尤单抗，DailyMed 以整数列 **17%**。同一 2025-06-06 数据截止、同一盲态独立中心审查（BICR）与 ITT2，主规则有 EFS 事件 **48／95**，HR **0.40［0.28，0.57］**；敏感规则2有 **36／71**，HR **0.29［0.19，0.43］**。规则2把对照组辅助纳武利尤单抗纳入新抗癌治疗删失，规则集合还处理其他新抗癌治疗及访视时间。按发生数，两个臂分别相差 **12／24**，总数 **143→107**；这是同一试验两种规则的结果。原刊的 **74.7%／39.4%** 24 月 EFS 属主规则。[EMA 审评入口](https://www.ema.europa.eu/en/medicines/human/EPAR/padcev)（EMADOC-1700519818-3005526，表9、22、23、29）；[美国公布说明书 §14，KEYNOTE-905](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287)；[NEJM EV-303](https://pubmed.ncbi.nlm.nih.gov/41707170/)。
+
+## 基础证据及独立复算
+
+- **SWOG 8710：** 原刊两臂方向由 Results 的死亡 HR 确定。倒换参照后，联合组／手术组是 `1/1.33＝0.7518797`，对应相对瞬时危险下降 **24.812%**，其反向区间按显示端点倒算为 **［0.5682，1.0000］**。即便将刊出的 HR 1.33 每侧放宽 0.005，降低幅度的数值范围仍约 **24.53%–25.09%**；2003 勘误的整数 25% 与之相符。TCR 两个 5 年 OS 点值 **57%／43%** 同时可以和原刊匹配；刊载 **P=.06** 是全时间的双侧分层 log-rank 检验，原设计采用单侧，故按原刊标明检验侧别。原稿讨论页的改值是已知勘误，本轮增量是 2026 年 TCR 实际传播的旧数。[NEJM 方法、结果](https://www.nejm.org/doi/full/10.1056/NEJMoa022148)；[NEJM 勘误，p1880，指定主文 p864](https://www.nejm.org/doi/10.1056/NEJM200311063491928)。
+- **BA06/30894：** TCR 同文后段保留正确书目［11］；而［5］在讨论经典与强化 M-VAC 的后段是正确指向另一试验的邻段正对照。BA06 正式长随访刊为 **491＋485＝976**，中位随访 **8.0 年**，总生存 HR **0.84［0.72，0.99］、P=.037**，10 年估计 **36%／30%**。对照的是书目和入组标签，长期结果值本身有原刊依据。[TCR 化疗节、表1及书目](https://tcr.amegroups.org/article/view/127442/html)；[BA06 长随访 Methods、Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC3107740/)；[30924 正式原刊](<https://www.ejcancer.com/article/S0959-8049(05)00874-9/abstract>)。
+
+`evidence.json` 逐条保存字段、版本和定位。`python3 verify.py` 以标准库离线复算。镜像著录用 [NLM 2026 书目](https://pubmed.ncbi.nlm.nih.gov/42997899/)：DOI 10.21037/tcr-2026-1823，刊载地中国，综述作者的公开机构在美国。良医汇例为附加传播证据，载体是媒体。
+
+## 先行检索与证据边界
+
+以 enaiq/med 审阅快照 `7cf46d26929dc02012950c76702447c7d1eadb25b756932e42ef998196d34a75` 的 7,247 路径和近邻报告检查：R92 NIAGARA/AMBASSADOR、R106 CheckMate 274、R119 晚期 EV-302、R131 FORT/THOR，并核 R78、R147 的膀胱线，按具体 DOI、试验号、所报字段区分。2026-12-20 用 TCR DOI 及试验号组合检索出版方勘误、PubPeer、Blacklight 与 Retraction Watch 的公开索引；本次检索未找到已公开逐项复核 TCR 的同一转引字段，SWOG 33→25 的 2003 正式勘误则是已知先验。相关试验的其他讨论存在；检索覆盖不等于数据库全量。
+
+这是文献层面的核查。它不能确定历史文本经何路径转写、研究源码如何处理个体事件、哪位受试者落入哪类，或作者意图。全因严重程度、出现时间与因果归因要分别报告；术后治疗敏感性差异不能单独归因于纳武利尤单抗。批准范围只按当时美国公告描述，不外推至其他地区或具体用药。所见证据不用于认定数据伪造或给出诊疗建议。
