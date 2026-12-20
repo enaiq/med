@@ -1,0 +1,460 @@
+{
+  "Ji2014": {
+    "DFS_AIS_CNSR_n_train_validate": [
+      12026,
+      7215,
+      4811
+    ],
+    "external_claim_limit": "论文方法明示同登记随机留出。",
+    "original_registry_window": [
+      "2007-09",
+      "2008-08"
+    ],
+    "synthetic_observed": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "synthetic_predicted": [
+      0.2,
+      0.4,
+      0.6
+    ],
+    "synthetic_predicted_minus_observed_average": 0.2,
+    "synthetic_r": 1,
+    "validation_Hosmer_Lemeshow_P_all_four": "<.001"
+  },
+  "Li2020": {
+    "configuration_order": [
+      "reference_positive",
+      "reference_negative",
+      "TP",
+      "TN"
+    ],
+    "derived_holdout_margins": [
+      108,
+      239
+    ],
+    "holdout_n": 347,
+    "methods_cohort": 3231,
+    "results_exclusion_categories": [
+      1213,
+      200,
+      108,
+      123
+    ],
+    "results_registry": 3379,
+    "results_remaining_by_arithmetic": 1735,
+    "source_pool_if_using_methods_margins": 1587,
+    "table3": {
+      "DNN": {
+        "all_rate_matches": [],
+        "continuous_prevalence_ranges_with_printed_rounding": {
+          "from_PPV": [
+            0.454710800637,
+            0.459052492367
+          ],
+          "from_accuracy": [
+            0.205970149254,
+            0.211940298507
+          ],
+          "minimum_distance": 0.24277050213
+        },
+        "printed_Sp_Se_PPV_Acc": [
+          ".891",
+          ".556",
+          ".811",
+          ".821"
+        ],
+        "published_Se_PPV_Acc_without_setting_m": [
+          {
+            "matrix": [
+              108,
+              239,
+              60,
+              225
+            ],
+            "metrics": {
+              "Accuracy": 0.821325648415,
+              "NPV": 0.824175824176,
+              "PPV": 0.810810810811,
+              "Se": 0.555555555556,
+              "Sp": 0.941422594142
+            }
+          }
+        ],
+        "published_Se_Sp_at_108_239": [
+          {
+            "matrix": [
+              108,
+              239,
+              60,
+              213
+            ],
+            "metrics": {
+              "Accuracy": 0.78674351585,
+              "NPV": 0.816091954023,
+              "PPV": 0.697674418605,
+              "Se": 0.555555555556,
+              "Sp": 0.891213389121
+            }
+          }
+        ]
+      },
+      "LR": {
+        "all_rate_matches": [
+          [
+            108,
+            239,
+            67,
+            218
+          ]
+        ],
+        "printed_Sp_Se_PPV_Acc": [
+          ".912",
+          ".620",
+          ".761",
+          ".821"
+        ]
+      },
+      "LR21": {
+        "all_rate_matches": [],
+        "continuous_prevalence_ranges_with_printed_rounding": {
+          "from_PPV": [
+            0.318606406935,
+            0.323001663166
+          ],
+          "from_accuracy": [
+            0.301829268293,
+            0.307926829268
+          ],
+          "minimum_distance": 0.010679577667
+        },
+        "printed_Sp_Se_PPV_Acc": [
+          ".921",
+          ".593",
+          ".780",
+          ".821"
+        ],
+        "published_Se_PPV_Acc_without_setting_m": [
+          {
+            "matrix": [
+              108,
+              239,
+              64,
+              221
+            ],
+            "metrics": {
+              "Accuracy": 0.821325648415,
+              "NPV": 0.833962264151,
+              "PPV": 0.780487804878,
+              "Se": 0.592592592593,
+              "Sp": 0.924686192469
+            }
+          }
+        ],
+        "published_Se_Sp_at_108_239": [
+          {
+            "matrix": [
+              108,
+              239,
+              64,
+              220
+            ],
+            "metrics": {
+              "Accuracy": 0.818443804035,
+              "NPV": 0.833333333333,
+              "PPV": 0.771084337349,
+              "Se": 0.592592592593,
+              "Sp": 0.92050209205
+            }
+          }
+        ]
+      },
+      "RFC": {
+        "all_rate_matches": [
+          [
+            108,
+            239,
+            71,
+            211
+          ]
+        ],
+        "printed_Sp_Se_PPV_Acc": [
+          ".883",
+          ".657",
+          ".717",
+          ".813"
+        ]
+      },
+      "RFC21": {
+        "all_rate_matches": [
+          [
+            108,
+            239,
+            54,
+            227
+          ]
+        ],
+        "printed_Sp_Se_PPV_Acc": [
+          ".950",
+          ".500",
+          ".818",
+          ".810"
+        ]
+      },
+      "SVM": {
+        "all_rate_matches": [
+          [
+            108,
+            239,
+            65,
+            218
+          ]
+        ],
+        "printed_Sp_Se_PPV_Acc": [
+          ".912",
+          ".602",
+          ".756",
+          ".816"
+        ]
+      },
+      "XGBoost": {
+        "all_rate_matches": [
+          [
+            108,
+            239,
+            68,
+            214
+          ]
+        ],
+        "printed_Sp_Se_PPV_Acc": [
+          ".895",
+          ".630",
+          ".731",
+          ".813"
+        ]
+      }
+    },
+    "total_n": 1735,
+    "training_mRS_favorable_unfavorable": [
+      955,
+      433
+    ],
+    "training_n": 1388,
+    "unfavorable_total": 541
+  },
+  "Sun2019": {
+    "NADE_auc_in_later_comparator": 0.813,
+    "RFC_auc_in_later_comparator": 0.862,
+    "RFC_to_NADE_comparison_P": 0.011,
+    "favorable_n": 359,
+    "later_comparison_window": [
+      "2016-09",
+      "2019-03"
+    ],
+    "original_auc": 0.791,
+    "original_window": [
+      "2013-05",
+      "2018-05"
+    ],
+    "rows": [
+      {
+        "printed_risk_segment": "<.10",
+        "recomputed_from_segment": {
+          "Accuracy": 0.476953907816,
+          "NPV": 0.922413793103,
+          "PPV": 0.342036553525,
+          "Se": 0.935714285714,
+          "Sp": 0.298050139276
+        },
+        "segment_with_unfavorable_mRS": 9,
+        "size_of_segment": 116
+      },
+      {
+        "printed_risk_segment": "<.40",
+        "recomputed_from_segment": {
+          "Accuracy": 0.789579158317,
+          "NPV": 0.829015544041,
+          "PPV": 0.654867256637,
+          "Se": 0.528571428571,
+          "Sp": 0.891364902507
+        },
+        "segment_with_unfavorable_mRS": 66,
+        "size_of_segment": 386
+      },
+      {
+        "printed_risk_segment": ">.80",
+        "recomputed_from_segment": {
+          "Accuracy": 0.753507014028,
+          "NPV": 0.748945147679,
+          "PPV": 0.84,
+          "Se": 0.15,
+          "Sp": 0.988857938719
+        },
+        "segment_with_unfavorable_mRS": 21,
+        "size_of_segment": 25
+      }
+    ],
+    "source_n": 499,
+    "unfavorable_n": 140,
+    "window_intersection": [
+      "2016-09",
+      "2018-05"
+    ]
+  },
+  "Xiao2026": {
+    "all_rate_matches": [
+      {
+        "matrix": [
+          305,
+          102,
+          255,
+          70
+        ],
+        "metrics": {
+          "Accuracy": 0.798525798526,
+          "NPV": 0.583333333333,
+          "PPV": 0.88850174216,
+          "Se": 0.83606557377,
+          "Sp": 0.686274509804
+        }
+      },
+      {
+        "matrix": [
+          306,
+          101,
+          256,
+          70
+        ],
+        "metrics": {
+          "Accuracy": 0.800982800983,
+          "NPV": 0.583333333333,
+          "PPV": 0.891986062718,
+          "Se": 0.83660130719,
+          "Sp": 0.693069306931
+        }
+      },
+      {
+        "matrix": [
+          307,
+          100,
+          257,
+          69
+        ],
+        "metrics": {
+          "Accuracy": 0.800982800983,
+          "NPV": 0.579831932773,
+          "PPV": 0.892361111111,
+          "Se": 0.837133550489,
+          "Sp": 0.69
+        }
+      },
+      {
+        "matrix": [
+          307,
+          100,
+          258,
+          69
+        ],
+        "metrics": {
+          "Accuracy": 0.80343980344,
+          "NPV": 0.584745762712,
+          "PPV": 0.892733564014,
+          "Se": 0.840390879479,
+          "Sp": 0.69
+        }
+      },
+      {
+        "matrix": [
+          308,
+          99,
+          258,
+          68
+        ],
+        "metrics": {
+          "Accuracy": 0.800982800983,
+          "NPV": 0.576271186441,
+          "PPV": 0.892733564014,
+          "Se": 0.837662337662,
+          "Sp": 0.686868686869
+        }
+      },
+      {
+        "matrix": [
+          308,
+          99,
+          259,
+          68
+        ],
+        "metrics": {
+          "Accuracy": 0.80343980344,
+          "NPV": 0.581196581197,
+          "PPV": 0.893103448276,
+          "Se": 0.840909090909,
+          "Sp": 0.686868686869
+        }
+      }
+    ],
+    "calibration_chi_square_df8_P_train_and_validation": [
+      0.194992108406,
+      0.570418390926
+    ],
+    "max_unfavorable_fraction_if_all_301_in_validation": 0.739557739558,
+    "nearby_validation_observed_fractions": [
+      [
+        90,
+        0.22113022113
+      ],
+      [
+        91,
+        0.223587223587
+      ]
+    ],
+    "possible_observed_counts_that_print_22_20_percent_n1356": [
+      301
+    ],
+    "possible_observed_counts_that_print_22_20_percent_n407": [],
+    "possible_positive_counts_for_full_validation": [
+      305,
+      306,
+      307,
+      308
+    ],
+    "printed_predicted_mean_training_validation": [
+      0.2223,
+      0.2172
+    ],
+    "range_of_positive_fraction_from_Se_Sp_NPV_only": [
+      0.746520483193,
+      0.768205461638
+    ],
+    "recomputed_observed_fraction_total": 0.22197640118,
+    "study_total_n": 1356,
+    "study_unfavorable_n": 301,
+    "training_n": 949,
+    "validation_n": 407,
+    "validation_printed_Sp_Se_PPV_Acc_NPV": [
+      ".69",
+      ".84",
+      ".89",
+      ".80",
+      ".58"
+    ]
+  },
+  "domestic2022_journal_abstract": {
+    "AUCs_in_printed_order": [
+      0.857,
+      0.856,
+      0.856,
+      0.853,
+      0.846
+    ],
+    "CNSR_label": true,
+    "first_stroke": true,
+    "named_variable_timing": "出院NIHSS及1年服药依从",
+    "one_year_unfavorable": 2360,
+    "outcome_timing": "1年mRS",
+    "sample_size": 8230
+  }
+}
