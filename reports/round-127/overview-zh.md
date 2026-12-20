@@ -10,6 +10,7 @@
 | [抗 LGI1 脑炎](lgi1-cognition-relapse-evidence/report-zh.md) | 南京一年 MMSE 分域合计多8分；复核配对量表、报道版次及三类临床分母。 |
 | [鼻腔鼻窦黏膜黑色素瘤共识](sinonasal-melanoma-systemic-evidence/report-zh.md) | CheckMate 066 单药随机比较被写成联合；逐项核对黏膜亚组与跨截点安全数据。 |
 | [NMP22 荟萃分析补证](nmp22-meta-likelihood-and-grade/report-zh.md) | 阴性似然比 .51 被写成固定患癌概率51%；G3灵敏度结果67.34%、讨论74.03%。 |
+| [低位直肠癌 LASRE／TaLaR](lasre-talar-publication-evidence/report-zh.md) | LASRE 后分析常重术式条目多53，术前治疗同源下界至少相差190人；另核 TaLaR 分母计划与登记时间。 |
 
 ## 证据边界
 
