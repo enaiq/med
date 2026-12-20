@@ -1,0 +1,227 @@
+{
+  "audit": {
+    "round": 175,
+    "trial": "STARGLO",
+    "nct": "NCT04408638",
+    "dedup_base": "bc576d9e838eac0cb527e8a357a92be79bc16a66d0004a1879ef43bfd3ec9d73",
+    "same_section_other_trials": [
+      "NCT02500407",
+      "NCT03671018"
+    ],
+    "prior_propagation": "OncLive Feb 2025 version is acknowledged by the Beijing translation."
+  },
+  "sources": {
+    "cn_journal": {
+      "url": "https://journal.china-pharmacy.com/zh/article/doi/10.6039/j.issn.1001-0408.2025.13.21/",
+      "doi": "10.6039/j.issn.1001-0408.2025.13.21",
+      "location": "China Pharmacy 2025;36(13):1677–1682; formal print p1679 section 2.1 and bibliography refs 14–17"
+    },
+    "beijing_compiled": {
+      "url": "https://www.bjcancer.org/Hospitals/Journals/ArticleIndex/12940",
+      "location": "2025-04-02; trial design paragraph, response and adverse-event text; identifies OncLive as its source"
+    },
+    "prior_onclive": {
+      "url": "https://www.onclive.com/view/chmp-recommends-approval-of-glofitamab-plus-chemotherapy-for-r-r-dlbcl",
+      "location": "2025-02-28, STARGLO Trial Design and preceding OS paragraph"
+    },
+    "beijing_update": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/21096.html",
+      "location": "STARGLO 24.7-month follow-up report; positive control"
+    },
+    "lancet": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39550172/",
+      "doi": "10.1016/S0140-6736(24)01774-4",
+      "location": "The Lancet formal abstract, Methods and Findings; randomisation, primary and updated OS, safety"
+    },
+    "registry": {
+      "url": "https://clinicaltrials.gov/study/NCT04408638",
+      "location": "Trial registration"
+    },
+    "odac": {
+      "url": "https://www.fda.gov/advisory-committees/advisory-committee-calendar/may-20-21-2025-meeting-oncologic-drugs-advisory-committee-05202025",
+      "location": "2025-05-20 agenda. Combined FDA and Genentech Briefing Document, applicant Tables 2/3/8 and FDA Table 33; separate FDA Presentations – Columvi p30"
+    },
+    "health_ca_monograph": {
+      "url": "https://health-products.canada.ca/dpd-bdpp/info?code=102531&lang=eng",
+      "location": "Health Canada Drug Product Database; reviewed product monograph, STARGLO adverse reactions table on p21 of the checked monograph"
+    },
+    "asco_followup": {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2152265025022761",
+      "location": "Author abstract ABCL-544; reports 2025 ASCO results with the 2024-06-17 cutoff"
+    },
+    "single_arm": {
+      "url": "https://doi.org/10.1056/NEJMoa2206913",
+      "doi": "10.1056/NEJMoa2206913",
+      "nct": "NCT03075696",
+      "location": "Dickinson et al., NEJM Table 3 and Results; not STARGLO's comparator"
+    },
+    "bartlett": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37067952/",
+      "doi": "10.1182/bloodadvances.2022009260",
+      "nct": "NCT02500407",
+      "location": "Blood Advances 2023;7:4926–4935; single-arm 88 subject expansion and independently reviewed response"
+    },
+    "budde": {
+      "url": "https://www.nature.com/articles/s41591-023-02726-5",
+      "doi": "10.1038/s41591-023-02726-5",
+      "nct": "NCT03671018",
+      "location": "Nature Medicine 2024;30:229–239; formal original abstract and previously publicly indexed Table 2"
+    }
+  },
+  "arms": [
+    "Glofit-GemOx",
+    "R-GemOx"
+  ],
+  "design": {
+    "ratio": [
+      2,
+      1
+    ],
+    "randomised_n": [
+      183,
+      91
+    ],
+    "regions_by_arm": {
+      "asian": [
+        84,
+        47
+      ],
+      "non_asian": [
+        99,
+        44
+      ]
+    },
+    "stratified_by": [
+      "prior therapy lines: 1 vs at least 2",
+      "disease status: relapsed vs refractory"
+    ],
+    "compiled_ratio": [
+      1,
+      1
+    ],
+    "compiled_stratified_by": [
+      "prior therapy lines: 1 vs at least 2",
+      "geographic region"
+    ]
+  },
+  "safety": {
+    "cutoff": "2024-02-16",
+    "any_treatment_n": [
+      180,
+      88
+    ],
+    "exposed_and_control_n": [
+      172,
+      88
+    ],
+    "crs_any": [
+      76,
+      0
+    ],
+    "crs_grade_n": [
+      [
+        54,
+        18,
+        4
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "analysis": "ASTCT in applicant Table 8",
+    "cn_claim": "Glofit-GemOx CRS was lower than R-GemOx",
+    "separate_single_arm": [
+      97,
+      154
+    ]
+  },
+  "additional_citations": {
+    "bartlett": {
+      "cn_first_label": "OS",
+      "source_first_label": "ORR",
+      "cohort_n": 88,
+      "orr_n": 37,
+      "cr_n": 21
+    },
+    "budde": {
+      "cn_reported_as_reaching_endpoint": 98,
+      "efficacy_evaluable_n": 98,
+      "orr_n": 58,
+      "cr_n": 45
+    }
+  },
+  "snapshots": [
+    {
+      "cutoff": "2023-03-29",
+      "os_followup": 11.3,
+      "median_os": [
+        null,
+        9
+      ],
+      "os_hr": 0.59,
+      "os_hr_ci": [
+        0.4,
+        0.89
+      ],
+      "os_logrank_p": "0.010706",
+      "os_boundary": "0.0174",
+      "os_events": 101,
+      "median_pfs": [
+        12.1,
+        3.3
+      ],
+      "cr_n": [
+        92,
+        20
+      ],
+      "statistical_use": "primary with preplanned stopping boundary"
+    },
+    {
+      "cutoff": "2024-02-16",
+      "os_followup": 20.7,
+      "median_os": [
+        25.5,
+        12.9
+      ],
+      "os_hr": 0.62,
+      "os_hr_ci": [
+        0.43,
+        0.88
+      ],
+      "os_logrank_p": "0.006366",
+      "median_pfs": [
+        13.8,
+        3.6
+      ],
+      "cr_n": [
+        107,
+        23
+      ],
+      "statistical_use": "descriptive per applicant briefing Table 2 footnote b"
+    },
+    {
+      "cutoff": "2024-06-17",
+      "os_followup": 24.7,
+      "median_os": [
+        null,
+        13.5
+      ],
+      "os_hr": 0.6,
+      "os_hr_ci": [
+        0.42,
+        0.85
+      ],
+      "median_pfs": [
+        13.8,
+        3.6
+      ],
+      "cr_pct": [
+        58.5,
+        25.3
+      ],
+      "statistical_use": "author follow-up congress abstract"
+    }
+  ]
+}
