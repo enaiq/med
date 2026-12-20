@@ -1,0 +1,127 @@
+{
+  "Fan_same_hospital_prior_ADC_abstract": {
+    "lesions": 101,
+    "malignant_benign": [
+      70,
+      31
+    ],
+    "patients": 97,
+    "printed_training_AUC_CI": [
+      0.904,
+      0.832,
+      0.975
+    ],
+    "printed_validation_AUC_CI": [
+      0.868,
+      0.728,
+      1.0
+    ]
+  },
+  "Isidori_primary_CEUS_and_denominator_context": {
+    "Chinese_review_Isidori_published_outcome_distinct_positive_counts": [
+      86,
+      44
+    ],
+    "MRI_study_negative_fraction_all_lesions": 0.39837398374,
+    "all_participants": 115,
+    "benign_neoplasm_proportion_among_all": 0.365217391304,
+    "benign_neoplasms": 42,
+    "benign_proportion_among_neoplasms": 0.488372093023,
+    "combined_non_malignant_proportion_among_all": 0.617391304348,
+    "malignant_neoplasms": 44,
+    "non_neoplastic": 29,
+    "tumorous_lesions": 86
+  },
+  "Wang_T2_MRI_2025": {
+    "exact_DP_verified_against_pairwise_tiny_synthetic_sequences": {
+      "2+2": 9,
+      "2+3": 13,
+      "2+4": 17,
+      "3+3": 19,
+      "3+4": 25
+    },
+    "lesions": 123,
+    "ordinary_unweighted_empirical_DeLong_wald_bounds": {
+      "testing": {
+        "exact_minimum_variance": "9/7744",
+        "feasible_partition_and_auc_half_ranks_count_up_to_class_exchange": 12,
+        "maximum_SE_from_CI_width_allow_rounding": 0.007908308582,
+        "maximum_lower_Wald_endpoint_from_minimum_SE_upper_AUC": 0.842683045982,
+        "minimum_SE": 0.034090909091,
+        "printed_AUC": 0.909,
+        "printed_CI": [
+          ".893",
+          ".923"
+        ],
+        "published_lesion_count": 37
+      },
+      "training": {
+        "exact_minimum_variance": "94/2907025",
+        "feasible_partition_and_auc_half_ranks_count_up_to_class_exchange": 109,
+        "maximum_SE_from_CI_width_allow_rounding": 0.002295960556,
+        "maximum_lower_Wald_endpoint_from_minimum_SE_upper_AUC": 0.978354805948,
+        "minimum_SE": 0.005686427985,
+        "printed_AUC": 0.989,
+        "printed_CI": [
+          ".985",
+          ".993"
+        ],
+        "published_lesion_count": 86
+      }
+    },
+    "partition": [
+      86,
+      37
+    ],
+    "patients_analyzed": 115,
+    "patients_screened": 424,
+    "published_total_exclusions": [
+      198,
+      21,
+      81,
+      9
+    ],
+    "sole_compatible_correct_count_at_n37": [
+      29
+    ],
+    "threshold_printed_accuracy": 0.784
+  },
+  "Zhang_superresolution_ultrasound_2025": {
+    "SE_and_nonSE_lesions": [
+      321,
+      168
+    ],
+    "center_counts_train_domestic_and_international": [
+      3,
+      6,
+      1
+    ],
+    "hybrid_domestic_and_international_AUCs": [
+      0.95,
+      0.97
+    ],
+    "methods_all_3_sets_as_used_for_optimal_model_evaluation": true,
+    "native_resolution_AUCs": [
+      0.81,
+      0.72,
+      0.69
+    ],
+    "published_lesion_count": 489,
+    "published_patient_count": 486,
+    "published_radiomics_comparison_P": [
+      "<.001",
+      ".031",
+      ".001"
+    ],
+    "superresolution_AUCs": [
+      0.9,
+      0.82,
+      0.91
+    ],
+    "train_domestic_and_external_lesions": [
+      338,
+      92,
+      59
+    ]
+  }
+}

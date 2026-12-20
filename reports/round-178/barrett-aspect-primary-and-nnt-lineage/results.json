@@ -1,0 +1,199 @@
+{
+  "EU_to_primary_test": {
+    "PPI_labeled_EU_equals_ASCO_aspirin_all_four_fields": true,
+    "aspirin_labeled_EU_equals_ASCO_PPI_all_four_fields": true,
+    "PPI_lancet_ASCO_printed_p": [
+      0.038,
+      0.037
+    ],
+    "known_aligned_secondary": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "count_roles": {
+    "recruited_by_four_group_sum": 2557,
+    "analyzed_by_four_group_sum": 2535,
+    "recruited_minus_analyzed_by_group": [
+      6,
+      6,
+      5,
+      5
+    ],
+    "all_four_group_composite_events": 313,
+    "PPI_derived_primary_counts": [
+      139,
+      174
+    ],
+    "PPI_derived_primary_denominators": [
+      1270,
+      1265
+    ],
+    "aspirin_active_counts_from_allocated_cells": [
+      127,
+      1138
+    ],
+    "residual_between_two_full_no_aspirin_labeled_cells_and_aspirin_comparison_no_aspirin": [
+      32,
+      255
+    ],
+    "initial_IM_positive": 2266,
+    "initial_IM_negative": 268,
+    "initial_IM_remainder_in_PPI_rows": [
+      1,
+      0
+    ]
+  },
+  "crude_risk_difference": {
+    "unrounded_wald": {
+      "PPI": {
+        "input_two_risks": [
+          0.1094488188976378,
+          0.13754940711462452
+        ],
+        "difference": 0.028100588216986716,
+        "se": 0.013058566869451338,
+        "wald_95_raw_endpoints": [
+          0.0025062674631541326,
+          0.0536949089708193
+        ],
+        "wald_95_endpoints_at_requested_precision": [
+          0.0025062674631541326,
+          0.0536949089708193
+        ],
+        "nnt_point_unrounded": 35.58644368147081,
+        "signed_inverse": {
+          "finite_interval": [
+            18.623739553100904,
+            398.9997135986045
+          ]
+        },
+        "magnitudes_only_inverse_integers": [
+          36,
+          19,
+          399
+        ]
+      },
+      "Aspirin": {
+        "input_two_risks": [
+          0.11159929701230228,
+          0.13485113835376533
+        ],
+        "difference": 0.023251841341463048,
+        "se": 0.01375796826783512,
+        "wald_95_raw_endpoints": [
+          -0.003713280963938699,
+          0.050216963646864794
+        ],
+        "wald_95_endpoints_at_requested_precision": [
+          -0.003713280963938699,
+          0.050216963646864794
+        ],
+        "nnt_point_unrounded": 43.00734661460056,
+        "signed_inverse": {
+          "harm_ray_upper": -269.30361847418465,
+          "benefit_ray_lower": 19.91358949999824
+        },
+        "magnitudes_only_inverse_integers": [
+          43,
+          20,
+          269
+        ]
+      }
+    },
+    "candidate_three_digits_unpooled": {
+      "PPI": {
+        "input_two_risks": [
+          0.109,
+          0.138
+        ],
+        "difference": 0.029000000000000012,
+        "se": 0.013057871847267867,
+        "wald_95_raw_endpoints": [
+          0.003407041464615488,
+          0.05459295853538454
+        ],
+        "wald_95_endpoints_at_requested_precision": [
+          0.003,
+          0.055
+        ],
+        "nnt_point_unrounded": 34.482758620689644,
+        "signed_inverse": {
+          "finite_interval": [
+            18.181818181818183,
+            333.3333333333333
+          ]
+        },
+        "magnitudes_only_inverse_integers": [
+          34,
+          18,
+          333
+        ]
+      },
+      "Aspirin": {
+        "input_two_risks": [
+          0.112,
+          0.135
+        ],
+        "difference": 0.023000000000000007,
+        "se": 0.013771356022267704,
+        "wald_95_raw_endpoints": [
+          -0.0039913618219234726,
+          0.049991361821923486
+        ],
+        "wald_95_endpoints_at_requested_precision": [
+          -0.004,
+          0.05
+        ],
+        "nnt_point_unrounded": 43.478260869565204,
+        "signed_inverse": {
+          "harm_ray_upper": -250.0,
+          "benefit_ray_lower": 20.0
+        },
+        "magnitudes_only_inverse_integers": [
+          43,
+          20,
+          250
+        ]
+      }
+    },
+    "alternative_Newcombe_Wilson": {
+      "PPI": {
+        "Newcombe_Wilson_difference_CI": [
+          0.002466818843581225,
+          0.05378042394462132
+        ],
+        "signed_inverse": {
+          "finite_interval": [
+            18.594126387507064,
+            405.3803961332814
+          ]
+        }
+      },
+      "Aspirin": {
+        "Newcombe_Wilson_difference_CI": [
+          -0.0037745493934666086,
+          0.0503027318807773
+        ],
+        "signed_inverse": {
+          "harm_ray_upper": -264.93228615074065,
+          "benefit_ray_lower": 19.879636008042343
+        }
+      }
+    },
+    "matching_candidates_within_limited_rounding_grid": [
+      {
+        "group_risk_decimal_places": 3,
+        "difference_limit_decimal_places": 3,
+        "pooled_variance": false
+      },
+      {
+        "group_risk_decimal_places": 3,
+        "difference_limit_decimal_places": 3,
+        "pooled_variance": true
+      }
+    ]
+  }
+}
