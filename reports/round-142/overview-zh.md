@@ -9,6 +9,7 @@
 | [唾液腺肌上皮癌](salivary-myoepithelial-source-audit/report-zh.md) | 两篇国内刊把同一473例原研究的高级别写成高分化；另复核入组年份、匹配及分级分母。 |
 | [癫痫共病认知模型](epilepsy-cognition-nhanes-audit/report-zh.md) | 葛等同图校正pAUC被列作两率；同筛查年龄与实测域下，障碍组SD超出常用加权上界。 |
 | [一级亲属结直肠筛查](crc-fdr-apcs-screening-evidence/report-zh.md) | A类年轻层肠镜完成数有正下界；山东同人六法的刊载卡方与常规复算分离，并追溯TARGET-C阈值。 |
+| [华山版听觉词语学习测验](avlt-h-delay-roc-lineage/report-zh.md) | 两个年龄层8项ROC率按交叉分母全部闭合；70–79岁早期回忆同组整数矩给出更低上界。 |
 
 ## 证据边界
 
