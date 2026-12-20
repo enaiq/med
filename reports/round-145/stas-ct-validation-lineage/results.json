@@ -1,0 +1,605 @@
+{
+  "Li_Cui_2023_Bassi_radiomics_reference": {
+    "Kim_1_06_twenty_step_OR": 3.2071354722,
+    "accuracy": 0.68,
+    "printed_sensitivity_percent": 77.4,
+    "printed_specificity_percent": 52.6
+  },
+  "bassi_external_labels": {
+    "by_model": {
+      "clinical": {
+        "ordinary_Se_Sp_matches": [
+          {
+            "F1": 0.7272727273,
+            "FN": 9,
+            "FP": 9,
+            "NPV": 0.4705882353,
+            "PPV": 0.7272727273,
+            "Se": 0.7272727273,
+            "Sp": 0.4705882353,
+            "TN": 8,
+            "TP": 24,
+            "accuracy": 0.64
+          }
+        ],
+        "relabelled_PPV_NPV_matches": [
+          {
+            "F1": 0.7272727273,
+            "FN": 9,
+            "FP": 9,
+            "NPV": 0.4705882353,
+            "PPV": 0.7272727273,
+            "Se": 0.7272727273,
+            "Sp": 0.4705882353,
+            "TN": 8,
+            "TP": 24,
+            "accuracy": 0.64
+          }
+        ],
+        "table4_printed_percent": [
+          64,
+          73,
+          47
+        ]
+      },
+      "mixed": {
+        "ordinary_Se_Sp_matches": [],
+        "relabelled_PPV_NPV_matches": [
+          {
+            "F1": 0.8196721311,
+            "FN": 8,
+            "FP": 3,
+            "NPV": 0.6363636364,
+            "PPV": 0.8928571429,
+            "Se": 0.7575757576,
+            "Sp": 0.8235294118,
+            "TN": 14,
+            "TP": 25,
+            "accuracy": 0.78
+          }
+        ],
+        "table4_printed_percent": [
+          78,
+          89,
+          64
+        ]
+      },
+      "radiological": {
+        "ordinary_Se_Sp_matches": [],
+        "relabelled_PPV_NPV_matches": [
+          {
+            "F1": 0.8,
+            "FN": 7,
+            "FP": 6,
+            "NPV": 0.6111111111,
+            "PPV": 0.8125,
+            "Se": 0.7878787879,
+            "Sp": 0.6470588235,
+            "TN": 11,
+            "TP": 26,
+            "accuracy": 0.74
+          }
+        ],
+        "table4_printed_percent": [
+          74,
+          81,
+          61
+        ]
+      },
+      "radiomics": {
+        "ordinary_Se_Sp_matches": [],
+        "relabelled_PPV_NPV_matches": [
+          {
+            "F1": 0.75,
+            "FN": 9,
+            "FP": 7,
+            "NPV": 0.5263157895,
+            "PPV": 0.7741935484,
+            "Se": 0.7272727273,
+            "Sp": 0.5882352941,
+            "TN": 10,
+            "TP": 24,
+            "accuracy": 0.68
+          }
+        ],
+        "table4_printed_percent": [
+          68,
+          77,
+          53
+        ]
+      }
+    },
+    "external_population_classes": [
+      33,
+      17
+    ],
+    "possible_matrices_tested_per_row": 612,
+    "results_text_percent_Se_Sp": {
+      "mixed": [
+        89.2,
+        63.6
+      ],
+      "radiological": [
+        81.3,
+        61.1
+      ],
+      "radiomics": [
+        77.4,
+        52.6
+      ]
+    }
+  },
+  "chen_metric_reference": {
+    "Li_Cui_2023_and_JTD_2026_label": "AUC",
+    "bassi_discussion_label": "accuracy",
+    "external_evaluation_population": 112,
+    "original_external_AUC": 0.69
+  },
+  "liu_training_fingerprints": {
+    "RF_3mm_abstract_AUROC_mean": 0.944,
+    "RF_3mm_train_table4_AUROC_mean": 0.722,
+    "metric_order": [
+      "recall",
+      "accuracy",
+      "F1",
+      "MCC",
+      "AUROC"
+    ],
+    "mismatched_algorithm_tumour_vs_3mm": {
+      "0": 88,
+      "1": 2
+    },
+    "module_order": [
+      "tumour",
+      "peritumour_3mm",
+      "peritumour_5mm"
+    ],
+    "printed_scale": 1000,
+    "same_algorithm_summary": {
+      "peritumour_3mm::peritumour_5mm": {
+        "complete": [],
+        "matches": 1,
+        "matching_columns": {
+          "AdaBoost": [],
+          "CatBoost": [],
+          "DecisionTree": [
+            "accuracy"
+          ],
+          "GBDT": [],
+          "LGBM": [],
+          "Logistic": [],
+          "NB": [],
+          "RF": [],
+          "SVM": [],
+          "XGB": []
+        }
+      },
+      "tumour::peritumour_3mm": {
+        "complete": [
+          "AdaBoost",
+          "CatBoost",
+          "DecisionTree",
+          "GBDT",
+          "LGBM",
+          "NB",
+          "XGB"
+        ],
+        "matches": 43,
+        "matching_columns": {
+          "AdaBoost": [
+            "recall",
+            "accuracy",
+            "F1",
+            "MCC",
+            "AUROC"
+          ],
+          "CatBoost": [
+            "recall",
+            "accuracy",
+            "F1",
+            "MCC",
+            "AUROC"
+          ],
+          "DecisionTree": [
+            "recall",
+            "accuracy",
+            "F1",
+            "MCC",
+            "AUROC"
+          ],
+          "GBDT": [
+            "recall",
+            "accuracy",
+            "F1",
+            "MCC",
+            "AUROC"
+          ],
+          "LGBM": [
+            "recall",
+            "accuracy",
+            "F1",
+            "MCC",
+            "AUROC"
+          ],
+          "Logistic": [
+            "accuracy",
+            "F1",
+            "MCC",
+            "AUROC"
+          ],
+          "NB": [
+            "recall",
+            "accuracy",
+            "F1",
+            "MCC",
+            "AUROC"
+          ],
+          "RF": [
+            "accuracy",
+            "AUROC"
+          ],
+          "SVM": [
+            "recall",
+            "F1"
+          ],
+          "XGB": [
+            "recall",
+            "accuracy",
+            "F1",
+            "MCC",
+            "AUROC"
+          ]
+        }
+      },
+      "tumour::peritumour_5mm": {
+        "complete": [],
+        "matches": 1,
+        "matching_columns": {
+          "AdaBoost": [],
+          "CatBoost": [],
+          "DecisionTree": [
+            "accuracy"
+          ],
+          "GBDT": [],
+          "LGBM": [],
+          "Logistic": [],
+          "NB": [],
+          "RF": [],
+          "SVM": [],
+          "XGB": []
+        }
+      }
+    },
+    "svm_fold_F1_bounds": {
+      "peritumour_3mm": {
+        "lower_for_printed_F1": 0.1865,
+        "upper_for_same_class_uniform_fold_mean_F1": 0.1386691484
+      },
+      "peritumour_5mm": {
+        "lower_for_printed_F1": 0.1935,
+        "upper_for_same_class_uniform_fold_mean_F1": 0.1693363844
+      },
+      "tumour": {
+        "lower_for_printed_F1": 0.1865,
+        "upper_for_same_class_uniform_fold_mean_F1": 0.1386691484
+      }
+    },
+    "table4_by_algorithm": {
+      "AdaBoost": [
+        [
+          413,
+          758,
+          381,
+          237,
+          614
+        ],
+        [
+          413,
+          758,
+          381,
+          237,
+          614
+        ],
+        [
+          474,
+          762,
+          419,
+          281,
+          632
+        ]
+      ],
+      "CatBoost": [
+        [
+          300,
+          829,
+          368,
+          325,
+          724
+        ],
+        [
+          300,
+          829,
+          368,
+          325,
+          724
+        ],
+        [
+          351,
+          822,
+          407,
+          329,
+          700
+        ]
+      ],
+      "DecisionTree": [
+        [
+          410,
+          771,
+          387,
+          259,
+          630
+        ],
+        [
+          410,
+          771,
+          387,
+          259,
+          630
+        ],
+        [
+          451,
+          771,
+          411,
+          285,
+          641
+        ]
+      ],
+      "GBDT": [
+        [
+          392,
+          769,
+          378,
+          243,
+          622
+        ],
+        [
+          392,
+          769,
+          378,
+          243,
+          622
+        ],
+        [
+          469,
+          771,
+          428,
+          299,
+          648
+        ]
+      ],
+      "LGBM": [
+        [
+          352,
+          795,
+          371,
+          261,
+          639
+        ],
+        [
+          352,
+          795,
+          371,
+          261,
+          639
+        ],
+        [
+          395,
+          825,
+          441,
+          354,
+          702
+        ]
+      ],
+      "Logistic": [
+        [
+          584,
+          825,
+          545,
+          452,
+          724
+        ],
+        [
+          461,
+          825,
+          545,
+          452,
+          724
+        ],
+        [
+          589,
+          829,
+          540,
+          462,
+          737
+        ]
+      ],
+      "NB": [
+        [
+          650,
+          775,
+          509,
+          389,
+          667
+        ],
+        [
+          650,
+          775,
+          509,
+          389,
+          667
+        ],
+        [
+          725,
+          736,
+          499,
+          376,
+          653
+        ]
+      ],
+      "RF": [
+        [
+          334,
+          833,
+          400,
+          346,
+          722
+        ],
+        [
+          534,
+          833,
+          600,
+          455,
+          722
+        ],
+        [
+          483,
+          837,
+          589,
+          510,
+          731
+        ]
+      ],
+      "SVM": [
+        [
+          74,
+          826,
+          187,
+          178,
+          739
+        ],
+        [
+          74,
+          827,
+          187,
+          188,
+          764
+        ],
+        [
+          92,
+          829,
+          194,
+          217,
+          801
+        ]
+      ],
+      "XGB": [
+        [
+          371,
+          816,
+          403,
+          320,
+          685
+        ],
+        [
+          371,
+          816,
+          403,
+          320,
+          685
+        ],
+        [
+          524,
+          846,
+          545,
+          468,
+          752
+        ]
+      ]
+    }
+  },
+  "qi_CTR_control": {
+    "CTR_cutoff": 0.83,
+    "classes": [
+      47,
+      143
+    ],
+    "table_precision_Se_percent": 91.4893617021,
+    "table_precision_Sp_percent": 62.9370629371
+  },
+  "xu_DECT": {
+    "CTR_full_unit_OR": 3.9749016275,
+    "CTR_logit_coef": 1.38,
+    "CTR_one_percentage_point_OR": 1.0138956595,
+    "CTR_per_point_transformed_published_OR_CI": [
+      1.0046607385,
+      1.0232242033
+    ],
+    "CTR_percentage_points_for_OR_three": 79.6095861354,
+    "F1_half_up_3dp": 0.7,
+    "F1_print": 0.699,
+    "F1_truncate_3dp": 0.699,
+    "PSM": {
+      "table3_intravascular_tumour_thrombus": {
+        "counts": [
+          6,
+          0
+        ],
+        "group_sizes": [
+          86,
+          86
+        ],
+        "paired_McNemar_exact_by_both_positive": {
+          "0": 0.03125
+        },
+        "unpaired_Fisher_two_sided": 0.0285573357,
+        "unpaired_Yates": {
+          "P": 0.0377274238,
+          "chi2": 4.3172690763
+        },
+        "unpaired_pearson": {
+          "P": 0.0126538804,
+          "chi2": 6.2168674699
+        }
+      },
+      "table3_pleural_invasion": {
+        "counts": [
+          10,
+          1
+        ],
+        "group_sizes": [
+          86,
+          86
+        ],
+        "paired_McNemar_exact_by_both_positive": {
+          "0": 0.01171875,
+          "1": 0.00390625
+        },
+        "unpaired_Fisher_two_sided": 0.0093396906,
+        "unpaired_Yates": {
+          "P": 0.0126622466,
+          "chi2": 6.2156973461
+        },
+        "unpaired_pearson": {
+          "P": 0.0050352295,
+          "chi2": 7.8667419537
+        }
+      }
+    },
+    "full_sample_classes": [
+      100,
+      169
+    ],
+    "ordinary_aggregate_solution": {
+      "F1": 0.6995515695,
+      "FN": 22,
+      "FP": 45,
+      "NPV": 0.8493150685,
+      "PPV": 0.6341463415,
+      "Se": 0.78,
+      "Sp": 0.7337278107,
+      "TN": 124,
+      "TP": 78,
+      "accuracy": 0.750929368
+    }
+  }
+}
