@@ -9,6 +9,7 @@
 | [脑动静脉畸形 VALE 的验证队列和引流定义](avm-vale-cohort-drainage-audit/report-zh.md) | 国内述评将 R₂eD 的开发／外部 AUC 配至外部／随访；原刊 36 次随访出血同句括注 22.9%，同列 36/1028 为 3.5%。 |
 | [中文 SPMSQ 阈值、引文与聚类汇总](spmsq-threshold-citation-and-aggregate-moments/report-zh.md) | 养老院阈值句参考号指向 Barthel；护理原刊孤独感总体 SD 印 3.91，等权整数矩下界 3.915261，而同表 SPMSQ 闭合。 |
 | [低级别浆液性卵巢癌的试验终点转引](lgsoc-randomized-endpoint-lineage/report-zh.md) | 国内共识将 PARAGON 的 64%／61% 临床获益标作客观缓解率；LOGS 对照组预选内分泌方案 70/130，另一综述把试验号与 GY004 并列为同一。 |
+| [CodeBreaK 200／KRYSTAL-12 安全分母及响应](codebreak-krystal-safety-response-lineage/report-zh.md) | 同篇荟萃表七项安全计数用随机分母 472／326，原试验实际安全集为 467／291；中文综述将优势比区间置于单臂缓解率后。 |
 
 ## 证据边界
 
