@@ -1,0 +1,791 @@
+{
+  "ding2023_related_benchmark": {
+    "XGB_headline_vs_table3": {
+      "XGB_external_AUC": 0.853,
+      "accuracy_from_prose_point_rates_given_published_class_weight": 0.8447651515151515,
+      "prose_accuracy_correct_count_if_pooled": [
+        895,
+        896
+      ],
+      "single_pooled_TN_if_n892_and_prose_specificity": [
+        747
+      ],
+      "single_pooled_TP_if_n164_and_prose_sensitivity": [],
+      "table3_accuracy": "0.867",
+      "table3_correct_count_if_pooled": [
+        916
+      ],
+      "tenfold_training_AUC": {
+        "RF": 0.924,
+        "XGB": 0.922
+      },
+      "training_prose": {
+        "accuracy": "0.848",
+        "sensitivity": "0.887",
+        "specificity": "0.837"
+      }
+    },
+    "hospital_external": {
+      "binary_marker_points": {
+        "ILND": {
+          "FP": 5,
+          "TP": 4,
+          "auc_as_fraction": "233/372",
+          "binary_same_marker_auc": 0.6263440860215054
+        },
+        "LVI": {
+          "FP": 4,
+          "TP": 8,
+          "auc_as_fraction": "149/186",
+          "binary_same_marker_auc": 0.8010752688172043
+        },
+        "chemotherapy": {
+          "FP": 4,
+          "TP": 3,
+          "auc_as_fraction": "147/248",
+          "binary_same_marker_auc": 0.592741935483871
+        },
+        "radiotherapy": {
+          "FP": 10,
+          "TP": 4,
+          "auc_as_fraction": "109/186",
+          "binary_same_marker_auc": 0.5860215053763441
+        }
+      },
+      "neg": 62,
+      "pos": 12
+    },
+    "training": {
+      "binary_marker_points": {
+        "ILND": {
+          "FP": 137,
+          "TP": 120,
+          "auc_as_fraction": "57715/73144",
+          "binary_same_marker_auc": 0.7890599365634912
+        },
+        "LVI": {
+          "FP": 68,
+          "TP": 41,
+          "auc_as_fraction": "1047/1784",
+          "binary_same_marker_auc": 0.5868834080717489
+        },
+        "chemotherapy": {
+          "FP": 22,
+          "TP": 52,
+          "auc_as_fraction": "23633/36572",
+          "binary_same_marker_auc": 0.6462047468008313
+        },
+        "radiotherapy": {
+          "FP": 39,
+          "TP": 37,
+          "auc_as_fraction": "5403/9143",
+          "binary_same_marker_auc": 0.5909438915016952
+        }
+      },
+      "neg": 892,
+      "pos": 164
+    }
+  },
+  "xu2024_ROC": {
+    "NLR": {
+      "TN_candidates": [
+        43
+      ],
+      "TP_abstract_candidates": [
+        25
+      ],
+      "TP_body_candidates": [],
+      "aggregate_point_compatible": {
+        "FN": 3,
+        "FP": 28,
+        "TN": 43,
+        "TP": 25
+      },
+      "auc": 0.811,
+      "figure_plateau_midpoint_tpr": 0.8946188340807175,
+      "figure_plateau_ylim_calibrated_tpr": [
+        0.8923766816143498,
+        0.8968609865470852
+      ],
+      "figure_projected_abstract_x_y": [
+        266.6901408450704,
+        120.78571428571428
+      ],
+      "figure_projected_body_y": 144.80600000000004,
+      "se_abstract": "0.893",
+      "se_body": "0.839",
+      "sp": "0.606"
+    },
+    "NLR_plus_SII": {
+      "TN_candidates": [
+        46
+      ],
+      "TP_abstract_candidates": [
+        26
+      ],
+      "TP_body_candidates": [
+        26
+      ],
+      "aggregate_point_compatible": {
+        "FN": 2,
+        "FP": 25,
+        "TN": 46,
+        "TP": 26
+      },
+      "auc": 0.851,
+      "figure_plateau_midpoint_tpr": 0.929372197309417,
+      "figure_plateau_ylim_calibrated_tpr": [
+        0.9260089686098655,
+        0.9327354260089686
+      ],
+      "figure_projected_abstract_x_y": [
+        252.36619718309856,
+        104.85714285714283
+      ],
+      "figure_projected_body_y": 104.666,
+      "se_abstract": "0.929",
+      "se_body": "0.929",
+      "sp": "0.648"
+    },
+    "SII": {
+      "TN_candidates": [
+        60
+      ],
+      "TP_abstract_candidates": [
+        18
+      ],
+      "TP_body_candidates": [
+        18
+      ],
+      "aggregate_point_compatible": {
+        "FN": 10,
+        "FP": 11,
+        "TN": 60,
+        "TP": 18
+      },
+      "auc": 0.772,
+      "figure_plateau_midpoint_tpr": 0.6434977578475336,
+      "figure_plateau_ylim_calibrated_tpr": [
+        0.6412556053811659,
+        0.6457399103139013
+      ],
+      "figure_projected_abstract_x_y": [
+        185.5211267605634,
+        232.28571428571428
+      ],
+      "figure_projected_body_y": 232.22199999999998,
+      "se_abstract": "0.643",
+      "se_body": "0.643",
+      "sp": "0.845"
+    }
+  },
+  "xu2024_age_duplicate_reference": {
+    "OR": 1.019,
+    "b": 0.019,
+    "ci": [
+      0.979,
+      1.061
+    ],
+    "p": 0.366,
+    "se": 0.021,
+    "wald": 0.816
+  },
+  "xu2024_figure1_geometry": {
+    "axes": {
+      "x_one": 472,
+      "x_zero": 133,
+      "y_one": 73,
+      "y_zero": 519
+    },
+    "plateaus": {
+      "NLR": {
+        "step_span_y": [
+          119,
+          138
+        ],
+        "x_band": [
+          269,
+          271
+        ],
+        "y_minmax": [
+          119,
+          121
+        ]
+      },
+      "NLR_plus_SII": {
+        "x_band": [
+          254,
+          256
+        ],
+        "y_minmax": [
+          103,
+          106
+        ]
+      },
+      "SII": {
+        "x_band": [
+          187,
+          189
+        ],
+        "y_minmax": [
+          231,
+          233
+        ]
+      }
+    },
+    "size": [
+      670,
+      639
+    ]
+  },
+  "xu2024_multivariable_table3": {
+    "NLR": {
+      "b_se_from_printed_ci_if_symmetric_log_wald": [
+        1.0432535732008539,
+        0.38486537880218163
+      ],
+      "exp_b_with_0.0005_rounding_range": [
+        2.836298905562968,
+        2.839136623090818
+      ],
+      "exp_printed_b": 2.8377174096122095,
+      "geometric_center_of_printed_CI": 2.8384370699383137,
+      "joint_b_se_wald_ci_geometry_without_using_OR": {
+        "OR_range": [
+          2.8382684333896933,
+          2.838625954115387
+        ],
+        "feasible": true,
+        "point_example": {
+          "OR": 2.8384471861749647,
+          "b": 1.0432571372110377,
+          "ci": [
+            1.3350095205229444,
+            6.034999979287492
+          ],
+          "p": 0.006713740351166161,
+          "se": 0.38486355864513977,
+          "wald": 7.347999981621376
+        }
+      },
+      "ordinary_wald_ci_from_printed_b_se": [
+        1.3343094151019854,
+        6.035062037091855
+      ],
+      "ordinary_wald_from_printed_b_se": 7.339173553719008,
+      "outer_geometric_center_range_for_0.0005_endpoint_rounding": [
+        2.837787914908371,
+        2.839086164595925
+      ],
+      "p_from_printed_one_df_wald": 0.006713740282531963,
+      "printed": {
+        "OR": 2.838,
+        "b": 1.043,
+        "ci": [
+          1.335,
+          6.035
+        ],
+        "p": 0.007,
+        "se": 0.385,
+        "wald": 7.348
+      },
+      "printed_b_or_rounding_ranges_disjoint": false,
+      "printed_or_rounding_range": [
+        2.8375,
+        2.8385000000000002
+      ]
+    },
+    "SII": {
+      "b_se_from_printed_ci_if_symmetric_log_wald": [
+        0.0029910358387737345,
+        0.0015260667350862794
+      ],
+      "exp_b_with_0.0005_rounding_range": [
+        1.0025031276057952,
+        1.0035061321520904
+      ],
+      "exp_printed_b": 1.003004504503377,
+      "geometric_center_of_printed_CI": 1.0029955134495867,
+      "ordinary_wald_ci_from_printed_b_se": [
+        0.999080495034933,
+        1.00694392599356
+      ],
+      "ordinary_wald_from_printed_b_se": 2.25,
+      "outer_geometric_center_range_for_0.0005_endpoint_rounding": [
+        1.0024955112118958,
+        1.0034955156850478
+      ],
+      "p_from_printed_one_df_wald": 0.04336798538918961,
+      "printed": {
+        "OR": 1.003,
+        "b": 0.003,
+        "ci": [
+          1,
+          1.006
+        ],
+        "p": 0.043,
+        "se": 0.002,
+        "wald": 4.081
+      },
+      "printed_b_or_rounding_ranges_disjoint": false,
+      "printed_or_rounding_range": [
+        1.0025,
+        1.0034999999999998
+      ]
+    },
+    "lymphovascular_invasion": {
+      "b_se_from_printed_ci_if_symmetric_log_wald": [
+        2.1342189577805093,
+        0.8672825213045067
+      ],
+      "closed_form_or_range_from_wald_and_upper_ci_only": [
+        8.449670541631024,
+        8.450432487620683
+      ],
+      "exp_b_with_0.0005_rounding_range": [
+        8.444370446523275,
+        8.45281904056277
+      ],
+      "exp_printed_b": 8.44859368746879,
+      "geometric_center_of_printed_CI": 8.450443775329198,
+      "joint_b_se_wald_ci_geometry_without_using_OR": {
+        "OR_range": [
+          8.449670541631024,
+          8.450432487620683
+        ],
+        "feasible": true,
+        "point_example": {
+          "OR": 8.450051505106876,
+          "b": 2.1341725366294266,
+          "ci": [
+            1.543856658229871,
+            46.24999999729731
+          ],
+          "p": 0.013866975650081607,
+          "se": 0.86730620597066,
+          "wald": 6.054999978186727
+        }
+      },
+      "ordinary_wald_ci_from_printed_b_se": [
+        1.544516977279432,
+        46.21427692019713
+      ],
+      "ordinary_wald_from_printed_b_se": 6.058298046133442,
+      "outer_geometric_center_range_for_0.0005_endpoint_rounding": [
+        8.449029722400082,
+        8.451857621256998
+      ],
+      "p_from_printed_one_df_wald": 0.01386697547878558,
+      "printed": {
+        "OR": 8.845,
+        "b": 2.134,
+        "ci": [
+          1.544,
+          46.25
+        ],
+        "p": 0.014,
+        "se": 0.867,
+        "wald": 6.055
+      },
+      "printed_b_or_rounding_ranges_disjoint": true,
+      "printed_or_rounding_range": [
+        8.8445,
+        8.845500000000001
+      ]
+    },
+    "poor_differentiation": {
+      "b_se_from_printed_ci_if_symmetric_log_wald": [
+        2.2864066410544184,
+        0.7933823073500487
+      ],
+      "exp_b_with_0.0005_rounding_range": [
+        9.83060029554488,
+        9.840435812779418
+      ],
+      "exp_printed_b": 9.83551682472252,
+      "geometric_center_of_printed_CI": 9.83951716295063,
+      "joint_b_se_wald_ci_geometry_without_using_OR": {
+        "OR_range": [
+          9.838280528120752,
+          9.83873357736693
+        ],
+        "feasible": true,
+        "point_example": {
+          "OR": 9.838502025518814,
+          "b": 2.286303466296533,
+          "ci": [
+            2.0775712500635692,
+            46.59099999731708
+          ],
+          "p": 0.003957545301153311,
+          "se": 0.7934349484705563,
+          "wald": 8.303192328150734
+        }
+      },
+      "ordinary_wald_ci_from_printed_b_se": [
+        2.078712185251285,
+        46.53717426383665
+      ],
+      "ordinary_wald_from_printed_b_se": 8.310096700479766,
+      "outer_geometric_center_range_for_0.0005_endpoint_rounding": [
+        9.838280528120753,
+        9.840753667783785
+      ],
+      "p_from_printed_one_df_wald": 0.0039579644212296575,
+      "printed": {
+        "OR": 9.839,
+        "b": 2.286,
+        "ci": [
+          2.078,
+          46.591
+        ],
+        "p": 0.004,
+        "se": 0.793,
+        "wald": 8.303
+      },
+      "printed_b_or_rounding_ranges_disjoint": false,
+      "printed_or_rounding_range": [
+        9.8385,
+        9.839500000000001
+      ]
+    }
+  },
+  "xu2024_table1_continuous": {
+    "BMI": {
+      "absolute_t_ranges_over_display_rounding_corners": {
+        "abs_pooled_t": [
+          0.1978608075496121,
+          0.22490109438784575
+        ],
+        "abs_welch_t": [
+          0.18065976390149133,
+          0.20529728436706818
+        ]
+      },
+      "from_printed_means_and_sd": {
+        "abs_pooled_t": 0.21136112054145453,
+        "abs_welch_t": 0.19296201564851115,
+        "pooled_df": 97,
+        "pooled_p_two_sided": 0.8330489255920631,
+        "welch_df": 41.73043684936815,
+        "welch_p_two_sided": 0.847924799982735
+      },
+      "printed": {
+        "mean_sd": [
+          [
+            23.4,
+            3.91
+          ],
+          [
+            23.24,
+            3.17
+          ]
+        ],
+        "p": 0.826,
+        "statistic": -1.166
+      }
+    },
+    "NLR": {
+      "absolute_t_ranges_over_display_rounding_corners": {
+        "abs_pooled_t": [
+          5.340202855625647,
+          5.492579157255377
+        ],
+        "abs_welch_t": [
+          5.59894404344627,
+          5.761667197534341
+        ]
+      },
+      "from_printed_means_and_sd": {
+        "abs_pooled_t": 5.41598776624889,
+        "abs_welch_t": 5.679854103321845,
+        "pooled_df": 97,
+        "pooled_p_two_sided": 4.425012497533132e-07,
+        "welch_df": 54.87480094128363,
+        "welch_p_two_sided": 5.294521351340009e-07
+      },
+      "printed": {
+        "mean_sd": [
+          [
+            3.79,
+            0.87
+          ],
+          [
+            2.65,
+            0.97
+          ]
+        ],
+        "p": "<.001",
+        "statistic": -5.417
+      }
+    },
+    "SII": {
+      "absolute_t_ranges_over_display_rounding_corners": {
+        "abs_pooled_t": [
+          4.902722889094214,
+          4.903389124497213
+        ],
+        "abs_welch_t": [
+          5.009372917079102,
+          5.010058878176815
+        ]
+      },
+      "from_printed_means_and_sd": {
+        "abs_pooled_t": 4.903055998794408,
+        "abs_welch_t": 5.009715889210697,
+        "pooled_df": 97,
+        "pooled_p_two_sided": 3.7897231804917553e-06,
+        "welch_df": 51.8196049331299,
+        "welch_p_two_sided": 6.702005017511503e-06
+      },
+      "printed": {
+        "mean_sd": [
+          [
+            755.34,
+            200.76
+          ],
+          [
+            527.65,
+            210.86
+          ]
+        ],
+        "p": "<.001",
+        "statistic": -4.903
+      }
+    },
+    "age_as_reported_z": {
+      "shown_p": 0.246,
+      "shown_z": -1.159,
+      "two_sided_p": 0.2464561850454976
+    },
+    "bmi_as_reported_test_statistic": {
+      "normal_reference_p": 0.24361444547675848,
+      "p_from_t_df97": 0.24647341119141675,
+      "shown_abs_t": 1.166
+    },
+    "tumor_size_as_reported_z": {
+      "shown_p": 0.244,
+      "shown_z": 2.64,
+      "two_sided_p": 0.008290602722072082,
+      "two_sided_z_abs_if_p_exactly_printed": 1.1650469223056024
+    }
+  },
+  "xu2024_univariate_table2": {
+    "T2_vs_Ta_T1": {
+      "b_se_wald_or_p_all_round": true,
+      "ci_endpoints_both_round": [
+        true,
+        true
+      ],
+      "from_original_counts": {
+        "OR": 2.0,
+        "OR_fraction": "2",
+        "Wald": 1.3807977374792006,
+        "b": 0.6931471805599453,
+        "ci": [
+          0.6294003495374654,
+          6.355255447410422
+        ],
+        "p": 0.2399653103683851,
+        "se": 0.5898755939808571
+      },
+      "printed": {
+        "OR": 2.0,
+        "b": 0.693,
+        "ci": [
+          0.629,
+          6.355
+        ],
+        "counts": [
+          6,
+          19,
+          9,
+          57
+        ],
+        "p": 0.24,
+        "se": 0.59,
+        "wald": 1.381
+      }
+    },
+    "cavernosal_invasion": {
+      "b_se_wald_or_p_all_round": true,
+      "ci_endpoints_both_round": [
+        false,
+        false
+      ],
+      "from_original_counts": {
+        "OR": 2.261904761904762,
+        "OR_fraction": "95/42",
+        "Wald": 2.724409267782633,
+        "b": 0.8162072733171725,
+        "ci": [
+          0.8581379328047141,
+          5.961993936342784
+        ],
+        "p": 0.09882467924275652,
+        "se": 0.4944977114540064
+      },
+      "printed": {
+        "OR": 2.262,
+        "b": 0.816,
+        "ci": [
+          0.979,
+          1.061
+        ],
+        "counts": [
+          10,
+          18,
+          14,
+          57
+        ],
+        "p": 0.099,
+        "se": 0.494,
+        "wald": 2.724
+      }
+    },
+    "glans_primary_site_vs_prepuce": {
+      "b_se_wald_or_p_all_round": true,
+      "ci_endpoints_both_round": [
+        true,
+        true
+      ],
+      "from_original_counts": {
+        "OR": 0.6406779661016949,
+        "OR_fraction": "189/295",
+        "Wald": 0.5276528941869149,
+        "b": -0.44522834128017746,
+        "ci": [
+          0.1927149985394281,
+          2.1299237701222604
+        ],
+        "p": 0.46759530636207675,
+        "se": 0.6129268400653798
+      },
+      "printed": {
+        "OR": 0.641,
+        "b": -0.445,
+        "ci": [
+          0.193,
+          2.13
+        ],
+        "counts": [
+          21,
+          5,
+          59,
+          9
+        ],
+        "p": 0.468,
+        "se": 0.613,
+        "wald": 0.528
+      }
+    },
+    "lymphovascular_invasion": {
+      "b_se_wald_or_p_all_round": true,
+      "ci_endpoints_both_round": [
+        true,
+        true
+      ],
+      "from_original_counts": {
+        "OR": 6.7,
+        "OR_fraction": "67/10",
+        "Wald": 8.224151783286832,
+        "b": 1.9021075263969205,
+        "ci": [
+          1.8259944729912139,
+          24.583864115680704
+        ],
+        "p": 0.004133652135856601,
+        "se": 0.6632687035691707
+      },
+      "printed": {
+        "OR": 6.7,
+        "b": 1.902,
+        "ci": [
+          1.826,
+          24.584
+        ],
+        "counts": [
+          8,
+          20,
+          4,
+          67
+        ],
+        "p": 0.004,
+        "se": 0.663,
+        "wald": 8.224
+      }
+    },
+    "other_primary_site_vs_prepuce": {
+      "b_se_wald_or_p_all_round": false,
+      "ci_endpoints_both_round": [
+        true,
+        true
+      ],
+      "from_original_counts": {
+        "OR": 1.2,
+        "OR_fraction": "6/5",
+        "Wald": 0.029045665111256398,
+        "b": 0.1823215567939546,
+        "ci": [
+          0.1474269271633388,
+          9.76755079758652
+        ],
+        "p": 0.8646736412654691,
+        "se": 1.0697871023920809
+      },
+      "printed": {
+        "OR": 1.2,
+        "b": 0.182,
+        "ci": [
+          0.147,
+          9.768
+        ],
+        "counts": [
+          2,
+          5,
+          3,
+          9
+        ],
+        "p": 0.865,
+        "se": 0.07,
+        "wald": 0.029
+      }
+    },
+    "poor_differentiation": {
+      "b_se_wald_or_p_all_round": true,
+      "ci_endpoints_both_round": [
+        false,
+        false
+      ],
+      "from_original_counts": {
+        "OR": 9.305555555555555,
+        "OR_fraction": "335/36",
+        "Wald": 11.833183721256608,
+        "b": 2.2306115933689563,
+        "ci": [
+          2.610867995300459,
+          33.16650414858131
+        ],
+        "p": 0.0005818442488380991,
+        "se": 0.6484450082234298
+      },
+      "printed": {
+        "OR": 9.306,
+        "b": 2.231,
+        "ci": [
+          0.979,
+          1.061
+        ],
+        "counts": [
+          10,
+          18,
+          4,
+          67
+        ],
+        "p": 0.001,
+        "se": 0.648,
+        "wald": 11.833
+      }
+    }
+  }
+}
