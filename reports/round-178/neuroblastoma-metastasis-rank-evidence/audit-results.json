@@ -1,0 +1,197 @@
+{
+  "lymph_max_positive_negative_product_in_strict_subsets_of_reported_reference_group": 1512,
+  "lymph_quantitative_point_tp_tn_integer_candidates": {
+    "LBR": [
+      [
+        22
+      ],
+      [
+        42
+      ]
+    ],
+    "SUVmax": [
+      [
+        24
+      ],
+      [
+        44
+      ]
+    ]
+  },
+  "lymph_reference_positive_pair": {
+    "both_methods_negative": 2,
+    "both_methods_positive": 20,
+    "fdg_only_positive": 5,
+    "mibg_only_positive": 0,
+    "paired_exact_two_sided_p_on_reference_positives": 0.0625,
+    "reference_positive_n": 27,
+    "sensitivity_pct_FDG": 92.5925925926,
+    "sensitivity_pct_simple_or_on_reference_positives": 92.5925925926
+  },
+  "one_fewer_bone_negative_hypothesis": {
+    "empirical_auc_at_published_u": {
+      "LBR": 0.9240102171,
+      "SUVmax": 0.783844189
+    },
+    "n_reference_negative": 54
+  },
+  "precision_examples": {
+    "lymph_fdg_qualitative_specificity": {
+      "exact_tn_over_n_pct_represented_by_two_step_counts": [
+        80.701754386
+      ],
+      "nominal_negative_n": 57,
+      "one_step_rounding_counts": [
+        46
+      ],
+      "printed_percent": 80.7,
+      "two_step_rounding_counts": [
+        46
+      ]
+    },
+    "lymph_mibg_qualitative_specificity": {
+      "exact_tn_over_n_pct_represented_by_two_step_counts": [
+        98.2456140351
+      ],
+      "nominal_negative_n": 57,
+      "one_step_rounding_counts": [],
+      "printed_percent": 98.3,
+      "two_step_rounding_counts": [
+        56
+      ]
+    },
+    "marrow_lbr_quantitative_specificity": {
+      "exact_tn_over_n_pct_represented_by_two_step_counts": [
+        93.8461538462
+      ],
+      "nominal_negative_n": 65,
+      "one_step_rounding_counts": [],
+      "printed_percent": 93.9,
+      "two_step_rounding_counts": [
+        61
+      ]
+    },
+    "marrow_suvmax_quantitative_specificity": {
+      "exact_tn_over_n_pct_represented_by_two_step_counts": [
+        96.9230769231
+      ],
+      "nominal_negative_n": 65,
+      "one_step_rounding_counts": [
+        63
+      ],
+      "printed_percent": 96.9,
+      "two_step_rounding_counts": [
+        63
+      ]
+    }
+  },
+  "same_sample_rank_checks_by_site": {
+    "bone": {
+      "outside_reference_evaluation_count": 5,
+      "reference_evaluable": 84,
+      "reference_negative": 55,
+      "reference_positive": 29,
+      "scores": {
+        "LBR": {
+          "empirical_auc_if_same_rank_sample": 0.9253918495,
+          "possible_integer_products_for_published_pair": [
+            1556,
+            1576
+          ],
+          "published_auc": 0.924,
+          "published_u": 119,
+          "three_decimal_match": false
+        },
+        "SUVmax": {
+          "empirical_auc_if_same_rank_sample": 0.7877742947,
+          "possible_integer_products_for_published_pair": [
+            1593,
+            1600
+          ],
+          "published_auc": 0.788,
+          "published_u": 338.5,
+          "three_decimal_match": true
+        }
+      }
+    },
+    "lymph": {
+      "outside_reference_evaluation_count": 5,
+      "reference_evaluable": 84,
+      "reference_negative": 57,
+      "reference_positive": 27,
+      "scores": {
+        "LBR": {
+          "empirical_auc_if_same_rank_sample": 0.8128654971,
+          "possible_integer_products_for_published_pair": [
+            1528,
+            1536
+          ],
+          "published_auc": 0.812,
+          "published_u": 288,
+          "three_decimal_match": false
+        },
+        "SUVmax": {
+          "empirical_auc_if_same_rank_sample": 0.8687459389,
+          "possible_integer_products_for_published_pair": [
+            1537,
+            1547
+          ],
+          "published_auc": 0.869,
+          "published_u": 202,
+          "three_decimal_match": true
+        }
+      }
+    },
+    "marrow": {
+      "outside_reference_evaluation_count": 13,
+      "reference_evaluable": 76,
+      "reference_negative": 65,
+      "reference_positive": 11,
+      "scores": {
+        "LBR": {
+          "empirical_auc_if_same_rank_sample": 0.9538461538,
+          "possible_integer_products_for_published_pair": [
+            710,
+            725
+          ],
+          "published_auc": 0.954,
+          "published_u": 33,
+          "three_decimal_match": true
+        },
+        "SUVmax": {
+          "empirical_auc_if_same_rank_sample": 0.9573426573,
+          "possible_integer_products_for_published_pair": [
+            702,
+            717
+          ],
+          "published_auc": 0.957,
+          "published_u": 30.5,
+          "three_decimal_match": true
+        }
+      }
+    }
+  },
+  "separate_scoring_studies_reported_counts_not_added": {
+    "curie_external_hr_nbl1": {
+      "baseline": 345,
+      "post_induction": 330
+    },
+    "original_curie_cog_a3973": {
+      "baseline": 280,
+      "later_evaluation": 178,
+      "post_induction": 237
+    },
+    "skeletal_siopen_rescoring_cog_a3973": {
+      "baseline": 216,
+      "baseline_reviewed": 280,
+      "excluded": 64,
+      "post_induction_evaluable": 140
+    },
+    "skeletal_siopen_rescoring_hr_nbl1": {
+      "baseline": 341,
+      "baseline_reviewed": 413,
+      "excluded": 72,
+      "post_induction_evaluable": 307
+    }
+  }
+}

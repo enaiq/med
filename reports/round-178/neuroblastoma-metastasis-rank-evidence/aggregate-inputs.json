@@ -1,0 +1,100 @@
+{
+  "cn_2026": {
+    "enrolled": 89,
+    "included_subtypes": {
+      "NB": 62,
+      "GNB": 27
+    },
+    "sites": {
+      "bone": {
+        "reference_positive": 29,
+        "reference_negative": 55,
+        "u_by_score": {
+          "LBR": 119,
+          "SUVmax": 338.5
+        },
+        "abstract_auc_by_score": {
+          "LBR": 0.924,
+          "SUVmax": 0.788
+        }
+      },
+      "marrow": {
+        "reference_positive": 11,
+        "reference_negative": 65,
+        "u_by_score": {
+          "LBR": 33,
+          "SUVmax": 30.5
+        },
+        "abstract_auc_by_score": {
+          "LBR": 0.954,
+          "SUVmax": 0.957
+        }
+      },
+      "lymph": {
+        "reference_positive": 27,
+        "reference_negative": 57,
+        "u_by_score": {
+          "LBR": 288,
+          "SUVmax": 202
+        },
+        "abstract_auc_by_score": {
+          "LBR": 0.812,
+          "SUVmax": 0.869
+        }
+      }
+    },
+    "lymph_qualitative": {
+      "sensitivity_percent": {
+        "MIBG": 74.1,
+        "FDG": 92.6
+      },
+      "specificity_percent": {
+        "MIBG": 98.3,
+        "FDG": 80.7
+      },
+      "all_mibg_true_positives_also_fdg_true_positive": true,
+      "both_missed_reference_positives": 2,
+      "published_false_positive_counts_shared_and_fdg_only": [
+        1,
+        10
+      ]
+    },
+    "marrow_quantitative_specificity_percent": {
+      "LBR": 93.9,
+      "SUVmax": 96.9
+    },
+    "lymph_quantitative": {
+      "sensitivity_percent": {
+        "LBR": 81.5,
+        "SUVmax": 88.9
+      },
+      "specificity_percent": {
+        "LBR": 73.7,
+        "SUVmax": 77.2
+      }
+    }
+  },
+  "trial_timepoints": {
+    "original_curie_cog_a3973": {
+      "baseline": 280,
+      "post_induction": 237,
+      "later_evaluation": 178
+    },
+    "curie_external_hr_nbl1": {
+      "baseline": 345,
+      "post_induction": 330
+    },
+    "skeletal_siopen_rescoring_cog_a3973": {
+      "baseline_reviewed": 280,
+      "excluded": 64,
+      "baseline": 216,
+      "post_induction_evaluable": 140
+    },
+    "skeletal_siopen_rescoring_hr_nbl1": {
+      "baseline_reviewed": 413,
+      "excluded": 72,
+      "baseline": 341,
+      "post_induction_evaluable": 307
+    }
+  }
+}
