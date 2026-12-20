@@ -1,0 +1,229 @@
+{
+  "shen_table2": {
+    "printed_aggregate_fields": {
+      "sex": [
+        [
+          25,
+          "100",
+          "96.0",
+          "85.7"
+        ],
+        [
+          20,
+          "100",
+          "94.7",
+          "82.8"
+        ]
+      ],
+      "age": [
+        [
+          27,
+          "100",
+          "94.7",
+          "88.0"
+        ],
+        [
+          18,
+          "100",
+          "96.0",
+          "81.4"
+        ]
+      ],
+      "smoking": [
+        [
+          25,
+          "100",
+          "90.0",
+          "84.7"
+        ],
+        [
+          20,
+          "100",
+          "100",
+          "84.9"
+        ]
+      ],
+      "stage": [
+        [
+          22,
+          "100",
+          "100",
+          "100"
+        ],
+        [
+          23,
+          "100",
+          "91.3",
+          "69.1"
+        ]
+      ],
+      "histological_grade": [
+        [
+          11,
+          "100",
+          "81.8",
+          null
+        ],
+        [
+          34,
+          "100",
+          "100",
+          "96.3"
+        ]
+      ],
+      "lymph_nodes": [
+        [
+          11,
+          "100",
+          "81.8",
+          null
+        ],
+        [
+          34,
+          "100",
+          "100",
+          "96.4"
+        ]
+      ],
+      "treatment": [
+        [
+          32,
+          "93.8",
+          "87.5",
+          "18.8"
+        ],
+        [
+          13,
+          "92.3",
+          "69.2",
+          "0.00"
+        ]
+      ],
+      "maml2": [
+        [
+          34,
+          "100",
+          "100",
+          "96.4"
+        ],
+        [
+          6,
+          "100",
+          "66.7",
+          null
+        ]
+      ]
+    },
+    "event_context": {
+      "death_total": 4,
+      "by_one_year": 0,
+      "by_three_years": 4,
+      "after_three_years": 0
+    },
+    "numeric_3y_5y_pairs": 13,
+    "pairs_with_decline": 12,
+    "first_year_cells_below_100": 2,
+    "full_partition_event_count_upper_bounds_at_three_years": {
+      "sex": 2,
+      "smoking": 2,
+      "stage": 2,
+      "histological_grade": 2,
+      "lymph_nodes": 2
+    },
+    "full_partition_initial_n": 45,
+    "age_lt45_table_n": 18,
+    "age_lt45_n_upper_from_published_median": 22,
+    "age_specific_ceiling_if_any_event": 0.9444444444,
+    "ceiling_if_any_event_using_only_n45_and_median49": 0.9545454545,
+    "necessary_risk_for_96_0_under_no_delayed_entry": [
+      25
+    ],
+    "log_log_95_percent_aggregate_fingerprints": {
+      "matching_age_and_men": [
+        "96.0",
+        "74.8",
+        "99.4"
+      ],
+      "matching_age_and_women": [
+        "94.7",
+        "68.1",
+        "99.2"
+      ],
+      "maml2_negative_three_year": [
+        "66.7",
+        "19.5",
+        "90.4"
+      ],
+      "node_negative_five_year": [
+        "96.4",
+        "77.2",
+        "99.5"
+      ],
+      "low_grade_five_year": [
+        "96.3",
+        "76.5",
+        "99.5"
+      ],
+      "stage_two_to_four_three_year": [
+        "91.3",
+        "69.5",
+        "97.8"
+      ]
+    },
+    "fraction_compatible_numerators_treatment_not_observed_counts": [
+      [
+        [
+          30
+        ],
+        [
+          28
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          12
+        ],
+        [
+          9
+        ],
+        [
+          0
+        ]
+      ]
+    ],
+    "logrank_chi_squared_1df_recomputed_p": {
+      "treatment": 0.1359686266,
+      "stage": 0.0117381298
+    },
+    "treatment_recomputed_p_with_rounding_bounds": [
+      0.1359246103,
+      0.1360126589
+    ],
+    "maml2_test_denominator": 40,
+    "maml2_positive_in_abstract_tables": 34,
+    "maml2_positive_in_body": 6
+  },
+  "domestic_29_patient_positive_and_negative_controls": {
+    "no_adjuvant_therapy_n": 7,
+    "printed_percentage_row": [
+      1,
+      1,
+      83.3
+    ],
+    "smallest_positive_unweighted_no_late_entry_KM_n7": 0.1428571429,
+    "alternative_proportion_recode_n7_compatible": true,
+    "global_and_sex_one_year_point_estimates_formal_compatibility": true,
+    "marginal_profile_combinations": 18,
+    "compatible_profile_combinations": 18,
+    "same_table_adjuvant_logrank_chi_squared_1df_recomputed_p": 0.2360549868
+  },
+  "independent_soochow_cohort_2025": {
+    "all": 26,
+    "maml2_tested": 21,
+    "maml2_positive": 11,
+    "recomputed_positivity_percent": 52.380952381
+  }
+}
