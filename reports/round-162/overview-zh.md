@@ -6,6 +6,7 @@
 | --- | --- |
 | [吉兰–巴雷综合征评分与预后终点](gbs-prognostic-endpoint-audit/report-zh.md) | 国内指南第4天印6分，对照正式表为3分；武汉同一 AUC 在摘要归通气、结果归七天残障评分。 |
 | [乳腺恶性腺肌上皮瘤的队列分母](breast-ame-outcome-denominators/report-zh.md) | 44例原刊正文与表格的50岁以上人数为39和27；97例早版摘要三个结局率的共同粗率分母唯有86。 |
+| [中文版 CAMCOG-C 的血管研究总分](camcog-c-vascular-aggregate-statistics/report-zh.md) | 国内原表三组总分复得普通 ANOVA F=27.790613，刊为8.385；另一原刊 r/P 与全样本人数相容。 |
 
 ## 证据边界
 
