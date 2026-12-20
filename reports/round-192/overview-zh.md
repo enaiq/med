@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文版 FCTI 的中介变量与条件斜率](chinese-fcti-mediation-and-slope-audit/report-zh.md) | 国内原刊对一项暴露有两个名称；另一模型同中心时，两端斜率中点与主系数分离。 |
+| [心脏原发淋巴瘤题名与分母](primary-cardiac-lymphoma-metadata-and-denominators/report-zh.md) | 同刊三篇作品出现同一英文题名；另核预后层和随访率的刊载分母。 |
 
 ## 证据边界
 
