@@ -1,0 +1,439 @@
+{
+  "audit_date": "2026-12-20",
+  "repository": {
+    "target": "enaiq/med",
+    "baseline": "30aca1ea7295cce354681535e4a09d12c6fa9940b61e44d819b1e18cac3cb9c0",
+    "entries": 6299,
+    "truncated": false,
+    "read_adjacent": {
+      "R05": "esophageal-guideline-staging（国家2022指南中英文分期／治疗条目）",
+      "R109": "esophageal-gse-controls（食管腺癌与Barrett转录数据）",
+      "R112": "checkmate-577-evidence-lineage（术后辅助，不同NCT）",
+      "R128": "esophagectomy-ramie-revate-lineage（手术母试验不同）"
+    },
+    "excluded_backup": "R93与R108 BILCAP/ASCOT"
+  },
+  "sources": {
+    "yu": {
+      "title": "替雷利珠单抗联合化疗治疗进展期食管癌的疗效及安全性",
+      "doi": "10.3760/cma.j.cn371439-20250619-00004",
+      "url": "https://gjzlx.sdfmu.edu.cn/CN/10.3760/cma.j.cn371439-20250619-00004",
+      "publication": "余云鹏、戴春华、凌锐，《国际肿瘤学杂志》2026;53(1):31–37",
+      "locator": "印31摘要；33页§1.1、§1.3.1和[7]、§1.3.6、§1.4；34页表2；35页表6；36页讨论；37页[17]。正文与排印表6都已核。",
+      "pdf_sha256": "14d2aef4bf4b9f203facfc2e6e62bfda39c82d0b070e81cc1c492779722c3bec",
+      "richhtml_sha256": "ddb8936c1247c7c3298e5e161178363ec1ef97ac2c49d8d07fcbcf7f936887dd"
+    },
+    "kps_nhc": {
+      "title": "国家卫生健康委办公厅2022年版肿瘤诊疗指南通知",
+      "url": "https://www.nhc.gov.cn/yzygj/c100068/202204/0c1f7d3aca0545abbeb02030ce255930.shtml",
+      "locator": "食管癌诊疗指南（2022年版）附件、患者状况评分附录G，KPS表；英文正式出版见 kps_cn"
+    },
+    "kps_cn": {
+      "title": "国家卫健委食管癌诊疗指南（2022年版），中文正式原刊",
+      "doi": "10.3760/cma.j.cn115610-20220726-00433",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn115610-20220726-00433",
+      "locator": "附录7：对比KPS计分"
+    },
+    "kps_en": {
+      "title": "National guidelines for diagnosis and treatment of esophageal carcinoma 2022 in China (English version)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468017/",
+      "locator": "Appendix G, Table A8 KPS标准刻度"
+    },
+    "kps_nih": {
+      "title": "NIH Common Data Elements: Karnofsky performance scale score",
+      "url": "https://cde.nlm.nih.gov/deView?tinyId=XJwxoFT6L",
+      "locator": "Permissible Values"
+    },
+    "watanabe": {
+      "title": "New response evaluation criteria in solid tumours-revised RECIST guideline (version 1.1)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20009446/",
+      "locator": "Watanabe 等，2009;36(13):2495–2501，余等[7]"
+    },
+    "recist": {
+      "title": "New response evaluation criteria in solid tumours: Revised RECIST guideline (version 1.1)",
+      "doi": "10.1016/j.ejca.2008.10.026",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0959804908008733",
+      "locator": "Eisenhauer 等，Eur J Cancer 2009;45:228–247，§4.3.1、Table 1"
+    },
+    "lancet": {
+      "title": "Tislelizumab plus chemotherapy versus placebo plus chemotherapy as first-line treatment for advanced or metastatic oesophageal squamous cell carcinoma (RATIONALE-306)",
+      "doi": "10.1016/S1470-2045(23)00108-0",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1470204523001080",
+      "locator": "Xu 等，Lancet Oncology 2023;24(5):483–495；随机326/323，首要截点2022-02-28"
+    },
+    "registry": {
+      "title": "RATIONALE‑306，NCT03783442",
+      "url": "https://clinicaltrials.gov/study/NCT03783442?tab=results",
+      "locator": "Study Overview / Study Results；主要 OS 和次要 PFS 各起算／终止，TAP≥10% OS独列。First Posted 2018-12-21，Last Update Posted 2025-07-29。",
+      "registry_version_sha256": "3bee1d150d01c527fa86ed07260dfc775c3e8cfd14676438cb72fb24509e1110"
+    },
+    "lba2022": {
+      "title": "2022 WCGIC LBA-1，RATIONALE-306",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2901129-2/fulltext",
+      "locator": "Methods、Results；早期会议17.3/10.6与首篇论文17.2/10.6分列；HR同.66"
+    },
+    "china": {
+      "title": "AACR 2023 CT076 RATIONALE-306 China subgroup",
+      "url": "https://aacrjournals.org/cancerres/article/83/8_Supplement/CT076/725322/Abstract-CT076-Randomized-global-phase-3-study-of",
+      "locator": "Shu 等，Cancer Res 83(8 Suppl)，Results，2022-02-28 cutoff"
+    },
+    "nature": {
+      "title": "First-line tislelizumab plus chemotherapy… minimum 3-year survival follow-up… (RATIONALE-306)",
+      "doi": "10.1038/s41467-026-77327-0",
+      "url": "https://www.nature.com/articles/s41467-026-77327-0",
+      "mirror": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13639055/",
+      "publication": "Yoon 等，Nature Communications 2026-09-03;17:10499",
+      "locator": "2023-11-24截点；摘要、Results/Overall survival、图1a面板聚合栏、图2题注、Methods/Outcomes/Statistical analysis"
+    },
+    "esmo395": {
+      "title": "Annals of Oncology 2025 395P RATIONALE-306 subgroup with TAP≥5%",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2825%2900614-3/abstract",
+      "locator": "Background：3年ITT .70 [.59,.83]；亚组为不同估计"
+    },
+    "retap": {
+      "title": "First-Line Tislelizumab Plus Chemotherapy for ESCC with PD-L1 Expression ≥1%: A Retrospective Analysis of RATIONALE-306",
+      "doi": "10.1007/s12325-025-03115-9",
+      "url": "https://link.springer.com/article/10.1007/s12325-025-03115-9",
+      "locator": "Results，主截点2022-02-28，TAP≥1% 230／248；论文与FDA说明书评分人群数分列"
+    },
+    "guide25": {
+      "title": "中国食管癌放射治疗指南（2025年版）",
+      "doi": "10.3760/cma.j.cn371439-20251228-00001",
+      "url": "https://gjzlx.sdfmu.edu.cn/CN/Y2026/V53/I1/1",
+      "publication": "《国际肿瘤学杂志》2026;53(1):1–15",
+      "locator": "正文印13页围绕姑息治疗/后续文字；延伸参考文献[168]（物理24页）；方案推荐非美国标签。",
+      "pdf_sha256": "b499d3c911c4f3044133b9eec8e5b9c79c88d9fade3f82fd3e67abfda1f80b34"
+    },
+    "guide24": {
+      "title": "中国食管癌放射治疗指南（2024年版）",
+      "doi": "10.3760/cma.j.cn371439-20250103-00002",
+      "url": "https://gjzlx.sdfmu.edu.cn/CN/Y2025/V52/I1/3",
+      "publication": "《国际肿瘤学杂志》2025;52(1):3–22",
+      "locator": "印12–13页姑息治疗；22页 [155]。",
+      "pdf_sha256": "f9fa1205f010597f990eb04f8df6445adf04137a05425cd8a4169cb8da41d0f5"
+    },
+    "nhsa": {
+      "title": "国家医保局2023年形式审查公示：公开企业申报药品信息",
+      "url": "https://www.nhsa.gov.cn/art/2023/8/18/art_152_11182.html",
+      "locator": "YPSN202300136-替雷利珠单抗注射液，‘信息摘要.ppt’，印6/物理6页；页脚引用 Xu 2023首报；此文件为企业公开申报。",
+      "pdf_sha256": "a0775b529ed5312c353a567a969fefe1a0ebbb6659faafa6cb49dd813a46699d"
+    },
+    "nhsa_policy": {
+      "title": "国家医保局：2023初步形式审查名单公示情况解读",
+      "url": "https://www.nhsa.gov.cn/art/2023/8/18/art_105_11183.html",
+      "locator": "一、二项区分企业申报、形式审查、目录决定"
+    },
+    "nhsa2026": {
+      "title": "国家医保局2026年目录支付范围问答（第一批）",
+      "url": "https://www.nhsa.gov.cn/art/2026/4/17/art_14_20234.html",
+      "locator": "问题一单列食管鳞癌一线适应证，另一区分企业2023材料"
+    },
+    "fda": {
+      "title": "Drugs@FDA，BLA 761380，Tevimbra",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761380",
+      "locator": "ORIG-1一线食管鳞癌批准信印1页及末尾电子签章，2025-03-03；正式审评的 306 ITT 与低PD-L1探索分列。"
+    },
+    "fdalabel": {
+      "title": "FDA提交／DailyMed正式处方标签，TEVIMBRA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08ef1e3e-496f-4b0b-94ee-fbba3cc1985a",
+      "locator": "2026-08-31版，§14.1 表11与上文；TAP≥1%及CPS≥1两个效力列；原始低表达探索用语"
+    },
+    "odac": {
+      "title": "FDA Oncologic Drugs Advisory Committee, 26 September 2024",
+      "url": "https://www.fda.gov/advisory-committees/advisory-committee-calendar/september-26-2024-meeting-oncologic-drugs-advisory-committee-meeting-announcement-09262024",
+      "locator": "PM FDA Briefing Document，§5.3；PD-L1阈值分预设与探索"
+    }
+  },
+  "rationale": {
+    "randomized": [
+      326,
+      323
+    ],
+    "treated": [
+      324,
+      321
+    ],
+    "primary_2022_02_28": {
+      "os": {
+        "medians": [
+          17.2,
+          10.6
+        ],
+        "hr": 0.66,
+        "CI": [
+          0.54,
+          0.8
+        ],
+        "events": [
+          196,
+          226
+        ]
+      },
+      "pfs": {
+        "medians": [
+          7.3,
+          5.6
+        ],
+        "hr": 0.62,
+        "CI": [
+          0.52,
+          0.75
+        ]
+      },
+      "orr_rounded": [
+        63.5,
+        42.4
+      ],
+      "orr_events": [
+        207,
+        137
+      ],
+      "tap_ge10_os": {
+        "hr": 0.62,
+        "CI": [
+          0.44,
+          0.87
+        ],
+        "one_sided_p": 0.0029
+      }
+    },
+    "early_2022_lba_os_medians": [
+      17.3,
+      10.6
+    ],
+    "china_2022_02_28": {
+      "randomized": [
+        182,
+        188
+      ],
+      "os": {
+        "medians": [
+          16.6,
+          11.2
+        ],
+        "hr": 0.69,
+        "CI": [
+          0.54,
+          0.89
+        ]
+      },
+      "pfs": {
+        "medians": [
+          8.3,
+          5.6
+        ],
+        "hr": 0.58,
+        "CI": [
+          0.45,
+          0.75
+        ]
+      },
+      "orr_rounded": [
+        64.8,
+        44.1
+      ]
+    },
+    "followup_2023_11_24": {
+      "min_calendar_followup_months": 36,
+      "os_hr": 0.7,
+      "os_medians": [
+        17.2,
+        10.6
+      ],
+      "os_events": [
+        250,
+        264
+      ],
+      "abstract_CI": [
+        0.59,
+        0.8
+      ],
+      "results_CI": [
+        0.59,
+        0.83
+      ],
+      "esmomeeting_CI": [
+        0.59,
+        0.83
+      ],
+      "pfs_hr": 0.6,
+      "pfs_CI": [
+        0.5,
+        0.72
+      ],
+      "tap_evaluable": 542,
+      "cps_evaluable": 537,
+      "caption_pfs_subgroups": [
+        "unstratified … as strata",
+        "unstratified … only including treatment"
+      ]
+    },
+    "fdalabel_2026": {
+      "tap_ge1": {
+        "counts": [
+          231,
+          250
+        ],
+        "hr": 0.66,
+        "CI": [
+          0.53,
+          0.82
+        ]
+      },
+      "cps_ge1": {
+        "counts": [
+          233,
+          247
+        ],
+        "hr": 0.65,
+        "CI": [
+          0.52,
+          0.81
+        ]
+      },
+      "tap_lt1": {
+        "hr": 1.34,
+        "CI": [
+          0.73,
+          2.46
+        ]
+      },
+      "cps_lt1": {
+        "hr": 1.52,
+        "CI": [
+          0.81,
+          2.84
+        ]
+      }
+    }
+  },
+  "domestic": {
+    "sample_sizes": [
+      60,
+      68
+    ],
+    "adeno_counts": [
+      4,
+      4
+    ],
+    "tnm_ii_iii_total": [
+      83,
+      45
+    ],
+    "selected_treatment_completers": true,
+    "kps_grid_values": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "kps": [
+      {
+        "arm": "常规",
+        "time": "治疗前",
+        "n": 60,
+        "mean": "71.22",
+        "sd": "2.15"
+      },
+      {
+        "arm": "常规",
+        "time": "治疗后",
+        "n": 60,
+        "mean": "74.47",
+        "sd": "2.50"
+      },
+      {
+        "arm": "单抗",
+        "time": "治疗前",
+        "n": 68,
+        "mean": "71.45",
+        "sd": "2.36"
+      },
+      {
+        "arm": "单抗",
+        "time": "治疗后",
+        "n": 68,
+        "mean": "80.11",
+        "sd": "2.43"
+      }
+    ],
+    "printed_recist": {
+      "pr_decrease_percent": 50,
+      "pr_confirmation_days_strictly_over": 30,
+      "pd_increase_percent_strictly_over": 25
+    },
+    "standard_recist": {
+      "pr_decrease_percent": 30,
+      "pd_increase_percent": 20,
+      "pd_abs_mm": 5
+    },
+    "ORR": {
+      "rows": [
+        {
+          "cr": 4,
+          "pr": 35,
+          "sd": 19,
+          "pd": 2
+        },
+        {
+          "cr": 10,
+          "pr": 49,
+          "sd": 9,
+          "pd": 0
+        }
+      ],
+      "printed_pearson": 8.42,
+      "printed_p": 0.004
+    },
+    "safety": {
+      "any": [
+        47,
+        51
+      ],
+      "grade3": [
+        6,
+        14
+      ]
+    },
+    "nhsa_blob": {
+      "os": {
+        "medians": [
+          17.2,
+          10.6
+        ],
+        "hr": 0.66,
+        "claimed_outcome": "疾病进展或死亡",
+        "relative_percent": 34
+      },
+      "pfs": {
+        "medians": [
+          7.3,
+          5.6
+        ],
+        "hr": 0.62,
+        "claimed_outcome": "疾病进展或死亡",
+        "relative_percent": 38
+      }
+    }
+  },
+  "prior": {
+    "terms": [
+      "NCT03783442",
+      "10.1016/S1470-2045(23)00108-0",
+      "10.1038/s41467-026-77327-0",
+      "10.3760/cma.j.cn371439-20250619-00004",
+      "YPSN202300136",
+      "71.22±2.15",
+      "0.59-0.80",
+      "0.59-0.83"
+    ],
+    "scope": "固定仓库全文近邻，PubPeer、Blacklight、MetaScience Observatory、原刊/Crossref/PubMed勘误公开索引。监管已披露低表达探索界，会议与数据库已公开正确区间或传播摘要；具名复核的是本文内区间、国内功能量表和应答定义、企业端点位置。"
+  }
+}

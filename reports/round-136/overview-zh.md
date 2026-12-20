@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文快速痴呆评分系统](qdrs-chinese-validation-lineage/report-zh.md) | 表2两域观察上限11、12，同行总分上限29；表5客观细微认知下降诊断区间复得48/129分母，对照方法40/127。 |
+| [RATIONALE‑306 食管鳞癌证据](rationale306-escc-evidence/report-zh.md) | 三年随访同版OS区间上限摘要.80、正文及图1a .83；国内引文所用缓解阈值与RECIST 1.1分离，表6四个KPS组均值超出标准计分格点。 |
 
 ## 证据边界
 
