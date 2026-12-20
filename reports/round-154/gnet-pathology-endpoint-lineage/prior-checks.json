@@ -1,0 +1,59 @@
+{
+  "checked_utc": "2026-12-20",
+  "repo": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "pin": "3d6eab5705b4b25541af518b27505b6a78304aeaf295961a183f81a65f592969",
+    "tree_entries_reported_by_planner": 7114,
+    "exact_paths_read": [
+      "reports/round-153/small-bowel-adenocarcinoma-denominator-lineage/report-zh.md",
+      "reports/round-150/gist-highrisk-summary-bounds/report-zh.md",
+      "reports/round-151/abdominal-imt-pathology-survival-bounds/report-zh.md",
+      "reports/round-124/gist-pathology-risk-rules/report-zh.md",
+      "reports/round-131/gastric-net-cohort-lineage/report-zh.md",
+      "reports/round-123/overview-zh.md",
+      "reports/round-145/chest-wall-chondrosarcoma-survival-budget/report-zh.md"
+    ],
+    "query": "Exact strings 10.2147/OTT.S275633, 10.1097/PAS.0b013e31824644ac, 10.1016/j.pathol.2018.05.001, R.20240712, 20221112-00950 and disease name in the quoted near-neighbour texts.",
+    "matches": 0,
+    "scope": "核实上述固定路径内的精确匹配结果。疾病/解剖近邻是独立项目；未作所有文本和附件逐份下载。"
+  },
+  "public_targets": [
+    "10.2147/OTT.S275633",
+    "10.16781/j.CN31-2187/R.20240712",
+    "10.1097/PAS.0b013e31824644ac"
+  ],
+  "public_indexes": [
+    {
+      "name": "Blacklight",
+      "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+      "coverage": "公开页面及精确DOI网站索引；页面元数据可读，未验证完整CSV名单"
+    },
+    {
+      "name": "Metascience Observatory",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "coverage": "公开项目页面、精确DOI网站索引；未验证完整CSV名单"
+    },
+    {
+      "name": "PubPeer",
+      "landing": "https://pubpeer.com/",
+      "coverage": "公开精确DOI与文本检索；相符质疑的公共索引记录0"
+    },
+    {
+      "name": "Retraction Watch",
+      "landing": "https://retractionwatch.com/",
+      "coverage": "公开精确DOI索引组合；相符通知的公共索引记录0"
+    }
+  ],
+  "public_queries": [
+    "分别用三个主 DOI 加 PubPeer、Blacklight、Metascience Observatory 或撤稿／更正关键词。",
+    "以OTT.S275633及表内43.6%/0.3%组合搜索独立质疑。",
+    "以中文期刊 DOI 加勘误／更正／撤稿。"
+  ],
+  "hits_explained": [
+    "搜索返回的原刊和卷目次用于定位。",
+    "Green 在正式方法已声明自Stockman母档的已发表资料，此为已知共享正控。",
+    "Zang 和 Kandler 明确引述 Li；本报告对分母、分级和换标签的复算与一般转引分开。"
+  ],
+  "limitations": "检索限公开索引和指定旧稿；缺完整名单核验与全库阳控。检索0不能解释为此前绝无核验。"
+}
