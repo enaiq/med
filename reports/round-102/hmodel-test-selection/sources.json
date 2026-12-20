@@ -1,0 +1,189 @@
+{
+  "doi": "10.1038/s41392-026-03051-2",
+  "pmcid": "PMC13639034",
+  "publication": "Signal Transduction and Targeted Therapy 2026;11:433",
+  "audit_date": "2026-12-20",
+  "source_commit": "bd1ce4de9bf0fd6cf687251e1f2c0a466c2a6dd2",
+  "journal": "https://www.nature.com/articles/s41392-026-03051-2",
+  "frozen_files": {
+    "PMC13639034.1.xml": {
+      "bytes": 33784,
+      "sha256": "ae51ed0bd870896448d10b35a636445c8e0a27095806f206ddd70226eee38f16",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13639034.1/PMC13639034.1.xml"
+    },
+    "morph_gene_aligned_full.py": {
+      "bytes": 10270,
+      "sha256": "d5a43c3dc9f3fe564f81d36533005041ba2c5526b647afe424595c713b86f5e1",
+      "url": "https://raw.githubusercontent.com/AI4Path-Lab/Hmodel/bd1ce4de9bf0fd6cf687251e1f2c0a466c2a6dd2/morph_gene_aligned_full.py"
+    },
+    "morph_gene_aligned_full3.py": {
+      "bytes": 13934,
+      "sha256": "be2cf0ba8f7c75806d9b20c7ce160f7869c73dfef4413abf35718c3c016e8f59",
+      "url": "https://raw.githubusercontent.com/AI4Path-Lab/Hmodel/bd1ce4de9bf0fd6cf687251e1f2c0a466c2a6dd2/morph_gene_aligned_full3.py"
+    },
+    "random3.py": {
+      "bytes": 25544,
+      "sha256": "ec279f97df3dd766ec10627a7d20572313463fcf745e943a85aebc0374049f76",
+      "url": "https://raw.githubusercontent.com/AI4Path-Lab/Hmodel/bd1ce4de9bf0fd6cf687251e1f2c0a466c2a6dd2/random3.py"
+    },
+    "ophanim.txt": {
+      "bytes": 1350,
+      "sha256": "50ed160fedc4bbc8e802f13614b6c8aee6e4fc61d73c9d97b6cbccc3b3ce905c",
+      "url": "https://raw.githubusercontent.com/AI4Path-Lab/Hmodel/bd1ce4de9bf0fd6cf687251e1f2c0a466c2a6dd2/ophanim.txt"
+    },
+    "random2.txt": {
+      "bytes": 1958,
+      "sha256": "688e334215de2bda4a3ea14f180218fab2ab8a8519317aa7e35bc7b6eda6bacf",
+      "url": "https://raw.githubusercontent.com/AI4Path-Lab/Hmodel/bd1ce4de9bf0fd6cf687251e1f2c0a466c2a6dd2/random2.txt"
+    },
+    "25ablation.csv": {
+      "bytes": 160,
+      "sha256": "8b844be92386185480c678b1eb979cea33ae9a3bbee9f2cd9b079a11cff3bf40",
+      "url": "https://raw.githubusercontent.com/AI4Path-Lab/Hmodel/bd1ce4de9bf0fd6cf687251e1f2c0a466c2a6dd2/25ablation.csv"
+    },
+    "module2genes.csv": {
+      "bytes": 312,
+      "sha256": "a168691e2d43133d646df1c2cd184493c64c3f41530c24d469f8a6aeaf09a9fb",
+      "url": "https://raw.githubusercontent.com/AI4Path-Lab/Hmodel/bd1ce4de9bf0fd6cf687251e1f2c0a466c2a6dd2/module2genes.csv"
+    },
+    "41392_2026_3051_MOESM1_ESM.docx": {
+      "bytes": 28081,
+      "sha256": "7777252d99db3cf0b88e5bf819d5f4ce452dc8ae0ffbf0be5f411176dab6e99c",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13639034.1/41392_2026_3051_MOESM1_ESM.docx"
+    }
+  },
+  "source_anchors": {
+    "random3.py": [
+      [
+        145,
+        195,
+        "Youden 策略按当前输入标签计算阈值；训练、测试共享同一函数。"
+      ],
+      [
+        219,
+        235,
+        "基因列表转样本分数，并读取同一输入拆分标签。"
+      ],
+      [
+        449,
+        495,
+        "全筛查样本矩阵先筛特征，随后建立五折。"
+      ],
+      [
+        521,
+        578,
+        "两阶段候选各在本折 TRAIN 搜索与拟边，再从 TEST 计算表现。"
+      ],
+      [
+        586,
+        654,
+        "测试层在折内选择及跨折全局迭代；日志输出同一测试的分数、阈值和指标。"
+      ],
+      [
+        665,
+        695,
+        "同一全局表复制入所有折的节点文件，每折只用训练样本拟边。"
+      ]
+    ],
+    "morph_gene_aligned_full.py": [
+      [
+        108,
+        123,
+        "读折版基因节点与边文件。"
+      ],
+      [
+        131,
+        137,
+        "注释标高但早版筛 low。"
+      ],
+      [
+        257,
+        274,
+        "按折加载相同文件名；头数参数为常量。"
+      ]
+    ],
+    "morph_gene_aligned_full3.py": [
+      [
+        93,
+        105,
+        "形态评估以固定0.5为默认预测阈值。"
+      ],
+      [
+        133,
+        148,
+        "从折版节点与边文件构造 L。"
+      ],
+      [
+        274,
+        276,
+        "形态输出与 L 原样相乘。"
+      ],
+      [
+        288,
+        315,
+        "high 与 low 各跑，训练/验证/测试分开读取，50 头。"
+      ],
+      [
+        348,
+        375,
+        "VAL 选轮并复制模型状态，再评 TEST。"
+      ]
+    ],
+    "random2.txt": [
+      [
+        14,
+        32,
+        "命令把 random3.py、200候选、3000采样、1337及Classical为阳性列为默认。"
+      ]
+    ],
+    "paper": [
+      "正文第2段，转录组阶段；第3–6段，形态、配对及信心子组。",
+      "补件 Data Acquisition and Ground Truth Definition；Hierarchical Gene Sampling Workflow→Stage 3；Graph-Constrained Morphological Modeling。"
+    ]
+  },
+  "cohort": {
+    "rna_total": 797,
+    "TCGA": 180,
+    "PANCAN": 617,
+    "high_reference": 188,
+    "paired_high": [
+      96,
+      80
+    ],
+    "paired_low": [
+      115,
+      246
+    ]
+  },
+  "paired_high_headline": [
+    {
+      "label": "original",
+      "auc": ".817",
+      "acc": ".778",
+      "sen": ".813",
+      "spe": ".738",
+      "bacc": ".775"
+    },
+    {
+      "label": "expanded",
+      "auc": ".784",
+      "acc": ".682",
+      "sen": ".813",
+      "spe": ".525",
+      "bacc": ".669"
+    },
+    {
+      "label": "compact",
+      "auc": ".823",
+      "acc": ".756",
+      "sen": ".771",
+      "spe": ".738",
+      "bacc": ".754"
+    }
+  ],
+  "published_paired_Q_P": {
+    "acc": ".0027",
+    "spe": "<.001",
+    "sen": ".449"
+  }
+}
