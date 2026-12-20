@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "chen_stratified": {
+    "locator": "Table 3, five-year rates (percentage points); widths transcribed as printed",
+    "window": "2011-01–2019-12",
+    "n": 32,
+    "follow_up_months": {
+      "mean": 47,
+      "range": [
+        33,
+        91
+      ]
+    },
+    "summary_os_pfs": [
+      57.3,
+      68.7
+    ],
+    "guards": {
+      "cohort_risk_n_from_table1": [
+        7,
+        9,
+        10,
+        6
+      ],
+      "f_printed": [
+        120.734,
+        155.039
+      ]
+    },
+    "table3": [
+      {
+        "label": "low",
+        "n": 7,
+        "os": 90.6,
+        "pfs": 77.5,
+        "plus_minus": [
+          13.5,
+          8.7
+        ]
+      },
+      {
+        "label": "standard",
+        "n": 9,
+        "os": 78.5,
+        "pfs": 62.8,
+        "plus_minus": [
+          9.8,
+          8.2
+        ]
+      },
+      {
+        "label": "high",
+        "n": 10,
+        "os": 41.3,
+        "pfs": 28.4,
+        "plus_minus": [
+          9.6,
+          7.4
+        ]
+      },
+      {
+        "label": "very high",
+        "n": 6,
+        "os": 21.6,
+        "pfs": 16.8,
+        "plus_minus": [
+          6.7,
+          6.9
+        ]
+      }
+    ],
+    "group4_low_table1": {
+      "metastasis": "M0",
+      "chr11": "loss",
+      "chr17": "loss",
+      "cited_original_chr11": "whole-chromosome loss",
+      "cited_original_chr17": "whole-chromosome gain"
+    }
+  },
+  "chen_individualized": {
+    "window": "2011-01–2019-12",
+    "n": 32,
+    "follow_up_months": {
+      "range": [
+        6,
+        84
+      ]
+    },
+    "overall_3y_5y_os": [
+      96.9,
+      84.4
+    ],
+    "table3": [
+      {
+        "name": "resection",
+        "cells": [
+          [
+            8,
+            1,
+            0
+          ],
+          [
+            10,
+            1,
+            1
+          ],
+          [
+            6,
+            3,
+            2
+          ]
+        ],
+        "chi2": 3.794,
+        "p": 0.475
+      }
+    ],
+    "table4": [
+      {
+        "name": "treatment_3y",
+        "n": [
+          3,
+          7,
+          22
+        ],
+        "alive": [
+          2,
+          7,
+          22
+        ],
+        "chi2": 5.384,
+        "p": 0.094
+      },
+      {
+        "name": "treatment_5y",
+        "n": [
+          3,
+          7,
+          22
+        ],
+        "alive": [
+          0,
+          6,
+          21
+        ],
+        "chi2": 12.059,
+        "p": 0.002
+      },
+      {
+        "name": "risk_3y",
+        "n": [
+          9,
+          12,
+          11
+        ],
+        "alive": [
+          9,
+          12,
+          10
+        ],
+        "chi2": 1.841,
+        "p": 0.625
+      },
+      {
+        "name": "risk_5y",
+        "n": [
+          9,
+          12,
+          11
+        ],
+        "alive": [
+          9,
+          11,
+          7
+        ],
+        "chi2": 4.62,
+        "p": 0.056
+      }
+    ]
+  },
+  "liu_frontiers_new_fields": {
+    "base": [
+      {
+        "name": "sex",
+        "data": [
+          [
+            32,
+            71,
+            16,
+            134
+          ],
+          [
+            31,
+            35,
+            11,
+            51
+          ]
+        ],
+        "p": ".014"
+      },
+      {
+        "name": "resection",
+        "data": [
+          [
+            54,
+            78,
+            20,
+            135
+          ],
+          [
+            8,
+            26,
+            6,
+            46
+          ],
+          [
+            1,
+            2,
+            1,
+            4
+          ]
+        ],
+        "p": ".562"
+      },
+      {
+        "name": "M_stage",
+        "data": [
+          [
+            58,
+            74,
+            17,
+            117
+          ],
+          [
+            5,
+            32,
+            10,
+            68
+          ]
+        ],
+        "p": "<.001"
+      },
+      {
+        "name": "histology",
+        "data": [
+          [
+            56,
+            22,
+            16,
+            152
+          ],
+          [
+            6,
+            78,
+            3,
+            17
+          ],
+          [
+            1,
+            6,
+            8,
+            16
+          ]
+        ],
+        "p": "<.001"
+      },
+      {
+        "name": "risk",
+        "data": [
+          [
+            58,
+            73,
+            17,
+            117
+          ],
+          [
+            5,
+            33,
+            10,
+            68
+          ]
+        ],
+        "p": "<.001"
+      }
+    ],
+    "recurrent_multivariable_table": {
+      "9q_loss": [
+        "1.567",
+        "1.034",
+        "2.375",
+        ".034"
+      ],
+      "12p_gain": [
+        "3.028",
+        "1.621",
+        "5.658",
+        ".001"
+      ]
+    },
+    "recurrent_multivariable_text": {
+      "9q_loss": [
+        "3.028",
+        "1.621",
+        "5.658"
+      ],
+      "12p_gain": [
+        "1.567",
+        "1.034",
+        "2.375"
+      ]
+    },
+    "chr6p_table2_1": {
+      "uni": [
+        ".537",
+        ".371",
+        ".883",
+        ".012"
+      ],
+      "multi": [
+        ".573",
+        ".357",
+        ".922",
+        ".022"
+      ]
+    },
+    "cited_pnet4": {
+      "cited_in_discussion": 21,
+      "matching_bib": 14,
+      "trial_n": 340,
+      "followup": 4.8,
+      "selected_efs": [
+        82,
+        2
+      ],
+      "arms_efs": [
+        [
+          77,
+          4
+        ],
+        [
+          78,
+          4
+        ]
+      ]
+    },
+    "cited_jakacki": {
+      "cited_in_discussion": 23,
+      "named": "Jakacki",
+      "actual_bib": "Gajjar/SJMB03",
+      "eligible_n": 161,
+      "rates_original": [
+        [
+          82,
+          71
+        ],
+        [
+          68,
+          59
+        ]
+      ],
+      "rates_reused_as_ranges": [
+        [
+          68,
+          82
+        ],
+        [
+          59,
+          71
+        ]
+      ]
+    }
+  }
+}
