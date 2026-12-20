@@ -1,0 +1,169 @@
+{
+  "cancer_hospital_2023": {
+    "LNM_pct": 17.283950617284,
+    "RC_or_LNM_pct": 20.987654320988,
+    "RC_pct": 7.407407407407,
+    "both_pct": 3.703703703704
+  },
+  "china_crc_2023_edition_literal_thresholds": {
+    "1000": {
+      "early_local_treatment_text_lists_this_depth_feature": true,
+      "flat_text_near_threshold_qualifies_as_shallow": true
+    },
+    "1001": {
+      "early_local_treatment_text_lists_this_depth_feature": true,
+      "flat_text_near_threshold_qualifies_as_shallow": false
+    },
+    "999": {
+      "early_local_treatment_text_lists_this_depth_feature": false,
+      "flat_text_near_threshold_qualifies_as_shallow": true
+    }
+  },
+  "oh_2026": {
+    "LNM_low_high_group_count_lnm_and_n": [
+      [
+        13,
+        304
+      ],
+      [
+        27,
+        213
+      ]
+    ],
+    "RC_or_LNM_union_count_bounds_from_four_groups": [
+      45,
+      59
+    ],
+    "group_sums_RC_LNM_n": [
+      19,
+      40,
+      517
+    ],
+    "infimum_increase_percentage_points_at_n_cap_full_and_high": [
+      0.1416827853,
+      0.343896713615
+    ],
+    "joint_groups_RC_LNM_n": {
+      "A": [
+        0,
+        13,
+        281
+      ],
+      "B": [
+        0,
+        13,
+        141
+      ],
+      "C": [
+        4,
+        0,
+        23
+      ],
+      "D": [
+        15,
+        14,
+        72
+      ]
+    },
+    "score_3_exactly_pct": 26.666666666667,
+    "score_3_or_4_lnm_pct": 29.032258064516,
+    "score_groups_point_rounding_solutions_count_lnm_and_n": [
+      [
+        1,
+        45
+      ],
+      [
+        12,
+        259
+      ],
+      [
+        18,
+        182
+      ],
+      [
+        8,
+        30
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "wang_2024": {
+    "absolute_drop_among_actual_nonLNM_percentage_points": 48.888888888889,
+    "false_high_label_counts_guidelines_then_model": [
+      210,
+      100
+    ],
+    "false_high_rates_among_actual_nonLNM_pct": [
+      93.333333333333,
+      44.444444444444
+    ],
+    "guideline_high_observed_lnm_not_lnm_pct": [
+      9.090909090909,
+      90.909090909091
+    ],
+    "net_fewer_high_labels_over_original_guideline_high_pct": 47.619047619048,
+    "printed_guideline_rate_implied_numerators_at_n231": [
+      [
+        22
+      ],
+      [
+        209
+      ]
+    ],
+    "relative_drop_from_guideline_false_high_pct": 52.380952380952,
+    "threshold_classifiers": {
+      "guideline": {
+        "TP_FP_FN_TN": [
+          21,
+          210,
+          2,
+          15
+        ],
+        "accuracy_pct": 14.516129032258,
+        "binary_score_auc_if_equal_to_point": 0.489855072464,
+        "high_label_fraction_pct": 93.145161290323,
+        "lnm_fraction_with_low_label_pct": 11.764705882353,
+        "negative_predictive_value_pct": 88.235294117647,
+        "positive_predictive_value_pct": 9.090909090909,
+        "sensitivity_pct": 91.304347826087,
+        "specificity_pct": 6.666666666667
+      },
+      "guideline_combination": {
+        "TP_FP_FN_TN": [
+          13,
+          33,
+          10,
+          192
+        ],
+        "accuracy_pct": 82.661290322581,
+        "binary_score_auc_if_equal_to_point": 0.709275362319,
+        "high_label_fraction_pct": 18.548387096774,
+        "lnm_fraction_with_low_label_pct": 4.950495049505,
+        "negative_predictive_value_pct": 95.049504950495,
+        "positive_predictive_value_pct": 28.260869565217,
+        "sensitivity_pct": 56.521739130435,
+        "specificity_pct": 85.333333333333
+      },
+      "wang_model": {
+        "TP_FP_FN_TN": [
+          21,
+          100,
+          2,
+          125
+        ],
+        "accuracy_pct": 58.870967741935,
+        "binary_score_auc_if_equal_to_point": 0.734299516908,
+        "high_label_fraction_pct": 48.790322580645,
+        "lnm_fraction_with_low_label_pct": 1.574803149606,
+        "negative_predictive_value_pct": 98.425196850394,
+        "positive_predictive_value_pct": 17.355371900826,
+        "sensitivity_pct": 91.304347826087,
+        "specificity_pct": 55.555555555556
+      }
+    }
+  },
+  "zwager_2022_raw_isolated_dsi_proportion_pct": 2.61780104712
+}

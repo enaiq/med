@@ -1,0 +1,379 @@
+{
+  "baseline": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "0fcccc71aca99da109c7eecefbb685cb3ac5d47db3a778ab7f15c0b5fa778918",
+    "tree_paths": 7599,
+    "truncated": false,
+    "exact_neighbours": [
+      "reports/round-103/cutaneous-melanoma-endpoint-lineage/report-zh.md",
+      "reports/round-110/melanoma-validation-lineage/report-zh.md",
+      "reports/round-123/vaginal-melanoma-evidence/report-zh.md",
+      "reports/round-127/sinonasal-melanoma-systemic-evidence/report-zh.md",
+      "reports/round-133/cscc-immunotherapy-evidence/report-zh.md",
+      "reports/round-134/merkel-immunotherapy-evidence/report-zh.md",
+      "reports/round-147/melanoma-early-death-validation-lineage/report-zh.md",
+      "reports/round-154/lifileucel-melanoma-evidence-lineage/report-zh.md",
+      "reports/round-162/melanoma-adjuvant-approval-endpoints/report-zh.md",
+      "reports/round-25/acral-melanoma-provenance/report-zh.md",
+      "reports/round-35/uveal-lineage/report-zh.md",
+      "reports/round-39/melanoma-external-replication-and-cox-audit/report-zh.md",
+      "reports/round-68/melanoma-clnd/report-zh.md",
+      "reports/round-70/cptac-melanoma-slide-lineage/report-zh.md",
+      "reports/round-76/merkel-pathology/report-zh.md"
+    ],
+    "reroute": "Prior R83 included renal PROSPER primary chain; renal material excluded from this audit. R35 covered uveal and choroidal pathological cohorts, not the active trial.",
+    "prior_queries": [
+      "IMCgp100-202 NCT03070392 NEJMoa2103485",
+      "NEJMoa2304753 10.1016/j.annonc.2026.05.695",
+      "10.1016/j.annonc.2023.11.013 59% pembrolizumab 60%",
+      "10.1080/21645515.2026.2675068 120 (82%)",
+      "JCO.23.00836 GEM-1402 26.4% 38.3",
+      "publisher corrections and indexes including PubPeer, Retraction Watch, Blacklight, and Metascience"
+    ]
+  },
+  "sources": {
+    "nathan": {
+      "doi": "10.1056/NEJMoa2103485",
+      "landing": "https://www.nejm.org/doi/10.1056/NEJMoa2103485",
+      "location": "NEJM 2021;385:1196–1206. Abstract, Methods, Results, initial endpoint 13 Oct 2020."
+    },
+    "bj_2021": {
+      "landing": "https://bjcancer.org/Html/News/Articles/14100.html",
+      "location": "北京大学肿瘤医院《全球肿瘤快讯》，2021-11-01，Methods/Results 段；引 NEJM 2021"
+    },
+    "bj_2024": {
+      "landing": "https://www.bjcancer.org.cn/Html/News/Articles/18062.html",
+      "location": "北京大学肿瘤医院《全球肿瘤快讯》，2024-02-04，正文第2和第4段；公开呈现约L217和L222；引Ann Oncol 2023-12-02在线版"
+    },
+    "china_journal": {
+      "doi": "10.13345/j.cjb.230295",
+      "landing": "https://wsws.ijournals.cn/html/cjbcn/2023/10/gc23104004.htm",
+      "location": "《生物工程学报》2023，临床试验NCT03070392一句，ref. 83；仅核临床聚合。"
+    },
+    "piulats_mai": {
+      "doi": "10.1016/j.annonc.2023.11.013",
+      "landing": "https://www.sciencedirect.com/science/article/pii/S0923753423051001",
+      "abstract": "https://pubmed.ncbi.nlm.nih.gov/38048850/",
+      "location": "Ann Oncol 2024;35:317–326, online 2023-12-02; abstract Background, text Introduction, Results Tables 2–3 and caption/Results by treatment; numeric body fields come from publisher's public index."
+    },
+    "early_abstract": {
+      "landing": "https://www.annalsofoncology.org/article/S0923-7534%2822%2902800-9/fulltext",
+      "location": "Ann Oncol 2022 meeting abstract 823P, Background."
+    },
+    "fda": {
+      "id": "BLA 761228",
+      "landing": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761228",
+      "location": "Multidisciplinary Assessment, Table 7, printed p.51, physical p.52; patient enrollment/treatment columns."
+    },
+    "canada": {
+      "landing": "https://www.ncbi.nlm.nih.gov/books/NBK596613/",
+      "location": "Public Canadian Clinical Review, Table 17, first and updated 2020-10-13 and 2021-08-12 cuts."
+    },
+    "hassel": {
+      "doi": "10.1056/NEJMoa2304753",
+      "landing": "https://www.nejm.org/doi/10.1056/NEJMoa2304753",
+      "location": "NEJM 2023;389:2256–2266, public original abstract and indexed Results, 3-year follow-up."
+    },
+    "piperno": {
+      "doi": "10.1016/j.annonc.2026.05.695",
+      "landing": "https://www.annalsofoncology.org/article/S0923-7534%2826%2900879-3/fulltext",
+      "abstract": "https://pubmed.ncbi.nlm.nih.gov/42162665/",
+      "location": "Ann Oncol 2026;37(9):1266–1277. Results/Patients and treatment, Overall Survival, cutoff 2025-07-02."
+    },
+    "hvi": {
+      "doi": "10.1080/21645515.2026.2675068",
+      "landing": "https://www.tandfonline.com/doi/full/10.1080/21645515.2026.2675068",
+      "location": "Human Vaccines & Immunotherapeutics 2026, published online 2026-05-20, paragraph describing phase III Study 202."
+    },
+    "gem_primary": {
+      "doi": "10.1200/JCO.20.00550",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/33417511/",
+      "journal_publisher_note": "https://ascopubs.org/doi/10.1200/JCO.20.00550",
+      "location": "J Clin Oncol 2021;39:586–598, original abstract's 12-month endpoint; publisher note on author affiliation."
+    },
+    "gem_editorial": {
+      "doi": "10.1200/JCO.23.00836",
+      "landing": "https://ascopubs.org/doi/10.1200/JCO.23.00836",
+      "location": "J Clin Oncol 2023;41:3895–3898, publisher's public indexed text mentioning GEM-1402; subsequent direct full-text access unavailable."
+    },
+    "dk_gem": {
+      "landing": "https://medicinraadet.dk/anbefalinger-og-vejledninger/laegemidler-og-indikationsudvidelser/revurderinger/tebentafusp-kimmtrak-uvealt-metastatisk-melanom",
+      "location": "Danish Medicine Council public assessment appendix, sponsor dossier Version 2.0, §6.1.5 ‘Efficacy – results per GEM-1402,’ physical PDF page 49."
+    }
+  },
+  "study202": {
+    "trial": "NCT03070392",
+    "name": "IMCgp100-202",
+    "setting": "First-line metastatic uveal melanoma, positive HLA-A*02:01 clinical population; two randomized arms, three eligible monotherapy choices in investigator-choice control.",
+    "randomized": [
+      252,
+      126
+    ],
+    "treated": [
+      245,
+      111
+    ],
+    "control_fda_order": [
+      "pembrolizumab",
+      "ipilimumab",
+      "dacarbazine"
+    ],
+    "control_fda_randomized": [
+      103,
+      16,
+      7
+    ],
+    "control_fda_treated": [
+      91,
+      13,
+      7
+    ],
+    "hvi_display": {
+      "label": "received",
+      "arm_total": 126,
+      "n": [
+        120,
+        16,
+        7
+      ],
+      "pct": [
+        "82",
+        "13",
+        "6"
+      ]
+    },
+    "five_year_wording": {
+      "label": "received",
+      "n": [
+        103,
+        16,
+        7
+      ]
+    },
+    "versions": {
+      "initial": {
+        "cutoff": "2020-10-13",
+        "median_OS_months": [
+          "21.7",
+          "16.0"
+        ],
+        "OS_HR": [
+          "0.51",
+          "0.37",
+          "0.71"
+        ],
+        "OS_12mo_NEJM_pct": [
+          "73",
+          "59"
+        ],
+        "OS_12mo_Canada_pct": [
+          "73.2",
+          "58.5"
+        ]
+      },
+      "exploratory_update": {
+        "cutoff": "2021-08-12",
+        "median_OS_months": [
+          "21.7",
+          "16.7"
+        ],
+        "OS_HR": [
+          "0.58",
+          "0.44",
+          "0.77"
+        ],
+        "OS_12mo_Canada_pct": [
+          "73.0",
+          "59.1"
+        ]
+      },
+      "three_year": {
+        "OS_HR": [
+          "0.68",
+          "0.54",
+          "0.87"
+        ],
+        "OS_at_year_pct": [
+          "27",
+          "18"
+        ],
+        "median_OS_months": [
+          "21.6",
+          "16.9"
+        ],
+        "control_crossover": 16
+      },
+      "five_year": {
+        "cutoff": "2025-07-02",
+        "minimum_time_opportunity_months": 60,
+        "OS_HR": [
+          "0.67",
+          "0.54",
+          "0.85"
+        ],
+        "OS_at_year_pct": [
+          "16",
+          "8"
+        ],
+        "median_OS_months": [
+          "21.6",
+          "16.9"
+        ],
+        "control_crossover": 16
+      }
+    }
+  },
+  "domestic": {
+    "BJ2024": {
+      "arm_1year": [
+        "tebentafusp",
+        "pembrolizumab"
+      ],
+      "OS_pct": [
+        "73",
+        "59"
+      ],
+      "prior_clause_researcher_choice": true,
+      "weighted_teb_vs_NI_OS_pct": [
+        "73",
+        "50"
+      ]
+    },
+    "BJ2021": {
+      "arm_1year": [
+        "tebentafusp",
+        "investigator choice"
+      ],
+      "OS_pct": [
+        "73",
+        "59"
+      ]
+    },
+    "CN2023": {
+      "arm_1year": [
+        "tebentafusp",
+        "investigator choice"
+      ],
+      "OS_pct": [
+        "73",
+        "59"
+      ]
+    }
+  },
+  "indirect": {
+    "trial_1": "NCT03070392",
+    "trial_2": "NCT02626962",
+    "GEM_source_n": 52,
+    "abstract_labels_1year": [
+      "tebentafusp",
+      "pembrolizumab"
+    ],
+    "abstract_OS_pct": [
+      "73",
+      "59"
+    ],
+    "intro_labels_1year": [
+      "tebentafusp",
+      "investigator choice"
+    ],
+    "intro_OS_pct": [
+      "73",
+      "59"
+    ],
+    "location_order": [
+      "extrahepatic only",
+      "hepatic only",
+      "both"
+    ],
+    "table2": {
+      "index_label": "tebentafusp vs nivolumab plus ipilimumab, complete-case ATT",
+      "observed": [
+        240,
+        45
+      ],
+      "target_observed_locations": [
+        9,
+        123,
+        108
+      ],
+      "external_observed_locations": [
+        10,
+        20,
+        15
+      ],
+      "external_weighted_locations": [
+        "8.5",
+        "124.0",
+        "109.4"
+      ],
+      "OS_12mo_pct": [
+        "73",
+        "50"
+      ],
+      "HR": [
+        "0.52",
+        "0.35",
+        "0.78"
+      ]
+    },
+    "table3": {
+      "index_label": "pembrolizumab vs nivolumab plus ipilimumab, complete-case ATT",
+      "observed": [
+        95,
+        45
+      ],
+      "target_observed_locations": [
+        8,
+        44,
+        43
+      ],
+      "external_observed_locations": [
+        10,
+        20,
+        15
+      ],
+      "external_weighted_locations": [
+        "8.1",
+        "44.1",
+        "45.4"
+      ],
+      "external_reported_weight_sum": "97.7",
+      "OS_12mo_pct": [
+        "60",
+        "52"
+      ],
+      "HR": [
+        "0.72",
+        "0.50",
+        "1.06"
+      ]
+    },
+    "bounds": "GEM observations are subsets of one original trial; matched membership and individual weights were not observed. The ESS bound assumes the published location rows partition the same weighted external cohort. The pembro set bound assumes identical randomized/intended-drug universe and stable treated classification."
+  },
+  "gem": {
+    "trial": "NCT02626962",
+    "n": 52,
+    "primary_12mo": {
+      "point": "51.9",
+      "CI": [
+        "38.3",
+        "65.5"
+      ]
+    },
+    "editorial_24mo": {
+      "point": "26.4",
+      "CI": [
+        "38.3",
+        "65.5"
+      ]
+    },
+    "danish_public_sponsor_24mo": {
+      "point": "26.4",
+      "CI": [
+        "14.2",
+        "38.6"
+      ]
+    }
+  }
+}
