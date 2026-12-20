@@ -1,0 +1,330 @@
+{
+  "Deng": {
+    "biopsy_fisher_positive_control": 0.0034138655462184874,
+    "pairs": {
+      "CT_ultrasound": {
+        "independent_rows_naive_Pearson_chi2": 43.58068885448916,
+        "independent_rows_naive_Pearson_p": 4.0683390854598756e-11,
+        "max_p_exact": 0.0007607317898791614,
+        "max_p_exact_rational": "76403053414628794320026676645639533533027604372677487135/100433627766186892221372630771322662657637687111424552206336",
+        "min_p_exact": 2.0194839173657902e-28,
+        "min_p_exact_rational": "1/4951760157141521099596496896",
+        "overlap_bounds": [
+          209,
+          228
+        ],
+        "paired_A_minus_B_correct_counts": [
+          49,
+          93
+        ],
+        "possible_distinct_discordant_pairs": 3230
+      },
+      "MRI_CT": {
+        "independent_rows_naive_Pearson_chi2": 3.8897687959426195,
+        "independent_rows_naive_Pearson_p": 0.0485811110185928,
+        "max_p_exact": 1.0,
+        "max_p_exact_rational": "1",
+        "min_p_exact": 4.336808689942018e-19,
+        "min_p_exact_rational": "1/2305843009213693952",
+        "overlap_bounds": [
+          144,
+          169
+        ],
+        "paired_A_minus_B_correct_counts": [
+          -45,
+          62
+        ],
+        "possible_distinct_discordant_pairs": 3608
+      },
+      "MRI_ultrasound": {
+        "independent_rows_naive_Pearson_chi2": 62.92690015270184,
+        "independent_rows_naive_Pearson_p": 2.145222798445834e-15,
+        "max_p_exact": 0.015864496824406372,
+        "max_p_exact_rational": "164746354047201920336867250649715/10384593717069655257060992658440192",
+        "min_p_exact": 9.4039548065783e-38,
+        "min_p_exact_rational": "1/10633823966279326983230456482242756608",
+        "overlap_bounds": [
+          150,
+          169
+        ],
+        "paired_A_minus_B_correct_counts": [
+          27,
+          124
+        ],
+        "possible_distinct_discordant_pairs": 3473
+      }
+    },
+    "parent_n": 253
+  },
+  "Pei": {
+    "SEER_before_after_synchronous_exclusions": [
+      471,
+      455
+    ],
+    "SEER_reported_events": 5,
+    "external_n_and_reported_events": [
+      124,
+      4
+    ],
+    "reported_T_label_and_retests": {
+      "age": {
+        "difference": 3.8900000000000006,
+        "pooled_t": 0.5676322379884934,
+        "pooled_two_sided_p": 0.5705659173662779,
+        "printed_T": 3.88,
+        "welch_df": 4.069253251348861,
+        "welch_t": 0.5012185220157027,
+        "welch_two_sided_p": 0.6421202287805886
+      },
+      "tumor_size_mm": {
+        "difference": 55.769999999999996,
+        "pooled_t": 3.2685880737240116,
+        "pooled_two_sided_p": 0.00116313557268818,
+        "printed_T": 55.767,
+        "welch_df": 4.036190194546888,
+        "welch_t": 2.1035506330671385,
+        "welch_two_sided_p": 0.10261752100960543
+      }
+    },
+    "training_external_C_indices": [
+      0.782,
+      0.865
+    ],
+    "two_proportion_rechecks": {
+      "SEER_Asian": [
+        12.57,
+        12.747252747252746
+      ],
+      "SEER_no_recurrence": [
+        98.51,
+        98.9010989010989
+      ]
+    },
+    "univariate_logit_full_margins": {
+      "chemoradiotherapy": {
+        "compatible_count_tables": 6,
+        "exposed_total": 12,
+        "finite_positive_support": [
+          9.977272727272727,
+          29.333333333333332,
+          73.5,
+          221.0
+        ],
+        "matching_finite_models": [
+          {
+            "CI": [
+              1.0291665159979608,
+              96.72484435412527
+            ],
+            "OR": 9.977272727272727,
+            "wald_p": 0.047166048279946804
+          }
+        ],
+        "printed_OR": 9.98
+      },
+      "lymph_node_surgery": {
+        "compatible_count_tables": 6,
+        "exposed_total": 376,
+        "finite_positive_support": [
+          0.05,
+          0.1354723707664884,
+          0.3096514745308311,
+          0.8387096774193549
+        ],
+        "matching_finite_models": [],
+        "printed_OR": 0.893
+      },
+      "male": {
+        "compatible_count_tables": 6,
+        "exposed_total": 62,
+        "finite_positive_support": [
+          1.5942622950819672,
+          4.333333333333333,
+          9.940677966101696,
+          27.03448275862069
+        ],
+        "matching_finite_models": [],
+        "printed_OR": 2.78
+      },
+      "pancreatic_site": {
+        "compatible_count_tables": 5,
+        "exposed_total": 451,
+        "finite_positive_support": [
+          0.0014847809948032665,
+          0.006696428571428571,
+          0.026845637583892617
+        ],
+        "matching_finite_models": [],
+        "printed_OR": 0.19
+      },
+      "positive_regional_nodes": {
+        "compatible_count_tables": 6,
+        "exposed_total": 14,
+        "finite_positive_support": [
+          8.403846153846153,
+          24.333333333333332,
+          59.86363636363637,
+          176.0
+        ],
+        "matching_finite_models": [
+          {
+            "CI": [
+              3.7171399490383767,
+              159.29212223077317
+            ],
+            "OR": 24.333333333333332,
+            "wald_p": 0.000869609239884429
+          }
+        ],
+        "printed_OR": 24.33
+      }
+    }
+  },
+  "Song": {
+    "patients_lesions": [
+      103,
+      104
+    ],
+    "printed_age_counts": [
+      27,
+      77
+    ],
+    "reproduced_age_columns": {
+      "calcification": {
+        "Pearson_chi2": 0.18911022273353348,
+        "Pearson_p": 0.6636582053432011,
+        "counts": [
+          [
+            12,
+            25
+          ],
+          [
+            19,
+            48
+          ]
+        ],
+        "printed_chi2": 0.189,
+        "row_sum": [
+          37,
+          67
+        ]
+      },
+      "cystic_degeneration": {
+        "Pearson_chi2": 12.871759140415858,
+        "Pearson_p": 0.0003335778978013171,
+        "counts": [
+          [
+            7,
+            30
+          ],
+          [
+            37,
+            30
+          ]
+        ],
+        "printed_chi2": 12.872,
+        "row_sum": [
+          37,
+          67
+        ]
+      },
+      "diameter": {
+        "Pearson_chi2": 2.518192819685357,
+        "Pearson_p": 0.11253949101886868,
+        "counts": [
+          [
+            19,
+            18
+          ],
+          [
+            45,
+            22
+          ]
+        ],
+        "printed_chi2": 2.518,
+        "row_sum": [
+          37,
+          67
+        ]
+      },
+      "hemorrhage": {
+        "Pearson_chi2": 14.955862719970128,
+        "Pearson_p": 0.00011005556480534845,
+        "counts": [
+          [
+            6,
+            31
+          ],
+          [
+            37,
+            30
+          ]
+        ],
+        "printed_chi2": 14.956,
+        "row_sum": [
+          37,
+          67
+        ]
+      },
+      "location": {
+        "Pearson_chi2": 5.491740617812386,
+        "Pearson_p": 0.06419240940096524,
+        "counts": [
+          [
+            10,
+            12,
+            15
+          ],
+          [
+            26,
+            9,
+            32
+          ]
+        ],
+        "printed_chi2": 5.492,
+        "row_sum": [
+          37,
+          67
+        ]
+      },
+      "pseudocapsule": {
+        "Pearson_chi2": 0.5907090827317282,
+        "Pearson_p": 0.4421450517526981,
+        "counts": [
+          [
+            25,
+            12
+          ],
+          [
+            50,
+            17
+          ]
+        ],
+        "printed_chi2": 0.591,
+        "row_sum": [
+          37,
+          67
+        ]
+      },
+      "shape": {
+        "Pearson_chi2": 3.0649572349767027,
+        "Pearson_p": 0.07999726744817397,
+        "counts": [
+          [
+            30,
+            7
+          ],
+          [
+            62,
+            5
+          ]
+        ],
+        "printed_chi2": 3.065,
+        "row_sum": [
+          37,
+          67
+        ]
+      }
+    }
+  }
+}
