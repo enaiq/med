@@ -8,6 +8,7 @@
 | [直肠癌 MRI 淋巴结模型：图版与验证](rectal-mri-node-validation/REPORT.md) | 同称验证集的图5C/6C分别有13和12根阳性柱；原刊 Dice 标准差 .743 超过普通 Dice 的理论上界。 |
 | [GlaS/CRAG：结直肠腺体分割重复图版](glas-crag/report-zh.md) | 国内原刊同一组28格图分别标为 GlaS 和 CRAG；逐格配准最低 .933，同列错行对照最高 .552。 |
 | [前列腺癌：三联治疗指南引文与分析人群](mhspc-phase3-lineage/report-zh.md) | 2025共识把 TITAN 的三项总生存数字列在 ARASENS；2026指南将 PEACE-1 全试验结果放入三联比较。 |
+| [肝血管肉瘤：诊断特异度与生存、转移分母](pha-lineage/report-zh.md) | 引文把均值12.1个月列作中位数，并把143名有转移记录者写成转移者；原引文确认45名远处转移。 |
 
 ## 证据边界
 
