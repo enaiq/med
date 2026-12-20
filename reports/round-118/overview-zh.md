@@ -10,6 +10,7 @@
 | [宣武帕金森病认知量表：回忆条目与 ROC](xuanwu-pd-mci-scale-provenance/report-zh.md) | 回忆数字跨条目、常模 84/88 格复得，ROC 分母另有 28／61 指纹。 |
 | [滤泡性淋巴瘤：PRIMA 与 RELEVANCE](prima-relevance-endpoints/report-zh.md) | 44.6% 来自复合事件频数的补比；外部基准重建得到不同尾概率。 |
 | [补核：RELEVANCE 再分析的登记和人群](prima-relevance-endpoints/protocol-supplement-zh.md) | 公开计划列 PFS／完全缓解与两分析人群，刊文使用第 120 周 ORR 并说明仅获得 ITT。 |
+| [痴呆激越：国内荟萃、量表与方差](dcm-china-agitation-evidence/report-zh.md) | 长短版量表用原分差合并；四个国内 SD 栏对应原表调整均值的 SE。 |
 
 ## 证据边界
 

@@ -1,0 +1,180 @@
+{
+  "date_checked_utc": "2026-12-20",
+  "repository_dedup": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "ebaf6b109c29a4d023ea878ff375327893927dc8da0e1b2916b52afecdfb2e11",
+    "reviewed_round_index": [
+      100,
+      109,
+      111,
+      112,
+      114,
+      115,
+      116,
+      117
+    ],
+    "scope": "Clinical DCM/CADRES/EPIC and numerical fields in the two Chinese articles. WHELD appears only as one aggregate row in the Chinese forest."
+  },
+  "published_sources": [
+    {
+      "id": "qiao",
+      "title": "乔疏桐等：安宁疗护对老年痴呆患者干预效果的Meta分析",
+      "doi": "10.12677/ns.2022.115110",
+      "landing": "https://www.hanspub.org/journal/paperinformation?paperid=57245",
+      "locations": [
+        "印700页 摘要；印703页 §3.2",
+        "印704页 表1；印705页 §3.4.1 图4/5；印706页 §3.4.2–3 图6–8",
+        "印708页 参考文献[6]/[8]、[9]/[11]"
+      ],
+      "verification": "publisher PDF: visually cross-read forest rows and pdf layout text; publisher HTML for abstract and references",
+      "original_pdf_bytes": 5303902,
+      "original_pdf_sha256": "1b908711b867935c176db09f36f4360f4201b8b1e67b56a1bddcbf95614b8d46",
+      "inputs": [
+        "meta",
+        "cadres"
+      ]
+    },
+    {
+      "id": "feng",
+      "title": "冯怡等：娃娃玩偶疗法对重度老年痴呆症患者激越行为的影响",
+      "doi": "10.35534/pc.0209071",
+      "landing": "https://www.sciscanpub.com/index/journals/ainfo/pc/1578.html",
+      "locations": [
+        "印1017页 §1.3",
+        "印1018页 表1",
+        "印1019页 表3",
+        "印1021–1022页 讨论与参考文献[9]"
+      ],
+      "verification": "publisher PDF table layout and official article landing",
+      "original_pdf_bytes": 549445,
+      "original_pdf_sha256": "3a6a536a65424e6349972c010c3bbc023caf691649d1b83006b56acfd04cb333",
+      "inputs": [
+        "doll"
+      ]
+    },
+    {
+      "id": "cadres",
+      "title": "Chenoweth et al. CADRES original cluster trial",
+      "doi": "10.1016/S1474-4422(09)70045-6",
+      "landing": "https://doi.org/10.1016/S1474-4422(09)70045-6",
+      "independent_landing": "https://pubmed.ncbi.nlm.nih.gov/19282246/",
+      "locations": [
+        "Methods: 29 items and 29–203 range; assessments immediately after 4-month intervention and 4 months later",
+        "Figure 1: random allocation and availability by arm; Table 2 (printed p322): adjusted least-squares means and SE, after-intervention column",
+        "Results: different contrast at follow-up"
+      ],
+      "verification": "publisher typeset article reproduced on Alzheimer Society of Canada, Table 2 text and legend; abstract on PubMed",
+      "inputs": [
+        "cadres"
+      ]
+    },
+    {
+      "id": "qualid",
+      "title": "Weiner et al. original QUALID scale",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/12818023/",
+      "locations": [
+        "Methods in abstract: 11–55"
+      ],
+      "verification": "NLM original publication abstract",
+      "inputs": [
+        "cadres"
+      ]
+    },
+    {
+      "id": "epic",
+      "title": "Surr et al. EPIC NIHR report",
+      "doi": "10.3310/hta24160",
+      "landing": "https://doi.org/10.3310/hta24160",
+      "independent_landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7132533/",
+      "locations": [
+        "Chapter 4, printed p45 Table 8, cross-section at month 16; p47 Table 9, primary and sensitivity analysis 5"
+      ],
+      "verification": "published PDF, independent indexed reproduction on NLM",
+      "original_pdf_bytes": 1507085,
+      "original_pdf_sha256": "707e4c1470f565e7d551c465210c46c41cdc777c7531f42a1325d39e715c83c1",
+      "inputs": [
+        "epic"
+      ]
+    },
+    {
+      "id": "epic_registration",
+      "title": "ISRCTN82288852: Dementia Care Mapping EPIC trial",
+      "landing": "https://www.isrctn.com/ISRCTN82288852",
+      "locations": [
+        "Outcome entry and trial registration identifier; original trial monograph gives primary outcome at 16 months"
+      ],
+      "verification": "registry landing, registration also explicitly reported in monograph",
+      "inputs": [
+        "epic"
+      ]
+    },
+    {
+      "id": "namaste",
+      "title": "Froggatt et al. Namaste feasibility cluster trial",
+      "doi": "10.3310/hta24060",
+      "landing": "https://doi.org/10.3310/hta24060",
+      "independent_landing": "https://www.ncbi.nlm.nih.gov/books/NBK552985/",
+      "locations": [
+        "Methods: proxy-rated CMAI short form; Appendix 6 Table 43: CMAI week 4; Appendix 7 Table 44: PAIN-AD week 4"
+      ],
+      "verification": "NIHR original appendices hosted by NLM",
+      "inputs": [
+        "meta"
+      ]
+    },
+    {
+      "id": "namaste_pain",
+      "title": "Froggatt et al. Namaste feasibility cluster trial, Appendix 7",
+      "landing": "https://www.ncbi.nlm.nih.gov/books/NBK552992/",
+      "locations": [
+        "Appendix 7, Table 44: PAIN-AD at week 4"
+      ],
+      "verification": "NIHR original annex with public aggregate results",
+      "inputs": [
+        "meta"
+      ]
+    },
+    {
+      "id": "chapman",
+      "title": "Chapman & Toseland 2007 Advanced Illness Care Teams",
+      "doi": "10.1093/sw/52.4.321",
+      "landing": "https://doi.org/10.1093/sw/52.4.321",
+      "independent_landing": "https://pubmed.ncbi.nlm.nih.gov/18232242/",
+      "locations": [
+        "OUP article and PubMed abstract: 118 residents in two homes, active team domains and two groups"
+      ],
+      "verification": "publisher original and independent NLM article record",
+      "inputs": [
+        "meta"
+      ]
+    },
+    {
+      "id": "ahrq",
+      "title": "AHRQ evidence report on dementia agitation",
+      "landing": "https://effectivehealthcare.ahrq.gov/products/dementia-agitation-aggression/research",
+      "locations": [
+        "Clinical evidence Chapman paragraph: AICT 57 vs usual 61"
+      ],
+      "verification": "AHRQ official evidence report; arms are corroboration for bibliographic repair",
+      "inputs": [
+        "meta"
+      ]
+    }
+  ],
+  "prior_check": {
+    "handmer_landing": "https://science.caseyhandmer.com/alzheimers/",
+    "handmer_exact_doi_checked": [
+      "10.12677/ns.2022.115110",
+      "10.35534/pc.0209071",
+      "10.3310/hta24160"
+    ],
+    "search_scope": "Public indexed exact DOI or titles combined with correction/erratum, PubPeer, Blacklight, Metascience Observatory or Retraction Watch. Results show source publications; no specific matching public flag retrieved for the stated evidence. This is not database-wide coverage.",
+    "cadres_known_erratum": {
+      "record": "Lancet Neurol. 2009 May;8(5):419",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/19282246/",
+      "scope": "Erratum listed in the formal NLM bibliographic record; exact correction fields not independently established in this package.",
+      "landing": "https://doi.org/10.1016/S1474-4422(09)70095-X"
+    }
+  }
+}
