@@ -1,0 +1,473 @@
+{
+  "as_of": "2026-12-20",
+  "repository": {
+    "ref": "review/med-audits",
+    "commit": "cd35ed1a373b7d3fc145fa18f02a83362d9ad179893d2c7a11a70ef03450a43e",
+    "tree_entries": 5935,
+    "read_report_paths": [
+      "reports/round-26/renotorch-rcc-chain/report-zh.md",
+      "reports/round-26/renotorch-rcc-chain/safety-meta-addendum-zh.md",
+      "reports/round-83/rcc-adjuvant-endpoint-lineage/report-zh.md",
+      "reports/round-101/renal-cytoreduction-source-chain/report-zh.md",
+      "reports/round-107/keynote564-adjuvant-rcc-audit/report-zh.md"
+    ]
+  },
+  "arms": [
+    "nivolumab + ipilimumab",
+    "sunitinib"
+  ],
+  "trial": "NCT02231749",
+  "sources": {
+    "cn": {
+      "doi": "10.3760/cma.j.cn112152-20240322-00117",
+      "url": "https://rs.yiigle.com/cmaid/1515006",
+      "locator": "中华肿瘤杂志 2024;46(9):844–854; p848 section III(3), recommendation 5; p852 references 20 and 22; journal issue publication 2024-09-23."
+    },
+    "cn_catalog": {
+      "url": "https://www.chinjoncol.com/topic/150.jspx",
+      "locator": "中华肿瘤杂志 official journal catalogue, exact article and DOI."
+    },
+    "j": {
+      "doi": "10.4103/iju.IJU_153_20",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7531367/",
+      "locator": "Indian J Urol 2020;36:231–233, Summary p231 and Table 1; CheckMate 214 reported at median 25.2 and 32.4 months."
+    },
+    "tk": {
+      "doi": "10.21873/anticanres.14443",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32727768/",
+      "locator": "Anticancer Res 2020;40:4395–4400, Abstract and Patients and Methods; Japanese retrospective cohort of first-line molecular targeted therapy."
+    },
+    "nhc": {
+      "url": "https://www.nhc.gov.cn/yzygj/c100068/202204/0c1f7d3aca0545abbeb02030ce255930.shtml",
+      "locator": "国家卫生健康委 2022 肾细胞癌诊疗指南, attachment printed p55, item ④."
+    },
+    "orig": {
+      "doi": "10.1056/NEJMoa1712126",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1712126",
+      "locator": "2018 Results Patients; Table 2; Figure 1A–B; efficacy in intermediate/poor-risk."
+    },
+    "lancet": {
+      "doi": "10.1016/S1470-2045(19)30413-9",
+      "url": "https://www.thelancet.com/article/S1470-2045(19)30413-9/fulltext",
+      "locator": "2019 follow-up, Fig 1 and Results patients, screening and randomization."
+    },
+    "five": {
+      "doi": "10.1002/cncr.34180",
+      "url": "https://acsjournals.onlinelibrary.wiley.com/doi/10.1002/cncr.34180",
+      "locator": "Cancer 2022;128:2085–2097, Results, Figure 1A ITT OS; Figure 2A I/P OS, Figure 2B I/P PFS and supporting Table 3; 2021-02-24 DBL."
+    },
+    "eight": {
+      "doi": "10.1016/j.annonc.2024.07.727",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2824%2901516-3/fulltext",
+      "public_manuscript": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11907766/",
+      "locator": "Ann Oncol 2024;35:1026–1038, pp1029–1031, Figures 1A and 3A–C and Table 1; 2023-10-04 DBL."
+    },
+    "nine": {
+      "doi": "10.1016/j.annonc.2026.02.017",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2826%2900073-6/fulltext",
+      "locator": "Ann Oncol 2026;37:960–973. Results/Figures 1 and 3/Table 1; 2024-10-03 DBL; analyses descriptive/exploratory."
+    },
+    "asco": {
+      "doi": "10.1200/JCO.2024.42.4_suppl.363",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2024.42.4_suppl.363",
+      "locator": "J Clin Oncol 2024;42(4 Suppl):363. Printed table uses 6 years minimum, 80 months median, with longer update announced."
+    },
+    "caca1": {
+      "url": "https://wap.cacakp.com/appnews/detail/id/22852",
+      "locator": "中国恶性肿瘤学科发展报告（2024）, 2025-07-24 官网发布, 未来展望及前沿进展篇 (7), bibliography 138."
+    },
+    "caca2": {
+      "url": "https://wap.cacakp.com/appnews/detail/id/22853",
+      "locator": "中国恶性肿瘤学科发展报告（2024）, 研究进展篇（二）, section 3.2.2."
+    },
+    "uro": {
+      "url": "https://urology.com.cn/Home/Detail?id=9",
+      "locator": "2024年度晚期肾癌治疗重要进展, text adjacent to figure caption on low-risk CheckMate 214 OS and DOR; citation 4."
+    },
+    "registry": {
+      "url": "https://clinicaltrials.gov/study/NCT02231749",
+      "results_landing": "https://clinicaltrials.gov/study/NCT02231749?tab=results",
+      "locator": "2026-05-27 update; protocolSection.outcomesModule.primaryOutcomes[2] and resultsSection.outcomeMeasuresModule.outcomeMeasures[2]; timeFrame and description. Documents: SAP Version 04, 2016-09-01, PDF pages 14–15, 19 and 33; Protocol Amendment 06, 2024-07-25, PDF pages 12 and 104."
+    },
+    "label": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f8c38fa-42f4-4387-9e8c-7a1c66855d8b",
+      "locator": "U.S. NLM-hosted OPDIVO QVANTIG initial RCC labeling subsection CheckMate-214: intermediate/poor efficacy denominators 425 and 422."
+    },
+    "esmo": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2824%2900676-8/fulltext",
+      "locator": "2024 ESMO RCC Clinical Practice Guideline, First-line treatment for advanced and metastatic ccRCC; I,A and I,C grades."
+    }
+  },
+  "cohorts": {
+    "screened": 1390,
+    "not_randomized": [
+      240,
+      24,
+      30
+    ],
+    "itt": [
+      550,
+      546
+    ],
+    "ip": [
+      425,
+      422
+    ],
+    "favorable": [
+      125,
+      124
+    ],
+    "treated": [
+      547,
+      535
+    ],
+    "treated_ip": [
+      423,
+      416
+    ],
+    "nhc_printed_ip": 1082,
+    "orig_ip_cr": [
+      40,
+      5
+    ],
+    "orig_ip_pr": [
+      137,
+      107
+    ],
+    "orig_ip_orr_pct": [
+      42,
+      27
+    ],
+    "orig_ip_os_median_mo": [
+      null,
+      26
+    ],
+    "orig_ip_os_hr": [
+      0.63,
+      0.44,
+      0.89
+    ],
+    "orig_ip_pfs_median_mo": [
+      11.6,
+      8.4
+    ],
+    "orig_ip_pfs_hr": [
+      0.82,
+      0.64,
+      1.05
+    ],
+    "orig_ip_pfs_interval_level": 99.1,
+    "orig_ip_pfs_p_printed": 0.03
+  },
+  "china_consensus": {
+    "section": "p848 III(3) recommendation 5",
+    "os_hr": 0.72,
+    "os_medians_mo": [
+      47,
+      26.6
+    ],
+    "os_5y_pct": [
+      43,
+      31
+    ],
+    "orr_pct": [
+      42,
+      27
+    ],
+    "pfs_printed_pct": 31,
+    "attached_reference_22": "10.4103/iju.IJU_153_20",
+    "attached_reference_20": "10.21873/anticanres.14443",
+    "j2018_and_2019_os_hr": [
+      0.63,
+      0.66
+    ],
+    "j_followup_median_mo": [
+      25.2,
+      32.4
+    ],
+    "tak_n": 252
+  },
+  "five": {
+    "dbl": "2021-02-24",
+    "minimum_followup_mo": 60,
+    "median_followup_mo": 67.7,
+    "itt_os_hr": [
+      0.72,
+      0.62,
+      0.85
+    ],
+    "ip_os_hr": [
+      0.68,
+      0.58,
+      0.81
+    ],
+    "favorable_os_hr": [
+      0.94,
+      0.65,
+      1.37
+    ],
+    "itt_os_median_mo": [
+      55.7,
+      38.4
+    ],
+    "ip_os_median_mo": [
+      47,
+      26.6
+    ],
+    "favorable_os_median_mo": [
+      74.1,
+      68.4
+    ],
+    "itt_60mo_os_pct": [
+      48,
+      37
+    ],
+    "ip_60mo_os_pct": [
+      43,
+      31
+    ],
+    "ip_60mo_pfs_pct": [
+      31,
+      11
+    ],
+    "ip_orr_pct": [
+      42,
+      27
+    ],
+    "itt_orr_pct": [
+      39,
+      32
+    ]
+  },
+  "eight": {
+    "dbl": "2023-10-04",
+    "minimum_calendar_mo": 91,
+    "median_followup_mo": 99.1,
+    "itt_os_hr": [
+      0.72,
+      0.62,
+      0.83
+    ],
+    "ip_os_hr": [
+      0.69,
+      0.59,
+      0.81
+    ],
+    "favorable_os_hr": [
+      0.82,
+      0.6,
+      1.13
+    ],
+    "itt_os_median_mo": [
+      52.7,
+      37.8
+    ],
+    "ip_os_median_mo": [
+      46.7,
+      26
+    ],
+    "favorable_os_median_mo": [
+      77.9,
+      66.7
+    ],
+    "favorable_dor_median_mo": [
+      61.5,
+      33.2
+    ],
+    "favorable_cr": [
+      16,
+      8
+    ],
+    "favorable_pr": [
+      21,
+      56
+    ],
+    "favorable_sd": [
+      67,
+      44
+    ],
+    "favorable_pd": [
+      15,
+      6
+    ],
+    "favorable_undetermined": [
+      6,
+      10
+    ],
+    "favorable_cr_pct": [
+      12.8,
+      6.5
+    ],
+    "favorable_orr_pct": [
+      29.6,
+      51.6
+    ],
+    "itt_cr": [
+      66,
+      19
+    ],
+    "ip_cr": [
+      50,
+      11
+    ]
+  },
+  "nine": {
+    "dbl": "2024-10-03",
+    "median_followup_mo": 111.1,
+    "itt_os_hr": [
+      0.71,
+      0.62,
+      0.82
+    ],
+    "ip_os_hr": [
+      0.69,
+      0.59,
+      0.81
+    ],
+    "favorable_os_hr": [
+      0.8,
+      0.59,
+      1.09
+    ],
+    "itt_os_median_mo": [
+      52.7,
+      37.8
+    ],
+    "favorable_cr": [
+      16,
+      8
+    ],
+    "favorable_cr_pct": [
+      12.8,
+      6.5
+    ]
+  },
+  "caca": {
+    "future_printed_cr_pct": [
+      16,
+      8
+    ],
+    "progress_printed_cr_pct": [
+      12.8,
+      6.5
+    ],
+    "annual_expert_report_cr_pct": [
+      16,
+      8
+    ],
+    "written_asco_table_cr_pct": [
+      13,
+      6
+    ]
+  },
+  "registry": {
+    "first_posted": "2014-09-04",
+    "latest_posted": "2026-05-27",
+    "co_primary_order": [
+      "ORR",
+      "OS",
+      "PFS"
+    ],
+    "pfs_result_n": [
+      425,
+      422
+    ],
+    "ip_pfs_timeFrame_t0": "first dose",
+    "ip_pfs_description_t0": "randomization",
+    "published_sap_pfs_t0": "randomization",
+    "amended_plan_pfs_t0": "randomization",
+    "ip_os_timeFrame_t0": "randomization",
+    "ip_os_description_t0": "randomization",
+    "allrisk_pfs_timeFrame_t0": "randomization",
+    "allrisk_pfs_description_t0": "randomization",
+    "ip_pfs_p": 0.0331,
+    "ip_pfs_alpha": 0.009
+  },
+  "os_risk": {
+    "months": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48,
+      54,
+      60
+    ],
+    "five": [
+      [
+        550,
+        493,
+        444,
+        411,
+        372,
+        337,
+        309,
+        291,
+        274,
+        256,
+        236
+      ],
+      [
+        546,
+        472,
+        405,
+        347,
+        310,
+        281,
+        257,
+        234,
+        213,
+        192,
+        171
+      ]
+    ],
+    "eight": [
+      [
+        550,
+        498,
+        448,
+        414,
+        375,
+        340,
+        312,
+        294,
+        278,
+        260,
+        247
+      ],
+      [
+        546,
+        479,
+        412,
+        356,
+        317,
+        288,
+        265,
+        240,
+        220,
+        199,
+        182
+      ]
+    ]
+  },
+  "prior_search": {
+    "cutoff_utc_date": "2026-12-20",
+    "scope": "Exact NCT, domestic DOI, trial-report DOI, and numerical phrases in publicly indexed pages. Search index not an exhaustive inventory. The previously public journal comment and paired CACA / annual Chinese reports were traced separately.",
+    "queries": [
+      "NCT02231749 + CheckMate 214 + 0.72 + 0.68",
+      "10.3760/cma.j.cn112152-20240322-00117 + correction or erratum",
+      "NCT02231749 + first dose + PFS + time frame",
+      "CheckMate 214 + 16% vs 8% + 61.5 vs 33.2"
+    ],
+    "institutional_index_landing": [
+      "https://blacklight.science/posts/papers-report-rng-data/",
+      "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "https://pubpeer.com/",
+      "https://retractionwatch.com/"
+    ]
+  }
+}

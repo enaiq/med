@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [食管癌外科 RAMIE／REVATE](esophagectomy-ramie-revate-lineage/report-zh.md) | 国内三野清扫共识把两份混合组织学队列列作全鳞癌；另复核随机分母、登记和复合结局。 |
+| [中国 ADL／IADL 量表](lawton-iadl-version-and-aggregate-audit/report-zh.md) | 天津三组范围与均值相离；61.81%来自阈值低分侧，另核量表转引与六项轨迹统计。 |
+| [CheckMate 214 晚期肾癌](checkmate214-renal-evidence/report-zh.md) | 国内共识中高危总体生存风险比引用了全随机值；复核八年低危缓解比例与登记起点。 |
 
 ## 证据边界
 
