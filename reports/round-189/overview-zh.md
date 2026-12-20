@@ -6,6 +6,7 @@
 | --- | --- |
 | [照护准备度量表的结构效度与样本数](chinese-cps-cfa-and-sample-lineage/report-zh.md) | 综述以仅有 EFA 解释赋级，原稿列 CFA 与多组 CFA；公开原稿样本292。 |
 | [单侧震颤后续诊断的配对与分母](unilateral-tremor-paired-diagnostic-followup-audit/report-zh.md) | κ 与精确 P 匹配35人确诊层；同原刊超声阳性分别合计29与36。 |
+| [乳腺导管原位癌放疗随机证据](dcis-radiotherapy-population-lineage/report-zh.md) | 3,729人为两随机臂总数；UK/ANZ两列的1,030人中，555人属内分泌治疗层。 |
 
 ## 证据边界
 
