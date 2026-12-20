@@ -1,0 +1,182 @@
+{
+  "public_group_n": [
+    136,
+    167,
+    116,
+    64
+  ],
+  "public_total_n": 483,
+  "all_sensitivity_specificity_cells_compatible": 36,
+  "same_cutoff_complement_controls": [
+    [
+      "attention",
+      36,
+      81,
+      86,
+      167
+    ],
+    [
+      "construction",
+      5,
+      34,
+      133,
+      167
+    ],
+    [
+      "conceptualization",
+      32,
+      62,
+      54,
+      116
+    ]
+  ],
+  "domain_total_positive_controls": [
+    {
+      "group": "NC",
+      "total_minus_displayed_domain_sum": 0.0,
+      "compatible_integer_total_sum_count": 2
+    },
+    {
+      "group": "MCI",
+      "total_minus_displayed_domain_sum": 0.0,
+      "compatible_integer_total_sum_count": 2
+    },
+    {
+      "group": "mild AD",
+      "total_minus_displayed_domain_sum": -0.01,
+      "compatible_integer_total_sum_count": 1
+    },
+    {
+      "group": "moderate AD",
+      "total_minus_displayed_domain_sum": -0.01,
+      "compatible_integer_total_sum_count": 1
+    }
+  ],
+  "construction_histogram_checks": {
+    "inclusive_printed_cutoff": {
+      "histogram_candidate_counts": [
+        1,
+        8,
+        21,
+        343
+      ],
+      "adjacent_compatible_auc_pair_counts": [
+        8,
+        68,
+        155
+      ],
+      "four_group_compatible_chains": 516
+    },
+    "strict_printed_cutoff": {
+      "histogram_candidate_counts": [
+        0,
+        0,
+        0,
+        69
+      ],
+      "adjacent_compatible_auc_pair_counts": [
+        0,
+        0,
+        0
+      ],
+      "four_group_compatible_chains": 0
+    }
+  },
+  "case_mix_sensitivity_bounds": {
+    "mci_vs_mild_ad_memory_pooled_TN_and_n": [
+      129,
+      167
+    ],
+    "hypothetical_amnestic_only_specificity_count_range": [
+      114,
+      129,
+      152
+    ],
+    "hypothetical_amnestic_only_specificity_pct_range": [
+      75.0,
+      84.868421
+    ],
+    "normal_vs_mci_memory_pooled_TP_and_n": [
+      114,
+      167
+    ],
+    "hypothetical_amnestic_only_sensitivity_count_range": [
+      99,
+      114,
+      152
+    ],
+    "hypothetical_amnestic_only_empirical_auc_wide_bounds": [
+      0.873102,
+      0.972885
+    ]
+  },
+  "domestic_pdd_reference_and_rate_grid": {
+    "printed_pair_matches_2008_body": true,
+    "body_Se_Sp_integer_candidates_using_fixed_reported_n": [
+      [],
+      []
+    ],
+    "body_four_rate_denominator_pairs_n_at_most_92": [
+      [
+        27,
+        58
+      ]
+    ],
+    "body_four_rate_denominator_pairs_within_reported_each_n": [],
+    "abstract_four_rate_denominator_pairs_n_at_most_92": []
+  },
+  "review_guo_c14_positive_controls": {
+    "subgroup_counts_success_and_denominator": [
+      [
+        0,
+        4,
+        5,
+        14,
+        16
+      ],
+      [
+        6,
+        4,
+        4,
+        21,
+        24
+      ],
+      [
+        9,
+        20,
+        23,
+        56,
+        65
+      ]
+    ],
+    "Se": {
+      "success_and_denominator": [
+        28,
+        32
+      ],
+      "pooled_binomial_logit_and_CI95": [
+        0.875,
+        0.710593,
+        0.952282
+      ]
+    },
+    "Sp": {
+      "success_and_denominator": [
+        91,
+        105
+      ],
+      "pooled_binomial_logit_and_CI95": [
+        0.866667,
+        0.787367,
+        0.919419
+      ]
+    }
+  },
+  "body_comparisons_below_printed_alpha": [
+    [
+      "conceptualization",
+      0.005
+    ]
+  ],
+  "four_test_simple_bonferroni_for_printed_0_005": 0.02
+}

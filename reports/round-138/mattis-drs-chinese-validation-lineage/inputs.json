@@ -1,0 +1,310 @@
+{
+  "groups": [
+    {
+      "label": "NC",
+      "n": 136,
+      "means": [
+        "133.71",
+        "36.51",
+        "32.50",
+        "5.86",
+        "35.68",
+        "23.16"
+      ],
+      "construction_sd": "0.65"
+    },
+    {
+      "label": "MCI",
+      "n": 167,
+      "means": [
+        "128.59",
+        "36.14",
+        "31.54",
+        "5.68",
+        "34.26",
+        "20.97"
+      ],
+      "construction_sd": "0.74"
+    },
+    {
+      "label": "mild AD",
+      "n": 116,
+      "means": [
+        "110.43",
+        "35.14",
+        "23.40",
+        "5.16",
+        "31.53",
+        "15.21"
+      ],
+      "construction_sd": "1.35"
+    },
+    {
+      "label": "moderate AD",
+      "n": 64,
+      "means": [
+        "91.20",
+        "32.66",
+        "17.05",
+        "3.86",
+        "27.25",
+        "10.39"
+      ],
+      "construction_sd": "1.79"
+    }
+  ],
+  "source": "Qian et al., 10.1186/s12883-021-02173-0, Methods and Tables 1–2",
+  "mci_subtypes": {
+    "amnestic": 152,
+    "nonamnestic": 15
+  },
+  "roc_row_order": [
+    "DRS total",
+    "attention",
+    "initiation/perseveration",
+    "construction",
+    "conceptualization",
+    "memory"
+  ],
+  "roc_columns": [
+    "AUC",
+    "cutoff",
+    "sensitivity_pct",
+    "specificity_pct"
+  ],
+  "roc_contrasts": [
+    "NC vs MCI",
+    "MCI vs mild AD",
+    "mild AD vs moderate AD"
+  ],
+  "roc_table": [
+    [
+      [
+        "0.708",
+        131,
+        "65.3",
+        "67.6"
+      ],
+      [
+        "0.924",
+        120,
+        "84.5",
+        "85.0"
+      ],
+      [
+        "0.846",
+        103,
+        "79.7",
+        "78.4"
+      ]
+    ],
+    [
+      [
+        "0.581",
+        36,
+        "48.5",
+        "65.4"
+      ],
+      [
+        "0.681",
+        36,
+        "75.9",
+        "51.5"
+      ],
+      [
+        "0.740",
+        34,
+        "59.4",
+        "76.7"
+      ]
+    ],
+    [
+      [
+        "0.545",
+        30,
+        "38.9",
+        "72.1"
+      ],
+      [
+        "0.845",
+        29,
+        "87.1",
+        "67.7"
+      ],
+      [
+        "0.756",
+        16,
+        "50.0",
+        "87.9"
+      ]
+    ],
+    [
+      [
+        "0.565",
+        5,
+        "20.4",
+        "92.6"
+      ],
+      [
+        "0.605",
+        5,
+        "39.7",
+        "79.6"
+      ],
+      [
+        "0.720",
+        4,
+        "56.2",
+        "79.3"
+      ]
+    ],
+    [
+      [
+        "0.639",
+        36,
+        "80.8",
+        "44.1"
+      ],
+      [
+        "0.696",
+        32,
+        "53.4",
+        "83.8"
+      ],
+      [
+        "0.670",
+        32,
+        "78.1",
+        "46.6"
+      ]
+    ],
+    [
+      [
+        "0.7434",
+        22,
+        "68.3",
+        "72.8"
+      ],
+      [
+        "0.885",
+        19,
+        "87.1",
+        "77.2"
+      ],
+      [
+        "0.823",
+        13,
+        "84.4",
+        "72.4"
+      ]
+    ]
+  ],
+  "roc_body_mild_vs_moderate_memory_comparisons": [
+    [
+      "attention",
+      "0.823",
+      "0.740",
+      "0.100"
+    ],
+    [
+      "initiation/perseveration",
+      "0.823",
+      "0.755",
+      "0.179"
+    ],
+    [
+      "construction",
+      "0.823",
+      "0.720",
+      "0.051"
+    ],
+    [
+      "conceptualization",
+      "0.823",
+      "0.670",
+      "0.005"
+    ]
+  ],
+  "alpha": "0.05",
+  "domain_score_caps": [
+    37,
+    37,
+    6,
+    39,
+    25
+  ],
+  "review_guo_c14_figure2": {
+    "source": "Yu et al. 10.3233/ADR-230024, Figure 2 DRS, printed p.981",
+    "row_fields": [
+      "education_years_label",
+      "mild_AD_n",
+      "ND_n",
+      "cutoff",
+      "Se",
+      "Sp"
+    ],
+    "rows": [
+      [
+        0,
+        5,
+        16,
+        "90/91",
+        "0.800",
+        "0.875"
+      ],
+      [
+        6,
+        4,
+        24,
+        "115/116",
+        "1.000",
+        "0.875"
+      ],
+      [
+        9,
+        23,
+        65,
+        "120/121",
+        "0.870",
+        "0.862"
+      ]
+    ],
+    "pooled": {
+      "Se": [
+        "0.875",
+        "0.711",
+        "0.952"
+      ],
+      "Sp": [
+        "0.867",
+        "0.787",
+        "0.919"
+      ]
+    }
+  },
+  "pdd_bibliography_check": {
+    "review_doi": "10.3969/j.issn.1007-9572.2018.00.100",
+    "review_printed_reference": "33",
+    "review_printed_pair_pct": [
+      "92.6",
+      "91.4"
+    ],
+    "review_referenced_trial_doi": "10.1007/s00415-006-0175-2",
+    "numbers_matching_diagnostic_article_doi": "10.1002/mds.22173",
+    "diagnostic_article_case_n": 35,
+    "diagnostic_article_comparator_n": 57,
+    "diagnostic_article_cutoff": 123,
+    "diagnostic_article_results_pct": [
+      "92.6",
+      "91.4",
+      "83.3",
+      "96.4"
+    ],
+    "diagnostic_article_abstract_pct": [
+      "92.65",
+      "91.4",
+      "83.3",
+      "96.4"
+    ]
+  }
+}

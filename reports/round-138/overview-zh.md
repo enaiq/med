@@ -9,6 +9,7 @@
 | [肾髓质癌病理与登记证据](renal-medullary-label-estimand-audit/report-zh.md) | 国内论文的系统鉴别优先权说法与其更早原始引用分离；SEER 两篇比较的 OR、HR 和删格交互估计量分别核对。 |
 | [多系统萎缩 PET 生存模型](msa-pet-survival-lineage/report-zh.md) | 同54人平均年龄S2印64.0岁，S4四簇合并64.419岁；刊最长147.4月长于PET至登记的日历上界。 |
 | [肾癌液体 KIM‑1](renal-kim1-diagnostic-lineage/report-zh.md) | 华西荟萃特异度点值.69超过刊区间上限.61，原分母对应精确上限.91；另一原研尿液AUC摘要.78、结果.733。 |
+| [Mattis 中文痴呆评定量表](mattis-drs-chinese-validation-lineage/report-zh.md) | 国内期刊将两项筛查诊断率标注到治疗量表研究；上海原刊对同一MCI/轻AD端点作两种评价，记忆AUC表列.885。 |
 
 ## 证据边界
 
