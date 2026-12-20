@@ -8,6 +8,7 @@
 | [innovaTV 301 大陆扩展](innovatv-301-china-extension-lineage/report-zh.md) | 74名由全球8与扩展66构成；区分正式登记的另一研究及全球、大陆公开估计。 |
 | [肾囊性病变 Bosniak 诊断](bosniak-cystic-renal-diagnostic-evidence/report-zh.md) | 在同一工作点复核八项准确率、瑞金55/54及CT/MRI置信区间。 |
 | [鼻咽癌远处转移 MRI](npc-metastasis-stage-and-metrics/report-zh.md) | 第8版 IVB 与排除定义分开，六项准确率的类别权重及区间可复算。 |
+| [汉语语义流畅性常模](semantic-fluency-norms-and-citation-lineage/report-zh.md) | 核国内分段成绩、PDD引文和台北常模的样本、统计及语言来源。 |
 
 ## 证据边界
 
