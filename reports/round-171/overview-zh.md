@@ -9,6 +9,7 @@
 | [胰腺神经内分泌肿瘤分级的验证与综述提取](pnet-grade-validation-and-extraction/report-zh.md) | 时间验证的AUC增量为.09，摘要概括.15–.22；另一综述抽取的四格对应候选模型，原研究另选了模型。 |
 | [隆突性皮肤纤维肉瘤的复发效应量与分母](dfsp-recurrence-reference-audit/report-zh.md) | 中山三院同一张124人表的复发事件合计分别为6、7、8；三个粗OR吻合按对照倒序计算的数值。 |
 | [口腔舌鳞癌的浸润深度、分期与引文](oral-tongue-depth-staging-evidence/report-zh.md) | 国内原刊的pT2深度分支同时落入所印pT3；另两处直接引文对位于不同影像比较方向及厚度字段。 |
+| [前列腺癌术后队列的分母与SPPORT终点](prostate-salvage-aggregate-evidence/report-zh.md) | 海南同85例的三项分层与所刊分位数有七格分离；SPPORT正式最终组差10.4及16.5个百分点于下游刊文互换。 |
 
 ## 证据边界
 

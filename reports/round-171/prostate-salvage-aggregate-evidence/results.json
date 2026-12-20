@@ -1,0 +1,859 @@
+{
+  "table1_ranks": {
+    "ranks_per_Hyndman_Fan_type": [
+      [
+        [
+          22
+        ],
+        [
+          22
+        ],
+        [
+          21
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          22
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          21,
+          22
+        ]
+      ],
+      [
+        [
+          43
+        ],
+        [
+          43
+        ],
+        [
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43
+        ],
+        [
+          43
+        ],
+        [
+          43
+        ],
+        [
+          43
+        ],
+        [
+          43
+        ]
+      ],
+      [
+        [
+          64
+        ],
+        [
+          64
+        ],
+        [
+          64
+        ],
+        [
+          63,
+          64
+        ],
+        [
+          64,
+          65
+        ],
+        [
+          64,
+          65
+        ],
+        [
+          64
+        ],
+        [
+          64,
+          65
+        ],
+        [
+          64,
+          65
+        ]
+      ]
+    ],
+    "rank_envelopes": [
+      [
+        21,
+        22
+      ],
+      [
+        42,
+        43
+      ],
+      [
+        63,
+        65
+      ]
+    ],
+    "usual_odd_sample_middle_rank": 43,
+    "rows": [
+      {
+        "key": "age",
+        "n": 85,
+        "counts": [
+          5,
+          78,
+          2
+        ],
+        "cutpoints": [
+          70,
+          74
+        ],
+        "printed_Q1_M_Q3": [
+          63,
+          68,
+          75
+        ],
+        "rank_bins_0_1_2": [
+          1,
+          1,
+          1
+        ],
+        "compatible_in_same_bins": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "key": "pre_prostatectomy_psa",
+        "n": 85,
+        "counts": [
+          27,
+          46,
+          12
+        ],
+        "cutpoints": [
+          10,
+          20
+        ],
+        "printed_Q1_M_Q3": [
+          2.5,
+          9.8,
+          34.8
+        ],
+        "rank_bins_0_1_2": [
+          0,
+          1,
+          1
+        ],
+        "compatible_in_same_bins": [
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "key": "pre_salvage_psa",
+        "n": 85,
+        "counts": [
+          38,
+          42,
+          5
+        ],
+        "cutpoints": [
+          0.5,
+          2
+        ],
+        "printed_Q1_M_Q3": [
+          0.54,
+          0.87,
+          5.6
+        ],
+        "rank_bins_0_1_2": [
+          0,
+          1,
+          1
+        ],
+        "compatible_in_same_bins": [
+          false,
+          true,
+          false
+        ]
+      }
+    ],
+    "outside_same_printed_strata": 7
+  },
+  "urinary": {
+    "early_any_grade_prose_sum": 21,
+    "early_any_grade_table_sum": 19,
+    "baseline_any_grade": 20,
+    "baseline_grade1_2_prose": [
+      18,
+      2
+    ],
+    "baseline_grade1_2_table": [
+      19,
+      1
+    ],
+    "paired_baseline_to_early_count_change_prose": 1,
+    "paired_baseline_to_early_count_change_table": -1,
+    "exact_mcnemar_all_feasible_margins_completions": 20,
+    "distinct_exact_p_using_table_margins": [
+      "1"
+    ]
+  },
+  "efficacy": {
+    "conditional_pct_rounded": 42.9,
+    "all85_pct_rounded": 35.3,
+    "conditional_minus_all85_pp": 7.56302521,
+    "five_year_crude_rational_fingerprint_not_event_inference": [
+      [
+        61
+      ],
+      [
+        73
+      ],
+      [
+        76
+      ],
+      [
+        81
+      ]
+    ]
+  },
+  "cox": {
+    "rows": [
+      {
+        "printed_table": "4",
+        "covariate": "pathological_stage_ge3",
+        "outcome": "biochemical_PFS",
+        "point_HR": 1.89,
+        "CI95": [
+          1.23,
+          3.54
+        ],
+        "printed_P": "<0.001",
+        "printed_interval_excludes_1_beyond_rounding": true,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          2.080955309,
+          2.092385003
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.01718869612264101,
+          0.019358030948948945
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 55
+      },
+      {
+        "printed_table": "4",
+        "covariate": "pathological_stage_ge3",
+        "outcome": "distant_MFS",
+        "point_HR": 2.24,
+        "CI95": [
+          1.07,
+          4.43
+        ],
+        "printed_P": "0.021",
+        "printed_interval_excludes_1_beyond_rounding": true,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          2.170858125,
+          2.18348918
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.025064312167334787,
+          0.027110710879646838
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 31
+      },
+      {
+        "printed_table": "4",
+        "covariate": "presalvage_PSA_ge_0_5",
+        "outcome": "biochemical_PFS",
+        "point_HR": 0.86,
+        "CI95": [
+          0.54,
+          1.77
+        ],
+        "printed_P": "0.776",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          0.971738133,
+          0.983552236
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.6012799772315922,
+          0.6354834870513506
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 43
+      },
+      {
+        "printed_table": "4",
+        "covariate": "presalvage_PSA_ge_0_5",
+        "outcome": "distant_MFS",
+        "point_HR": 0.66,
+        "CI95": [
+          0.34,
+          1.89
+        ],
+        "printed_P": "0.119",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          0.794654013,
+          0.808563541
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.32870951795543524,
+          0.3560699188686921
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 21
+      },
+      {
+        "printed_table": "4",
+        "covariate": "interval",
+        "outcome": "biochemical_PFS",
+        "point_HR": 0.92,
+        "CI95": [
+          0.87,
+          0.96
+        ],
+        "printed_P": "<0.001",
+        "printed_interval_excludes_1_beyond_rounding": true,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          0.908886682,
+          0.918898797
+        ],
+        "logWald_center_compatible": true,
+        "logWald_width_only_P_interval": [
+          6.88758749133094e-05,
+          0.0052143013378023306
+        ],
+        "possible_Wald_width_only_P_overlap": true,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": null
+      },
+      {
+        "printed_table": "4",
+        "covariate": "interval",
+        "outcome": "distant_MFS",
+        "point_HR": 0.98,
+        "CI95": [
+          0.92,
+          0.99
+        ],
+        "printed_P": "0.015",
+        "printed_interval_excludes_1_beyond_rounding": true,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          0.949355044,
+          0.959361767
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.11430998732708354,
+          0.47968088075813387
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": null
+      },
+      {
+        "printed_table": "4",
+        "covariate": "age_gt_70",
+        "outcome": "biochemical_PFS",
+        "point_HR": 1.72,
+        "CI95": [
+          0.87,
+          2.42
+        ],
+        "printed_P": "0.232",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          1.445328682,
+          1.456665713
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.03527500465012239,
+          0.040250690775780175
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 58
+      },
+      {
+        "printed_table": "4",
+        "covariate": "age_gt_70",
+        "outcome": "distant_MFS",
+        "point_HR": 1.33,
+        "CI95": [
+          0.76,
+          3.45
+        ],
+        "printed_P": "0.445",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          1.612753856,
+          1.625753671
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.4516604186206332,
+          0.46825315587987976
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 27
+      },
+      {
+        "printed_table": "4",
+        "covariate": "SVI",
+        "outcome": "biochemical_PFS",
+        "point_HR": 2.77,
+        "CI95": [
+          0.64,
+          3.96
+        ],
+        "printed_P": "0.025",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          1.584747614,
+          1.59919511
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.027371328411263742,
+          0.029510962585387473
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 19
+      },
+      {
+        "printed_table": "4",
+        "covariate": "SVI",
+        "outcome": "distant_MFS",
+        "point_HR": 1.19,
+        "CI95": [
+          0.83,
+          1.59
+        ],
+        "printed_P": "0.006",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          1.14351432,
+          1.154047226
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.27589839095309127,
+          0.3128287173319747
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 142
+      },
+      {
+        "printed_table": "4",
+        "covariate": "EPE",
+        "outcome": "biochemical_PFS",
+        "point_HR": 1.24,
+        "CI95": [
+          0.98,
+          2.25
+        ],
+        "printed_P": "0.030",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          1.479484708,
+          1.490360695
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.29708767649411594,
+          0.32375064048545277
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 88
+      },
+      {
+        "printed_table": "4",
+        "covariate": "EPE",
+        "outcome": "distant_MFS",
+        "point_HR": 1.46,
+        "CI95": [
+          0.77,
+          2.68
+        ],
+        "printed_P": "0.027",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          1.430515641,
+          1.44252383
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.22694656860443893,
+          0.24168357514749733
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 39
+      },
+      {
+        "printed_table": "4",
+        "covariate": "PSM",
+        "outcome": "biochemical_PFS",
+        "point_HR": 2.21,
+        "CI95": [
+          1.14,
+          3.78
+        ],
+        "printed_P": "0.691",
+        "printed_interval_excludes_1_beyond_rounding": true,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          2.069933574,
+          2.081784091
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.00897437620242132,
+          0.010066660931039736
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 43
+      },
+      {
+        "printed_table": "4",
+        "covariate": "PSM",
+        "outcome": "distant_MFS",
+        "point_HR": 1.67,
+        "CI95": [
+          0.84,
+          3.42
+        ],
+        "printed_P": "0.724",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          1.688645907,
+          1.701212803
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.14768129475155004,
+          0.15679626512636818
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 31
+      },
+      {
+        "printed_table": "4",
+        "covariate": "preprostatectomy_PSA_ge_10",
+        "outcome": "biochemical_PFS",
+        "point_HR": 0.98,
+        "CI95": [
+          0.75,
+          1.46
+        ],
+        "printed_P": "0.852",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          1.041141201,
+          1.051701003
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.8797575705732551,
+          0.9301864362658854
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 135
+      },
+      {
+        "printed_table": "4",
+        "covariate": "preprostatectomy_PSA_ge_10",
+        "outcome": "distant_MFS",
+        "point_HR": 0.87,
+        "CI95": [
+          0.24,
+          1.65
+        ],
+        "printed_P": "0.329",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          0.621751558,
+          0.636769189
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.7652912395285605,
+          0.788578939890153
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 17
+      },
+      {
+        "printed_table": "5",
+        "covariate": "pathological_grade_ge3",
+        "outcome": "biochemical_PFS",
+        "point_HR": 1.96,
+        "CI95": [
+          0.56,
+          2.24
+        ],
+        "printed_P": "0.023",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          1.113743687,
+          1.126243757
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.054167779703474764,
+          0.06005007334091627
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 32
+      },
+      {
+        "printed_table": "5",
+        "covariate": "pathological_grade_ge3",
+        "outcome": "distant_MFS",
+        "point_HR": 1.12,
+        "CI95": [
+          1.02,
+          1.89
+        ],
+        "printed_P": "0.004",
+        "printed_interval_excludes_1_beyond_rounding": true,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          1.383211842,
+          1.393691142
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.448548536559696,
+          0.494319566576244
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 158
+      },
+      {
+        "printed_table": "5",
+        "covariate": "interval",
+        "outcome": "biochemical_PFS",
+        "point_HR": 0.98,
+        "CI95": [
+          0.87,
+          1.12
+        ],
+        "printed_P": "<0.001",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          0.982076881,
+          0.992156742
+        ],
+        "logWald_center_compatible": true,
+        "logWald_width_only_P_interval": [
+          0.6822121202414335,
+          0.8216466046120496
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": null
+      },
+      {
+        "printed_table": "5",
+        "covariate": "interval",
+        "outcome": "distant_MFS",
+        "point_HR": 1.32,
+        "CI95": [
+          0.86,
+          1.74
+        ],
+        "printed_P": "0.020",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          1.217959359,
+          1.228586586
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.11299768403286128,
+          0.1324176512998064
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": null
+      },
+      {
+        "printed_table": "5",
+        "covariate": "SVI",
+        "outcome": "biochemical_PFS",
+        "point_HR": 1.46,
+        "CI95": [
+          1.23,
+          2.27
+        ],
+        "printed_P": "0.005",
+        "printed_interval_excludes_1_beyond_rounding": true,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          1.665720565,
+          1.676193605
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.013587426605453212,
+          0.01756600774299389
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 161
+      },
+      {
+        "printed_table": "5",
+        "covariate": "SVI",
+        "outcome": "distant_MFS",
+        "point_HR": 1.78,
+        "CI95": [
+          0.96,
+          2.25
+        ],
+        "printed_P": "0.016",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          1.464231881,
+          1.475152534
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.0071446062053035445,
+          0.008848100087452458
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 84
+      },
+      {
+        "printed_table": "5",
+        "covariate": "EPE",
+        "outcome": "biochemical_PFS",
+        "point_HR": 2.44,
+        "CI95": [
+          1.71,
+          3.46
+        ],
+        "printed_P": "0.042",
+        "printed_interval_excludes_1_beyond_rounding": true,
+        "P_CI_5pct_decision_split": false,
+        "logWald_center_range": [
+          2.427091881,
+          2.437719221
+        ],
+        "logWald_center_compatible": true,
+        "logWald_width_only_P_interval": [
+          5.625939637605935e-07,
+          8.684314125992825e-07
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 123
+      },
+      {
+        "printed_table": "5",
+        "covariate": "EPE",
+        "outcome": "distant_MFS",
+        "point_HR": 1.58,
+        "CI95": [
+          0.64,
+          2.33
+        ],
+        "printed_P": "0.037",
+        "printed_interval_excludes_1_beyond_rounding": false,
+        "P_CI_5pct_decision_split": true,
+        "logWald_center_range": [
+          1.215061727,
+          1.227222474
+        ],
+        "logWald_center_compatible": false,
+        "logWald_width_only_P_interval": [
+          0.15911146485242575,
+          0.1714762080135711
+        ],
+        "possible_Wald_width_only_P_overlap": false,
+        "minimum_events_from_CI_if_ordinary_binary_Cox_Wald": 37
+      }
+    ],
+    "same_5pct_convention_splits": 10,
+    "logWald_CI_center_splits": 21,
+    "minimum_events_greater_than_full_n": [
+      142,
+      88,
+      135,
+      158,
+      161,
+      123
+    ],
+    "full_n": 85
+  },
+  "spport": {
+    "randomized_total": 1792,
+    "eligible_total": 1716,
+    "excluded_after_randomization": [
+      28,
+      24,
+      24
+    ],
+    "final_differences_pp": [
+      10.4,
+      16.5,
+      6.1
+    ],
+    "asco_post_paired_differences": [
+      16.5,
+      10.4,
+      6.1
+    ],
+    "rounding_guaranteed_separation_first_two_pp": [
+      6.0,
+      6.0
+    ],
+    "midterm_3v2_exceeds_p_boundary": true
+  }
+}
