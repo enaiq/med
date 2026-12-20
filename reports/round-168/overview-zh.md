@@ -8,6 +8,7 @@
 | [ETER100 肾癌试验的分析集与引证](eter100-analysis-population-lineage/report-zh.md) | 北肿将符合方案集的 19.0／11.0 月与 HR 0.55 标为意向治疗集；527 人在会摘与终刊的两组分母排列不同。 |
 | [梗阻性黄疸 CA19-9 的鉴别分母与校正排序](obstructive-jaundice-ca19-9-evidence/report-zh.md) | 508 人的单阈值四格给准确率 72.05%，正文为 74.0%；同一良性层的胆红素分箱合计 179，正文组大小为 166。 |
 | [创伤性颅脑损伤的预后验证与 Rotterdam 评分](tbi-prognostic-validation-grid/report-zh.md) | 逐人等权单阈值下，郑州 10 行灵敏度与特异度共同匹配表1分母的有 0 行；灵璧双语摘要并列相反的显著性陈述。 |
+| [高危神经母细胞瘤维持期的生存证据](neuroblastoma-maintenance-survival-lineage/report-zh.md) | 深圳原刊把两项试验结果接在同句；SIOPEN 原刊同一表中免疫组与全体组的总生存点估计和区间三元组 25/26 行逐位相同。 |
 
 ## 证据边界
 
