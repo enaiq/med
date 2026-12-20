@@ -1,0 +1,308 @@
+{
+  "bmc_ILN_minus_conventional_external_AUC": -0.021,
+  "bmc_accuracy_cases_under_single_case_level_threshold": [
+    {
+      "integer_correct_candidates": [],
+      "n": 64,
+      "reported_percent": "88.6"
+    },
+    {
+      "integer_correct_candidates": [],
+      "n": 64,
+      "reported_percent": "83.0"
+    },
+    {
+      "integer_correct_candidates": [],
+      "n": 64,
+      "reported_percent": "69.0"
+    },
+    {
+      "integer_correct_candidates": [],
+      "n": 150,
+      "reported_percent": "91.8"
+    }
+  ],
+  "bmc_external_PR_AUC_SVM_fusion": {
+    "model_performance_paragraph_interval": [
+      0.792,
+      0.929
+    ],
+    "point": 0.872,
+    "region_and_reader_paragraphs_interval": [
+      0.82,
+      0.924
+    ]
+  },
+  "bmc_f1_confusion_matrix_consistency": {
+    "FR_RAD": {
+      "compatible_prevalence_exact": [
+        "11/24",
+        "13/24"
+      ],
+      "compatible_prevalence_interval": [
+        0.4583333333333333,
+        0.5416666666666666
+      ],
+      "conservative_lower_bound_binary_negative": 0.8778286578046504,
+      "conservative_lower_bound_binary_positive": 0.8748918734350103,
+      "conservative_lower_bound_macro_or_support_weighted_F1": 0.8748918734350103,
+      "conservative_lower_bound_micro_equal_accuracy": 0.8855,
+      "upper_rounding_edge_reported_F1": 0.8545
+    },
+    "ILN_RAD": {
+      "compatible_prevalence_exact": [
+        "29/60",
+        "31/60"
+      ],
+      "compatible_prevalence_interval": [
+        0.48333333333333334,
+        0.5166666666666667
+      ],
+      "conservative_lower_bound_binary_negative": 0.6913570020377396,
+      "conservative_lower_bound_binary_positive": 0.6724741126210861,
+      "conservative_lower_bound_macro_or_support_weighted_F1": 0.6724741126210861,
+      "conservative_lower_bound_micro_equal_accuracy": 0.6895,
+      "upper_rounding_edge_reported_F1": 0.5815
+    }
+  },
+  "bmc_fr_rad_accuracy_using_printed_Se_Sp": {
+    "IgG4_positive_20_of_64": 0.8905,
+    "MALT_positive_44_of_64": 0.8815,
+    "unweighted_Se_Sp_mean": 0.886
+  },
+  "bmc_low_signal_T2_core_and_margin_rate_checks": {
+    "T2_core": {
+      "IgG4": {
+        "percent": "85.3",
+        "pooled": 68,
+        "pooled_solution": [
+          58
+        ],
+        "training": 48,
+        "training_solution": []
+      },
+      "MALT": {
+        "percent": "15.1",
+        "pooled": 146,
+        "pooled_solution": [
+          22
+        ],
+        "training": 102,
+        "training_solution": []
+      }
+    },
+    "margin": {
+      "IgG4": {
+        "percent": "45.8",
+        "pooled": 68,
+        "pooled_solution": [],
+        "training": 48,
+        "training_solution": [
+          22
+        ]
+      },
+      "MALT": {
+        "percent": "78.4",
+        "pooled": 146,
+        "pooled_solution": [],
+        "training": 102,
+        "training_solution": [
+          80
+        ]
+      }
+    }
+  },
+  "bmc_reader_agreement_rate_checks": {
+    "IgG4": 70.0,
+    "MALT": 72.72727272727273,
+    "count_compatible_with_overall_printed_at_64": [],
+    "overall": 71.875,
+    "overall_printed": 72.3
+  },
+  "center_and_class_overlap_bound": {
+    "bmc_training_and_external": [
+      [
+        48,
+        102
+      ],
+      [
+        20,
+        44
+      ]
+    ],
+    "china_training_and_external": [
+      [
+        70,
+        88
+      ],
+      [
+        32,
+        43
+      ]
+    ],
+    "max_same_center_same_class_intersection_by_cohort_if_centers_align": [
+      136,
+      63
+    ],
+    "max_same_center_same_class_intersection_total_if_centers_align": 199,
+    "max_same_class_intersection_pool": 199,
+    "min_bmc_unpaired_same_center_same_class": 15,
+    "min_china_unpaired_same_center_same_class": 34
+  },
+  "china_DeLong_Z_two_sided_positive_control": {
+    "P": [
+      8.854896862414147e-05,
+      0.004104717989879507,
+      0.0011540500847815347,
+      0.013893701577248634
+    ],
+    "Z": [
+      3.92,
+      2.87,
+      3.25,
+      2.46
+    ]
+  },
+  "china_external_linear_DeLong_bounds_with_arbitrary_ties": [
+    {
+      "all_compatible_half_loss_units": [
+        {
+          "empirical_AUC": 0.7332848837209303,
+          "half_loss_units": 734,
+          "min_DeLong_variance": 0.0016213847313053347,
+          "min_cost": 55317180,
+          "min_symmetric_total_width": 0.1578443737835793
+        },
+        {
+          "empirical_AUC": 0.732921511627907,
+          "half_loss_units": 735,
+          "min_DeLong_variance": 0.0015934798220812471,
+          "min_cost": 55149255,
+          "min_symmetric_total_width": 0.15648018512907402
+        },
+        {
+          "empirical_AUC": 0.7325581395348837,
+          "half_loss_units": 736,
+          "min_DeLong_variance": 0.0014808519405598909,
+          "min_cost": 54146048,
+          "min_symmetric_total_width": 0.1508488092741189
+        }
+      ],
+      "m": 32,
+      "max_width_accounting_for_print_rounding": 0.117,
+      "minimum_width_any_compatible_order_and_ties": 0.1508488092741189,
+      "n": 43,
+      "printed_95_CI": [
+        0.675,
+        0.791
+      ],
+      "printed_AUC": 0.733
+    },
+    {
+      "all_compatible_half_loss_units": [
+        {
+          "empirical_AUC": 0.8234011627906976,
+          "half_loss_units": 486,
+          "min_DeLong_variance": 0.001217624236766729,
+          "min_cost": 29248938,
+          "min_symmetric_total_width": 0.13678633364430914
+        },
+        {
+          "empirical_AUC": 0.8230377906976745,
+          "half_loss_units": 487,
+          "min_DeLong_variance": 0.0012968727510729427,
+          "min_cost": 30101413,
+          "min_symmetric_total_width": 0.141167508450377
+        },
+        {
+          "empirical_AUC": 0.8226744186046512,
+          "half_loss_units": 488,
+          "min_DeLong_variance": 0.001302363029438319,
+          "min_cost": 30226726,
+          "min_symmetric_total_width": 0.14146600742072626
+        }
+      ],
+      "m": 32,
+      "max_width_accounting_for_print_rounding": 0.123,
+      "minimum_width_any_compatible_order_and_ties": 0.13678633364430914,
+      "n": 43,
+      "printed_95_CI": [
+        0.762,
+        0.884
+      ],
+      "printed_AUC": 0.823
+    },
+    {
+      "all_compatible_half_loss_units": [
+        {
+          "empirical_AUC": 0.9244186046511628,
+          "half_loss_units": 208,
+          "min_DeLong_variance": 0.0004981519466245299,
+          "min_cost": 8070400,
+          "min_symmetric_total_width": 0.08749172573798722
+        },
+        {
+          "empirical_AUC": 0.9240552325581395,
+          "half_loss_units": 209,
+          "min_DeLong_variance": 0.0005267866213205087,
+          "min_cost": 8383199,
+          "min_symmetric_total_width": 0.08997118393052003
+        },
+        {
+          "empirical_AUC": 0.9236918604651163,
+          "half_loss_units": 210,
+          "min_DeLong_variance": 0.0005000668203933251,
+          "min_cost": 8150310,
+          "min_symmetric_total_width": 0.08765972158803602
+        }
+      ],
+      "m": 32,
+      "max_width_accounting_for_print_rounding": 0.057,
+      "minimum_width_any_compatible_order_and_ties": 0.08749172573798722,
+      "n": 43,
+      "printed_95_CI": [
+        0.902,
+        0.958
+      ],
+      "printed_AUC": 0.924
+    }
+  ],
+  "china_logistic_OR_Wald_precision_bounds_if_unit_binary": {
+    "bilateral_orbital_involvement": {
+      "geometric_center_interval_at_rounded_endpoints": [
+        1.8201466287087973,
+        1.8212475806435544
+      ],
+      "max_log_CI_width_at_rounded_endpoints": 0.8918855082710425,
+      "max_log_Wald_SE_at_rounded_endpoints": 0.22752599417798533,
+      "min_SE_with_n158": 0.318222913670292,
+      "min_SE_with_n233": 0.26204871283216735,
+      "minimum_unit_weight_sample_n": 310,
+      "printed_95_CI": [
+        1.166,
+        2.843
+      ],
+      "printed_OR": 1.983
+    },
+    "extraocular_muscle_involvement": {
+      "geometric_center_interval_at_rounded_endpoints": [
+        1.379106504226559,
+        1.3801368591556418
+      ],
+      "max_log_CI_width_at_rounded_endpoints": 0.4922961772861137,
+      "max_log_Wald_SE_at_rounded_endpoints": 0.1255880672219702,
+      "min_SE_with_n158": 0.318222913670292,
+      "min_SE_with_n233": 0.26204871283216735,
+      "minimum_unit_weight_sample_n": 1015,
+      "printed_95_CI": [
+        1.079,
+        1.764
+      ],
+      "printed_OR": 1.246
+    }
+  },
+  "dynamic_programming_independent_controls": {
+    "exact_minima_agree_with_small_bruteforce_n2_n4_and_n3_n3": true,
+    "external_n32_n43_minima_invariant_to_class_exchange_AUC_924": true
+  }
+}

@@ -8,6 +8,7 @@
 | [CANTAB-PAL：参照轴和诊断分母](cantab-pal-reference-axis-and-citations/report-zh.md) | 同一对诊断率在国内标作aMCI、在两版综述标作合并结局；四格对应不同分母。 |
 | [INTERLACE：复发部位与国内临床转引](interlace-cervical-estimand-lineage/report-zh.md) | 随机比较是诱导策略；局部/盆腔复发与仅远处复发应分列。 |
 | [小肠腺癌：分母与生存时钟](small-bowel-adenocarcinoma-denominator-lineage/report-zh.md) | 国内18中心症状六格的检验统计量可由另一分母复得；早期241例的120月晚于刊载随访上限。 |
+| [眼眶 MALT 与 IgG4 相关眼病：外验精度和分母](orbital-malt-igg4-validation/report-zh.md) | 公开区间与标准模型条件界分离；单一静态混淆矩阵的 F1 边界另复算。 |
 
 ## 证据边界
 
