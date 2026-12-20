@@ -6,6 +6,9 @@
 | --- | --- |
 | [CAPS 胰腺癌高危监测：人年、分期及国内引文](caps-pancreatic-screening-lineage/report-zh.md) | 同一已刊人年最多 10 例；所报每 160 人年一例与该口径分开。 |
 | [阑尾杯状细胞腺癌：模型区间与病例可用信息](appendiceal-gca-cox-evidence/report-zh.md) | 按原文表2归属，167 人风险集的标准 Cox 精度较所刊区间宽。 |
+| [FUGEN 胶质瘤：随机臂、终点与安全计数](fugen-glioma-endpoint-provenance/report-zh.md) | 4.2／32.5 月来自两随机臂；同安全集在会议与终刊的事件计数不同。 |
+| [宣武帕金森病认知量表：回忆条目与 ROC](xuanwu-pd-mci-scale-provenance/report-zh.md) | 回忆数字跨条目、常模 84/88 格复得，ROC 分母另有 28／61 指纹。 |
+| [滤泡性淋巴瘤：PRIMA 与 RELEVANCE](prima-relevance-endpoints/report-zh.md) | 44.6% 来自复合事件频数的补比；外部基准重建得到不同尾概率。 |
 
 ## 证据边界
 
