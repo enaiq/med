@@ -1,0 +1,439 @@
+{
+  "chest": {
+    "confidence_interval_complement": {
+      "eTable3": {
+        "all_benign": {
+          "error_ci_exact_complement": false,
+          "error_ci_from_published_correct_pct_ci": [
+            0.253,
+            0.524
+          ],
+          "error_ci_published": [
+            0.287,
+            0.385
+          ],
+          "error_count": 106,
+          "n": 314,
+          "subgroup": "all_benign"
+        },
+        "match": 12,
+        "mismatching": [
+          {
+            "error_ci_exact_complement": false,
+            "error_ci_from_published_correct_pct_ci": [
+              0.253,
+              0.524
+            ],
+            "error_ci_published": [
+              0.287,
+              0.385
+            ],
+            "error_count": 106,
+            "n": 314,
+            "subgroup": "all_benign"
+          }
+        ],
+        "total": 13
+      },
+      "eTable5": {
+        "all_benign": {
+          "error_ci_exact_complement": true,
+          "error_ci_from_published_correct_pct_ci": [
+            0.354,
+            0.528
+          ],
+          "error_ci_published": [
+            0.354,
+            0.528
+          ],
+          "error_count": 56,
+          "n": 127,
+          "subgroup": "all_benign"
+        },
+        "match": 13,
+        "mismatching": [],
+        "total": 13
+      }
+    },
+    "department": {
+      "pulmonary_benign": 86,
+      "pulmonary_feasible_se_sp_if_prevalence_ignored": [
+        {
+          "npv_pct": 95.714285714,
+          "p": 35,
+          "tn": 67,
+          "tp": 32
+        }
+      ],
+      "pulmonary_lung_from_printed_prevalence": 69,
+      "pulmonary_npv_pct_via_bayes_from_three_rounded_printed_rates": 89.00160938,
+      "pulmonary_sensitivity_candidate_counts_with_prevalence": [],
+      "pulmonary_specificity_candidate_counts_with_prevalence": [
+        48
+      ],
+      "thoracic_lung_by_complement": 349,
+      "thoracic_lung_candidate_counts_at_printed_prevalence": [],
+      "thoracic_prevalence_pct_by_complement": 89.487179487
+    },
+    "external_at_locked_threshold": {
+      "fn": 29,
+      "fp": 56,
+      "npv": 71.0,
+      "ppv": 87.415730337,
+      "se": 93.062200957,
+      "sp": 55.905511811,
+      "tn": 71,
+      "tp": 389
+    }
+  },
+  "historical_control": {
+    "1999_true_count_candidates": [
+      [
+        43
+      ],
+      [
+        32
+      ]
+    ],
+    "2003_healthy_jackknife_pct": 80.487804878,
+    "2003_healthy_minus_bronchoscopy_specificity_pp": 45.564191905,
+    "2003_healthy_vs_bronchoscopy_specificity_pct": [
+      82.926829268,
+      37.362637363
+    ]
+  },
+  "lu": {
+    "CAS_name_code_mismatches": [
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "age_mean_gap_lower_at_two_decimal_rounding_years": 38.9,
+    "age_only_auc_conservative_lower_for_same_pooled_lung_vs_healthy": 0.928775534,
+    "breast_age_and_weight_exact_numeric_reuse": true,
+    "holdout_310_if_exact_60_40": [
+      186,
+      124
+    ],
+    "lung_two_sex_percentages_sum": 101.0,
+    "q2_equals_prose_accuracy_times_100_panels": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "six_part_single_holdout_sizes_if_balanced_canonical_kfold": [
+      51,
+      52
+    ],
+    "table1_percentages": {
+      "healthy": {
+        "common_denominator_search_limit": 360,
+        "common_denominator_solutions": [
+          {
+            "integer_numerators": {
+              "current_smoke": 4,
+              "female": 90,
+              "former_smoke": 3,
+              "male": 45,
+              "never_smoke": 128
+            },
+            "n": 135
+          },
+          {
+            "integer_numerators": {
+              "current_smoke": 8,
+              "female": 180,
+              "former_smoke": 6,
+              "male": 90,
+              "never_smoke": 256
+            },
+            "n": 270
+          }
+        ],
+        "printed_denominator_count_solutions": {
+          "current_smoke": [],
+          "female": [],
+          "former_smoke": [],
+          "male": [],
+          "never_smoke": []
+        },
+        "printed_n": 134
+      },
+      "lung": {
+        "common_denominator_search_limit": 360,
+        "common_denominator_solutions": [
+          {
+            "integer_numerators": {
+              "current_smoke": 4,
+              "diabetes": 15,
+              "former_smoke": 65,
+              "hypertension": 28,
+              "never_smoke": 110
+            },
+            "n": 179
+          },
+          {
+            "integer_numerators": {
+              "current_smoke": 8,
+              "diabetes": 30,
+              "former_smoke": 130,
+              "hypertension": 56,
+              "never_smoke": 220
+            },
+            "n": 358
+          }
+        ],
+        "printed_denominator_count_solutions": {
+          "current_smoke": [],
+          "diabetes": [],
+          "former_smoke": [],
+          "hypertension": [],
+          "never_smoke": []
+        },
+        "printed_n": 176
+      }
+    },
+    "table1_weight_invariance": {
+      "breast": {
+        "compatible": false,
+        "lower_minus_printed_weight_upper": 6.493031625,
+        "necessary_weight_mean_bounds_from_height_and_BMI": [
+          58.978031625,
+          60.875342375
+        ],
+        "printed_weight_mean_rounding_range": [
+          52.475,
+          52.485
+        ]
+      },
+      "healthy": {
+        "compatible": true,
+        "lower_minus_printed_weight_upper": -2.052424375,
+        "necessary_weight_mean_bounds_from_height_and_BMI": [
+          59.452575625,
+          62.457610461
+        ],
+        "printed_weight_mean_rounding_range": [
+          61.495,
+          61.505
+        ]
+      },
+      "lung": {
+        "compatible": true,
+        "lower_minus_printed_weight_upper": -2.134827125,
+        "necessary_weight_mean_bounds_from_height_and_BMI": [
+          63.420172875,
+          67.416950225
+        ],
+        "printed_weight_mean_rounding_range": [
+          65.545,
+          65.555
+        ]
+      }
+    },
+    "table_order_statistic_violations": [
+      {
+        "higher_summary": "mean",
+        "min_difference_at_three_decimal_rounding": 0.266,
+        "row": 4,
+        "table": 3
+      },
+      {
+        "higher_summary": "median",
+        "min_difference_at_three_decimal_rounding": 0.363,
+        "row": 3,
+        "table": 5
+      }
+    ]
+  },
+  "sun": {
+    "confusions": {
+      "combined": {
+        "binary_score_auc": 0.9041666667,
+        "fn": 1,
+        "fp": 4,
+        "tn": 28,
+        "tp": 14
+      },
+      "ct": {
+        "binary_score_auc": 0.7416666667,
+        "fn": 4,
+        "fp": 8,
+        "tn": 24,
+        "tp": 11
+      },
+      "voc": {
+        "binary_score_auc": 0.6927083333,
+        "fn": 5,
+        "fp": 9,
+        "tn": 23,
+        "tp": 10
+      }
+    },
+    "improvement_comparison_p": {
+      "ct": {
+        "sensitivity": {
+          "independent_pearson_p": 0.14164469,
+          "two_sided_exact_paired_p_range": [
+            0.25,
+            0.375
+          ]
+        },
+        "specificity": {
+          "independent_pearson_p": 0.200184804,
+          "two_sided_exact_paired_p_range": [
+            0.125,
+            0.387695312
+          ]
+        }
+      },
+      "voc": {
+        "sensitivity": {
+          "independent_pearson_p": 0.067889155,
+          "two_sided_exact_paired_p_range": [
+            0.125,
+            0.21875
+          ]
+        },
+        "specificity": {
+          "independent_pearson_p": 0.120310587,
+          "two_sided_exact_paired_p_range": [
+            0.0625,
+            0.266845703
+          ]
+        }
+      }
+    },
+    "or_bounds": {
+      "conditional_binary_auc_range": [
+        0.7010416667,
+        0.8260416667
+      ],
+      "false_positives": [
+        9,
+        17
+      ],
+      "joint_reported_specificity_minus_upper_pp": 15.625,
+      "needed_positive_intersections": [
+        7,
+        13
+      ],
+      "number_of_16_fixed_boolean_fusion_rules_reproducing_both_counts": 0,
+      "specificity_pct": [
+        46.875,
+        71.875
+      ],
+      "true_positives": [
+        11,
+        15
+      ]
+    },
+    "table1_bonferroni_p_at_min_pearson": 0.15417353,
+    "table1_recomputed_pearson": [
+      {
+        "compound": "acetone",
+        "computed_X2": 3.224085366,
+        "computed_p": 0.072562322,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "cyclopentane",
+        "computed_X2": 0.658091085,
+        "computed_p": 0.417234672,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "3-methylpentane",
+        "computed_X2": 4.584131944,
+        "computed_p": 0.032269312,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "toluene",
+        "computed_X2": 4.519230769,
+        "computed_p": 0.033515897,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "dmf",
+        "computed_X2": 2.409099702,
+        "computed_p": 0.120631725,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "ethylbenzene",
+        "computed_X2": 6.463315972,
+        "computed_p": 0.011012395,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "naphthalene",
+        "computed_X2": 1.246459386,
+        "computed_p": 0.264229794,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "nonane",
+        "computed_X2": 2.217153996,
+        "computed_p": 0.136484451,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "o-xylene",
+        "computed_X2": 1.17639881,
+        "computed_p": 0.278090348,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "beta-pinene",
+        "computed_X2": 1.439375,
+        "computed_p": 0.230240506,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "dipentene",
+        "computed_X2": 2.259836916,
+        "computed_p": 0.132768042,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "dimethyl-succinate",
+        "computed_X2": 1.261286718,
+        "computed_p": 0.261407673,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "nonanal",
+        "computed_X2": 0.70404212,
+        "computed_p": 0.401428808,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      },
+      {
+        "compound": "tridecane",
+        "computed_X2": 0.667303877,
+        "computed_p": 0.41399318,
+        "rounded_X2_matches": true,
+        "rounded_p_matches": true
+      }
+    ]
+  }
+}
