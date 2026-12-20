@@ -1,0 +1,100 @@
+{
+  "source_ids": [
+    "CGP22",
+    "JUNK12",
+    "HTA16",
+    "WILEY18",
+    "LEE13"
+  ],
+  "cai": {
+    "source": "CGP22",
+    "label": "aMCI",
+    "se": "96.9",
+    "sp": "80.8",
+    "statistic_citation": 17,
+    "education_citation": 14
+  },
+  "mother": {
+    "source": "JUNK12",
+    "clinical_groups": {
+      "mild_probable_ad": 19,
+      "amnestic_mci": 17,
+      "healthy": 22
+    },
+    "accuracy_all_three_pct": {
+      "pal_total_errors_adjusted": "81.0",
+      "cerad_delayed_recall": "77.6",
+      "combined_pal_cerad": "84.5"
+    }
+  },
+  "review": {
+    "sources": [
+      "HTA16",
+      "WILEY18"
+    ],
+    "cell_order": [
+      "TP",
+      "FN",
+      "TN",
+      "FP"
+    ],
+    "rows": [
+      {
+        "endpoint": "early_dementia",
+        "cells": [
+          18,
+          4,
+          35,
+          1
+        ],
+        "se": "81.8",
+        "sp": "97.2",
+        "auc": "0.914",
+        "ppv": "94.7",
+        "npv": "89.7",
+        "lr_plus": "5.35",
+        "lr_minus": "0.0.3"
+      },
+      {
+        "endpoint": "mci_or_early_dementia",
+        "cells": [
+          31,
+          1,
+          21,
+          5
+        ],
+        "se": "96.9",
+        "sp": "80.8",
+        "auc": "0.897",
+        "ppv": "86.1",
+        "npv": "95.5",
+        "lr_plus": "5.04",
+        "lr_minus": "0.04"
+      }
+    ]
+  },
+  "review_control_wiley": {
+    "source": "WILEY18",
+    "endpoint": "O_Connell_probable_ad_CANTAB_PAL",
+    "clinical_pos_neg": [
+      34,
+      16
+    ],
+    "cells": [
+      23,
+      11,
+      16,
+      0
+    ],
+    "se": "67.6",
+    "sp": "100"
+  },
+  "lee": {
+    "source": "LEE13",
+    "healthy_enrolled": 184,
+    "all_battery_completed": 85,
+    "pal_format": "first_trial_memory_correct_count",
+    "z": "0.47",
+    "p_one_tail": "0.236"
+  }
+}

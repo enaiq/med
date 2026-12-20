@@ -1,0 +1,303 @@
+{
+  "schema": "med.aggregate-evidence.v1",
+  "as_of_utc": "2026-12-20",
+  "repository_dedup": {
+    "branch": "review/med-audits",
+    "fixed_commit": "b859f78a6803a8e8497434ba1937526d247fc3feef21d7c5630c5ffbb301a79a",
+    "tree_entries": 7071,
+    "read_case_directories": [
+      "round-09/cervical-staging-provenance",
+      "round-10/cervical-ploidy-table",
+      "round-13/cervical-guideline-attribution",
+      "round-17/cervical-screening-denominators",
+      "round-30/compassion16-cervical-chain",
+      "round-87/shape-cervical-surgery",
+      "round-105/keynote-a18-stage-cutoffs",
+      "round-106/cjmri-nact-cervix-positive-class",
+      "round-141/cervical-mesonephric-event-budget-audit"
+    ]
+  },
+  "sources": {
+    "china_review": {
+      "label": "《实用肿瘤杂志》2026;41(5):393–399",
+      "doi": "10.3785/syzlzz.2026.056",
+      "url": "https://html.rhhz.net/syzlzz/html/ac50adab74c9a2fe9baa430a57e5295e.htm",
+      "locator": "§1、§3 引文[24]及§5 引文[48]"
+    },
+    "china_2023": {
+      "label": "《中国癌症杂志》2023;33(11):969–980",
+      "doi": "10.19401/j.cnki.1007-3639.2023.11.001",
+      "url": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2023.11.001/",
+      "locator": "印页970，§1.1，引文[2]；期刊排印页公开索引"
+    },
+    "caca": {
+      "label": "中国抗癌协会《中国恶性肿瘤学科发展报告（2024）》妇科篇（协会网页）",
+      "url": "https://wap.cacakp.com/appnews/detail/id/22867",
+      "locator": "§2.1.3 INTERLACE结果和放疗技术段"
+    },
+    "esmo": {
+      "label": "Annals of Oncology ESMO 2023 LBA8",
+      "doi": "10.1016/j.annonc.2023.10.028",
+      "url": "https://doi.org/10.1016/j.annonc.2023.10.028",
+      "locator": "Methods/Results；34(Suppl 2):S1276"
+    },
+    "interlace": {
+      "label": "The Lancet 2024;404:1525–1535",
+      "doi": "10.1016/S0140-6736(24)01438-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39419054/",
+      "repository_landing": "https://discovery.ucl.ac.uk/id/eprint/10204824/",
+      "locator": "Methods Randomisation and masking / Statistical analysis, Table 2, Results印页1529–1530, Figure 2"
+    },
+    "correction": {
+      "label": "The Lancet Department of Error",
+      "doi": "10.1016/S0140-6736(25)00207-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39922670/",
+      "locator": "2025年2月附录更正通知"
+    },
+    "eortc": {
+      "label": "JCO EORTC-55994 正式公开摘要",
+      "doi": "10.1200/JCO.22.02852",
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.22.02852",
+      "locator": "Methods/Results/Conclusion；41:5035–5043"
+    },
+    "eortc_pfs": {
+      "label": "ASCO Daily News 作者解读",
+      "url": "https://dailynews.ascopubs.org/do/neoadjuvant-chemotherapy-followed-surgery-not-superior-chemoradiation-locally-advanced",
+      "locator": "PFS 对照结果段"
+    },
+    "china_media": {
+      "label": "医悦汇来源的梅斯医学公开页面（2024-01-23；临床媒体）",
+      "url": "https://www.medsci.cn/article/show_article.do?id=fb68810485cb",
+      "locator": "§1 INTERLACE，结果段；顺序为对照、研究组"
+    },
+    "compassion_sponsor": {
+      "label": "康方生物申办方会后报告",
+      "url": "https://akesobio.com/en/media/akeso-news/250321/",
+      "locator": "COMPASSION-18 safety run-in；Overall Response Rate 段；公布可评估者84.8%，无同段整数分母"
+    },
+    "ago": {
+      "label": "德国AGO子宫委员会公开立场",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11175829/",
+      "locator": "Table 2和讨论；已讨论局部复发与放疗技术外推"
+    },
+    "ijgc_comment": {
+      "label": "International Journal of Gynecological Cancer 社论",
+      "url": "https://www.international-journal-of-gynecological-cancer.com/article/S1048-891X%2824%2922181-2/fulltext",
+      "locator": "原ESMO试验与不同放疗技术、跨试验比较讨论"
+    }
+  },
+  "interlace": {
+    "registry_id_from_article": "NCT01566240",
+    "eudract_id_from_article": "2011-001300-35",
+    "arm_order": [
+      "induction chemotherapy then concurrent chemoradiotherapy",
+      "concurrent chemoradiotherapy only"
+    ],
+    "n": [
+      250,
+      250
+    ],
+    "meeting_2023": {
+      "median_followup_months": 64,
+      "pfs_5y": [
+        73,
+        64
+      ],
+      "pfs_hr": 0.65,
+      "pfs_ci": [
+        0.46,
+        0.91
+      ],
+      "pfs_p": 0.013,
+      "os_5y": [
+        80,
+        72
+      ],
+      "os_hr": 0.61,
+      "os_ci": [
+        0.4,
+        0.91
+      ],
+      "os_p": 0.04,
+      "concurrent_cisplatin_4_or_5_cycles_percent": [
+        84,
+        89
+      ],
+      "external_rt_completion_percent": [
+        97,
+        92
+      ],
+      "brachy_completion_percent": [
+        95,
+        89
+      ]
+    },
+    "lancet_2024": {
+      "data_cutoff": "2024-03-01",
+      "median_followup_months": 67,
+      "pfs_5y": [
+        72,
+        64
+      ],
+      "pfs_hr": 0.65,
+      "pfs_ci": [
+        0.46,
+        0.91
+      ],
+      "pfs_p": 0.013,
+      "os_5y": [
+        80,
+        72
+      ],
+      "os_hr": 0.6,
+      "os_ci": [
+        0.4,
+        0.91
+      ],
+      "os_p": 0.015,
+      "pfs_events": 151,
+      "first_relapses": 131,
+      "deaths_without_prior_relapse": 20,
+      "os_deaths": 114,
+      "os_deaths_by_arm": [
+        48,
+        66
+      ],
+      "planned_os_events": 192,
+      "concurrent_ge4": [
+        212,
+        224
+      ],
+      "concurrent_full_five": [
+        169,
+        197
+      ],
+      "adverse_events_leading_to_discontinuation": [
+        68,
+        33
+      ],
+      "definitive_ebrt_on_or_off": [
+        246,
+        239
+      ],
+      "ebrt_on_trial": [
+        242,
+        231
+      ],
+      "imrt_on_trial": [
+        102,
+        93
+      ],
+      "crt3d_on_trial": [
+        140,
+        138
+      ],
+      "local_or_pelvic_relapse": [
+        27,
+        22
+      ],
+      "distant_only_relapse": [
+        17,
+        30
+      ],
+      "distant_only_p_printed": 0.015
+    }
+  },
+  "publications": {
+    "china_review_interlace_2026": {
+      "pfs_5y": [
+        72,
+        64
+      ],
+      "pfs_p": 0.013,
+      "os_5y": [
+        80,
+        72
+      ],
+      "os_p": 0.015
+    },
+    "china_media_2024": {
+      "analysis_arm_order": [
+        "CCRT",
+        "induction then CCRT"
+      ],
+      "first_label": "5年生存率",
+      "first_pct": [
+        64,
+        73
+      ],
+      "first_p": 0.013,
+      "second_label": "5年无进展生存率",
+      "second_pct": [
+        72,
+        80
+      ],
+      "second_p": 0.04
+    },
+    "eortc_55994": {
+      "analysis_arm_order": [
+        "neoadjuvant chemotherapy then surgery",
+        "CCRT"
+      ],
+      "n": [
+        314,
+        312
+      ],
+      "median_followup_years": 8.7,
+      "deaths": 198,
+      "primary_os5y": [
+        72,
+        76
+      ],
+      "primary_os5y_ci": [
+        [
+          66,
+          77
+        ],
+        [
+          70,
+          80
+        ]
+      ],
+      "secondary_pfs5y": [
+        57,
+        66
+      ],
+      "pfs_hr_ccrt_vs_surgery": 0.73,
+      "pfs_95ci": [
+        0.57,
+        0.93
+      ],
+      "pfs_p": 0.011,
+      "china_2026_label": "相当"
+    },
+    "compassion18": {
+      "safety_run_in": true,
+      "china_2026_cr": [
+        28,
+        34
+      ],
+      "china_2026_rate": 84.8,
+      "china_2026_trae_ge3": [
+        20,
+        34
+      ],
+      "china_2026_trae_percent": 58.8,
+      "sponsor_evaluable_cr_percent": 84.8
+    }
+  },
+  "public_prior_check": {
+    "queries": [
+      "INTERLACE / NCT01566240 / 10.1016/S0140-6736(24)01438-7 + corrections, PubPeer, Blacklight, Retraction Watch",
+      "EORTC-55994 / 10.1200/JCO.22.02852 + 57 66 / 相当 / PubPeer",
+      "10.3785/syzlzz.2026.056 + INTERLACE / COMPASSION-18 / 28/34"
+    ],
+    "existing_related": [
+      "Lancet正式附录更正",
+      "AGO和IJGC既有放疗技术/局部结局讨论",
+      "ASCO作者访谈已刊EORTC次要PFS HR与P值",
+      "申办方已报道可评估COMPASSION-18 CR率"
+    ],
+    "bounded": true
+  }
+}

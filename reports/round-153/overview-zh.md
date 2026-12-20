@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [膀胱 VI-RADS：判定四格与量化分母](vi-rads-muscle-invasion-evidence/report-zh.md) | 华西双参数 NPV 由同表四格复得92.86%；泰州量化率闭合在另一分母。 |
+| [CANTAB-PAL：参照轴和诊断分母](cantab-pal-reference-axis-and-citations/report-zh.md) | 同一对诊断率在国内标作aMCI、在两版综述标作合并结局；四格对应不同分母。 |
+| [INTERLACE：复发部位与国内临床转引](interlace-cervical-estimand-lineage/report-zh.md) | 随机比较是诱导策略；局部/盆腔复发与仅远处复发应分列。 |
 
 ## 证据边界
 
