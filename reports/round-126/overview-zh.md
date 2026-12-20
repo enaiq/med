@@ -9,6 +9,7 @@
 | [口腔癌负担与可视筛查](oral-cancer-screening-denominators/report-zh.md) | 长沙2030年三模型均值15,054，刊25,054；关联估计的人群与湖南病例对照原文不同。 |
 | [硬纤维瘤术后复发](desmoid-recurrence-evidence/report-zh.md) | 113例论文两处把12例复发分配到相反部位；81例资料区分入院时已复发和术后事件。 |
 | [NETTER 放射配体试验](netter-prrt-evidence/report-zh.md) | 中国指南并列不同截点的PFS和缓解率；8.4月为单臂中位数，最终森林图年龄分母同列相差3。 |
+| [NPI-Q、ADNI 与原量表验证](npi-q-adni-score-and-validation/report-zh.md) | 青岛稿以简版名称描述完整计分，五项 F 超过普通 ANOVA 界；原验证的重测 P、阳性域总数也有差异。 |
 
 ## 证据边界
 
