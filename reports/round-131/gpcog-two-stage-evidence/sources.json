@@ -1,0 +1,105 @@
+{
+  "schema": "published-aggregate-source-map/v1",
+  "retrieved_in_utc": "2026-12-20",
+  "prior_baseline": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "6f5552878bcc8f9822cd8a894cd37bc25fb16fa17c4e97da365554f7ee446348",
+    "rounds": "1–130",
+    "related_documents_screened": 219,
+    "identity_fields": "DOIs, exact scale names, and printed fields"
+  },
+  "sources": [
+    {
+      "id": "li",
+      "doi": "10.1017/S1041610213001117",
+      "landing": "https://www.cambridge.org/core/journals/international-psychogeriatrics/article/abs/validation-of-the-general-practitioner-assessment-of-cognition-chinese-version-gpcogc-in-china/B05FDF0D9D038D9F31AE613BFEA8B568",
+      "carrier": "Publisher record; author-shared, typeset 2013 issue used for printed tables.",
+      "locators": [
+        {
+          "location": "Abstract; pp. 1650–1652 Methods; p. 1653 Table 1",
+          "inputs": [
+            "/li/cohort"
+          ],
+          "fields": "Recruitment counts, three demographic distributions and group percentages, dementia reference counts, GPCOG/MMSE/HDS summary moments."
+        },
+        {
+          "location": "p. 1654 Table 4 and Validity text",
+          "inputs": [
+            "/li/metrics"
+          ],
+          "fields": "Six fixed-denominator ROC-summary columns, specificity, sensitivity, four other diagnostic row labels."
+        }
+      ]
+    },
+    {
+      "id": "xu",
+      "doi": "10.1177/1533317519860333",
+      "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10653373/",
+      "carrier": "NLM archive of 2019 article full text.",
+      "locators": [
+        {
+          "location": "Methods: Instruments and Measurements; Results, Tables 1–3",
+          "inputs": [
+            "/xu"
+          ],
+          "fields": "Possible MCI two-section rule, NIA/AA reference counts, GPCOG/MMSE screen counts and diagnostic percentages."
+        }
+      ]
+    },
+    {
+      "id": "liu",
+      "doi": "10.12114/j.issn.1007-9572.2021.00.228",
+      "landing": "https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2021.00.228",
+      "carrier": "Formal journal landing and publicly mirrored typeset August 2021 issue used for tables.",
+      "locators": [
+        {
+          "location": "pp. 2821–2823 §§1.2.5, 2.1, 2.2, 2.5; Tables 4–5; reference 11",
+          "inputs": [
+            "/liu"
+          ],
+          "fields": "Integer scale, sample flow and matched denominators, three ROC operating points, confusion table and four printed indices."
+        }
+      ]
+    },
+    {
+      "id": "yang",
+      "doi": "10.3724/SP.J.1329.2024.04010",
+      "landing": "https://cjournal.hep.com.cn/2096-0328/CN/1217460195951120717",
+      "carrier": "Formal HTML and published paginated original.",
+      "locators": [
+        {
+          "location": "§§1.1.1.2, 2.1.1.3, 2.2; p. 379 Table 2, Table 3 and §3.2; p. 380 Table 4 and §3.4",
+          "inputs": [
+            "/yang"
+          ],
+          "fields": "AD8 criteria and NC quartiles, score-bin frequencies, component frequencies and statistics, empirical operating point and rank/ROC checks."
+        },
+        {
+          "location": "p. 380 §4, p. 382 reference 17, and printed reference 10",
+          "inputs": [],
+          "fields": "Explicit attribution to Xu et al. and prior use by Liu et al."
+        }
+      ]
+    }
+  ],
+  "bounded_prior_check": {
+    "as_of_utc": "2026-12-20",
+    "surfaces": [
+      "journal notices and PubMed",
+      "publicly indexed PubPeer",
+      "publicly indexed Retraction Watch",
+      "publicly indexed Blacklight and Metascience",
+      "repository neighboring case files"
+    ],
+    "field_searches": [
+      "12.5 and 0.43",
+      "127.295",
+      "233 and 123",
+      "61.6",
+      "63.7 and 82.6",
+      "patient scores 5 to 8 with informant criterion"
+    ],
+    "further_limit": "Open indices and exact DOI/field matches; not an exhaustive adjudication."
+  }
+}
