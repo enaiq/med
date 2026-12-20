@@ -1,0 +1,457 @@
+{
+  "scope": {
+    "audit_date_utc": "2026-12-20",
+    "baseline_ref": "review/med-audits",
+    "baseline_commit": "9de8f5daa78f573902a344ea85e9e3f452f159fc3ee906e6fb6c2a1e6ba77df3",
+    "pinned_tree_entries": 6759,
+    "targeted_text_files_read": 463,
+    "comparators": [
+      {
+        "round": 137,
+        "field": "Pan brb3.2418 table1 STT group comparisons"
+      },
+      {
+        "round": 138,
+        "field": "ADR-230024 DRS C14 forest"
+      },
+      {
+        "round": 140,
+        "field": "ADR-230024 BHT-Cog T6 instrument identity"
+      },
+      {
+        "round": 145,
+        "field": "Chinese HVLT, independent DOI and study"
+      }
+    ],
+    "scope_search": [
+      "0057333",
+      "ADR-230024",
+      "Shape Trail Test",
+      "STT-A/B",
+      "形状连线"
+    ],
+    "external_prior": [
+      {
+        "name": "Casey Handmer Alzheimer audit",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "public_scope": "In-page PMC3577727 and PMC10578337; exact DOI/field indexed query"
+      },
+      {
+        "name": "Blacklight",
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "public_scope": "Indexed exact DOI/title search, not full deposit"
+      },
+      {
+        "name": "Metascience Observatory",
+        "url": "https://metascienceobservatory.org/",
+        "public_scope": "Indexed exact DOI/title search, not full deposit"
+      },
+      {
+        "name": "PubPeer",
+        "url": "https://pubpeer.com/",
+        "public_scope": "Indexed exact DOI/title and field terms"
+      },
+      {
+        "name": "Retraction Watch",
+        "url": "https://retractionwatch.com/",
+        "public_scope": "Indexed exact DOI/title and field terms"
+      },
+      {
+        "name": "Publishers",
+        "public_scope": "Open notices linked from publication and exact DOI with correction/erratum/更正"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "zhao",
+      "title": "The Shape Trail Test: Application of a New Variant of the Trail Making Test",
+      "doi": "10.1371/journal.pone.0057333",
+      "landing": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0057333",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/23437370/",
+      "locators": [
+        "PLOS ONE 8(2):e57333, official native PDF proof-read",
+        "p1 abstract, general n",
+        "p2 §Statistical Analysis and §1, one-way ANOVA and failures",
+        "p3 Table 1 stratified means/sample SD/F; p4 Table 2 bins, AUC-comparison footnote, roles, threshold seconds",
+        "p4 §4 and Table 3 one-minute subset and second failure count"
+      ],
+      "fields": {
+        "all_n": [
+          1151,
+          898,
+          421
+        ],
+        "first_B_failures": [
+          17,
+          43,
+          128
+        ],
+        "second_B_failures": 196,
+        "one_min_subsample_n": [
+          172,
+          241,
+          61
+        ],
+        "one_min_scores_among_missing_full": 5,
+        "strata_cut_rule": [
+          "age<=65 lower",
+          "education<=12 lower"
+        ],
+        "strata_n": [
+          [
+            336,
+            206,
+            86
+          ],
+          [
+            313,
+            192,
+            72
+          ],
+          [
+            201,
+            236,
+            138
+          ],
+          [
+            301,
+            264,
+            125
+          ]
+        ],
+        "table2_A_B_cut_seconds": [
+          [
+            80,
+            220
+          ],
+          [
+            70,
+            200
+          ],
+          [
+            90,
+            240
+          ],
+          [
+            80,
+            220
+          ]
+        ],
+        "table2_roc_A_B_SeSp_milli": [
+          [
+            917,
+            721,
+            924,
+            750
+          ],
+          [
+            872,
+            778,
+            907,
+            725
+          ],
+          [
+            846,
+            667,
+            764,
+            699
+          ],
+          [
+            884,
+            664,
+            895,
+            670
+          ]
+        ],
+        "table1_A_M_SD_F": [
+          [
+            [
+              54.8,
+              70,
+              132.4
+            ],
+            [
+              19.8,
+              32.3,
+              75.1
+            ],
+            155.85
+          ],
+          [
+            [
+              49.3,
+              70.6,
+              117.7
+            ],
+            [
+              17.4,
+              33.6,
+              73.1
+            ],
+            117.4
+          ],
+          [
+            [
+              65.2,
+              88.3,
+              119.3
+            ],
+            [
+              24.5,
+              40.9,
+              59
+            ],
+            69.04
+          ],
+          [
+            [
+              55.8,
+              74.1,
+              120
+            ],
+            [
+              17.9,
+              32.9,
+              69.1
+            ],
+            128.4
+          ]
+        ],
+        "table1_B_M_SD_F": [
+          [
+            [
+              146.8,
+              198.6,
+              289.1
+            ],
+            [
+              47.8,
+              103.3,
+              118.6
+            ],
+            84.72
+          ],
+          [
+            [
+              136.3,
+              195.3,
+              292
+            ],
+            [
+              50.2,
+              84.3,
+              133.1
+            ],
+            112.22
+          ],
+          [
+            [
+              197.3,
+              259,
+              321.8
+            ],
+            [
+              62.6,
+              95.8,
+              134.1
+            ],
+            59.81
+          ],
+          [
+            [
+              157.5,
+              219.2,
+              285
+            ],
+            [
+              49.7,
+              91.9,
+              123.2
+            ],
+            98.6
+          ]
+        ],
+        "table2_g1_auc_ci_Z": [
+          830,
+          913,
+          [
+            765,
+            896
+          ],
+          [
+            866,
+            959
+          ],
+          0.36,
+          0.71
+        ]
+      }
+    },
+    {
+      "id": "yu",
+      "title": "Systematic Review and Meta-Analysis of Brief Cognitive Instruments to Evaluate Suspected Dementia in Chinese-Speaking Populations",
+      "doi": "10.3233/ADR-230024",
+      "landing": "https://journals.sagepub.com/doi/full/10.3233/ADR-230024",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/37849633/",
+      "archive": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10578337/",
+      "locators": [
+        "J Alzheimers Dis Rep 2023;7:973–987",
+        "Methods forest plots: metaprop and Clopper–Pearson; Table 1 study C20; references [53] Zhao",
+        "p981 Fig2 STT-A and STT-B four C20 strata, printed rates and interval endpoints",
+        "p982 diagnostic accuracy / heterogeneity / cutoffs for dementia; separate MCI section"
+      ],
+      "fields": {
+        "forest_A_milli": [
+          [
+            [
+              919,
+              839,
+              967
+            ],
+            [
+              720,
+              669,
+              768
+            ]
+          ],
+          [
+            [
+              875,
+              776,
+              941
+            ],
+            [
+              780,
+              729,
+              824
+            ]
+          ],
+          [
+            [
+              848,
+              777,
+              903
+            ],
+            [
+              667,
+              597,
+              731
+            ]
+          ],
+          [
+            [
+              881,
+              811,
+              932
+            ],
+            [
+              664,
+              608,
+              718
+            ]
+          ]
+        ],
+        "forest_B_milli": [
+          [
+            [
+              919,
+              839,
+              967
+            ],
+            [
+              750,
+              700,
+              795
+            ]
+          ],
+          [
+            [
+              903,
+              810,
+              960
+            ],
+            [
+              725,
+              672,
+              774
+            ]
+          ],
+          [
+            [
+              761,
+              681,
+              829
+            ],
+            [
+              697,
+              628,
+              759
+            ]
+          ],
+          [
+            [
+              896,
+              829,
+              943
+            ],
+            [
+              671,
+              615,
+              724
+            ]
+          ]
+        ],
+        "forest_pooled_A_B_milli": [
+          [
+            877,
+            711
+          ],
+          [
+            875,
+            713
+          ]
+        ],
+        "forest_caption_n_G4_ad": 125,
+        "actual_source_doi": "10.1371/journal.pone.0057333"
+      }
+    },
+    {
+      "id": "scd",
+      "title": "中国阿尔茨海默病临床前期主观认知下降诊断流程与规范专家共识",
+      "landing": "https://www.alzheimer.org.cn/app/articles/article_detail/15/159",
+      "locators": [
+        "学会正式发布载体; §执行功能评估：形状连线测验A和B、参考文献［35］"
+      ],
+      "fields": {
+        "zhao_marker": 35,
+        "zhao_doi": "10.1371/journal.pone.0057333",
+        "source_role": "instrument scope; separate from diagnostic performance meta-analysis"
+      }
+    },
+    {
+      "id": "cn25",
+      "title": "轻度认知损害的神经心理评估专家共识（2025版）",
+      "doi": "10.3760/cma.j.cn112137-20240612-01322",
+      "landing": "https://doi.org/10.3760/cma.j.cn112137-20240612-01322",
+      "locators": [
+        "中华医学杂志 2025;105(3):204–218",
+        "注意与执行功能章节；表5及其上海常模说明；STT-A/B各自1SD与1.5SD界线"
+      ],
+      "fields": {
+        "table5_unit": "分",
+        "table5_target": "MCI",
+        "sample_thresholds": [
+          [
+            "50–59,初中,STT-A,1.5SD",
+            80
+          ],
+          [
+            "60–69,高中,STT-B,1.5SD",
+            220
+          ]
+        ]
+      }
+    }
+  ]
+}
