@@ -1,0 +1,85 @@
+{
+  "date_utc": "2026-12-20",
+  "repository": {
+    "name": "enaiq/med",
+    "branch": "review/med-audits",
+    "fixed_commit": "edbcb76cdeace2491ff3b245915f68f47e831200e5faa8b069dd0fe8d948ec57",
+    "recursive_tree_size": 8712,
+    "truncated": false,
+    "nearby_reports": [
+      {
+        "path": "reports/round-113/duodenal-gist-survival-clock/report-zh.md",
+        "full_text_characters": 5509,
+        "exact_target_doi_matches": [],
+        "distinction": "国内17中心741例GIST；20220621-00349，间质瘤术后OS/DFS"
+      },
+      {
+        "path": "reports/round-126/netter-prrt-evidence/report-zh.md",
+        "full_text_characters": 5517,
+        "exact_target_doi_matches": [],
+        "distinction": "NETTER-1/2人群及证据版本，随机试验层"
+      },
+      {
+        "path": "reports/round-171/pnet-grade-validation-and-extraction/report-zh.md",
+        "full_text_characters": 5514,
+        "exact_target_doi_matches": [],
+        "distinction": "胰腺 PNET 病理分级和模型择模、综述抽取，不是DNET匹配生存"
+      },
+      {
+        "path": "reports/round-119/gnens-ct-risk-validation-audit/report-zh.md",
+        "full_text_characters": 4240,
+        "exact_target_doi_matches": [],
+        "distinction": "郑州胃神经内分泌影像，182/162；20230323-00126 等，胃而非十二指肠"
+      },
+      {
+        "path": "reports/round-147/promid-clarinet-evidence-lineage/report-zh.md",
+        "full_text_characters": 5524,
+        "exact_target_doi_matches": [],
+        "distinction": "PROMID/CLARINET及延伸，晚期胃肠胰治疗证据线"
+      },
+      {
+        "path": "reports/round-153/small-bowel-adenocarcinoma-denominator-lineage/report-zh.md",
+        "full_text_characters": 3840,
+        "exact_target_doi_matches": [],
+        "distinction": "国内18中心2,056十二指肠腺癌；另241小肠腺癌，病理和队列均异"
+      }
+    ]
+  },
+  "prior_public_checks": [
+    {
+      "scope": "Blacklight RNG article visible HTML",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "queries": [
+        "20241120",
+        "05013-0"
+      ],
+      "status": "可见页面中两精确尾码未匹配"
+    },
+    {
+      "scope": "Metascience Observatory findings visible HTML",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "queries": [
+        "20241120",
+        "05013-0"
+      ],
+      "status": "可见页面中两精确尾码未匹配"
+    },
+    {
+      "scope": "PubPeer / Retraction Watch / Evidence Guide (index-domain search)",
+      "queries": [
+        "site:pubpeer.com + either exact DOI",
+        "site:retractionwatch.com OR site:evidenceguide.org + either exact suffix, duodenal neuroendocrine"
+      ],
+      "status": "本次域限定索引结果无精确条目"
+    },
+    {
+      "scope": "Correction, journal title and exact DOI (public index)",
+      "queries": [
+        "20241120 / 05013-0 with correction, erratum and 勘误",
+        "十二指肠神经内分泌肿瘤 + 20241120 + 勘误/更正"
+      ],
+      "status": "检索返回原刊/题录及相邻主题，所见范围未出现本报告的这些字段或对应正式更正"
+    }
+  ],
+  "scope_limit": "正负结果限上述索引、可见页面和固定树邻近原文；不把检索空白视为全球新颖性证明。已阻路径和等价源终止。"
+}
