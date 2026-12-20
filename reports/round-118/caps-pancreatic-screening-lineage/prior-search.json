@@ -1,0 +1,78 @@
+{
+  "as_of_utc": "2026-12-20",
+  "repository": {
+    "name": "enaiq/med",
+    "branch": "review/med-audits",
+    "freeze": "ebaf6b109c29a4d023ea878ff375327893927dc8da0e1b2916b52afecdfb2e11",
+    "listed_entries": 5469,
+    "adjacent_reports_read": [
+      [
+        "reports/round-33/pancreatic-high-risk-screening/report-zh.md",
+        "Cheung et al. Hong Kong diabetes-risk data and recommendation 7 of Nanjing consensus; the Nature Fig 3 timing claim and CAPS cohort analyses were distinct."
+      ],
+      [
+        "reports/round-103/ipmn-lineage/report-zh.md",
+        "IPMN diagnosis and postoperative histology/survival, different papers and estimands."
+      ],
+      [
+        "reports/round-114/pancreatic-consolidation-evidence-lineage/report-zh.md",
+        "CONKO-007 and LAP07, locally advanced treatment, not primary screening."
+      ]
+    ]
+  },
+  "primary_exact_DOIs": [
+    "10.1200/JCO.22.00298",
+    "10.1001/jamaoncol.2024.1930",
+    "10.19401/j.cnki.1007-3639.2025.01.001",
+    "10.1038/s43856-026-01822-0",
+    "10.14218/CSP.2026.00004",
+    "10.3760/cma.j.cn321463-20211223-00768",
+    "10.1038/nature09515",
+    "10.1016/j.gie.2021.12.002"
+  ],
+  "public_indexes": [
+    {
+      "label": "Blacklight public seed-reporting index",
+      "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+      "scope": "Available seeded_in_paper data snapshot, 457,812 characters",
+      "exact_target_doi_hits": 0
+    },
+    {
+      "label": "Metascience Observatory, Europe PMC RNG",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+      "scope": "Project CSV export snapshot, 1,380,405 characters",
+      "exact_target_doi_hits": 0
+    },
+    {
+      "label": "PubPeer, Retraction Watch, Evidence Guide and DOI/erratum",
+      "scope": "Limited public web and bibliographic terms in checks below, with official article read-backs."
+    }
+  ],
+  "queries": [
+    "\"10.1200/JCO.22.00298\" \"person-years\" PubPeer \"160\" critical correction",
+    "\"4,462\" \"160 person-years\" \"Dbouk\" corrected OR incorrect OR erratum",
+    "\"2024.1930\" \"31%\" \"38.5%\" erratum incorrect stage comments pancreas Blackford",
+    "\"10.1038/s43856-026-01822-0\" \"15 stage I\" correction Dbouk",
+    "\"10.14218/CSP.2026.00004\" \"21 years\" correction PubPeer",
+    "site:pubpeer.com \"JCO.22.00298\" OR \"jamaoncol.2024.1930\" OR \"csp.2026.00004\"",
+    "site:retractionwatch.com OR site:evidence.guide \"JCO.22.00298\" OR \"jamaoncol.2024.1930\" OR \"s43856-026-01822-0\""
+  ],
+  "affirmative_existing_notices": [
+    {
+      "landing": "https://ascopubs.org/doi/10.1200/JCO.22.00298",
+      "kind": "Authors state CAPS1–4 results are updated, and Fig 1 already attributes 14 PDAC records to the earlier report; a positive lineage control, not a new detection of reused cases."
+    },
+    {
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/39264597/",
+      "kind": "JAMA Oncology byline correction; the stage percentages remain as in the currently available article."
+    },
+    {
+      "landing": "https://xiahepublishing.com/2835-3315/CSP-2026-00004",
+      "kind": "Current official English secondary publication explains its origin and selected narrative updates; explicit published 21-year statement still visible."
+    },
+    {
+      "landing": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1993861/full",
+      "kind": "Prior literature separately reports Blackford 26 vs 20, correct stage I counts and warns of residual bias. This is consistent with the source, not an audit of Wang or the divergent Key Points/table."
+    }
+  ]
+}
