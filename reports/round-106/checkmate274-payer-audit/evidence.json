@@ -1,0 +1,650 @@
+{
+  "case": "R106_CheckMate274_payer_submission",
+  "audit_date_utc": "2026-12-20",
+  "arm_order_for_cm274": [
+    "nivolumab",
+    "placebo"
+  ],
+  "sources": {
+    "nhsa_main": {
+      "url": "https://www.nhsa.gov.cn/attach/Ypsnsp2025/YPSW202500532/YPSW202500532.pdf?download=1",
+      "other_official_path": "https://www.nhsa.gov.cn/attach/Ypsn2025/YPSW202500532/YPSW202500532.pdf",
+      "file": "nhsa-bms.pdf",
+      "official_copy": "nhsa-norm.pdf",
+      "sha256": "882bda3739563768cf5b8e6e11cbaee96b03cac0f5361ab9bf229d7993a4bf50",
+      "bytes": 2656338,
+      "date_on_document": "2025-07-20",
+      "id": "YPSW202500532",
+      "locators": "14 pages, efficacy types 1–10 appear twice in PDF pages 4–10; p8 types 4/5/6, p9 types 7/8/9, p10 type 10. RCTs counted once by type."
+    },
+    "trial_registry": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02632409",
+      "history": "https://clinicaltrials.gov/study/NCT02632409?tab=history",
+      "file": "ct-cm274.json",
+      "sha256": "fb907020d9e782c95749d85934fe40b357e2cacd05c93c81e2be4cdde39020cd",
+      "outcomes_index_0_based": [
+        0,
+        1
+      ],
+      "results_first_submit": "2021-07-16",
+      "results_first_post": "2021-12-01",
+      "last_update_of_snapshot": "2026-07-30"
+    },
+    "cm274_protocol": {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/09/NCT02632409/Prot_000.pdf",
+      "file": "protocol-274.pdf",
+      "sha256": "f7afef2e578bc4b7e5dbbcccb65c8f8e4c4b931a10e40916be38039ff89e17ad",
+      "date": "2019-10-18"
+    },
+    "cm274_sap": {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/09/NCT02632409/SAP_001.pdf",
+      "file": "sap-274.pdf",
+      "sha256": "25039a11d99d6232409ae98a9468bc8ac01bce3e29d23930cf73d2b5825ba37d",
+      "date": "2019-11-16",
+      "locators": "v2.0; printed 8–9 amendment history, 25–27 OS (PDF 26–28), 41–42 DFS censoring/stratification sensitivity"
+    },
+    "cm274_nejm": {
+      "url": "https://doi.org/10.1056/NEJMoa2034442",
+      "locators": "2020-08-27 database lock, abstract, Table 1 and Figure 1; NEJM update 2021-07-27"
+    },
+    "cm274_nejm_correction": {
+      "url": "https://doi.org/10.1056/NEJMx210012",
+      "locators": "NEJM p864; corrected treatment attribution of a death due to bowel perforation, rather than an efficacy correction"
+    },
+    "cm274_tga": {
+      "url": "https://www.tga.gov.au/sites/default/files/2023-06/auspar-opdivo-230606.pdf#page=17",
+      "locators": "AusPAR PM-2021-02518-1-4 pp15–18; Table 3 primary DFS; p17 Feb1 2021 OS event count"
+    },
+    "cm274_fda_original": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125554s097lbl.pdf#page=105",
+      "locators": "p105 Table 57, DFS"
+    },
+    "cm274_fda_later": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/125554s109lbl.pdf#page=104",
+      "file": "fda-iv-2022.pdf",
+      "sha256": "f8229056e6c5302d3038c95d660fb2528367b28b00e12d2f14b77667506a33ea",
+      "locators": "Table 57 repeats the US efficacy values; same historical print, not follow-up results"
+    },
+    "cm274_eau": {
+      "url": "https://medcomms.project.mimsit.net/wp-content/uploads/sites/6/2024/05/Galsky-et-al.-Bladder.-CA209-274.-Extended-follow-up-plus-OS.-EAU2024.-Oral.pdf#page=7",
+      "file": "eau-2024.pdf",
+      "sha256": "725801a121edf95aaaa788901bb3e13de7e8911a565fd0dc2aecbb48285105cb",
+      "locators": "PDF 5 design, 6 DFS, 7–8 OS including timing, threshold and events"
+    },
+    "cm274_jco": {
+      "url": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.24.00340#page=3",
+      "locators": "pp16–17 Table 1 and Methods, pp18–19 Figures 1A/B, 2A/B; on-line 2024-10-11"
+    },
+    "cm274_five_year": {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0923753425049300",
+      "doi": "10.1016/j.annonc.2025.09.139",
+      "locators": "Methods Estimands endpoints, Results DFS and OS; online 2025-10-17, issue 2026 Jan"
+    },
+    "cm274_cn_professional": {
+      "url": "https://www.urology.com.cn/Home/Detail?id=148",
+      "file": "cn-urology-portal.html",
+      "sha256": "660a38206f0ce08e1ee2b2b8f1a9b3a3ca77358e57fbbd40250e09f92c05c9c0",
+      "locators": "泌尿时讯 2025-02-25 编者按 and first paragraph"
+    },
+    "cm274_cn_review_control": {
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112330-20231207-00173",
+      "file": "cnreview-medj.html",
+      "sha256": "24fa520e8572556d0f7062f6ea8cc5ba519a47efcd52be49d7bf287c1eda1a71",
+      "locators": "中华泌尿外科杂志 2024;45(10), openly readable abstract"
+    },
+    "cm274_cn_control_eau": {
+      "url": "https://m.medlive.cn/cms/research/210635",
+      "locators": "opening paragraph note, OS boundary"
+    },
+    "cm274_cn_bms_approval": {
+      "url": "https://www.bms.com/cn/media/press-release-listing/02022023.html",
+      "file": "cn-msd-bms.html",
+      "sha256": "eebb0035f62c4eba1fce8b173ca2c4bfe5812d6e241b74f890b2b1d6afc27d90",
+      "locators": "company disclosure, 2023-01-19 dated notice"
+    },
+    "cm274_guangzhou_review": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10701436/#tbl0001",
+      "doi": "10.1016/j.tranon.2023.101851",
+      "locators": "Table 1 mUC row, 353/Third, NCT02632409; text paragraph for ref [61] calls it adjuvant"
+    },
+    "cm274_hubei_review": {
+      "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2024.1483454/full#T1",
+      "doi": "10.3389/fonc.2024.1483454",
+      "locators": "Table 1 CheckMate 274 row, endpoint PFS; result 6-month DFS; denominator 709"
+    },
+    "cm743_update": {
+      "url": "https://doi.org/10.1016/j.annonc.2022.08.077",
+      "locators": "LBA71, data lock May 6 2022, minimum 47.5 months, OS and PFS separate"
+    },
+    "cm743_figure": {
+      "url": "https://files.mkon.nu/fmfiles/file/Malignt%20mesoteliom%2C%20lungcancer%20kursen.pdf#page=65",
+      "file": "cm743-conf.pdf",
+      "sha256": "8fe6abfbc60987c4ecdb2aa25017053b6520487ccb4879626b3434a0b2da25d6",
+      "locators": "PDF 65, slide reproduction, 4-year update: OS by histology, right panel"
+    },
+    "cm649_global_2025": {
+      "url": "https://doi.org/10.1200/JCO.2025.43.4_suppl.398",
+      "locators": "ASCO GU original table, all randomized columns"
+    },
+    "cm649_china_2025": {
+      "url": "https://doi.org/10.1200/JCO.2025.43.4_suppl.392",
+      "locators": "ASCO GU China original table, all randomized Chinese columns; see also DOI 10.1002/ijc.34296 Fig2"
+    },
+    "cm816_final": {
+      "url": "https://doi.org/10.1056/NEJMoa2502931",
+      "locators": "2025 primary publication of the planned OS analysis, Methods open-label"
+    },
+    "cm816_registry": {
+      "url": "https://clinicaltrials.gov/study/NCT02998528?tab=researcher",
+      "locators": "Study Design masking; EFS BICR, pCR BIPR, whole study distinct from concurrent arms"
+    },
+    "cadth": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK601744/pdf/Bookshelf_NBK601744.pdf#page=16",
+      "table2": "https://www.ncbi.nlm.nih.gov/books/NBK601741/table/tr82698680670272_ch01_t02/?report=objectonly",
+      "table14": "https://www.ncbi.nlm.nih.gov/books/NBK601741/table/tr82698680670272_ch01_t14/?report=objectonly",
+      "lock_chronology": "https://www.ncbi.nlm.nih.gov/books/NBK601744/pdf/Bookshelf_NBK601744.pdf#page=49",
+      "locators": "CADTH Reimbursement Review, summary Table 2 printed 16, detailed Table 14, data lock methods printed 49. Table 2 source note cites CSR and erratum."
+    }
+  },
+  "payer_scope": {
+    "fixed_numbered_rows": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "printed_copies": 2,
+    "excluded_row": {
+      "row": 2,
+      "design": "MAIC"
+    },
+    "rct_rows": [
+      {
+        "row": 1,
+        "trial": "9DW",
+        "nct": "NCT04039607",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40349714/",
+        "arms": [
+          335,
+          333
+        ],
+        "payer_n": 668,
+        "payer_mask": "open",
+        "source_mask": "open",
+        "payer_control": "仑伐替尼/索拉非尼",
+        "source_control_class": "active"
+      },
+      {
+        "row": 3,
+        "trial": "8HW",
+        "nct": "NCT04008030",
+        "source_url": "https://doi.org/10.1056/NEJMoa2402141",
+        "arms": [
+          202,
+          101
+        ],
+        "central_confirmed_arms": [
+          171,
+          84
+        ],
+        "payer_n": 303,
+        "payer_mask": "open",
+        "source_mask": "open",
+        "payer_control": "化疗±西妥昔单抗/贝伐珠单抗",
+        "source_control_class": "active"
+      },
+      {
+        "row": 4,
+        "trial": "743",
+        "nct": "NCT02899299",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/33485464/",
+        "arms": [
+          303,
+          302
+        ],
+        "payer_n": 605,
+        "payer_mask": "open",
+        "source_mask": "open",
+        "payer_control": "培美曲塞+顺铂/卡铂",
+        "source_control_class": "active"
+      },
+      {
+        "row": 5,
+        "trial": "274",
+        "nct": "NCT02632409",
+        "source_url": "https://doi.org/10.1056/NEJMoa2034442",
+        "arms": [
+          353,
+          356
+        ],
+        "payer_n": 353,
+        "payer_mask": "double",
+        "source_mask": "double",
+        "payer_control": "安慰剂",
+        "source_control_class": "placebo_alone"
+      },
+      {
+        "row": 6,
+        "trial": "901",
+        "nct": "NCT03036098",
+        "source_url": "https://doi.org/10.1056/NEJMoa2309863",
+        "arms": [
+          304,
+          304
+        ],
+        "payer_n": 608,
+        "payer_mask": "open",
+        "source_mask": "open",
+        "payer_control": "吉西他滨-顺铂",
+        "source_control_class": "active"
+      },
+      {
+        "row": 7,
+        "trial": "577",
+        "nct": "NCT02743494",
+        "source_url": "https://doi.org/10.1056/NEJMoa2032125",
+        "update_url": "https://doi.org/10.1016/j.annonc.2021.08.1490",
+        "arms": [
+          532,
+          262
+        ],
+        "payer_n": 794,
+        "payer_mask": "double",
+        "source_mask": "double",
+        "payer_control": "安慰剂",
+        "source_control_class": "placebo_alone"
+      },
+      {
+        "row": 8,
+        "trial": "649",
+        "nct": "NCT02872116",
+        "source_url": "https://doi.org/10.1016/S0140-6736(21)00797-2",
+        "arms": [
+          789,
+          792
+        ],
+        "payer_n": 1581,
+        "payer_mask": "open",
+        "source_mask": "open",
+        "payer_control": "安慰剂",
+        "source_control_class": "active"
+      },
+      {
+        "row": 9,
+        "trial": "816",
+        "nct": "NCT02998528",
+        "source_url": "https://doi.org/10.1056/NEJMoa2202170",
+        "arms": [
+          179,
+          179
+        ],
+        "payer_n": 358,
+        "payer_mask": "double",
+        "source_mask": "open",
+        "payer_control": "化疗",
+        "source_control_class": "active"
+      },
+      {
+        "row": 10,
+        "trial": "77T",
+        "nct": "NCT04025879",
+        "source_url": "https://doi.org/10.1056/NEJMoa2311926",
+        "arms": [
+          229,
+          232
+        ],
+        "payer_n": 461,
+        "payer_mask": "double",
+        "source_mask": "double",
+        "payer_control": "化疗",
+        "source_control_class": "active_plus_placebo_control_regimen",
+        "payer_narrative_also_says": "化疗/PBO"
+      }
+    ],
+    "cm274_followup_dfs": {
+      "itt_median_months": [
+        22.0,
+        10.9
+      ],
+      "itt_hr": 0.71,
+      "pdl1_median_months": [
+        52.6,
+        8.4
+      ],
+      "pdl1_hr": 0.52
+    },
+    "cm649_global": {
+      "arms": [
+        789,
+        792
+      ],
+      "median_os_months": [
+        13.7,
+        11.6
+      ],
+      "hr_ci": [
+        0.79,
+        0.71,
+        0.88
+      ]
+    },
+    "cm649_china": {
+      "arms": [
+        99,
+        109
+      ],
+      "median_os_months": [
+        14.3,
+        10.3
+      ],
+      "hr_ci": [
+        0.63,
+        0.46,
+        0.85
+      ]
+    },
+    "cm743_4_year_non_epithelioid": {
+      "arms": [
+        74,
+        76
+      ],
+      "median_os_months": [
+        18.1,
+        8.8
+      ],
+      "os_hr_ci": [
+        0.48,
+        0.34,
+        0.68
+      ],
+      "pct_at_48_months_os": [
+        14,
+        1
+      ],
+      "payer_endpoint_wording": "降低疾病进展风险52%"
+    }
+  },
+  "cm274": {
+    "randomized_arms": [
+      353,
+      356
+    ],
+    "treated_arms": [
+      351,
+      348
+    ],
+    "mibc_arms": [
+      279,
+      281
+    ],
+    "upper_tract_arms": [
+      74,
+      75
+    ],
+    "upper_tract_renal_pelvis_arms": [
+      44,
+      52
+    ],
+    "upper_tract_ureter_arms": [
+      30,
+      23
+    ],
+    "pdl1_pos_irt_arms": [
+      140,
+      142
+    ],
+    "dfs_original": {
+      "lock_nejm_and_tga": "2020-08-27",
+      "itt_registry_median_months": [
+        20.76,
+        10.84
+      ],
+      "itt_nejm_median_months": [
+        20.8,
+        10.8
+      ],
+      "itt_adjusted_hr_ci": [
+        0.7,
+        0.55,
+        0.9
+      ],
+      "pdl1_pctci": 98.72,
+      "pdl1_reg_hr_ci": [
+        0.54,
+        0.35,
+        0.84
+      ],
+      "pdl1_nejm_hr_ci": [
+        0.55,
+        0.35,
+        0.85
+      ],
+      "pdl1_fda_95_hr_ci": [
+        0.55,
+        0.39,
+        0.77
+      ],
+      "pdl1_reg_nivolumab_median_lower_95": 22.01,
+      "pdl1_fda_nivolumab_median_lower_95": 21.2,
+      "p_value_itt": 0.0008,
+      "p_value_pdl1": 0.0005,
+      "fda_dfs_boundary_itt": 0.01784,
+      "fda_dfs_boundary_pdl1": 0.01282,
+      "fda_itt_event_components_local_distant_death_baseline": [
+        [
+          47,
+          108,
+          14,
+          1
+        ],
+        [
+          64,
+          127,
+          10,
+          3
+        ]
+      ],
+      "fda_itt_events": [
+        170,
+        204
+      ],
+      "fda_pdl1_events": [
+        55,
+        81
+      ]
+    },
+    "os_interim_2024_report": {
+      "itt": {
+        "event_arms": [
+          138,
+          166
+        ],
+        "median_months": [
+          69.5,
+          50.1
+        ],
+        "hr_nominal_95": [
+          0.76,
+          0.61,
+          0.96
+        ],
+        "median_min_followup": [
+          36.1,
+          31.6
+        ]
+      },
+      "pdl1": {
+        "event_arms": [
+          32,
+          52
+        ],
+        "median_months": [
+          null,
+          null
+        ],
+        "hr_nominal_95": [
+          0.56,
+          0.36,
+          0.86
+        ],
+        "median_min_followup": [
+          23.4,
+          11.4
+        ]
+      },
+      "pdl1_dfs_median_min_followup": [
+        37.1,
+        32.1
+      ],
+      "tga_early_cutoff": "2021-02-01",
+      "tga_early_observed_pdl1_os_events": 84,
+      "sap_v2_planned_interim_boundary_itt_no2": 0.00726,
+      "sap_v2_planned_interim_boundary_pdl1_no1": 0.001515
+    },
+    "five_year_report": {
+      "os_itt_median_months": [
+        75.0,
+        50.1
+      ],
+      "os_itt_hr_ci": [
+        0.83,
+        0.67,
+        1.02
+      ],
+      "os_pdl1_hr_ci": [
+        0.63,
+        0.44,
+        0.9
+      ],
+      "dfs_itt_hr_ci": [
+        0.74,
+        0.61,
+        0.9
+      ],
+      "interim_numbers_itt_pdl1": [
+        3,
+        2
+      ],
+      "ctdna_assessable": 133,
+      "ctdna_detectable": 54
+    },
+    "cadth_table2": {
+      "pdl1_header_n": [
+        353,
+        356
+      ],
+      "table14_pdl1_header_n": [
+        140,
+        142
+      ],
+      "pdl1_signal": {
+        "DFS": [
+          [
+            55,
+            39.3
+          ],
+          [
+            81,
+            57.0
+          ]
+        ],
+        "NUTRFS": [
+          [
+            54,
+            38.6
+          ],
+          [
+            78,
+            54.9
+          ]
+        ],
+        "DMFS": [
+          [
+            47,
+            33.6
+          ],
+          [
+            61,
+            43.0
+          ]
+        ],
+        "TTR": [
+          [
+            47,
+            33.6
+          ],
+          [
+            75,
+            52.8
+          ]
+        ]
+      },
+      "corrected_pdl1_dfs_hr_ci": [
+        0.55,
+        0.35,
+        0.85
+      ],
+      "corrected_pdl1_dfs_median_ci_lower": 21.19,
+      "cutoff": "2020-08-27",
+      "restricted_relock": "2021-04-13"
+    }
+  },
+  "novelty": {
+    "terms_casefolded": [
+      "nct02632409",
+      "checkmate 274",
+      "10.3760/cma.j.cn112330-20231207-00173",
+      "10.1056/nejmoa2034442",
+      "10.1200/jco.24.00340",
+      "10.1016/j.tranon.2023.101851",
+      "10.3389/fonc.2024.1483454",
+      "ypsw202500532"
+    ],
+    "lists": [
+      {
+        "file": "nov_blacklight.csv",
+        "rows": 500,
+        "hits": 0,
+        "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+      },
+      {
+        "file": "nov_rng.csv",
+        "rows": 418,
+        "hits": 0,
+        "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"
+      },
+      {
+        "file": "nov_supp.csv",
+        "rows": 26,
+        "hits": 0,
+        "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"
+      }
+    ],
+    "queries": [
+      "NCT02632409 CheckMate 274 PubPeer retraction erratum 353 709",
+      "10.1016/j.tranon.2023.101851 353 urothelial third line PubPeer correction",
+      "10.3389/fonc.2024.1483454 CheckMate 274 PFS DFS PubPeer correction",
+      "YPSW202500532 CheckMate 274 纳入353例 更正 CheckMate 649 安慰剂 CheckMate 816 双盲",
+      "NEJMoa2034442 July 27 2021 NEJMx210012 correction 0.54 0.55",
+      "NCT02632409 22.01 21.2 0.54 0.55 DFS regulatory"
+    ],
+    "explicit_prior": [
+      "NEJMx210012 corrected attribution of one fatal event, not a new finding; publication survival follow-up limitations; numerical registry estimate has also been summarized independently",
+      "CADTH disclosed error/correction in the primary CSR for DFS/NUTRFS, restricted DBL 2021-04-13 with unchanged 2020-08-27 data cutoff; regulatory summary heading and China filing are observed comparisons."
+    ],
+    "repo_head_read": "882ca1b2d6dd6820a3df384c9999c54589c8c82dc9c63e700d047bcdae0940ec",
+    "repo_tree_entries_read": 4911,
+    "distinct_existing_topics": [
+      "R22 POUT upper tract",
+      "R78 BC2001 bladder preservation",
+      "R79 upper tract clinical material and omics",
+      "R92 NIAGARA different randomized trial/regulatory crosswalk"
+    ]
+  }
+}
