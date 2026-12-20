@@ -7,6 +7,7 @@
 | [儿童肝母细胞瘤：事件数、风险组与生存时点](hepatoblastoma-risk-survival-lineage/report-zh.md) | 23院研究的常规Cox区间反推事件下限高于刊载死亡数；转移比较引用两组全体高危率。 |
 | [晚期乳头状肾癌：药名、登记号与分母](papillary-rcc-trial-evidence-lineage/report-zh.md) | 两份国内共识各有药名或登记号错置；PAPMET八个臂内格使用全体分母。 |
 | [肺黏液表皮样癌：三期生存与分组](pulmonary-mec-km-lineage/report-zh.md) | 年龄与性别的两组生存值和区间逐位复现；五个分区反推事件上限各为2，正文列4例。 |
+| [线条方向测验的计分、分母和引文](line-orientation-score-and-citation-provenance/report-zh.md) | 原稿组头合116，计数均值共同对应112；两篇不同线方向原研究共指同一社论 DOI。 |
 
 ## 证据边界
 
