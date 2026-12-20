@@ -1,0 +1,444 @@
+{
+  "challenge_and_ucsf": {
+    "UCSF_lesions_per_scan": 9.17142857,
+    "UCSF_lesions_per_unique_patient_aggregate_division": 12.46601942,
+    "UCSF_per_lesion_max_lower_bound_if_original_mean_sd_and_n": 7.88227262,
+    "all_excluded_out_challenge_table_2_total": 966,
+    "challenge_table_2_sums": {
+      "core_train": 402,
+      "excluded": 337,
+      "optional_train": 474,
+      "reviewed": 1303,
+      "test": 59,
+      "validation": 31
+    },
+    "combined_training_core_plus_optional": 876,
+    "core_ET_lesions_sum_over_three_stages": 3433,
+    "core_stages_total_without_optional": 492,
+    "meddc_reported_n_minus_all_excluded_out_challenge_table_2": 331,
+    "named_challenge_team_scores_match_early_WT_mean_sd": {
+      "NVAUTO": true,
+      "SY": true
+    },
+    "optional_UCSF_exams_as_fraction_of_original_UCSF_exams": "81/140"
+  },
+  "ha": {
+    "black_line_sign": {
+      "chi2_matches_print": true,
+      "p": 0.00072323,
+      "pearson_chi2": 11.42857143
+    },
+    "combined_sensitivity_specificity_numerators": [
+      [
+        26
+      ],
+      [
+        27
+      ]
+    ],
+    "ground_glass_line": {
+      "chi2_matches_print": true,
+      "p": 0.11715178,
+      "pearson_chi2": 2.45499182
+    },
+    "hemorrhage": {
+      "chi2_matches_print": true,
+      "p": 0.79342825,
+      "pearson_chi2": 0.06857143
+    },
+    "molding_chi2_if_using_count_from_percentage": [
+      29.432703
+    ],
+    "molding_sbm_count_matching_printed_pct": [
+      5
+    ],
+    "molding_sbm_percent_from_count": 26.66666667,
+    "molding_sign": {
+      "chi2_matches_print": true,
+      "p": 2.74e-06,
+      "pearson_chi2": 21.99095023
+    },
+    "necrosis": {
+      "chi2_matches_print": true,
+      "p": 0.48842232,
+      "pearson_chi2": 0.48
+    },
+    "unclear_interface": {
+      "chi2_matches_print": true,
+      "p": 0.00066358,
+      "pearson_chi2": 11.58857143
+    }
+  },
+  "li": {
+    "abstract_minus_body_patient_pos_neg": [
+      1,
+      -1
+    ],
+    "patient_margins_nearest_rounding": {
+      "BSplines": {
+        "joint_if_opposite_class_is_positive": [],
+        "joint_if_positive_as_written": [],
+        "largest_positive_sum_if_both_nonempty": null,
+        "test_solutions": {},
+        "train_solutions": {}
+      },
+      "Linear": {
+        "joint_if_opposite_class_is_positive": [],
+        "joint_if_positive_as_written": [],
+        "largest_positive_sum_if_both_nonempty": null,
+        "test_solutions": {
+          "14": [
+            [
+              7,
+              7,
+              10,
+              6
+            ]
+          ]
+        },
+        "train_solutions": {}
+      },
+      "common_test_positive_n": [],
+      "common_test_positive_n_allow_different_positive_orientation": []
+    },
+    "roi_margins_if_every_metric_was_truncated": {
+      "BSplines": {
+        "joint_if_opposite_class_is_positive": [
+          39
+        ],
+        "joint_if_positive_as_written": [],
+        "largest_positive_sum_if_both_nonempty": 97,
+        "test_solutions": {
+          "35": [
+            [
+              29,
+              6,
+              15,
+              4
+            ]
+          ],
+          "40": [
+            [
+              33,
+              7,
+              11,
+              3
+            ]
+          ]
+        },
+        "train_solutions": {
+          "38": [
+            [
+              35,
+              3,
+              84,
+              2
+            ]
+          ],
+          "39": [
+            [
+              36,
+              3,
+              83,
+              2
+            ]
+          ],
+          "40": [
+            [
+              37,
+              3,
+              82,
+              2
+            ]
+          ],
+          "41": [
+            [
+              38,
+              3,
+              81,
+              2
+            ]
+          ],
+          "42": [
+            [
+              39,
+              3,
+              80,
+              2
+            ]
+          ],
+          "50": [
+            [
+              46,
+              4,
+              72,
+              2
+            ]
+          ],
+          "51": [
+            [
+              47,
+              4,
+              71,
+              2
+            ]
+          ],
+          "52": [
+            [
+              48,
+              4,
+              70,
+              2
+            ]
+          ],
+          "53": [
+            [
+              49,
+              4,
+              69,
+              2
+            ]
+          ],
+          "54": [
+            [
+              50,
+              4,
+              68,
+              2
+            ]
+          ],
+          "55": [
+            [
+              51,
+              4,
+              67,
+              2
+            ]
+          ],
+          "56": [
+            [
+              52,
+              4,
+              66,
+              2
+            ]
+          ],
+          "57": [
+            [
+              53,
+              4,
+              65,
+              2
+            ]
+          ]
+        }
+      },
+      "Linear": {
+        "joint_if_opposite_class_is_positive": [],
+        "joint_if_positive_as_written": [],
+        "largest_positive_sum_if_both_nonempty": 76,
+        "test_solutions": {
+          "22": [
+            [
+              11,
+              11,
+              20,
+              12
+            ]
+          ]
+        },
+        "train_solutions": {
+          "54": [
+            [
+              46,
+              8,
+              40,
+              30
+            ]
+          ]
+        }
+      },
+      "common_test_positive_n": [],
+      "common_test_positive_n_allow_different_positive_orientation": []
+    },
+    "roi_margins_nearest_rounding": {
+      "BSplines": {
+        "joint_if_opposite_class_is_positive": [
+          52
+        ],
+        "joint_if_positive_as_written": [],
+        "largest_positive_sum_if_both_nonempty": 98,
+        "test_solutions": {
+          "17": [
+            [
+              14,
+              3,
+              29,
+              8
+            ]
+          ],
+          "22": [
+            [
+              18,
+              4,
+              25,
+              7
+            ]
+          ],
+          "45": [
+            [
+              37,
+              8,
+              7,
+              2
+            ]
+          ]
+        },
+        "train_solutions": {
+          "36": [
+            [
+              33,
+              3,
+              85,
+              3
+            ]
+          ],
+          "37": [
+            [
+              34,
+              3,
+              84,
+              3
+            ]
+          ],
+          "38": [
+            [
+              35,
+              3,
+              83,
+              3
+            ]
+          ],
+          "48": [
+            [
+              44,
+              4,
+              74,
+              2
+            ]
+          ],
+          "49": [
+            [
+              45,
+              4,
+              73,
+              2
+            ]
+          ],
+          "50": [
+            [
+              46,
+              4,
+              72,
+              2
+            ]
+          ],
+          "51": [
+            [
+              47,
+              4,
+              71,
+              2
+            ]
+          ],
+          "52": [
+            [
+              48,
+              4,
+              70,
+              2
+            ]
+          ],
+          "53": [
+            [
+              49,
+              4,
+              69,
+              2
+            ]
+          ]
+        }
+      },
+      "Linear": {
+        "joint_if_opposite_class_is_positive": [
+          52,
+          54
+        ],
+        "joint_if_positive_as_written": [],
+        "largest_positive_sum_if_both_nonempty": 77,
+        "test_solutions": {
+          "20": [
+            [
+              10,
+              10,
+              21,
+              13
+            ]
+          ],
+          "22": [
+            [
+              11,
+              11,
+              20,
+              12
+            ]
+          ]
+        },
+        "train_solutions": {
+          "52": [
+            [
+              44,
+              8,
+              41,
+              31
+            ]
+          ],
+          "54": [
+            [
+              46,
+              8,
+              40,
+              30
+            ]
+          ],
+          "55": [
+            [
+              47,
+              8,
+              39,
+              30
+            ]
+          ]
+        }
+      },
+      "common_test_positive_n": [
+        22
+      ],
+      "common_test_positive_n_allow_different_positive_orientation": [
+        22,
+        32
+      ]
+    }
+  },
+  "synthetic_dice_positive_control": {
+    "including_one_fn_and_one_fp_as_zero": 0.33333333,
+    "mean_for_matched_component_only": 1.0,
+    "same_masks_components": [
+      27,
+      27,
+      27,
+      27
+    ],
+    "whole_patient_mask_dice": 0.5
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "both_revisions": {
+    "cross": {
+      "cross_2d_control": {
+        "pairs": 3,
+        "with_or_without_boundary_K_L_H": [
+          48.0,
+          3.908820095,
+          2.908820095
+        ]
+      },
+      "cross_3d": {
+        "pairs": 3,
+        "reference_3d_K_L_H": [
+          576.0,
+          5.161524083,
+          4.161524083
+        ],
+        "reported_K_L_H": [
+          576.0,
+          13.540550005,
+          12.540550005
+        ]
+      },
+      "cross_3d_boundary_enabled": "TypeError: list + tuple",
+      "self_3d": {
+        "K_when_diagonal_excluded": 0.0,
+        "all_pairs": 3,
+        "distinct_pairs": 0,
+        "positive_K_only_from_diagonal": 576.0,
+        "r": 0.5
+      },
+      "sparse_3d": {
+        "K_using_box": 1728.0,
+        "K_using_foreground": 6.0,
+        "box_voxels": 1728,
+        "cross_pairs": 9,
+        "foreground_voxels": 6,
+        "r": 20
+      }
+    },
+    "normalization": {
+      "affine_controls": {
+        "narrow": {
+          "empirical_K95": {
+            "lower": 0.00495,
+            "upper": 0.19305
+          },
+          "empirical_band_bounds": [
+            {
+              "lower": -1.0,
+              "pi": "0.95",
+              "radius": 1.0,
+              "upper": 1.0
+            },
+            {
+              "lower": -1.042105263,
+              "pi": "0.99",
+              "radius": 1.0,
+              "upper": 1.042105263
+            },
+            {
+              "lower": -1.051578947,
+              "pi": "0.999",
+              "radius": 1.0,
+              "upper": 1.051578947
+            },
+            {
+              "lower": -1.052526316,
+              "pi": "0.9999",
+              "radius": 1.0,
+              "upper": 1.052526316
+            }
+          ],
+          "empirical_normalized": {
+            "normalized_K": 4.263689527,
+            "radius": 1.0,
+            "theoretical_K": 9.580010633
+          },
+          "t_prediction": {
+            "lower": -0.016704407,
+            "normalized_K": 0.0,
+            "upper": 0.214704407,
+            "width": 0.231408815
+          }
+        },
+        "narrow_times_ten": {
+          "empirical_K95": {
+            "lower": 0.0495,
+            "upper": 1.9305
+          },
+          "empirical_band_bounds": [
+            {
+              "lower": -1.0,
+              "pi": "0.95",
+              "radius": 1.0,
+              "upper": 1.0
+            },
+            {
+              "lower": -1.042105263,
+              "pi": "0.99",
+              "radius": 1.0,
+              "upper": 1.042105263
+            },
+            {
+              "lower": -1.051578947,
+              "pi": "0.999",
+              "radius": 1.0,
+              "upper": 1.051578947
+            },
+            {
+              "lower": -1.052526316,
+              "pi": "0.9999",
+              "radius": 1.0,
+              "upper": 1.052526316
+            }
+          ],
+          "empirical_normalized": {
+            "normalized_K": 4.263689527,
+            "radius": 1.0,
+            "theoretical_K": 9.580010633
+          },
+          "t_prediction": {
+            "lower": -0.167044073,
+            "normalized_K": 3.465727964,
+            "upper": 2.147044073,
+            "width": 2.314088146
+          }
+        },
+        "skew_tail": {
+          "empirical_K95": {
+            "lower": 0.0,
+            "upper": 10.0
+          },
+          "empirical_band_bounds": [
+            {
+              "lower": -1.0,
+              "pi": "0.95",
+              "radius": 1.0,
+              "upper": 1.0
+            },
+            {
+              "lower": -1.0,
+              "pi": "0.99",
+              "radius": 1.0,
+              "upper": 1.0
+            },
+            {
+              "lower": -1.0,
+              "pi": "0.999",
+              "radius": 1.0,
+              "upper": 1.0
+            },
+            {
+              "lower": -1.0,
+              "pi": "0.9999",
+              "radius": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "empirical_normalized": {
+            "normalized_K": 0.2,
+            "radius": 1.0,
+            "theoretical_K": -0.8
+          },
+          "t_prediction": {
+            "lower": -3.52733418,
+            "normalized_K": 1.425903614,
+            "upper": 4.32733418,
+            "width": 7.854668361
+          }
+        },
+        "tied_null": {
+          "empirical_K95": {
+            "lower": 4.0,
+            "upper": 4.0
+          },
+          "empirical_band_bounds": [
+            {
+              "lower": 0.0,
+              "pi": "0.95",
+              "radius": 1.0,
+              "upper": 0.0
+            },
+            {
+              "lower": 0.0,
+              "pi": "0.99",
+              "radius": 1.0,
+              "upper": 0.0
+            },
+            {
+              "lower": 0.0,
+              "pi": "0.999",
+              "radius": 1.0,
+              "upper": 0.0
+            },
+            {
+              "lower": 0.0,
+              "pi": "0.9999",
+              "radius": 1.0,
+              "upper": 0.0
+            }
+          ],
+          "empirical_normalized": {
+            "normalized_K": 0.0,
+            "radius": 1.0,
+            "theoretical_K": 0.0
+          },
+          "t_prediction": {
+            "lower": 4.0,
+            "normalized_K": 0.0,
+            "upper": 4.0,
+            "width": 0.0
+          }
+        },
+        "wide_control": {
+          "empirical_K95": {
+            "lower": 2.475,
+            "upper": 96.525
+          },
+          "empirical_band_bounds": [
+            {
+              "lower": -1.0,
+              "pi": "0.95",
+              "radius": 1.0,
+              "upper": 1.0
+            },
+            {
+              "lower": -1.042105263,
+              "pi": "0.99",
+              "radius": 1.0,
+              "upper": 1.042105263
+            },
+            {
+              "lower": -1.051578947,
+              "pi": "0.999",
+              "radius": 1.0,
+              "upper": 1.051578947
+            },
+            {
+              "lower": -1.052526316,
+              "pi": "0.9999",
+              "radius": 1.0,
+              "upper": 1.052526316
+            }
+          ],
+          "empirical_normalized": {
+            "normalized_K": 1.499202552,
+            "radius": 1.0,
+            "theoretical_K": -1.031366295
+          },
+          "t_prediction": {
+            "lower": -8.352203652,
+            "normalized_K": 1.218622551,
+            "upper": 107.352203652,
+            "width": 115.704407304
+          }
+        },
+        "wide_plus_576": {
+          "empirical_K95": {
+            "lower": 578.475,
+            "upper": 672.525
+          },
+          "empirical_band_bounds": [
+            {
+              "lower": -1.0,
+              "pi": "0.95",
+              "radius": 1.0,
+              "upper": 1.0
+            },
+            {
+              "lower": -1.042105263,
+              "pi": "0.99",
+              "radius": 1.0,
+              "upper": 1.042105263
+            },
+            {
+              "lower": -1.051578947,
+              "pi": "0.999",
+              "radius": 1.0,
+              "upper": 1.051578947
+            },
+            {
+              "lower": -1.052526316,
+              "pi": "0.9999",
+              "radius": 1.0,
+              "upper": 1.052526316
+            }
+          ],
+          "empirical_normalized": {
+            "normalized_K": 1.499202552,
+            "radius": 1.0,
+            "theoretical_K": -1.031366295
+          },
+          "t_prediction": {
+            "lower": 567.647796348,
+            "normalized_K": 1.218622551,
+            "upper": 683.352203652,
+            "width": 115.704407304
+          }
+        }
+      },
+      "all_100_numeric_rows_used_even_with_missing_Line_0": [
+        2.475,
+        96.525
+      ],
+      "pointwise_continuous_exchangeable_condition": {
+        "95pct_outside_tail_prob_bounds": [
+          0.059405941,
+          0.079207921
+        ],
+        "99pct_or_higher_nominal_outside_tail_prob_bounds": [
+          0.01980198,
+          0.03960396
+        ],
+        "iid_uniform_example_exact_95pct_outside_prob": 0.068811881,
+        "note": "One radius, no tied values, n=100 reference draws, default NumPy linear quantiles."
+      },
+      "wide_control_order_statistics": {
+        "0.95": [
+          2.475,
+          96.525
+        ],
+        "0.99": [
+          0.495,
+          98.505
+        ],
+        "0.999": [
+          0.0495,
+          98.9505
+        ],
+        "0.9999": [
+          0.00495,
+          98.99505
+        ]
+      },
+      "would_change_if_Line_0_row_dropped": [
+        3.45,
+        96.55
+      ]
+    },
+    "simulation_labels": {
+      "distinct_nonmissing_Line_ids": 99,
+      "radii_row_counts": {
+        "0.5": 100,
+        "1.5": 100
+      },
+      "rows_without_Line_id": 2,
+      "seed_for_this_test_only": 104,
+      "unique_label_assignments": 100
+    },
+    "theoretical_plot": {
+      "2D": {
+        "min_observed_seven": [
+          10.141592654,
+          19.566370614,
+          35.274333882
+        ],
+        "min_observed_zero": [
+          3.141592654,
+          12.566370614,
+          28.274333882
+        ]
+      },
+      "3D": {
+        "min_observed_seven": [
+          11.188790205,
+          40.510321638,
+          120.097335529
+        ],
+        "min_observed_zero": [
+          4.188790205,
+          33.510321638,
+          113.097335529
+        ]
+      }
+    }
+  },
+  "doi": "10.1002/cac2.12655",
+  "unequal_group_positive_control": {
+    "maintained": "accepted",
+    "publication": "ValueError"
+  }
+}

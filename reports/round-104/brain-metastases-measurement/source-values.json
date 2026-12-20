@@ -1,0 +1,67 @@
+{
+  "li_2023": {
+    "abstract_patients_positive_negative": [56, 44],
+    "body_table_1_marker_column_totals": [45, 10, 35, 10],
+    "body_patient_margins": [55, 45],
+    "body_ROI_margins": [104, 74],
+    "body_pool_training_test_ROI_n": [124, 54],
+    "abstract_patient_split_ratio": [7, 3],
+    "printed_rate_order": ["sensitivity", "specificity", "accuracy"],
+    "reported_rates_section_2_3": {
+      "BSplines": {"train": ["0.92", "0.97", "0.95"], "test": ["0.82", "0.78", "0.8"]},
+      "Linear": {"train": ["0.85", "0.57", "0.69"], "test": ["0.50", "0.62", "0.57"]}
+    },
+    "two_models_test_auc": {"BSplines":"0.86","Linear":"0.53"}
+  },
+  "ha_2026": {
+    "table_3_groups_n": [30, 30],
+    "table_3_order_hgg_present_absent_mets_present_absent": {
+      "black_line_sign": [15, 15, 3, 27],
+      "molding_sign": [26, 4, 8, 22],
+      "unclear_interface": [24, 6, 11, 19],
+      "necrosis": [26, 4, 24, 6],
+      "hemorrhage": [12, 18, 13, 17],
+      "ground_glass_line": [26, 4, 21, 9]
+    },
+    "table_3_printed_molding_mets_pct": "16.7",
+    "table_3_printed_binary_chi2_in_order": ["11.429", "21.991", "11.589", "0.48", "0.069", "2.455"],
+    "table_4_combined_sens_spec_pct": ["86.7", "90.0"]
+  },
+  "brats_2023_v3": {
+    "table_2_group_row_order": ["reviewed", "excluded", "core_train", "optional_train", "validation", "test"],
+    "table_2": {
+      "Duke": [37, 0, 26, 0, 4, 7],
+      "CairoU": [45, 10, 32, 0, 1, 2],
+      "Missouri": [25, 3, 16, 0, 2, 4],
+      "WashU": [40, 1, 27, 0, 4, 8],
+      "Yale": [225, 30, 137, 0, 20, 38],
+      "NYU": [221, 57, 164, 0, 0, 0],
+      "UCSF": [560, 236, 0, 324, 0, 0],
+      "Stanford": [150, 0, 0, 150, 0, 0]
+    },
+    "section_5_1_phrase_allocated_n": 876,
+    "table_3_enhancing_lesions_core_train_validation_test": [3076, 139, 218],
+    "table_6_WT_lesion_dice_team_mean_sd": {
+      "NVAUTO": ["0.62", "0.24"], "SY": ["0.60", "0.29"]
+    }
+  },
+  "meddc_2025": {
+    "reference_21_arxiv_version_date": "2024-12-09",
+    "described_brats_n": 1297,
+    "described_brats_public_enhancing_tumors": 3076,
+    "described_brats_connected_components": 6340,
+    "described_UCSF_exams_patients_lesions": [560, 412, 5136],
+    "described_UCSF_lesions_per_patient_mean_sd": ["9.2", "12.9"],
+    "described_UCSF_lesion_volume_range_cubic_cm": ["0.02", "2.1"],
+    "table_3_Patient_Wise_Dice_mean_sd": {
+      "NVAUTO": ["0.62", "0.24"], "SY": ["0.60", "0.29"], "3D-MedDCNet (Ours)": ["0.82", "0.02"]
+    }
+  },
+  "rudie_2024": {
+    "UCSF_exams_patients_lesions": [560, 412, 5136],
+    "mean_sd_per_lesion_cubic_cm": ["0.57", "2.1"],
+    "median_per_lesion_cubic_cm": "0.05",
+    "IQR_per_lesion_cubic_cm": ["0.02", "0.18"],
+    "initially_available_training_exams": 461
+  }
+}
