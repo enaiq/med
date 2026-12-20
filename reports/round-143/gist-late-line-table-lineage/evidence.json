@@ -1,0 +1,400 @@
+{
+  "schema": "med-audit.public-aggregate.v1",
+  "scope_date": "2026-12-20",
+  "title": "晚期胃肠道间质瘤五栏疗效表",
+  "prior_repo_snapshot": "a68eed033790ce7eb4fb5b962edcbb7f9aa8ac47f2b5288354028e486f8b38a8",
+  "row_definitions": [
+    "客观缓解率 ORR（%）",
+    "疾病稳定 SD（%）",
+    "中位无进展生存期 mPFS（月）"
+  ],
+  "cohort_by_column": [
+    "KIT/PDGFRA-mutant GIST",
+    "KIT/PDGFRA-mutant GIST",
+    "KIT/PDGFRA-mutant GIST",
+    "KIT/PDGFRA-mutant GIST",
+    "PDGFRA D842V"
+  ],
+  "published": {
+    "cn": {
+      "columns": [
+        {
+          "line": "First-line",
+          "drug": "Imatinib",
+          "label": 34,
+          "resolves_to": "imat_early",
+          "cells": [
+            "68.1",
+            "15.6",
+            "24.0"
+          ]
+        },
+        {
+          "line": "Second-line",
+          "drug": "Sunitinib",
+          "label": 35,
+          "resolves_to": "sunitinib_genotype",
+          "cells": [
+            "17.6",
+            "Not available",
+            "8.3"
+          ]
+        },
+        {
+          "line": "Third-line",
+          "drug": "Regorafenib",
+          "label": 36,
+          "resolves_to": "grid",
+          "cells": [
+            "7.2",
+            "67.8",
+            "5.6"
+          ]
+        },
+        {
+          "line": "Fourth-line",
+          "drug": "Avapritinib",
+          "label": 37,
+          "resolves_to": "voyager",
+          "cells": [
+            "9.4",
+            "47.0",
+            "6.3"
+          ]
+        },
+        {
+          "line": "Any",
+          "drug": "Avapritinib",
+          "label": 38,
+          "resolves_to": "navigator_first",
+          "cells": [
+            "91.0",
+            "9.0",
+            "34.0"
+          ]
+        }
+      ],
+      "sd_label": "Stable disease rate (%)"
+    },
+    "geis": {
+      "columns": [
+        {
+          "line": "First",
+          "drug": "Imatinib",
+          "label": 66,
+          "resolves_to": "imat_early",
+          "cells": [
+            "68.1",
+            "15.6",
+            "24.0"
+          ]
+        },
+        {
+          "line": "Second",
+          "drug": "Sunitinib",
+          "label": 85,
+          "resolves_to": "sunitinib_genotype",
+          "cells": [
+            "17.6",
+            "N.A.",
+            "8.3"
+          ]
+        },
+        {
+          "line": "Third",
+          "drug": "Regorafenib",
+          "label": 87,
+          "resolves_to": "grid",
+          "cells": [
+            "7.2",
+            "67.8",
+            "5.6"
+          ]
+        },
+        {
+          "line": "⩾Fourth",
+          "drug": "Ripretinib",
+          "label": 88,
+          "resolves_to": "voyager",
+          "cells": [
+            "9.4",
+            "47.0",
+            "6.3"
+          ]
+        },
+        {
+          "line": "Any",
+          "drug": "Avapritinib",
+          "label": 95,
+          "resolves_to": "navigator_first",
+          "cells": [
+            "91.0",
+            "9.0",
+            "34.0"
+          ]
+        }
+      ],
+      "sd_label": "stable disease (at least 12 weeks)",
+      "prose_fourth_line_reference": {
+        "label": 89,
+        "resolves_to": "invictus"
+      }
+    }
+  },
+  "trial_values": {
+    "invictus": {
+      "cutoff": "2019-05-31",
+      "ripretinib": {
+        "n": 85,
+        "confirmed_responders": 8,
+        "sd_week12": 40,
+        "sd_printed_whole_percent": "47",
+        "median_pfs": "6.3",
+        "median_pfs_ci": [
+          "4.6",
+          "6.9"
+        ]
+      },
+      "placebo": {
+        "n": 44,
+        "confirmed_responders": 0,
+        "sd_week12": 2,
+        "median_pfs": "1.0"
+      },
+      "hr_pfs": "0.15",
+      "hr_ci": [
+        "0.09",
+        "0.25"
+      ]
+    },
+    "voyager": {
+      "cutoff": "2020-03-09",
+      "itt": {
+        "avapritinib": {
+          "n": 240,
+          "orr_pct": "17.1",
+          "best_sd_pct": "47.1",
+          "median_pfs": "4.2"
+        },
+        "regorafenib": {
+          "n": 236,
+          "orr_pct": "7.2",
+          "best_sd_pct": "67.4",
+          "dcr_pct": "46.2",
+          "median_pfs": "5.6"
+        },
+        "hr_pfs": "1.25",
+        "hr_ci": [
+          "0.99",
+          "1.57"
+        ],
+        "p_pfs": ".055"
+      },
+      "result_third_line_median_pfs": [
+        "4.2",
+        "5.5"
+      ],
+      "result_fourth_line_median_pfs": [
+        "3.8",
+        "5.6"
+      ],
+      "discussion_fourth_line_median_pfs": [
+        "3.8",
+        "4.5"
+      ],
+      "discussion_fourth_line_orr_pct": [
+        "18.2",
+        "17.1"
+      ],
+      "d842v_result": {
+        "avapritinib": {
+          "n": 7,
+          "confirmed_responders": 3,
+          "median_pfs": "NR"
+        },
+        "regorafenib": {
+          "n": 6,
+          "confirmed_responders": 0,
+          "median_pfs": "4.5"
+        }
+      }
+    },
+    "grid": {
+      "regorafenib": {
+        "n": 133,
+        "responders": 6,
+        "sd": 95,
+        "pfs": "4.8"
+      },
+      "placebo": {
+        "n": 66,
+        "responders": 1,
+        "sd": 22,
+        "pfs": "0.9"
+      }
+    },
+    "intrigue": {
+      "cutoff": "2021-09-01",
+      "sunitinib_itt": {
+        "n": 227,
+        "orr_pct": "17.6",
+        "median_pfs": "8.3"
+      },
+      "sunitinib_kit_exon11_itt": {
+        "n": 164,
+        "orr_pct": "14.6",
+        "median_pfs": "7.0"
+      }
+    },
+    "nav_first": {
+      "cutoff": "2018-11-16",
+      "d842v_n": 56,
+      "responders": 49,
+      "orr_reported_whole_percent": "88"
+    },
+    "nav_extended": {
+      "d842v_n": 56,
+      "responders": 51,
+      "orr_reported_whole_percent": "91",
+      "median_pfs": "34.0",
+      "median_pfs_ci": [
+        "22.9",
+        "NR"
+      ],
+      "median_followup_months": "27.5"
+    },
+    "imat_early": {
+      "n": 147,
+      "partial_responses": 79,
+      "sd": 41
+    },
+    "china_ripretinib": {
+      "cutoff": "2021-02-26",
+      "n_enrolled": 39,
+      "n_efficacy": 38,
+      "orr_pct": "18.4",
+      "median_pfs": "7.2"
+    },
+    "china_avapritinib": {
+      "d842v_n": 28,
+      "irrc_responses": 21,
+      "investigator_responses": 22
+    },
+    "asco_2022": {
+      "ripretinib_cells": [
+        "9.4",
+        "47.0",
+        "6.3"
+      ],
+      "ripretinib_table_label": "Ripretinib"
+    }
+  },
+  "sources": {
+    "cn": {
+      "doi": "10.16139/j.1007-9610.2025.05.13",
+      "url": "https://www.qk.sjtu.edu.cn/jscp/CN/10.16139/j.1007-9610.2025.05.13",
+      "locator": "唐海啸等，外科理论与实践 2025, 30(5):456–460，正式网页表1及参考文献[28]–[38]；上线 2025-09-25"
+    },
+    "cn_en": {
+      "url": "https://www.qk.sjtu.edu.cn/jscp/EN/10.16139/j.1007-9610.2025.05.13",
+      "locator": "同一文章英文网页 Table 1 与 References；同数同标签"
+    },
+    "geis": {
+      "doi": "10.1177/17588359231192388",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10467260/#T3",
+      "locator": "Serrano 等，2023 GEIS Guidelines，表3、表脚、Third line / Fourth line / PDGFRA D842V 正文和参考文献[66,85–89,95–96]"
+    },
+    "asco_2022": {
+      "doi": "10.1200/EDBK_351231",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9113521/",
+      "locator": "Schaefer/DeMatteo/Serrano，ASCO Educational Book 2022，表3、参考文献[67–68]；此前表格正控，瑞派替尼 9.4/47.0/6.3"
+    },
+    "imat_early": {
+      "doi": "10.1056/NEJMoa020461",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa020461",
+      "locator": "Demetri 等，2002 初报摘要 Results，147 人，79 PR、41 SD"
+    },
+    "sunitinib_genotype": {
+      "doi": "10.1200/JCO.2007.15.7461",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2007.15.7461",
+      "locator": "Heinrich 2008，基因型研究；两表第二栏所列书目"
+    },
+    "intrigue": {
+      "doi": "10.1200/JCO.22.00294",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.22.00294",
+      "nct": "NCT03673501",
+      "registry": "https://clinicaltrials.gov/study/NCT03673501",
+      "locator": "Bauer 等，Results—Efficacy、ORR表；ITT n=227 与 KIT exon 11 ITT n=164 的舒尼替尼值"
+    },
+    "intrigue_abstract": {
+      "doi": "10.1200/JCO.2022.40.36_suppl.359881",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2022.40.36_suppl.359881",
+      "locator": "原作者公开摘要，明确 AP ITT 17.6% 及 KIT exon 11 ITT 14.6%"
+    },
+    "grid": {
+      "doi": "10.1016/S0140-6736(12)61857-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23177515/",
+      "nct": "NCT01271712",
+      "registry": "https://clinicaltrials.gov/study/NCT01271712",
+      "locator": "Demetri 等，Results／表2。PFS瑞戈非尼133人、安慰剂66人"
+    },
+    "grid_canada": {
+      "url": "https://health-products.canada.ca/dpd-bdpp/info?code=88820&lang=eng",
+      "locator": "STIVARGA 产品资料入口；Health Canada 登载专论，GIST Clinical Trials、进展生存图后结果段，瑞戈非尼6 PR、95 SD／133"
+    },
+    "voyager": {
+      "doi": "10.1200/JCO.21.00217",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8478403/",
+      "nct": "NCT03465722",
+      "registry": "https://clinicaltrials.gov/study/NCT03465722",
+      "locator": "Kang 等，Methods（2020-03-09 cutoff）、Results—Efficacy与表2、Discussion第四线段；比较方向阿伐替尼／瑞戈非尼"
+    },
+    "invictus": {
+      "doi": "10.1016/S1470-2045(20)30168-6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8383051/",
+      "nct": "NCT03353753",
+      "registry": "https://clinicaltrials.gov/study/NCT03353753",
+      "locator": "Blay 等，Results、表2，2019-05-31 截点，随机瑞派替尼85／安慰剂44；盲态独立中央评审"
+    },
+    "invictus_fda": {
+      "doi": "10.1158/1078-0432.CCR-22-2400",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238554/",
+      "locator": "FDA审评作者刊文表3，PFS与确认ORR；版本正控"
+    },
+    "navigator_first": {
+      "doi": "10.1016/S1470-2045(20)30269-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32615108/",
+      "nct": "NCT02508532",
+      "registry": "https://clinicaltrials.gov/study/NCT02508532",
+      "locator": "Heinrich 等，摘要 Findings，2018-11-16 截点，D842V n56"
+    },
+    "navigator_extended": {
+      "doi": "10.1016/j.ejca.2020.12.008",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9518931/",
+      "nct": "NCT02508532",
+      "locator": "Jones 等，2021年延长，摘要与 Results—Efficacy：D842V n56，随访中位27.5月；中位PFS为所有起始队列汇总"
+    },
+    "china_ripretinib": {
+      "doi": "10.1158/1078-0432.CCR-22-0196",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9662900/",
+      "locator": "Li 等，中国单臂Ⅱ期桥接，摘要、Results，随机母试验之外的38人疗效集；2021-02-26 截点"
+    },
+    "china_avapritinib": {
+      "doi": "10.1093/oncolo/oyac242",
+      "url": "https://academic.oup.com/oncolo/article/28/2/187/6881047",
+      "nct": "NCT04254939",
+      "registry": "https://clinicaltrials.gov/study/NCT04254939",
+      "locator": "Li 等，中国单臂Ⅰ/Ⅱ期桥接，原刊表5、6及D842V疗效段，独立与研究者评审"
+    },
+    "invictus_erratum": {
+      "doi": "10.1016/S1470-2045(20)30353-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32615117/",
+      "locator": "Lancet Oncol 2020;21:e341，更正记录"
+    },
+    "navigator_erratum": {
+      "doi": "10.1016/S1470-2045(20)30489-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32888469/",
+      "locator": "Lancet Oncol 2020;21:e418，更正记录"
+    }
+  }
+}
