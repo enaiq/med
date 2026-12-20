@@ -6,6 +6,8 @@
 | --- | --- |
 | [E1910 成人 B-ALL 七年生存和随机人数](e1910-all-os-analysis-lineage/report-zh.md) | 国内综述称对照组七年 OS 略高于 40%，监管表为 53.3%；巩固阶段 286 人包含 18 人直接分配。 |
 | [HDS-R 奠基文与中文应用统计](hds-r-t-statistics-and-threshold-lineage/report-zh.md) | 香港公开文字版两量表同载 t=12.57；台湾应用的 39/23 人描述矩按 Welch 给出 9.1027 而刊为 9.659；国内阈值列实引日本记忆门诊。 |
+| [气管腺样囊性癌 Cox 与生存](tracheobronchial-acc-statistical-lineage/report-zh.md) | 上海原刊三格 HR 与回归系数反向，英文首项 DFS 复用上一句的 χ²；北京原刊辅助分组五年生存分子合计 3，整组为 34。 |
+| [鼻腔鼻窦诊断：分母、配对与阈值](sinonasal-diagnostic-denominators/report-zh.md) | 同仁摘要的 193 人母组与 186 人指标口径并列；范等 188 人配对准确率的精确检验上界为 .026604，摘要刊 .416。 |
 
 ## 证据边界
 
