@@ -11,6 +11,10 @@
 | [皮肤鳞癌免疫治疗证据](cscc-immunotherapy-evidence/report-zh.md) | 区分KEYNOTE‑629两次FDA批准人群、EMPOWER分母、头颈黏膜适应证及C‑POST终点。 |
 | [NINDS-CSN五分钟筛查证据](ninds-csn-meta-denominator-lineage/report-zh.md) | 两组分母变化精确复得八格，三项阴性计数翻倍，复算合并与敏感性结果。 |
 
+## 同一综述的独立补证
+
+[霍奇金淋巴瘤 ORIENT‑1：试验登记号和无进展生存中位数](orient1-table8-addendum/report-zh.md)。
+
 ## 证据边界
 
 各专题页列出原刊、补件、数据存档及复算入口。核查结论适用于报告界定的材料与分析口径，不能据此推断研究者意图。
