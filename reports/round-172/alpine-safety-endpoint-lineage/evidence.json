@@ -1,0 +1,267 @@
+{
+  "round": 172,
+  "checked_utc": "2026-12-20",
+  "baseline": {
+    "repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "33ea16c4cbdc79add9cf7915a83e06daf383d1fa88d1e0a81e783f25e210f991",
+    "complete_paths": 7899
+  },
+  "domestic": {
+    "cardiovascular_consensus": {
+      "journal": "中华血液学杂志",
+      "issue": "2023;44(5):359–365",
+      "doi": "10.3760/cma.j.issn.0253-2727.2023.05.002",
+      "position": "四、BTKi选择建议; References [22]",
+      "followup_median_months": 24.2,
+      "wording": "AF、心房扑动发生率分别较伊布替尼降低4.6％和12％",
+      "cited_doi": "10.1056/NEJMoa2211582"
+    },
+    "review": {
+      "journal": "中华血液学杂志",
+      "issue": "2023;44(11)",
+      "doi": "10.3760/cma.j.issn.0253-2727.2023.11.015",
+      "position": "印页965，表2 ALPINE 行；同节[22]–[23]",
+      "interim_months": 15.3,
+      "interim_12mo_pfs_percent": [
+        94.7,
+        84
+      ],
+      "af_short_label": "房颤",
+      "interim_print_af_percent": [
+        2.5,
+        10.1
+      ],
+      "final_print_af_percent": [
+        5.2,
+        13.3
+      ],
+      "refs": [
+        "10.1200/JCO.22.00510",
+        "10.1056/NEJMoa2211582"
+      ]
+    },
+    "nhsa": {
+      "infotype": "company-submitted material hosted by NHSA, not agency conclusions",
+      "notice_id": "YPSN202300145",
+      "field": "对主要临床结局指标改善情况",
+      "claimed_china_hr": 0.24,
+      "claimed_china_p": 0.0002,
+      "comparative_china_wording": "更显著的获益",
+      "global_followup_24mo_pfs_percent": [
+        78.4,
+        65.9
+      ],
+      "global_hr": 0.65,
+      "global_p": 0.002
+    }
+  },
+  "clinical": {
+    "nct": "NCT03734016",
+    "arms": [
+      "zanubrutinib",
+      "ibrutinib"
+    ],
+    "primary_endpoint": "ORR",
+    "hierarchical_key_secondary_endpoint": "PFS",
+    "randomized": [
+      327,
+      325
+    ],
+    "interim": {
+      "followup_med_journal_months": 15.3,
+      "first_randomized_total": 415,
+      "pfs_landmark_month": 12,
+      "pfs_percent": [
+        94.9,
+        84
+      ],
+      "pfs_hr": 0.4,
+      "pfs_ci": [
+        0.23,
+        0.69
+      ],
+      "orr_percent": [
+        78.3,
+        62.5
+      ],
+      "os_12mo_percent": [
+        97,
+        92.7
+      ],
+      "combined_af_flutter_percent": [
+        2.5,
+        10.1
+      ]
+    },
+    "final_orr": {
+      "cutoff": "2021-12-01",
+      "followup_med_months": 24.2,
+      "treated_safety_arms": [
+        324,
+        324
+      ],
+      "af_or_flutter_counts": [
+        15,
+        39
+      ],
+      "af_or_flutter_print_percent": [
+        4.6,
+        12
+      ],
+      "cadth_absolute_diff_pp": -7.4,
+      "cadth_absolute_ci_pp": [
+        -11.6,
+        -3.2
+      ],
+      "cadth_p": 0.0006
+    },
+    "final_pfs": {
+      "cutoff": "2022-08-08",
+      "followup_med_months": 29.6,
+      "treated_safety_arms": [
+        324,
+        324
+      ],
+      "af_or_flutter_counts": [
+        17,
+        43
+      ],
+      "af_or_flutter_print_percent": [
+        5.2,
+        13.3
+      ],
+      "pfs_landmark_month": 24,
+      "pfs_percent": [
+        78.4,
+        65.9
+      ],
+      "investigator_pfs_hr": 0.65,
+      "pfs_hr_ci": [
+        0.49,
+        0.86
+      ],
+      "conference_p": 0.0024,
+      "journal_p_print": 0.002
+    },
+    "later_followup": {
+      "followup_med_months": 42.5,
+      "af_or_flutter_print_percent": [
+        7.1,
+        17
+      ]
+    },
+    "china_2023_conference": {
+      "followup_med_months": 25.3,
+      "n": [
+        47,
+        43
+      ],
+      "review": "IRC",
+      "analysis": "prespecified geographical subgroup; descriptive; nominal two-sided P",
+      "pfs_hr": 0.24,
+      "ci": [
+        0.09,
+        0.64
+      ],
+      "p": 0.002,
+      "pfs_18mo_percent": [
+        88.9,
+        71.6
+      ],
+      "orr_percent": [
+        87.2,
+        76.7
+      ]
+    },
+    "china_2024_journal": {
+      "data_cutoff": "2022-08-08",
+      "n": [
+        47,
+        43
+      ],
+      "review": "investigator",
+      "pfs_hr": 0.34,
+      "ci": [
+        0.15,
+        0.77
+      ],
+      "pfs_18mo_percent": [
+        88.9,
+        66.8
+      ],
+      "pfs_24mo_percent": [
+        84.1,
+        55.8
+      ],
+      "statement": "a Chinese subgroup size that was not powered to draw statistical conclusions"
+    }
+  },
+  "sources": {
+    "consensus": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10440626/",
+      "loc": "Section 四, reference [22]; official journal-deposited HTML"
+    },
+    "review": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753254/",
+      "loc": "Table 2, print p965; refs [22]–[23], prior official indexed print"
+    },
+    "trial": {
+      "url": "https://clinicaltrials.gov/study/NCT03734016",
+      "loc": "Study Details; Results Outcome Measures, ORR and PFS population definitions"
+    },
+    "sponsor_release": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130822000050/a8-kx12apr2022xex992xalpine.htm",
+      "loc": "Sponsor statement 2022-04-11 dated April 11, 2022, headline and safety paragraph; repository link uses official SEC HTML"
+    },
+    "regulatory_fda": {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213217",
+      "loc": "Brukinsa review record / 213217 s007 review PDF p193, early safety analysis labelled category"
+    },
+    "regulatory_cadth": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK600004/",
+      "table3": "https://www.ncbi.nlm.nih.gov/books/NBK600004/table/tr826986112990310_ch01_t03/",
+      "loc": "Executive Summary Table 3 and Clinical Review, safety analysis at final ORR and PFS data cutoffs"
+    },
+    "EHA2021": {
+      "url": "https://library.ehaweb.org/eha/2021/eha2021-virtualcon-gress/330170/peter.hillmen.first.interim.analysis.of.alpine.study.results.of.a.phase.3.html",
+      "loc": "EHA LB1900 Results, interim 415 participants; 12-mo PFS 94.9/84.0 and event-category wording"
+    },
+    "JCO_interim": {
+      "url": "https://doi.org/10.1200/JCO.22.00510",
+      "loc": "Hillmen et al. JCO 2023;41:1035–1045, Results and abstract, initial official index; later access restriction respected"
+    },
+    "NEJM_global": {
+      "url": "https://doi.org/10.1056/NEJMoa2211582",
+      "loc": "Brown et al. 2023;388:319–332, Abstract Results and Safety, this is consensus [22]"
+    },
+    "ASH_final_pfs": {
+      "url": "https://ashpublications.org/blood/article/140/Supplement%202/LBA-6/493430/Zanubrutinib-Demonstrates-Superior-Progression",
+      "loc": "Blood 2022 LBA-6, Methods and Results, 8 August 2022 and hierarchical analysis"
+    },
+    "later_followup": {
+      "url": "https://doi.org/10.1182/blood.2024024667",
+      "loc": "Brown et al. Blood 2024;144:2706–2717, abstract; initial official index, no follow-up on later inaccessible publisher page"
+    },
+    "NHSA_official": {
+      "url": "https://www.nhsa.gov.cn/art/2023/8/18/art_152_11182.html",
+      "loc": "Company form YPSN202300145, item 泽布替尼胶囊, subsection 对主要临床结局指标改善情况, official hosts listed applicant's data and claims"
+    },
+    "NHSA_notice": {
+      "url": "https://www.nhsa.gov.cn/art/2023/8/18/art_109_11184.html",
+      "loc": "Public process notice, initial formal review"
+    },
+    "ICML_592": {
+      "url": "https://doi.org/10.1002/hon.3165_592",
+      "loc": "Formal ICML #592, Hematological Oncology 41 Suppl 2, printed p741, Methods and Results (IRC, p=.002 nominal two-sided)"
+    },
+    "China_original": {
+      "url": "https://link.springer.com/article/10.1007/s00277-024-05823-8",
+      "loc": "2024 Ann Hematol official HTML: Abstract, Methods, Progression-free survival, Discussion limitations; main text only"
+    }
+  },
+  "checks": {
+    "repo": "Read R01 orelabrutinib/NCT04578613, R120 CLL14, R156 BRUIN CLL-321, scan for ALPINE/zanubrutinib exact path under fixed tree; distinct trials/fields.",
+    "public": "Exact NCT, both Chinese DOI and field phrases, Qiu and review author publications, corrections and bounded public indexing for Blacklight, Metascience Observatory, Retraction Watch and PubPeer. Earlier public design debate is not an original claim here."
+  }
+}
