@@ -1,0 +1,108 @@
+{
+  "scope_date_utc": "2026-12-20",
+  "repository_scope": {
+    "branch": "review/med-audits",
+    "fixed_pin": "381cb0c5a10c42f90190cc7b68b66dea819ec7fa70e20d3b46ea33c82c4deaaa",
+    "entry_count": 5330,
+    "truncated": false,
+    "tree_json_sha256": "e0e33eb823428203ded4b89a9f041a2e11f81a041afa33970f48de9caa80e580",
+    "checked_neighbor_reports": [
+      {
+        "path": "reports/round-47/breast-cdk46-table-timepoint-eligibility/README.md",
+        "blob": "61ec89315f1bbe0f58bbdc709996158b13dc9d550b553e055219d1c6f37d096a"
+      },
+      {
+        "path": "reports/round-07/ace-breast-02/report-zh.md",
+        "blob": "0d84f34f9672e01b49ec13dbecb4dcaf6c63c552b93fae8aa0b635783869704c"
+      },
+      {
+        "path": "reports/round-08/breast-cohort-reuse/report-zh.md",
+        "blob": "21da70ecab215fe55fd7b267c0e7fcfa13c26c045faf133b66aab6a568efdb6e"
+      },
+      {
+        "path": "reports/round-104/breast-parp-trial-lineage/report-zh.md",
+        "blob": "fce803fdb0cb2ac2a09c187857875ecc47d86c97940c791e7da5828447aa0e5a"
+      },
+      {
+        "path": "reports/round-110/destiny-breast04-06-eligibility/report-zh.md",
+        "blob": "b2b90568aa53de9b6e201f3572a496e1834e5779f449cc03173d95b7b5151f6d"
+      },
+      {
+        "path": "reports/round-11/breast-her2-provenance/report-zh.md",
+        "blob": "7e58d935adfcb68165c31f37943cc511adef1431b69beb38b7f22ba62bc81417"
+      },
+      {
+        "path": "reports/round-63/breast-risk-reduction/report-zh.md",
+        "blob": "a228cf72a6bedc77e287620f705bf48093d82a2cfe3d8c3e45f3c9214dd63534"
+      }
+    ]
+  },
+  "identifier_search": [
+    "10.12019/j.issn.1671-5144.2016.03.007",
+    "10.1056/NEJMoa1109653",
+    "10.1007/s12325-013-0060-1",
+    "10.1093/annonc/mdu456",
+    "10.1001/jamaoncol.2016.1279",
+    "10.1002/cncr.28010",
+    "10.1158/0008-5472.SABCS10-S1-6",
+    "10.1200/JCO.2011.39.0708",
+    "10.1007/s12672-024-01027-8",
+    "NCT00863655",
+    "NCT03312738"
+  ],
+  "offline_snapshots": [
+    {
+      "filename": "blacklight.csv",
+      "count": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "matched_rows": 0
+    },
+    {
+      "filename": "msorng.csv",
+      "count": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "matched_rows": 0
+    },
+    {
+      "filename": "msosupp.csv",
+      "count": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "matched_rows": 0
+    }
+  ],
+  "web_scope": {
+    "sources": [
+      "PubPeer 域定向索引",
+      "Blacklight 域定向索引",
+      "Retraction Watch 域定向索引",
+      "PubMed/NLM 与正式出版者更正栏",
+      "中文刊方题名与勘误索引"
+    ],
+    "exact_queries": [
+      "\"10.12019/j.issn.1671-5144.2016.03.007\" \"进展后生存\" 勘误",
+      "site:pubpeer.com \"1109653\" OR \"2016.1279\" OR \"2016.03.007\" BOLERO everolimus",
+      "\"BOLERO\" \"D538G\" \"0.02\" \"error\" OR \"erratum\" OR \"correction\" confidence interval 0.57",
+      "site:pubpeer.com OR site:blacklight-data.github.io OR site:retractionwatch.com \"10.1001/jamaoncol.2016.1279\" \"10.1093/annonc/mdu456\" OR \"10.12019/j.issn.1671-5144.2016.03.007\""
+    ],
+    "matched_same_field_prior_annotations": []
+  },
+  "existing_findings": [
+    {
+      "source": "10.1001/jamaoncol.2018.5678",
+      "scope": "已刊利益披露更正，不包含所核 HR 字段"
+    },
+    {
+      "source": "10.1093/annonc/mdu456；CSCO 7642；10.1001/jamaoncol.2016.1279",
+      "scope": "原始终点、中文报载措辞和数字公开号；本轮新增的是可重现的来源比较与数理核验"
+    }
+  ],
+  "incremental_findings": [
+    "国内安慰剂共同背景药物的同文冲突",
+    "492人PPS七数字段重标",
+    "两版TAMRAD TTP被同一篇写作PFS",
+    "CSCO 二次分析日期和全体两臂PFS归属",
+    "原刊D538G Wald可行区间",
+    "ESR1突变分项各差1",
+    "三类AE与同篇评述方向对照"
+  ]
+}
