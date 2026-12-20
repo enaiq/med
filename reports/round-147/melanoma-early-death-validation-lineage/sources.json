@@ -1,0 +1,87 @@
+{
+  "checked_utc": "2026-12-20",
+  "scope": "正式公开聚合文章文字与表格；独立国家标准/变量说明落地。分析未用病例、临床图、病例资料附件或受限 SEER 源档。",
+  "articles": [
+    {
+      "key": "LiSichuan2024",
+      "doi": "10.12182/20240360101",
+      "title": "转移性黑色素瘤患者早期死亡风险的预测模型构建及验证",
+      "journal": "四川大学学报（医学版）55(2):367–374",
+      "publisher_landing": "https://ykxb.scu.edu.cn/article/doi/10.12182/20240360101",
+      "cn_landing": "https://ykxb.scu.edu.cn/cn/article/doi/10.12182/20240360101",
+      "landing_snapshot_bytes": 408291,
+      "landing_snapshot_sha256": "1bbfbeb1af34c1ada4eb65324b69d73ab63230c5dd1de2ff5ab7bf75ef52108c",
+      "public_abstract_record": "https://pubmed.ncbi.nlm.nih.gov/38645854/",
+      "official_deposit_landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11026897/",
+      "locators": [
+        "双语摘要：六个AUC，含外院105",
+        "§1.1 纳入与 ICD-O-3 / ICD-10 C43–C44、治疗与分期资料",
+        "§2.1 分样本及死因 811/767/44、外验27/105、四转移分子及百分数",
+        "§2.2／表1：原发部位的 Choroid、External ear、Other rare sites 为独立行",
+        "§2.3 AUC与外验结局"
+      ]
+    },
+    {
+      "key": "LiMedicine2023",
+      "doi": "10.1097/MD.0000000000035380",
+      "title": "Risk factors and predictive models for early death in patients with advanced melanoma: A population-based study",
+      "journal": "Medicine 102(40):e35380",
+      "publication_date": "2023-10-06",
+      "publisher_landing": "https://doi.org/10.1097/MD.0000000000035380",
+      "public_abstract_record": "https://pubmed.ncbi.nlm.nih.gov/37800813/",
+      "official_deposit_landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10552983/",
+      "locators": [
+        "Abstract: 2010–2015、2138人、两终点四分区AUC",
+        "Methods: 早死=从首次诊断起算三月",
+        "§3.1 和表1: 人群总数、分组和Skin NOS所在行",
+        "§3.2 表2: 无早死／全因早死／癌症早死的骨、脑、肝、肺边际",
+        "§3.3 及 Discussion: 癌症早死训练文本.794，区间[.714,.765]"
+      ]
+    },
+    {
+      "key": "Maihemuti2025",
+      "doi": "10.3389/fonc.2025.1517961",
+      "title": "Development and validation of machine learning model to predict early death of melanoma brain metastasis patients",
+      "journal": "Frontiers in Oncology 15:1517961",
+      "publication_date": "2025-07-08",
+      "publisher_landing": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2025.1517961/full",
+      "public_abstract_record": "https://pubmed.ncbi.nlm.nih.gov/40697382/",
+      "locators": [
+        "Introduction: 参考文献10和11共同支持三月定义，书目列两篇李",
+        "§2.1 Data collection: SEER 2010–2020与新疆院",
+        "Methods Statistical analysis, model validation strategy: 开发交叉验证、内部留出和外验",
+        "表 2: 1080/467/42及人口学边际",
+        "表 4 与 §3.3: 七算法×双终点，外院与内测分开，CSED LR .607/.609",
+        "§3.4 末段及 Discussion: 起始治疗月数和连续刊出四个AUC"
+      ]
+    }
+  ],
+  "classification_references": [
+    {
+      "name": "WHO ICD-10 C43",
+      "url": "https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=C43",
+      "locator": "Malignant melanoma of skin"
+    },
+    {
+      "name": "WHO ICD-10 C44",
+      "url": "https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=C44",
+      "locator": "Other malignant neoplasms of skin, 表列 C43 另类"
+    },
+    {
+      "name": "NCI SEER ICD-O-3/WHO 2008 Site Recode",
+      "url": "https://seer.cancer.gov/siterecode/icdo3_dwhoheme/",
+      "locator": "Melanoma of the Skin C440–C449 / 8720–8790"
+    },
+    {
+      "name": "NCI SEER*RSA 3.3 Melanoma Choroid and Ciliary Body",
+      "url": "https://staging.seer.cancer.gov/eod_public/schema/3.3/melanoma_choroid_ciliary_body/",
+      "locator": "Choroid C693, Ciliary Body C694"
+    },
+    {
+      "name": "NCI SEER Treatment Data Limitations (Nov 2022)",
+      "url": "https://seer.cancer.gov/data-software/documentation/seerstat/nov2022/treatment-limitations-nov2022.html",
+      "locator": "Months from diagnosis to treatment: 用诊断和首次治疗的年月；精准限制"
+    }
+  ],
+  "replay": "python3 verify.py | diff -u results.json -"
+}
