@@ -12,6 +12,7 @@
 | [Hachinski 缺血量表](hachinski-score-pathology-and-reliability/report-zh.md) | 国内 HIS/GDS 的引文实际比较 MoCA/MMSE；312 人合并均值 5.602，摘要刊 5.4。 |
 | [ICON7 KELIM 删失补证](icon7-kelim-censoring/supplement-zh.md) | 同一层所报 P=.004 仅比较 183 名已死亡者；244 人生存分析的 log-rank P=.10。 |
 | [DLB 联合诊断 ROC 图补证](dlb-mibg-evidence-lineage-addendum/report-zh.md) | 原图假阳性率的阶梯与有效分母 54 相容，独立支持正文比例复算。 |
+| [脑白质疏松引文与基线统计补证](hachinski-score-pathology-and-reliability/supplement-reference-age-zh.md) | 同刊两条句级引文分别引至其他临床问题；原研究 49 人与 MMSE 均值 22.42 的整数总分区间不相容。 |
 
 ## 证据边界
 
