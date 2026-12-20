@@ -1,0 +1,769 @@
+{
+  "Berger": {
+    "PPV_pct_with_published_later_aggregate_update": 97.5,
+    "Table3_totals_printed": [
+      258,
+      296,
+      702
+    ],
+    "Table3_totals_recomputed_order_as_published": [
+      259,
+      295,
+      702
+    ],
+    "first_status_and_later_confirmed_n": 76,
+    "negative_test_point_in_time_NPV_pct": 95.38216561,
+    "patients_outside_any_positive_group": 996,
+    "positive_patient_followup_PPV_pct": 95.0
+  },
+  "Chera": {
+    "ASCO_corrected_2023": {
+      "ever_positive_group": {
+        "NPV_pct": 100.0,
+        "PPV_pct": 50.0,
+        "disease_classifications": 4,
+        "sensitivity_pct": 100.0,
+        "specificity_pct": 90.24390244,
+        "total_classifications": 45
+      },
+      "two_consecutive_positive_group": {
+        "NPV_pct": 100.0,
+        "PPV_pct": 100.0,
+        "disease_classifications": 4,
+        "sensitivity_pct": 100.0,
+        "specificity_pct": 100.0,
+        "total_classifications": 45
+      }
+    },
+    "corrected_any_positive_ppv_ci_calculations": {
+      "Wilson_pct": [
+        21.52160622,
+        78.47839378
+      ],
+      "exact_CP_pct": [
+        15.70127705,
+        84.29872295
+      ]
+    },
+    "corrected_two_consecutive_ppv_ci_calculations": {
+      "Wilson_pct": [
+        51.01091635,
+        100.0
+      ],
+      "exact_CP_pct": [
+        39.76353644,
+        100
+      ]
+    },
+    "excluded_pct": 60.86956522,
+    "pre_2023_publication": {
+      "ever_positive_group": {
+        "NPV_pct": 100.0,
+        "PPV_pct": 53.57142857,
+        "disease_classifications": 15,
+        "sensitivity_pct": 100.0,
+        "specificity_pct": 87.0,
+        "total_classifications": 115
+      },
+      "two_consecutive_positive_group": {
+        "NPV_pct": 100.0,
+        "PPV_pct": 93.75,
+        "disease_classifications": 15,
+        "sensitivity_pct": 100.0,
+        "specificity_pct": 99.0,
+        "total_classifications": 115
+      }
+    }
+  },
+  "DerSimonian_Laird_scenarios": {
+    "all": {
+      "dor_standard": {
+        "Berger_weight_pct": 4.11026096,
+        "Q": 10.15791818,
+        "point_ci95": [
+          405.64242871,
+          179.05884185,
+          918.94808588
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_standard_variance": {
+        "Berger_weight_pct": 1.05754185,
+        "Q": 6.70509053,
+        "point_ci95": [
+          0.17002436,
+          0.11485928,
+          0.25168436
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_using_positive_log_variance": {
+        "Berger_weight_pct": 70.86891141,
+        "Q": 7.74365206,
+        "point_ci95": [
+          0.07232955,
+          0.05653164,
+          0.09254222
+        ],
+        "tau_squared": 0.0
+      },
+      "positive_lr_standard": {
+        "Berger_weight_pct": 9.92212869,
+        "Q": 151.6205018,
+        "point_ci95": [
+          24.73965253,
+          6.56280847,
+          93.26044027
+        ],
+        "tau_squared": 4.59760173
+      },
+      "sensitivity_standard": {
+        "Berger_weight_pct": 3.26710631,
+        "Q": 11.42663832,
+        "point_ci95": [
+          0.85770724,
+          0.78407802,
+          0.90913849
+        ],
+        "tau_squared": 0.03331459
+      },
+      "specificity_standard": {
+        "Berger_weight_pct": 5.84607511,
+        "Q": 38.08839414,
+        "point_ci95": [
+          0.96387913,
+          0.91148197,
+          0.98574549
+        ],
+        "tau_squared": 1.81537254
+      }
+    },
+    "all_current_Chera_without_Berger": {
+      "dor_standard": {
+        "Berger_weight_pct": null,
+        "Q": 6.89169904,
+        "point_ci95": [
+          428.96094817,
+          184.2490444,
+          998.68900625
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_standard_variance": {
+        "Berger_weight_pct": null,
+        "Q": 5.12712468,
+        "point_ci95": [
+          0.17584187,
+          0.1185784,
+          0.26075881
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_using_positive_log_variance": {
+        "Berger_weight_pct": null,
+        "Q": 4.0009735,
+        "point_ci95": [
+          0.10359094,
+          0.06476166,
+          0.16570119
+        ],
+        "tau_squared": 0.0
+      },
+      "positive_lr_standard": {
+        "Berger_weight_pct": null,
+        "Q": 22.63180439,
+        "point_ci95": [
+          31.21615167,
+          14.07397413,
+          69.2375953
+        ],
+        "tau_squared": 0.88611676
+      },
+      "sensitivity_standard": {
+        "Berger_weight_pct": null,
+        "Q": 4.67191064,
+        "point_ci95": [
+          0.83938111,
+          0.7629564,
+          0.89457077
+        ],
+        "tau_squared": 0.0
+      },
+      "specificity_standard": {
+        "Berger_weight_pct": null,
+        "Q": 23.99860603,
+        "point_ci95": [
+          0.97272378,
+          0.9389849,
+          0.98804397
+        ],
+        "tau_squared": 1.04498863
+      }
+    },
+    "all_replace_only_Chera_with_official_correction": {
+      "dor_standard": {
+        "Berger_weight_pct": 4.20490914,
+        "Q": 9.24874351,
+        "point_ci95": [
+          374.5124339,
+          163.77698315,
+          856.40582974
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_standard_variance": {
+        "Berger_weight_pct": 1.05587668,
+        "Q": 5.38641361,
+        "point_ci95": [
+          0.17400195,
+          0.11758264,
+          0.25749276
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_using_positive_log_variance": {
+        "Berger_weight_pct": 72.02757168,
+        "Q": 6.73647094,
+        "point_ci95": [
+          0.07399788,
+          0.05771966,
+          0.09486691
+        ],
+        "tau_squared": 0.0
+      },
+      "positive_lr_standard": {
+        "Berger_weight_pct": 10.13646832,
+        "Q": 141.73769928,
+        "point_ci95": [
+          24.5129755,
+          6.50467638,
+          92.37753466
+        ],
+        "tau_squared": 4.49781658
+      },
+      "sensitivity_standard": {
+        "Berger_weight_pct": 2.94813405,
+        "Q": 10.16930903,
+        "point_ci95": [
+          0.85235385,
+          0.7817182,
+          0.90296911
+        ],
+        "tau_squared": 0.0
+      },
+      "specificity_standard": {
+        "Berger_weight_pct": 6.10262898,
+        "Q": 37.36746932,
+        "point_ci95": [
+          0.96327761,
+          0.90757347,
+          0.98593012
+        ],
+        "tau_squared": 1.89624352
+      }
+    },
+    "all_without_Berger": {
+      "dor_standard": {
+        "Berger_weight_pct": null,
+        "Q": 7.68003125,
+        "point_ci95": [
+          464.72655564,
+          201.61282147,
+          1071.21546112
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_standard_variance": {
+        "Berger_weight_pct": null,
+        "Q": 6.45782096,
+        "point_ci95": [
+          0.17178264,
+          0.11580472,
+          0.25481928
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_using_positive_log_variance": {
+        "Berger_weight_pct": null,
+        "Q": 5.95387234,
+        "point_ci95": [
+          0.09402808,
+          0.05956159,
+          0.14843926
+        ],
+        "tau_squared": 0.0
+      },
+      "positive_lr_standard": {
+        "Berger_weight_pct": null,
+        "Q": 23.43735498,
+        "point_ci95": [
+          32.04227349,
+          14.76136663,
+          69.55367458
+        ],
+        "tau_squared": 0.87622411
+      },
+      "sensitivity_standard": {
+        "Berger_weight_pct": null,
+        "Q": 6.0509605,
+        "point_ci95": [
+          0.84439855,
+          0.76979635,
+          0.89802697
+        ],
+        "tau_squared": 0.0
+      },
+      "specificity_standard": {
+        "Berger_weight_pct": null,
+        "Q": 24.48638281,
+        "point_ci95": [
+          0.97304983,
+          0.94128307,
+          0.98785209
+        ],
+        "tau_squared": 1.00482638
+      }
+    },
+    "commercial": {
+      "dor_standard": {
+        "Berger_weight_pct": 20.04783345,
+        "Q": 4.16644514,
+        "point_ci95": [
+          588.88024554,
+          66.06605331,
+          5248.98834124
+        ],
+        "tau_squared": 1.97853656
+      },
+      "negative_lr_standard_variance": {
+        "Berger_weight_pct": 1.75793903,
+        "Q": 0.81892454,
+        "point_ci95": [
+          0.14807318,
+          0.08929989,
+          0.24552847
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_using_positive_log_variance": {
+        "Berger_weight_pct": 92.76584217,
+        "Q": 1.84368006,
+        "point_ci95": [
+          0.06849515,
+          0.05166695,
+          0.09080437
+        ],
+        "tau_squared": 0.0
+      },
+      "positive_lr_standard": {
+        "Berger_weight_pct": 35.25970031,
+        "Q": 82.23093503,
+        "point_ci95": [
+          35.97858869,
+          0.60976022,
+          2122.89813806
+        ],
+        "tau_squared": 12.25313983
+      },
+      "sensitivity_standard": {
+        "Berger_weight_pct": 14.08675403,
+        "Q": 5.72943343,
+        "point_ci95": [
+          0.89665726,
+          0.72191108,
+          0.96666629
+        ],
+        "tau_squared": 0.67761938
+      },
+      "specificity_standard": {
+        "Berger_weight_pct": 31.72707807,
+        "Q": 22.77861842,
+        "point_ci95": [
+          0.95940619,
+          0.23207589,
+          0.99945926
+        ],
+        "tau_squared": 13.37015551
+      }
+    },
+    "commercial_without_Berger": {
+      "dor_standard": {
+        "Berger_weight_pct": null,
+        "Q": 0.16868376,
+        "point_ci95": [
+          1256.24885506,
+          366.21428229,
+          4309.39278497
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_standard_variance": {
+        "Berger_weight_pct": null,
+        "Q": 0.63628442,
+        "point_ci95": [
+          0.15027349,
+          0.09021955,
+          0.25030188
+        ],
+        "tau_squared": 0.0
+      },
+      "negative_lr_using_positive_log_variance": {
+        "Berger_weight_pct": null,
+        "Q": 0.07826676,
+        "point_ci95": [
+          0.13580342,
+          0.04760542,
+          0.38740482
+        ],
+        "tau_squared": 0.0
+      },
+      "positive_lr_standard": {
+        "Berger_weight_pct": null,
+        "Q": 0.52657119,
+        "point_ci95": [
+          167.039067,
+          58.55496844,
+          476.51037386
+        ],
+        "tau_squared": 0.0
+      },
+      "sensitivity_standard": {
+        "Berger_weight_pct": null,
+        "Q": 0.63033686,
+        "point_ci95": [
+          0.85225152,
+          0.75959803,
+          0.91327253
+        ],
+        "tau_squared": 0.0
+      },
+      "specificity_standard": {
+        "Berger_weight_pct": null,
+        "Q": 0.61187532,
+        "point_ci95": [
+          0.99483764,
+          0.98538007,
+          0.9981884
+        ],
+        "tau_squared": 0.0
+      }
+    }
+  },
+  "Ferrandino": {
+    "NPV_tests_minus_people_pp": 0.56642911,
+    "additional_tests_over_one_per_person": 301,
+    "diagnosis_surveillance_intersection_inclusion_exclusion": 54,
+    "lead_time_subset_size": 13,
+    "person_share_with_two_or_more_tests_pct": 55.86206897,
+    "printed_pathology_events_minus_patient_matrix_disease_classifications": 1,
+    "sensitivity_tests_minus_people_pp": 6.5539112,
+    "surveillance_patient": {
+      "NPV_pct": 98.52941176,
+      "PPV_pct": 100.0,
+      "disease_classifications": 22,
+      "sensitivity_pct": 81.81818182,
+      "specificity_pct": 100.0,
+      "total_classifications": 290
+    },
+    "surveillance_test": {
+      "NPV_pct": 99.09584087,
+      "PPV_pct": 100.0,
+      "disease_classifications": 43,
+      "sensitivity_pct": 88.37209302,
+      "specificity_pct": 100.0,
+      "total_classifications": 591
+    }
+  },
+  "Rettig": {
+    "detected_at_or_before_recurrence_pct": 73.33333333,
+    "first_triggered_workup_pct": 40.0,
+    "full_followup_n": 155
+  },
+  "exact_forest_checks": {
+    "negative_matches_using_own_log_variance": 0,
+    "negative_matches_using_positive_log_variance": 12,
+    "positive_matches": 12
+  },
+  "figure_counts": {
+    "all_figure": 1321,
+    "all_study_n_printed_table1": 2419,
+    "commercial_count_from_positive_subset_only": 913,
+    "commercial_figure": 923,
+    "legacy_figure": 398,
+    "per_row": {
+      "Akashi": 14,
+      "Berger": 80,
+      "Chera": 115,
+      "Ferrandino": 290,
+      "Ferrier": 50,
+      "Hanna": 553,
+      "Haring": 27,
+      "Jakobsen": 54,
+      "O'Boyle": 33,
+      "Tanaka": 35,
+      "Tanaka 2": 22,
+      "Warlow": 48
+    }
+  },
+  "forest_row_reproduction": [
+    {
+      "negative_lr_standard_point_ci95": [
+        0.35660377,
+        0.15299411,
+        0.83118398
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.35660377,
+        0.02204739,
+        5.76786039
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        35.1,
+        2.17009283,
+        567.72225828
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Tanaka"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.25471698,
+        0.02308396,
+        2.81064136
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.25471698,
+        0.01458405,
+        4.44874632
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        40.5,
+        2.31886401,
+        707.35066476
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Haring"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.17486339,
+        0.013909,
+        2.19837564
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.17486339,
+        0.03384337,
+        0.90349172
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        17.77777778,
+        3.44074259,
+        91.85499183
+      ],
+      "positive_matches_Fig2": true,
+      "study": "O'Boyle"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.17333333,
+        0.0137712,
+        2.18168705
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.17333333,
+        0.01091923,
+        2.75151745
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        21.66666667,
+        1.36490341,
+        343.93968084
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Akashi"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.13513514,
+        0.01007931,
+        1.81178063
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.13513514,
+        0.02774929,
+        0.65808902
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        11.66666667,
+        2.39568894,
+        56.81501845
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Tanaka 2"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.12903226,
+        0.00964824,
+        1.72563241
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.12903226,
+        0.02558475,
+        0.65075179
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        28.0,
+        5.55189136,
+        141.21313795
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Ferrier"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.06481481,
+        0.0044243,
+        0.94951986
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.06481481,
+        0.01332863,
+        0.3151832
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        26.25,
+        5.39809505,
+        127.64919718
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Warlow"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.06291834,
+        0.00424658,
+        0.93221215
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.06291834,
+        0.02823889,
+        0.14018673
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        8.07070707,
+        3.62227937,
+        17.98213388
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Jakobsen"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.03172111,
+        0.00207243,
+        0.48553032
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.03172111,
+        0.00646349,
+        0.15567871
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        65.22916667,
+        13.29109946,
+        320.12733008
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Chera"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.19601652,
+        0.08558816,
+        0.4489228
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.19601652,
+        0.01220252,
+        3.14873163
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        432.73913043,
+        26.93910661,
+        6951.34986183
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Ferrandino"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.12776637,
+        0.06686691,
+        0.24413039
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.12776637,
+        0.04118865,
+        0.39632868
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        142.59259259,
+        45.96825479,
+        442.31932573
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Hanna"
+    },
+    {
+      "negative_lr_standard_point_ci95": [
+        0.06493506,
+        0.00143225,
+        2.94400602
+      ],
+      "negative_lr_using_positive_log_variance_point_ci95": [
+        0.06493506,
+        0.048456,
+        0.08701839
+      ],
+      "negative_matches_Fig2_with_own_log_variance": false,
+      "negative_matches_Fig2_with_positive_log_variance": true,
+      "positive_lr_standard_point_ci95": [
+        1.1038961,
+        0.82375195,
+        1.47931256
+      ],
+      "positive_matches_Fig2": true,
+      "study": "Berger"
+    }
+  ],
+  "statement_comparison": {
+    "DOR_fig3": "405.642",
+    "DOR_log_CI_midpoint_from_fig3": 405.6425889,
+    "DOR_text": "371.66",
+    "commercial_specificity_body_matches_commercial_figure": false,
+    "commercial_specificity_body_matches_overall_figure": true
+  }
+}

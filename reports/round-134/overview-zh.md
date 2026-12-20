@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [唾液腺黏液表皮样癌分级](salivary-mec-grade-outcome-lineage/report-zh.md) | 核对454人年龄分母、Healey与MSK重复比例、AFIP节点人数与10年结局。 |
+| [口咽癌循环HPV DNA随访](hpv-ctdna-surveillance-evidence/report-zh.md) | 12条阴性似然比区间复得阳性方差指纹；核对全阳性子集、Chera勘误及国内转引。 |
 
 ## 证据边界
 
