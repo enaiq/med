@@ -1,0 +1,149 @@
+{
+  "four_printed_rows": {
+    "training": {
+      "PLR": {
+        "published": {
+          "mean": 255.88,
+          "sd": 56.93,
+          "q1": 121.1,
+          "q3": 259.62
+        },
+        "assumed_observation_count": 318,
+        "q1_guaranteed_count_under_convention": 79,
+        "printed_sd_rounding_upper": 56.935,
+        "q1_min_population_sd": 77.4832490765,
+        "q1_lower_bound_exceeds_print_ceiling": true,
+        "q1_and_q3_order_prefix_counts": [
+          79,
+          237
+        ],
+        "q1_q3_min_population_sd": 91.8899107439,
+        "q1_q3_lower_bound_exceeds_print_ceiling": true,
+        "upper_fraction_at_or_below_q1_from_moments": 0.1514441864,
+        "max_count_at_or_below_q1_from_moments": 48,
+        "count_statement_at_or_below_275": 247,
+        "count_statement_above_275": 71,
+        "q1_q3_split_min_population_sd": 94.0175706842,
+        "q1_q3_split_min_sample_sd": 94.1657466165,
+        "range_read_upper_endpoint": 259.625,
+        "range_read_upper_endpoint_below_275": true
+      },
+      "NLR": {
+        "published": {
+          "mean": 5.71,
+          "sd": 1.99,
+          "q1": 1.82,
+          "q3": 4.61
+        },
+        "assumed_observation_count": 318,
+        "q1_guaranteed_count_under_convention": 79,
+        "printed_sd_rounding_upper": 1.995,
+        "q1_min_population_sd": 2.2307264704,
+        "q1_lower_bound_exceeds_print_ceiling": true,
+        "q1_and_q3_order_prefix_counts": [
+          79,
+          237
+        ],
+        "q1_q3_min_population_sd": 3.6370508265,
+        "q1_q3_lower_bound_exceeds_print_ceiling": true,
+        "upper_fraction_at_or_below_q1_from_moments": 0.2090961508,
+        "max_count_at_or_below_q1_from_moments": 66,
+        "range_read_mean_lower": 5.705,
+        "range_read_upper_endpoint": 4.615,
+        "range_read_mean_exceeds_upper_endpoint": true
+      }
+    },
+    "external": {
+      "PLR": {
+        "published": {
+          "mean": 199.88,
+          "sd": 109.25,
+          "q1": 119.31,
+          "q3": 250.16
+        },
+        "assumed_observation_count": 106,
+        "q1_guaranteed_count_under_convention": 26,
+        "printed_sd_rounding_upper": 109.255,
+        "q1_min_population_sd": 45.926266123,
+        "q1_lower_bound_exceeds_print_ceiling": false
+      },
+      "NLR": {
+        "published": {
+          "mean": 3.4,
+          "sd": 2.85,
+          "q1": 1.95,
+          "q3": 3.72
+        },
+        "assumed_observation_count": 106,
+        "q1_guaranteed_count_under_convention": 26,
+        "printed_sd_rounding_upper": 2.855,
+        "q1_min_population_sd": 0.8209263061,
+        "q1_lower_bound_exceeds_print_ceiling": false
+      }
+    }
+  },
+  "same_paper_anchors": {
+    "analysis_arms": [
+      318,
+      106
+    ],
+    "publication_total": 424,
+    "mitotic_count_le10_gt10": {
+      "training": [
+        245,
+        73
+      ],
+      "external": [
+        59,
+        47
+      ]
+    },
+    "mitotic_count_hpf_in_caption_and_tables": [
+      1,
+      50
+    ],
+    "exp_table2_plr_coefficient": 2.6353078334,
+    "exp_table2_mitotic_count_coefficient": 3.0071716926
+  },
+  "domestic_primary_control": {
+    "primary_stomach_intestine": [
+      794,
+      267
+    ],
+    "overall": 1061,
+    "cd34_positive_tested": [
+      [
+        753,
+        788
+      ],
+      [
+        163,
+        265
+      ]
+    ],
+    "cd34_pearson_1df_reported": 203.138,
+    "cd34_pearson_1df_reproduced": 203.138226607
+  },
+  "same_model_distinct_evaluation_arms": {
+    "Lin_2020_cohort_sizes": [
+      318,
+      106
+    ],
+    "Lin_2020_own_5y_RFS_AUC": [
+      0.749,
+      0.778
+    ],
+    "Jiang_2025_cohort_sizes": [
+      696,
+      275
+    ],
+    "Jiang_2025_reassessed_Lin_5y_RFS_AUC": [
+      0.594,
+      0.568
+    ],
+    "Jiang_2025_new_5y_RFS_AUC": [
+      0.781,
+      0.755
+    ]
+  }
+}

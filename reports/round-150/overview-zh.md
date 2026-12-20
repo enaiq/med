@@ -7,6 +7,8 @@
 | [Ⅰ期肺癌围术期共识证据](stage-i-nsclc-consensus-table-lineage/report-zh.md) | 核对 CORIN 和 ALINA 对照、分期与评估版次，并区分 RADIANT 和 ADAURA 人群。 |
 | [中国复杂图形测验](rocf-cft-endpoint-audit/report-zh.md) | 简化临摹的 Z/P 两读、偏相关自由度及原刊端点引文。 |
 | [儿童髓母细胞瘤风险与生存](medulloblastoma-risk-survival-lineage/report-zh.md) | 四川五年风险集及低危标志与原文核对，另查北京原刊的调整值与引文。 |
+| [早期胃癌内镜切除后 eCura](early-gastric-ecura-diagnostic-evidence/report-zh.md) | 太原共识三项分级条件与所引指南分开，复核三项原刊的分母及检验。 |
+| [高风险胃肠间质瘤模型](gist-highrisk-summary-bounds/report-zh.md) | 训练表两项标准差低于四分位下界，列线图单位与国内引文另列。 |
 
 ## 证据边界
 

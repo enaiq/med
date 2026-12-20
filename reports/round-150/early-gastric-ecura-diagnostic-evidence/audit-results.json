@@ -1,0 +1,405 @@
+{
+  "Fu": {
+    "ROC": {
+      "by_threshold": {
+        "score_ge_3": {
+          "compatible_histogram_count": 75,
+          "normal_DeLong_placement_p_matches_published": 17,
+          "normal_DeLong_placement_p_range": [
+            1.617860679765e-05,
+            0.004215568240353
+          ],
+          "rank_permutation_p_range": [
+            0.002679957613544,
+            0.009087212597649
+          ]
+        },
+        "score_ge_4": {
+          "compatible_histogram_count": 100,
+          "normal_DeLong_placement_p_matches_published": 24,
+          "normal_DeLong_placement_p_range": [
+            3.094685609661e-05,
+            0.004215568240353
+          ],
+          "rank_permutation_p_range": [
+            0.002630671036743,
+            0.009318243426403
+          ]
+        }
+      },
+      "ci_accuracy_cp_31_of_35": [
+        0.7326219562808,
+        0.9679688309709
+      ],
+      "ci_fingerprint_cp_30_of_35": [
+        0.697428648309,
+        0.9519392215964
+      ],
+      "cohort_aggregate_histogram_candidates_by_tier": [
+        1,
+        3,
+        3
+      ],
+      "cohort_risk_intervals_missing_pathology": [
+        [
+          0.0126582278481,
+          0.7341772151899
+        ],
+        [
+          0.04545454545455,
+          0.6818181818182
+        ],
+        [
+          0.3333333333333,
+          0.7777777777778
+        ]
+      ],
+      "cohort_three_tier_auc_range_if_all_unknown_labels_allowed": [
+        0.2605846774194,
+        0.9312843578211
+      ],
+      "empirical_full_score_auc_at_rounding": 0.8566666666667,
+      "three_risk_auc_on_pathology_subgroup": 0.8133333333333,
+      "threshold_tp_fp_fn_tn": [
+        4,
+        3,
+        1,
+        27
+      ],
+      "u_twice": 257
+    },
+    "age": {
+      "F": 7.183670353959,
+      "F_range_full_rounding_bound": [
+        7.135847920269,
+        7.231742435917
+      ],
+      "SD_low_implied_if_keep_other_displayed_fields": 10.06041543171,
+      "p": 0.001181908540323,
+      "p_range_full_rounding_bound": [
+        0.001132883280179,
+        0.001232825172489
+      ],
+      "printed_F_implies_p": 0.2169754217308
+    },
+    "metastasis_rates_in_surgery": [
+      0.04545454545455,
+      0.125,
+      0.6
+    ],
+    "middle_and_high_vs_low": [
+      {
+        "OR_wald_CI": [
+          0.1649293363524,
+          54.56882443744
+        ],
+        "OR_wald_p": 0.4579100194263,
+        "odds_ratio": 3.0,
+        "odds_to_risk_ratio_multiplier": 1.090909090909,
+        "risk_ratio": 2.75
+      },
+      {
+        "OR_wald_CI": [
+          2.142322081071,
+          463.1656503788
+        ],
+        "OR_wald_p": 0.0118855268926,
+        "odds_ratio": 31.5,
+        "odds_to_risk_ratio_multiplier": 2.386363636364,
+        "risk_ratio": 13.2
+      }
+    ],
+    "surgery_rates": [
+      0.2784810126582,
+      0.3636363636364,
+      0.5555555555556
+    ]
+  },
+  "Hatta_development": {
+    "counts_n_events": [
+      [
+        403,
+        10
+      ],
+      [
+        465,
+        31
+      ],
+      [
+        233,
+        53
+      ]
+    ],
+    "development_events": 94,
+    "development_n": 1101,
+    "internal_css_n": 905,
+    "longterm_n": 1969,
+    "longterm_surgery_LNM_rate": 0.08364661654135,
+    "rates": [
+      0.02481389578164,
+      0.06666666666667,
+      0.2274678111588
+    ]
+  },
+  "Jin": {
+    "four_risk_contingency_tests": [
+      {
+        "expected_events": [
+          1.367647058824,
+          1.5,
+          0.1323529411765
+        ],
+        "fisher_probability_ordered_p": 0.1284220608189,
+        "pearson_p": 0.04441896422256,
+        "pearson_stat": 6.22817755721,
+        "published_p": 0.044,
+        "rate": [
+          0.03225806451613,
+          0.02941176470588,
+          0.3333333333333
+        ]
+      },
+      {
+        "expected_events": [
+          3.647058823529,
+          4.0,
+          0.3529411764706
+        ],
+        "fisher_probability_ordered_p": 0.4958436066829,
+        "pearson_p": 0.4784153524289,
+        "pearson_stat": 1.474551971326,
+        "published_p": 0.478,
+        "rate": [
+          0.09677419354839,
+          0.1176470588235,
+          0.3333333333333
+        ]
+      },
+      {
+        "expected_events": [
+          3.133333333333,
+          0.8,
+          0.06666666666667
+        ],
+        "fisher_probability_ordered_p": 0.0290319603802,
+        "pearson_p": 0.0173371927395,
+        "pearson_stat": 8.109802431611,
+        "published_p": 0.017,
+        "rate": [
+          0.02127659574468,
+          0.25,
+          0.0
+        ]
+      },
+      {
+        "expected_events": [
+          0.7833333333333,
+          0.2,
+          0.01666666666667
+        ],
+        "fisher_probability_ordered_p": 0.2166666666667,
+        "pearson_p": 0.1308245318618,
+        "pearson_stat": 4.067796610169,
+        "published_p": 0.131,
+        "rate": [
+          0.0,
+          0.08333333333333,
+          0.0
+        ]
+      }
+    ],
+    "logistic": {
+      "multivariable": [
+        {
+          "p_from_lower_and_or_under_wald": 0.01084627430153,
+          "upper_given_or_lower": 1199.960357143,
+          "upper_matches_as_printed": false,
+          "upper_matches_if_times_ten": true,
+          "upper_range_from_print_rounding": [
+            1197.366425743,
+            1202.564622266
+          ],
+          "wald_implied_or_from_ends": 17.40486138985
+        },
+        {
+          "p_from_lower_and_or_under_wald": 0.01129645297865,
+          "upper_given_or_lower": 374.4120187793,
+          "upper_matches_as_printed": false,
+          "upper_matches_if_times_ten": true,
+          "upper_range_from_print_rounding": [
+            373.4029156909,
+            375.4258941176
+          ],
+          "wald_implied_or_from_ends": 8.932513643986
+        }
+      ],
+      "univariable": [
+        {
+          "p_from_lower_and_or_under_wald": 0.0127221321514,
+          "upper_given_or_lower": 37.21097402597,
+          "upper_matches_as_printed": true,
+          "upper_matches_if_times_ten": false,
+          "upper_range_from_print_rounding": [
+            37.04156957929,
+            37.38151465798
+          ],
+          "wald_implied_or_from_ends": 7.578034045846
+        },
+        {
+          "p_from_lower_and_or_under_wald": 0.02702934013846,
+          "upper_given_or_lower": 31.15130081301,
+          "upper_matches_as_printed": true,
+          "upper_matches_if_times_ten": false,
+          "upper_range_from_print_rounding": [
+            30.97508097166,
+            31.329
+          ],
+          "wald_implied_or_from_ends": 6.200790272215
+        }
+      ]
+    },
+    "surgery_three_risk_auc": 0.6435897435897
+  },
+  "Zhou": {
+    "OR_table6": [
+      {
+        "chi_possible_interval": [
+          0.002023934631085,
+          0.002175319095752
+        ],
+        "chi_rounding_compatible": true,
+        "direct_chi": 0.002098884671154,
+        "direct_p": 0.9634588300413,
+        "ordinary_central_ci": [
+          0.2809215022775,
+          3.359123241854
+        ],
+        "p_from_printed_chi": 0.9643294082703,
+        "p_range_from_b_se_rounding": [
+          0.9627998992922,
+          0.964116745546
+        ],
+        "rounded_exp_b_range": [
+          0.9709308776412,
+          0.9719022941461
+        ],
+        "se_implied_by_ci": 0.6326154030796
+      },
+      {
+        "chi_possible_interval": [
+          11.86223244639,
+          11.94116068633
+        ],
+        "chi_rounding_compatible": false,
+        "direct_chi": 11.90161312706,
+        "direct_p": 0.0005608535231791,
+        "ordinary_central_ci": [
+          1.785252746704,
+          8.202508318544
+        ],
+        "p_from_printed_chi": 0.0007419916096871,
+        "p_range_from_b_se_rounding": [
+          0.0005490726224479,
+          0.000572838343207
+        ],
+        "rounded_exp_b_range": [
+          3.824776369197,
+          3.828603058592
+        ],
+        "se_implied_by_ci": 0.3976006019012
+      },
+      {
+        "chi_possible_interval": [
+          20.85479158893,
+          20.97116604082
+        ],
+        "chi_rounding_compatible": true,
+        "direct_chi": 20.91287191677,
+        "direct_p": 4.806538925966e-06,
+        "ordinary_central_ci": [
+          3.140933346939,
+          17.48738912975
+        ],
+        "p_from_printed_chi": 4.808727216674e-06,
+        "p_range_from_b_se_rounding": [
+          4.662479766216e-06,
+          4.954512585114e-06
+        ],
+        "rounded_exp_b_range": [
+          7.407551849233,
+          7.414963106093
+        ],
+        "se_implied_by_ci": 0.4379159590821
+      }
+    ],
+    "c2_and_risk_totals": [
+      24,
+      24
+    ],
+    "curable_noncurable_n": [
+      71,
+      28
+    ],
+    "matched_pathology_n": 99,
+    "pathology_table5_sum": [
+      2,
+      2,
+      69,
+      15,
+      11
+    ],
+    "table5_minus_table3": [
+      0,
+      0,
+      0,
+      2,
+      -2
+    ]
+  },
+  "guideline_examples": {
+    "otherwise_A_only_hm_positive_control": [
+      "C1",
+      "C1"
+    ],
+    "otherwise_A_only_vm_positive": [
+      "C1",
+      "C2"
+    ],
+    "sm1_diff": [
+      "C2",
+      "B"
+    ],
+    "sm1_undiff": [
+      "B",
+      "C2"
+    ],
+    "ulcerated_1p5cm_control": [
+      "A",
+      "A"
+    ],
+    "ulcerated_2p5cm": [
+      "C2",
+      "A"
+    ]
+  },
+  "margin_citations": {
+    "Hayasaka_95pct_cp_upper_percent": [
+      14.81851289152,
+      0.2898136451921
+    ],
+    "Noh": {
+      "direct_counts_matching": [
+        [],
+        []
+      ],
+      "swapped_percent_counts_matching": [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    }
+  }
+}
