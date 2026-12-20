@@ -13,6 +13,7 @@
 | [ICON7 KELIM 删失补证](icon7-kelim-censoring/supplement-zh.md) | 同一层所报 P=.004 仅比较 183 名已死亡者；244 人生存分析的 log-rank P=.10。 |
 | [DLB 联合诊断 ROC 图补证](dlb-mibg-evidence-lineage-addendum/report-zh.md) | 原图假阳性率的阶梯与有效分母 54 相容，独立支持正文比例复算。 |
 | [脑白质疏松引文与基线统计补证](hachinski-score-pathology-and-reliability/supplement-reference-age-zh.md) | 同刊两条句级引文分别引至其他临床问题；原研究 49 人与 MMSE 均值 22.42 的整数总分区间不相容。 |
+| [结直肠癌术后 MoCA 印版补证](hachinski-score-pathology-and-reliability/supplement-postoperative-moca-zh.md) | 86人基线未调整组间检验P=.02649，刊文写P＞.05；38.71%来自引用试验特定对照臂。 |
 
 ## 证据边界
 
