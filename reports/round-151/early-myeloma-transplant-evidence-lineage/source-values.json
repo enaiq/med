@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "determination": {
+    "consensus_ref": 20,
+    "actual_ref": 19,
+    "cit_doi": "10.1056/NEJMoa1611750",
+    "actual_doi": "10.1056/NEJMoa2204925",
+    "scope": "same randomized study, distinct outcome pools; ordered transplant then RVd-alone",
+    "trial_order": [
+      {
+        "arm": "RVd+ASCT",
+        "randomized": 365,
+        "high_risk_cytogenetic_evaluable": 340,
+        "high_risk_count": 66,
+        "high_risk_pfs_months": 55.5,
+        "whole_randomized_pfs_months": 67.5,
+        "mrd_negative": 49,
+        "dom_print_fractions": [
+          66,
+          357,
+          19.4
+        ],
+        "mrd_evaluable_at_maintenance_start": 90
+      },
+      {
+        "arm": "RVd alone",
+        "randomized": 357,
+        "high_risk_cytogenetic_evaluable": 334,
+        "high_risk_count": 66,
+        "high_risk_pfs_months": 17.1,
+        "whole_randomized_pfs_months": 46.2,
+        "mrd_negative": 43,
+        "dom_print_fractions": [
+          66,
+          365,
+          19.8
+        ],
+        "mrd_evaluable_at_maintenance_start": 108
+      }
+    ],
+    "mrd_clock": "start of maintenance; samples evaluable",
+    "unadjusted_quoted_or_RVd_over_ASCT": [
+      0.55,
+      0.3,
+      1.01
+    ]
+  },
+  "concept": {
+    "total_first_cohort": 153,
+    "eligible_first_cohort": 127,
+    "ineligible_first_cohort": 26,
+    "interim_eligible": 99,
+    "values": [
+      {
+        "label": "anytime MRD negative",
+        "n": 99,
+        "k": 81,
+        "printed": 81.8
+      },
+      {
+        "label": "at end of consolidation MRD negative",
+        "n": 93,
+        "k": 63,
+        "printed": 67.7
+      },
+      {
+        "label": "sustained MRD negative at least 12 months",
+        "n": 99,
+        "k": 62,
+        "printed": 62.6
+      }
+    ],
+    "rates_control": {
+      "eligible_pfs_3y": 68.9,
+      "eligible_os_1y": 92,
+      "eligible_os_2y": 83.9
+    },
+    "scope": "transplant-eligible planned interim cohort; time point-specific MRD denominator"
+  },
+  "master": {
+    "consensus_ref": 22,
+    "cit_doi": "10.1001/jamaoncol.2020.4338",
+    "actual_doi": "10.1016/S2352-3026(23)00236-3",
+    "enrolled_n": 123,
+    "mrd_measurable_n": 118,
+    "hrca_1plus_n_consensus": 70,
+    "rates": [
+      {
+        "group": "0 HRCA",
+        "mrd_n": 50,
+        "mrd_negative": 39,
+        "mrd_printed_whole": 78,
+        "pfs_at36mo": 88
+      },
+      {
+        "group": "1 HRCA",
+        "mrd_n": 44,
+        "mrd_negative": 38,
+        "mrd_printed_whole": 86,
+        "pfs_at36mo": 79
+      },
+      {
+        "group": "2+ HRCA",
+        "mrd_n": 24,
+        "mrd_negative": 19,
+        "mrd_printed_whole": 79,
+        "pfs_at36mo": 50
+      }
+    ]
+  },
+  "hd7": {
+    "analyzed_itt": [
+      331,
+      329
+    ],
+    "highrisk_n": [
+      125,
+      139
+    ],
+    "p930_mrd_negative": [
+      63,
+      52
+    ],
+    "p930_pct": [
+      50.4,
+      37.4
+    ],
+    "china_printed_pct": [
+      50.4,
+      37.3
+    ],
+    "china_high_risk_over_itt_printed": [
+      37.7,
+      42.2
+    ],
+    "highrisk_or_printed": [
+      1.7,
+      1.04,
+      2.79,
+      0.03
+    ],
+    "whole_first_lock_mrd": [
+      166,
+      117
+    ],
+    "whole_later_post_ASCT_mrd": [
+      219,
+      157
+    ]
+  },
+  "perseus_control": {
+    "high_risk_n": [
+      76,
+      78
+    ],
+    "whole_randomized_n": [
+      355,
+      354
+    ],
+    "mrd_rate_anytime": [
+      68.4,
+      47.4
+    ],
+    "source": "2024 investigator expanded cytogenetic report MM-329, median followup 47.5 months; overall MRD negativity"
+  },
+  "stamina_context": {
+    "randomized_ITT_6y_pfs": [
+      43.9,
+      39.7,
+      40.9
+    ],
+    "randomized_ITT_6y_os": [
+      73.1,
+      74.9,
+      76.4
+    ],
+    "omnibus_p": [
+      0.6,
+      0.8
+    ],
+    "source": "investigators' official JCO/ASCO 8506 2020 abstract, separate as-treated statement"
+  }
+}
