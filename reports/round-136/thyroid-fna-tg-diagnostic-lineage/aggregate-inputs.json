@@ -1,0 +1,342 @@
+{
+  "chen_2024": {
+    "node_path_positive": 64,
+    "node_path_negative": 80,
+    "patients": 130,
+    "or_rule": true,
+    "cells_tp_fp_fn_tn": {
+      "ultrasound": [
+        48,
+        27,
+        16,
+        53
+      ],
+      "fna_tg": [
+        58,
+        7,
+        6,
+        73
+      ],
+      "or_combined": [
+        61,
+        35,
+        3,
+        45
+      ]
+    },
+    "printed_table3_chi2": {
+      "se": 12.785,
+      "sp": 25.385,
+      "accuracy": 21.075,
+      "ppv": 14.793,
+      "npv": 10.465
+    },
+    "printed_section_2_3_auc": {
+      "ultrasound": 0.706,
+      "fna_tg": 0.909,
+      "or_combined": 0.758
+    },
+    "section_2_2_auc": 0.938,
+    "section_2_2_95ci": [
+      0.893,
+      0.981
+    ],
+    "cutoff": 11.7
+  },
+  "cui_2023": {
+    "node_path_positive": 139,
+    "node_path_negative": 402,
+    "patients": 410,
+    "printed_percent_lines": {
+      "absolute_tg": {
+        "se": "88.5",
+        "sp": "97.5"
+      },
+      "ratio_tg": {
+        "se": "82.7",
+        "sp": "95.5",
+        "ppv": "85.3",
+        "npv": "94.3"
+      },
+      "difference_tg": {
+        "se": "74.8",
+        "sp": "93.3",
+        "ppv": "79.4",
+        "npv": "91.5"
+      }
+    },
+    "serum_tg_strata": [
+      {
+        "n": 296,
+        "se": "84.1",
+        "sp": "98.0",
+        "cutoff": 0.825
+      },
+      {
+        "n": 245,
+        "se": "91.6",
+        "sp": "96.7",
+        "cutoff": 0.875
+      }
+    ],
+    "overall_cutoff": 0.835,
+    "table1_count_rows_neg_pos": {
+      "male": [
+        95,
+        43
+      ],
+      "hashimoto": [
+        78,
+        31
+      ],
+      "abnormal_us": [
+        21,
+        64
+      ],
+      "fnac_positive": [
+        2,
+        112
+      ]
+    },
+    "table1_chi2": [
+      2.899,
+      0.54,
+      129.953,
+      398.228
+    ],
+    "table1_us_negative_group_printed_pct": "0.2",
+    "table1_tgab_positive_group_q1_med_q3": [
+      0.33,
+      0.77,
+      0.51
+    ],
+    "table1_selected_z_p": [
+      {
+        "row": "age",
+        "z": 11.925,
+        "p": 0.172
+      },
+      {
+        "row": "serum_TgAb",
+        "z": -0.23,
+        "p": 0.982
+      },
+      {
+        "row": "TSH",
+        "z": 0.84,
+        "p": 0.764
+      },
+      {
+        "row": "TPOAb",
+        "z": -0.202,
+        "p": 0.84
+      },
+      {
+        "row": "washout_TgAb",
+        "z": -0.479,
+        "p": 0.632
+      }
+    ]
+  },
+  "zhao_2021": {
+    "path_positive": 56,
+    "path_negative": 22,
+    "fna_tg_positive": 57,
+    "fna_tg_negative": 21,
+    "cutoff": 7.515,
+    "published_percent": {
+      "fnac": {
+        "se": "82.4",
+        "sp": "90.9",
+        "ppv": "95.8"
+      },
+      "fna_tg": {
+        "se": "100",
+        "sp": "95.5",
+        "ppv": "100"
+      }
+    },
+    "table2_trait_rows": {
+      "aspect_ratio": {
+        "path": [
+          20,
+          58
+        ],
+        "tg": [
+          20,
+          58
+        ]
+      },
+      "border": {
+        "path": [
+          73,
+          5
+        ],
+        "tg": [
+          73,
+          5
+        ]
+      },
+      "shape": {
+        "path": [
+          44,
+          34
+        ],
+        "tg": [
+          54,
+          24
+        ],
+        "trait_first_pathpos": 23,
+        "trait_first_tgpos": 34
+      },
+      "hyperecho": {
+        "path": [
+          48,
+          30
+        ],
+        "tg": [
+          48,
+          30
+        ]
+      },
+      "liquefaction": {
+        "path": [
+          12,
+          66
+        ],
+        "tg": [
+          12,
+          66
+        ]
+      },
+      "calcification": {
+        "path": [
+          30,
+          48
+        ],
+        "tg": [
+          30,
+          48
+        ]
+      },
+      "flow": {
+        "path": [
+          53,
+          25
+        ],
+        "tg": [
+          55,
+          23
+        ]
+      },
+      "hilum": {
+        "path": [
+          3,
+          75
+        ],
+        "tg": [
+          3,
+          75
+        ]
+      }
+    },
+    "table3": [
+      {
+        "feature": "hyperecho",
+        "coefficient": -22.161,
+        "se": 5497.621,
+        "printed_p": 0.997,
+        "tg_in_exposed": [
+          48,
+          0
+        ]
+      },
+      {
+        "feature": "liquefaction",
+        "coefficient": -20.312,
+        "se": 9508.297,
+        "printed_p": 0.998,
+        "tg_in_exposed": [
+          12,
+          0
+        ]
+      }
+    ],
+    "classification_agreement_printed_percent": "92.3"
+  },
+  "liu_2023": {
+    "nodes_total": 1106,
+    "group_margins": {
+      "all": {
+        "positive": 647,
+        "negative": 459
+      },
+      "no_prior_thyroidectomy": {
+        "positive": 433,
+        "negative": 294
+      },
+      "prior_thyroidectomy": {
+        "positive": 214,
+        "negative": 165
+      }
+    },
+    "table1_metastatic_no_prior_thyroidectomy": {
+      "fna_tg_median": 18.2,
+      "fna_tg_range": [
+        0.04,
+        5000
+      ],
+      "serum_tg_median": 18.2,
+      "serum_tg_range": [
+        0.04,
+        5000
+      ],
+      "serum_tg_n": 257
+    },
+    "table4": {
+      "all_fna_tg": {
+        "margin": "all",
+        "cutoff": 25.17,
+        "displayed_percent": {
+          "se": "84.7",
+          "sp": "97.8",
+          "ppv": "98.2",
+          "npv": "81.9",
+          "accuracy": "90.2"
+        }
+      },
+      "all_fnac": {
+        "margin": "all",
+        "displayed_percent": {
+          "se": "71.3",
+          "sp": "97.8",
+          "ppv": "97.9",
+          "npv": "70.7",
+          "accuracy": "82.3"
+        }
+      },
+      "no_prior_thyroidectomy": {
+        "margin": "no_prior_thyroidectomy",
+        "cutoff": 25.17,
+        "displayed_percent": {
+          "se": "81.8",
+          "sp": "96.9",
+          "ppv": "97.5",
+          "npv": "78.3",
+          "accuracy": "87.9"
+        }
+      },
+      "prior_thyroidectomy": {
+        "margin": "prior_thyroidectomy",
+        "cutoff": 28.3,
+        "displayed_percent": {
+          "se": "90.7",
+          "sp": "99.4",
+          "ppv": "99.5",
+          "npv": "89.1",
+          "accuracy": "94.5"
+        }
+      }
+    }
+  }
+}

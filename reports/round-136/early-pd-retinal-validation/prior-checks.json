@@ -1,0 +1,78 @@
+{
+  "checked_UTC": "2026-12-20",
+  "project_scope": {
+    "repo": "enaiq/med",
+    "ref": "review/med-audits",
+    "fixed_commit": "30aca1ea7295cce354681535e4a09d12c6fa9940b61e44d819b1e18cac3cb9c0",
+    "archive_items_including_dirs": 6300,
+    "searched_texts": 5205,
+    "matched_target_terms": {
+      "10.59717/j.xinn-med.2023.100026": 0,
+      "ADpred": 0,
+      "10.12114/j.issn.1007-9572.2023.0450": 0,
+      "基于视网膜结构改变的机器学习对早期帕金森病诊断的预测价值研究": 0,
+      "Predictive Value of Machine Learning Based on Retinal Structural Changes for Early Parkinson": 0,
+      "Retinal structural changes": 0,
+      "帕金森 视网膜": 0,
+      "National Center for Geriatrics and Gerontology": 0,
+      "MicroRNA-based diagnostic": 0
+    },
+    "excluded_candidate": "ADpred 的来源 GSE120584 已见 R87 dementia-serum-benchmark 原件核查，保持不与本报告合并。"
+  },
+  "checks": [
+    {
+      "name": "Blacklight",
+      "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+      "checked_rows": 500,
+      "target_hits": 0,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    {
+      "name": "Metascience Observatory",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "checked_rows": 418,
+      "target_hits": 0,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"
+    },
+    {
+      "name": "Handmer: Alzheimer’s collection",
+      "landing": "https://science.caseyhandmer.com/alzheimers/",
+      "target_hits": 0
+    },
+    {
+      "name": "PubPeer",
+      "landing": "https://pubpeer.com/",
+      "scope": "精确 DOI 与双语题名的公开索引检索未定位已有评论；动态网页外壳并非结果全集。"
+    },
+    {
+      "name": "Retraction Watch",
+      "landing": "https://retractionwatch.com/retraction-watch-database-user-guide/",
+      "checked_rows": 74813,
+      "target_hits": 0,
+      "sha256": "42d1e52935f03ad6a6ffba7873a50587d25f0c9809dc7b5cb71ccef369741fee"
+    },
+    {
+      "name": "Evidence Guide",
+      "landing": "https://evidence.guide/",
+      "approved_records_for_target": 0
+    },
+    {
+      "name": "Crossref",
+      "landing": "https://search.crossref.org/",
+      "target_http_status": 404,
+      "note": "此精确接口请求未返回记录；以正式期刊为本稿版本。"
+    },
+    {
+      "name": "PubMed",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/",
+      "target_in_exact_search": false,
+      "note": "本轮合并精确 DOI 查询只返回两项不同对照记录；目标刊文已从原刊核实。"
+    },
+    {
+      "name": "正式刊落地 / 刊期和标题检索",
+      "landing": "https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2023.0450",
+      "scope": "以精确 DOI、中英文题名和勘误、更正、撤回关键词复查，未定位所核字段的正式更正。"
+    }
+  ],
+  "limit": "为有界排重记录。"
+}

@@ -1,0 +1,611 @@
+{
+  "cohort": {
+    "PD": 49,
+    "control": 39,
+    "train": 62,
+    "validation": 26
+  },
+  "Table4": {
+    "LR": {
+      "published": {
+        "accuracy": 0.769,
+        "AUC": 0.841,
+        "sensitivity": 0.75,
+        "specificity": 0.8,
+        "precision": 0.857
+      },
+      "all_four_at_26": {
+        "nearest_half_up": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ],
+        "closed": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ],
+        "floor": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ]
+      },
+      "conditional_rates_at_26": {
+        "nearest_half_up": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ],
+        "closed": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ],
+        "floor": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ]
+      },
+      "AUC_on_nearest_conditional_rates_class_counts": [
+        {
+          "P": 16,
+          "N": 10,
+          "rank_halfwins_denominator": 320,
+          "neighbor_rank_grid": [
+            [
+              269,
+              0.840625
+            ],
+            [
+              270,
+              0.84375
+            ]
+          ],
+          "grid_compatible": {
+            "nearest_half_up": [
+              269
+            ],
+            "closed": [
+              269
+            ],
+            "floor": []
+          }
+        }
+      ]
+    },
+    "KNN": {
+      "published": {
+        "accuracy": 0.73,
+        "AUC": 0.764,
+        "sensitivity": 0.706,
+        "specificity": 0.778,
+        "precision": 0.857
+      },
+      "all_four_at_26": {
+        "nearest_half_up": [],
+        "closed": [],
+        "floor": []
+      },
+      "conditional_rates_at_26": {
+        "nearest_half_up": [
+          {
+            "P": 17,
+            "N": 9,
+            "TP": 12,
+            "FN": 5,
+            "TN": 7,
+            "FP": 2,
+            "accuracy_exact_fraction": "19/26",
+            "accuracy_from_matrix": 0.730769230769
+          }
+        ],
+        "closed": [
+          {
+            "P": 17,
+            "N": 9,
+            "TP": 12,
+            "FN": 5,
+            "TN": 7,
+            "FP": 2,
+            "accuracy_exact_fraction": "19/26",
+            "accuracy_from_matrix": 0.730769230769
+          }
+        ],
+        "floor": []
+      },
+      "AUC_on_nearest_conditional_rates_class_counts": [
+        {
+          "P": 17,
+          "N": 9,
+          "rank_halfwins_denominator": 306,
+          "neighbor_rank_grid": [
+            [
+              233,
+              0.761437908497
+            ],
+            [
+              234,
+              0.764705882353
+            ]
+          ],
+          "grid_compatible": {
+            "nearest_half_up": [],
+            "closed": [],
+            "floor": [
+              234
+            ]
+          }
+        }
+      ]
+    },
+    "DT": {
+      "published": {
+        "accuracy": 0.846,
+        "AUC": 0.806,
+        "sensitivity": 0.813,
+        "specificity": 0.9,
+        "precision": 0.929
+      },
+      "all_four_at_26": {
+        "nearest_half_up": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 13,
+            "FN": 3,
+            "TN": 9,
+            "FP": 1,
+            "accuracy_exact_fraction": "11/13",
+            "accuracy_from_matrix": 0.846153846154
+          }
+        ],
+        "closed": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 13,
+            "FN": 3,
+            "TN": 9,
+            "FP": 1,
+            "accuracy_exact_fraction": "11/13",
+            "accuracy_from_matrix": 0.846153846154
+          }
+        ],
+        "floor": []
+      },
+      "conditional_rates_at_26": {
+        "nearest_half_up": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 13,
+            "FN": 3,
+            "TN": 9,
+            "FP": 1,
+            "accuracy_exact_fraction": "11/13",
+            "accuracy_from_matrix": 0.846153846154
+          }
+        ],
+        "closed": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 13,
+            "FN": 3,
+            "TN": 9,
+            "FP": 1,
+            "accuracy_exact_fraction": "11/13",
+            "accuracy_from_matrix": 0.846153846154
+          }
+        ],
+        "floor": []
+      },
+      "AUC_on_nearest_conditional_rates_class_counts": [
+        {
+          "P": 16,
+          "N": 10,
+          "rank_halfwins_denominator": 320,
+          "neighbor_rank_grid": [
+            [
+              257,
+              0.803125
+            ],
+            [
+              258,
+              0.80625
+            ]
+          ],
+          "grid_compatible": {
+            "nearest_half_up": [
+              258
+            ],
+            "closed": [
+              258
+            ],
+            "floor": [
+              258
+            ]
+          }
+        }
+      ]
+    },
+    "RF": {
+      "published": {
+        "accuracy": 0.731,
+        "AUC": 0.766,
+        "sensitivity": 0.733,
+        "specificity": 0.727,
+        "precision": 0.786
+      },
+      "all_four_at_26": {
+        "nearest_half_up": [
+          {
+            "P": 15,
+            "N": 11,
+            "TP": 11,
+            "FN": 4,
+            "TN": 8,
+            "FP": 3,
+            "accuracy_exact_fraction": "19/26",
+            "accuracy_from_matrix": 0.730769230769
+          }
+        ],
+        "closed": [
+          {
+            "P": 15,
+            "N": 11,
+            "TP": 11,
+            "FN": 4,
+            "TN": 8,
+            "FP": 3,
+            "accuracy_exact_fraction": "19/26",
+            "accuracy_from_matrix": 0.730769230769
+          }
+        ],
+        "floor": []
+      },
+      "conditional_rates_at_26": {
+        "nearest_half_up": [
+          {
+            "P": 15,
+            "N": 11,
+            "TP": 11,
+            "FN": 4,
+            "TN": 8,
+            "FP": 3,
+            "accuracy_exact_fraction": "19/26",
+            "accuracy_from_matrix": 0.730769230769
+          }
+        ],
+        "closed": [
+          {
+            "P": 15,
+            "N": 11,
+            "TP": 11,
+            "FN": 4,
+            "TN": 8,
+            "FP": 3,
+            "accuracy_exact_fraction": "19/26",
+            "accuracy_from_matrix": 0.730769230769
+          }
+        ],
+        "floor": []
+      },
+      "AUC_on_nearest_conditional_rates_class_counts": [
+        {
+          "P": 15,
+          "N": 11,
+          "rank_halfwins_denominator": 330,
+          "neighbor_rank_grid": [
+            [
+              252,
+              0.763636363636
+            ],
+            [
+              253,
+              0.766666666667
+            ]
+          ],
+          "grid_compatible": {
+            "nearest_half_up": [],
+            "closed": [],
+            "floor": [
+              253
+            ]
+          }
+        }
+      ]
+    },
+    "XGBoost": {
+      "published": {
+        "accuracy": 0.769,
+        "AUC": 0.732,
+        "sensitivity": 0.75,
+        "specificity": 0.8,
+        "precision": 0.857
+      },
+      "all_four_at_26": {
+        "nearest_half_up": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ],
+        "closed": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ],
+        "floor": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ]
+      },
+      "conditional_rates_at_26": {
+        "nearest_half_up": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ],
+        "closed": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ],
+        "floor": [
+          {
+            "P": 16,
+            "N": 10,
+            "TP": 12,
+            "FN": 4,
+            "TN": 8,
+            "FP": 2,
+            "accuracy_exact_fraction": "10/13",
+            "accuracy_from_matrix": 0.769230769231
+          }
+        ]
+      },
+      "AUC_on_nearest_conditional_rates_class_counts": [
+        {
+          "P": 16,
+          "N": 10,
+          "rank_halfwins_denominator": 320,
+          "neighbor_rank_grid": [
+            [
+              234,
+              0.73125
+            ],
+            [
+              235,
+              0.734375
+            ]
+          ],
+          "grid_compatible": {
+            "nearest_half_up": [],
+            "closed": [],
+            "floor": []
+          }
+        }
+      ]
+    }
+  },
+  "Figure4": {
+    "axis_pixels": [
+      123.0,
+      886.5,
+      782.5,
+      26.5
+    ],
+    "x_anchor_pixels": [
+      171,
+      218,
+      266,
+      362,
+      505,
+      696
+    ],
+    "y_anchor_pixels": [
+      556,
+      481,
+      367,
+      140,
+      102,
+      64
+    ],
+    "candidate_P_class_grid_up_to_49": [
+      20,
+      40
+    ],
+    "candidate_N_class_grid_up_to_39": [
+      16,
+      32
+    ],
+    "joint_grid_candidates": [
+      {
+        "P": 20,
+        "N": 16,
+        "size": 36
+      },
+      {
+        "P": 20,
+        "N": 32,
+        "size": 52
+      },
+      {
+        "P": 40,
+        "N": 16,
+        "size": 56
+      },
+      {
+        "P": 40,
+        "N": 32,
+        "size": 72
+      }
+    ],
+    "step_areas": {
+      "LR": {
+        "TPR_step_heights_in_units_of_1_over_20": [
+          6,
+          8,
+          11,
+          17,
+          17,
+          18,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20,
+          20,
+          20
+        ],
+        "rank_area_numerator_over_320": 269,
+        "area": 0.840625,
+        "published": 0.841,
+        "same_3_decimal_print": true,
+        "Table4_operating_point": {
+          "FPR": 0.2,
+          "TPR": 0.75,
+          "Figure4_TPR_at_same_FPR": 0.85,
+          "image_TPR_minus_Table4_TPR": 0.1
+        }
+      },
+      "RF": {
+        "TPR_step_heights_in_units_of_1_over_20": [
+          2,
+          4,
+          7,
+          14,
+          16,
+          17,
+          17,
+          17,
+          18,
+          18,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20
+        ],
+        "rank_area_numerator_over_320": 245,
+        "area": 0.765625,
+        "published": 0.766,
+        "same_3_decimal_print": true,
+        "Table4_operating_point": {
+          "FPR": 0.272727272727,
+          "TPR": 0.733333333333,
+          "Figure4_TPR_at_same_FPR": 0.8,
+          "image_TPR_minus_Table4_TPR": 0.066666666667
+        }
+      }
+    }
+  },
+  "other_printed_comparisons": {
+    "Table1_sex": {
+      "PD_male_female": [
+        20,
+        29
+      ],
+      "control_male_female": [
+        15,
+        24
+      ],
+      "printed_chi_square": 0.5,
+      "printed_P": 0.823,
+      "Pearson_chi_square": 0.050269330208,
+      "Pearson_P": 0.822595280202,
+      "P_implied_by_printed_chi_square_df1": 0.479500122187
+    },
+    "Table1_age_printed_P": 0.053,
+    "Table2_ganglion_cell_complex": {
+      "A6_printed_P": 0.164,
+      "A9_printed_P": 0.017,
+      "Chinese_abstract_significant_area": "A9",
+      "English_abstract_named_area": "A6"
+    }
+  }
+}

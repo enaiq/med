@@ -1,0 +1,496 @@
+{
+  "chen_2024": {
+    "binary_aucs": {
+      "fna_tg": {
+        "binary_auc": 0.909375,
+        "published_comparison_auc": 0.909
+      },
+      "or_combined": {
+        "binary_auc": 0.7578125,
+        "published_comparison_auc": 0.758
+      },
+      "ultrasound": {
+        "binary_auc": 0.70625,
+        "published_comparison_auc": 0.706
+      }
+    },
+    "independent_pearson_fingerprint": {
+      "accuracy": {
+        "df2_p": 2.65208e-05,
+        "independent_pearson_chi2": 21.0751605187,
+        "published_chi2": 21.075
+      },
+      "npv": {
+        "df2_p": 0.0053401096,
+        "independent_pearson_chi2": 10.4650182112,
+        "published_chi2": 10.465
+      },
+      "ppv": {
+        "df2_p": 0.0006134022,
+        "independent_pearson_chi2": 14.7929794369,
+        "published_chi2": 14.793
+      },
+      "se": {
+        "df2_p": 0.0016743415,
+        "independent_pearson_chi2": 12.7846706587,
+        "published_chi2": 12.785
+      },
+      "sp": {
+        "df2_p": 3.0738e-06,
+        "independent_pearson_chi2": 25.3852021358,
+        "published_chi2": 25.385
+      }
+    },
+    "node_metrics": {
+      "fna_tg": {
+        "accuracy": 90.9722222222,
+        "npv": 92.4050632911,
+        "ppv": 89.2307692308,
+        "se": 90.625,
+        "sp": 91.25
+      },
+      "or_combined": {
+        "accuracy": 73.6111111111,
+        "npv": 93.75,
+        "ppv": 63.5416666667,
+        "se": 95.3125,
+        "sp": 56.25
+      },
+      "ultrasound": {
+        "accuracy": 70.1388888889,
+        "npv": 76.8115942029,
+        "ppv": 64.0,
+        "se": 75.0,
+        "sp": 66.25
+      }
+    },
+    "paired_or_constraints": [
+      {
+        "cochran_q": 17.375,
+        "cochran_q_asymptotic_p": 0.0001686812,
+        "combined_positive": 61,
+        "exact_pairwise_mcnemar": {
+          "fna_tg_vs_combined": 0.25,
+          "ultrasound_vs_combined": 0.0002441406,
+          "ultrasound_vs_fna_tg": 0.021270752
+        },
+        "fna_tg_positive": 58,
+        "inferred_intersection_if_using_published_numbers": 45,
+        "n": 64,
+        "number_of_feasible_intersections": 1,
+        "pattern_counts_both_us_only_tg_only_neither": [
+          45,
+          3,
+          13,
+          3
+        ],
+        "possible_combined_positives": [
+          58,
+          64
+        ],
+        "truth_stratum": "positive",
+        "ultrasound_positive": 48
+      },
+      {
+        "combined_positive": 35,
+        "fna_tg_positive": 7,
+        "inferred_intersection_if_using_published_numbers": -1,
+        "n": 80,
+        "number_of_feasible_intersections": 0,
+        "possible_combined_positives": [
+          27,
+          34
+        ],
+        "sensitivity_fixed_or_ranges_from_margins": {
+          "accuracy": [
+            74.3055555556,
+            79.1666666667
+          ],
+          "npv": [
+            93.8775510204,
+            94.6428571429
+          ],
+          "ppv": [
+            64.2105263158,
+            69.3181818182
+          ],
+          "sp": [
+            57.5,
+            66.25
+          ]
+        },
+        "truth_stratum": "negative",
+        "ultrasound_positive": 27
+      }
+    ],
+    "separate_published_continuous_value_roc_auc": 0.938
+  },
+  "cui_2023": {
+    "count_constrained_tables": {
+      "absolute_tg": [
+        {
+          "cells_tp_fp_fn_tn": [
+            123,
+            10,
+            16,
+            392
+          ],
+          "matches_by_column": {
+            "se": true,
+            "sp": true
+          },
+          "metrics_percent": {
+            "accuracy": 95.1940850277,
+            "npv": 96.0784313725,
+            "ppv": 92.4812030075,
+            "se": 88.4892086331,
+            "sp": 97.5124378109
+          }
+        }
+      ],
+      "difference_tg": [
+        {
+          "cells_tp_fp_fn_tn": [
+            104,
+            27,
+            35,
+            375
+          ],
+          "matches_by_column": {
+            "npv": true,
+            "ppv": true,
+            "se": true,
+            "sp": true
+          },
+          "metrics_percent": {
+            "accuracy": 88.53974122,
+            "npv": 91.4634146341,
+            "ppv": 79.3893129771,
+            "se": 74.8201438849,
+            "sp": 93.2835820896
+          }
+        }
+      ],
+      "ratio_tg": [
+        {
+          "cells_tp_fp_fn_tn": [
+            115,
+            18,
+            24,
+            384
+          ],
+          "matches_by_column": {
+            "npv": false,
+            "ppv": false,
+            "se": true,
+            "sp": true
+          },
+          "metrics_percent": {
+            "accuracy": 92.2365988909,
+            "npv": 94.1176470588,
+            "ppv": 86.4661654135,
+            "se": 82.7338129496,
+            "sp": 95.5223880597
+          }
+        }
+      ]
+    },
+    "ratio_npv_for_any_base_rate_closure_percent": [
+      94.4912917507,
+      94.6869614858
+    ],
+    "ratio_published_npv_window_percent": [
+      94.25,
+      94.35
+    ],
+    "serum_strata_compatible_partition_count": 1,
+    "serum_strata_qualified_group_pairs": [
+      {
+        "n_negative": 252,
+        "n_positive": 44,
+        "tn": 247,
+        "tp": 37
+      },
+      {
+        "n_negative": 150,
+        "n_positive": 95,
+        "tn": 145,
+        "tp": 87
+      }
+    ],
+    "table1_chi2_control_matches": {
+      "abnormal_us": {
+        "implied_pearson_chi2": 129.9526481218,
+        "published": 129.953
+      },
+      "fnac_positive": {
+        "implied_pearson_chi2": 398.2283019994,
+        "published": 398.228
+      },
+      "hashimoto": {
+        "implied_pearson_chi2": 0.5396052869,
+        "published": 0.54
+      },
+      "male": {
+        "implied_pearson_chi2": 2.8993822029,
+        "published": 2.899
+      }
+    },
+    "table1_tgab_median_minus_q3": 0.26,
+    "table1_us_negative_group_recalculated_percent": 5.223880597,
+    "table1_z_pair_rechecks": [
+      {
+        "normal_reference_p": 8.768402614960269e-33,
+        "p": 0.172,
+        "row": "age",
+        "z": 11.925
+      },
+      {
+        "normal_reference_p": 0.8180917697159883,
+        "p": 0.982,
+        "row": "serum_TgAb",
+        "z": -0.23
+      },
+      {
+        "normal_reference_p": 0.40090838652089944,
+        "p": 0.764,
+        "row": "TSH",
+        "z": 0.84
+      },
+      {
+        "normal_reference_p": 0.8399167241808074,
+        "p": 0.84,
+        "row": "TPOAb",
+        "z": -0.202
+      },
+      {
+        "normal_reference_p": 0.6319386286538256,
+        "p": 0.632,
+        "row": "washout_TgAb",
+        "z": -0.479
+      }
+    ]
+  },
+  "liu_2023": {
+    "all_fna_tg_correct_count_required_to_round_as_printed": [
+      998
+    ],
+    "group_sizes": {
+      "all": {
+        "negative": 459,
+        "positive": 647
+      },
+      "no_prior_thyroidectomy": {
+        "negative": 294,
+        "positive": 433
+      },
+      "prior_thyroidectomy": {
+        "negative": 165,
+        "positive": 214
+      }
+    },
+    "median_and_threshold_if_same_complete_positive_stratum": {
+      "difference_at_least": 138,
+      "implied_number_below_threshold_from_sensitivity": 79,
+      "max_sensitivity_percent": 49.8845265589,
+      "max_tp_allowed_by_reported_median": 216,
+      "maximum_possible_n_for_any_unstated_subset_with_same_subthreshold_count": 158,
+      "median": 18.2,
+      "min_number_below_threshold_under_median": 217,
+      "n_positive": 433,
+      "threshold": 25.17,
+      "tp_required_by_printed_threshold_sensitivity": 354
+    },
+    "same_printed_median_and_range_in_adjacent_serum_and_washout_cells": true,
+    "table4_number_of_matching_metrics": {
+      "all_fna_tg": 4,
+      "all_fnac": 5,
+      "no_prior_thyroidectomy": 5,
+      "prior_thyroidectomy": 5
+    },
+    "table4_recomputed": {
+      "all_fna_tg": [
+        {
+          "cells_tp_fp_fn_tn": [
+            548,
+            10,
+            99,
+            449
+          ],
+          "matches_by_column": {
+            "accuracy": false,
+            "npv": true,
+            "ppv": true,
+            "se": true,
+            "sp": true
+          },
+          "metrics_percent": {
+            "accuracy": 90.1446654611,
+            "npv": 81.9343065693,
+            "ppv": 98.2078853047,
+            "se": 84.6986089645,
+            "sp": 97.8213507625
+          }
+        }
+      ],
+      "all_fnac": [
+        {
+          "cells_tp_fp_fn_tn": [
+            461,
+            10,
+            186,
+            449
+          ],
+          "matches_by_column": {
+            "accuracy": true,
+            "npv": true,
+            "ppv": true,
+            "se": true,
+            "sp": true
+          },
+          "metrics_percent": {
+            "accuracy": 82.2784810127,
+            "npv": 70.7086614173,
+            "ppv": 97.8768577495,
+            "se": 71.2519319938,
+            "sp": 97.8213507625
+          }
+        }
+      ],
+      "no_prior_thyroidectomy": [
+        {
+          "cells_tp_fp_fn_tn": [
+            354,
+            9,
+            79,
+            285
+          ],
+          "matches_by_column": {
+            "accuracy": true,
+            "npv": true,
+            "ppv": true,
+            "se": true,
+            "sp": true
+          },
+          "metrics_percent": {
+            "accuracy": 87.8954607978,
+            "npv": 78.2967032967,
+            "ppv": 97.520661157,
+            "se": 81.7551963048,
+            "sp": 96.9387755102
+          }
+        }
+      ],
+      "prior_thyroidectomy": [
+        {
+          "cells_tp_fp_fn_tn": [
+            194,
+            1,
+            20,
+            164
+          ],
+          "matches_by_column": {
+            "accuracy": true,
+            "npv": true,
+            "ppv": true,
+            "se": true,
+            "sp": true
+          },
+          "metrics_percent": {
+            "accuracy": 94.4591029024,
+            "npv": 89.1304347826,
+            "ppv": 99.4871794872,
+            "se": 90.6542056075,
+            "sp": 99.3939393939
+          }
+        }
+      ]
+    }
+  },
+  "zhao_2021": {
+    "if_path_positive_subset_of_tg_positive_shape_regular_increase": 11,
+    "intercept_only_largest_class_rate_percent": 73.0769230769,
+    "published_sensitivity_specificity_numerator_sets": {
+      "fna_tg": {
+        "sensitivity_compatible_numerators": [
+          56
+        ],
+        "specificity_compatible_numerators": [
+          21
+        ]
+      },
+      "fnac": {
+        "sensitivity_compatible_numerators": [],
+        "specificity_compatible_numerators": [
+          20
+        ]
+      }
+    },
+    "same_sample_training_agreement_possible_integer_numerators": [
+      72
+    ],
+    "table2_preserved_feature_margins": {
+      "aspect_ratio": true,
+      "border": true,
+      "calcification": true,
+      "flow": false,
+      "hilum": true,
+      "hyperecho": true,
+      "liquefaction": true,
+      "shape": false
+    },
+    "table3_wald_recheck": [
+      {
+        "coefficient": -22.161,
+        "exponentiated_coefficient": 2.3746520700656987e-10,
+        "feature": "hyperecho",
+        "printed_p": 0.997,
+        "se": 5497.621,
+        "tg_in_exposed": [
+          48,
+          0
+        ],
+        "two_sided_wald_p": 0.996783723,
+        "wald_chi2": 1.62491e-05
+      },
+      {
+        "coefficient": -20.312,
+        "exponentiated_coefficient": 1.5087263784658964e-09,
+        "feature": "liquefaction",
+        "printed_p": 0.998,
+        "se": 9508.297,
+        "tg_in_exposed": [
+          12,
+          0
+        ],
+        "two_sided_wald_p": 0.9982955288,
+        "wald_chi2": 4.5635e-06
+      }
+    ],
+    "threshold_tables": {
+      "fna_tg": [
+        {
+          "cells_tp_fp_fn_tn": [
+            56,
+            1,
+            0,
+            21
+          ],
+          "matches_by_column": {
+            "ppv": false,
+            "se": true,
+            "sp": true
+          },
+          "metrics_percent": {
+            "accuracy": 98.7179487179,
+            "npv": 100.0,
+            "ppv": 98.2456140351,
+            "se": 100.0,
+            "sp": 95.4545454545
+          }
+        }
+      ],
+      "fnac": []
+    }
+  }
+}
