@@ -1,0 +1,253 @@
+{
+  "round": 169,
+  "checked_utc_date": "2026-12-20",
+  "repository_baseline": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "sha": "121c1867e0fcdf0230353a56430b34c36548267b837c831018c5ea55ae78add8",
+    "paths": 7773
+  },
+  "trial": {
+    "name": "HIMALAYA",
+    "id": "NCT03298451",
+    "group_order": [
+      "STRIDE",
+      "durvalumab monotherapy",
+      "sorafenib",
+      "additional randomized combination arm"
+    ],
+    "full_randomized_4_arms": [
+      393,
+      389,
+      389,
+      153
+    ],
+    "reported_primary_3_arms": [
+      393,
+      389,
+      389
+    ],
+    "primary_cutoff": "2021-08-27",
+    "first_OS_months": [
+      16.43,
+      16.56,
+      13.77
+    ],
+    "first_OS_nominal_arm_CI95": [
+      [
+        14.16,
+        19.58
+      ],
+      [
+        14.06,
+        19.12
+      ],
+      [
+        12.25,
+        16.13
+      ]
+    ],
+    "first_OS_STRIDE_vs_S": {
+      "HR": 0.78,
+      "confidence_level_pct": 96.02,
+      "CI": [
+        0.65,
+        0.93
+      ],
+      "p": 0.0035
+    },
+    "FDA_nominal_OS_STRIDE_vs_S_CI95": [
+      0.66,
+      0.92
+    ]
+  },
+  "transfer_cn": {
+    "date": "2024-11-26",
+    "name": "肝癌一线治疗HIMALAYA研究5年OS数据公布",
+    "total_as_printed": 1324,
+    "number_of_arms_in_same_sentence": 3,
+    "prior_OS_months_printed": [
+      6.43,
+      13.77
+    ],
+    "prior_OS_direction_printed": "明显长于",
+    "prior_OS_STRIDE_vs_S": {
+      "HR": 0.78,
+      "confidence_level_pct": 96.02,
+      "CI": [
+        0.65,
+        0.93
+      ],
+      "p": 0.0035
+    },
+    "update_OS_months": 60,
+    "update_OS_rate_pct": [
+      19.6,
+      9.4
+    ],
+    "update_OS_HR": 0.76,
+    "update_OS_HR_CI95": [
+      0.65,
+      0.89
+    ],
+    "update_OS_p_sponsor_source": 0.0008,
+    "note": "Later exploratory analysis. The original Chinese article prints a matching rate ratio from rounded values; keep this separate from the earlier median comparison."
+  },
+  "transfer_ca": {
+    "name": "Eastern Canadian Gastrointestinal Cancer Consensus Conference 2025",
+    "publication_year": 2026,
+    "local_printed_description": "At the time of the final analysis",
+    "direct_reference_no": 83,
+    "direct_reference": "Sangro et al. Ann Oncol. 2024;35:448–457. DOI 10.1016/j.annonc.2024.02.005",
+    "ORR_pct": [
+      51.5,
+      15.6
+    ],
+    "STRIDE_CR_pct": 11.7,
+    "PFS_median_months_single_value": 4.9,
+    "PFS_HR": 0.9,
+    "PFS_HR_CI95": [
+      0.77,
+      1.05
+    ]
+  },
+  "response": {
+    "group_order": [
+      "STRIDE",
+      "sorafenib"
+    ],
+    "FDA_primary_randomized": {
+      "cutoff": "2021-08-27",
+      "n": [
+        393,
+        389
+      ],
+      "CR": [
+        12,
+        0
+      ],
+      "PR": [
+        67,
+        20
+      ],
+      "ORR_pct": [
+        20.1,
+        5.1
+      ],
+      "PFS_median_months": [
+        3.8,
+        4.1
+      ],
+      "PFS_median_CI95": [
+        [
+          3.7,
+          5.3
+        ],
+        [
+          3.7,
+          5.5
+        ]
+      ],
+      "PFS_HR": 0.9,
+      "PFS_HR_CI95": [
+        0.77,
+        1.05
+      ]
+    },
+    "four_year_update_long_survivors": {
+      "OS_cutoff": "2023-01-23",
+      "response_cutoff": "2021-08-27",
+      "minimum_months_since_randomization": 36,
+      "n": [
+        103,
+        64
+      ],
+      "other_durvalumab_n": 79,
+      "CR": [
+        12,
+        0
+      ],
+      "PR": [
+        41,
+        10
+      ],
+      "ORR": [
+        53,
+        10
+      ],
+      "ORR_pct": [
+        51.5,
+        15.6
+      ]
+    }
+  },
+  "sources": {
+    "cn": {
+      "reference": "北京大学肿瘤医院《全球肿瘤快讯》2024-11-26",
+      "url": "https://www.bjcancer.org/Html/News/Articles/19710.html",
+      "locations": [
+        "Main article paragraphs 2–3: total/arm statement and first-reported median OS",
+        "Subsequent paragraph: separate five-year landmark estimates"
+      ]
+    },
+    "primary": {
+      "reference": "Abou-Alfa et al. NEJM Evid. 2022;1(8). DOI 10.1056/EVIDoa2100070",
+      "url": "https://evidence.nejm.org/doi/abs/10.1056/EVIDoa2100070",
+      "locations": [
+        "Official published abstract, Results: primary arm n and median OS/CI. Subsequently inaccessible full-text route stopped."
+      ]
+    },
+    "registry": {
+      "reference": "ClinicalTrials.gov HIMALAYA, NCT03298451",
+      "url": "https://clinicaltrials.gov/study/NCT03298451",
+      "locations": [
+        "Study Overview, actual enrollment 1324; primary completion 2021-08-27"
+      ]
+    },
+    "FDA_review": {
+      "reference": "FDA BLA 761289, 2022 multidisciplinary review, NDA/BLA Reference ID 5064925",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761289",
+      "locations": [
+        "2022 multidisciplinary review, HIMALAYA, Patient Disposition, first paragraph and four-arm count table. The Patient Disposition Data paragraph is the applicant's material reproduced in the agency review."
+      ]
+    },
+    "FDA_article": {
+      "reference": "Patel et al. Clin Cancer Res. 2024;30(2):269–273. DOI 10.1158/1078-0432.CCR-23-2124",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10841291/",
+      "locations": [
+        "Table 2 and Efficacy, FDA review for the primary randomized efficacy comparison (393/389), PFS and response",
+        "Nominal 95% CI for mortality HR versus initial 96.02% CI in the journal abstract"
+      ]
+    },
+    "four_year": {
+      "reference": "Sangro et al. Ann Oncol. 2024;35:448–457. DOI 10.1016/j.annonc.2024.02.005",
+      "url": "https://doi.org/10.1016/j.annonc.2024.02.005",
+      "author_catalog": "https://pure.johnshopkins.edu/en/publications/four-year-overall-survival-update-from-the-phase-iii-himalaya-stu-2/",
+      "locations": [
+        "Methods: surviving ≥36 months since randomization; response and OS data cutoffs distinguished",
+        "Results, Characterization of long-term survivors; Table 2 aggregate counts 103/79/64, 53/103 and 10/64 ORR, 12/103 CR"
+      ]
+    },
+    "five_year": {
+      "reference": "Rimassa et al. 947MO Ann Oncol. 2024;35(Suppl 2):S656. DOI 10.1016/j.annonc.2024.08.1007; Rimassa et al. J Hepatol. 2025;83(4):899-908. DOI 10.1016/j.jhep.2025.03.033",
+      "url": "https://research.cuhk.edu.hk/en/publications/947mo-five-year-overall-survival-os-and-os-by-tumour-response-mea/",
+      "also": "https://pubmed.ncbi.nlm.nih.gov/40222621/",
+      "locations": [
+        "Conference record and final primary article abstract, overall survival endpoints with 5 years exploratory follow-up, 19.6% / 9.4%"
+      ],
+      "sponsor": "https://www.astrazeneca.com/media-centre/press-releases/2024/imfinzi-plus-imjudo-demonstrated-unprecedented-overall-survival-alc-with-one-in-five-patients-surviving-five-years-in-himalaya-phase-iii-trial.html"
+    },
+    "ca": {
+      "reference": "Eastern Canadian Gastrointestinal Cancer Consensus Conference 2025. Curr Oncol. 2026;33(4):228",
+      "url": "https://www.mdpi.com/1718-7729/33/4/228",
+      "locations": [
+        "Discussion §HCC, paragraphs citing references [82–83]; [83] is the four-year article"
+      ]
+    }
+  },
+  "prior_scope": {
+    "read": "R15 liver screening and lenvatinib, R26 HCCDB and sorafenib, R48 postoperative CARES-009, R96 HCCF AFP screening, R115 REACH-2 China, R124 liver transplant Hangzhou, R143 PAGE-B screening; adjacent specific original fields are different.",
+    "public": "Exact DOI/trial/phrase and correction searches of the public web index, including PubPeer, Blacklight, Metascience Observatory and Retraction Watch. Known trial and publication estimates are positive controls rather than new findings.",
+    "restriction": "Public abstracts/indexed passages, FDA official review and article, previously opened institutional archival publication text. Inaccessible routes stopped; no counterpart bypass or use of patient-level records/images."
+  }
+}
