@@ -1,0 +1,61 @@
+{
+  "round": 103,
+  "study": {"registry": "NCT01696084", "sponsor_protocol": "CLTR0310-301", "first_posted": "2012-09-28", "randomized": {"CPX-351": 153, "7+3": 156}},
+  "sources": [
+    {"id":"CN","doi":"10.13201/j.issn.1004-2806.2025.03.015","url":"https://lcxy.whuhzzs.com/article/doi/10.13201/j.issn.1004-2806.2025.03.015","location":"2025;38(3):247–251, §3.2 p248–249, focus on print p249/PDF p3 left and ref.21","file":"china-saml-review.pdf","download":"https://lcxy.whuhzzs.com/data/article/lcxy/preview/pdf/lcxyxzz-38-3-247.pdf","sha256":"1a64414498682ade6d0a41fd8cc4c461a8f0686725bbe85c3a3ab9b25e40db90"},
+    {"id":"REG","url":"https://clinicaltrials.gov/study/NCT01696084","location":"latest public version identifier, first-posted field, 309 enrollment, primary OS from randomization","file":"ct-NCT01696084.json","download":"https://clinicaltrials.gov/api/v2/studies/NCT01696084","sha256":"e1f3ea2fcb9e4130f9bb00a7f84d85d3a4b096e3397483f9eb1cd2fb565ab45d"},
+    {"id":"RCT","doi":"10.1200/JCO.2017.77.6112","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6127025/","location":"2018 J Clin Oncol results; primary randomization and OS"},
+    {"id":"RCT5","doi":"10.1016/S2352-3026(21)00134-4","url":"https://doi.org/10.1016/S2352-3026(21)00134-4","location":"2021 Lancet Haematology primary 5-year follow-up; April 7, 2020 cutoff"},
+    {"id":"HCT","doi":"10.1182/bloodadvances.2021006468","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9631647/","location":"2022 print pp4989–4991; Methods, Table 1, p4990 right column, Figure 1","file":"uy-transplant-main.pdf","download":"https://pmc-oa-opendata.s3.amazonaws.com/PMC9631647.1/PMC9631647.1.pdf","sha256":"d2ba8aca03ae43ebba01dd852002f6af52ca7b3fc036b8c97735ab17ec9d8ceb"},
+    {"id":"HCT-F1","file":"uy-original.jpg","download":"https://pmc-oa-opendata.s3.amazonaws.com/PMC9631647.1/advancesADV2021006468f1.jpg","sha256":"03c946867d6638d03239918f8765087265e750e56f99a7abb3235da373dc1582","location":"original Figure 1 image, publication p4991"},
+    {"id":"HCT-S1","file":"uy-transplant-supp.pdf","download":"https://pmc-oa-opendata.s3.amazonaws.com/PMC9631647.1/advancesADV2021006468-suppl1.pdf","sha256":"92f2cf274590c04a9954a6740e211fc60a18d0a0a7d5b1e96f78a0c625f9d52f","location":"2022 supplemental Figure S1, acute and chronic GVHD"},
+    {"id":"ERR","doi":"10.1182/bloodadvances.2023010005","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC10333738/","location":"Blood Advances 2023;7(12):2715–2717, correction p2715 and new Figure 1 p2716","file":"uy-corrigendum.pdf","download":"https://pmc-oa-opendata.s3.amazonaws.com/PMC10333738.1/PMC10333738.1.pdf","sha256":"5c71385cc286e162a01f933ee911b15b5547bf73594906a893033f4a8ba5cc41"},
+    {"id":"ERR-F1","file":"uy-corrected.jpg","download":"https://pmc-oa-opendata.s3.amazonaws.com/PMC10333738.1/BLOODA_ADV-2023-010005-gr1.jpg","sha256":"79f0eb25cc1314a7dbc84a7be9a04044fd103e2f61c308a64affe8b5001ea68e","location":"corrected Figure 1 image, p2716"}
+  ],
+  "origins_and_OS": {
+    "HCT_received": {"CPX-351": [53,153], "7+3": [39,156]},
+    "randomized_2018_deaths": [104,132],
+    "randomized_2018_OS_median_months": ["9.56","5.95"],
+    "randomized_five_year_deaths": [124,140],
+    "randomized_five_year_KM_OS": ["0.18","0.08"],
+    "HCT_landmark_three_year_KM_OS": ["0.56","0.23"],
+    "corrected_panel_A_OS_events_n": [[25,53],[30,39]],
+    "original_panel_B_age_OS_displayed_events_n": [[[19,37],[9,16]],[[9,33],[0,6]]],
+    "corrected_panel_B_age_OS_events_n": [[[18,37],[7,16]],[[24,33],[6,6]]]
+  },
+  "figure_1_C_D": {
+    "original": {
+      "C_relapse": {"CPX-351": [16,53,"0.30","0.18","0.43"], "7+3": [16,39,"0.41","0.26","0.56"], "HR": ["0.72","0.40","1.30"]},
+      "D_NRM": {"CPX-351": [15,53,"0.41","0.25","0.57"], "7+3": [16,39,"0.69","0.45","0.84"], "HR": ["0.42","0.21","0.86"]}
+    },
+    "corrected": {
+      "C_relapse": {"CPX-351": [15,52,"0.29","0.17","0.42"], "7+3": [16,39,"0.41","0.26","0.56"], "HR": ["0.69","0.38","1.25"]},
+      "D_NRM": {"CPX-351": [15,52,"0.41","0.25","0.57"], "7+3": [16,39,"0.69","0.45","0.84"], "HR": ["0.42","0.21","0.86"]}
+    },
+    "corrected_risk_times_months": [0,5,10,15,20,25,30,35,40,45,50,55,60,65,70],
+    "corrected_risk_both_panels": {"CPX-351":[52,33,28,28,26,26,23,23,22,21,19,14,7,1,1],"7+3":[39,18,13,10,9,8,8,8,8,8,8,6,1,1,1]},
+    "corrected_blue_plateau_image_x_px": {"C_relapse":{"x0":88,"x70":328,"left":113,"right":287,"y":954},"D_NRM":{"x0":457,"x70":697,"left":540,"right":657,"y":922}},
+    "image_reading": "ERR-F1 native 767 × 1100 raster, coordinates approximate ±2px; x at 0 and 70 month axis ticks and longest blue horizontal plateau in data area, excluding annotations. Fixed annotated rates supplied separately."
+  },
+  "chinese_ref21": {
+    "relapse": ["0.30","0.41"], "relapse_HR_CI": ["0.72","0.40","1.30"],
+    "NRM": ["0.41","0.69"], "NRM_HR_CI": ["0.42","0.21","0.86"],
+    "sepsis_printed_pct": [9,5]
+  },
+  "cause_counts_p4990": {
+    "sepsis": [[3,53,9],[2,38,5]],
+    "GVHD_complications": [[5,53,9],[3,38,8]],
+    "leukemia_progression": [[9,53,17],[9,38,24]]
+  },
+  "toy_first_events": {"initial_risk":39,"steps":[["relapse",15],["NRM",9],["relapse",1],["NRM",7]],"note":"Synthetic ordering with no additional censoring. Illustrates nearby displayed probabilities from distinct estimands, not underlying participant records or an exact time-series reconstruction."},
+  "novelty_snapshot": {
+    "checked_utc": "2026-12-20",
+    "terms": ["10.13201/j.issn.1004-2806.2025.03.015","10.1200/JCO.2017.77.6112","10.1182/bloodadvances.2021006468","10.1182/bloodadvances.2023010005","10.1016/S2352-3026(21)00134-4","NCT01696084","CPX-351","secondary acute myeloid leukemia"],
+    "tables": [
+      {"catalog":"https://blacklight.science/posts/papers-report-rng-data/","records":500,"hits":0,"sha256":"5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"},
+      {"catalog":"https://metascienceobservatory.org/scaling-forensic-metascience/findings","records":418,"hits":0,"sha256":"5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"},
+      {"catalog":"https://metascienceobservatory.org/scaling-forensic-metascience/findings","records":26,"hits":0,"sha256":"c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"}
+    ],
+    "known_prior": "2023 correction DOI 10.1182/bloodadvances.2023010005 covers the published relapse effect-size edits, selected denominators and panel B events. Published corrections were treated as controls, not as original discoveries."
+  }
+}

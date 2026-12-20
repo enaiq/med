@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [卵巢超声：刊载指标、公共分区及任务](ovarian-ultrasound-endpoints/report-zh.md) | 国内原刊绝经变量的χ²复得5.955而非印22.01；另一原刊用于同掩膜的11行 Dice 均印低于 IoU。 |
+| [认知影像荟萃：公式、富集表和导出分支](kang-mri-meta-source-audit/REPORT.md) | 原刊两处根式在源码为平方；补表有499个可见置换列，29个刊 P 均按可见超阈数除以500复得。 |
+| [继发性 AML：移植图、正式更正及转引](cpx351-aml-transplant-evidence/report-zh.md) | 更正版同组两项互斥累积率合计110%；国内综述又沿用较早已更正的一项风险比。 |
 
 ## 证据边界
 
