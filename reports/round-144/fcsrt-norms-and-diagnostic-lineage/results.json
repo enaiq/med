@@ -1,0 +1,176 @@
+{
+  "citation": {
+    "baseline_group_totals": 271,
+    "domestic_identical_se_sp_pair_pct": [
+      76,
+      81
+    ],
+    "prospective_aMCI_n": 88
+  },
+  "diagnostic": {
+    "accuracy_pct": 78.125,
+    "clinical_reference_ad": {
+      "sensitivity_pct": 93.75,
+      "specificity_pct": 62.5
+    },
+    "correct_predictions": 50,
+    "log_odds_ad_for_impaired": 3.218875825,
+    "model_target_intact_fcsrt": {
+      "sensitivity_pct": 90.909090909,
+      "specificity_pct": 71.428571429
+    },
+    "n": 64,
+    "odds_ratio_ad_for_impaired": 25.0,
+    "wald_chi_square": 15.541742364
+  },
+  "ruijin": {
+    "n": 22,
+    "r_delta": 0.003,
+    "summary_p": 0.002,
+    "summary_r": 0.634,
+    "summary_r_p_ordinary_t_approx": 0.001532585,
+    "table": [
+      {
+        "name": "free",
+        "ordinary_t_approx_p": 0.01889063,
+        "p": 0.019,
+        "r": 0.496
+      },
+      {
+        "name": "total",
+        "ordinary_t_approx_p": 0.002683471,
+        "p": 0.003,
+        "r": 0.608
+      },
+      {
+        "name": "cue_efficiency",
+        "ordinary_t_approx_p": 0.001639046,
+        "p": 0.002,
+        "r": 0.631
+      }
+    ]
+  },
+  "taiwan": {
+    "ceiling_control": {
+      "counts_consistent_with_whole_sample_ceiling": {
+        "CE": [
+          286
+        ],
+        "DFR": [
+          32
+        ],
+        "DTR": [
+          355
+        ],
+        "IFR": [
+          0
+        ],
+        "ITR": [
+          286
+        ]
+      },
+      "dtr_ceiling_counts_from_table_2_education_and_total_moments": [
+        355
+      ],
+      "n": 372
+    },
+    "demographic": [
+      {
+        "models": {
+          "pooled": {
+            "df": 370,
+            "p_using_printed_t": 0.325758512,
+            "summary_range_contains_printed_t": true,
+            "summary_t_range": [
+              0.975153488,
+              0.995493535
+            ],
+            "t": 0.985318247,
+            "two_sided_p": 0.325111646
+          },
+          "welch": {
+            "df": 292.946910567,
+            "p_using_printed_t": 0.325927496,
+            "summary_range_contains_printed_t": true,
+            "summary_t_range": [
+              0.97797386,
+              0.998375726
+            ],
+            "t": 0.988169497,
+            "two_sided_p": 0.323885112
+          }
+        },
+        "name": "age",
+        "printed_p": 0.5,
+        "printed_t": 0.984,
+        "printed_t_p_any_df_bounding_interval": [
+          0.325513062,
+          0.327082569
+        ]
+      },
+      {
+        "models": {
+          "pooled": {
+            "df": 370,
+            "p_using_printed_t": 0.069110213,
+            "summary_range_contains_printed_t": true,
+            "summary_t_range": [
+              1.772476481,
+              1.831458595
+            ],
+            "t": 1.801925041,
+            "two_sided_p": 0.072371035
+          },
+          "welch": {
+            "df": 297.684867683,
+            "p_using_printed_t": 0.06930629,
+            "summary_range_contains_printed_t": true,
+            "summary_t_range": [
+              1.786808068,
+              1.846310165
+            ],
+            "t": 1.816515899,
+            "two_sided_p": 0.070296912
+          }
+        },
+        "name": "education",
+        "printed_p": 0.966,
+        "printed_t": 1.823,
+        "printed_t_p_any_df_bounding_interval": [
+          0.069034347,
+          0.070543987
+        ]
+      }
+    ],
+    "recall": [
+      {
+        "compatible": true,
+        "measure": "IFR",
+        "minimum_one_sided_allowing_z_rounding": 0.000229593,
+        "normal_one_sided_p": 0.000230025,
+        "normal_two_sided_p": 0.000460049,
+        "printed_p": [
+          "<",
+          0.001
+        ],
+        "printed_z": -3.503
+      },
+      {
+        "compatible": false,
+        "measure": "DFR",
+        "minimum_one_sided_allowing_z_rounding": 0.002114868,
+        "normal_one_sided_p": 0.002118205,
+        "normal_two_sided_p": 0.00423641,
+        "printed_p": [
+          "=",
+          0.001
+        ],
+        "printed_z": -2.86
+      }
+    ],
+    "table3_control": {
+      "reported_total_thousandths": -73,
+      "sum_trials_thousandths": -73
+    }
+  }
+}
