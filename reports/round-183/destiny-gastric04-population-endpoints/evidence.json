@@ -1,0 +1,223 @@
+{
+  "schema": "med.aggregate.clinical-source-crosscheck.v1",
+  "round": 183,
+  "analysis_date_utc": "2026-12-20",
+  "selection": {
+    "trial": "DESTINY-Gastric04",
+    "trial_id": "NCT04704934",
+    "disease": "advanced or metastatic HER2-positive gastric or gastroesophageal junction adenocarcinoma",
+    "arm_order": [
+      "trastuzumab deruxtecan",
+      "ramucirumab plus paclitaxel"
+    ],
+    "pin": "9bf0ac3478948ab1b6ff32c4964b67b96a1689f922bf2df74707af97c3a92f95",
+    "n_paths": 8343,
+    "tree_truncated": false,
+    "distinct": "R130实际是RAINBOW及DG01/02；R158胃HER2病理配对；R11胃公共生存队列/上消化道筛查/乳腺HER2；均无此次母试验号或原刊"
+  },
+  "sources": {
+    "pumch": {
+      "doi": "10.12290/xhyxzz.2026-0139",
+      "url": "https://www.sciengine.com/doi/10.12290/xhyxzz.2026-0139",
+      "role": "《协和医学杂志》2026，17(5):1337–1347，正式公开文字索引与刊名，晚期靶向治疗段引[6]；定位词DESTINY-Gastric04+14.7；根席另核同正式公开索引"
+    },
+    "cn_guideline": {
+      "doi": "10.1186/s13045-026-01804-8",
+      "url": "https://link.springer.com/article/10.1186/s13045-026-01804-8",
+      "role": "中国胃/结合部腺癌HER2指南2025版、2026刊，Second-line treatment附近（线上L402–405，参考[93] JCO LBA4002）"
+    },
+    "paper": {
+      "doi": "10.1056/NEJMoa2503119",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2503119",
+      "role": "原随机论文的首报正式公开索引Methods/Results摘要，随机与病种、TEAE归因和正文形式"
+    },
+    "asco": {
+      "doi": "10.1200/JCO.2025.43.17_suppl.LBA4002",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2025.43.17_suppl.LBA4002",
+      "role": "正式原会摘，Methods/Results L84–89，效能表L90–100"
+    },
+    "ema": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enhertu",
+      "role": "EMA产品信息§5.1英版表11，PDF物理32页，cORR脚注††及首析临床效能"
+    },
+    "origin_public": {
+      "url": "https://www.ncc.go.jp/jp/information/researchtopics/2025/0602_1/index.html",
+      "role": "日本国立癌研研究团队公开首报，研究成果段，152设施、1088组织筛选、494随机"
+    },
+    "two_year": {
+      "url": "https://ascopost.com/articles/2025/06-june/in-second-line-setting-t-dxd-improves-survival-outcomes-in-her2-positive-gastric-or-gastroesophageal-junction-cancer/",
+      "role": "ASCO会后正式新闻报道作数值阳性对照；赞助方公开《Clinical Trial Designs and Results》第25页亦印29.0/13.9"
+    },
+    "interview_enroll": {
+      "url": "https://www.ioncol.com/article/NewsInfo.aspx?id=13995",
+      "role": "《肿瘤瞭望》2026 CSCO指南解读/具名访谈，DG04引[5]段正式站先前公开索引；仅作独立传播字段"
+    },
+    "interview_safety": {
+      "url": "https://www.ioncol.com/article/NewsInfo.aspx?id=12267",
+      "role": "《肿瘤瞭望》2026研究者具名访谈，安全性段原站先前公开索引，将50.0/54.1标为TEAE；非指南或正式原试验稿"
+    }
+  },
+  "first_cut": {
+    "date": "2024-10-24",
+    "n_randomized": [
+      246,
+      248
+    ],
+    "screened_tissue": 1088,
+    "sites_with_tissue_screening": 152,
+    "os": {
+      "events": [
+        124,
+        142
+      ],
+      "med_month": [
+        14.7,
+        11.4
+      ],
+      "ci_month": [
+        [
+          12.1,
+          16.6
+        ],
+        [
+          9.9,
+          15.5
+        ]
+      ],
+      "hr": 0.7,
+      "ci_hr": [
+        0.55,
+        0.9
+      ],
+      "p_asco_ema": 0.0044,
+      "p_nejm": 0.004,
+      "boundary": 0.0228,
+      "km24_percent": [
+        29,
+        13.9
+      ]
+    },
+    "pfs": {
+      "events": [
+        166,
+        156
+      ],
+      "med_month": [
+        6.7,
+        5.6
+      ],
+      "hr": 0.74,
+      "ci_hr": [
+        0.59,
+        0.92
+      ],
+      "p": 0.0074
+    },
+    "corr": {
+      "overall_header_n": [
+        246,
+        248
+      ],
+      "eligible_n": [
+        235,
+        237
+      ],
+      "randomized_at_least_days_before_cut": 77,
+      "responders": [
+        104,
+        69
+      ],
+      "complete": [
+        7,
+        3
+      ],
+      "partial": [
+        97,
+        66
+      ],
+      "pct": [
+        44.3,
+        29.1
+      ],
+      "ci_pct": [
+        [
+          37.8,
+          50.9
+        ],
+        [
+          23.4,
+          35.3
+        ]
+      ],
+      "p": 0.0006
+    },
+    "safety": {
+      "population": [
+        244,
+        233
+      ],
+      "teae_any_grade_people": [
+        244,
+        228
+      ],
+      "grade3plus_teae_pct": [
+        68,
+        73.8
+      ],
+      "grade3plus_drug_related_pct": [
+        50,
+        54.1
+      ],
+      "adjudicated_drug_related_ild_people": [
+        34,
+        3
+      ],
+      "adjudicated_drug_related_ild_pct": [
+        13.9,
+        1.3
+      ]
+    }
+  },
+  "printed_downstream": {
+    "pumch_credited_scope": [
+      "esophageal adenocarcinoma",
+      "gastroesophageal junction adenocarcinoma"
+    ],
+    "original_scope": [
+      "gastric adenocarcinoma",
+      "gastroesophageal junction adenocarcinoma"
+    ],
+    "pumch_os_medians": [
+      14.7,
+      11.4
+    ],
+    "pumch_km24_percent": [
+      29,
+      13.9
+    ],
+    "interview_reported_enrollment": 741,
+    "interview_country_number": 22,
+    "interview_centre_number": 168,
+    "interview_grade3plus_teae_pct": [
+      50,
+      54.1
+    ]
+  },
+  "prior": {
+    "repo_read": [
+      "reports/round-11/gastric-public-validation/report-zh.md",
+      "reports/round-11/upper-gi-7center/report-zh.md",
+      "reports/round-11/breast-her2-provenance/report-zh.md",
+      "reports/round-130/rainbow-second-line-evidence/",
+      "reports/round-158/gastric-her2-pathology-pairing-evidence/"
+    ],
+    "external_queries": [
+      "NEJMoa2503119 / NCT04704934 / 2026-0139 with correction and erratum",
+      "exact 10.12290/xhyxzz.2026-0139 + 胃 食管 勘误",
+      "exact trial DOI and registry within Blacklight, PubPeer and Metascience Observatory",
+      "DESTINY-Gastric04 + 741 / 494 / 168, and TEAE 50.0/54.1 vs 68.0/73.8"
+    ],
+    "confirmed_prior": "EMA已公开235/237和资格脚注；2025中文医学媒体MedSci此前也已正确列104/235、69/237，故元数字不称新发现。741在同一具名访谈转载已出现。多份早期转载共用≥3级50.0/54.1与TEAE词。本轮新核的是指定载体的原词与分母/归因口径并排。",
+    "access_scope": "已取得的正常公开作者索引、EMA/ASCO/JHO开放正式文本互核；后续NEJM、SciEngine及新闻页不可直接取，所遇ClinicalTrials.gov/NLM验证门后停止同来源及等效入口；中国专属亚组与混合地理层未并卷。"
+  }
+}
