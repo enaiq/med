@@ -1,0 +1,155 @@
+{
+  "audit": "R113-great-icst-meta",
+  "source_checked_utc": "2026-12-20",
+  "repository_baseline": {
+    "branch": "review/med-audits",
+    "commit": "eb8b39fe2c27927894ae97ecc8c2f1712f5d724e0bbec0b79305093c30e41523",
+    "comparison": [
+      "R53 CST, full report and source list",
+      "R101 COTiD, full report",
+      "R112 TAP, round index"
+    ],
+    "public_prior_query_scope": [
+      "exact Chinese review DOI and title plus correction or erratum",
+      "GREAT exact DOI and trial registration plus PubPeer or Blacklight",
+      "Niu exact DOI and aggregate change pair",
+      "Qiao exact trial preprint DOI and two MMSE means"
+    ],
+    "earlier_evidence_distinguished": [
+      "Cochrane 2023 already identified the participant/personnel blinding risk for GREAT; cross-publication errors in the 2021 Chinese review are separate"
+    ]
+  },
+  "sources": [
+    {
+      "id": "CHEN-2021",
+      "identifier": "10.3870/j.issn.1001-4152.2021.24.072",
+      "landing": "https://hlxzz.tjh.com.cn/hlxzz/article/abstract/20212421?st=alljournals",
+      "issue_landing": "https://hlxzz.tjh.com.cn/hlxzz/article/issue/2021_36_24",
+      "type": "Version of Record; Journal of Nursing Science 36(24):72–76",
+      "layout_observed": {
+        "pdf_pages": 5,
+        "byte_length": 1292599,
+        "sha256": "5e996684b1d3fe35f6094f2ad806610ade73f63a45324dca8e8d0f9c3291f04b",
+        "forest_plots_on_print_p75": [
+          {
+            "figure": 1,
+            "embedded_object": 60,
+            "pixels": [
+              929,
+              387
+            ]
+          },
+          {
+            "figure": 2,
+            "embedded_object": 61,
+            "pixels": [
+              938,
+              383
+            ]
+          },
+          {
+            "figure": 3,
+            "embedded_object": 62,
+            "pixels": [
+              953,
+              199
+            ]
+          }
+        ]
+      },
+      "anchors": {
+        "p72": "Chinese and English abstracts, overall comparison and professional vs family P threshold",
+        "p74": "section 2.2, Table 1 Clare row and Sun row, section 2.3.1 family CI upper in prose",
+        "p75": "Fig 1 NPI, Fig 2 MMSE, Fig 3 ADAS-Cog; section 2.3.3 HADS; section 3.1 masking",
+        "p76": "references [8] Kim, [10] Niu, [12] Clare, [19] Sun review"
+      }
+    },
+    {
+      "id": "GREAT-RCT",
+      "identifier": "10.1002/gps.5076",
+      "landing": "https://onlinelibrary.wiley.com/doi/10.1002/gps.5076",
+      "type": "Version of Record, 2019;34(5):709–721",
+      "anchors": {
+        "flow": "section 3.2, 475 randomized, analyses 474/445/426",
+        "main": "section 2.5, section 3.3 and Table 2: three-month self-rated BGSI attainment, ANCOVA",
+        "masking": "Methods, section 2.6, therapist notified and outcome researcher initially masked"
+      }
+    },
+    {
+      "id": "GREAT-HTA",
+      "identifier": "10.3310/hta23100",
+      "landing": "https://journalslibrary.nihr.ac.uk/hta/HTA23100",
+      "type": "NIHR 2019 full report, Health Technology Assessment 23(10)",
+      "anchors": {
+        "flow": "Chapter 3, CONSORT, 239 and 236 allocated and one ineligible in CR arm",
+        "HADS": "Chapter 3 Table 13: three-month HADS depression and anxiety; paper p.75 follows this eight-number tuple",
+        "intervention": "Intervention summary and Chapter 2, 10 sessions over 3 months plus 4 maintenance sessions"
+      }
+    },
+    {
+      "id": "GREAT-PROTOCOL",
+      "identifier": "10.1186/1745-6215-14-152",
+      "landing": "https://link.springer.com/article/10.1186/1745-6215-14-152",
+      "type": "Trials 14, 152, final protocol publication 2013",
+      "anchors": {
+        "weekly": "Design and Procedures: 10 weekly visits over 3 months",
+        "masking": "Blinding: outcome assessors and analysts, participating patients aware; Procedures: allocation sent to therapists"
+      }
+    },
+    {
+      "id": "ISRCTN",
+      "identifier": "ISRCTN21027481",
+      "landing": "https://www.isrctn.com/ISRCTN21027481",
+      "type": "registration identity, cross-checked with the protocol and NIHR report",
+      "anchors": {
+        "trial": "registry number as printed in both protocol and clinical reports"
+      }
+    },
+    {
+      "id": "NIU-2010",
+      "identifier": "10.1177/0269215510376004",
+      "landing": "https://journals.sagepub.com/doi/10.1177/0269215510376004",
+      "type": "SAGE Version of Record, abstract accessible; detailed table access limited",
+      "anchors": {
+        "change": "Results in the abstract: 16+16, week 10 NPI change −2.06 vs 0.00, t−4.766"
+      }
+    },
+    {
+      "id": "KIM-2017",
+      "identifier": "10.4306/pi.2017.14.5.626",
+      "landing": "https://doi.org/10.4306/pi.2017.14.5.626",
+      "type": "Psychiatry Investigation 14(5):626–639, official published edition",
+      "anchors": {
+        "fig5": "printed p. 635, Figure 5, NPI panel 2.1.12, Niu et al. change means 2.06 and 0 with SD 1.39 and 1.03, two n=16"
+      }
+    },
+    {
+      "id": "QIAO-PREPRINT",
+      "identifier": "10.21203/rs.3.rs-138365/v1",
+      "landing": "https://doi.org/10.21203/rs.3.rs-138365/v1",
+      "type": "versioned original author Research Square preprint v1; not relabelled final",
+      "anchors": {
+        "baseline": "Table 3 baseline cognition; MMSE 21.06±3.678 vs 20.38±4.193, n=16+16",
+        "after": "Table 5 before/after comparison; 24-week MMSE 19.69±5.618 vs 16.69±5.263"
+      }
+    },
+    {
+      "id": "NPI",
+      "identifier": "10.1212/WNL.44.12.2308",
+      "landing": "https://www.neurology.org/doi/10.1212/WNL.44.12.2308",
+      "type": "original scale publication",
+      "anchors": {
+        "scale": "NPI scores defined on integer frequency and severity scales; raw total convention is the condition for moment tests"
+      }
+    },
+    {
+      "id": "COCHRANE-CR",
+      "identifier": "10.1002/14651858.CD013388.pub2",
+      "landing": "https://doi.org/10.1002/14651858.CD013388.pub2",
+      "type": "Cochrane 2023 published cognitive rehabilitation review; source for prior awareness",
+      "anchors": {
+        "prior": "Clare 2019 Trial Characteristics and Risk of Bias, classification and nonblinding of participants/personnel were already recorded"
+      }
+    }
+  ]
+}
