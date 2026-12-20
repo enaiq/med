@@ -10,6 +10,7 @@
 | [GDS、BIMS 与 MoCA](gds-staging-and-nursing-outcomes/report-zh.md) | 延边两项均值在每组 30 份整数 MoCA 的条件下无可行总分；另一论文的 GDS 3.3→5.2 被描述为下降。 |
 | [高级别胶质瘤复发与假性进展](glioma-pseudoprogression-roc-audit/report-zh.md) | 两组 ROC 工作点准确率复得 .917、.781，刊载为 .889、.813；后续表3两列交叉闭合。 |
 | [VISION／PSMAfore 治疗终点](vision-psmafore-endpoints/report-zh.md) | 国内安全共识把随机至锁库的 24.11 月写成总生存；同文粒细胞减少率刊 3.4% 和 7.9%。 |
+| [PSMA 药物警戒补证](vision-psmafore-faers/report-zh.md) | 6,266 份报告来自天津团队对 FDA 数据库的研究；更换比较背景后，原文仍列三项报告不对称信号。 |
 
 ## 证据边界
 
