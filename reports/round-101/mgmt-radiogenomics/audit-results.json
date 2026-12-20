@@ -1,0 +1,608 @@
+{
+  "archive": {
+    "archive_roles": {
+      "Training|Training": 577,
+      "Training|unassigned": 8,
+      "Validation|Validation": 86,
+      "Validation|unassigned": 1
+    },
+    "cohort_marginal": {
+      "Training": {
+        "brats_methylated": 307,
+        "n": 585,
+        "ucsf_binary_label_disagreement": 27,
+        "ucsf_brats_methylated": 153,
+        "ucsf_clinical_positive": 180,
+        "ucsf_index1_clinical_positive_brats0": 27,
+        "ucsf_index_numeric_n": 246,
+        "ucsf_index_rule_mismatches": {
+          "1": 27,
+          "10": 62,
+          "11": 64,
+          "12": 68,
+          "13": 74,
+          "14": 83,
+          "15": 93,
+          "16": 102,
+          "17": 123,
+          "2": 0,
+          "3": 15,
+          "4": 30,
+          "5": 37,
+          "6": 43,
+          "7": 45,
+          "8": 53,
+          "9": 59
+        },
+        "ucsf_n": 247
+      },
+      "Validation": {
+        "brats_methylated": 43,
+        "n": 87,
+        "ucsf_binary_label_disagreement": 4,
+        "ucsf_brats_methylated": 22,
+        "ucsf_clinical_positive": 26,
+        "ucsf_index1_clinical_positive_brats0": 4,
+        "ucsf_index_numeric_n": 36,
+        "ucsf_index_rule_mismatches": {
+          "1": 4,
+          "10": 8,
+          "11": 8,
+          "12": 9,
+          "13": 12,
+          "14": 12,
+          "15": 17,
+          "16": 18,
+          "17": 22,
+          "2": 0,
+          "3": 4,
+          "4": 6,
+          "5": 7,
+          "6": 7,
+          "7": 7,
+          "8": 8,
+          "9": 8
+        },
+        "ucsf_n": 36
+      }
+    },
+    "corrected_ucsf_pair_roles": {
+      "Training|Training": 2,
+      "Training|unassigned": 4
+    },
+    "dual_key_same_eligible_ucsf": 283,
+    "known_corrected_pairs_crossing_roles": 0,
+    "known_patient_count_by_challenge_role_ucsf": {
+      "Training": 245,
+      "Validation": 36
+    },
+    "source_only_baseline": {
+      "False|False": {
+        "auc": 0.5961945032,
+        "auc_exact": "282/473",
+        "n_validation_positive_negative": [
+          43,
+          44
+        ],
+        "one_sided_conditional_label_exchange_p": 0.051211293,
+        "sources": {
+          "CPTAC-GBM": {
+            "training_negative": 7,
+            "training_positive": 6,
+            "validation_negative": 2,
+            "validation_positive": 2
+          },
+          "Collection1": {
+            "training_negative": 19,
+            "training_positive": 17,
+            "validation_negative": 3,
+            "validation_positive": 2
+          },
+          "IvyGAP": {
+            "training_negative": 14,
+            "training_positive": 14,
+            "validation_negative": 2,
+            "validation_positive": 2
+          },
+          "TCGA-GBM": {
+            "training_negative": 23,
+            "training_positive": 21,
+            "validation_negative": 4,
+            "validation_positive": 4
+          },
+          "UCSF-PDGM": {
+            "training_negative": 94,
+            "training_positive": 153,
+            "validation_negative": 14,
+            "validation_positive": 22
+          },
+          "UPENN-GBM": {
+            "training_negative": 117,
+            "training_positive": 90,
+            "validation_negative": 18,
+            "validation_positive": 11
+          },
+          "UPENN-GBM_Additional": {
+            "training_negative": 2,
+            "training_positive": 4,
+            "validation_negative": 1,
+            "validation_positive": 0
+          }
+        }
+      },
+      "False|True": {
+        "auc": 0.6627659574,
+        "auc_exact": "623/940",
+        "n_validation_positive_negative": [
+          47,
+          40
+        ],
+        "one_sided_conditional_label_exchange_p": 0.0027815229,
+        "sources": {
+          "CPTAC-GBM": {
+            "training_negative": 7,
+            "training_positive": 6,
+            "validation_negative": 2,
+            "validation_positive": 2
+          },
+          "Collection1": {
+            "training_negative": 19,
+            "training_positive": 17,
+            "validation_negative": 3,
+            "validation_positive": 2
+          },
+          "IvyGAP": {
+            "training_negative": 14,
+            "training_positive": 14,
+            "validation_negative": 2,
+            "validation_positive": 2
+          },
+          "TCGA-GBM": {
+            "training_negative": 23,
+            "training_positive": 21,
+            "validation_negative": 4,
+            "validation_positive": 4
+          },
+          "UCSF-PDGM": {
+            "training_negative": 67,
+            "training_positive": 180,
+            "validation_negative": 10,
+            "validation_positive": 26
+          },
+          "UPENN-GBM": {
+            "training_negative": 117,
+            "training_positive": 90,
+            "validation_negative": 18,
+            "validation_positive": 11
+          },
+          "UPENN-GBM_Additional": {
+            "training_negative": 2,
+            "training_positive": 4,
+            "validation_negative": 1,
+            "validation_positive": 0
+          }
+        }
+      },
+      "True|False": {
+        "auc": 0.6160147992,
+        "auc_exact": "2331/3784",
+        "n_validation_positive_negative": [
+          43,
+          44
+        ],
+        "one_sided_conditional_label_exchange_p": 0.0241211353,
+        "sources": {
+          "CPTAC-GBM": {
+            "training_negative": 7,
+            "training_positive": 6,
+            "validation_negative": 2,
+            "validation_positive": 2
+          },
+          "Collection1": {
+            "training_negative": 19,
+            "training_positive": 17,
+            "validation_negative": 3,
+            "validation_positive": 2
+          },
+          "IvyGAP": {
+            "training_negative": 14,
+            "training_positive": 14,
+            "validation_negative": 2,
+            "validation_positive": 2
+          },
+          "TCGA-GBM": {
+            "training_negative": 23,
+            "training_positive": 21,
+            "validation_negative": 4,
+            "validation_positive": 4
+          },
+          "UCSF-PDGM": {
+            "training_negative": 94,
+            "training_positive": 153,
+            "validation_negative": 14,
+            "validation_positive": 22
+          },
+          "UPENN-GBM": {
+            "training_negative": 119,
+            "training_positive": 94,
+            "validation_negative": 19,
+            "validation_positive": 11
+          }
+        }
+      },
+      "True|True": {
+        "auc": 0.6710106383,
+        "auc_exact": "2523/3760",
+        "n_validation_positive_negative": [
+          47,
+          40
+        ],
+        "one_sided_conditional_label_exchange_p": 0.0017511792,
+        "sources": {
+          "CPTAC-GBM": {
+            "training_negative": 7,
+            "training_positive": 6,
+            "validation_negative": 2,
+            "validation_positive": 2
+          },
+          "Collection1": {
+            "training_negative": 19,
+            "training_positive": 17,
+            "validation_negative": 3,
+            "validation_positive": 2
+          },
+          "IvyGAP": {
+            "training_negative": 14,
+            "training_positive": 14,
+            "validation_negative": 2,
+            "validation_positive": 2
+          },
+          "TCGA-GBM": {
+            "training_negative": 23,
+            "training_positive": 21,
+            "validation_negative": 4,
+            "validation_positive": 4
+          },
+          "UCSF-PDGM": {
+            "training_negative": 67,
+            "training_positive": 180,
+            "validation_negative": 10,
+            "validation_positive": 26
+          },
+          "UPENN-GBM": {
+            "training_negative": 119,
+            "training_positive": 94,
+            "validation_negative": 19,
+            "validation_positive": 11
+          }
+        }
+      }
+    },
+    "ucsf_diagnosis_thresholds": {
+      "V2_all_rows": {
+        "WHO2021_GBM": {
+          "binary": 357,
+          "imaging_rows_or_baseline_people": 374,
+          "jiao_373_minimum_beyond_binary": 16,
+          "stated_labels": {
+            "indeterminate": 5,
+            "negative": 105,
+            "positive": 252,
+            "unknown": 12
+          }
+        },
+        "all_WHO4": {
+          "binary": 385,
+          "imaging_rows_or_baseline_people": 402,
+          "jiao_373_minimum_beyond_binary": 0,
+          "stated_labels": {
+            "indeterminate": 5,
+            "negative": 106,
+            "positive": 279,
+            "unknown": 12
+          }
+        }
+      },
+      "V5_baseline_keys": {
+        "WHO2021_GBM": {
+          "binary": 351,
+          "imaging_rows_or_baseline_people": 368,
+          "jiao_373_minimum_beyond_binary": 22,
+          "stated_labels": {
+            "indeterminate": 5,
+            "negative": 104,
+            "positive": 247,
+            "unknown": 12
+          }
+        },
+        "all_WHO4": {
+          "binary": 379,
+          "imaging_rows_or_baseline_people": 396,
+          "jiao_373_minimum_beyond_binary": 0,
+          "stated_labels": {
+            "indeterminate": 5,
+            "negative": 105,
+            "positive": 274,
+            "unknown": 12
+          }
+        }
+      }
+    },
+    "upenn_comparable_labels": {
+      "Training|0|Indeterminate": 1,
+      "Training|0|Methylated": 1,
+      "Training|0|Unmethylated": 115,
+      "Training|1|Methylated": 88,
+      "Training|1|Unmethylated": 2,
+      "Validation|0|Unmethylated": 18,
+      "Validation|1|Methylated": 11
+    },
+    "upenn_v21_baseline_structure_dti_labels": {
+      "Indeterminate": 27,
+      "Methylated": 91,
+      "Not Available": 287,
+      "Unmethylated": 127
+    }
+  },
+  "controls": {
+    "lu_2025_divisions": [
+      {
+        "test_truth": [
+          32,
+          20
+        ],
+        "tp_tn_candidates": {
+          "test": [
+            [
+              [
+                22
+              ],
+              [
+                15
+              ]
+            ],
+            [
+              [
+                24
+              ],
+              [
+                15
+              ]
+            ],
+            [
+              [
+                26
+              ],
+              [
+                16
+              ]
+            ]
+          ],
+          "train": [
+            [
+              [
+                104
+              ],
+              [
+                62
+              ]
+            ],
+            [
+              [
+                104
+              ],
+              [
+                65
+              ]
+            ],
+            [
+              [
+                106
+              ],
+              [
+                67
+              ]
+            ]
+          ]
+        },
+        "train_truth": [
+          130,
+          80
+        ]
+      }
+    ],
+    "sha_2023_external_accuracy_wrong_numerator_candidates": [
+      183
+    ],
+    "sha_2023_external_compatible": [
+      {
+        "accuracy": 0.809523809524,
+        "tp_fn_tn_fp": [
+          73,
+          17,
+          80,
+          19
+        ]
+      }
+    ],
+    "sha_2023_synthetic_logit_difference": {
+      "external": "-0.9575",
+      "train": "0.1739"
+    }
+  },
+  "jiao_2023": {
+    "column_order_compatible_rows": {
+      "012": 0,
+      "021": 0,
+      "102": 0,
+      "120": 0,
+      "201": 0,
+      "210": 0
+    },
+    "test": {
+      "table1_age_p_pooled_t": 0.566140611,
+      "table1_age_p_with_print_rounding": [
+        0.529771844,
+        0.603373749
+      ],
+      "table1_sex_fisher_p": 0.159936022,
+      "table1_sex_pearson_chi2": 2.435064935,
+      "table1_sex_pearson_p": 0.118648982,
+      "table3": {
+        "all three": {
+          "below_both_regardless_of_class_fraction": false,
+          "implied_accuracy": "86.216667",
+          "reported_minus_implied_accuracy": "-7.316667",
+          "table1_class_integer_matrices": []
+        },
+        "edema": {
+          "below_both_regardless_of_class_fraction": false,
+          "implied_accuracy": "82.966667",
+          "reported_minus_implied_accuracy": "-5.766667",
+          "table1_class_integer_matrices": []
+        },
+        "enhancing": {
+          "below_both_regardless_of_class_fraction": true,
+          "implied_accuracy": "77.716667",
+          "reported_minus_implied_accuracy": "-14.916667",
+          "table1_class_integer_matrices": []
+        },
+        "enhancing+edema": {
+          "below_both_regardless_of_class_fraction": true,
+          "implied_accuracy": "74.188889",
+          "reported_minus_implied_accuracy": "-3.688889",
+          "table1_class_integer_matrices": []
+        },
+        "enhancing+necrosis": {
+          "below_both_regardless_of_class_fraction": false,
+          "implied_accuracy": "86.916667",
+          "reported_minus_implied_accuracy": "-6.416667",
+          "table1_class_integer_matrices": []
+        },
+        "necrosis": {
+          "below_both_regardless_of_class_fraction": false,
+          "implied_accuracy": "88.877778",
+          "reported_minus_implied_accuracy": "-13.277778",
+          "table1_class_integer_matrices": []
+        },
+        "necrosis+edema": {
+          "below_both_regardless_of_class_fraction": false,
+          "implied_accuracy": "85.588889",
+          "reported_minus_implied_accuracy": "-7.288889",
+          "table1_class_integer_matrices": []
+        }
+      }
+    },
+    "train": {
+      "table1_age_p_pooled_t": 0.821709656,
+      "table1_age_p_with_print_rounding": [
+        0.76296402,
+        0.881025058
+      ],
+      "table1_sex_fisher_p": 0.298425633,
+      "table1_sex_pearson_chi2": 1.261822633,
+      "table1_sex_pearson_p": 0.261306373,
+      "table3": {
+        "all three": {
+          "below_both_regardless_of_class_fraction": false,
+          "implied_accuracy": "78.371429",
+          "reported_minus_implied_accuracy": "-0.871429",
+          "table1_class_integer_matrices": []
+        },
+        "edema": {
+          "below_both_regardless_of_class_fraction": true,
+          "implied_accuracy": "77.868571",
+          "reported_minus_implied_accuracy": "-10.968571",
+          "table1_class_integer_matrices": []
+        },
+        "enhancing": {
+          "below_both_regardless_of_class_fraction": false,
+          "implied_accuracy": "86.675714",
+          "reported_minus_implied_accuracy": "-10.475714",
+          "table1_class_integer_matrices": []
+        },
+        "enhancing+edema": {
+          "below_both_regardless_of_class_fraction": true,
+          "implied_accuracy": "63.325714",
+          "reported_minus_implied_accuracy": "-8.625714",
+          "table1_class_integer_matrices": []
+        },
+        "enhancing+necrosis": {
+          "below_both_regardless_of_class_fraction": true,
+          "implied_accuracy": "69.700000",
+          "reported_minus_implied_accuracy": "-15.700000",
+          "table1_class_integer_matrices": []
+        },
+        "necrosis": {
+          "below_both_regardless_of_class_fraction": true,
+          "implied_accuracy": "77.090000",
+          "reported_minus_implied_accuracy": "-16.890000",
+          "table1_class_integer_matrices": []
+        },
+        "necrosis+edema": {
+          "below_both_regardless_of_class_fraction": true,
+          "implied_accuracy": "60.852857",
+          "reported_minus_implied_accuracy": "-10.852857",
+          "table1_class_integer_matrices": []
+        }
+      }
+    }
+  },
+  "jiao_figure3_raster": {
+    "test": {
+      "colored_x_columns": 881,
+      "digitized_auc": 0.89926364,
+      "fpr_center_from_table3": 0.246,
+      "raster_tpr_range": [
+        {
+          "axes_plus_minus_px": 2,
+          "max": 0.851459,
+          "min": 0.838196
+        },
+        {
+          "axes_plus_minus_px": 4,
+          "max": 0.855438,
+          "min": 0.835544
+        },
+        {
+          "axes_plus_minus_px": 6,
+          "max": 0.859416,
+          "min": 0.832891
+        },
+        {
+          "axes_plus_minus_px": 10,
+          "max": 0.866048,
+          "min": 0.801061
+        }
+      ]
+    },
+    "train": {
+      "colored_x_columns": 696,
+      "digitized_auc": 0.875104883,
+      "fpr_center_from_table3": 0.247,
+      "raster_tpr_range": [
+        {
+          "axes_plus_minus_px": 2,
+          "max": 0.823607,
+          "min": 0.80504
+        },
+        {
+          "axes_plus_minus_px": 4,
+          "max": 0.827586,
+          "min": 0.801061
+        },
+        {
+          "axes_plus_minus_px": 6,
+          "max": 0.830239,
+          "min": 0.797082
+        },
+        {
+          "axes_plus_minus_px": 10,
+          "max": 0.83687,
+          "min": 0.785146
+        }
+      ]
+    }
+  },
+  "sha_prior_exact_auc_pair_match": true
+}
