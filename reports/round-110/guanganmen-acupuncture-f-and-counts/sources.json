@@ -1,0 +1,56 @@
+{
+  "audited_at_utc": "2026-12-20",
+  "scope": "Reproducible aggregate audit. Cache files are local snapshots, not paper/registry redistribution. Physician or participant records are outside scope.",
+  "primary": {
+    "pilot": {
+      "doi": "10.3877/cma.j.issn.2095-123X.2024.04.005",
+      "article": "https://zhnkjbykfzz.cma-cmc.com.cn/CN/10.3877/cma.j.issn.2095-123X.2024.04.005",
+      "published_pdf": "https://zhnkjbykfzz.cma-cmc.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=34994",
+      "pdf_sha256": "c67c132a80e27e3cd1df16e3d610314819c34089524bd2b2a8056d1c299c9a98",
+      "pdf_bytes": 844324,
+      "pdf_page_count": 7,
+      "locator": "PDF p3 / print p220 统计学方法; PDF p4 / print p221 Table 2 recruitment, Table 3 ADAS-Cog Z/F and P, Results between-arm ADL change test; PDF p5 / print p222 Table 7 CIBIC.",
+      "original_document_capture": "Downloaded official PDF in memory; checked aggregate fields after pdftotext -layout plus publisher article tables."
+    },
+    "full": {
+      "doi": "10.3389/fpsyt.2026.1834514",
+      "article": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1834514/full",
+      "published_pdf": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1834514/pdf",
+      "nlm": "https://pubmed.ncbi.nlm.nih.gov/42158156/",
+      "locator": "PDF print p03 §2.5 and §2.7; print p04 CONSORT/three outcome paragraphs; print p05 Table 1 and §3.4; print p06 Table 2; print p08 Table 4. Article §2.4 reference (20) is the domestic pilot above. Appendix direct files excluded.",
+      "registration": {
+        "chi_ctr": "https://www.chictr.org.cn/showproj.html?proj=151275",
+        "chi_ctr_english": "https://www.chictr.org.cn/showprojEN.html?proj=151275",
+        "who_mirror": "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2200056329",
+        "locator": "ChiCTR2200056329. Registration, last refreshed, study execute/recruiting time, group allocation, blank outcome timing, outcome names and hierarchy. Only aggregate fields retained."
+      }
+    }
+  },
+  "prior_search": {
+    "repo": {
+      "branch": "review/med-audits",
+      "snapshot": "89e9ddde21e728ddf26225de20423aae9d13310629be1c053f92b208177a569c",
+      "paths": [
+        "README.md",
+        "reports/round-61/overview-zh.md",
+        "reports/round-67/overview-zh.md",
+        "reports/round-109/overview-zh.md"
+      ]
+    },
+    "query_examples": [
+      "\"10.3877/cma.j.issn.2095-123X.2024.04.005\" \"0.612\" \"0.002\" 勘误 更正 PubPeer",
+      "\"10.3389/fpsyt.2026.1834514\" \"1.89\" \"54.21\" correction corrigendum erratum PubPeer",
+      "site:pubpeer.com OR site:blacklight.science OR site:retractionwatch.com \"10.3389/fpsyt.2026.1834514\" OR \"10.3877/cma.j.issn.2095-123X.2024.04.005\"",
+      "site:github.com/enaiq/med \"ChiCTR2200056329\" OR \"1834514\" OR \"2095-123X.2024.04.005\""
+    ],
+    "result": "Bounded web/publisher/repository searches yielded original articles, registry records or citing items; no same-field correction or flag was located."
+  },
+  "cache_sha256": {
+    "pilot-page-extract.txt": "e3bdbbc7cb92cdbd36e6704cafd2d741ec34041bb29e883b8a877e82d483d65e",
+    "pilot-pdf-metadata.json": "7dd1d78fe80461464682fd5e24daf4f20ca560a2c9478287d0045751f7341ec0",
+    "main-pdf-table4.txt": "834518d830da29756956e5a21cd7cc741a99d0687c2e58a7f3f62f20e63c0f5e",
+    "main-pdf-timing.txt": "f144336eec407de9bee78839544f593826b3d91785f4023593eabf65c046b029",
+    "main-paper-extract.txt": "7eeb21c7159a6d09c79b520f19fec2a40fd8ca6a4d62433dcf11b2c817358fab",
+    "registry-whoselect.txt": "c4d65d5056d2e072abfc388f4bca6e43d1e2faca03ef608eae76852a7b4fdc42"
+  }
+}

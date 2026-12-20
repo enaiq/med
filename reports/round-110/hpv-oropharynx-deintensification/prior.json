@@ -1,0 +1,105 @@
+{
+  "checked_utc": "2026-12-20",
+  "catalogue_snapshot_utc": "2026-12-19",
+  "catalogues": {
+    "blacklight.csv": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "rows": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "literal_key_counts": {
+        "10.13201/j.issn.2096-7993.2023.09.009": 0,
+        "pmc10722117": 0,
+        "10.1200/jco.20.03128": 0,
+        "nct02254278": 0,
+        "s0140-6736(18)32779-x": 0,
+        "nct01302834": 0,
+        "10.1200/jco.2016.68.3300": 0,
+        "10.1001/jamaoncol.2022.0615": 0,
+        "nct03952585": 0,
+        "10.3760/cma.j.cn113030-20251217-00467": 0
+      }
+    },
+    "msorng.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "rows": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "literal_key_counts": {
+        "10.13201/j.issn.2096-7993.2023.09.009": 0,
+        "pmc10722117": 0,
+        "10.1200/jco.20.03128": 0,
+        "nct02254278": 0,
+        "s0140-6736(18)32779-x": 0,
+        "nct01302834": 0,
+        "10.1200/jco.2016.68.3300": 0,
+        "10.1001/jamaoncol.2022.0615": 0,
+        "nct03952585": 0,
+        "10.3760/cma.j.cn113030-20251217-00467": 0
+      }
+    },
+    "msosupp.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "rows": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "literal_key_counts": {
+        "10.13201/j.issn.2096-7993.2023.09.009": 0,
+        "pmc10722117": 0,
+        "10.1200/jco.20.03128": 0,
+        "nct02254278": 0,
+        "s0140-6736(18)32779-x": 0,
+        "nct01302834": 0,
+        "10.1200/jco.2016.68.3300": 0,
+        "10.1001/jamaoncol.2022.0615": 0,
+        "nct03952585": 0,
+        "10.3760/cma.j.cn113030-20251217-00467": 0
+      }
+    }
+  },
+  "repo": {
+    "reference": "review/med-audits",
+    "pinned_reference": "89e9ddde21e728ddf26225de20423aae9d13310629be1c053f92b208177a569c",
+    "entry_count": 5104,
+    "truncated": false,
+    "literal_path_search": {
+      "hn002": 0,
+      "hn005": 0,
+      "jco.20.03128": 0,
+      "32779-x": 0,
+      "2023.09.009": 0,
+      "e1308": 0,
+      "20251217-00467": 0,
+      "orator2": 0
+    },
+    "read_neighboring_report_scopes": {
+      "reports/round-40/hpv-endpoint-lineage/report-zh.md": "Prophylactic cervical HPV vaccines in randomized extended follow-up, distinct site and trial.",
+      "reports/round-76/larynx-preservation-provenance/report-zh.md": "Nonidentical laryngeal preservation trials (RTOG 91-11, GORTEC and TAX 324).",
+      "reports/round-106/keynote-689-evidence-lineage/report-zh.md": "Neoadjuvant plus adjuvant immunotherapy and NCT collision in resectable HNSCC.",
+      "reports/round-109/head-neck-postoperative-provenance/report-zh.md": "Postoperative RTOG 0234, registry units, duplicate printed DOI and a different matched cohort."
+    }
+  },
+  "known_public_records": [
+    {
+      "entry": "https://ascopubs.org/doi/full/10.1200/JCO.20.03128",
+      "scope": "The trial expressly labels 41.7% as distribution among first failures; the newly audited item is the different label and denominator in the downstream Chinese wording."
+    },
+    {
+      "entry": "https://ascopubs.org/doi/10.1200/JCO.2016.68.3300",
+      "scope": "Publisher note: 2017 correction of smoking operator, flowchart wording and table superscripts; treated as known prior."
+    },
+    {
+      "entry": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7194352/",
+      "scope": "Existing English review already repeats 40% lower with 2.35 versus 3.19; this prior occurrence is explicitly attributed."
+    },
+    {
+      "entry": "https://richtlijnendatabase.nl/richtlijn/hoofd-halstumoren/behandeling_bij_hht_2023/orofarynxcarcinoom/behandeling_hpv-positieve_orofarynx_tumoren_bij_hht.html",
+      "scope": "Dutch guideline also repeats the lower-40% phrase; cited as an object of comparison, not an independent trial."
+    }
+  ],
+  "search_examples": [
+    "site:pubpeer.com \"10.1200/JCO.20.03128\" OR \"10.13201/j.issn.2096-7993.2023.09.009\" OR \"S0140-6736(18)32779-X\"",
+    "\"NRG-HN002\" \"41.7%\" \"5.9%\" \"局部复发率\" 勘误",
+    "\"10.1200/JCO.20.03128\" \"Figure 2B\" correction Yom",
+    "\"40% lower\" \"2.35\" \"3.19\" RTOG 1016 recalculation correction",
+    "\"10.1200/JCO.2016.68.3300\" E1308 correction 80 90"
+  ],
+  "search_scope": "No separate public analysis of the same identified labels and exact recalculations surfaced in the searched subset; already printed examples and acknowledged corrections are tracked separately."
+}

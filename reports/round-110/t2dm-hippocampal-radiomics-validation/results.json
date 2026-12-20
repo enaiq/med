@@ -1,0 +1,725 @@
+{
+  "KNN_macro_SPE_upper_percent": {
+    "any_three_class_margin_at_rounded_overall_accuracy": 94.31666667,
+    "micro_SPE_at_97_correct_of_117": 91.45299145,
+    "n117_and_largest_OvR_negative_class_87": 92.33716475
+  },
+  "accuracy_column_order": [
+    "AdaBoost",
+    "BaggingDecisionTree",
+    "DecisionTree",
+    "GaussianProcess",
+    "GBDT",
+    "KNN",
+    "logistic",
+    "QDA",
+    "RandomForest",
+    "SGD",
+    "SVM",
+    "XGBoost"
+  ],
+  "all_accuracy_matches_N_le_500": {
+    "test": [
+      117,
+      234,
+      351,
+      468
+    ],
+    "train": [
+      273,
+      400,
+      454
+    ]
+  },
+  "complete_possible_pairs_train_test_exact_ratio_7_3_N_le_500_each": [
+    [
+      273,
+      117
+    ]
+  ],
+  "displayed_feature_total": 2313,
+  "figure4B": {
+    "axis": [
+      662.5,
+      1050.5,
+      405.0,
+      33.5
+    ],
+    "best_joint_error_fixed_N": {
+      "117": [
+        1.235632184,
+        [
+          34,
+          53,
+          30
+        ]
+      ],
+      "42": [
+        11.730769231,
+        [
+          13,
+          16,
+          13
+        ]
+      ],
+      "98": [
+        4.108108108,
+        [
+          31,
+          37,
+          30
+        ]
+      ]
+    },
+    "centers_px": {
+      "0": {
+        "x": [
+          667.5,
+          672.5,
+          681.5,
+          784.5,
+          789.5,
+          794,
+          859.5
+        ],
+        "y": [
+          44.5,
+          109.5,
+          175,
+          186,
+          240.5
+        ]
+      },
+      "1": {
+        "x": [
+          669,
+          675,
+          681,
+          687,
+          705.5,
+          736,
+          748,
+          760,
+          796.5,
+          808.5,
+          821,
+          827,
+          857,
+          881.5,
+          887.5,
+          942.5
+        ],
+        "y": [
+          40,
+          47.5,
+          61,
+          96,
+          103.5,
+          138,
+          145,
+          166,
+          173,
+          180,
+          201,
+          215,
+          222
+        ]
+      },
+      "2": {
+        "x": [
+          663,
+          667.5,
+          690,
+          703,
+          730,
+          739,
+          743,
+          779,
+          810,
+          846,
+          949,
+          967
+        ],
+        "y": [
+          33,
+          58,
+          83,
+          95,
+          107.5,
+          120,
+          157,
+          182,
+          194,
+          268
+        ]
+      }
+    },
+    "compatible_N_le_140_at_1p5px": [
+      117
+    ],
+    "compatible_N_le_140_at_2p0px": [
+      117,
+      135
+    ],
+    "fit": {
+      "0": [
+        0.78313253,
+        0.602941176
+      ],
+      "1": [
+        1.125,
+        0.754716981
+      ],
+      "2": [
+        1.235632184,
+        0.783333333
+      ]
+    },
+    "negative": [
+      83,
+      64,
+      87
+    ],
+    "positive": [
+      34,
+      53,
+      30
+    ]
+  },
+  "published_sample_selectivity_bounds": {
+    "population_SD": {
+      "BMI_ge_35": {
+        "CN": {
+          "max_count": 3,
+          "relaxed_count_upper": 3.13962246
+        },
+        "Dem": {
+          "max_count": 5,
+          "relaxed_count_upper": 5.87564625
+        },
+        "MCI": {
+          "max_count": 9,
+          "relaxed_count_upper": 9.77082475
+        }
+      },
+      "BMI_lt_35_minimum": 123,
+      "MoCA_CN_at_most_18": {
+        "max_count": 0,
+        "relaxed_count_upper": 0.4394678
+      },
+      "MoCA_Dem_at_least_26": {
+        "max_count": 1,
+        "relaxed_count_upper": 1.23469876
+      }
+    },
+    "sample_SD": {
+      "BMI_ge_35": {
+        "CN": {
+          "max_count": 3,
+          "relaxed_count_upper": 3.05775586
+        },
+        "Dem": {
+          "max_count": 5,
+          "relaxed_count_upper": 5.72488131
+        },
+        "MCI": {
+          "max_count": 9,
+          "relaxed_count_upper": 9.65467988
+        }
+      },
+      "BMI_lt_35_minimum": 123,
+      "MoCA_CN_at_most_18": {
+        "max_count": 0,
+        "relaxed_count_upper": 0.42706479
+      },
+      "MoCA_Dem_at_least_26": {
+        "max_count": 1,
+        "relaxed_count_upper": 1.19755839
+      }
+    }
+  },
+  "radiomics_feature_subcounts": [
+    2264,
+    104,
+    14
+  ],
+  "strict_test_dominance_over_QDA_six_stated_metrics": [
+    "AdaBoost",
+    "BaggingDecisionTree",
+    "GaussianProcess",
+    "GBDT",
+    "KNN",
+    "RandomForest",
+    "XGBoost"
+  ],
+  "test_metrics_from_one_matrix_with_macro_class_scores": {
+    "AdaBoost": {
+      "accuracy_counts": [
+        90
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          30,
+          43,
+          17,
+          5,
+          13,
+          9
+        ],
+        [
+          30,
+          43,
+          17,
+          6,
+          13,
+          8
+        ]
+      ],
+      "compatible_3x3_matrices": 10,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "F1": [
+          756
+        ],
+        "PRE": [
+          761,
+          782
+        ],
+        "SPE": [
+          880,
+          882
+        ]
+      }
+    },
+    "BaggingDecisionTree": {
+      "accuracy_counts": [
+        77
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          16,
+          46,
+          15,
+          5,
+          31,
+          4
+        ]
+      ],
+      "compatible_3x3_matrices": 3,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "F1": [
+          628,
+          633
+        ]
+      }
+    },
+    "DecisionTree": {
+      "accuracy_counts": [
+        64
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          20,
+          30,
+          14,
+          11,
+          24,
+          18
+        ]
+      ],
+      "compatible_3x3_matrices": 7,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "F1": [
+          534,
+          541
+        ],
+        "PRE": [
+          547,
+          549,
+          559
+        ],
+        "SPE": [
+          758,
+          759,
+          760,
+          765,
+          766,
+          768
+        ]
+      }
+    },
+    "GBDT": {
+      "accuracy_counts": [
+        90
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          24,
+          40,
+          26,
+          4,
+          7,
+          16
+        ]
+      ],
+      "compatible_3x3_matrices": 5,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "PRE": [
+          760,
+          761,
+          771,
+          772
+        ]
+      }
+    },
+    "GaussianProcess": {
+      "accuracy_counts": [
+        107
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          33,
+          49,
+          25,
+          4,
+          3,
+          3
+        ]
+      ],
+      "compatible_3x3_matrices": 2,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "F1": [
+          909
+        ],
+        "PRE": [
+          906,
+          907,
+          908,
+          910
+        ],
+        "SPE": [
+          958
+        ]
+      }
+    },
+    "KNN": {
+      "accuracy_counts": [
+        97
+      ],
+      "aggregate_TP_three_then_FP_three": [],
+      "compatible_3x3_matrices": 0,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "SPE": [
+          910
+        ]
+      }
+    },
+    "QDA": {
+      "accuracy_counts": [
+        65
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          21,
+          35,
+          9,
+          26,
+          25,
+          1
+        ]
+      ],
+      "compatible_3x3_matrices": 2,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "PRE": [
+          539,
+          541
+        ]
+      }
+    },
+    "RandomForest": {
+      "accuracy_counts": [
+        76
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          19,
+          36,
+          21,
+          7,
+          22,
+          12
+        ]
+      ],
+      "compatible_3x3_matrices": 3,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "PRE": [
+          655,
+          658,
+          659,
+          660
+        ],
+        "SPE": [
+          814
+        ]
+      }
+    },
+    "SGD": {
+      "accuracy_counts": [
+        56
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          18,
+          27,
+          11,
+          20,
+          29,
+          12
+        ]
+      ],
+      "compatible_3x3_matrices": 7,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "F1": [
+          473
+        ],
+        "PRE": [
+          472,
+          473,
+          474,
+          476,
+          485
+        ],
+        "SPE": [
+          718,
+          740,
+          741
+        ]
+      }
+    },
+    "SVM": {
+      "accuracy_counts": [
+        68
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          29,
+          39,
+          0,
+          39,
+          10,
+          0
+        ]
+      ],
+      "compatible_3x3_matrices": 1,
+      "implied_other_display_values_if_only_this_field_changes": {}
+    },
+    "XGBoost": {
+      "accuracy_counts": [
+        82
+      ],
+      "aggregate_TP_three_then_FP_three": [],
+      "compatible_3x3_matrices": 0,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "F1": [
+          682
+        ],
+        "PRE": [
+          722,
+          723,
+          731,
+          736,
+          742
+        ]
+      }
+    },
+    "logistic": {
+      "accuracy_counts": [
+        59
+      ],
+      "aggregate_TP_three_then_FP_three": [
+        [
+          14,
+          34,
+          11,
+          13,
+          38,
+          7
+        ]
+      ],
+      "compatible_3x3_matrices": 2,
+      "implied_other_display_values_if_only_this_field_changes": {
+        "F1": [
+          488
+        ],
+        "PRE": [
+          530,
+          542
+        ],
+        "SPE": [
+          726,
+          772,
+          773
+        ]
+      }
+    }
+  },
+  "tested_AGG_N_42_98_117": {
+    "117": [
+      [
+        90
+      ],
+      [
+        77
+      ],
+      [
+        64
+      ],
+      [
+        107
+      ],
+      [
+        90
+      ],
+      [
+        97
+      ],
+      [
+        59
+      ],
+      [
+        65
+      ],
+      [
+        76
+      ],
+      [
+        56
+      ],
+      [
+        68
+      ],
+      [
+        82
+      ]
+    ],
+    "42": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "98": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "trained_AGG_N_42_98_273": {
+    "273": [
+      [
+        273
+      ],
+      [
+        273
+      ],
+      [
+        269
+      ],
+      [
+        273
+      ],
+      [
+        273
+      ],
+      [
+        273
+      ],
+      [
+        151
+      ],
+      [
+        187
+      ],
+      [
+        267
+      ],
+      [
+        137
+      ],
+      [
+        183
+      ],
+      [
+        273
+      ]
+    ],
+    "42": [
+      [
+        42
+      ],
+      [
+        42
+      ],
+      [],
+      [
+        42
+      ],
+      [
+        42
+      ],
+      [
+        42
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        42
+      ]
+    ],
+    "98": [
+      [
+        98
+      ],
+      [
+        98
+      ],
+      [],
+      [
+        98
+      ],
+      [
+        98
+      ],
+      [
+        98
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        98
+      ]
+    ]
+  }
+}
