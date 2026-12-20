@@ -6,6 +6,7 @@
 | --- | --- |
 | [中文IQCODE验证与转引](iqcode-chinese-validation-lineage/report-zh.md) | 核对共识阈值、全MCI与亚组分母、16项总分及Cochrane译文。 |
 | [增殖型肝细胞癌CT模型](proliferative-hcc-ct-threshold/report-zh.md) | 固定训练阈值的外站特异度上界72.73%；核对ROC正控和图表权重。 |
+| [头皮血管肉瘤终点与引文](scalp-angiosarcoma-endpoint-lineage/report-zh.md) | 核对复发预测中的时间口径、肿瘤形态人数、切缘效应区间与引文分母。 |
 
 ## 证据边界
 
