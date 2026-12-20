@@ -1,0 +1,252 @@
+{
+  "meng_2024": {
+    "pi_rads_levels": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "table1_cs_by_level": [
+      0,
+      1,
+      7,
+      36,
+      41
+    ],
+    "table1_non_cs_by_level": [
+      4,
+      15,
+      26,
+      21,
+      1
+    ],
+    "table2": {
+      "MRI3": {
+        "TP": 84,
+        "TN": 19,
+        "correct": 103,
+        "AUC": 0.636,
+        "Youden": 0.282
+      },
+      "MRI4": {
+        "TP": 77,
+        "TN": 45,
+        "correct": 122,
+        "AUC": 0.789,
+        "Youden": 0.578
+      },
+      "MRI5": {
+        "TP": 41,
+        "TN": 66,
+        "correct": 107,
+        "AUC": 0.734,
+        "Youden": 0.467
+      },
+      "PET": {
+        "TP": 69,
+        "TN": 63,
+        "correct": 132,
+        "AUC": 0.876,
+        "Youden": 0.752
+      },
+      "Model1": {
+        "TP": 82,
+        "TN": 45,
+        "correct": 127,
+        "AUC": 0.818,
+        "Youden": 0.637
+      },
+      "Model2": {
+        "TP": 76,
+        "TN": 62,
+        "correct": 138,
+        "AUC": 0.91,
+        "Youden": 0.819
+      },
+      "Model3": {
+        "TP": 71,
+        "TN": 62,
+        "correct": 133,
+        "AUC": 0.88,
+        "Youden": 0.76
+      },
+      "Model4": {
+        "TP": 64,
+        "TN": 63,
+        "correct": 127,
+        "AUC": 0.847,
+        "Youden": 0.693
+      }
+    },
+    "printed_delong_z_range": [
+      2.01,
+      3.64
+    ],
+    "consensus_rads_band": [
+      3,
+      4
+    ],
+    "consensus_accuracy_pct": 91
+  },
+  "primary_2021": {
+    "enrolled": 296,
+    "evaluable": 291,
+    "cs": 162,
+    "mri_positive": 196,
+    "pet_positive": 211,
+    "combined_positive": 235,
+    "combined_negative": 56,
+    "combined_missed_cs": 5,
+    "mri_sen_pct": 83,
+    "mri_spe_pct": 53,
+    "pet_sen_pct": 90,
+    "pet_spe_pct": 50,
+    "consensus_within_negative_missed_pct": 1.7
+  },
+  "prive_2024": {
+    "rads3_lesions": 26,
+    "correct": 17,
+    "npv_pct": 93,
+    "ppv_pct": 27
+  },
+  "meissner_2022": {
+    "selected_double_positive_surgery": 25,
+    "postoperative_cs": 25
+  },
+  "chow_2023": {
+    "studies": 31,
+    "participants": 2431,
+    "named_test_in_consensus": "PSMA PET/CT combined with mpMRI",
+    "source_abstract_pairs": [
+      [
+        78.7,
+        52.9
+      ],
+      [
+        66.7,
+        51
+      ],
+      [
+        73.7,
+        38.9
+      ],
+      [
+        97.5,
+        82.6
+      ],
+      [
+        73.2,
+        38.5
+      ],
+      [
+        97.8,
+        83.6
+      ]
+    ],
+    "consensus_pairs": [
+      [
+        78.7,
+        52.9
+      ],
+      [
+        66.7,
+        51
+      ],
+      [
+        73.7,
+        38.9
+      ],
+      [
+        97.5,
+        82.6
+      ],
+      [
+        73.2,
+        38.5
+      ],
+      [
+        97.8,
+        83.6
+      ]
+    ],
+    "source_modalities_by_pair": [
+      "PSMA-PET/MRI vs mpMRI",
+      "PSMA-PET/MRI vs mpMRI",
+      "PSMA-PET vs mpMRI",
+      "PSMA-PET vs mpMRI",
+      "PSMA-PET vs CT",
+      "PSMA-PET vs CT"
+    ]
+  },
+  "propsma_2020": {
+    "randomized": 302,
+    "followup": 295,
+    "reference_positive": 87,
+    "first_line_combined_auc_pct": [
+      92,
+      65
+    ],
+    "combined_delta_pct": 27,
+    "pelvic_nodal_auc_pct": [
+      91,
+      59
+    ],
+    "pelvic_delta_pct": 32,
+    "pelvic_delta_CI_pct": [
+      28,
+      35
+    ],
+    "distant_auc_pct": [
+      95,
+      74
+    ],
+    "distant_delta_pct": 22,
+    "distant_delta_CI_pct": [
+      18,
+      26
+    ],
+    "consensus_pelvic_delta_pct": 27
+  },
+  "locate": {
+    "registry": "NCT02680041",
+    "actual_tracer": "18F-fluciclovine",
+    "named_in_consensus": "PSMA PET",
+    "salvage_radiotherapy_subgroup": 114,
+    "scan_avid": 48,
+    "any_management_change": 55,
+    "omission_of_preplanned_srt": 37,
+    "target_modification": 18
+  },
+  "sonni": {
+    "screened": 2451,
+    "retrospective_eligible": 226,
+    "selected_prostate_bed_for_contouring_review": 127,
+    "partial_coverage": 43,
+    "no_coverage": 16,
+    "consensus_percent_management_change": 43
+  },
+  "oriole": {
+    "registered": "NCT02680587",
+    "randomized_SABR_total": 36,
+    "randomized_observation_total": 18,
+    "sabr_primary_events": 7,
+    "observation_primary_events": 11,
+    "sabr_baseline_PET_untreated_lesions": 16,
+    "sabr_evaluable_all_detected_lesions_covered": 19,
+    "sabr_evaluable_any_uncovered": 16,
+    "new_lesions_after_sabr_all_covered": 3,
+    "new_lesions_after_sabr_any_uncovered": 10,
+    "protocol_psa_ng_per_ml": 2,
+    "published_psa_ng_per_dl": 2,
+    "published_relative_rise_pct": 25
+  },
+  "primary2_2026": {
+    "randomized_TEST": 331,
+    "randomized_control": 329,
+    "cs_TEST": 39,
+    "cs_control": 51,
+    "test_avoided_biopsy": 163,
+    "printed_noninferiority_margin_pp": 10
+  }
+}
