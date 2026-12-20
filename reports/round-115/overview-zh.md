@@ -10,6 +10,7 @@
 | [PSMA PET：活检分母、分期和示踪剂](psma-pet-diagnostic-evidence-lineage/report-zh.md) | PRIMARY 双阴性组 5/56；1.7% 使用全队列分母。另区分 LOCATE 的实际示踪剂。 |
 | [BOLERO-2：对照药、终点与 ESR1 亚组](bolero-evidence-lineage/report-zh.md) | 国内原刊写出两种对照；492 人的进展后生存被转引为无进展生存。 |
 | [全国胆囊癌队列：列线图与 Cox 版位](crggc-nomogram-nec-provenance/report-zh.md) | 232.370 分对应 82% 却列于 80% 行；81 例正文有九个单因素数值进入多因素段。 |
+| [补核：肝癌网状荟萃的样本重计](reach-2-china-estimate-lineage/reach2-meta-overlap-zh.md) | 两对母子队列至少重计 539 人，补图 S11C／D 呈现同组效应。 |
 
 ## 证据边界
 
