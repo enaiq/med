@@ -10,6 +10,7 @@
 | [胶质瘤 MGMT：官方标签定义与论文 ROC](mgmt-radiogenomics/report-zh.md) | 同一官方映射283条中，31条临床阳性在竞赛二分中为0；另一外验表四个比率对应准确率.810，原刊列.968。 |
 | [转移性肾癌减瘤切除：试验方向、分母及转引](renal-cytoreduction-source-chain/report-zh.md) | SURTIME 刊载的单侧 .61 在同一公开整数表对应预设反方向；国内综述把周28率和全程PFS合列。 |
 | [无锡居家作业治疗：配对统计及引用](wuxi-home-occupational-therapy/report-zh.md) | 按原表同30人的配对条件，IADL 的绝对 t 至少7.860，原印5.461；后引将另一终点配给源试验。 |
+| [HD21 补证：两个截止日的死亡率来源](hd21-hodgkin-evidence/ctis-cutoff-addendum-zh.md) | 官方 CTIS 早版7/10，后续 EMA 8/11；后一版印刷百分数对应早版。 |
 
 ## 证据边界
 
