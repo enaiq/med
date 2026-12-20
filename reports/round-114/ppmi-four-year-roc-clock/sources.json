@@ -1,0 +1,376 @@
+{
+  "checked_utc_date": "2026-12-20",
+  "primary": {
+    "title": "结构网络拓扑属性改变对早期帕金森病伴轻度认知障碍的预测价值",
+    "authors": "赵晓岩、张维、钟维佳等",
+    "journal": "磁共振成像",
+    "issue": "2022, 13(3):12–17,70",
+    "doi": "10.12015/issn.1674-8034.2022.03.003",
+    "landing": "https://www.med-sci.cn/cgzcx/articlexml.asp?doi=10.12015/issn.1674-8034.2022.03.003&html=",
+    "doi_landing": "https://doi.org/10.12015/issn.1674-8034.2022.03.003",
+    "issue_landing": "https://www.med-sci.cn/cgzcx/contents_list.asp?issue=202203",
+    "html_sha256": "8ecfccbd894c72f01cb26dd0931fb26a0126261b945926bc3e579815a72ca43b",
+    "print_version_sha256": "fbcdcb7bbe9ff0e6bba3fc56a07661a57c94b031ae07e414242f3fe82fa9da23",
+    "anchors": {
+      "cohort": "摘要、§1.1、图1（印刷第13页）",
+      "table_1": "表1人口统计学及临床数据（印刷第14页）",
+      "endpoint_timing": "§1.1、§1.4（印刷第13–14页）；§2.5及§3.4（印刷第15–17页）",
+      "table3_figure4": "表3（印刷第15页），图4（印刷第16页）",
+      "node_labels": "§1.3.3、表3图4双语标注（印刷第14–16页）"
+    }
+  },
+  "moca_standard": {
+    "article": "https://doi.org/10.1111/j.1532-5415.2005.53221.x",
+    "instruments_landing": "https://www.mocacognition.com/moca-tools/moca-data-platform",
+    "anchor": "官方站标准总分30；原刊2005年方法和验证摘要"
+  },
+  "aggregates": {
+    "study_design_figure_1": {
+      "initial_ppmi_pd": 423,
+      "baseline_no_mri": 266,
+      "baseline_pd_with_mri": 157,
+      "baseline_cognitive_impairment_excluded": 27,
+      "baseline_pd_nc": 130,
+      "y4_pd_mci_precut": 45,
+      "y4_pd_nc_precut": 85,
+      "y4_no_mri_mci": 19,
+      "y4_no_mri_nc": 28,
+      "final_pd_mci": 26,
+      "final_pd_nc": 57,
+      "source_image_sha256": "0c7b4f6767f77ae3077b5fb8c0576fd1329e9a0f8b8e5417ca469982ca5a64f2"
+    },
+    "main_model": {
+      "summary_roc_rates_percent": [
+        95.21,
+        81.2
+      ],
+      "paragraph_correct_counts": [
+        20,
+        53
+      ],
+      "auc": 0.96,
+      "auc_ci": [
+        0.92,
+        1
+      ],
+      "youden": 0.82,
+      "p": "<.01",
+      "likelihood_ratio_chi2": 54.07,
+      "y_intercept": -2.34,
+      "variables": [
+        [
+          "ORBsupmed.R Dc",
+          -1.1
+        ],
+        [
+          "ORBsupmed.R Ne",
+          -1.62
+        ],
+        [
+          "MoCA",
+          -1.67
+        ],
+        [
+          "LNS",
+          -1.86
+        ]
+      ],
+      "predictor_visit_labels": [
+        "baseline",
+        "year4"
+      ],
+      "outcome_visit": "year4",
+      "score_change": "Z_year4 - Z_baseline",
+      "outcome_negative_moca_min": 26,
+      "outcome_negative_max_abnormal_tests": 1,
+      "outcome_positive_min_abnormal_tests": 2,
+      "listed_domain_scores": [
+        "HVLT-R",
+        "SF",
+        "LNS",
+        "BJLO",
+        "SDMT"
+      ]
+    },
+    "table1_moca_points": {
+      "scale": [
+        0,
+        30
+      ],
+      "normal_rule_minimum": 26,
+      "mean_decimals": 2,
+      "sd_decimals": 2,
+      "groups": [
+        {
+          "group": "PD-MCI",
+          "n": 26,
+          "baseline_mean": 27.6,
+          "baseline_sample_sd": 2.58,
+          "y4_mean": 24.8,
+          "y4_sample_sd": 3.81
+        },
+        {
+          "group": "PD-NC",
+          "n": 57,
+          "baseline_mean": 27.56,
+          "baseline_sample_sd": 1.73,
+          "y4_mean": 28.34,
+          "y4_sample_sd": 1.69
+        }
+      ]
+    },
+    "table3_roc": {
+      "schema": [
+        "indicator",
+        "AUC",
+        "CI_lower",
+        "CI_upper",
+        "Youden",
+        "sensitivity_percent",
+        "specificity_percent"
+      ],
+      "rows": [
+        [
+          "Dc 左侧眶部额上回",
+          0.67,
+          0.54,
+          0.79,
+          0.35,
+          71.41,
+          63.54
+        ],
+        [
+          "Dc 右侧眶内额上回",
+          0.78,
+          0.66,
+          0.89,
+          0.52,
+          81.2,
+          71.21
+        ],
+        [
+          "Dc 右侧距状裂周围皮层",
+          0.66,
+          0.51,
+          0.8,
+          0.34,
+          66.78,
+          67.31
+        ],
+        [
+          "Dc 右侧舌回",
+          0.73,
+          0.61,
+          0.85,
+          0.38,
+          85.72,
+          51.95
+        ],
+        [
+          "Dc 右侧尾状核",
+          0.69,
+          0.57,
+          0.81,
+          0.37,
+          81.01,
+          55.82
+        ],
+        [
+          "Ne 左侧眶部额上回",
+          0.68,
+          0.57,
+          0.81,
+          0.45,
+          81.03,
+          63.51
+        ],
+        [
+          "Ne 右侧眶内额上回",
+          0.74,
+          0.62,
+          0.87,
+          0.41,
+          61.91,
+          78.83
+        ],
+        [
+          "Ne 左侧距状裂周围皮层",
+          0.68,
+          0.54,
+          0.82,
+          0.39,
+          61.92,
+          76.94
+        ],
+        [
+          "Ne 左侧舌回",
+          0.67,
+          0.53,
+          0.8,
+          0.37,
+          71.41,
+          65.4
+        ],
+        [
+          "Ne 右侧舌回",
+          0.72,
+          0.59,
+          0.85,
+          0.39,
+          61.9,
+          76.93
+        ],
+        [
+          "Ne 右侧尾状核",
+          0.66,
+          0.53,
+          0.79,
+          0.32,
+          90.56,
+          46.21
+        ],
+        [
+          "Gamma",
+          0.7,
+          0.58,
+          0.83,
+          0.34,
+          66.73,
+          67.3
+        ],
+        [
+          "Sigma",
+          0.72,
+          0.59,
+          0.84,
+          0.35,
+          81.06,
+          53.83
+        ],
+        [
+          "MoCA",
+          0.86,
+          0.75,
+          0.97,
+          0.6,
+          61.91,
+          98.1
+        ],
+        [
+          "LNS",
+          0.68,
+          0.54,
+          0.83,
+          0.37,
+          52.4,
+          84.64
+        ],
+        [
+          "组合",
+          0.96,
+          0.92,
+          1,
+          0.82,
+          95.21,
+          81.2
+        ]
+      ]
+    }
+  },
+  "fig4c": {
+    "image_key": "公开原刊图4C，组合曲线蓝线；仅保留图框和阶梯坐标",
+    "sha256": "d5f745c8d9ccd15ed51cd4061b95e8714e99802a555038ae21e4bc58d9eeecef",
+    "bytes": 352109,
+    "coordinates": {
+      "native_wh": [
+        2083,
+        682
+      ],
+      "frame_xy": [
+        1516.5,
+        2060.5,
+        17.5,
+        579.5
+      ],
+      "horizontal_y_bands_bottom_first": [
+        [
+          229,
+          234
+        ],
+        [
+          202,
+          207
+        ],
+        [
+          149,
+          153
+        ],
+        [
+          122,
+          127
+        ],
+        [
+          95,
+          100
+        ],
+        [
+          69,
+          73
+        ],
+        [
+          42,
+          46
+        ]
+      ],
+      "vertical_x_bands_bottom_first": [
+        [
+          218,
+          1525,
+          1529
+        ],
+        [
+          178,
+          1546,
+          1550
+        ],
+        [
+          138,
+          1556,
+          1561
+        ],
+        [
+          111,
+          1567,
+          1571
+        ],
+        [
+          84,
+          1577,
+          1582
+        ],
+        [
+          58,
+          1588,
+          1592
+        ],
+        [
+          31,
+          1692,
+          1697
+        ]
+      ]
+    },
+    "axis_labels": [
+      "1−特异度",
+      "敏感度"
+    ],
+    "accepted_grid_tolerances_pp": [
+      0.3,
+      0.5
+    ],
+    "denominator_search_integers_inclusive": [
+      2,
+      83
+    ]
+  }
+}

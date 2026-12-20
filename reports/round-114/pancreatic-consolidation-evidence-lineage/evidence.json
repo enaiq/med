@@ -1,0 +1,319 @@
+{
+  "audit_date_utc": "2026-12-20",
+  "units": {
+    "groups": [
+      "CRT",
+      "CT"
+    ],
+    "CRT": "chemoradiotherapy",
+    "CT": "chemotherapy",
+    "p": "two-sided where recalculated",
+    "pct": "percentage points"
+  },
+  "sources": {
+    "conko_eu_protocol": {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-014476-21/DE",
+      "locator": "E.5.1, E.5.2"
+    },
+    "conko_us": {
+      "url": "https://clinicaltrials.gov/study/NCT01827553",
+      "locator": "Study Overview / Outcome Measures; last update posted 2024-04-11"
+    },
+    "conko_interim": {
+      "url": "https://link.springer.com/article/10.1007/s00066-020-01680-2",
+      "doi": "10.1007/s00066-020-01680-2",
+      "locator": "Abstract Results; Statistical analysis; Results / Surgery; R0 resectability assessments; Table 2"
+    },
+    "conko_asco": {
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.2022.40.16_suppl.4008",
+      "doi": "10.1200/JCO.2022.40.16_suppl.4008",
+      "locator": "Meeting abstract 4008: single table, Methods and Results"
+    },
+    "conko_final": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO-24-01502",
+      "mirror_abstract": "https://pubmed.ncbi.nlm.nih.gov/40802908/",
+      "doi": "10.1200/JCO-24-01502",
+      "locator": "Abstract: Methods, Results"
+    },
+    "conko_erratum": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO-25-03004",
+      "doi": "10.1200/JCO-25-03004",
+      "locator": "08 Jan 2026; correction to Fig. 4 legend and manuscript"
+    },
+    "lap07": {
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2518265",
+      "doi": "10.1001/jama.2016.4324",
+      "locator": "Fig. 1; Table 1 print p. 1848 and journal HTML; Abstract Results and Results under Patients, OS/PFS, and Progression"
+    },
+    "lap07_register": {
+      "url": "https://clinicaltrials.gov/study/NCT00634725"
+    },
+    "esmo_2023": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2823%2900824-4/fulltext",
+      "doi": "10.1016/j.annonc.2023.08.009",
+      "locator": "Ann Oncol 34:987–1002, print p. 994; Treatment of LAPC / CRT, ref. 72"
+    },
+    "china_bibliography": {
+      "url": "https://doi.org/10.3760/cma.j.cn115667-20251102-00163",
+      "doi": "10.3760/cma.j.cn115667-20251102-00163",
+      "locator": "转载所列原刊书目：徐冬、蒋奎荣，中华胰腺病杂志 2026;26(1):1–9；DOI 跳转至中华医学期刊网"
+    },
+    "china_text_republication": {
+      "url": "https://info.datadowell.com/swyy/0-1775110674321.html",
+      "locator": "2026-03-30 消化界转载；三(4) 放疗及放化疗；文末原刊书目"
+    },
+    "domestic_conko_control": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/21673.html",
+      "locator": "北京大学肿瘤医院研究报道正文，意向性治疗分析与手术亚组"
+    }
+  },
+  "conko_asco": {
+    "n_randomized": [
+      168,
+      167
+    ],
+    "n_surgery": [
+      61,
+      60
+    ],
+    "enrolled": 525,
+    "followup_months": 16,
+    "rows": [
+      {
+        "row": "R0 CRM−",
+        "count": [
+          33,
+          15
+        ],
+        "print_pct": [
+          19.6,
+          9
+        ],
+        "print_p": "0.0015",
+        "matching_denominator": "n_surgery"
+      },
+      {
+        "row": "R0 CRM+",
+        "count": [
+          9,
+          15
+        ],
+        "print_pct": [
+          5.4,
+          9
+        ],
+        "print_p": "0.1777",
+        "matching_denominator": "n_surgery"
+      },
+      {
+        "row": "R1",
+        "count": [
+          5,
+          16
+        ],
+        "print_pct": [
+          3,
+          9.6
+        ],
+        "print_p": "0.0085",
+        "matching_denominator": "n_surgery"
+      },
+      {
+        "row": "pCR",
+        "count": [
+          10,
+          0
+        ],
+        "print_pct": [
+          6,
+          null
+        ],
+        "print_p": "0.0013",
+        "matching_denominator": "n_surgery"
+      },
+      {
+        "row": "R0",
+        "count": [
+          42,
+          30
+        ],
+        "print_pct": [
+          25,
+          18
+        ],
+        "print_p": "0.1433",
+        "matching_denominator": "n_randomized"
+      },
+      {
+        "row": "Surgery",
+        "count": [
+          61,
+          60
+        ],
+        "print_pct": [
+          36.3,
+          35.9
+        ],
+        "print_p": "1.000",
+        "matching_denominator": "n_randomized"
+      }
+    ],
+    "planned_before_change_enrolled": 830,
+    "planned_before_change_randomized": 590,
+    "planned_after_change_enrolled": 525
+  },
+  "conko_interim": {
+    "enrolled": 180,
+    "randomized": 126,
+    "surgery": 36,
+    "exploration": 7,
+    "r1_r2_rx_resection": 4,
+    "r0": 25,
+    "combined_abstract_pct": 6.1,
+    "before_patients": 25,
+    "after_patients": 24,
+    "surgeons_in_panel": 5,
+    "minimum_per_patient_caption": 3,
+    "before_ballots": [
+      6,
+      28,
+      79
+    ],
+    "after_ballots": [
+      17,
+      27,
+      14
+    ],
+    "after_denominator_abstract": 48,
+    "after_pct_abstract": 35.4
+  },
+  "conko_final": {
+    "enrolled": 525,
+    "induction_started": 495,
+    "induction_folfirinox": 402,
+    "induction_gem": 93,
+    "n_randomized": [
+      169,
+      167
+    ],
+    "n_surgery": [
+      62,
+      60
+    ],
+    "r0": [
+      43,
+      30
+    ],
+    "followup_months": 76,
+    "print_p": {
+      "r0_randomized": "0.113",
+      "r0_surgery": "0.04",
+      "surgery": "0.91"
+    },
+    "overall_os_hr": 0.937,
+    "overall_os_ci": [
+      0.747,
+      1.174
+    ],
+    "overall_os_p": 0.57,
+    "surgery_association_os_hr": 0.525,
+    "surgery_association_os_ci": [
+      0.408,
+      0.676
+    ]
+  },
+  "lap07": {
+    "enrolled": 449,
+    "first_randomized": 442,
+    "first_ct_groups": [
+      223,
+      219
+    ],
+    "first_randomized_no_second": 173,
+    "recorded_progression_before_second": 102,
+    "second_randomized": [
+      133,
+      136
+    ],
+    "progression_total": 236,
+    "unknown_progression_total": 21,
+    "locoregional": [
+      35,
+      58
+    ],
+    "metastatic": [
+      67,
+      55
+    ],
+    "print_local_pct": [
+      32,
+      46
+    ],
+    "print_metastatic_pct": [
+      60,
+      44
+    ],
+    "second_randomization_os_medians": [
+      15.2,
+      16.5
+    ],
+    "second_randomization_os_time_origin": "first randomization, comparison by second randomized arms",
+    "second_randomization_os_ci": [
+      0.79,
+      1.34
+    ],
+    "second_randomization_os_hr": 1.03,
+    "second_randomization_os_p": 0.83,
+    "abstract_local_p": 0.03,
+    "body_progression_p": 0.04,
+    "table1_gem_n": 223,
+    "table1_gem_grade": [
+      56,
+      37,
+      18,
+      112
+    ],
+    "table1_gem_poor_pct": 18.1,
+    "table1_crt_nodes": [
+      77,
+      54,
+      2
+    ],
+    "table1_crt_node_pct": [
+      56.6,
+      39.7,
+      0.1
+    ],
+    "table1_second_ct_who_ps1": 48,
+    "table1_second_ct_who_ps1_print_pct": 35.3,
+    "table1_second_ct_who_ps1_digital_pct": 25.3
+  },
+  "novelty": {
+    "med_review_commit": "55eba13c6bbba7311febfbcd98ce746ee6542e73fe00252d9616dbc8a542fbb9",
+    "med_review_tree": "cb325ddf009c83f7e50945fa91816fe2dce57c1139238a7891e6819a05881278",
+    "tree_entry_count": 5280,
+    "prior_med_rounds_read": [
+      8,
+      16,
+      23,
+      80,
+      99
+    ],
+    "blacklight_snapshot_rows_checked": {
+      "image": 500,
+      "rng": 418,
+      "supplemental": 26
+    },
+    "zero_matches_in_snapshot_for": [
+      "10.1001/jama.2016.4324",
+      "10.1007/s00066-020-01680-2",
+      "10.1200/JCO.2022.40.16_suppl.4008",
+      "10.1200/JCO-24-01502",
+      "10.3760/cma.j.cn115667-20251102-00163",
+      "NCT01827553",
+      "NCT00634725",
+      "2009-014476-21"
+    ],
+    "web_queries": "exact author/DOI/trial searches paired with PubPeer, Retraction Watch, Blacklight and corrections; known prior change of CONKO-007 primary outcome and final-article erratum retained as distinct findings"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "checked_utc_date": "2026-12-20",
+  "scope": "精确 DOI、去前缀书目后缀、中英文题头、同文章图4C组合ROC的发表比率或其他字段复算。",
+  "doi": "10.12015/issn.1674-8034.2022.03.003",
+  "method_background": {
+    "landing": "https://science.caseyhandmer.com/alzheimers/",
+    "usage": "固定正式图件版本；独立比对由图面、表格和相邻口径得出的整数关系。"
+  },
+  "machines": [
+    {
+      "index": "Blacklight public seeded-paper catalog",
+      "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+      "status": 200,
+      "count": 500,
+      "doi_or_title_hits": 0,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    {
+      "index": "Metascience Observatory Europe PMC RNG project",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+      "status": 200,
+      "count": 418,
+      "doi_or_title_hits": 0,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"
+    },
+    {
+      "index": "Metascience Observatory Europe PMC supplementary scan",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan",
+      "status": 200,
+      "count": 26,
+      "doi_or_title_hits": 0,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"
+    },
+    {
+      "index": "Crossref / Retraction Watch public dataset",
+      "landing": "https://gitlab.com/crossref/retraction-watch-data",
+      "status": 200,
+      "count": 74813,
+      "doi_or_title_hits": 0,
+      "sha256": "42d1e52935f03ad6a6ffba7873a50587d25f0c9809dc7b5cb71ccef369741fee"
+    }
+  ],
+  "bibliographic_queries": [
+    {
+      "index": "Crossref exact DOI",
+      "landing": "https://search.crossref.org/",
+      "http_status": 404,
+      "meaning": "Crossref works 字段无该精确条目响应；发表信息由原刊与 DOI 入口核定。"
+    },
+    {
+      "index": "Europe PMC",
+      "landing": "https://europepmc.org/",
+      "queries": [
+        "精确 DOI",
+        "英文题头"
+      ],
+      "hits": [
+        0,
+        0
+      ]
+    },
+    {
+      "index": "PubMed",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/",
+      "query": "精确 DOI [AID]",
+      "hits": 0
+    },
+    {
+      "index": "PubPeer",
+      "landing": "https://pubpeer.com/",
+      "queries": [
+        "site:pubpeer.com + 精确 DOI",
+        "site:pubpeer.com + 英文题头"
+      ],
+      "outcome": "公开搜索索引未见同项；未将该结果当作全站数据库查询。"
+    },
+    {
+      "index": "Evidence Guide",
+      "landing": "https://www.evidenceguide.org/",
+      "query": "精确 DOI 的外部搜索；站点入口HTTP 503",
+      "outcome": "外部索引未见同项，站内结果未确认。"
+    },
+    {
+      "index": "出版社与在先披露",
+      "landing": "https://www.med-sci.cn/cgzcx/articlexml.asp?doi=10.12015/issn.1674-8034.2022.03.003&html=",
+      "queries": [
+        "题头/精确 DOI + 勘误、更正、撤稿、erratum、correction、retraction",
+        "95.21% 与 81.20%＋题头；61.91% 与 98.10%＋MoCA LNS",
+        "PPMI 四年影像、21/52、右侧眶内额上回关键词"
+      ],
+      "outcome": "原文和普通宣传转述被索引；未见这些具体图格、比率或基线方差关系已有公开复算。"
+    }
+  ],
+  "repository": {
+    "owner_repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "55eba13c6bbba7311febfbcd98ce746ee6542e73fe00252d9616dbc8a542fbb9",
+    "tree_rows": 5280,
+    "tree_sha256": "d73300a1a2bcc867b7cd5c9a5162f3b96a28e04446f270611ff95b9748f10116",
+    "truncated": false,
+    "reviewed": [
+      [
+        "reports/round-97/parkinson-nomogram-units-validation/REPORT.md",
+        "同名病种的魏等成都尿酸/超声和瑞金早期诊断实际 DOI 为 10.3969/j.issn.1674-2257.2026.05.013 与 10.16150/j.1671-2870.2023.03.11，当前 PPMI 同一原稿和上述字段未在这两案出现。"
+      ],
+      [
+        "reports/round-27/parkinson-nonmotor-scales/report-zh.md",
+        "南京非运动症状量表、后续翻译/综述；没有当前 DOI 或图版。"
+      ],
+      [
+        "reports/round-92/nbp-vascular-cognition/report-zh.md",
+        "不同病种、临床随机与指南转引。"
+      ],
+      [
+        "reports/round-66/overview-zh.md",
+        "Shin iRBD 向 DLB 成像转归属不同 DOI/样本。"
+      ],
+      [
+        "reports/round-89/overview-zh.md",
+        "SCA3 自然史单列，数据与图版均不同。"
+      ]
+    ]
+  },
+  "limits": "只覆盖列出的数据库、版本、索引和关键词；这些记录不能排除私有/未索引的既有评论。同一 PPMI 名称也不足以判断具体队列间患者关系。"
+}

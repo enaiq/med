@@ -1,0 +1,517 @@
+{
+  "doi": "10.12015/issn.1674-8034.2022.03.003",
+  "figure4C": {
+    "best_j_fp_tp_tn": [
+      7,
+      20,
+      45
+    ],
+    "best_j_sensitivity_specificity_pct": [
+      95.238095238,
+      86.538461538
+    ],
+    "empirical_step_area_num_den": [
+      1046,
+      1092
+    ],
+    "empirical_step_auc": 0.957875458,
+    "figure_best_minus_printed_specificity_pp": 5.338461538,
+    "geometry_only_conditional_empirical_step_grid_search_tolerance_pp": {
+      "0.3": {
+        "false_positive_rate_grids": [
+          52
+        ],
+        "pairs_with_total_le_83": [
+          [
+            21,
+            52
+          ]
+        ],
+        "sensitivity_grids": [
+          21,
+          42,
+          63
+        ]
+      },
+      "0.5": {
+        "false_positive_rate_grids": [
+          52,
+          83
+        ],
+        "pairs_with_total_le_83": [
+          [
+            21,
+            52
+          ]
+        ],
+        "sensitivity_grids": [
+          21,
+          42,
+          63,
+          77,
+          83
+        ]
+      }
+    },
+    "horizontal_plateau_heights_tp_counts": [
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "horizontal_plateau_starts_fp_counts": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      17
+    ],
+    "maximum_center_residual_pp": {
+      "geometry_x_at_52": 0.04949095,
+      "geometry_x_at_published_57": 0.875580495,
+      "geometry_y_at_21": 0.059311981,
+      "geometry_y_at_published_26": 1.827265261
+    },
+    "maximum_empirical_j": 0.817765568,
+    "mci_nc_minimal_grid": [
+      21,
+      52
+    ],
+    "native_normalized_horizontal_tpr": [
+      0.619217082,
+      0.667259786,
+      0.762455516,
+      0.809608541,
+      0.857651246,
+      0.90480427,
+      0.952846975
+    ],
+    "native_normalized_vertical_fpr": [
+      0.019301471,
+      0.057904412,
+      0.077205882,
+      0.096507353,
+      0.115808824,
+      0.135110294,
+      0.327205882
+    ],
+    "summary_if_forced_onto_published_grid": {
+      "auc": 0.958839406,
+      "maximum_youden": 0.821187584
+    }
+  },
+  "participant_flow_arithmetic_checks": 5,
+  "table1_moca": {
+    "PD-MCI": {
+      "baseline_integer_score_sum_possible": [],
+      "n": 26,
+      "printed_minimum_sd": 2.575,
+      "sd_upper_if_all_moca_ge25": 2.547668346,
+      "sd_upper_if_all_moca_ge26": 1.99943342,
+      "year4_integer_score_sum_possible": []
+    },
+    "PD-NC": {
+      "baseline_integer_score_sum_possible": [
+        1571
+      ],
+      "n": 57,
+      "printed_minimum_sd": 1.725,
+      "sd_upper_if_all_moca_ge25": 2.521612207,
+      "sd_upper_if_all_moca_ge26": 1.969473167,
+      "year4_integer_score_sum_possible": []
+    },
+    "synthetic_nc_baseline_control": {
+      "counts": [
+        23,
+        15,
+        1,
+        0,
+        18
+      ],
+      "levels": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "mean": 27.561403509,
+      "sample_sd": 1.732231672
+    }
+  },
+  "table3_and_body": {
+    "body_count_confusion_tp_fn_tn_fp": [
+      20,
+      6,
+      53,
+      4
+    ],
+    "body_count_sensitivity_specificity_pct": [
+      76.923076923,
+      92.98245614
+    ],
+    "body_count_youden": 0.699055331,
+    "j_consistent_rows": 14,
+    "j_inconsistent_rows": [
+      "Ne 右侧尾状核",
+      "组合"
+    ],
+    "matching_individual_rate_cells_on_printed_grid": 0,
+    "n_class_mci_nc": [
+      26,
+      57
+    ],
+    "number_of_rate_cells": 32,
+    "per_indicator": [
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Dc 左侧眶部额上回",
+        "j_from_printed_rates": 0.3495,
+        "j_printed": 0.35,
+        "published_auc": 0.67,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Dc 右侧眶内额上回",
+        "j_from_printed_rates": 0.5241,
+        "j_printed": 0.52,
+        "published_auc": 0.78,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          [
+            35
+          ]
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Dc 右侧距状裂周围皮层",
+        "j_from_printed_rates": 0.3409,
+        "j_printed": 0.34,
+        "published_auc": 0.66,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Dc 右侧舌回",
+        "j_from_printed_rates": 0.3767,
+        "j_printed": 0.38,
+        "published_auc": 0.73,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Dc 右侧尾状核",
+        "j_from_printed_rates": 0.3683,
+        "j_printed": 0.37,
+        "published_auc": 0.69,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Ne 左侧眶部额上回",
+        "j_from_printed_rates": 0.4454,
+        "j_printed": 0.45,
+        "published_auc": 0.68,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Ne 右侧眶内额上回",
+        "j_from_printed_rates": 0.4074,
+        "j_printed": 0.41,
+        "published_auc": 0.74,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Ne 左侧距状裂周围皮层",
+        "j_from_printed_rates": 0.3886,
+        "j_printed": 0.39,
+        "published_auc": 0.68,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Ne 左侧舌回",
+        "j_from_printed_rates": 0.3681,
+        "j_printed": 0.37,
+        "published_auc": 0.67,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [
+            13
+          ],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Ne 右侧舌回",
+        "j_from_printed_rates": 0.3883,
+        "j_printed": 0.39,
+        "published_auc": 0.72,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Ne 右侧尾状核",
+        "j_from_printed_rates": 0.3677,
+        "j_printed": 0.32,
+        "published_auc": 0.66,
+        "youden_with_rounding_agrees": false
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Gamma",
+        "j_from_printed_rates": 0.3403,
+        "j_printed": 0.34,
+        "published_auc": 0.7,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "Sigma",
+        "j_from_printed_rates": 0.3489,
+        "j_printed": 0.35,
+        "published_auc": 0.72,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "MoCA",
+        "j_from_printed_rates": 0.6001,
+        "j_printed": 0.6,
+        "published_auc": 0.86,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "LNS",
+        "j_from_printed_rates": 0.3704,
+        "j_printed": 0.37,
+        "published_auc": 0.68,
+        "youden_with_rounding_agrees": true
+      },
+      {
+        "grid_counts_actual_class_n": [
+          [],
+          []
+        ],
+        "grid_counts_candidate_21_52": [
+          [],
+          []
+        ],
+        "grid_counts_swapped_class_n": [
+          [],
+          []
+        ],
+        "indicator": "组合",
+        "j_from_printed_rates": 0.7641,
+        "j_printed": 0.82,
+        "published_auc": 0.96,
+        "youden_with_rounding_agrees": false
+      }
+    ],
+    "table_nearest_grid_diagnostic": [
+      {
+        "alternative_denominator_mae_pp": 0.054464286,
+        "max_distance_pp_of_alternative": 0.247619048,
+        "minimizing_grids": [
+          21,
+          42,
+          63
+        ],
+        "minimum_mae_pp": 0.054464286,
+        "printed_denominator_mae_pp": 0.876634615,
+        "within_0_12_pp_of_alternative": 15
+      },
+      {
+        "alternative_denominator_mae_pp": 0.054807692,
+        "max_distance_pp_of_alternative": 0.430769231,
+        "minimizing_grids": [
+          52
+        ],
+        "minimum_mae_pp": 0.054807692,
+        "printed_denominator_mae_pp": 0.442434211,
+        "within_0_12_pp_of_alternative": 15
+      }
+    ]
+  },
+  "timeline": {
+    "LNS_is_one_of_domain_tests": true,
+    "algebra": "delta_Z=(value_year4-value_baseline)/sd_NC_baseline; the group mean cancels",
+    "moca_followup_negative_group_threshold": 26,
+    "published_clocks_predicted_group": "year4",
+    "published_delta_visits": [
+      "baseline",
+      "year4"
+    ]
+  }
+}
