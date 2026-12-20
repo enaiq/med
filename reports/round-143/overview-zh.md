@@ -8,6 +8,7 @@
 | [PAGE‑B 肝癌风险筛查](hcc-page-b-screening-evidence/report-zh.md) | 中档假阴性率按同组为2/14；同人精确配对与刊载P分离，另核指南风险档和翻译口径。 |
 | [膀胱癌根治术后生存模型](mibc-cystectomy-survival-coherence/report-zh.md) | 训练202/31 LVI阳下两条Cox区间至少需41/34起阳性死亡；被引五年ROC两率给出更高的面积下界。 |
 | [晚期胃肠道间质瘤疗效表](gist-late-line-table-lineage/report-zh.md) | 两刊五栏14数字及5引文同序；上海四线阿伐替尼栏的三项数字对应 INVICTUS 瑞派替尼。 |
+| [BVMT‑R 汉语视觉记忆测验](bvmt-r-forms-and-diagnostic-lineage/report-zh.md) | 两格均值与SD排除标准整数汇总；被引诊断研究24个率按71/52全部闭合，方法段另列72/51。 |
 
 ## 证据边界
 
