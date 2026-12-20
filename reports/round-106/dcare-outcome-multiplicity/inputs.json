@@ -1,0 +1,67 @@
+{
+  "registration": {
+    "id": "NCT03786471",
+    "first_posted": "2018-12-26",
+    "first_enrollment": "2019-06-28",
+    "last_followup": "2023-08-21",
+    "primary_secondary_database_freeze_and_sap_v4": "2024-04-09",
+    "registry_results_posted": "2025-01-30",
+    "early_planned_n": 2150,
+    "registered_outcome_followups_month": [3,6,12,18]
+  },
+  "jama_fig1": {
+    "approached":11652,
+    "first_excluded_total":6469,
+    "first_excluded_components":[2929,902,837,582,366,247,156,97,41,33,28,14,6,231],
+    "baseline_eligible":5183,
+    "second_excluded_total":3007,
+    "second_excluded_components":[2687,93,85,41,37,19,17,16,12],
+    "arm_order":["HSDC","CBDC","UC"],
+    "randomized":[1016,1016,144],
+    "followup_months":[3,6,12,18],
+    "remain_by_visit_each_arm":[[942,960,135],[889,903,129],[775,801,108],[663,712,96]],
+    "complete_by_visit_each_arm":[[830,872,120],[804,821,112],[702,733,93],[600,662,81]],
+    "new_dead_by_visit_each_arm":[[31,30,5],[36,40,4],[88,74,17],[99,79,11]],
+    "new_withdraw_by_visit_each_arm":[[43,26,4],[17,17,2],[26,28,4],[13,10,1]],
+    "ever_mortality_by_arm":[254,223,37],
+    "published_completion_percent_of_remaining":[89.4,90.4,90.7,91.3]
+  },
+  "jama_t4": {
+    "contrast_order":["HSDC-CBDC","HSDC-UC","CBDC-UC"],
+    "primary": {
+      "NPI-Q severity": {"n":[1012,1011,143],"least_square_means":[9.79,9.50,10.12],"effect_lower_upper":[[0.30,-0.18,0.78],[-0.33,-1.32,0.67],[-0.62,-1.61,0.37]]},
+      "MCSI": {"n":[1013,1014,144],"least_square_means":[10.74,10.50,10.60],"effect_lower_upper":[[0.25,-0.16,0.66],[0.14,-0.70,0.99],[-0.10,-0.94,0.74]]}
+    },
+    "secondary":{
+      "NPI-Q distress":{"n":[1013,1010,143],"effect_lower_upper":[[0.52,-0.09,1.13],[-0.81,-2.07,0.45],[-1.33,-2.58,-0.07]],"printed_Hochberg":["0.48","0.62","0.23"]},
+      "PHQ-8":{"n":[1016,1014,144],"effect_lower_upper":[[0.28,0.01,0.54],[0.01,-0.53,0.55],[-0.27,-0.81,0.27]],"printed_Hochberg":["0.23","0.98","0.65"]},
+      "CSE":{"n":[1013,1015,144],"effect_lower_upper":[[-0.16,-0.37,0.06],[0.70,0.26,1.14],[0.85,0.42,1.29]],"printed_Hochberg":["0.62","0.01","0.001"]}
+    },
+    "cse_HSDC_vs_UC_prose_p":"0.004",
+    "cse_HSDC_vs_UC_posted_p":"0.01",
+    "cse_months":[6,18]
+  },
+  "scales_and_secondary_publication": {
+    "qol_ad_item_count":13,
+    "qol_ad_item_bounds":[1,4],
+    "stated_DCARE_JAMAIM_and_registry_qol_ad_score_bounds":[4,52],
+    "standard_and_China_Yu_qol_ad_range":[13,52],
+    "qol_ad_model_counts":[666,698,90],
+    "moca_12point_model_counts":[803,804,112],
+    "dbs_cg_depression_scale_named_in_registry_and_2024_SAP":"PHQ-9",
+    "dbs_cg_depression_scale_named_in_2025_JAMAIM":"PHQ-8",
+    "clinical_benefit_component_count":2,
+    "caregiver_satisfaction_months":[3,12,18],
+    "caregiver_satisfaction_HSDC_UC_effect_lower_upper":[2.6,1.0,4.2],
+    "caregiver_satisfaction_CBDC_UC_effect_lower_upper":[3.3,1.7,4.9],
+    "caregiver_satisfaction_model_counts":[867,904,120]
+  },
+  "dated_SAP_changes": {
+    "analysis_model_revision":"2023-06-26",
+    "secondary_ci_level_before_after":[0.99,0.95],
+    "subgroup_revision":"2023-08-28",
+    "number_of_HTE_subgroups_before_after":[7,6],
+    "removed":["low vs high cognition","urban vs rural"],
+    "split_baseline_function":["FAQ","ADL"]
+  }
+}

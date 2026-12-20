@@ -1,0 +1,227 @@
+{
+  "flow": [
+    {
+      "month": 3,
+      "remaining": 2037,
+      "complete": 1822,
+      "percent_of_remaining": 89.44526264113892,
+      "percent_of_2176": 83.73161764705883,
+      "new_deaths": 66,
+      "new_withdrawals": 73
+    },
+    {
+      "month": 6,
+      "remaining": 1921,
+      "complete": 1737,
+      "percent_of_remaining": 90.42165538781884,
+      "percent_of_2176": 79.82536764705883,
+      "new_deaths": 80,
+      "new_withdrawals": 36
+    },
+    {
+      "month": 12,
+      "remaining": 1684,
+      "complete": 1528,
+      "percent_of_remaining": 90.73634204275534,
+      "percent_of_2176": 70.22058823529412,
+      "new_deaths": 179,
+      "new_withdrawals": 58
+    },
+    {
+      "month": 18,
+      "remaining": 1471,
+      "complete": 1343,
+      "percent_of_remaining": 91.29843643779742,
+      "percent_of_2176": 61.71875,
+      "new_deaths": 189,
+      "new_withdrawals": 24
+    }
+  ],
+  "primary_models_N": {
+    "NPI-Q severity": 2166,
+    "MCSI": 2171
+  },
+  "estimated_CSE_treatment_versus_UC": {
+    "HSDC_p_prose": "0.004",
+    "HSDC_p_registry_table": "0.01",
+    "nominal_p_reconstructed": 0.0018200588895225913,
+    "p_three_test_family": 0.0036401177790451825,
+    "p_nine_test_family": 0.01456047111618073,
+    "outer_3_test_range_due_to_display": [
+      0.0029813440986244753,
+      0.004410989613070063
+    ],
+    "outer_9_test_range_due_to_display": [
+      0.011925376394497901,
+      0.017643958452280253
+    ]
+  },
+  "secondary_p_full_reconstruction": [
+    {
+      "measure": "NPI-Q distress",
+      "comparison": "HSDC-CBDC",
+      "effect_CI": [
+        0.52,
+        -0.09,
+        1.13
+      ],
+      "reported_adjusted_p": "0.48",
+      "nominal_p_approx": 0.09476336787123732,
+      "approximate_Hochberg_nine": 0.47381683935618657,
+      "outer_normal_range_nine": [
+        0.4449072610695666,
+        0.5037062249971207
+      ],
+      "compatible_by_printed_precision": true
+    },
+    {
+      "measure": "NPI-Q distress",
+      "comparison": "HSDC-UC",
+      "effect_CI": [
+        -0.81,
+        -2.07,
+        0.45
+      ],
+      "reported_adjusted_p": "0.62",
+      "nominal_p_approx": 0.20767771455780593,
+      "approximate_Hochberg_nine": 0.6230331436734178,
+      "outer_normal_range_nine": [
+        0.6092614235063177,
+        0.6369177446135174
+      ],
+      "compatible_by_printed_precision": true
+    },
+    {
+      "measure": "NPI-Q distress",
+      "comparison": "CBDC-UC",
+      "effect_CI": [
+        -1.33,
+        -2.58,
+        -0.07
+      ],
+      "reported_adjusted_p": "0.23",
+      "nominal_p_approx": 0.03779294826636208,
+      "approximate_Hochberg_nine": 0.23020585708904595,
+      "outer_normal_range_nine": [
+        0.21796559216181371,
+        0.2750723749236896
+      ],
+      "compatible_by_printed_precision": true
+    },
+    {
+      "measure": "PHQ-8",
+      "comparison": "HSDC-CBDC",
+      "effect_CI": [
+        0.28,
+        0.01,
+        0.54
+      ],
+      "reported_adjusted_p": "0.23",
+      "nominal_p_approx": 0.03836764284817432,
+      "approximate_Hochberg_nine": 0.23020585708904595,
+      "outer_normal_range_nine": [
+        0.21796559216181371,
+        0.2754340293993719
+      ],
+      "compatible_by_printed_precision": true
+    },
+    {
+      "measure": "PHQ-8",
+      "comparison": "HSDC-UC",
+      "effect_CI": [
+        0.01,
+        -0.53,
+        0.55
+      ],
+      "reported_adjusted_p": "0.98",
+      "nominal_p_approx": 0.9710466349240252,
+      "approximate_Hochberg_nine": 0.9710466349240252,
+      "outer_normal_range_nine": [
+        0.956176496289216,
+        0.9856537547183072
+      ],
+      "compatible_by_printed_precision": true
+    },
+    {
+      "measure": "PHQ-8",
+      "comparison": "CBDC-UC",
+      "effect_CI": [
+        -0.27,
+        -0.81,
+        0.27
+      ],
+      "reported_adjusted_p": "0.65",
+      "nominal_p_approx": 0.3270950076911409,
+      "approximate_Hochberg_nine": 0.6541900153822818,
+      "outer_normal_range_nine": [
+        0.6274293444395735,
+        0.681169997082549
+      ],
+      "compatible_by_printed_precision": true
+    },
+    {
+      "measure": "CSE",
+      "comparison": "HSDC-CBDC",
+      "effect_CI": [
+        -0.16,
+        -0.37,
+        0.06
+      ],
+      "reported_adjusted_p": "0.62",
+      "nominal_p_approx": 0.14468133400246663,
+      "approximate_Hochberg_nine": 0.5787253360098665,
+      "outer_normal_range_nine": [
+        0.4942690052848825,
+        0.6369177446135174
+      ],
+      "compatible_by_printed_precision": true
+    },
+    {
+      "measure": "CSE",
+      "comparison": "HSDC-UC",
+      "effect_CI": [
+        0.7,
+        0.26,
+        1.14
+      ],
+      "reported_adjusted_p": "0.01",
+      "nominal_p_approx": 0.0018200588895225913,
+      "approximate_Hochberg_nine": 0.01456047111618073,
+      "outer_normal_range_nine": [
+        0.011925376394497901,
+        0.017643958452280253
+      ],
+      "compatible_by_printed_precision": true
+    },
+    {
+      "measure": "CSE",
+      "comparison": "CBDC-UC",
+      "effect_CI": [
+        0.85,
+        0.42,
+        1.29
+      ],
+      "reported_adjusted_p": "0.001",
+      "nominal_p_approx": 0.00012823979727072146,
+      "approximate_Hochberg_nine": 0.0011541581754364932,
+      "outer_normal_range_nine": [
+        0.0008760265614049793,
+        0.001504821024575067
+      ],
+      "compatible_by_printed_precision": true
+    }
+  ],
+  "scales": {
+    "standard_qol_ad_range": [
+      13,
+      52
+    ],
+    "described_dcare_qol_ad_range": [
+      4,
+      52
+    ],
+    "qol_ad_model_N": 1454,
+    "moca_model_N": 1719,
+    "satisfaction_model_N": 1891
+  }
+}
