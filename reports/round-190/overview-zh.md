@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文版 C‑AGS 的人群与条目来源](chinese-cags-population-scale-lineage/report-zh.md) | 两刊对同一391人验证的对象不同；27项与31项分别见于同书目的两种工具。 |
+| [肺原发多形性癌的生存与区间](pulmonary-pleomorphic-cox-and-survival-audit/report-zh.md) | 上海60例稿三个 HR 高于同行区间；两项生存结果给出常规模型下的条件界。 |
 
 ## 证据边界
 
