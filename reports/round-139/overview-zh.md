@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [低危 MDS 罗特西普证据](luspatercept-mds-evidence-lineage/report-zh.md) | 国内各层均较高的表述与RS阴性组16/39对19/41分离；92%/85%对应全因TEAE，126.6周对应单纯脱离输血。 |
+| [子宫内膜肿瘤生育保留证据](endometrial-fertility-preserving-evidence/report-zh.md) | 国内同组双语药名、每日总量及九月缓解分组有差异；复旦RCT非高血压亚组的公开四格复得OR 2.88、CI 1.15–7.20。 |
 
 ## 证据边界
 
