@@ -1,0 +1,124 @@
+{
+  "checked_utc_date": "2026-12-20",
+  "material": "Official public body / aggregate tables / author abstract only; no images or individual records.",
+  "sources": [
+    {
+      "id": "YU24",
+      "doi": "10.3389/fonc.2023.1269589",
+      "link": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2023.1269589/full",
+      "bibliography": "Xinping Yu et al., Frontiers in Oncology 13:1269589, publication 2024-01-15",
+      "locators": [
+        {
+          "section": "Abstract; Materials and methods / Patients",
+          "details": "80 SBOT; 102 SMOT; date range 2017-12 to 2020-06; by-date train 127 / validation 55; early FIGO I–II",
+          "public_html_lines": "356–368, 380–384"
+        },
+        {
+          "section": "Table 1",
+          "details": "train SBOT56 SMOT71; validation SBOT24 SMOT31",
+          "public_html_lines": "419–436"
+        },
+        {
+          "section": "Results / Clinical use of the nomogram model; Table 2",
+          "details": "three AUCs, Se and Sp by split; prose training nomogram comparisons vs table; 0.123 validation control",
+          "public_html_lines": "441–471"
+        },
+        {
+          "section": "Radiomics analysis / reference 15",
+          "details": "author cross-citation to earlier Yu et al. method, DOI 10.2147/CMAR.S284220",
+          "public_html_lines": "396–400, 627–630"
+        }
+      ]
+    },
+    {
+      "id": "YU21",
+      "doi": "10.2147/CMAR.S284220",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/33488120/",
+      "bibliography": "Xin-ping Yu et al., Cancer Management and Research 13:329–336, 2021",
+      "locators": [
+        {
+          "section": "PubMed author abstract / Patients and Methods; affiliations",
+          "details": "Qingdao group, 80 SBOT, 102 SMOT, training 127 and validation 55, 2017-12 to 2020-06; an earlier methodological paper cited by YU24."
+        }
+      ],
+      "coverage": "Only the author abstract obtained through regular public bibliographic search; provider full-text extraction did not complete and was stopped."
+    },
+    {
+      "id": "LI22",
+      "doi": "10.3389/fonc.2022.816982",
+      "link": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.816982/full",
+      "bibliography": "Cuiping Li et al., Frontiers in Oncology 12:816982, publication 2022-06-07",
+      "locators": [
+        {
+          "section": "Materials and Methods / Patients; Table 1",
+          "details": "138 histologically diagnosed serous carcinoma patients; HGSOC104, LGSOC34",
+          "public_html_lines": "366–370, 420–449"
+        },
+        {
+          "section": "Materials and Methods / Radiomics Models and Statistical Analysis",
+          "details": "random 7:3 train/validation; training used for model building; validation used for performance evaluation",
+          "public_html_lines": "394–411"
+        },
+        {
+          "section": "Results / Radiomics Models and Model Comparisons; Table 2",
+          "details": "specific AUC, Acc, Se, Sp, PPV, NPV arranged by training and validation, 6 models",
+          "public_html_lines": "450–467"
+        }
+      ]
+    },
+    {
+      "id": "YU25",
+      "doi": "10.3389/fonc.2025.1559398",
+      "link": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2025.1559398/full",
+      "bibliography": "Xinping Yu et al., Frontiers in Oncology 15:1559398, 2025",
+      "locators": [
+        {
+          "section": "Introduction, Patients, reference 12",
+          "details": "cites YU24, Qingdao database window expands through 2021-02, 95 SBOT/115 SMOT, chronological 146/64 split",
+          "public_html_lines": "385–393, 669–670"
+        },
+        {
+          "section": "Results / ROC analysis for training and validation sets; Table 3",
+          "details": "five operating-point rates and AUC for each of six models in each split",
+          "public_html_lines": "498–514"
+        },
+        {
+          "section": "Discussion; reference 15",
+          "details": "labels two Liu numbers as AUC .79 and .83; reference specifies J Ovarian Res DOI 10.1186/s13048-022-00943-z",
+          "public_html_lines": "542–545, 689–692"
+        }
+      ]
+    },
+    {
+      "id": "LIU22",
+      "doi": "10.1186/s13048-022-00943-z",
+      "link": "https://link.springer.com/article/10.1186/s13048-022-00943-z",
+      "publisher_text_display": "https://www.springermedizin.de/two-dimensional-and-three-dimensional-t2-weighted-imaging-based-/20098052",
+      "bibliography": "Xuefen Liu et al., Journal of Ovarian Research 15:22, publication 2022-02-03",
+      "locators": [
+        {
+          "section": "Abstract / Results; Table 4",
+          "details": "coronal testing models 2d_cor and 3d_cor; Acc .789/.828 (.79/.83 in abstract); AUC .82/.84 in corresponding table rows",
+          "public_html_lines": "Abstract L63–64; Table 4 model rows in Springer publisher display"
+        }
+      ]
+    },
+    {
+      "id": "SUN23",
+      "doi": "10.12015/issn.1674-8034.2023.02.014",
+      "link": "https://www.med-sci.cn/cgzcx/articlexml.asp?doi=10.12015%2Fissn.1674-8034.2023.02.014&html=",
+      "bibliography": "孙碧霞等，《磁共振成像》2023, 14(2):83–86,108",
+      "locators": [
+        {
+          "section": "§1.1、§2.2",
+          "details": "71 patients/lesions; 22 benign, 23 borderline, 26 malignant; pathologic breakdown; AUC labels malignancy"
+        },
+        {
+          "section": "§3.2、参考文献［29］",
+          "details": "collective citation [23–31] concerns borderline versus malignant ovarian epithelial tumors; [29] points to LI22, which tests histologic grade among carcinomas",
+          "public_html_lines": "105–107, 208–209"
+        }
+      ]
+    }
+  ]
+}

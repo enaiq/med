@@ -1,0 +1,406 @@
+{
+  "yu_2024": {
+    "online_year": 2024,
+    "volume_year": 2023,
+    "source_id": "YU24",
+    "cohort_by_split_and_class_SB_M": {
+      "train": [
+        56,
+        71
+      ],
+      "validation": [
+        24,
+        31
+      ]
+    },
+    "table_2_fraction_scale": 1000,
+    "total": [
+      80,
+      102
+    ],
+    "models": [
+      "clinicoradiological",
+      "radiomics_signature",
+      "nomogram"
+    ],
+    "table_2_Se_Sp": {
+      "train": [
+        [
+          673,
+          887
+        ],
+        [
+          942,
+          662
+        ],
+        [
+          923,
+          859
+        ]
+      ],
+      "validation": [
+        [
+          840,
+          735
+        ],
+        [
+          760,
+          853
+        ],
+        [
+          880,
+          882
+        ]
+      ]
+    },
+    "table_2_AUC": {
+      "train": [
+        850,
+        879,
+        940
+      ],
+      "validation": [
+        836,
+        826,
+        909
+      ]
+    },
+    "table_2_AUC_comparison_p": {
+      "train": [
+        0.494,
+        0.00178,
+        0.005518
+      ],
+      "validation": [
+        0.8972,
+        0.04379,
+        0.123
+      ]
+    },
+    "results_nomogram_vs_both_training_printed_upper_p": 0.001,
+    "published_year_window": [
+      "2017-12",
+      "2020-06"
+    ]
+  },
+  "yu_2021": {
+    "source_id": "YU21",
+    "total_SB_M": [
+      80,
+      102
+    ],
+    "split_total": [
+      127,
+      55
+    ],
+    "published_year_window": [
+      "2017-12",
+      "2020-06"
+    ],
+    "cited_by_YU24_as_reference": 15
+  },
+  "yu_2025": {
+    "source_id": "YU25",
+    "cited_YU24_reference": 12,
+    "cited_LIU22_reference": 15,
+    "cohort_total_SB_M": [
+      95,
+      115
+    ],
+    "split_total": [
+      146,
+      64
+    ],
+    "published_year_window": [
+      "2017-12",
+      "2021-02"
+    ],
+    "table_3_fraction_scale": 1000,
+    "table_3_column_order": [
+      "AUC",
+      "Se",
+      "Sp",
+      "Acc",
+      "PPV",
+      "NPV"
+    ],
+    "table_3_models": [
+      [
+        "clinic",
+        [
+          775,
+          734,
+          776,
+          753,
+          795,
+          712
+        ],
+        [
+          801,
+          889,
+          643,
+          781,
+          762,
+          818
+        ]
+      ],
+      [
+        "habitat1",
+        [
+          876,
+          810,
+          761,
+          788,
+          800,
+          773
+        ],
+        [
+          752,
+          528,
+          893,
+          688,
+          864,
+          595
+        ]
+      ],
+      [
+        "habitat2",
+        [
+          960,
+          924,
+          910,
+          918,
+          924,
+          910
+        ],
+        [
+          813,
+          667,
+          964,
+          797,
+          960,
+          692
+        ]
+      ],
+      [
+        "habitat3",
+        [
+          902,
+          810,
+          881,
+          842,
+          889,
+          797
+        ],
+        [
+          835,
+          833,
+          679,
+          766,
+          769,
+          760
+        ]
+      ],
+      [
+        "whole",
+        [
+          955,
+          962,
+          851,
+          911,
+          884,
+          950
+        ],
+        [
+          818,
+          861,
+          643,
+          766,
+          756,
+          783
+        ]
+      ],
+      [
+        "combined",
+        [
+          957,
+          962,
+          866,
+          918,
+          894,
+          951
+        ],
+        [
+          835,
+          861,
+          643,
+          766,
+          756,
+          783
+        ]
+      ]
+    ],
+    "discussion_reported_Liu_AUC_2decimals": [
+      79,
+      83
+    ]
+  },
+  "li_2022": {
+    "source_id": "LI22",
+    "cohort_total_HG_LG": [
+      104,
+      34
+    ],
+    "random_split_ratio": [
+      7,
+      3
+    ],
+    "table_2_fraction_scale": 100,
+    "table_2_column_order": [
+      "Acc",
+      "Se",
+      "Sp",
+      "PPV",
+      "NPV"
+    ],
+    "table_2_models": [
+      [
+        "clinical",
+        [
+          83,
+          78,
+          90,
+          91,
+          75
+        ],
+        [
+          85,
+          91,
+          77,
+          84,
+          87
+        ]
+      ],
+      [
+        "dwi",
+        [
+          78,
+          71,
+          85,
+          83,
+          75
+        ],
+        [
+          75,
+          70,
+          79,
+          77,
+          73
+        ]
+      ],
+      [
+        "dce",
+        [
+          80,
+          64,
+          96,
+          95,
+          73
+        ],
+        [
+          78,
+          65,
+          92,
+          89,
+          72
+        ]
+      ],
+      [
+        "fs",
+        [
+          83,
+          89,
+          77,
+          79,
+          88
+        ],
+        [
+          74,
+          72,
+          72,
+          87,
+          67
+        ]
+      ],
+      [
+        "multi",
+        [
+          87,
+          73,
+          87,
+          87,
+          72
+        ],
+        [
+          78,
+          83,
+          72,
+          80,
+          76
+        ]
+      ],
+      [
+        "combined",
+        [
+          90,
+          91,
+          90,
+          92,
+          88
+        ],
+        [
+          87,
+          91,
+          83,
+          90,
+          77
+        ]
+      ]
+    ]
+  },
+  "liu_2022": {
+    "source_id": "LIU22",
+    "sets_in_table_4": "coronal T2WI testing rows",
+    "table_4_accuracy_3decimals": [
+      789,
+      828
+    ],
+    "table_4_AUC_2decimals": [
+      82,
+      84
+    ],
+    "results_abstract_coronal_accuracy_2decimals": [
+      79,
+      83
+    ]
+  },
+  "sun_2023": {
+    "source_id": "SUN23",
+    "effectiveness_scope": "benign, borderline, malignant; malignant ROC",
+    "clinical_counts_benign_borderline_malignant": [
+      22,
+      23,
+      26
+    ],
+    "histological_counts_serous_cystadenoma_mucinous_cystadenoma_serous_borderline_mucinous_borderline_LGSC_HGSC_mucinous_carcinoma": [
+      17,
+      5,
+      15,
+      8,
+      8,
+      12,
+      6
+    ],
+    "cited_LI22_reference": 29
+  }
+}
