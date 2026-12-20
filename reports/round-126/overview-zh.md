@@ -10,6 +10,7 @@
 | [硬纤维瘤术后复发](desmoid-recurrence-evidence/report-zh.md) | 113例论文两处把12例复发分配到相反部位；81例资料区分入院时已复发和术后事件。 |
 | [NETTER 放射配体试验](netter-prrt-evidence/report-zh.md) | 中国指南并列不同截点的PFS和缓解率；8.4月为单臂中位数，最终森林图年龄分母同列相差3。 |
 | [NPI-Q、ADNI 与原量表验证](npi-q-adni-score-and-validation/report-zh.md) | 青岛稿以简版名称描述完整计分，五项 F 超过普通 ANOVA 界；原验证的重测 P、阳性域总数也有差异。 |
+| [长沙模型累计量补证](oral-cancer-forecast-cumulative-bound/report-zh.md) | 原两公式与非负预测给2021–2025累计下界28,047，原表增量26,953；另核2026–2029。 |
 
 ## 证据边界
 
