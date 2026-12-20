@@ -1,0 +1,277 @@
+{
+  "date_utc": "2026-12-20",
+  "meta_li_2026": {
+    "source": "LI26",
+    "AUC_EP_LPM": {
+      "OCT": 0.92,
+      "EUS": 0.83,
+      "ME": 0.86
+    },
+    "EUS_EP_LPM_specificity_printed": 0.82,
+    "EUS_EP_LPM_sensitivity_printed": 0.73,
+    "table_1_eus_order": [
+      "ref",
+      "n",
+      "TP",
+      "FP",
+      "FN",
+      "TN"
+    ],
+    "table_1_eus": [
+      [
+        "Mizumoto[3]",
+        174,
+        89,
+        17,
+        35,
+        33
+      ],
+      [
+        "Esaki[5]",
+        40,
+        14,
+        1,
+        7,
+        18
+      ],
+      [
+        "Hatta[7]",
+        131,
+        75,
+        12,
+        18,
+        26
+      ],
+      [
+        "Zeng[8]",
+        152,
+        57,
+        14,
+        21,
+        60
+      ],
+      [
+        "Suzuki[17]",
+        403,
+        103,
+        260,
+        49,
+        225
+      ],
+      [
+        "郑永胜[19]",
+        105,
+        67,
+        11,
+        6,
+        21
+      ],
+      [
+        "袁小志[21]",
+        109,
+        24,
+        3,
+        35,
+        47
+      ],
+      [
+        "汪波[23]",
+        54,
+        36,
+        1,
+        11,
+        6
+      ]
+    ],
+    "suzuki_me_nbi_printed": {
+      "n": 403,
+      "TP_FP_FN_TN": [
+        107,
+        39,
+        45,
+        212
+      ]
+    },
+    "zeng_me_printed": {
+      "n": 152,
+      "TP_FP_FN_TN": [
+        66,
+        6,
+        12,
+        68
+      ]
+    },
+    "modality_subgroups_table_3": {
+      "BLI": [
+        10,
+        12,
+        14,
+        16,
+        22
+      ],
+      "NBI": [
+        3,
+        4,
+        8,
+        9,
+        11,
+        13,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    "modality_rows": [
+      {
+        "ref": 10,
+        "citation": "Ebi",
+        "n": 49,
+        "label": "ME-BLI",
+        "TP_FP_FN_TN": [
+          21,
+          7,
+          10,
+          11
+        ]
+      },
+      {
+        "ref": 12,
+        "citation": "Oyama",
+        "n": 211,
+        "label": "ME-BLI",
+        "TP_FP_FN_TN": [
+          159,
+          13,
+          4,
+          35
+        ]
+      },
+      {
+        "ref": 14,
+        "citation": "Diao",
+        "n": 42,
+        "label": "ME-BLI"
+      },
+      {
+        "ref": 16,
+        "citation": "Hatta",
+        "n": 81,
+        "label": "both ME-NBI and ME-BLI listed"
+      },
+      {
+        "ref": 22,
+        "citation": "Liu",
+        "n": 114,
+        "label": "ME-BLI"
+      }
+    ]
+  },
+  "primary_sources": {
+    "suzuki_2023": {
+      "source": "SUZUKI",
+      "lesions": 403,
+      "patients": 393,
+      "path_class_EP_LPM_MM_SM1_SM2_SM3": [
+        152,
+        130,
+        121
+      ],
+      "authors_abstract_3class_accuracy": {
+        "EUS": 67.7,
+        "ME_NBI": 62
+      }
+    },
+    "ebi_2015": {
+      "source": "EBI",
+      "n_lesions": 49,
+      "author_comparison": "WLI alone vs WLI then ME-NBI",
+      "deep_positive_label": ">=T1a-MM",
+      "WLI_then_ME_NBI_deep_Se_Sp_tenths_percent": [
+        611,
+        677
+      ],
+      "WLI_alone_deep_Se_Sp_tenths_percent": [
+        611,
+        774
+      ]
+    },
+    "oyama_2017": {
+      "source": "OYAMA",
+      "n_lesions": 211,
+      "author_label": "ME-NBI / JES",
+      "path_class_EP_LPM_MM_SM1_SM2": [
+        163,
+        28,
+        20
+      ],
+      "exact_depth_from_prose_path_row_predict_col": [
+        [
+          159,
+          4,
+          0
+        ],
+        [
+          7,
+          21,
+          0
+        ],
+        [
+          6,
+          3,
+          11
+        ]
+      ]
+    },
+    "zeng_2022": {
+      "source": "ZENG",
+      "n_lesions": 152,
+      "n_patients": 144,
+      "author_label": "ME-NBI/BLI vs EUS",
+      "methods_p_test": "paired McNemar chi-square",
+      "table_2_predicted_row_path_column_me": [
+        [
+          66,
+          1,
+          5
+        ],
+        [
+          11,
+          26,
+          22
+        ],
+        [
+          1,
+          1,
+          19
+        ]
+      ],
+      "table_2_predicted_row_path_column_eus": [
+        [
+          57,
+          4,
+          10
+        ],
+        [
+          9,
+          10,
+          2
+        ],
+        [
+          12,
+          14,
+          34
+        ]
+      ],
+      "results_me_wrong_count": 41,
+      "results_corrected_by_eus_among_me_wrong": 24,
+      "printed_overall_p": 0.24,
+      "discussion_sm2_sm3_values_labeled_specificity_EUS_ME": [
+        73.9,
+        41.3
+      ]
+    }
+  }
+}
