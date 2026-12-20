@@ -1,0 +1,110 @@
+{
+  "checked_utc": "2026-12-20",
+  "scope": "目标是图7–8两交叉格及表2/3/4、收治与术后时间窗、分组形成时点。检索使用精确 DOI、去前缀后缀、中文全题、英文题头，以及术式/图像/HR指纹。",
+  "target": {
+    "doi": "10.3760/cma.j.cn115610-20220621-00349",
+    "title_cn": "原发性十二指肠间质瘤行根治性手术临床疗效及预后影响因素的多中心回顾性研究",
+    "title_en": "Clinical efficacy and prognostic influencing factors of radical surgery for duodenal gastro-intestinal stromal tumor: a multicenter retrospective study"
+  },
+  "workflow_background": {
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "use": "冻结正式图版，独立依图例复验，预先比较最近邻同文对照。"
+  },
+  "previous_forensic_and_index_checks": [
+    {
+      "source": "Blacklight 页面数据清单 seeded_in_paper",
+      "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+      "rows": 500,
+      "exact_fields_matches": 0,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"
+    },
+    {
+      "source": "Metascience Observatory Europe PMC RNG",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+      "rows": 418,
+      "exact_fields_matches": 0,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf"
+    },
+    {
+      "source": "Metascience Observatory Supplementary Files Scan",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan",
+      "rows": 26,
+      "exact_fields_matches": 0,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"
+    },
+    {
+      "source": "Retraction Watch / Crossref 官方数据批次",
+      "landing": "https://gitlab.com/crossref/retraction-watch-data",
+      "rows": 74813,
+      "exact_fields_matches": 0,
+      "sha256": "42d1e52935f03ad6a6ffba7873a50587d25f0c9809dc7b5cb71ccef369741fee",
+      "extra": "官方旧检索页发生重定向循环，采用 Crossref 当前数据仓公开全表逐行检索。"
+    },
+    {
+      "source": "PubMed",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/",
+      "query": "精确 DOI [AID]",
+      "status": "200",
+      "matches": 0
+    },
+    {
+      "source": "Europe PMC",
+      "landing": "https://europepmc.org/",
+      "query": "DOI 与 TITLE_ABS 英文题头分开查询",
+      "status": "200",
+      "matches": [
+        0,
+        0
+      ]
+    },
+    {
+      "source": "Crossref 精确 DOI 作品接口",
+      "landing": "https://search.crossref.org/",
+      "status": "404",
+      "extra": "状态指本接口；DOI 解析到原出版社，另已确认国家医学索引。"
+    },
+    {
+      "source": "PubPeer",
+      "landing": "https://pubpeer.com/",
+      "query": "site:pubpeer.com 和精确 DOI / 中英文题头",
+      "status": "限定已索引结果未见同项；不等同数据库覆盖。"
+    },
+    {
+      "source": "Evidence Guide",
+      "landing": "https://www.evidenceguide.org/",
+      "query": "外部精确 DOI 定向检索；站点入口状态 503",
+      "status": "外部检索未见同项，站内结果不可确认。"
+    },
+    {
+      "source": "出版社及补做全文检索",
+      "landing": "http://zhxhwkzz.xml-journal.net/article/doi/10.3760/cma.j.cn115610-20220621-00349?viewType=HTML",
+      "query": "DOI + erratum/correction/retraction/PubPeer；中文题名 + 勘误/更正/撤稿；开腹/腹腔镜与 92.0/100.0；水平部与 2.85",
+      "status": "找到正式原刊和国家医学索引；在已返回项目中未见更正或已报告相同字段关系。"
+    }
+  ],
+  "repository": {
+    "branch": "review/med-audits",
+    "commit": "eb8b39fe2c27927894ae97ecc8c2f1712f5d724e0bbec0b79305093c30e41523",
+    "tree_entries": 5234,
+    "truncated": false,
+    "compared": [
+      {
+        "path": "reports/round-28/gist-pathology/report-zh.md",
+        "direct_source": "胃肠间质瘤不同病例/病理主题，李南京142、顾瑞金167、刘2570；相同机构或纳入时间有可能，既有报告无本篇坐标/模型关系。"
+      },
+      {
+        "path": "reports/round-28/gist-pathology/registered-scope.md",
+        "direct_source": "读取范围记录以核正式分析单位。"
+      },
+      {
+        "path": "reports/round-100/gist-randomized-evidence/report-zh.md",
+        "direct_source": "已有 IMADGIST、INTRIGUE 主终点核查。本案仅引用 IMADGIST 作为时点对照，不另计该试验的先前所见。"
+      }
+    ]
+  },
+  "controls": {
+    "publisher_same_issue": "同文图 9/10 的 41+41 队列；四对 Cox 系数/HR；独立位置及长径分母。",
+    "adjacent_series_not_assumed_independent": "已列中心和时间公开线索，用以区分论著范围；没有逐例跨源比对。"
+  },
+  "limits": "零命中只适用于列明切片和查询，不证明绝无未索引、已删除或封闭平台评论。"
+}

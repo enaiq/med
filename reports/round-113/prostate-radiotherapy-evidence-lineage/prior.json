@@ -1,0 +1,87 @@
+{
+  "checked_utc": "2026-12-20",
+  "repository_scope": {
+    "repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "fixed_pin": "eb8b39fe2c27927894ae97ecc8c2f1712f5d724e0bbec0b79305093c30e41523",
+    "entry_count": 5234,
+    "truncated": false,
+    "tree_json_sha256": "c16d24f14d5e41e7e89eee3b2c0c05a4d71479f4e45d26c543c7b980fd083da9",
+    "checked_neighbor_reports": [
+      {
+        "round": 42,
+        "path": "reports/round-42/stampede-prostate-guidance-provenance/README.md",
+        "blob": "d06fabc1dd3dae3fa9c9bd9f81503a25184a1d1f9ce588cb19df88b6df272773",
+        "scope": "CACA前列腺癌 2026转移期；STAMPEDE/CHAARTED和强化系统治疗，区分本次局限性剂量、分割比较。"
+      },
+      {
+        "round": 54,
+        "path": "reports/round-54/prostate-mri-biopsy/report-zh.md",
+        "blob": "8035df512e5c79e9455b20c92d9ea5b316f171ca7765b5dc8065cf2e86284150",
+        "scope": "前列腺 MRI/活检。"
+      },
+      {
+        "round": 60,
+        "path": "reports/round-60/psa-screening/report-zh.md",
+        "blob": "0251485cb4ac4e7daaf5ee1fa367699acd3212cf2e8c57997750a362e8a18ddd",
+        "scope": "PSA人群筛查。"
+      },
+      {
+        "round": 69,
+        "path": "reports/round-69/localized-prostate-monitoring/report-zh.md",
+        "blob": "81180cfacf3d384b046981cb09b87748b325873eb292312f0abe20934b169f04",
+        "scope": "局限癌主动监测与ProtecT，随机问题不同。"
+      }
+    ]
+  },
+  "identifier_search": [
+    "10.3877/cma.j.issn.1674-3253.2025.05.002",
+    "10.1186/s13014-026-02852-7",
+    "10.1056/NEJMoa2403365",
+    "10.1016/j.radonc.2013.09.026",
+    "10.1200/JCO.2009.25.8475",
+    "10.1001/jamaoncol.2018.0039",
+    "10.1016/j.ijrobp.2019.02.045",
+    "10.1016/S0140-6736(19)31131-6",
+    "NCT01584258",
+    "ISRCTN45905321"
+  ],
+  "offline_snapshots": [
+    {
+      "filename": "blacklight.csv",
+      "count": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "matched_rows": 0
+    },
+    {
+      "filename": "msorng.csv",
+      "count": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "matched_rows": 0
+    },
+    {
+      "filename": "msosupp.csv",
+      "count": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "matched_rows": 0
+    }
+  ],
+  "external_search": [
+    {
+      "target": "PubPeer 索引",
+      "query": "site:pubpeer.com prostate \"10.1186/s13014-026-02852-7\" OR \"10.1056/NEJMoa2403365\" Han trial",
+      "finding": "覆盖返回结果所见原研究及不相关结果；未见本次具体两篇引文措辞的在先评论，不能推断站内全量。"
+    },
+    {
+      "target": "PubMed/JAMA及更正索引",
+      "query": "prostate radiotherapy RTOG 0126 Michalski correction e180039 751 748 biochemical Phoenix abstract correction PubPeer citation",
+      "finding": "原摘要与正文及2023长期摘要均已检查；检索返回相关原研究，未定位专门修正这些字段的官方勘误。"
+    },
+    {
+      "target": "EAU 已有公开表及 ASTRO 原会议",
+      "query": "EAU prostate cancer Table 6.2.6 843 664 75% 18.9 12.0；PACE-B 73.1 95.7 2023",
+      "finding": "旧指南明确早已刊综合低危75%、MD Anderson的2011/15年/.043。荷兰664、RT01 843在旧指南为各自独立；PACE早期95.7%是公开分析版本。"
+    }
+  ],
+  "claim_boundary": "原创范围指本轮具体国内 DOI/表内字段对应、源组句、图表交叉和公开复算。零匹配为有限快照，不代表所有平台、未索引内容或发表史。"
+}
