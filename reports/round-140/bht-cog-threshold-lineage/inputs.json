@@ -1,0 +1,318 @@
+{
+  "tsai2018": {
+    "doi": "10.1371/journal.pone.0196214",
+    "enrolled": 867,
+    "excluded": 54,
+    "group_n": {
+      "CN": 166,
+      "MCI": 225,
+      "dementia": 422
+    },
+    "education_cut": [
+      "<6",
+      "≥6"
+    ],
+    "cog_subscore_max": [
+      4,
+      5,
+      2,
+      5
+    ],
+    "cog_cutoff_strict_low_positive": 10,
+    "reported_full_dementia_vs_cn_rates_percent": [
+      "91.5",
+      "87.3",
+      "94.8",
+      "80.1"
+    ],
+    "reported_full_dementia_vs_mci_rates_percent": [
+      "91.5",
+      "64.9",
+      "83.0",
+      "80.2"
+    ],
+    "reported_combined_risk_cog_dementia_vs_cn_pct": [
+      "90.8",
+      "92.2",
+      "96.7",
+      "79.7"
+    ],
+    "risk_high_cn": 89,
+    "risk_low_mci": 8,
+    "risk_low_dementia": 4,
+    "risk_rule_Se_pct": "98.1",
+    "risk_rule_Sp_pct": "44",
+    "cdt_incomplete_all": 319,
+    "cdt_incomplete_all_pct": "39.2",
+    "cdt_incomplete_cn": 30,
+    "cdt_incomplete_cn_pct": "20.5",
+    "cdt_incomplete_low_edu_cn": 12,
+    "low_edu_cn": 20
+  },
+  "loi2020": {
+    "doi": "10.4103/TPSY.TPSY_40_20",
+    "total_score_cap": 23,
+    "n": {
+      "all": {
+        "CN": 205,
+        "MCI": 99,
+        "dementia": 72
+      },
+      "educ_le_6": {
+        "CN": 28,
+        "MCI": 42,
+        "dementia": 28
+      },
+      "educ_gt_6": {
+        "CN": 177,
+        "MCI": 57,
+        "dementia": 44
+      }
+    },
+    "mci_mean": "14.8",
+    "mci_sd": "2.8",
+    "table3_bht7_mci_vs_dementia": {
+      "cutoff": "≤12",
+      "AUC": "0.889",
+      "rates": [
+        "0.90",
+        "0.81",
+        "0.86",
+        "0.85"
+      ]
+    },
+    "table3_mmse_mci_vs_dementia": {
+      "cutoff": "≥25",
+      "AUC": "0.869",
+      "rates": [
+        "0.66",
+        "0.93",
+        "0.93",
+        "0.66"
+      ]
+    },
+    "table3_moca_mci_vs_dementia": {
+      "cutoff": "≥18",
+      "AUC": "0.891",
+      "rates": [
+        "0.88",
+        "0.76",
+        "0.84",
+        "0.82"
+      ]
+    },
+    "table4_bht7_mci_vs_dementia_le6": {
+      "cutoff": "≥12",
+      "AUC": "0.932",
+      "rates": [
+        "0.86",
+        "0.93",
+        "0.95",
+        "0.81"
+      ]
+    },
+    "table4_bht7_mci_vs_dementia_gt6": {
+      "cutoff": "≥13",
+      "AUC": "0.878",
+      "rates": [
+        "0.88",
+        "0.80",
+        "0.85",
+        "0.83"
+      ]
+    },
+    "table3_bht7_dementia_vs_cn": {
+      "cutoff": "≤13",
+      "AUC": "0.983",
+      "rates": [
+        "0.88",
+        "0.99",
+        "0.97",
+        "0.96"
+      ]
+    },
+    "table3_bht7_mci_vs_cn": {
+      "cutoff": "≤17",
+      "AUC": "0.881",
+      "rates": [
+        "0.86",
+        "0.76",
+        "0.63",
+        "0.92"
+      ]
+    }
+  },
+  "implementation": {
+    "uscf_ACCT_AD_instruction": {
+      "with_clock_printed_max": 12,
+      "without_clock_printed_max": 10,
+      "with_clock_boundary": "11/12",
+      "without_clock_boundary": "9/10",
+      "cited_source_pmid": "29694392"
+    },
+    "tainan_mohw_case_implementation": {
+      "printed_scale_max": 16,
+      "printed_boundary": "9/10",
+      "printed_referral_rule_strict_lt": 9,
+      "printed_tool_version": 2016
+    }
+  },
+  "rates_field_order": [
+    "sensitivity",
+    "specificity",
+    "PPV",
+    "NPV"
+  ],
+  "extended_bht2025": {
+    "doi": "10.1016/j.inpsyc.2025.100077",
+    "n": {
+      "CN": 402,
+      "MCI": 317,
+      "dementia": 371
+    },
+    "table4_fields": [
+      "score_stratum",
+      "control_count",
+      "MCI_count",
+      "printed_LR",
+      "printed_posttest_probability_pct"
+    ],
+    "table4_MCI_vs_CN": {
+      "BHT-7": [
+        [
+          "0–13",
+          9,
+          102,
+          "14.37",
+          "92.89"
+        ],
+        [
+          "14–15",
+          26,
+          72,
+          "3.51",
+          "73.47"
+        ],
+        [
+          "16–17",
+          69,
+          85,
+          "1.56",
+          "55.20"
+        ],
+        [
+          "18–19",
+          139,
+          43,
+          "0.39",
+          "23.63"
+        ],
+        [
+          "20–23",
+          159,
+          15,
+          "0.12",
+          "8.62"
+        ]
+      ],
+      "MMSE": [
+        [
+          "0–22",
+          5,
+          57,
+          "14.46",
+          "91.94"
+        ],
+        [
+          "23–25",
+          30,
+          98,
+          "4.14",
+          "76.56"
+        ],
+        [
+          "26–27",
+          91,
+          97,
+          "1.35",
+          "51.60"
+        ],
+        [
+          "28–30",
+          276,
+          65,
+          "0.30",
+          "19.06"
+        ]
+      ],
+      "MoCA": [
+        [
+          "0–19",
+          8,
+          83,
+          "13.16",
+          "91.21"
+        ],
+        [
+          "20–22",
+          28,
+          83,
+          "3.67",
+          "74.31"
+        ],
+        [
+          "23–25",
+          93,
+          96,
+          "1.31",
+          "50.79"
+        ],
+        [
+          "26–27",
+          121,
+          43,
+          "0.45",
+          "26.22"
+        ],
+        [
+          "28–30",
+          152,
+          14,
+          "0.12",
+          "8.43"
+        ]
+      ]
+    },
+    "table2_MCI_vs_CN": {
+      "BHT-7": {
+        "positive_at_or_below": 17,
+        "Se_Sp_PPV_NPV": [
+          "0.82",
+          "0.74",
+          "0.71",
+          "0.83"
+        ]
+      },
+      "MMSE": {
+        "positive_at_or_below": 27,
+        "Se_Sp_PPV_NPV": [
+          "0.80",
+          "0.68",
+          "0.67",
+          "0.81"
+        ]
+      },
+      "MoCA": {
+        "positive_at_or_below": 25,
+        "Se_Sp_PPV_NPV": [
+          "0.82",
+          "0.68",
+          "0.67",
+          "0.83"
+        ]
+      }
+    },
+    "pretest_probability_printed": "0.441",
+    "recruitment_window": "2017-11 to 2020-02"
+  }
+}
