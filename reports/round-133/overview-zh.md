@@ -8,6 +8,7 @@
 | [卵巢支持–间质细胞瘤分期转引](ovarian-slct-stage-citation-chain/report-zh.md) | 原协和IC复发在Gouy表列为IA；根治复发3/5/6%与80例化疗分母复核。 |
 | [胰腺癌术前随机试验证据](pancreatic-neoadjuvant-rct-provenance/report-zh.md) | 核查ESPAC5药物组、NUPAT‑01随机分组与R0、PREOPANC及NEONAX发表数字。 |
 | [颅底脊索瘤与软骨肉瘤MRI](skull-base-mri-validation/report-zh.md) | 摘要87%，图2C为36/39；表1骨纤维间隔检验与图3净收益复核。 |
+| [皮肤鳞癌免疫治疗证据](cscc-immunotherapy-evidence/report-zh.md) | 区分KEYNOTE‑629两次FDA批准人群、EMPOWER分母、头颈黏膜适应证及C‑POST终点。 |
 
 ## 证据边界
 
