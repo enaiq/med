@@ -9,6 +9,7 @@
 | [骶骨脊索瘤：条件生存与功能评分](sacral-chordoma-conditional-survival/report-zh.md) | 同一曲线的9年上界低于10年下界；泌尿域的满分计数另限制标准差。 |
 | [中文 3MS：腹膜透析验证的 ROC 分母](3ms-peritoneal-dialysis-roc-denominators/report-zh.md) | 两域的相邻阈值要求更大分母；另核特异度点值、区间与下游标签。 |
 | [脑静脉血栓：前瞻外验与固定阈值](cvst-fixed-threshold-subgroup-audit/report-zh.md) | 山西外验四格在固定阈值的整数与加权恒等式下分离；另核组级汇总。 |
+| [右半结肠癌 RELARC：设计、终点与分母](rel-arc-colon-design-endpoint-lineage/report-zh.md) | 同一综述表把三种非随机设计写成随机；另核 RELARC 的 DFS 及人数口径。 |
 
 ## 证据边界
 
