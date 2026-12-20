@@ -8,6 +8,7 @@
 | [单侧震颤后续诊断的配对与分母](unilateral-tremor-paired-diagnostic-followup-audit/report-zh.md) | κ 与精确 P 匹配35人确诊层；同原刊超声阳性分别合计29与36。 |
 | [乳腺导管原位癌放疗随机证据](dcis-radiotherapy-population-lineage/report-zh.md) | 3,729人为两随机臂总数；UK/ANZ两列的1,030人中，555人属内分泌治疗层。 |
 | [喉癌甲状软骨诊断的外验预测值](laryngeal-cartilage-diagnostic-evidence/report-zh.md) | 两名读者共有三格预测值与四格复算不同；读者2的 AUC .715 低于区间下限 .790。 |
+| [膀胱癌 KEYNOTE‑057 与 S1605 源文](keynote057-s1605-nmibc-lineage/report-zh.md) | 6月点值和区间分属 S1605 两版；KEYNOTE‑057 另有进展观察和病理时间口径。 |
 
 ## 证据边界
 

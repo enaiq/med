@@ -1,0 +1,287 @@
+{
+  "schema": "adult-group-publication-audit-v1",
+  "audit_date_utc": "2026-12-20",
+  "trials": {
+    "primary": {
+      "name": "KEYNOTE-057",
+      "registry": "NCT02625961",
+      "cohorts": [
+        "A: CIS with or without papillary lesions",
+        "B: papillary without CIS"
+      ]
+    },
+    "independent_comparison": {
+      "name": "SWOG S1605",
+      "registry": "NCT02844816",
+      "cohorts": [
+        "CIS with or without papillary lesions",
+        "Ta/T1 without CIS"
+      ]
+    }
+  },
+  "dedup": {
+    "repository": "enaiq/med",
+    "review_ref": "review/med-audits",
+    "commit": "7d84ddb8efa4835041fb68f0cdab4189998838ee0037b3da51884ad5eb16ef4d",
+    "recursive_paths": 8589,
+    "truncated": false,
+    "reviewed_main_reports": {
+      "reports/round-65/nmibc-resection-evidence/report-zh.md": "repeat resection, not KEYNOTE-057 or S1605",
+      "reports/round-78/bc2001-bladder-preservation/report-zh.md": "BC2001, uses the same 2024 China consensus for distinct radiotherapy and quality-of-life fields",
+      "reports/round-131/fgfr-urothelial-fort1-thor/report-zh.md": "advanced urothelial, other trials",
+      "reports/round-144/nmibc-recurrence-evidence-lineage/report-zh.md": "NIMBUS and recurrence, not the two audited trial numbers",
+      "reports/round-164/bladder-blue-light-evidence/report-zh.md": "blue-light diagnostics, not the two systemic monotherapy trials",
+      "reports/round-164/trophy-tropics-urothelial-evidence-lineage/report-zh.md": "other trials, advanced-stage urothelial carcinoma"
+    }
+  },
+  "sources": {
+    "chinese_first": {
+      "name": "高危非肌层浸润性膀胱癌治疗的现状与展望",
+      "doi": "10.16016/j.1000-5404.202106156",
+      "url": "https://aammt.tmmu.edu.cn/Upload/rhtml/202106156.htm",
+      "locator": "official pre-gate public publisher index, adjacent paragraphs KEYNOTE-057 [7] and SWOG1605 [8]",
+      "access": "visible prior to attempted direct failure; no further access or corresponding routes"
+    },
+    "chinese_second": {
+      "name": "杨海宏等，非肌层浸润性膀胱癌术后药物灌注治疗的研究进展",
+      "doi": "10.3969/j.issn.0253-9802.2023.09.004",
+      "url": "https://www.xinyixue.cn/cn/article/id/3862",
+      "locator": "新医学 2023;54(9):629–633, printed p632 §三.2 and p633 reference [28]; normal official print preview shows Chinese original words"
+    },
+    "chinese_control": {
+      "name": "膀胱癌保膀胱治疗多学科诊治协作专家共识（2024版）",
+      "doi": "10.3760/cma.j.cn112152-20240602-00231",
+      "url": "https://bighealth.fudan.edu.cn/_upload/article/files/9b/70/23c228854511a4b9440f5378b281/c940e38d-e996-4a6d-a317-2c10d4826b9b.pdf",
+      "locator": "中华肿瘤杂志 printed p1148 §2 and reference [108] p1155, institution-hosted official print"
+    },
+    "kn_early": {
+      "name": "Balar et al., ASCO 2019 oral abstract 350",
+      "doi": "10.1200/JCO.2019.37.7_suppl.350",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2019.37.7_suppl.350",
+      "locator": "Results"
+    },
+    "kn_a": {
+      "name": "Balar et al., Lancet Oncology KEYNOTE-057 cohort A, official abstract",
+      "doi": "10.1016/S1470-2045(21)00147-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34051177/",
+      "locator": "Methods, Findings; 2021, 22(7):919–930"
+    },
+    "kn_b": {
+      "name": "Necchi et al., Lancet Oncology KEYNOTE-057 cohort B, official abstract",
+      "doi": "10.1016/S1470-2045(24)00178-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38740030/",
+      "locator": "Background, Methods, Findings; data lock 2022-10-20"
+    },
+    "odac": {
+      "name": "FDA CDER ODAC Draft Questions, sBLA 125514/066",
+      "url": "https://www.fda.gov/media/133535/download",
+      "locator": "December 17, 2019, printed p1 efficacy, p2 safety section prior-to-cystectomy time window"
+    },
+    "fda": {
+      "name": "Drugs@FDA BLA125514, 2020-01-08 S-066",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125514",
+      "locator": "Jan 2020 label §1 and printed p74, Table 47; dates and approval population not generalized to cohort B"
+    },
+    "tga": {
+      "name": "AusPAR Keytruda PM-2020-01294-1-4, Final 8 June 2023",
+      "url": "https://www.tga.gov.au/resources/auspar/auspar-keytruda-0",
+      "locator": "printed pp25–27, Tables 7–9 and May 2020 update"
+    },
+    "s1605_2020": {
+      "name": "Black et al., ASCO 2020 original abstract 5022",
+      "doi": "10.1200/JCO.2020.38.15_suppl.5022",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2020.38.15_suppl.5022",
+      "locator": "Methods and Results"
+    },
+    "s1605_final": {
+      "name": "Black et al., European Urology 2023 original article",
+      "doi": "10.1016/j.eururo.2023.08.004",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869634/",
+      "locator": "NLM publicly deposited author manuscript, §§3.1–3.4; Table 3 for exclusive safety strata"
+    },
+    "icer": {
+      "name": "ICER 2020 published final evidence report on NMIBC",
+      "url": "https://icer.org/wp-content/uploads/2020/08/Bladder-Cancer_Evidence-Report_111620.pdf",
+      "locator": "Executive Summary, Pembrolizumab, adjacent text to Figure ES3; public estimates at 12 and 15 months just prior examples, image not accessed"
+    },
+    "sitc": {
+      "name": "SITC clinical guideline on urothelial cancer immunotherapy, published 2021",
+      "doi": "10.1136/jitc-2021-002552",
+      "url": "https://jitc.bmj.com/content/9/7/e002552",
+      "locator": "KEYNOTE-057 section, explicit two clocks for duration post response and landmark since treatment"
+    },
+    "kn_a_correction": {
+      "doi": "10.1016/S1470-2045(21)00414-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34339650/",
+      "locator": "formal erratum, Lancet Oncology 2021;22:e347. Full publisher route failed; correction scope not assumed"
+    }
+  },
+  "clinical_aggregates": {
+    "chinese_first": {
+      "s1605_cis_printed_population": 75,
+      "s1605_cr3_percent": "41.1",
+      "s1605_cr3_ci95": [
+        "29.7",
+        "53.2"
+      ],
+      "s1605_cr6_percent": "27",
+      "s1605_cr6_ci95": [
+        "16.5",
+        "37.6"
+      ],
+      "kn_cystectomy_group": 36,
+      "kn_postoperative_mibc_n": 3,
+      "kn_postoperative_mibc_pct": "8.4",
+      "kn_15mo_observed_pct": 19
+    },
+    "chinese_second": {
+      "kn_a_printed_total": 96,
+      "kn_a_median_follow_up_months": "36.4",
+      "kn_a_cr3": 39,
+      "reported_zero_muscle_invasive_or_distant_progression": 0,
+      "time_window_language_present": false,
+      "approval_summary_omits_cis_and_surgical_eligibility": true
+    },
+    "kn_2019_asco": {
+      "enrolled": 103,
+      "responders": 40,
+      "ongoing_responders_at_last_followup": 29,
+      "median_followup_months": "14.0"
+    },
+    "kn_2019_odac": {
+      "data_lock": "2019-09-24",
+      "treated": 102,
+      "eligible": 97,
+      "initial_responders": 40,
+      "responders_at_least_1y": 19,
+      "printed_percent_of_responders": 48,
+      "printed_percent_all_treated": 20,
+      "subsequent_cystectomies": 38,
+      "muscle_invasive_on_subsequent_surgery": 3,
+      "preoperative_progression_to_muscle_invasive_or_extravesical": 0
+    },
+    "kn_lancet_a": {
+      "screened": 334,
+      "ineligible": 186,
+      "assigned_b_during_a_screened_period": 47,
+      "enrolled_a_and_safety": 101,
+      "a_efficacy_exclusions": 5,
+      "a_efficacy_analyzed": 96,
+      "three_month_cr": 39,
+      "cr_ci95": [
+        "30.7",
+        "51.1"
+      ],
+      "median_follow_up_months": "36.4"
+    },
+    "kn_fda_label": {
+      "efficacy_population": 96,
+      "cr_population": 39,
+      "response_duration_12mo_count": 18,
+      "response_duration_12mo_percent": 46,
+      "median_duration_months": "16.2"
+    },
+    "kn_lancet_b": {
+      "data_lock": "2022-10-20",
+      "enrolled": 132,
+      "dfs12_months_percent": "43.5",
+      "dfs12_ci95": [
+        "34.9",
+        "51.9"
+      ]
+    },
+    "tga_distinct_cuts": [
+      {
+        "date": "2019-02-20",
+        "n": 102,
+        "cr": 42,
+        "dor_median_months": "13.5"
+      },
+      {
+        "date": "2019-05-24",
+        "n": 102,
+        "cr": 42,
+        "dor_median_months": "16.2"
+      },
+      {
+        "date": "2019-09-24",
+        "n": 96,
+        "cr": 39,
+        "dor_median_months": "16.2"
+      },
+      {
+        "date": "2020-05-25",
+        "n": 139,
+        "cr": 51,
+        "sensitivity_n": 134
+      }
+    ],
+    "s1605_early": {
+      "cis_enrolled": 75,
+      "cis_evaluable": 73,
+      "cr3": 30,
+      "cr3_ci95_one_decimal": [
+        "29.7",
+        "53.2"
+      ],
+      "cr6": 19,
+      "cr6_ci95_one_decimal": [
+        "16.5",
+        "37.6"
+      ]
+    },
+    "s1605_final": {
+      "overall_enrolled": 172,
+      "safety": 166,
+      "efficacy": 129,
+      "efficacy_cis": 74,
+      "efficacy_non_cis": 55,
+      "cr3_cis": 32,
+      "cr6_cis": 20,
+      "cr6_ci_in_print": [
+        17,
+        38
+      ],
+      "safety_strata": [
+        96,
+        70
+      ],
+      "table_3_rows": {
+        "any_grade_any_cause": [
+          93,
+          69,
+          162
+        ],
+        "grade_3_to_4_any_cause": [
+          36,
+          26,
+          57
+        ],
+        "grade_3_to_4_treatment_related": [
+          13,
+          10,
+          23
+        ]
+      }
+    }
+  },
+  "search_boundary": {
+    "public_exact_queries": [
+      "NCT02625961",
+      "NCT02844816",
+      "10.16016/j.1000-5404.202106156",
+      "10.3969/j.issn.0253-9802.2023.09.004",
+      "10.1016/j.eururo.2023.08.004",
+      "S1605 27/26 16.5 to 37.6",
+      "S1605 Table 3 36 26 57 62"
+    ],
+    "public_indexes": [
+      "Blacklight public search index",
+      "Metascience Observatory public search index",
+      "PubPeer",
+      "Retraction Watch",
+      "Publisher and PubMed correction metadata"
+    ],
+    "already_public_facts": "KEYNOTE-057 A erratum and correspondence exist; ICER and SITC 12/15 month clocks in earlier publications. No exhaustive original assurance."
+  }
+}
