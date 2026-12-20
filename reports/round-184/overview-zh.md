@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文版ABS：球形检验与KMO](chinese-abs-bartlett-kmo-evidence/report-zh.md) | 香港原刊同列0.78和P＜.001；普通45自由度下0.78的右尾接近1，另有同矩阵特征值条件界。 |
+| [MARIPOSA：脑转移史和总生存](mariposa-brain-history-os-lineage/report-zh.md) | 指南所列区间对应无脑转移史组的全身PFS；另一国内原刊将期中OS写作显著，终末估计另列。 |
 
 ## 证据边界
 

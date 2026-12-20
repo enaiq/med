@@ -1,0 +1,244 @@
+{
+  "schema": "med.aggregate.trial-estimand-citation-lineage.v1",
+  "round": 184,
+  "audit_date_utc": "2026-12-20",
+  "trial": {
+    "id": "NCT04487080",
+    "name": "MARIPOSA",
+    "population": "previously untreated advanced EGFR-mutated NSCLC",
+    "randomized_order": [
+      "amivantamab plus lazertinib",
+      "osimertinib",
+      "lazertinib"
+    ],
+    "n": [
+      429,
+      429,
+      216
+    ],
+    "primary_comparison_indices": [
+      0,
+      1
+    ]
+  },
+  "sources": {
+    "china_brain": {
+      "doi": "10.3779/j.issn.1009-3419.2024.102.42",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39763097/",
+      "where": "《中国肺癌杂志》2025;28(1):1–21，印6，脑转移系统治疗，EGFR段引[21]。正式刊本已现公开原生索引；后续PMC入口验证门已停止。"
+    },
+    "china_annual": {
+      "doi": "10.3760/cma.j.cn112137-20250211-00305",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112137-20250211-00305",
+      "where": "《中华医学杂志》2025;105(22):1855–1863，《非小细胞肺癌治疗年度进展2024》一线治疗MARIPOSA后引[19]；原站另有文章号1540849。"
+    },
+    "early": {
+      "doi": "10.1056/NEJMoa2403614",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2403614",
+      "where": "NEJM 2024;391:1486–1498，首报正式摘要 Methods/Results，PFS与计划期中OS。"
+    },
+    "early_esmo": {
+      "url": "https://www.esmo.org/insights-by-esmo/all-news/amivantamab-combination-therapies-emerge-as-new-options-for-egfr-mutated-advanced-nsclc",
+      "where": "ESMO官方2023会报LBA14同一次首析，明确早期OS P=.11。"
+    },
+    "brain_support": {
+      "doi": "10.1016/j.annonc.2024.05.541",
+      "url": "https://doi.org/10.1016/j.annonc.2024.05.541",
+      "where": "Annals of Oncology正式高风险二次分析，先前公开索引引言复列有脑转移史全身PFS；全文后续不可取，已停止。"
+    },
+    "sponsor": {
+      "url": "https://www.jnjmedicalconnect.com/products/rybrevant/medical-content/rybrevant-use-in-central-nervous-system-cns-metastases",
+      "where": "正式申办方医学信息，MARIPOSA: Efficacy Outcomes by Brain Metastases Status，以及 Intracranial Outcomes in Patients with a History of Brain Metastases 两张公开文字表，线位109–142与146–169，脚注标估计层。"
+    },
+    "sponsor_p_original": {
+      "url": "https://patents.google.com/patent/CN121194785A/en",
+      "where": "申请方公开著录CN121194785A，正常公开索引MARIPOSA结果段，27.5/19.9的无史P=.005；只采用这一临床聚合句，非主试验发表源、非研究操作出处。"
+    },
+    "final": {
+      "doi": "10.1056/NEJMoa2503001",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2503001",
+      "where": "NEJM 2025;393:1681–1693，终末OS正式原摘要，首次上线2025-09；原试验第三臂未参加该主要OS比较。"
+    },
+    "final_conf": {
+      "url": "https://www.jto.org/article/S1556-0864(25)00199-6/fulltext",
+      "where": "JTO 20 Suppl 1: S6–S8 正式 ELCC 4O 早会报，与NEJM九月终刊区别文字精度。"
+    },
+    "registry": {
+      "url": "https://clinicaltrials.gov/study/NCT04487080",
+      "where": "正式登记标识；与后线MARIPOSA-2不同。"
+    }
+  },
+  "public_values": {
+    "early_cut": "2023-08-11",
+    "early_median_followup_months": 22,
+    "global_pfs": {
+      "n": [
+        429,
+        429
+      ],
+      "events": [
+        192,
+        252
+      ],
+      "med": [
+        23.7,
+        16.6
+      ],
+      "hr": 0.7,
+      "ci": [
+        0.58,
+        0.85
+      ],
+      "p_less_than": 0.001
+    },
+    "whole_body_pfs_with_brain_history": {
+      "n": [
+        178,
+        172
+      ],
+      "events": [
+        94,
+        111
+      ],
+      "med": [
+        18.3,
+        13
+      ],
+      "hr": 0.69,
+      "ci": [
+        0.53,
+        0.92
+      ]
+    },
+    "whole_body_pfs_without_brain_history": {
+      "n": [
+        251,
+        257
+      ],
+      "events": [
+        98,
+        141
+      ],
+      "med": [
+        27.5,
+        19.9
+      ],
+      "hr": 0.69,
+      "ci": [
+        0.53,
+        0.89
+      ],
+      "p_reported_by_sponsor": 0.005
+    },
+    "cn_brain_statement": {
+      "assigned_group": "brain metastases patients",
+      "hr": 0.69,
+      "ci": [
+        0.53,
+        0.89
+      ],
+      "p": 0.005,
+      "risk_reduction_pct": 31
+    },
+    "cn_annual_os_statement": {
+      "assigned_test_wording": "证实OS的显著获益",
+      "hr": 0.8,
+      "ci": [
+        0.61,
+        1.05
+      ],
+      "reference_number": 19
+    },
+    "interim_os": {
+      "hr": 0.8,
+      "ci": [
+        0.61,
+        1.05
+      ],
+      "p_esmo": 0.11
+    },
+    "final_cut": "2024-12-04",
+    "final_median_followup_months": 37.8,
+    "final_os": {
+      "med": [
+        null,
+        36.7
+      ],
+      "hr": 0.75,
+      "ci": [
+        0.61,
+        0.92
+      ],
+      "p": 0.005,
+      "alpha_two_sided": 0.0484,
+      "km36": [
+        60,
+        51
+      ]
+    },
+    "final_os_by_history": {
+      "with_history": {
+        "n": [
+          178,
+          173
+        ],
+        "hr": 0.67,
+        "ci": [
+          0.5,
+          0.9
+        ]
+      },
+      "without_history": {
+        "n": [
+          251,
+          256
+        ],
+        "hr": 0.82,
+        "ci": [
+          0.62,
+          1.08
+        ]
+      }
+    },
+    "final_icpfs_history": {
+      "n": [
+        178,
+        173
+      ],
+      "med": [
+        25.4,
+        22.2
+      ],
+      "hr": 0.79,
+      "ci": [
+        0.61,
+        1.02
+      ],
+      "km36": [
+        36,
+        18
+      ]
+    }
+  },
+  "dedup": {
+    "pin": "71b241aff3bba6e825ba927dc11edc475d0c099c44d6a6cc060cb94b59f5e71b",
+    "paths": 8384,
+    "tree_truncated": false,
+    "repo_read": [
+      "reports/round-104/brain-metastases-measurement/report-zh.md",
+      "reports/round-111/adriatic-safety-pci/report-zh.md",
+      "reports/round-116/papillon-ex20-evidence-lineage/report-zh.md",
+      "reports/round-142/sachi-savannah-met-biomarker-lineage/",
+      "reports/round-165/overview-zh.md",
+      "reports/round-170/r-alps-stage-comparator-lineage/report-zh.md"
+    ],
+    "queries": [
+      "NCT04487080 + both NEJM DOIs + PubPeer correction Blacklight Metascience Observatory",
+      "10.3779/j.issn.1009-3419.2024.102.42 + MARIPOSA .53 .89 .005 更正",
+      "非小细胞肺癌治疗年度进展2024 + MARIPOSA 0.80 .61 1.05 显著",
+      "MARIPOSA 0.69 .53 .89 0.005 and without brain metastases"
+    ],
+    "prior": "原作者和申办方已公布两个亚组并区分随访；ESMO 2023早期OS原有P=.11，既往中文学术报道已给P=.11。本轮核的是两部国内指定刊物的贴法，不主张原统计或其正确版本首次公开。",
+    "access": "PMC中国指南直接访问出现reCAPTCHA、Annals高风险稿后续全页未取得；已停同源等效，原稿定位保留此前正常公开索引的原生文字。严格排除所有未验证个体或操作数据。"
+  }
+}
