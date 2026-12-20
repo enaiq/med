@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [结肠髓样癌的登记对照与国内引用](colorectal-medullary-registry-and-citation-audit/report-zh.md) | 两个对照相对生存点低于同行区间，另一分期表所列分组与刊分母差6。 |
+| [涎腺腺样囊性癌的生存时点与分母](salivary-adenoid-cystic-survival-time-audit/report-zh.md) | 在同起点等条件下，武汉死亡时点与生存比例分离；广州分期百分比重现构成率。 |
+| [晚期肾癌早期随机试验来源](advanced-rcc-targeted-trial-lineage/report-zh.md) | AXIS 比较方向、ARCC 期别与两项独立试验的对照名称可由原刊核对。 |
 
 ## 证据边界
 
