@@ -1,0 +1,71 @@
+{
+  "scope": "R100 GIST 术后 IMADGIST 及晚期 INTRIGUE 正式证据传播",
+  "checked_utc_date": "2026-12-20",
+  "arm_order": {
+    "imadgist_counts": ["interruption_3_total_years", "maintenance_6_total_years"],
+    "intrigue": ["ripretinib", "sunitinib"]
+  },
+  "sources": {
+    "cn_consensus": {
+      "doi": "10.19538/j.cjps.issn1005-2208.2026.07.02",
+      "url": "https://www.zgsyz.com/zgsywk/CN/abstract/article/1005-2208/48344",
+      "locators": {"9.1": ["29: 10.1001/jama.2012.347", "30: 10.1016/S0140-6736(09)60598-6", "31: 10.1016/j.annonc.2024.08.2343"], "9.2": ["36: 10.1200/JCO.22.00294"]}
+    },
+    "imadgist_paper": {
+      "doi": "10.1016/j.annonc.2024.08.2343",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0923753424039243",
+      "locators": ["Abstract Results", "Material and methods: Patients, Endpoints, Statistics", "Results: Patient accrual and characteristics, Table 1, Primary endpoint and Fig 2A/B/C, Secondary endpoints, Table 2", "Discussion, HR comparison with SSGXVIII"]
+    },
+    "imadgist_fig2ab": {"file": "imadgist-gr2ab.jpg", "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0923753424039243-gr2ab_lrg.jpg", "sha256": "e0693a7738a4c875b9b25bfe50ab12d8da7473b3057e709912a849510f27f454"},
+    "imadgist_fig2cd": {"file": "imadgist-gr2cd.jpg", "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0923753424039243-gr2cd_lrg.jpg", "sha256": "7f1c26716e19b011f2668a6f1192613822e1a69fbed699407a659f3c82c34e45"},
+    "imadgist_fig3ab": {"file": "imadgist-gr3ab.jpg", "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0923753424039243-gr3ab_lrg.jpg", "sha256": "b1e56c17bb8d91a6a2a06b8825139b598b3ef5dba7a116f0124fa9822f14b9db"},
+    "imadgist_trial": {"file": "ct-NCT02260505.json", "url": "https://clinicaltrials.gov/api/v2/studies/NCT02260505", "sha256": "da21c6694ac36deeac30c4b51f290c90ef10155ada2914c52de22b8aa7c4b15a"},
+    "imadgist_editorial_repetition": {"url": "https://www.annalsofoncology.org/article/S0923-7534(24)04019-5/fulltext", "locator": "Akkus et al. Duration of adjuvant imatinib treatment in GIST at high risk of relapse"},
+    "intrigue_primary": {"doi": "10.1200/JCO.22.00294", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9746771/", "locators": ["Statistical Analysis: hierarchical sequence", "Efficacy and Fig 2; Safety and Table 2"]},
+    "intrigue_trial": {"file": "ct-NCT03673501.json", "url": "https://clinicaltrials.gov/api/v2/studies/NCT03673501", "sha256": "34fc63cac30d7212b642896792f1e8437f58cd64af1f2f333aafdde052cf22be"},
+    "intrigue_sap": {"file": "intrigue-sap.pdf", "url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT03673501/SAP_001.pdf", "locator": "25 August 2021; PDF pages 23–24, internal pp22–23 §8.5", "sha256": "a2dd29db0c0ca9445fb9ade24582dad076dabc18e200b4c96cadc124db0e3158"},
+    "intrigue_ctdna": {"doi": "10.1038/s41591-023-02734-5", "file": "intrigue-ctdna.pdf", "url": "https://www.nature.com/articles/s41591-023-02734-5.pdf", "locator": "printed pp501–502 Fig.3 and Fig.4, Extended Data Table 1", "sha256": "868f7391a1f7f831002cc913a115e1e209bad1903192e41c74a8ff86e2955282"},
+    "intrigue_final": {"doi": "10.1200/JCO-24-02818", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12225728/", "locator": "Figure 1 and final OS Results"},
+    "insight_trial": {"file": "ct-NCT05734105.json", "url": "https://clinicaltrials.gov/api/v2/studies/NCT05734105", "sha256": "e7f10359005212fd58cd2998e248cf0b7f2f291ba55346bd0c7abd7a7e855519"},
+    "china_bridge": {"doi": "10.1200/JCO.2023.41.4_suppl.803", "url": "https://ascopubs.org/doi/10.1200/JCO.2023.41.4_suppl.803", "nct": "NCT04633122"},
+    "z9001_primary": {"doi": "10.1016/S0140-6736(09)60598-6", "file": "z9001-2009.pdf", "url": "https://llusurgonc.org/images/DOWNLOADS/SENTINEL_ARTICLE/GIST/ACOSOG-Z9001-Adjuvant-imatinib-1-year-Lancet-2009.pdf", "sha256": "c17fd6ef6f9cbe4aa38a84665d29e758871c5ba7f78f5e2ec1053a2496e4083a"},
+    "ssg_protocol": {"file": "ssg-2009-protocol.pdf", "url": "https://www.ssg-org.net/wp-content/uploads/2011/05/SSG-XVIII-April2009.pdf", "sha256": "a83e3b9656f025fb5d3588dba212b5594d0ed5994d25e18110f2fc58595502ed"},
+    "ssg_decade": {"doi": "10.1001/jamaoncol.2020.2091", "url": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2766796"}
+  },
+  "imadgist": {
+    "median_followup_from_randomization_months": 55,
+    "abstract": {"hr": "0.40", "ci": ["0.20", "0.69"], "p": "0.0008"},
+    "results_text": {"hr": "0.40", "ci": ["0.19", "0.80"], "p": "0.008"},
+    "figure_2a": {"hr": "0.40", "ci": ["0.20", "0.81"], "p": "0.0083", "events": [28, 15], "n": [65, 71], "km_at_36_months": [0.55, 0.87], "at_risk_36": [27, 42]},
+    "figure_2b_risk_35_to_70_pct": {"events": [8, 1], "n": [21, 31], "at_risk_36": [9, 18]},
+    "figure_2c_risk_above_70_pct": {"events": [20, 14], "n": [37, 34], "at_risk_36": [12, 18]},
+    "discussion": {"hr": "0.40", "ci": ["0.20", "0.81"]},
+    "table_1_central_recalc_below_35_pct": [7, 6],
+    "table_2_muscle_spasm": [14, 36],
+    "overall_deaths": [4, 3]
+  },
+  "intrigue": {
+    "initial_dco": "2021-09-01",
+    "final_os_dco": "2023-03-15",
+    "all_itt": {"n": [226, 227], "pfs_hr": "1.05", "pfs_ci": ["0.82", "1.33"], "pfs_p": "0.7153", "final_os_events": 211, "final_os_hr_ci": [0.86, 0.65, 1.13]},
+    "exon11_itt": {"n": [163, 164], "pfs_hr": "0.88", "pfs_ci": ["0.66", "1.16"], "pfs_p": "0.3598", "orr_events": [39, 24], "orr_p_nominal": "0.0333", "final_os_events": 151, "final_os_hr_ci": [0.98, 0.71, 1.34]},
+    "safety_as_treated": {"n": [223, 221], "grade_3_4_teae": [92, 145]},
+    "ctdna_baseline": {
+      "sampled_total": 362,
+      "ctdna_found": 280,
+      "any_KIT_exon_11": {"n": [81, 76], "pfs_hr_ci": [1.00, 0.68, 1.45]},
+      "11_plus_13or14_only": {"n": [21, 20], "exclude_KIT_exons": [9, 17, 18], "pfs_hr_ci": [3.94, 1.71, 9.11], "pfs_nominal_p": "0.0005"},
+      "11_plus_17or18_only": {"n": [27, 25], "exclude_KIT_exons": [9, 13, 14], "pfs_hr_ci": [0.22, 0.11, 0.44], "pfs_nominal_p": "<0.0001"}
+    }
+  },
+  "public_prior_check": {
+    "terms": ["10.1016/j.annonc.2024.08.2343", "10.19538/j.cjps.issn1005-2208.2026.07.02", "10.1200/JCO.22.00294", "10.1038/s41591-023-02734-5", "10.1200/JCO-24-02818", "NCT02260505", "NCT03673501", "IMADGIST", "Ripretinib versus sunitinib", "10.1001/jama.2012.347", "10.1016/S0140-6736(09)60598-6"],
+    "checked_catalog_rows_and_matches": {"Blacklight_500": [500, 0], "Metascience_RNG": [418, 0], "Metascience_supplement": [26, 0]},
+    "catalogs": [
+      {"url": "https://blacklight.science/posts/papers-report-rng-data/", "archived_csv_sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d"},
+      {"url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings", "main_csv_sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf", "supplement_csv_sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82"}
+    ],
+    "search_terms": ["IMADGIST 0.0008 0.008 correction", "IMADGIST NCT02260505 PubPeer", "INTRIGUE 2026 胃肠间质瘤 共识 瑞派替尼 勘误"],
+    "known_prior": "Original 2024 ctDNA heterogeneity was disclosed by authors, and the Annals editorial repeats the abstract's P=0.0008 and CI; the audit compares primary display variants and the cited Chinese statement."
+  }
+}
