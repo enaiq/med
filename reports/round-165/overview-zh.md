@@ -9,6 +9,7 @@
 | [pT1结直肠癌淋巴结风险](t1-crc-nodal-risk-evidence/report-zh.md) | 验证集98.4%对应125/127的阴性预测值，全队列正确率58.87%；另一原刊恰三项风险8/30，三项及以上9/31。 |
 | [胰腺腺泡细胞癌分期效应量](pancreatic-acinar-stage-lineage/report-zh.md) | 复旦中山原文与表3交换I/II期两个完整效应量；国内14例论文将相同16月分别列为平均和中位。 |
 | [葡萄膜黑色素瘤的随机对照分母](uveal-tebentafusp-control-lineage/report-zh.md) | 混合随机对照的一年OS 59%在英文摘要及国内编译均写为单药；另一综述分项143而总数126。 |
+| [胃癌 ARTIST 与 CRITICS 国内转引补查](gastric-artist-critics-citation-addendum/report-zh.md) | 国内转引将900例计划当作ARTIST 2实际入组，把同一高比层两臂当作两个分层，并将ARTIST总体OS写成显著。 |
 
 ## 证据边界
 
