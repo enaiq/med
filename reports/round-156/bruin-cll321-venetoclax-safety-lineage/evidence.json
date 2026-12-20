@@ -1,0 +1,442 @@
+{
+  "audit": "R156-E5",
+  "topic": "BRUIN CLL-321: Chinese publication, global randomized report and later citations",
+  "checked_utc": "2026-12-20",
+  "source_pin": {
+    "repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "8e358efff0b8fedefdd3850925308002519b1d2cc47e9cdb35b04e5d403a6cf6",
+    "tree_entries": 7204,
+    "truncated": false
+  },
+  "sources": {
+    "CN": {
+      "title": "Yi et al., British Journal of Haematology 208(3):926–936",
+      "doi": "10.1111/bjh.70334",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/bjh.70334?af=R",
+      "location": "Summary; Methods/Study design, Assessments, Statistical analyses; Results/Baseline patient and disease characteristics, Table 1, Efficacy, Safety and Table 2 with notes b,c,d; Discussion (sentence comparing previous venetoclax); references [22]",
+      "online": "2026-01-22",
+      "cutoff": "2024-12-16"
+    },
+    "G": {
+      "title": "Sharman et al., Journal of Clinical Oncology 43(22):2538–2549",
+      "doi": "10.1200/JCO-25-00166",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO-25-00166",
+      "location": "Methods/Statistical Analysis; Results/Baseline Patient and Disease Characteristics, Table 1 and note d, Efficacy; Discussion; Appendix Table A4",
+      "online": "2025-06-06",
+      "primary_cutoff": "2023-08-29",
+      "updated_cutoff": "2024-08-29"
+    },
+    "FDA": {
+      "title": "FDA traditional approval: clinical evidence and primary PFS figures",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pirtobrutinib-chronic-lymphocytic-leukemia-and-small-lymphocytic",
+      "location": "Efficacy and Safety (randomized N, IRC-PFS, crossover and separate updated OS figures)",
+      "date": "2025-12-03"
+    },
+    "REG": {
+      "title": "ClinicalTrials.gov, BRUIN CLL-321, NCT04666038",
+      "url": "https://clinicaltrials.gov/study/NCT04666038",
+      "location": "Study Overview / Enrollment (Actual); Study Record Dates; Researcher View / Recruitment Information",
+      "last_update_observed": "2026-04-24"
+    },
+    "BR": {
+      "title": "2025 recommendations of the Brazilian Group of Chronic Lymphocytic Leukemia (ABHH), Hematology, Transfusion and Cell Therapy 47(2):103822",
+      "doi": "10.1016/j.htct.2025.103822",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12131026/",
+      "location": "p.10, paragraph continuing the subsection Non-covalent Bruton's tyrosine kinase inhibitors (338, PFS, 18-month OS and crossover)"
+    },
+    "CN_REVIEW": {
+      "title": "何金莲、李梦婷，《药物评价研究》49(6):2107–2119",
+      "doi": "10.7501/j.issn.1674-6376.2026.06.022",
+      "url": "https://www.tiprpress.com/ywpjyj/article/abstract/20260622",
+      "location": "p.2115 §3 and reference [34]; journal landing links print; cited aggregate trial provenance and timing boundary, not the BJH subgroup paper"
+    },
+    "EHA": {
+      "title": "EHA Guidelines on management of chronic lymphocytic leukemia and Richter transformation",
+      "doi": "10.1002/hem3.70403",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hem3.70403",
+      "location": "Treatment of relapsed/refractory disease, references [111,116]: rounded 50% previous venetoclax, updated median PFS"
+    },
+    "ERR1": {
+      "title": "JCO formal erratum 43(23):2658",
+      "doi": "10.1200/JCO-25-01356",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO-25-01356",
+      "location": "Correction scope: incorrect Appendix Figure A1 submitted",
+      "online": "2025-06-27"
+    },
+    "ERR2": {
+      "title": "JCO formal erratum 43(25):2841",
+      "doi": "10.1200/JCO-25-01700",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO-25-01700",
+      "location": "Correction scope: Appendix Figure A2 TTNT repeated as A1 IRC-PFS",
+      "online": "2025-07-29"
+    },
+    "CN_NOTICE": {
+      "title": "苏州工业园区科技招商中心发布的企业公告摘要",
+      "url": "https://www.sipac.gov.cn/kjzszx/xwzx/202603/ad06bb5df6bd4ec6bcd5fd16adec86a8.shtml",
+      "location": "公布同母试验更新 PFS 14.0 对 8.7、HR 0.54，以及治疗相关不良事件停药 5.2% 对21.1%；属企业口径公告摘要"
+    }
+  },
+  "global": {
+    "n_randomized": [
+      119,
+      119
+    ],
+    "control_component_randomized": {
+      "IdelaR": 82,
+      "BendaR": 37
+    },
+    "n_safety": [
+      116,
+      109
+    ],
+    "prior_bcl2_inhibitor": [
+      60,
+      62
+    ],
+    "bcl2i_other_than_venetoclax": [
+      0,
+      2
+    ],
+    "explicit_prior_venetoclax_percent": [
+      50.4,
+      50.4
+    ],
+    "pfs": {
+      "primary_total": {
+        "date": "2023-08-29",
+        "HR": 0.58,
+        "CI95": [
+          0.38,
+          0.89
+        ],
+        "p": 0.0105,
+        "median_months": [
+          11.2,
+          8.7
+        ],
+        "median_source": "FDA"
+      },
+      "updated_total": {
+        "date": "2024-08-29",
+        "HR": 0.54,
+        "CI95": [
+          0.39,
+          0.75
+        ],
+        "nominal_p": 0.0002,
+        "median_months": [
+          14,
+          8.7
+        ]
+      },
+      "updated_prior_venetoclax": {
+        "HR": 0.54,
+        "CI95": [
+          0.35,
+          0.83
+        ]
+      },
+      "updated_venetoclax_naive": {
+        "HR": 0.62,
+        "CI95": [
+          0.39,
+          1
+        ]
+      }
+    },
+    "os_updated": {
+      "HR": 1.09,
+      "CI95": [
+        0.68,
+        1.75
+      ],
+      "p": 0.7202,
+      "km18_percent": [
+        73.4,
+        70.8
+      ]
+    },
+    "crossover": {
+      "n_crossed": 50,
+      "n_investigator_progression_control": 66
+    },
+    "discontinuation": {
+      "TEAE_n": [
+        20,
+        38
+      ],
+      "TEAE_pct": [
+        17.2,
+        34.9
+      ],
+      "treatment_related_AE_n": [
+        6,
+        23
+      ],
+      "treatment_related_AE_pct": [
+        5.2,
+        21.1
+      ]
+    }
+  },
+  "chinese": {
+    "n_randomized": [
+      19,
+      21
+    ],
+    "n_safety": [
+      19,
+      15
+    ],
+    "n_from_global": 24,
+    "n_from_extension": 16,
+    "overlap_landmark": "2023-07-17",
+    "prior_venetoclax": [
+      1,
+      1
+    ],
+    "discussion_global_prior_venetoclax_approx_percent": 70,
+    "discussion_global_pfs_HR": 0.58,
+    "discussion_global_pfs_CI95": [
+      0.38,
+      0.89
+    ],
+    "pfs": {
+      "IRC_stratified": {
+        "HR": 0.281,
+        "CI95": [
+          0.07,
+          1.125
+        ],
+        "nominal_p": 0.0554,
+        "median_months": [
+          null,
+          10.64
+        ]
+      },
+      "IRC_unstratified": {
+        "HR": 0.2,
+        "CI95": [
+          0.054,
+          0.74
+        ],
+        "nominal_p": 0.0074
+      },
+      "INV_stratified": {
+        "HR": 0.183,
+        "CI95": [
+          0.037,
+          0.909
+        ],
+        "nominal_p": 0.0197
+      }
+    },
+    "efs": {
+      "HR": 0.322,
+      "CI95": [
+        0.094,
+        1.101
+      ],
+      "nominal_p": 0.0569
+    },
+    "ttnt": {
+      "HR": 0.15,
+      "CI95": [
+        0.031,
+        0.728
+      ],
+      "nominal_p": 0.0069
+    },
+    "safety_rows": [
+      {
+        "label": "Any TEAE",
+        "n": [
+          18,
+          15
+        ],
+        "pct": [
+          94.7,
+          100
+        ]
+      },
+      {
+        "label": "Any related TEAE",
+        "footnote": "b",
+        "n": [
+          17,
+          15
+        ],
+        "pct": [
+          89.5,
+          100
+        ]
+      },
+      {
+        "label": "Any maximum Grade 3 or 4 TEAE",
+        "footnote": "c",
+        "n": [
+          7,
+          13
+        ],
+        "pct": [
+          36.8,
+          86.7
+        ]
+      },
+      {
+        "label": "Any related TEAE",
+        "footnote": "b",
+        "position": "immediately below maximum Grade 3 or 4 TEAE",
+        "n": [
+          7,
+          13
+        ],
+        "pct": [
+          36.8,
+          86.7
+        ]
+      },
+      {
+        "label": "Any SAE",
+        "n": [
+          3,
+          7
+        ],
+        "pct": [
+          15.8,
+          46.7
+        ]
+      },
+      {
+        "label": "Any related SAE",
+        "footnote": "b",
+        "n": [
+          3,
+          5
+        ],
+        "pct": [
+          15.8,
+          33.3
+        ]
+      },
+      {
+        "label": "Fatal AE during study treatment or within 30 days after last dose",
+        "footnote": "d",
+        "n": [
+          0,
+          0
+        ],
+        "pct": [
+          0,
+          0
+        ]
+      }
+    ],
+    "safety_abstract_grade_at_least_3_pct": [
+      36.8,
+      93.3
+    ],
+    "baseline_rounding_rows": [
+      {
+        "label": "ECOG 0–1, pirtobrutinib",
+        "case_count": 13,
+        "denominator": 19,
+        "pct_print": 68.5
+      },
+      {
+        "label": "Rai 0–II, BendaR",
+        "case_count": 6,
+        "denominator": 21,
+        "pct_print": 28.5
+      },
+      {
+        "label": "Rai III–IV, BendaR",
+        "case_count": 14,
+        "denominator": 21,
+        "pct_print": 66.6
+      },
+      {
+        "label": "ECOG 2, pirtobrutinib",
+        "case_count": 6,
+        "denominator": 19,
+        "pct_print": 31.6
+      },
+      {
+        "label": "ECOG 0–1, BendaR",
+        "case_count": 20,
+        "denominator": 21,
+        "pct_print": 95.2
+      },
+      {
+        "label": "Rai III–IV, pirtobrutinib",
+        "case_count": 9,
+        "denominator": 19,
+        "pct_print": 47.4
+      }
+    ],
+    "orr_prl_or_better": {
+      "IRC": {
+        "pct": [
+          47.4,
+          38.1
+        ],
+        "CP95_pct": [
+          [
+            24.45,
+            71.14
+          ],
+          [
+            18.11,
+            61.56
+          ]
+        ]
+      },
+      "INV": {
+        "pct": [
+          57.9,
+          28.6
+        ],
+        "CP95_pct": [
+          [
+            33.5,
+            79.75
+          ],
+          [
+            11.28,
+            52.18
+          ]
+        ]
+      }
+    }
+  },
+  "brazilian_guideline": {
+    "reported_n_randomized": 338,
+    "reported_crossover_pct": 76,
+    "reported_prior_venetoclax_pct": 50,
+    "reported_median_pfs_months": [
+      14,
+      8.7
+    ],
+    "reported_pirtobrutinib_os18_pct": 73.4
+  },
+  "registry_n": 238,
+  "prior_checks": {
+    "exact_terms": [
+      "BRUIN CLL-321",
+      "NCT04666038",
+      "10.1111/bjh.70334",
+      "10.1200/JCO-25-00166",
+      "10.1016/j.htct.2025.103822",
+      "venetoclax 70 percent",
+      "Any related TEAE",
+      "338 randomized"
+    ],
+    "read_repository_neighbors": [
+      "reports/round-01/cll/report-zh.md",
+      "reports/round-120/cll14-fish-ttnt/report-zh.md",
+      "reports/round-122/mcl-maintenance-shine-triangle/report-zh.md"
+    ],
+    "public_checks": "Exact-term web search pairing registry/DOIs with PubPeer, Blacklight, Retraction Watch, Metascience Observatory and publisher erratum/colophon; two JCO errata for Appendix Figure A1 retained as prior. These were bounded indexed searches, not database-wide clearance."
+  }
+}

@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [ICU 获得性衰弱：膈肌超声汇总与阈值](icu-aw-ultrasound-aggregate-audit/report-zh.md) | 刊载厚度差与同一测量对的增厚分数界分离；杭州组另见同一指标的秩统计。 |
+| [BRUIN CLL-321：既往用药层与安全性分母](bruin-cll321-venetoclax-safety-lineage/report-zh.md) | 全球既往维奈克拉120/238；所引 HR 是全随机早期分析，国内亚组安全表另有重名行。 |
 
 ## 证据边界
 
