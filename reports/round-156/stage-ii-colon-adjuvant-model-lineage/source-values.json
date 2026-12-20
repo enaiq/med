@@ -1,0 +1,277 @@
+{
+  "fixed_commit": "8e358efff0b8fedefdd3850925308002519b1d2cc47e9cdb35b04e5d403a6cf6",
+  "china_markov_2023": {
+    "methods_cohorts": {
+      "LV5FU_MOSAIC": 287,
+      "CAPOX_IDEA": 999,
+      "FOLFOX_IDEA": 635,
+      "observation_IMPACT": 509
+    },
+    "reported_results_total": {
+      "chemotherapy": 3560,
+      "observation": 509
+    },
+    "utility": {
+      "well": 0.84,
+      "mild_toxicity": 0.73,
+      "severe_toxicity": 0.59
+    },
+    "utility_text_citation": 19,
+    "printed_utility_citation_doi": "10.1287/msom.1110.0371",
+    "colon_model_also_cited_doi": "10.1177/0272989X12470755",
+    "transition_names": [
+      "Pw-w",
+      "Pw-mi",
+      "Pw-ma",
+      "Pmi-w",
+      "Pmi-mi",
+      "Pmi-ma",
+      "Pma-w",
+      "Pma-mi",
+      "Pma-ma",
+      "Pma-q",
+      "Pma-d"
+    ],
+    "lv5fu_toxicity": [
+      0.66,
+      0.31,
+      0.03,
+      0.36,
+      0.32,
+      0.32,
+      0.1,
+      0.39,
+      0.3,
+      0.2,
+      0.01
+    ],
+    "folfox_toxicity": [
+      0.66,
+      0.31,
+      0.03,
+      0.36,
+      0.32,
+      0.32,
+      0.1,
+      0.39,
+      0.3,
+      0.2,
+      0.01
+    ],
+    "capox_toxicity": [
+      0.52,
+      0.46,
+      0.02,
+      0.32,
+      0.4,
+      0.28,
+      0.1,
+      0.49,
+      0.2,
+      0.2,
+      0.01
+    ],
+    "p_dist_weibull": {
+      "failure_state_from_DFS": "recurrence",
+      "plus_life_table_non_cancer_death": true,
+      "progression_to_death_lambda": 0.19,
+      "progression_to_death_shape": 1.38,
+      "progression_to_death_formula": "1-exp(-lambda*t^shape)"
+    },
+    "economic_table5": {
+      "LV5FU": {
+        "cost": "86773.28",
+        "qaly": "7.77",
+        "icer_against_observation": "-478941.12"
+      },
+      "FOLFOX": {
+        "cost": "76493.76",
+        "qaly": "9.32",
+        "icer_against_observation": "18913.88"
+      },
+      "CAPOX": {
+        "cost": "61604.44",
+        "qaly": "8.62",
+        "icer_against_observation": "16922.55"
+      },
+      "observation": {
+        "cost": "48576.40",
+        "qaly": "7.85",
+        "icer_against_observation": "0"
+      }
+    },
+    "sargent_parent_n_as_stated": 20800,
+    "sargent_eight_year_OS": [
+      0.668,
+      0.722
+    ]
+  },
+  "source_idea": {
+    "doi": "10.1200/JCO.20.01330",
+    "randomized": 3332,
+    "mITT": 3273,
+    "CAPOX": [
+      1020,
+      999
+    ],
+    "FOLFOX": [
+      619,
+      635
+    ],
+    "duration_groups": [
+      "3 months",
+      "6 months"
+    ],
+    "randomization_axis": "duration",
+    "regimen_assignment": "chosen by treating clinicians before randomization",
+    "DFS_composite": [
+      "first recurrence",
+      "second colon cancer",
+      "death from any cause"
+    ],
+    "published_original_5year_DFS_6_months": {
+      "CAPOX": 0.82,
+      "FOLFOX": 0.865
+    }
+  },
+  "source_mosaic": {
+    "doi_2004": "10.1056/NEJMoa032709",
+    "doi_2012": "10.1200/JCO.2012.42.5645",
+    "stage_II": 899,
+    "high_risk": 569,
+    "high_risk_FL_FOLFOX": [
+      287,
+      282
+    ],
+    "high_risk_DFS_HR": 0.72,
+    "high_risk_DFS_CI95": [
+      0.51,
+      1.01
+    ],
+    "high_risk_TTR_HR": 0.62,
+    "high_risk_TTR_CI95": [
+      0.41,
+      0.92
+    ]
+  },
+  "source_impact": {
+    "doi": "10.1200/JCO.1999.17.5.1356",
+    "B2_pooled_n": 1016,
+    "observation": 509,
+    "chemo": 507,
+    "EFS_at_5years": [
+      0.73,
+      0.76
+    ]
+  },
+  "source_fire3": {
+    "doi": "10.1016/S1470-2045(14)70330-4",
+    "original_population": "first-line metastatic colorectal cancer",
+    "published_median_PFS": [
+      10,
+      10.3
+    ],
+    "published_median_OS": [
+      28.7,
+      25
+    ]
+  },
+  "source_wen": {
+    "doi": "10.3748/wjg.v20.i47.17976",
+    "FOLFOX": [
+      0.66,
+      0.31,
+      0.03,
+      0.36,
+      0.32,
+      0.32,
+      0.1,
+      0.39,
+      0.3,
+      0.2,
+      0.01
+    ],
+    "CAPOX": [
+      0.52,
+      0.46,
+      0.02,
+      0.32,
+      0.4,
+      0.28,
+      0.1,
+      0.49,
+      0.2,
+      0.2,
+      0.01
+    ],
+    "scope": "treatment cost model based on MOSAIC and trial 16968 including stages II/III"
+  },
+  "source_ayvaci": {
+    "doi": "10.1177/0272989X12470755",
+    "well_mild_severe": [
+      0.84,
+      0.73,
+      0.59
+    ],
+    "estimates_explicitly_equal_for_lv_and_folfox": true
+  },
+  "source_sargent": {
+    "doi": "10.1200/JCO.2008.19.5362",
+    "parent_all_trials": 20898,
+    "subset_randomized_to_adjuvant_vs_surgery": 4922,
+    "eight_year_OS_in_stageII_within_subset": [
+      0.668,
+      0.722
+    ]
+  },
+  "quasar": {
+    "doi": "10.1016/S0140-6736(07)61866-2",
+    "randomized": 3239,
+    "stage_II_all_sites": 2963,
+    "colon_all_stages": 2291,
+    "groups_n": [
+      1622,
+      1617
+    ],
+    "deaths": [
+      311,
+      370
+    ],
+    "recurrences": [
+      293,
+      359
+    ],
+    "all_cause_death_RR": 0.82,
+    "death_RR_95": [
+      0.7,
+      0.95
+    ],
+    "all_cause_death_p": 0.008,
+    "recurrence_RR": 0.78,
+    "recurrence_RR_95": [
+      0.67,
+      0.91
+    ],
+    "recurrence_p": 0.001,
+    "reference_five_year_baseline_mortality": 0.2,
+    "rec_2year_guideline": {
+      "estimate": 0.71,
+      "ci95": [
+        0.54,
+        0.92
+      ],
+      "p": 0.01
+    },
+    "estimated_overall_survival_title_transmission": {
+      "estimate": 0.71,
+      "p": 0.01
+    },
+    "later_context_StageII_OS_HR": [
+      0.83,
+      0.65,
+      1.07
+    ],
+    "chinese_society_entry": "https://www.csco.org.cn/cn/ncontent.aspx?oid=5518",
+    "source_2014_review": "10.4103/0971-5851.142032"
+  }
+}
