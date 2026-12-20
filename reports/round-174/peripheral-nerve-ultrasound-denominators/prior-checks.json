@@ -1,0 +1,79 @@
+{
+  "checked_utc_date": "2026-12-20",
+  "exact_identifiers": [
+    "10.3389/fneur.2017.00181",
+    "10.3760/cma.j.issn.1006-7876.2016.06.003",
+    "10.3969/j.issn.1007-3205.2021.09.008",
+    "10.1007/s40200-022-01080-6",
+    "10.3390/medicina59040747"
+  ],
+  "repository": {
+    "pinned_commit": "4e99d40936a1a40b0d1ad53c6a5698d97d873df19344edb43452162c09a9667d",
+    "landing": "https://github.com/enaiq/med/tree/4e99d40936a1a40b0d1ad53c6a5698d97d873df19344edb43452162c09a9667d",
+    "recursive_items": 7981,
+    "truncated": false,
+    "method": "固定树检索CIDP、CMT、脱髓鞘、周围神经及相邻专病标记，并读相邻原著报告中的精确DOI与对象；只对当前原著的具体表/统计字段作边界内查重。",
+    "nearest": [
+      {
+        "path": "reports/round-135/inph-tap-shunt-denominators/report-zh.md",
+        "description": "已办iNPH分流预测，排除本轮备案。"
+      },
+      {
+        "path": "reports/round-152/sma-thigh-mri-denominators/report-zh.md",
+        "description": "儿童SMA大腿肌肉MRI及引证，原件分开。"
+      },
+      {
+        "path": "reports/round-156/icu-aw-ultrasound-aggregate-audit/report-zh.md",
+        "description": "ICU获得性肌无力，膈肌与肌肉分组，另临床终点。"
+      },
+      {
+        "path": "reports/round-162/gbs-prognostic-endpoint-audit/report-zh.md",
+        "description": "GBS呼吸、步行和预测分数；非此处CMT1A/CIDP或DPN原件。"
+      },
+      {
+        "path": "reports/round-166/mg-crisis-model-denominators/report-zh.md",
+        "description": "重症肌无力危象预测，病种和原件不同。"
+      },
+      {
+        "path": "reports/round-172/ms-relapse-disability-endpoint-audit/report-zh.md",
+        "description": "MS/NMOSD复发和残疾，不是此处周围神经横截面积或阈值。"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "index": "Blacklight",
+      "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+      "method": "在公开HTML可索引文字中逐条查5个精确DOI。",
+      "outcome": "5项均未得到可见精确命中；未检附件或下载数据集。"
+    },
+    {
+      "index": "Metascience Observatory",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "method": "在正式发现总表公开HTML可索引文字中逐条查5个精确DOI。",
+      "outcome": "5项均未得到可见精确命中；并非全量档案判断。"
+    },
+    {
+      "index": "PubPeer",
+      "landing": "https://pubpeer.com/",
+      "method": "使用以上DOI和独特题名的域限定公开检索。",
+      "outcome": "可见索引范围未发现对应这些刊载字段的条目。"
+    },
+    {
+      "index": "期刊勘误、撤回相关公开索引",
+      "method": "用精确DOI/题名配合 correction, corrigendum, retraction, 勘误，按完整DOI排除同号不同栏。",
+      "outcome": "可见结果未出现针对本报告数字的公告；原刊书目及表3双载体是正对照。"
+    },
+    {
+      "index": "PubMed 原著记录",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/28522988/",
+      "method": "核对原著题名、日期及正式识别；原刊网页供表3复核。"
+    },
+    {
+      "index": "国内同院前序",
+      "landing": "https://cs.medjournals.cn/cn/zhsjkzz/toc/41819",
+      "method": "跟踪正式期目录公开索引及正式识别，保留前序与明确人数。",
+      "outcome": "已知关联是同院、主题及部分时窗；本次具体Fisher与阈值表核查分列。"
+    }
+  ]
+}
