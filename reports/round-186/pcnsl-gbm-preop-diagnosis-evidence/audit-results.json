@@ -1,0 +1,160 @@
+{
+  "han_PCNSL_minus_aGBM_symptom_percent_points": 2.41935483871,
+  "han_model1_overall_positive_control": {
+    "TP_FN_FP_TN": [
+      37,
+      11,
+      3,
+      90
+    ],
+    "conditional_positive_label": "aGBM",
+    "rate": {
+      "ACC": 0.900709219858,
+      "NPV": 0.891089108911,
+      "PPV": 0.925,
+      "Se": 0.770833333333,
+      "Sp": 0.967741935484
+    }
+  },
+  "han_symptom_groups": {
+    "PCNSL": {
+      "same_fraction_attached_to_body_label": "aGBM",
+      "table_num_den": [
+        41,
+        93
+      ],
+      "table_percent": 44.086021505376
+    },
+    "aGBM": {
+      "same_fraction_attached_to_body_label": "PCNSL",
+      "table_num_den": [
+        20,
+        48
+      ],
+      "table_percent": 41.666666666667
+    }
+  },
+  "liu_abstract_top_accuracy": {
+    "accuracy_percent": {
+      "LDA": 94.366197183099,
+      "NDA": 87.323943661972,
+      "PCA": 56.338028169014,
+      "RDA": 57.746478873239
+    },
+    "correct_counts": {
+      "LDA": 67,
+      "NDA": 62,
+      "PCA": 40,
+      "RDA": 41
+    },
+    "group_total": 71,
+    "leader_over_named_pp": 7.042253521127,
+    "named_top_algorithm": "NDA",
+    "top_algorithm_by_count": "LDA"
+  },
+  "song_combined": {
+    "训练": {
+      "common_matrix_ACC_by_PPV_NPV_percent": [
+        91.25,
+        93.05
+      ],
+      "common_matrix_ACC_by_Se_Sp_percent": [
+        95.15,
+        96.75
+      ],
+      "compatible_ACC_correct_counts_at_printed_n": [],
+      "minimum_PPV_NPV_vs_reported_ACC_gap_pp": 1.0,
+      "minimum_Se_Sp_vs_reported_ACC_gap_pp": 4.9,
+      "minimum_prevalence_gap_pp": 33.325334425997,
+      "positive_prevalence_from_NPV_percent": [
+        67.963587219042,
+        68.972113804437
+      ],
+      "positive_prevalence_from_PPV_percent": [
+        33.8623046875,
+        34.638252793045
+      ],
+      "reported_ACC_rounding_band_percent": [
+        90.15,
+        90.25
+      ],
+      "two_nearest_correct_count_rates_at_printed_n": [
+        {
+          "correct": 109,
+          "n": 121,
+          "percent": 90.082644628099
+        },
+        {
+          "correct": 110,
+          "n": 121,
+          "percent": 90.909090909091
+        }
+      ]
+    },
+    "验证": {
+      "common_matrix_ACC_by_PPV_NPV_percent": [
+        84.05,
+        87.55
+      ],
+      "common_matrix_ACC_by_Se_Sp_percent": [
+        83.25,
+        87.55
+      ],
+      "compatible_ACC_correct_counts_at_printed_n": [],
+      "minimum_PPV_NPV_vs_reported_ACC_gap_pp": 1.0,
+      "minimum_Se_Sp_vs_reported_ACC_gap_pp": 1.0,
+      "minimum_prevalence_gap_pp": 1.036576444566,
+      "positive_prevalence_from_NPV_percent": [
+        42.609036812949,
+        43.007462438278
+      ],
+      "positive_prevalence_from_PPV_percent": [
+        44.044038882844,
+        44.455494307742
+      ],
+      "reported_ACC_rounding_band_percent": [
+        88.55,
+        88.65
+      ],
+      "two_nearest_correct_count_rates_at_printed_n": [
+        {
+          "correct": 46,
+          "n": 52,
+          "percent": 88.461538461538
+        },
+        {
+          "correct": 47,
+          "n": 52,
+          "percent": 90.384615384615
+        }
+      ]
+    }
+  },
+  "song_control_whole_data_multiplicity": {
+    "GBM": 11.016949152542,
+    "PCNSL": 58.181818181818
+  },
+  "song_enhancement_comparison": {
+    "field_roles": "100 percent training cases with heterogeneous enhancement; 25 percent nearby text for homogeneous enhancement; Yu 25 percent is non-enhancing volume-ratio cutoff",
+    "printed_GBM_heterogeneous_minus_preceding_homogeneous_pp": 75.0
+  },
+  "song_explicit_train_comparison": {
+    "p_exceeds_alpha": true
+  },
+  "song_reference_controls": {
+    "kunimatsu_test_accuracy_percent": 75.0,
+    "xia_group_counts_add_to_reported_n": true
+  },
+  "synthetic_equal_fold_macro_mean_examples": {
+    "accuracy_above_both": {
+      "ACC": 0.96,
+      "Se": 0.9,
+      "Sp": 0.9
+    },
+    "accuracy_below_both": {
+      "ACC": 0.84,
+      "Se": 0.9,
+      "Sp": 0.9
+    }
+  }
+}

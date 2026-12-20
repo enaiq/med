@@ -1,0 +1,167 @@
+{
+  "count_unit": "人；每项口径按原刊。宏平均演示完全合成。",
+  "song": {
+    "source": "SONG25",
+    "total_people": 173,
+    "GBM": 118,
+    "PCNSL": 55,
+    "PCNSL_alternate_reference_group": 10,
+    "combined": {
+      "训练": {
+        "n": 121,
+        "ACC": "90.2",
+        "Se": "96.7",
+        "Sp": "95.2",
+        "PPV": "91.3",
+        "NPV": "93.0"
+      },
+      "验证": {
+        "n": 52,
+        "ACC": "88.6",
+        "Se": "83.3",
+        "Sp": "87.5",
+        "PPV": "84.1",
+        "NPV": "87.5"
+      }
+    },
+    "train_nonclinical_multi_auc": "0.93",
+    "train_T1_auc": "0.91",
+    "train_multi_vs_T1_p": "0.059",
+    "comparison_alpha": "0.05",
+    "train_GBM_heterogeneous_percent": "100",
+    "preceding_text_GBM_homogeneous_literature_percent": "25",
+    "cited_Yu_non_enhancing_volume_ratio_cutoff_percent": "25",
+    "whole_data_multiplicity": {
+      "PCNSL": {
+        "num": 32,
+        "den": 55,
+        "printed": "58.2"
+      },
+      "GBM": {
+        "num": 13,
+        "den": 118,
+        "printed": "11"
+      }
+    },
+    "cited_kunimatsu": {
+      "printed_accuracy_percent": "75",
+      "train_n": 60,
+      "test_correct": 12,
+      "test_n": 16
+    },
+    "cited_xia": {
+      "n": 289,
+      "PCNSL": 136,
+      "GBM": 153,
+      "evaluation_folds": 5,
+      "CE_T1_accuracy_percent": "88.4",
+      "decision_fusion_accuracy_percent": "89.9",
+      "senior_reader_accuracy_percent": "90.6",
+      "p": "0.886"
+    }
+  },
+  "han": {
+    "source": "HAN22",
+    "table2_headache_dizziness_nausea": {
+      "PCNSL": {
+        "train": [
+          32,
+          66
+        ],
+        "test": [
+          9,
+          27
+        ],
+        "overall": [
+          41,
+          93
+        ],
+        "printed_pct": "44.1"
+      },
+      "aGBM": {
+        "train": [
+          11,
+          32
+        ],
+        "test": [
+          9,
+          16
+        ],
+        "overall": [
+          20,
+          48
+        ],
+        "printed_pct": "41.7"
+      }
+    },
+    "body_headache_dizziness_nausea": {
+      "aGBM": {
+        "num": 41,
+        "den": 93,
+        "printed_pct": "44.1"
+      },
+      "PCNSL": {
+        "num": 20,
+        "den": 48,
+        "printed_pct": "41.7"
+      }
+    },
+    "table5_model1_overall": {
+      "ACC": "0.901",
+      "Se": "0.771",
+      "Sp": "0.968",
+      "PPV": "0.925",
+      "NPV": "0.891",
+      "AUC": "0.869"
+    }
+  },
+  "liu": {
+    "source": "LIU21",
+    "GBM": 30,
+    "PCNSL": 20,
+    "single_metastatic_tumor": 21,
+    "correct_counts": {
+      "RDA": 41,
+      "PCA": 40,
+      "LDA": 67,
+      "NDA": 62
+    },
+    "abstract_printed_percent": {
+      "RDA": "57.8",
+      "PCA": "56.3",
+      "LDA": "94.4",
+      "NDA": "87.3"
+    },
+    "abstract_named_top": "NDA"
+  },
+  "synthetic_fold_matrices_TP_FN_FP_TN": {
+    "accuracy_below_both": [
+      [
+        64,
+        16,
+        0,
+        20
+      ],
+      [
+        20,
+        0,
+        16,
+        64
+      ]
+    ],
+    "accuracy_above_both": [
+      [
+        80,
+        0,
+        4,
+        16
+      ],
+      [
+        16,
+        4,
+        0,
+        80
+      ]
+    ]
+  }
+}
