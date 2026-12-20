@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [原发膀胱腺癌证据](primary-bladder-adenocarcinoma-lineage/report-zh.md) | 复核全组随访与生存率、两张回归表的治疗标签及总生存引文。 |
+| [神经内分泌瘤 PROMID 与 CLARINET](promid-clarinet-evidence-lineage/report-zh.md) | 分开核心随机期与开放延伸，核对企业申报、亚组人数与终点。 |
 
 ## 证据边界
 

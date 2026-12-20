@@ -1,0 +1,476 @@
+{
+  "audit_round": 147,
+  "baseline": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "9f2ba930e5fd6c60f90bdb41ac66edb0628de72df6f5030e896a92d44d70b135",
+    "tree_paths": 6802,
+    "tree_truncated": false,
+    "closest_read": "reports/round-126/netter-prrt-evidence/report-zh.md",
+    "closest_scope": "同一CACA版面已查NETTER‑1/2，未处理PROMID、CLARINET核心/延伸、CLARINET FORTE或SYMNET"
+  },
+  "sources": {
+    "caca": {
+      "doi": "10.19401/j.cnki.1007-3639.2025.01.010",
+      "url": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2025.01.010/",
+      "location": "《中国癌症杂志》2025，印页114 §4.3.1.2.1 SSAs，文献[14,214–216]"
+    },
+    "nhsa": {
+      "url": "https://www.nhsa.gov.cn/art/2024/8/7/art_152_13497.html",
+      "location": "2024年初步形式审查公示，YPSN202400054，益普生(天津)企业药品信息表物理页5/7 试验类型2 OLE、物理页6/8类型6 SYMNET；同文件另列 ELECT 与 GETNE"
+    },
+    "promid": {
+      "doi": "10.1200/JCO.2009.22.8510",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2009.22.8510",
+      "location": "JCO 2009;27:4656–4663，Study population、Table 1、Fig.1、Efficacy"
+    },
+    "promid_registry": {
+      "url": "https://clinicaltrials.gov/study/NCT00171873",
+      "location": "PROMID study details"
+    },
+    "promid_tga": {
+      "url": "https://www.tga.gov.au/resources/auspar/auspar-octreotide",
+      "location": "TGA AusPAR（2012‑02‑14）印页11–12 Table2/Figure1，印页58对照事件定义"
+    },
+    "promid_long": {
+      "doi": "10.1159/000443612",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26731483/",
+      "location": "PROMID 长期OS，最终文章摘要"
+    },
+    "clar_core": {
+      "doi": "10.1056/NEJMoa1316158",
+      "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa1316158",
+      "location": "Methods / Patients、Table1与主要PFS"
+    },
+    "clar_core_reg": {
+      "url": "https://clinicaltrials.gov/study/NCT00353496",
+      "location": "版本发布日期2025‑03‑05，Actual Enrollment 字段；Results Participant Flow 另列随机"
+    },
+    "clar_fda": {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022074",
+      "location": "Somatuline Depot FDA 2022 S‑011 multi-disciplinary review §3.2.5 (PDF p138), Table1；筛查264、随机204"
+    },
+    "clar_ps": {
+      "doi": "10.1186/s12955-017-0711-z",
+      "url": "https://link.springer.com/article/10.1186/s12955-017-0711-z",
+      "location": "CLARINET研究者队列再分析，Methods / Patients 195/204未进展"
+    },
+    "ole": {
+      "doi": "10.1007/s12020-020-02475-2",
+      "url": "https://link.springer.com/article/10.1007/s12020-020-02475-2",
+      "location": "Endocrine 2021;71:502–513，Methods、Results、Fig.1–3、Table4；开放延伸终刊"
+    },
+    "ole_asco": {
+      "doi": "10.1200/JCO.2017.35.15_suppl.4089",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2017.35.15_suppl.4089",
+      "location": "2017 ASCO 4089，Results及表，47中15稳定"
+    },
+    "ole_reg": {
+      "url": "https://clinicaltrials.gov/study/NCT00842348",
+      "location": "OLE Study Design，单组开放，参试原试验与登记分开"
+    },
+    "forte": {
+      "doi": "10.1016/j.ejca.2021.06.056",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0959804921004573",
+      "location": "EJC 2021;157:403–414，p407–409 Results / Fig.3–4；p410 Table3(A)；§3.3/Table4"
+    },
+    "forte_institution": {
+      "url": "https://iris.uniroma1.it/handle/11573/1623122",
+      "location": "正式期刊文章的作者所在大学著录"
+    },
+    "forte_reg": {
+      "url": "https://clinicaltrials.gov/study/NCT02651987",
+      "location": "FORTE Study Design及结果，单臂II期"
+    },
+    "symnet": {
+      "doi": "10.1016/j.dld.2015.12.013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26917486/",
+      "location": "Dig Liver Dis 2016;48:552–558；Methods §2.2及Results，现场一次问卷",
+      "published_manuscript_record": "https://research.manchester.ac.uk/en/publications/patient-reported-outcomes-with-lanreotide-autogeldepot-for-carcin/"
+    },
+    "symnet_reg": {
+      "url": "https://clinicaltrials.gov/study/NCT01234168",
+      "location": "SYMNET，observational"
+    },
+    "elect": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5759819/",
+      "location": "ELECT随机安慰剂设计与SYMNET的明确区分"
+    },
+    "elect_reg": {
+      "url": "https://clinicaltrials.gov/study/NCT00774930",
+      "location": "ELECT，随机对照"
+    },
+    "getne": {
+      "doi": "10.1159/000514808",
+      "url": "https://karger.com/nen/article-abstract/112/1/88/825347/External-Validity-of-Somatostatin-Analogs-Trials",
+      "location": "原始比较摘要，30.1/28.0；HR 0.90与95% Bayesian CrI"
+    },
+    "asco_gl": {
+      "doi": "10.1200/JCO.23.01529",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.23.01529",
+      "location": "原正式 ASCO 指南按CLARINET与PROMID单列，PROMID多数Ki‑67≤2%"
+    }
+  },
+  "promid": {
+    "randomized": [
+      42,
+      43
+    ],
+    "ki_at_most_two": [
+      41,
+      40
+    ],
+    "citt_events": [
+      26,
+      40
+    ],
+    "itt_events": [
+      26,
+      41
+    ],
+    "pp_events": [
+      19,
+      38
+    ],
+    "citt_median_m": [
+      14.3,
+      6
+    ],
+    "citt_hr_ci": [
+      0.34,
+      0.2,
+      0.59
+    ],
+    "citt_p": 0.000072,
+    "itt_hr_ci": [
+      0.32,
+      0.19,
+      0.55
+    ],
+    "itt_p": 0.000015,
+    "pp_hr_ci": [
+      0.24,
+      0.13,
+      0.45
+    ],
+    "pp_p": 0.0000036,
+    "long_os_m": [
+      84.7,
+      83.7
+    ],
+    "long_os_hr_ci": [
+      0.83,
+      0.47,
+      1.46
+    ],
+    "long_os_p": 0.51,
+    "placebo_crossovers": 38
+  },
+  "clarinet": {
+    "reg_enrollment": 264,
+    "screened": 264,
+    "screen_fails": 60,
+    "core_random": [
+      101,
+      103
+    ],
+    "baseline_not_progression": 195,
+    "baseline_progression": 9,
+    "pfs_med": [
+      null,
+      18
+    ],
+    "pfs_hr_ci": [
+      0.47,
+      0.3,
+      0.73
+    ],
+    "pfs_24mo": [
+      65.1,
+      33
+    ],
+    "core_endpoint_publications": {
+      "core_events": [
+        32,
+        60
+      ],
+      "ole_table4_core_plus_lan_followup_events": [
+        51,
+        61
+      ],
+      "additional_placebo_event": 1
+    }
+  },
+  "ole": {
+    "entrants": [
+      42,
+      47
+    ],
+    "past_placebo_sd": 15,
+    "past_placebo_pd": 32,
+    "core_original_random": [
+      101,
+      103
+    ],
+    "lan_augmented_median_pfs_and_ci": [
+      38.5,
+      30.9,
+      59.4
+    ],
+    "placebo_core_median_pfs_and_ci": [
+      18,
+      12.1,
+      24
+    ],
+    "past_placebo_pd_next_event_median_and_ci": [
+      19,
+      10.1,
+      26.7
+    ],
+    "past_placebo_pd_next_event_origin": "date of first progression during placebo core period, before extension; outcome subsequent progression or death",
+    "eligible": 139,
+    "not_entered": 50,
+    "posthoc_selection_median_pfs": [
+      30.8,
+      18
+    ],
+    "original_subgroups_midgut": {
+      "n": [
+        33,
+        40
+      ],
+      "events": [
+        15,
+        21
+      ],
+      "median_m": [
+        61.5,
+        21.1
+      ]
+    },
+    "original_subgroups_pancreas": {
+      "n": [
+        42,
+        49
+      ],
+      "events": [
+        24,
+        32
+      ],
+      "median_m": [
+        29.7,
+        12.1
+      ]
+    },
+    "nhsa_design_label": "单个样本量足够的RCT",
+    "nhsa_comparator": "安慰剂",
+    "nhsa_label_18": "安慰剂-兰瑞肽组",
+    "nhsa_past_placebo_failed_claim": 47
+  },
+  "forte": {
+    "full_n": [
+      51,
+      48
+    ],
+    "low_n": [
+      47,
+      43
+    ],
+    "hi_pfs_n": [
+      4,
+      5
+    ],
+    "hi_table3_print_n": [
+      5,
+      5
+    ],
+    "full_medians_ci": [
+      [
+        8.3,
+        5.6,
+        11.1
+      ],
+      [
+        5.6,
+        5.5,
+        8.3
+      ]
+    ],
+    "low_medians_ci": [
+      [
+        8.6,
+        5.6,
+        13.8
+      ],
+      [
+        8,
+        5.6,
+        8.3
+      ]
+    ],
+    "high_medians_ci": [
+      [
+        5.5,
+        2.6,
+        null
+      ],
+      [
+        2.8,
+        2.8,
+        2.9
+      ]
+    ],
+    "saes_all_cause": [
+      13,
+      5
+    ],
+    "saes_related": [
+      0,
+      0
+    ],
+    "dcr_table3": {
+      "midgut_all": [
+        [
+          58.8,
+          44.2,
+          72.4
+        ],
+        [
+          33.3,
+          20.8,
+          47.9
+        ],
+        [
+          31.4,
+          19.1,
+          45.9
+        ]
+      ],
+      "pancreas_all": [
+        [
+          43.8,
+          29.5,
+          58.8
+        ],
+        [
+          22.9,
+          12,
+          37.3
+        ]
+      ],
+      "midgut_at_most5": [
+        [
+          60,
+          44.3,
+          74.3
+        ],
+        [
+          37.8,
+          23.8,
+          53.5
+        ]
+      ],
+      "pancreas_at_most5": [
+        [
+          45.5,
+          28.1,
+          63.6
+        ],
+        [
+          27.3,
+          13.3,
+          45.5
+        ]
+      ],
+      "midgut_low": [
+        [
+          59.6,
+          44.3,
+          73.6
+        ],
+        [
+          36.2,
+          22.7,
+          51.5
+        ]
+      ],
+      "pancreas_low": [
+        [
+          48.8,
+          33.3,
+          64.5
+        ],
+        [
+          25.6,
+          13.5,
+          41.2
+        ]
+      ],
+      "midgut_hi": [
+        [
+          50,
+          6.8,
+          93.2
+        ],
+        [
+          0,
+          0,
+          60.2
+        ]
+      ],
+      "pancreas_hi": [
+        [
+          0,
+          0,
+          52.2
+        ]
+      ]
+    },
+    "dcr_table3_other_n": {
+      "midgut_all": 51,
+      "pancreas_all": 48,
+      "midgut_at_most5": 45,
+      "pancreas_at_most5": 33,
+      "midgut_low": 47,
+      "pancreas_low": 43,
+      "pancreas_hi": 5
+    }
+  },
+  "symnet": {
+    "enrolled": 273,
+    "questionnaire_evaluable": 268,
+    "satisfied": 203,
+    "comparator_in_nhsa": "安慰剂",
+    "original_design": "multinational, non-interventional, single-visit observational"
+  },
+  "getne": {
+    "n": [
+      269,
+      266
+    ],
+    "pfs_medians_abstract": [
+      30.1,
+      28
+    ],
+    "bayesian_hr_ci": [
+      0.9,
+      0.71,
+      1.12
+    ]
+  },
+  "originality": {
+    "as_of_utc": "2026-12-20",
+    "fields": [
+      "CLARINET OLE / 42 / 47 / 38.5 / 18 / YPSN202400054",
+      "CLARINET FORTE / Table 3 / 50.0 / 6.8 / 93.2 / 60.2",
+      "NCT00353496",
+      "NCT00842348",
+      "NCT02651987",
+      "NCT00171873",
+      "NCT01234168",
+      "10.19401/j.cnki.1007-3639.2025.01.010"
+    ],
+    "prior_scope": "原试验已披露post-hoc和延伸分析选择性；同指南R126只审PRRT。对原刊、登记、Crossref/PubMed勘误、Blacklight/PubPeer/Retraction Watch作有界检索。",
+    "field_search_note": "前置研究与分析条件均以原作者已披露为对照，按指定刊表/公示字段核对；检索范围不等同穷举"
+  }
+}
