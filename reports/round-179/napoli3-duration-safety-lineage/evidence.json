@@ -1,0 +1,251 @@
+{
+  "schema": "published-aggregate-trial-document-audit-v1",
+  "name": "NAPOLI-3",
+  "primary_registry": "NCT04083235",
+  "repository_dedup": {
+    "pin": "2d20951e5fa63c10ede9c6eba6dce683aa5eea3f308adaad4ff67a5e6badaa3f",
+    "tree_entries": 8179,
+    "neighboring_rounds_read": [
+      23,
+      114,
+      133,
+      165,
+      178
+    ],
+    "matched_exact_trial_or_field_among_checked_neighbors": false
+  },
+  "sources": {
+    "CN_REVIEW": {
+      "url": "https://html.rhhz.net/syzlzz/html/7b707dae-a325-4685-b0a9-f59614bea3b7.htm",
+      "doi": "10.13267/j.cnki.syzlzz.2023.052",
+      "location": "《实用肿瘤杂志》2023;38(4):324–331, §3.2 body L99–100 and bibliography [35]"
+    },
+    "ASCO_4006": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2023.41.16_suppl.4006",
+      "doi": "10.1200/JCO.2023.41.16_suppl.4006",
+      "location": "Results"
+    },
+    "LANCET": {
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2823%2901366-1/fulltext",
+      "doi": "10.1016/S0140-6736(23)01366-1",
+      "location": "2023;402:1272–1281; print p1276 Results, p1277 Table 2 and its DOR footnote, p1279 Table 3 and row labels",
+      "abstract": "https://pubmed.ncbi.nlm.nih.gov/37708904/"
+    },
+    "CN_CONSENSUS": {
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn112137-20250806-01991",
+      "doi": "10.3760/cma.j.cn112137-20250806-01991",
+      "location": "“含伊立替康脂质体方案在胰腺癌一线治疗中的应用”段, previously obtained publisher public indexed body L129",
+      "printed_citation_marker": "[4]"
+    },
+    "CN_WITNESS_1": {
+      "url": "https://www.cn-healthcare.com/articlewm/20240126/wap-content-1628240.html",
+      "location": "publisher page L33"
+    },
+    "CN_WITNESS_2": {
+      "url": "https://www.haodf.com/neirong/wenzhang/9393099249.html",
+      "location": "publisher page L81"
+    },
+    "CN_POSITIVE": {
+      "url": "https://www.ioncologygi.com/index/article/detail?id=1521",
+      "location": "publisher page L30"
+    },
+    "FDA": {
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-irinotecan-liposome-first-line-treatment-metastatic-pancreatic-adenocarcinoma",
+      "location": "official approval announcement, published outcomes paragraph"
+    },
+    "CN_LANCET_POSITIVE": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/17766.html",
+      "location": "public hospital report L78"
+    },
+    "CN_FDA_POSITIVE": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/18537.html",
+      "location": "public hospital report L234"
+    },
+    "HE072_ASCO_4141": {
+      "url": "https://doi.org/10.1200/JCO.2024.42.16_suppl.4141",
+      "doi": "10.1200/JCO.2024.42.16_suppl.4141",
+      "location": "2024 ASCO Annual Meeting abstract 4141; Methods and Results"
+    }
+  },
+  "arms": [
+    "NALIRIFOX",
+    "AG"
+  ],
+  "cohorts": {
+    "randomized": {
+      "sources": [
+        "LANCET",
+        "ASCO_4006"
+      ],
+      "counts": [
+        383,
+        387
+      ]
+    },
+    "responders": {
+      "sources": [
+        "LANCET"
+      ],
+      "counts": [
+        160,
+        140
+      ],
+      "assessment": "investigator",
+      "denominator": "randomized for ORR; responders for DoR"
+    },
+    "treated_safety": {
+      "sources": [
+        "LANCET"
+      ],
+      "counts": [
+        370,
+        379
+      ]
+    }
+  },
+  "time_and_labels": {
+    "lancet_table2_median_DOR_months": {
+      "source": "LANCET",
+      "values": [
+        "7.3",
+        "5.0"
+      ],
+      "ci95": [
+        [
+          "5.8",
+          "7.6"
+        ],
+        [
+          "3.8",
+          "5.6"
+        ]
+      ],
+      "analysis_set": "responders"
+    },
+    "asco_4006_median_DOR_months": {
+      "source": "ASCO_4006",
+      "values": [
+        "7.3",
+        "5.0"
+      ],
+      "ci95": [
+        [
+          "5.8",
+          "7.6"
+        ],
+        [
+          "3.8",
+          "5.6"
+        ]
+      ]
+    },
+    "lancet_table3_median_treatment_duration_weeks": {
+      "source": "LANCET",
+      "values": [
+        "24.3",
+        "17.6"
+      ],
+      "analysis_set": "treated_safety"
+    },
+    "cn_review_median_DOR_as_printed_months": {
+      "source": "CN_REVIEW",
+      "values": [
+        "24.3",
+        "17.6"
+      ]
+    },
+    "cn_secondary_median_DOR_as_printed_months": {
+      "sources": [
+        "CN_WITNESS_1",
+        "CN_WITNESS_2"
+      ],
+      "values": [
+        "7.3",
+        "5.6"
+      ]
+    },
+    "cn_positive_median_DOR_months": {
+      "source": "CN_POSITIVE",
+      "values": [
+        "7.3",
+        "5.0"
+      ]
+    },
+    "path_disclaimer": "Textual match only; underlying editorial route unobserved."
+  },
+  "safety_and_labels": {
+    "denoms_source": "LANCET",
+    "lancet_table3_ge3_teae_any_attribution": [
+      322,
+      326
+    ],
+    "lancet_table3_ge3_treatment_related_teae": [
+      262,
+      258
+    ],
+    "cn_consensus_grade3_or4_treatment_related_ae_as_printed_pct": [
+      87,
+      86
+    ],
+    "note": "For a common population and time window, grade 3 or 4 treatment-related patient counts are bounded by the grade ≥3 treatment-related row."
+  },
+  "version_controls": {
+    "ASCO_4006": {
+      "OS_median_months": [
+        "11.1",
+        "9.2"
+      ],
+      "OS_HR": "0.83",
+      "OS_p": "0.04",
+      "PFS_median_months": [
+        "7.4",
+        "5.6"
+      ],
+      "PFS_HR": "0.69"
+    },
+    "LANCET": {
+      "OS_median_months": [
+        "11.1",
+        "9.2"
+      ],
+      "OS_HR": "0.83",
+      "OS_p": "0.036",
+      "PFS_median_months": [
+        "7.4",
+        "5.6"
+      ],
+      "PFS_HR": "0.69",
+      "PFS_p": "<0.0001"
+    },
+    "FDA": {
+      "OS_median_months": [
+        "11.1",
+        "9.2"
+      ],
+      "OS_HR": "0.84",
+      "OS_p": "0.0403",
+      "PFS_median_months": [
+        "7.4",
+        "5.6"
+      ],
+      "PFS_HR": "0.70",
+      "PFS_p": "0.0001"
+    }
+  },
+  "independent_trial_control": {
+    "source": "HE072_ASCO_4141",
+    "trial": "HE072-CSP-004",
+    "registry": "NCT05047991",
+    "phase": "II",
+    "randomization": "2:1",
+    "enrolled_status": [
+      "unresectable locally advanced",
+      "metastatic"
+    ],
+    "published_median_PFS_months": [
+      "7.6",
+      "3.7"
+    ],
+    "note": "This is a different trial; its estimates are controls for scope and are kept out of NAPOLI-3 recomputation."
+  }
+}
