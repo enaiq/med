@@ -6,6 +6,7 @@
 | --- | --- |
 | [中文版 FCTI 的中介变量与条件斜率](chinese-fcti-mediation-and-slope-audit/report-zh.md) | 国内原刊对一项暴露有两个名称；另一模型同中心时，两端斜率中点与主系数分离。 |
 | [心脏原发淋巴瘤题名与分母](primary-cardiac-lymphoma-metadata-and-denominators/report-zh.md) | 同刊三篇作品出现同一英文题名；另核预后层和随访率的刊载分母。 |
+| [复发宫颈癌 EMPOWER 与 GOG‑240 引文](cervical-empower-gog240-label-lineage/report-zh.md) | 两篇二次来源混用开放盲法与全因安全标签；GOG‑240 双语摘要的终点不一。 |
 
 ## 证据边界
 
