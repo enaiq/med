@@ -9,6 +9,7 @@
 | [肾上腺皮质嗜酸细胞肿瘤](adrenal-oncocytic-lwb-denominator-audit/report-zh.md) | 综述表注135名随访者，五个事件百分数共同指向136；国内44例两评分同15例恶性，各自边际不足以确定配对一致率。 |
 | [原发纵隔生殖细胞瘤生存模型](mediastinal-gct-dss-km/report-zh.md) | 表1列29例死亡；同一固定入组的普通KM解释下，三项刊载生存点至少需43例事件。AUC图并列训练与测试标签。 |
 | [乳腺癌新辅助后腋窝诊断](nac-axillary-fnr-evidence/report-zh.md) | 同22人中蓝染组刊载6例漏诊，而其病理阳性至多4名；方法所引汇总两表的逐行合计也与总行分离。 |
+| [中文 ADAS‑Cog](adas-cog-chinese-validation-lineage/report-zh.md) | 浙江原刊完成数复得80.37%及90.74%；异常检出比较原印χ²2787.64，高于公开3×2频数表上界2665；中英文CDR四级百分比分母分离。 |
 
 ## 证据边界
 
