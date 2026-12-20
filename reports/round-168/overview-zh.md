@@ -6,6 +6,7 @@
 | --- | --- |
 | [鼻腔鼻窦 SMARCB1 缺失型癌的生存汇总](smarcb1-sinonasal-survival-census/report-zh.md) | 128 人汇总的摘要与正文分别列死亡 50 例、57 例；常规 Greenwood–Wald 下区间要求至少 112 个起始观察；宣武原刊的 130 月随访需区分起始时钟。 |
 | [ETER100 肾癌试验的分析集与引证](eter100-analysis-population-lineage/report-zh.md) | 北肿将符合方案集的 19.0／11.0 月与 HR 0.55 标为意向治疗集；527 人在会摘与终刊的两组分母排列不同。 |
+| [梗阻性黄疸 CA19-9 的鉴别分母与校正排序](obstructive-jaundice-ca19-9-evidence/report-zh.md) | 508 人的单阈值四格给准确率 72.05%，正文为 74.0%；同一良性层的胆红素分箱合计 179，正文组大小为 166。 |
 
 ## 证据边界
 

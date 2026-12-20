@@ -1,0 +1,203 @@
+{
+  "liu_2018": {
+    "ca19_benign_any_elevation_fraction_using_published_counts": [
+      102,
+      166,
+      61.44578313253
+    ],
+    "ordinary_ca19_benign_percent_with_n166": [
+      38.55421686747,
+      42.168674698795,
+      9.638554216867,
+      7.228915662651,
+      2.409638554217
+    ],
+    "printed_ca19_benign_percent_denominator_candidates": [
+      [
+        162
+      ],
+      [
+        142
+      ],
+      [
+        142
+      ],
+      [
+        142
+      ],
+      [
+        142
+      ]
+    ],
+    "ratio_LR_from_printed_Sens_Spec": [
+      4.046269519954,
+      0.363196711401
+    ],
+    "ratio_specificity_empirical_upper_bound_using_published_lt1_group_pct": 80.120481927711,
+    "reported_bins_ratio_malignant_benign": [
+      342,
+      166,
+      342,
+      167
+    ],
+    "reported_bins_tbil_malignant_benign": [
+      342,
+      166,
+      342,
+      179
+    ],
+    "rows": {
+      "ca19_cut_4_5": {
+        "TP_candidates_TN_candidates": [
+          [
+            232
+          ],
+          [
+            134
+          ]
+        ],
+        "disease_prevalence_constraints": {
+          "from_accuracy_outer_bounds_pct": [
+            51.162790697674,
+            52.713178294574
+          ],
+          "from_npv_outer_bounds_pct": [
+            65.637534152659,
+            65.744635119318
+          ],
+          "from_ppv_outer_bounds_pct": [
+            74.739389426657,
+            75.101012890562
+          ]
+        },
+        "table_metrics_when_integer_margins_identified": [
+          {
+            "TP_FP_FN_TN": [
+              232,
+              32,
+              110,
+              134
+            ],
+            "accuracy_pct": 72.047244094488,
+            "npv_pct": 54.918032786885,
+            "ppv_pct": 87.878787878788,
+            "sens_pct": 67.836257309942,
+            "spec_pct": 80.722891566265
+          }
+        ],
+        "whole_cohort_accuracy_pct_outer_ranges": [
+          71.965354330709,
+          72.065354330709
+        ]
+      },
+      "ratio_cut_0_88": {
+        "TP_candidates_TN_candidates": [
+          [],
+          []
+        ],
+        "disease_prevalence_constraints": {
+          "from_accuracy_outer_bounds_pct": [
+            41.019607843137,
+            41.176470588235
+          ],
+          "from_npv_outer_bounds_pct": [
+            67.222765084201,
+            67.241766512804
+          ],
+          "from_ppv_outer_bounds_pct": [
+            76.882067565368,
+            76.922493784749
+          ]
+        },
+        "table_metrics_when_integer_margins_identified": [],
+        "whole_cohort_accuracy_pct_outer_ranges": [
+          74.121338582677,
+          74.131338582677
+        ]
+      },
+      "rule_both": {
+        "TP_candidates_TN_candidates": [
+          [
+            213
+          ],
+          []
+        ],
+        "disease_prevalence_constraints": {
+          "from_accuracy_outer_bounds_pct": [
+            40.776699029126,
+            41.423948220065
+          ]
+        },
+        "table_metrics_when_integer_margins_identified": [],
+        "whole_cohort_accuracy_pct_outer_ranges": [
+          72.347244094488,
+          72.447244094488
+        ]
+      }
+    }
+  },
+  "wen_2014": {
+    "cut37": {
+      "TP_FP_FN_TN": [
+        36,
+        20,
+        2,
+        18
+      ],
+      "accuracy_pct": 71.052631578947,
+      "npv_pct": 90.0,
+      "ppv_pct": 64.285714285714,
+      "sens_pct": 94.736842105263,
+      "spec_pct": 47.368421052632
+    },
+    "cut411_adjacent_TN_32_and_33_pct": [
+      84.210526315789,
+      86.842105263158
+    ],
+    "cut411_possible_TN_at_n38": [],
+    "cut411_possible_TP_at_n38": [
+      25
+    ],
+    "cut411_specificity_candidates_if_n_at_most38": [
+      [
+        27,
+        32
+      ]
+    ],
+    "ratio": {
+      "TP_FP_FN_TN": [
+        26,
+        10,
+        12,
+        28
+      ],
+      "accuracy_pct": 71.052631578947,
+      "npv_pct": 70.0,
+      "ppv_pct": 72.222222222222,
+      "sens_pct": 68.421052631579,
+      "spec_pct": 73.684210526316
+    }
+  },
+  "zhao_2021": {
+    "AUC_correction_minus_pre": 0.097,
+    "AUC_gap_infimum_at_published_precision": 0.096,
+    "asymptotic_rank_test_p_using_published_margins_no_ties": [
+      0.176039832526,
+      0.006004806892,
+      0.007096272567
+    ],
+    "one_unrounded_slope_arithmetic_positive_control": [
+      0.6322,
+      611.9,
+      1613.888010123379
+    ],
+    "published_rounded_formula_arithmetic_x1000_and_inverse_y1000": [
+      609.7,
+      1619.52380952381
+    ],
+    "synthetic_rank_positive_control_same_AUC": [
+      0.5625,
+      0.5625
+    ]
+  }
+}
