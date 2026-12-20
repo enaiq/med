@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [高危骨髓瘤共识表2：移植证据的分母与终点](early-myeloma-transplant-evidence-lineage/report-zh.md) | DETERMINATION 高危比例来自可评估样本；CONCEPT 81.8% 属任意时点。 |
+| [ROSELLA：随机对照与总生存分析时点](rosella-ovarian-primary-endpoint-lineage/report-zh.md) | 正式试验仅有一种对照；期中和终次总生存各用不同显著性阈值。 |
 
 ## 证据边界
 
