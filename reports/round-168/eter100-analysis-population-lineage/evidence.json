@@ -1,0 +1,354 @@
+{
+  "round": 168,
+  "cutoff_checked": "2026-12-20",
+  "baseline": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "51c126fd1e8811352929644fbd4b12a58e594eec63f26ab90752f23e858c1d50",
+    "paths": 7734
+  },
+  "trial": {
+    "name": "ETER100",
+    "id": "NCT04523272",
+    "arm_order": [
+      "benmelstobart + anlotinib",
+      "sunitinib"
+    ],
+    "cutoff": "2024-01-31",
+    "median_followup_months": 22.8,
+    "screened": 687,
+    "randomised": [
+      266,
+      265
+    ],
+    "safety_treated": [
+      264,
+      264
+    ],
+    "full_analysis": [
+      263,
+      264
+    ],
+    "pfs": {
+      "evaluator": "BICR",
+      "endpoint": "progression-free survival",
+      "comparisons": {
+        "FAS": {
+          "median": [
+            19,
+            9.8
+          ],
+          "median_CI95": [
+            [
+              15.3,
+              22.8
+            ],
+            [
+              8.4,
+              12.4
+            ]
+          ],
+          "HR": 0.53,
+          "HR_CI95": [
+            0.42,
+            0.67
+          ],
+          "p": "<.0001"
+        },
+        "PPS": {
+          "median": [
+            19,
+            11
+          ],
+          "median_CI95": [
+            [
+              16.5,
+              22.8
+            ],
+            [
+              8.5,
+              13.6
+            ]
+          ],
+          "HR": 0.55,
+          "HR_CI95": [
+            0.43,
+            0.7
+          ],
+          "p": "<.0001"
+        }
+      }
+    },
+    "analysis_roles": {
+      "FAS": "randomly assigned, received study treatment and met key inclusion criteria",
+      "PPS": "randomly assigned, protocol-treatment and assessment criteria applied",
+      "safety": "actual treatment",
+      "reader": "blinded independent central review",
+      "treatment_design": "open-label phase 3"
+    },
+    "printed_method_design_label": "placebo-controlled"
+  },
+  "transfer": {
+    "bjcancer": {
+      "date": "2025-11-04",
+      "name": "一线治疗晚期肾透明细胞癌 贝莫苏拜单抗联合安罗替尼或为一线选择",
+      "FAS_label": "全分析集",
+      "FAS_n": [
+        263,
+        264
+      ],
+      "FAS_numeric_key": "trial.pfs.comparisons.FAS",
+      "PPS_label_as_printed": "意向治疗集",
+      "PPS_numeric_key": "trial.pfs.comparisons.PPS"
+    },
+    "esmo_2024": {
+      "label": "randomized",
+      "n": [
+        266,
+        265
+      ]
+    },
+    "asco_2025": {
+      "cutoff": "2024-01-31",
+      "median_followup_months": 22.8,
+      "text_role": "received treatment and evaluated for efficacy",
+      "n": [
+        264,
+        263
+      ],
+      "ORR_pct": [
+        71.6,
+        25.1
+      ],
+      "cp_subgroups": [
+        {
+          "name": "IMDC intermediate–poor",
+          "total": 454,
+          "rates": [
+            [
+              70,
+              63.6,
+              75.9
+            ],
+            [
+              21.6,
+              16.4,
+              27.5
+            ]
+          ],
+          "implied_k_n": [
+            [
+              159,
+              227
+            ],
+            [
+              49,
+              227
+            ]
+          ]
+        },
+        {
+          "name": "Liver metastases",
+          "total": 62,
+          "rates": [
+            [
+              60,
+              42.1,
+              76.1
+            ],
+            [
+              7.4,
+              0.9,
+              24.3
+            ]
+          ],
+          "implied_k_n": [
+            [
+              21,
+              35
+            ],
+            [
+              2,
+              27
+            ]
+          ]
+        },
+        {
+          "name": "Bone metastases",
+          "total": 111,
+          "rates": [
+            [
+              63.2,
+              49.3,
+              75.6
+            ],
+            [
+              16.7,
+              7.9,
+              29.3
+            ]
+          ],
+          "implied_k_n": [
+            [
+              36,
+              57
+            ],
+            [
+              9,
+              54
+            ]
+          ]
+        }
+      ]
+    },
+    "pan_2026": {
+      "label": "randomized",
+      "n": [
+        264,
+        267
+      ],
+      "direct_source": "ESMO 2024 LBA76, in-text reference 4; main Lancet report also appears separately as reference 67"
+    }
+  },
+  "meta": {
+    "endpoint": "objective response rate; OR; DerSimonian–Laird, ordinary normal Wald 95% CI on log OR scale",
+    "row_order": [
+      "CheckMate 9ER",
+      "CLEAR",
+      "ETER100",
+      "JAVELIN Renal 101",
+      "KEYNOTE-426"
+    ],
+    "table1_orr_k_n": [
+      [
+        [
+          180,
+          323
+        ],
+        [
+          90,
+          328
+        ]
+      ],
+      [
+        [
+          253,
+          355
+        ],
+        [
+          131,
+          357
+        ]
+      ],
+      [
+        [
+          189,
+          264
+        ],
+        [
+          66,
+          263
+        ]
+      ],
+      [
+        [
+          264,
+          442
+        ],
+        [
+          142,
+          444
+        ]
+      ],
+      [
+        [
+          262,
+          432
+        ],
+        [
+          170,
+          429
+        ]
+      ]
+    ],
+    "table1_typographical_ORR_pairs": {
+      "checkmate9ER": [
+        55.7,
+        27.4
+      ],
+      "keynote426": [
+        55.7,
+        27.4
+      ]
+    },
+    "table1_eter_CR": {
+      "cell_as_printed": [
+        3,
+        264,
+        0.8
+      ],
+      "arithmetic_percent": 1.1363636363636365
+    },
+    "published_ORR_aggregate": {
+      "OR": 3.74,
+      "CI95": [
+        2.63,
+        5.32
+      ],
+      "I2_pct": 84,
+      "n": 3637
+    }
+  },
+  "sources": {
+    "lancet": {
+      "citation": "Zhou et al. Lancet Oncol. 2025;26(9):1145–1157. DOI 10.1016/S1470-2045(25)00343-2.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40907513/",
+      "publisher": "https://www.sciencedirect.com/science/article/abs/pii/S1470204525003432",
+      "locations": [
+        "Abstract Methods and Findings: trial comparator, analysis-set definitions, randomized and FAS rows, locked efficacy and safety",
+        "Public publisher Excerpt, Methods (the placebo-controlled wording), Findings/safety population"
+      ]
+    },
+    "bj": {
+      "citation": "《全球肿瘤快讯》, 北京大学肿瘤医院，2025-11-04",
+      "url": "https://www.bjcancer.org/Hospitals/Journals/ArticleIndex/13512",
+      "locations": [
+        "Article title/date; paragraphs beginning 主要研究终点 and 在全分析集; first versus second value set; verified on the official site by independent review"
+      ]
+    },
+    "esmo": {
+      "citation": "Sheng et al. Ann Oncol. 2024;35(suppl 2):S1263–S1264. LBA76. DOI 10.1016/j.annonc.2024.08.2319",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2824%2903899-7/abstract",
+      "locations": [
+        "Results, official search-indexed abstract passage obtained before access stopped: 531 randomized, 266/265"
+      ]
+    },
+    "asco": {
+      "citation": "Zhou et al. J Clin Oncol. 2025;43(suppl 16):4536. DOI 10.1200/JCO.2025.43.16_suppl.4536",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2025.43.16_suppl.4536",
+      "locations": [
+        "Abstract Background (overall ORR), Methods and Results (cutoff, arm n and subgroup ORR)"
+      ]
+    },
+    "pan": {
+      "citation": "Pan et al. Front Oncol. 2026;16:1748214. DOI 10.3389/fonc.2026.1748214",
+      "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1748214/full",
+      "locations": [
+        "Renal cell carcinoma clinical subsection, randomized n sentence, ending reference 4; reference 67 separately"
+      ]
+    },
+    "rao": {
+      "citation": "Rao et al. Front Immunol. 2026;17:1805039. DOI 10.3389/fimmu.2026.1805039",
+      "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1805039/full",
+      "locations": [
+        "Table 1, the five overall-population ORR pairs and the ETER100 CR cell",
+        "§2.5–2.6 study measures and model; §3.3 pooled ORR, n=3637"
+      ]
+    }
+  },
+  "novelty": {
+    "old_scope": "R26 covers JAVELIN Renal 101 and RENOTORCH, R37 the distinct anlotinib ALTN-III-04, R83/107 renal adjuvant efficacy, R128 CheckMate 214, R152 papillary RCC/FH-RCC. Compare at the exact paper, trial and endpoint level.",
+    "bounded_public_checks": "Exact trial/DOI/field and correction queries plus public-index checks of PubPeer, Blacklight, Metascience Observatory and Retraction Watch, 2026-12-20.",
+    "restricted_sources": "Trial registry and a separate renal injury-paper portal stopped upon access challenge; earlier official ESMO abstract index used with its status only. No raw files, figures, individual records, or actual treatment procedures used."
+  }
+}
