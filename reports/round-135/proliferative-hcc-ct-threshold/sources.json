@@ -1,0 +1,86 @@
+{
+  "audit": "R135",
+  "checked_UTC": "2026-12-20",
+  "primary_doi": "10.16016/j.2097-0927.202411115",
+  "publications": [
+    {
+      "key": "CT-Cheng-2025",
+      "doi": "10.16016/j.2097-0927.202411115",
+      "title": "基于增强CT术前诊断增殖型肝细胞癌的临床价值及预后分析",
+      "authors": "成杰、魏晓凡、陈伟、叶小龙、张维",
+      "journal": "陆军军医大学学报 2025;47(7):708–719",
+      "landing": "https://castjournals.cast.org.cn/joweb/ljjydxxb/CN/10.16016/j.2097-0927.202411115",
+      "issue_landing": "https://castjournals.cast.org.cn/joweb/ljjydxxb/CN/2025/47/7",
+      "anchors": {
+        "708": "中英文摘要，三组诊断表现",
+        "710": "§1.1、§1.3、图1来源、人数与病理标签",
+        "711": "§1.6诊断阈值与§2.1年龄叙述",
+        "712": "表1 HBV-DNA/年龄与病理分区",
+        "713": "表3三项影像频数、表4 Logistic 回归系数",
+        "714": "§§2.4–2.5 表现与合并队列分组文字",
+        "715": "图4四变量列线图",
+        "716": "图5G外站ROC、图6预后分组与图注"
+      },
+      "origin_versions": [
+        {
+          "object": "十二页正式印版",
+          "bytes": 3371595,
+          "sha256": "cdf2ff2ccf153f431589dfe54714a775c64fac101fa038b4e66eb9c01a70b8b4"
+        },
+        {
+          "object": "原刊图4底层聚合标尺，图层标签由正式页面合成",
+          "page": 715,
+          "PDF_XObject": 135,
+          "dimensions": [
+            945,
+            609
+          ],
+          "bytes": 26522,
+          "sha256": "6b1e967d598897890ef8e15b091a7ba9d79267f3b8e78385fad8bb1acad4cdab"
+        },
+        {
+          "object": "原刊图5底层聚合绘图区",
+          "page": 716,
+          "PDF_XObject": 206,
+          "dimensions": [
+            2634,
+            2304
+          ],
+          "bytes": 655293,
+          "sha256": "301107aa7e20ea57a667c71f337806abe36c2eb58264005bb6c9fc3dea44c269"
+        }
+      ]
+    },
+    {
+      "key": "MRI-Chen-CMA-2025",
+      "doi": "10.3760/cma.j.cn501113-20240509-00246",
+      "journal": "中华肝脏病杂志 2025;33(3):227–236",
+      "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12899229/",
+      "index_landing": "https://pubmed.ncbi.nlm.nih.gov/40274548/",
+      "issue_landing": "https://cs.medjournals.cn/cn/toc/65780",
+      "anchors": [
+        "摘要及作者贡献声明：两所医院、2017.09–2022.11、MRI 556人、成杰与陈凤喜同文"
+      ]
+    },
+    {
+      "key": "MRI-Chen-QIMS-2025",
+      "doi": "10.21037/qims-2024-2656",
+      "journal": "Quantitative Imaging in Medicine and Surgery 2025;15(10):9778–9791",
+      "landing": "https://qims.amegroups.org/article/view/141845/html",
+      "html_snapshot": {
+        "bytes": 142552,
+        "sha256": "5ec02ee8a52ffdcb9f5b1a4bb806b75011db6ea90da8db642898329828d37914"
+      },
+      "anchors": [
+        "Abstract Results 与 Comparison of the models：外验 hybrid/DL 同两 AUC，不同 P",
+        "Methods / Patients：机构、窗口、审批号；Table 3"
+      ]
+    }
+  ],
+  "reproduction": {
+    "program": "verify.py",
+    "expected_output": "results.json",
+    "command": "python3 -B verify.py | diff -u results.json -",
+    "inputs": "刊载汇总表、图1入组数字、图4汇总刻度坐标、图5G曲线字面图格和摘要/正文印刷P"
+  }
+}

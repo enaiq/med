@@ -1,0 +1,302 @@
+{
+  "confusion_matrix": {
+    "training": {
+      "P": 113,
+      "N": 250,
+      "TP": 94,
+      "FN": 19,
+      "TN": 162,
+      "FP": 88,
+      "sensitivity_printed_percent": 83.19,
+      "specificity_printed_percent": 64.8,
+      "AUC_printed": ".805",
+      "marginal_counts_in_negative_class": {
+        "HBV_DNA_negative": 157,
+        "incomplete_capsule": 119,
+        "necrosis_or_ischemia": 54,
+        "rim_arterial_hyperenhancement": 6
+      }
+    },
+    "internal": {
+      "P": 56,
+      "N": 100,
+      "TP": 38,
+      "FN": 18,
+      "TN": 75,
+      "FP": 25,
+      "sensitivity_printed_percent": 67.86,
+      "specificity_printed_percent": 75.0,
+      "AUC_printed": ".793",
+      "marginal_counts_in_negative_class": {
+        "HBV_DNA_negative": 69,
+        "incomplete_capsule": 51,
+        "necrosis_or_ischemia": 19,
+        "rim_arterial_hyperenhancement": 5
+      }
+    },
+    "external": {
+      "P": 29,
+      "N": 55,
+      "TP": 21,
+      "FN": 8,
+      "TN": 50,
+      "FP": 5,
+      "sensitivity_printed_percent": 72.41,
+      "specificity_printed_percent": 90.91,
+      "AUC_printed": ".842",
+      "marginal_counts_in_negative_class": {
+        "HBV_DNA_negative": 46,
+        "incomplete_capsule": 24,
+        "necrosis_or_ischemia": 3,
+        "rim_arterial_hyperenhancement": 2
+      }
+    }
+  },
+  "fixed_threshold_bound": {
+    "negative_class": {
+      "training": {
+        "N": 250,
+        "printed_FP": 88,
+        "at_most_C_or_D": 60,
+        "at_least_FP_with_C_equals_D_equals_zero": 28,
+        "at_least_A_and_B": 26
+      },
+      "internal": {
+        "N": 100,
+        "printed_FP": 25,
+        "at_most_C_or_D": 24,
+        "at_least_FP_with_C_equals_D_equals_zero": 1,
+        "at_least_A_and_B": 20
+      },
+      "external": {
+        "N": 55,
+        "printed_FP": 5,
+        "at_most_C_or_D": 5,
+        "at_least_FP_with_C_equals_D_equals_zero": 0,
+        "at_least_A_and_B": 15
+      }
+    },
+    "cutoff_follows_training_or_internal_reported_point": {
+      "external_FP_at_least": 15,
+      "external_specificity_at_most": 0.7272727272727273,
+      "external_reported_FP": 5,
+      "minimum_FP_excess": 10
+    }
+  },
+  "figure4": [
+    {
+      "term": "HBV_DNA_negative",
+      "x0": 24,
+      "x_end": 278,
+      "image_points": 27.78993435,
+      "image_points_bound_2px": [
+        27.35229759,
+        28.22757112
+      ],
+      "table4_same_scale_points": 38.59470468,
+      "table4_points_bound_allowing_rounding": [
+        38.55942988,
+        38.62999745
+      ],
+      "intervals_disjoint": true,
+      "printed_OR_compatible_with_exp_of_rounded_B": true
+    },
+    {
+      "term": "incomplete_capsule",
+      "x0": 24,
+      "x_end": 768,
+      "image_points": 81.40043764,
+      "image_points_bound_2px": [
+        80.96280088,
+        81.8380744
+      ],
+      "table4_same_scale_points": 83.50305499,
+      "table4_points_bound_allowing_rounding": [
+        83.45635022,
+        83.54978355
+      ],
+      "intervals_disjoint": true,
+      "printed_OR_compatible_with_exp_of_rounded_B": true
+    },
+    {
+      "term": "necrosis_or_ischemia",
+      "x0": 24,
+      "x_end": 416,
+      "image_points": 42.88840263,
+      "image_points_bound_2px": [
+        42.45076586,
+        43.32603939
+      ],
+      "table4_same_scale_points": 45.36659878,
+      "table4_points_bound_allowing_rounding": [
+        45.32960041,
+        45.40361599
+      ],
+      "intervals_disjoint": true,
+      "printed_OR_compatible_with_exp_of_rounded_B": true
+    },
+    {
+      "term": "rim_arterial_hyperenhancement",
+      "x0": 24,
+      "x_end": 938,
+      "image_points": 100.0,
+      "image_points_bound_2px": [
+        100.0,
+        100.0
+      ],
+      "table4_same_scale_points": 100.0,
+      "table4_points_bound_allowing_rounding": [
+        100.0,
+        100.0
+      ],
+      "intervals_disjoint": false,
+      "printed_OR_compatible_with_exp_of_rounded_B": true
+    }
+  ],
+  "figure5G": {
+    "axis_pixels": [
+      61,
+      626,
+      2235,
+      1679
+    ],
+    "tolerance_px": 3,
+    "markers": [
+      {
+        "x": 61,
+        "y": 2235,
+        "cumulative_FP": 0,
+        "cumulative_TP": 0
+      },
+      {
+        "x": 61,
+        "y": 2159,
+        "cumulative_FP": 0,
+        "cumulative_TP": 4
+      },
+      {
+        "x": 71,
+        "y": 2159,
+        "cumulative_FP": 1,
+        "cumulative_TP": 4
+      },
+      {
+        "x": 71,
+        "y": 2043,
+        "cumulative_FP": 1,
+        "cumulative_TP": 10
+      },
+      {
+        "x": 71,
+        "y": 2024,
+        "cumulative_FP": 1,
+        "cumulative_TP": 11
+      },
+      {
+        "x": 81,
+        "y": 1966,
+        "cumulative_FP": 2,
+        "cumulative_TP": 14
+      },
+      {
+        "x": 92,
+        "y": 1967,
+        "cumulative_FP": 3,
+        "cumulative_TP": 14
+      },
+      {
+        "x": 101,
+        "y": 1871,
+        "cumulative_FP": 4,
+        "cumulative_TP": 19
+      },
+      {
+        "x": 112,
+        "y": 1832,
+        "cumulative_FP": 5,
+        "cumulative_TP": 21
+      },
+      {
+        "x": 123,
+        "y": 1832,
+        "cumulative_FP": 6,
+        "cumulative_TP": 21
+      },
+      {
+        "x": 184,
+        "y": 1795,
+        "cumulative_FP": 12,
+        "cumulative_TP": 23
+      },
+      {
+        "x": 389,
+        "y": 1737,
+        "cumulative_FP": 32,
+        "cumulative_TP": 26
+      },
+      {
+        "x": 626,
+        "y": 1679,
+        "cumulative_FP": 55,
+        "cumulative_TP": 29
+      }
+    ],
+    "AUC_twice_pair_numerator": 2685,
+    "AUC_twice_pair_denominator": 3190,
+    "AUC": 0.841692789969,
+    "AUC_rounded_3_places": 0.842,
+    "max_Youden": 0.633228840125,
+    "max_Youden_points": [
+      {
+        "FP": 5,
+        "TP": 21
+      }
+    ]
+  },
+  "figure1_flow": {
+    "southwest": {
+      "surgery": 2566,
+      "excluded": [
+        701,
+        456,
+        451,
+        401,
+        38
+      ],
+      "analyzed": 519
+    },
+    "chongqing_second": {
+      "surgery": 367,
+      "excluded": [
+        102,
+        56,
+        50,
+        54,
+        21
+      ],
+      "analyzed": 84
+    }
+  },
+  "external_age_direction": {
+    "table1_external": {
+      "nonproliferative_mean_sd": [
+        59,
+        10
+      ],
+      "proliferative_mean_sd": [
+        54,
+        11
+      ]
+    },
+    "difference_proliferative_minus_nonproliferative_years": -5,
+    "printed_P": 0.045,
+    "section_2_1_prose_direction": "proliferative group older"
+  },
+  "other_paper_QIMS": {
+    "external_hybrid_AUC": 0.771,
+    "external_DL_AUC": 0.788,
+    "comparison_P_abstract": ".065",
+    "comparison_P_results": ".650",
+    "ratio_results_P_over_abstract_P": 10.0
+  }
+}

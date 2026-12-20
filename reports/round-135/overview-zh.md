@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文IQCODE验证与转引](iqcode-chinese-validation-lineage/report-zh.md) | 核对共识阈值、全MCI与亚组分母、16项总分及Cochrane译文。 |
+| [增殖型肝细胞癌CT模型](proliferative-hcc-ct-threshold/report-zh.md) | 固定训练阈值的外站特异度上界72.73%；核对ROC正控和图表权重。 |
 
 ## 证据边界
 
