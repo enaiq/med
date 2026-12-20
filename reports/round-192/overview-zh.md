@@ -8,6 +8,7 @@
 | [心脏原发淋巴瘤题名与分母](primary-cardiac-lymphoma-metadata-and-denominators/report-zh.md) | 同刊三篇作品出现同一英文题名；另核预后层和随访率的刊载分母。 |
 | [复发宫颈癌 EMPOWER 与 GOG‑240 引文](cervical-empower-gog240-label-lineage/report-zh.md) | 两篇二次来源混用开放盲法与全因安全标签；GOG‑240 双语摘要的终点不一。 |
 | [十二指肠神经内分泌瘤的区间与分析集](duodenal-net-css-and-analytic-denominators/report-zh.md) | 原刊分期行区间与另一行逐位相同；独立转移模型的公开深度分母可分层。 |
+| [KEYNOTE‑204 与霍奇金淋巴瘤引文](keynote204-cpi-endpoint-lineage/report-zh.md) | 正式会报疗效表套用安全分母；国内转述把含CPI的分析写作指定联用。 |
 
 ## 证据边界
 
