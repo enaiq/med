@@ -8,6 +8,8 @@
 | [脑肿瘤 MRI：两篇国内原刊的同组图表](meningioma-mri/report-zh.md) | 同首作者、其他署名不同的两刊，80表格数值完全一致，30个图格及8条曲线按原版配准对应。 |
 | [肺大细胞神经内分泌癌：风险表、分层与下游汇总](lcnec-lineage/report-zh.md) | 同一术后化疗组20月风险人数图1为18、拆组图2加总48；29人组的分期六格加总30。 |
 | [胆囊癌术后复发：决策曲线与列线图](gallbladder-recurrence-dca-audit/REPORT.md) | 同队列三年累计结局的全干预零点先降后升，且2、3年由纵轴与零点反推的比例区间分离。 |
+| [丙戊酸与痴呆激越：国内量表及 VALID 登记](valproate-agitation-valid/report-zh.md) | 国内原刊两组年龄离散度均低于已刊极值给出的下界；VALID 单组原表印1117，实际随机160。 |
+| [子宫内膜癌免疫治疗：试验人群和随访栏](endometrial-mmr-trial-lineage/report-zh.md) | 国内原刊将中位无进展生存月数填到12个月率栏；对另一试验以75名筛查者配3/23的回应率。 |
 
 ## 证据边界
 

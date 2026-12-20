@@ -1,0 +1,73 @@
+{
+  "fan": {
+    "order": ["quetiapine", "valproate_sodium"],
+    "chinese_abstract_total": 84,
+    "english_abstract_total": 48,
+    "randomized": [40, 44],
+    "discontinued_for_adverse_events": [4, 1],
+    "adverse_affected": [10, 3],
+    "adverse_test_printed": ["5.2950", "0.0214"],
+    "age": [
+      {"range": [58, 76], "mean": "63.15", "dispersion": "0.09"},
+      {"range": [59, 78], "mean": "64.39", "dispersion": "0.17"}
+    ],
+    "score_tables": {
+      "NPI_total": {"before": [["95.43","28.17"],["96.17","27.39"]], "after": [["49.29","12.35"],["40.13","11.28"]], "t": "3.5375", "p": "0.0007"},
+      "NPI_agitation": {"before": [["2.96","0.83"],["2.95","0.79"]], "after": [["1.18","0.25"],["1.08","0.19"]], "t": "2.0485", "p": "0.0442"},
+      "NPI_distress": {"before": [["45.31","13.27"],["45.39","12.76"]], "after": [["26.57","8.83"],["22.61","7.25"]], "t": "2.2334", "p": "0.0285"},
+      "MMSE": {"before": [["13.15","3.96"],["14.02","3.08"]], "after": [["16.04","3.28"],["19.96","4.67"]], "t": "4.4830", "p": "0.0000"},
+      "SCAG": {"before": [["36.15","8.63"],["35.96","7.96"]], "after": [["37.79","0.49"],["39.02","1.37"]], "t": "5.5760", "p": "0.0000"}
+    }
+  },
+  "valid": {
+    "trial_id": "NCT00071721",
+    "order": ["placebo", "valproate"],
+    "screened": 513,
+    "not_randomized": 200,
+    "randomized": [160,153],
+    "figure1": {
+      "month24_on_medication": [63,59],
+      "month24_off_medication": [15,27],
+      "pre_month24_lost_follow_up": [82,67],
+      "month26_completed": [69,81],
+      "pre_month26_lost_follow_up": [91,72]
+    },
+    "registry_month26_overall_completed": [69,81],
+    "table2_12mo_mmse_n": [1117,112],
+    "table2_12mo_adas_cog_n": [117,111],
+    "primary_events_publication": [29,25],
+    "primary_events_registry": [29,25],
+    "primary_hazard_ratio_publication": "0.96",
+    "primary_hazard_ratio_registry": "0.958",
+    "primary_p": "0.88",
+    "registration_inclusion_npi_since_onset": ">=1",
+    "publication_inclusion_npi_since_onset": "<1",
+    "registration_publication_cutoff": [null,3],
+    "table2_baseline_npi_domain_means": {
+      "delusions": ["0.032","0.060"],
+      "agitation": ["0.14","0.11"],
+      "hallucinations": ["0.02","0.007"]
+    },
+    "registration_cmai_range": [29,203],
+    "table2_cmai": [
+      ["11.9","10.9"], ["12.5","11.6"], ["13.7","12.0"], ["13.1","11.5"], ["12.1","10.6"]
+    ],
+    "month24_endpoints": {
+      "ADAS-cog": {"paper_n": [83,91], "registry_n": [160,153], "paper_mean": ["41.9","42.3"], "registry_mean": ["41.9","42.3"], "paper_sd": ["14.4","14.3"], "registry_sd": ["14.4","14.3"]},
+      "ADCS-ADL": {"paper_n": [76,82], "registry_n": [160,153], "paper_mean": ["41","35.1"], "registry_mean": ["41.0","35.1"], "paper_sd": ["14.81","20.3"], "registry_sd": ["14.81","20.3"]},
+      "CDR-SOB": {"paper_n": [78,88], "registry_n": [160,153], "paper_mean": ["11.5","12"], "registry_mean": ["11.5","12.0"], "paper_sd": ["3.7","4.1"], "registry_sd": ["3.7","4.1"]},
+      "CMAI": {"paper_n": [75,86], "registry_n": [160,153], "paper_mean": ["12.1","10.6"], "registry_mean": ["12.1","10.6"], "paper_sd": ["10.9","11.6"], "registry_sd": ["10.9","11.6"]},
+      "ADCS-CGIC": {"paper_n": [74,85], "registry_n": [160,153], "paper_mean": ["5.5","5.7"], "registry_mean": ["5.5","5.7"], "paper_sd": ["1.1","0.9"], "registry_sd": ["1.1","0.9"]}
+    },
+    "paired_mri_in_fleisher_abstract": 89,
+    "valid_hippocampal": [45,43],
+    "valid_whole_brain": [35,31],
+    "valid_ventricular": [38,33]
+  },
+  "qiu": {
+    "treated": 116,
+    "abstract_percent_effective_ineffective_unknown": ["62.1","12.1","25.9"],
+    "poster_percent_effective_ineffective_unknown": ["62.1","12.1","25.9"],
+    "tariot_bibliography_number": 9
+  }
+}
