@@ -1,0 +1,464 @@
+{
+  "schema": "med-public-source-audit-1",
+  "as_of": "2026-12-20",
+  "arms": [
+    "吉西他滨",
+    "吉西他滨＋卡培他滨"
+  ],
+  "baseline": {
+    "lancet_2017": {
+      "randomized": [
+        367,
+        365
+      ],
+      "withdrawal_before_treatment": [
+        1,
+        1
+      ],
+      "analysis": [
+        366,
+        364
+      ],
+      "sex": {
+        "male": [
+          212,
+          202
+        ],
+        "female": [
+          154,
+          162
+        ]
+      },
+      "death_by_sex": {
+        "male": [
+          147,
+          120
+        ],
+        "female": [
+          92,
+          99
+        ]
+      },
+      "sex_hr": {
+        "male": [
+          0.72,
+          0.57,
+          0.92
+        ],
+        "female": [
+          0.94,
+          0.71,
+          1.25
+        ]
+      },
+      "venous_table": {
+        "yes": [
+          63,
+          39
+        ],
+        "no": [
+          298,
+          323
+        ],
+        "unknown": [
+          5,
+          2
+        ]
+      },
+      "venous_fig3": {
+        "no": {
+          "n": [
+            63,
+            39
+          ],
+          "death": [
+            44,
+            28
+          ],
+          "hr_ci": [
+            1.04,
+            0.65,
+            1.68
+          ]
+        },
+        "yes": {
+          "n": [
+            298,
+            323
+          ],
+          "death": [
+            192,
+            190
+          ],
+          "hr_ci": [
+            0.8,
+            0.65,
+            0.98
+          ]
+        }
+      },
+      "surgery": {
+        "whipple": [
+          188,
+          182
+        ],
+        "pylorus_preserving": [
+          122,
+          129
+        ],
+        "total": [
+          27,
+          22
+        ],
+        "distal": [
+          29,
+          31
+        ]
+      },
+      "cutoff": "2016-03-09",
+      "deaths": 458,
+      "median_os_month": [
+        25.5,
+        28
+      ],
+      "os_hr": [
+        0.82,
+        0.68,
+        0.98
+      ],
+      "os_p": 0.032
+    },
+    "jama_surg_2019": {
+      "analysis_total": 730,
+      "sex_total": {
+        "male": 414,
+        "female": 316
+      }
+    },
+    "jco_2025": {
+      "analysis": [
+        367,
+        365
+      ],
+      "median_followup_month": 104,
+      "sex": {
+        "female": [
+          212,
+          203
+        ],
+        "male": [
+          155,
+          162
+        ]
+      },
+      "death_by_sex": {
+        "female": [
+          172,
+          150
+        ],
+        "male": [
+          124,
+          120
+        ]
+      },
+      "sex_hr": {
+        "female": [
+          0.77,
+          0.61,
+          0.95
+        ],
+        "male": [
+          0.93,
+          0.72,
+          1.19
+        ]
+      },
+      "sex_p": {
+        "female": 0.016,
+        "male": 0.559
+      },
+      "deaths": 566,
+      "median_os_month": [
+        28.4,
+        31.6
+      ],
+      "os_hr": [
+        0.83,
+        0.71,
+        0.98
+      ],
+      "os_logrank_chi2": 4.66,
+      "os_p": 0.031,
+      "rfs_median_month": [
+        18.3,
+        21.3
+      ],
+      "rfs_hr": [
+        0.85,
+        0.72,
+        1
+      ],
+      "rfs_logrank_chi2": 3.76,
+      "rfs_p": 0.053,
+      "espac4_prodige24_eligibility": {
+        "nominal_n": [
+          95,
+          98
+        ],
+        "fig3b_ci": [
+          0.71,
+          0.52,
+          0.98
+        ],
+        "fig3b_p": 0.038,
+        "fig4_ci": [
+          0.79,
+          0.58,
+          1.08
+        ],
+        "fig4_p": 0.147,
+        "interaction_p": 0.681
+      }
+    }
+  },
+  "procedure_col_order": [
+    "PRODIGE24 mFOLFIRINOX",
+    "PRODIGE24 吉西他滨",
+    "ESPAC4 吉西他滨",
+    "ESPAC4 吉西他滨＋卡培他滨"
+  ],
+  "procedure": {
+    "group_n": [
+      247,
+      246,
+      367,
+      365
+    ],
+    "pancreatoduodenectomy": [
+      202,
+      190,
+      310,
+      311
+    ],
+    "venous_resection": [
+      53,
+      69,
+      63,
+      39
+    ],
+    "printed_den": [
+      255,
+      259,
+      373,
+      350
+    ],
+    "printed_pancreatoduodenectomy_percent_tenths": [
+      792,
+      734,
+      831,
+      889
+    ],
+    "printed_venous_percent_tenths": [
+      208,
+      266,
+      169,
+      111
+    ],
+    "printed_control_r0_num": [
+      148,
+      134,
+      147,
+      146
+    ],
+    "printed_control_r0_percent_tenths": [
+      599,
+      545,
+      401,
+      400
+    ],
+    "venous_combined": [
+      [
+        122,
+        490
+      ],
+      [
+        102,
+        723
+      ]
+    ]
+  },
+  "registration": {
+    "espac4": [
+      "ISRCTN96397434",
+      "2007-004299-38"
+    ],
+    "incorrect_cross_reference": "NCT00058201",
+    "ctgov_title": "European Study Group For Pancreatic Cancer - Trial 3",
+    "ctgov_secondary_id": "RLUH-NCRI-ESPAC-3V2",
+    "ctgov_interventions": [
+      "fluorouracil",
+      "gemcitabine hydrochloride",
+      "leucovorin calcium",
+      "clinical observation"
+    ],
+    "espac4_registered_on": "2008-02-08",
+    "espac4_first_recruitment": "2008-11-10",
+    "jaspac_id": "UMIN000000655",
+    "jaspac_disclosed": "2007-04-01",
+    "jaspac_first_recruitment": "2007-04-11"
+  },
+  "china": {
+    "journal": "Journal of the National Cancer Center",
+    "paper": "10.1016/j.jncc.2022.08.006",
+    "adjuvant_gem_only_ref": 51,
+    "adjuvant_gemcap_ref": 53,
+    "adjuvant_s1_ref": 15,
+    "metastatic_gem_nab_paclitaxel_ref": 51,
+    "ref_51_trial": "CONKO-001",
+    "mpact_doi": "10.1056/NEJMoa1304369",
+    "mpact_n": [
+      431,
+      430
+    ],
+    "mpact_median_os_month": [
+      8.5,
+      6.7
+    ],
+    "jaspac_n_randomized": [
+      193,
+      192
+    ],
+    "jaspac_n_pp": [
+      190,
+      187
+    ],
+    "jaspac_5_year_os_percent": [
+      24.4,
+      44.1
+    ],
+    "jaspac_hr_ci": [
+      0.57,
+      0.44,
+      0.72
+    ],
+    "jaspac_ni_margin": 1.25,
+    "jaspac_cutoff": "2016-01-15"
+  },
+  "sources": {
+    "lancet_2017": {
+      "doi": "10.1016/S0140-6736(16)32409-6",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0140673616324096",
+      "loc": "Results; Fig 1; Table 1 print pp.1015–1016; Fig 3 print p.1021",
+      "pdf": "https://repository.icr.ac.uk/server/api/core/bitstreams/ce96e928-b31e-4609-ae74-27e6a2d27eff/content",
+      "file": "espac4-2017.pdf",
+      "sha256": "732cf33a299de04f20b239beb99834e8a3c2e248d7e3a90938618a0009a00ff3"
+    },
+    "jco_2025": {
+      "doi": "10.1200/JCO.24.01118",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.24.01118",
+      "loc": "Context p.1241; Results/Table 1 p.1244–1245; Fig 3 p.1248; Fig 4 p.1249",
+      "pdf": "https://www.diva-portal.org/smash/get/diva2%3A1952366/FULLTEXT01.pdf",
+      "independent_published_pdf": "https://inrepo02.dkfz.de/record/294832/files/palmer-et-al-2024-pancreatic-adenocarcinoma-long-term-outcomes-of-adjuvant-therapy-in-the-espac4-phase-iii-trial.pdf?version=1",
+      "file": "espac4-2025-diva.pdf",
+      "sha256": "738419034c34f19cedc6dd08a08551bfb9b82c785dcbf484a85b335ebe579148"
+    },
+    "jama_surg": {
+      "doi": "10.1001/jamasurg.2019.3337",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727687/",
+      "loc": "Abstract sex totals; Trial Registration; Table 1",
+      "peer_reviewed_original": "https://doi.org/10.1001/jamasurg.2019.3337"
+    },
+    "jncc": {
+      "doi": "10.1016/j.jncc.2022.08.006",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2667005422000618",
+      "loc": "Table 7 p.210 (PDF p.6), Table 12 p.212 (PDF p.8), [51] p.214 (PDF p.10)",
+      "pdf": "https://rcastoragev2.blob.core.windows.net/9e64c5ad05bdc0d88a75e065ca5c3200/main.PMC11256594.pdf",
+      "file": "csco-2022.pdf",
+      "sha256": "aed1ccc5520648b8846304d339d747c82b4b2cb531265627d9f35bf65f752ee0"
+    },
+    "isrctn4": {
+      "doi": "10.1186/ISRCTN96397434",
+      "url": "https://www.isrctn.com/ISRCTN96397434",
+      "loc": "Additional identifiers, physical PDF p.2; last edited 31 March 2025 as printed",
+      "pdf": "https://www.isrctn.com/pdf/ISRCTN96397434",
+      "file": "isrctn-96397434.pdf",
+      "sha256": "197a69d8fbafdc8bc8018c7b8e3474c842141717331e79e3a3b3fbb12ba3d233"
+    },
+    "clinicaltrials": {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT00058201",
+      "loc": "protocolSection.identificationModule, armsInterventionsModule, descriptionModule, referencesModule",
+      "file": "ctgov-NCT00058201.json",
+      "sha256": "46e85607130d8d25f3515e343c4071794ee090feebb472be0be0478b41225a4d"
+    },
+    "espac3_trial": {
+      "doi": "10.1001/jama.2010.1275",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/186548",
+      "loc": "Abstract and Trial Registration; n=1,088"
+    },
+    "nci": {
+      "url": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+      "loc": "Treatment of Resectable or Borderline Resectable Pancreatic Cancer, Adjuvant Chemotherapy, items 2 and 5"
+    },
+    "domestic_positive": {
+      "doi": "10.1186/s13045-024-01613-x",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11468220/pdf/#page=11",
+      "loc": "Table 3"
+    },
+    "conko": {
+      "doi": "10.1001/jama.2013.279201",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24104372/",
+      "loc": "Post-resection monotherapy versus observation"
+    },
+    "mpact": {
+      "doi": "10.1056/NEJMoa1304369",
+      "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa1304369",
+      "loc": "Methods and Results"
+    },
+    "jaspac": {
+      "doi": "10.1016/S0140-6736(16)30583-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27265347/",
+      "loc": "Methods, Results, paragraph on date of follow-up",
+      "registry": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000000791",
+      "public_protocol": "https://www.fuji-pvc.jp/center/jaspac/01/pdf/JASPAC01_Protocol%20ver1.42%20(English).pdf"
+    },
+    "eudract": {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2007-004299-38/GB",
+      "loc": "A.3–A.5.1: ESPAC-4, combination, ISRCTN96397434, Version 7 dated 21 July 2011"
+    }
+  },
+  "novelty": {
+    "tested_datasets": [
+      [
+        "Blacklight paper list",
+        500
+      ],
+      [
+        "Metascience Observatory RNG",
+        418
+      ],
+      [
+        "Metascience Observatory Supplement",
+        26
+      ]
+    ],
+    "exact_id_or_title_hits": [
+      0,
+      0,
+      0
+    ],
+    "checked": "2026-12-20",
+    "query_terms": [
+      "10.1200/JCO.24.01118",
+      "10.1016/S0140-6736(16)32409-6",
+      "10.1016/S0140-6736(16)30583-9",
+      "10.1016/j.jncc.2022.08.006",
+      "10.1001/jamasurg.2019.3337",
+      "ISRCTN96397434",
+      "UMIN000000655",
+      "ESPAC4 Phase III Trial",
+      "Chinese Society of Clinical Oncology (CSCO): Clinical guidelines for the diagnosis and treatment of pancreatic cancer"
+    ],
+    "search_notes": "Publisher, PubMed, open PubPeer search results; the papers, cross-listed text, and protocol details were public. New claims are cross-checks of specifically identified field pairs, not first knowledge of the fields.",
+    "queries_scope_caveat": "The same broad searches for ESPAC4/JASPAC identifiers were separate from existing R16 pancreatic surgery, R23 NOTABLE, and published cohort/molecular or advanced disease work in the repository."
+  }
+}
