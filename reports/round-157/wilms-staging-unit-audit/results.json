@@ -1,0 +1,323 @@
+{
+  "Anhui_32_SIOP_both_modalities": {
+    "paired_exact_McNemar_complete_margins": [
+      {
+        "CT_only_wrong": 13,
+        "MRI_only_wrong": 7,
+        "P_exact_two_sided": 0.26317596435546875,
+        "discordant_count": 20,
+        "shared_wrong_count": 0
+      },
+      {
+        "CT_only_wrong": 12,
+        "MRI_only_wrong": 6,
+        "P_exact_two_sided": 0.237884521484375,
+        "discordant_count": 18,
+        "shared_wrong_count": 1
+      },
+      {
+        "CT_only_wrong": 11,
+        "MRI_only_wrong": 5,
+        "P_exact_two_sided": 0.210113525390625,
+        "discordant_count": 16,
+        "shared_wrong_count": 2
+      },
+      {
+        "CT_only_wrong": 10,
+        "MRI_only_wrong": 4,
+        "P_exact_two_sided": 0.1795654296875,
+        "discordant_count": 14,
+        "shared_wrong_count": 3
+      },
+      {
+        "CT_only_wrong": 9,
+        "MRI_only_wrong": 3,
+        "P_exact_two_sided": 0.14599609375,
+        "discordant_count": 12,
+        "shared_wrong_count": 4
+      },
+      {
+        "CT_only_wrong": 8,
+        "MRI_only_wrong": 2,
+        "P_exact_two_sided": 0.109375,
+        "discordant_count": 10,
+        "shared_wrong_count": 5
+      },
+      {
+        "CT_only_wrong": 7,
+        "MRI_only_wrong": 1,
+        "P_exact_two_sided": 0.0703125,
+        "discordant_count": 8,
+        "shared_wrong_count": 6
+      },
+      {
+        "CT_only_wrong": 6,
+        "MRI_only_wrong": 0,
+        "P_exact_two_sided": 0.03125,
+        "discordant_count": 6,
+        "shared_wrong_count": 7
+      }
+    ],
+    "pooled_accuracy": {
+      "CT": {
+        "candidate_correct_per_one_vs_rest_on32": {
+          "I": 23,
+          "II": 19,
+          "III": 28,
+          "IV": 32,
+          "V": 32
+        },
+        "if_arbitrary_5_binary_decisions_whole_profile_correct_count_bounds": [
+          6,
+          19
+        ],
+        "if_exhaustive_single_label_exact_accuracy_percent": 59.375,
+        "if_exhaustive_single_label_exact_correct": [
+          19,
+          32
+        ],
+        "if_exhaustive_single_label_exact_error_count": 13,
+        "if_exhaustive_single_label_unordered_error_type_count": {
+          "II_with_III": 4,
+          "I_with_II": 9
+        },
+        "incident_error_counts_per_stage": {
+          "I": 9,
+          "II": 13,
+          "III": 4,
+          "IV": 0,
+          "V": 0
+        },
+        "pooled_minus_single_label_accuracy_percentage_points": 24.375,
+        "pooled_success_denominator": [
+          134,
+          160
+        ],
+        "printed_per_stage_percent": {
+          "I": "71.88",
+          "II": "59.38",
+          "III": "87.50",
+          "IV": "100.00",
+          "V": "100.00"
+        },
+        "published_total_percent": "83.75"
+      },
+      "MRI": {
+        "candidate_correct_per_one_vs_rest_on32": {
+          "I": 26,
+          "II": 25,
+          "III": 31,
+          "IV": 32,
+          "V": 32
+        },
+        "if_arbitrary_5_binary_decisions_whole_profile_correct_count_bounds": [
+          18,
+          25
+        ],
+        "if_exhaustive_single_label_exact_accuracy_percent": 78.125,
+        "if_exhaustive_single_label_exact_correct": [
+          25,
+          32
+        ],
+        "if_exhaustive_single_label_exact_error_count": 7,
+        "if_exhaustive_single_label_unordered_error_type_count": {
+          "II_with_III": 1,
+          "I_with_II": 6
+        },
+        "incident_error_counts_per_stage": {
+          "I": 6,
+          "II": 7,
+          "III": 1,
+          "IV": 0,
+          "V": 0
+        },
+        "pooled_minus_single_label_accuracy_percentage_points": 13.125,
+        "pooled_success_denominator": [
+          146,
+          160
+        ],
+        "printed_per_stage_percent": {
+          "I": "81.25",
+          "II": "78.12",
+          "III": "96.88",
+          "IV": "100.00",
+          "V": "100.00"
+        },
+        "published_total_percent": "91.25"
+      }
+    },
+    "stage_rates_with_unique_denominator32": {
+      "CT_I": {
+        "only_candidates_for_denominator_at_most32": [
+          [
+            23,
+            32
+          ]
+        ],
+        "rate": "71.88"
+      },
+      "CT_II": {
+        "only_candidates_for_denominator_at_most32": [
+          [
+            19,
+            32
+          ]
+        ],
+        "rate": "59.38"
+      },
+      "MRI_III": {
+        "only_candidates_for_denominator_at_most32": [
+          [
+            31,
+            32
+          ]
+        ],
+        "rate": "96.88"
+      }
+    },
+    "synthetic_not_observed_demonstration_of_test_unit_switch": {
+      "binary_decision_level_naively_exact_P": 0.01181793212890625,
+      "both_wrong_binary_decisions": 10,
+      "both_wrong_child_count": 5,
+      "child_level_exact_P": 0.109375
+    },
+    "two_independent_groups_Pearson_and_Yates_if_32_single_stage_or_stage_II": {
+      "Pearson_chi2": 2.618181818181818,
+      "Pearson_two_sided_P": 0.10564542920187693,
+      "Yates_chi2": 1.8181818181818181,
+      "Yates_two_sided_P": 0.17752985241215344
+    },
+    "two_independent_groups_Pearson_and_Yates_if_pooling_5_binary_decisions": {
+      "Pearson_chi2": 4.114285714285714,
+      "Pearson_two_sided_P": 0.04252247799805165,
+      "Yates_chi2": 3.4571428571428573,
+      "Yates_two_sided_P": 0.06297905121445521
+    }
+  },
+  "Zhejiang_107_Jia_review_scenario": {
+    "if_split_with_one_prediction_per_person_and_no_exclusions": [
+      {
+        "test_correct": 46,
+        "test_n": 66,
+        "train_correct": 36,
+        "train_n": 41
+      },
+      {
+        "test_correct": 23,
+        "test_n": 33,
+        "train_correct": 65,
+        "train_n": 74
+      }
+    ],
+    "printed_n_and_feature_count": [
+      107,
+      8
+    ],
+    "printed_train_test_accuracy_percent": [
+      "87.8",
+      "69.7"
+    ]
+  },
+  "Zhejiang_118_COG_Ma_Table2_holdout": {
+    "all_stageI_other": [
+      48,
+      70
+    ],
+    "candidate_2U_for_ordinary_AUC_on_10x14": [
+      226,
+      227,
+      228
+    ],
+    "integer_checks": {
+      "round_nearest_even": {
+        "accuracy_matching_numerators_on_24": [
+          19
+        ],
+        "matrices_at_smallest_total": [
+          {
+            "TN": 9,
+            "TP": 13,
+            "negative": 13,
+            "positive": 15
+          }
+        ],
+        "on_reported_24_even_if_stage_support_unknown": [],
+        "on_reported_24_with_stage_support_10_or14": {
+          "10": {
+            "sensitivity_matching_numerators": [],
+            "specificity_matching_numerators": []
+          },
+          "14": {
+            "sensitivity_matching_numerators": [],
+            "specificity_matching_numerators": []
+          }
+        },
+        "smallest_joint_compatible_total_in2_to200": 28
+      },
+      "round_nearest_up": {
+        "accuracy_matching_numerators_on_24": [
+          19
+        ],
+        "matrices_at_smallest_total": [
+          {
+            "TN": 9,
+            "TP": 13,
+            "negative": 13,
+            "positive": 15
+          }
+        ],
+        "on_reported_24_even_if_stage_support_unknown": [],
+        "on_reported_24_with_stage_support_10_or14": {
+          "10": {
+            "sensitivity_matching_numerators": [],
+            "specificity_matching_numerators": []
+          },
+          "14": {
+            "sensitivity_matching_numerators": [],
+            "specificity_matching_numerators": []
+          }
+        },
+        "smallest_joint_compatible_total_in2_to200": 28
+      },
+      "two_decimal_truncation": {
+        "accuracy_matching_numerators_on_24": [
+          19
+        ],
+        "matrices_at_smallest_total": [
+          {
+            "TN": 9,
+            "TP": 14,
+            "negative": 13,
+            "positive": 16
+          }
+        ],
+        "on_reported_24_even_if_stage_support_unknown": [],
+        "on_reported_24_with_stage_support_10_or14": {
+          "10": {
+            "sensitivity_matching_numerators": [],
+            "specificity_matching_numerators": []
+          },
+          "14": {
+            "sensitivity_matching_numerators": [],
+            "specificity_matching_numerators": []
+          }
+        },
+        "smallest_joint_compatible_total_in2_to200": 29
+      }
+    },
+    "published_AUC_sensitivity_specificity_accuracy": [
+      ".81",
+      ".87",
+      ".69",
+      ".79"
+    ],
+    "test_stageI_other": [
+      10,
+      14
+    ],
+    "training_stageI_other": [
+      38,
+      56
+    ]
+  }
+}
