@@ -1,0 +1,109 @@
+{
+  "offline_manifest_checks": "pass",
+  "prior_checks": {
+    "catalog_landing": [
+      "https://blacklight.science/posts/papers-report-rng-data/",
+      "https://science.caseyhandmer.com/alzheimers/",
+      "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "https://pubpeer.com/"
+    ],
+    "related_fields": [
+      "R06 same 2025 consensus focused distinct MoCA-B education fields",
+      "R136 Su 2025 table uses ACE-III as secondary comparison, separate from Pan or Li original scale validation"
+    ],
+    "terms": [
+      "exact DOIs and title strings plus correction/erratum/retraction/PubPeer",
+      "固定仓库候选：题名、ACE-III、C-MACE、Addenbrooke、完整DOI"
+    ]
+  },
+  "scope": {
+    "connector_reread_recovered": 10,
+    "date_utc": "2026-12-20",
+    "initial_timeouts": 10,
+    "ref": "review/med-audits",
+    "repository": "enaiq/med",
+    "snapshot": "223a9d3f58f6f0088871e8249ae19079f7524678f9324fd91a263c2397091c07",
+    "targeted_report_files": 169,
+    "tree_count": 6342
+  },
+  "sources": [
+    {
+      "doi": "10.1002/brb3.2418",
+      "expected_local_edition": {
+        "bytes": 403384,
+        "pages": 8,
+        "sha256": "85fb6d58df3246fff7ee2920a036a9af51ebb0b19f11996834aa34453a5c91a2"
+      },
+      "id": "pan_cmace",
+      "locator": "Methods §§2.1–2.3, printed pp. 2–3; Table 1 demographics and Table 2 ROC printed p. 4; §3.4 on p. 4 and Table 3 p. 5; score content and C-MACE versus original in §3.1 and §4.",
+      "nih_fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8785624/",
+      "nlm": "https://pubmed.ncbi.nlm.nih.gov/34843170/",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/brb3.2418"
+    },
+    {
+      "doi": "10.1080/13607863.2021.1881757",
+      "id": "pan_full",
+      "locator": "Publisher and NLM abstracts, Methods population and Results last sentence, 72/78/80 for literal years 1–9, 10–15, and more than 16; only official abstracts for those values.",
+      "nlm": "https://pubmed.ncbi.nlm.nih.gov/33533261/",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/13607863.2021.1881757"
+    },
+    {
+      "doi": "10.3760/cma.j.cn113694-20240320-00172",
+      "expected_local_edition": {
+        "bytes": 3304035,
+        "pages": 23,
+        "sha256": "23faa7b71e81dd09436b849b4052c0b248f371b0555004833ff4cdf326b6f088"
+      },
+      "id": "cma2024",
+      "locator": "Chin J Neurol 57(7):715–737, printed p. 720 overall cognitive screening paragraph, p. 732 references 74/75. Printed edition from professional association holding.",
+      "official_issue": "https://cs.medjournals.cn/cn/toc/64061",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn113694-20240320-00172"
+    },
+    {
+      "doi": "10.3760/cma.j.cn112137-20240612-01322",
+      "expected_local_edition": {
+        "bytes": 2463508,
+        "pages": 15,
+        "sha256": "9dd61014dd377733114e7ea69715fc52f198f0b941d0d0b193879554ab944bf2"
+      },
+      "id": "cma2025",
+      "locator": "Natl Med J China 105(3):204–218, printed p. 206 §二（四）; p. 214 Table 2 ACE-III row and column labels; p. 216 references 17/18. University-hosted printing edition.",
+      "nlm": "https://pubmed.ncbi.nlm.nih.gov/39828578/",
+      "official_article": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112137-20240612-01322",
+      "official_issue": "https://cs.medjournals.cn/cn/zhyxzz/toc/65047",
+      "url": "https://ageing.tongji.edu.cn/info/1047/2613.htm"
+    },
+    {
+      "doi": "10.1159/000366040",
+      "id": "hsieh_mace",
+      "locator": "Original development and independent evaluation, five tasks, 30-point scale, dementia cutoffs ≤25/30 and ≤21/30.",
+      "nih_fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4774042/",
+      "url": "https://karger.com/dem/article/39/1-2/1/98274/The-Mini-Addenbrooke-s-Cognitive-Examination-A-New"
+    },
+    {
+      "doi": "10.3988/jcn.2019.15.3.313",
+      "id": "li_aceiii",
+      "locator": "Sichuan Chinese 176 people, normal 55/MCI 64/mild dementia 57; MCI cut 88/89, se .75/sp .89; original article Abstract, Results and table 2.",
+      "nlm": "https://pubmed.ncbi.nlm.nih.gov/31286702/",
+      "url": "https://www.thejcn.com/DOIx.php?id=10.3988/jcn.2019.15.3.313"
+    },
+    {
+      "doi": "10.1177/0891988719841726",
+      "id": "li_mace",
+      "locator": "Chinese Mini-ACE independent publication, sample 169, MCI cut 25/26 with se .88/sp .72; original abstract.",
+      "nlm": "https://pubmed.ncbi.nlm.nih.gov/30987514/",
+      "url": "https://sage.cnpereading.com/doi/10.1177/0891988719841726"
+    },
+    {
+      "doi": "10.1002/gps.4680",
+      "id": "wang_dementia",
+      "locator": "Independent China context: Chinese ACE-III diagnostic sensitivity for dementia rather than MCI; original abstract.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/gps.4680"
+    },
+    {
+      "id": "medcalc_roc",
+      "locator": "ROC methods including criterion values and ordinary empirical cutoffs; published tests use version 19.1.",
+      "url": "https://www.medcalc.org/en/manual/roc-curves.php"
+    }
+  ]
+}

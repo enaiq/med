@@ -1,0 +1,376 @@
+{
+  "scope": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "snapshot": "223a9d3f58f6f0088871e8249ae19079f7524678f9324fd91a263c2397091c07",
+    "tree_count": 6342,
+    "targeted_report_files": 169,
+    "initial_timeouts": 10,
+    "date_utc": "2026-12-20",
+    "connector_reread_recovered": 10
+  },
+  "cmace2022": {
+    "reported_n": {
+      "NC": 431,
+      "MCI": 285
+    },
+    "length_short_total": 38,
+    "length_parent_total": 100,
+    "table1_continuous_columns": [
+      "variable",
+      "nc_mean",
+      "nc_sd",
+      "mci_mean",
+      "mci_sd",
+      "printed_t"
+    ],
+    "table1_continuous": [
+      [
+        "age",
+        66.52,
+        9.32,
+        72.12,
+        10.45,
+        -7.318
+      ],
+      [
+        "education",
+        12.85,
+        3.32,
+        11.67,
+        4.01,
+        4.138
+      ],
+      [
+        "avlt-immediate",
+        18.87,
+        4.3,
+        13.29,
+        3.61,
+        13.704
+      ],
+      [
+        "avlt-delayed",
+        6.12,
+        2.28,
+        2.63,
+        2.12,
+        14.642
+      ],
+      [
+        "avlt-recog",
+        21.95,
+        1.93,
+        18.72,
+        2.87,
+        11.482
+      ],
+      [
+        "bnt",
+        24.35,
+        2.85,
+        20.11,
+        4.35,
+        9.989
+      ],
+      [
+        "aft",
+        18.29,
+        3.72,
+        13.56,
+        3.81,
+        10.461
+      ],
+      [
+        "stt-a",
+        46.26,
+        14.46,
+        64.89,
+        31.23,
+        -6.355
+      ],
+      [
+        "stt-b",
+        120.58,
+        32.98,
+        159.88,
+        51.87,
+        -7.728
+      ],
+      [
+        "faq",
+        0.52,
+        1.41,
+        2.04,
+        3.87,
+        -5.734
+      ],
+      [
+        "adl",
+        20.26,
+        1.42,
+        21.56,
+        4.24,
+        -4.519
+      ],
+      [
+        "cmace",
+        28.78,
+        4.21,
+        20.51,
+        5.08,
+        22.562
+      ],
+      [
+        "aceiii",
+        83.49,
+        6.47,
+        69.46,
+        8.86,
+        22.955
+      ],
+      [
+        "mocabc",
+        26.27,
+        3.52,
+        20.52,
+        3.36,
+        21.92
+      ],
+      [
+        "mmse",
+        28.26,
+        1.47,
+        26.27,
+        2.13,
+        13.688
+      ]
+    ],
+    "table1_sex": {
+      "NC": [
+        176,
+        255
+      ],
+      "MCI": [
+        143,
+        142
+      ],
+      "chi2_printed": 6.058,
+      "p_printed_lt": 0.001
+    },
+    "table2_columns": [
+      "instrument",
+      "AUC",
+      "CI_low",
+      "CI_high",
+      "cutoff",
+      "sensitivity_pct",
+      "specificity_pct"
+    ],
+    "table2": [
+      [
+        "cmace",
+        0.892,
+        0.866,
+        0.914,
+        25,
+        83.03,
+        79.81
+      ],
+      [
+        "aceiii",
+        0.901,
+        0.877,
+        0.922,
+        77,
+        81.05,
+        82.37
+      ],
+      [
+        "mocabc",
+        0.916,
+        0.893,
+        0.936,
+        23,
+        82.39,
+        87.47
+      ],
+      [
+        "mmse",
+        0.782,
+        0.75,
+        0.812,
+        27,
+        70.88,
+        74.01
+      ]
+    ],
+    "table3_order": [
+      "age <=70 and education <=12",
+      "age <=70 and education >12",
+      "age >70 and education <=12",
+      "age >70 and education >12"
+    ],
+    "table3_n": {
+      "NC": [
+        171,
+        116,
+        46,
+        98
+      ],
+      "MCI": [
+        114,
+        21,
+        61,
+        90
+      ]
+    },
+    "table3_auc": {
+      "cmace": [
+        0.871,
+        0.888,
+        0.958,
+        0.888
+      ],
+      "aceiii": [
+        0.878,
+        0.903,
+        0.956,
+        0.915
+      ],
+      "mocabc": [
+        0.883,
+        0.891,
+        0.938,
+        0.935
+      ],
+      "mmse": [
+        0.719,
+        0.777,
+        0.816,
+        0.775
+      ]
+    },
+    "paragraph3_4_later_direction": "cmace older, higher education AUC exceeds cmace older, lower education AUC",
+    "data_selection_five_items": [
+      "memory immediate recall",
+      "memory delayed recall",
+      "memory recognition",
+      "animal verbal fluency",
+      "language naming"
+    ]
+  },
+  "pan_full_2022": {
+    "reported_n": {
+      "NC": 431,
+      "MCI": 285
+    },
+    "cuts": [
+      72,
+      78,
+      80
+    ],
+    "education_years_literal": [
+      "1–9",
+      "10–15",
+      ">16"
+    ],
+    "title": "Validation of the Chinese version of Addenbrooke's cognitive examination III for detecting mild cognitive impairment"
+  },
+  "national_formal": {
+    "cn2024": {
+      "pages": [
+        720,
+        732
+      ],
+      "references": [
+        74,
+        75
+      ],
+      "ACE_level_labels": [
+        "小学",
+        "中学",
+        "大学及以上"
+      ],
+      "ACE_thresholds": [
+        72,
+        78,
+        80
+      ],
+      "cmace_threshold": 25,
+      "cmace_score_max": 38
+    },
+    "cn2025": {
+      "pages": [
+        206,
+        214,
+        216
+      ],
+      "references": [
+        17,
+        18
+      ],
+      "ACE_level_labels": [
+        "小学",
+        "中学",
+        "大学及以上"
+      ],
+      "ACE_thresholds": [
+        72,
+        78,
+        80
+      ],
+      "cmace_threshold": 25,
+      "cmace_score_max": 38,
+      "ACE_table2_cols": [
+        "初中",
+        "高中",
+        "大学"
+      ],
+      "ACE_table2_thresholds": [
+        72,
+        78,
+        80
+      ],
+      "boundary_example": {
+        "education_years": 9,
+        "qualification": "初中",
+        "ACE_score": 75,
+        "body_label": "中学",
+        "table2_label": "初中"
+      }
+    }
+  },
+  "li2019_context": {
+    "ACE_sample_counts": [
+      55,
+      64,
+      57
+    ],
+    "ACE_mci_cut": [
+      88,
+      89
+    ],
+    "ACE_mci_SE": 0.75,
+    "ACE_mci_SP": 0.89,
+    "MACE_sample_total": 169,
+    "MACE_mci_cut": [
+      25,
+      26
+    ],
+    "MACE_mci_SE": 0.88,
+    "MACE_mci_SP": 0.72
+  },
+  "hsieh_original_mace": {
+    "maximum_score": 30,
+    "cutoffs_for_dementia": [
+      25,
+      21
+    ],
+    "derivation_n": 117,
+    "independent_validation": {
+      "dementia": 164,
+      "controls": 78
+    }
+  }
+}
