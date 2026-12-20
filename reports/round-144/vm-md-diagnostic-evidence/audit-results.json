@@ -1,0 +1,434 @@
+{
+  "chinagp": {
+    "AUC_half_tied_rank_grid": [
+      {
+        "possible_numerators": [
+          752
+        ],
+        "two_rank_units_denominator": 782
+      },
+      {
+        "possible_numerators": [
+          974
+        ],
+        "two_rank_units_denominator": 1012
+      }
+    ],
+    "HST_selected_counts": [
+      45,
+      95
+    ],
+    "ROC_alternative_VM_denominator_nearest_TP_TN": [
+      [
+        17,
+        [],
+        []
+      ],
+      [
+        19,
+        [],
+        []
+      ]
+    ],
+    "ROC_monotonic_conditional_upper_bounds": {
+      "VM_positive_high_TSI_upper_TP": 9,
+      "VM_positive_low_TSI_upper_TN": 21
+    },
+    "ROC_rate_integer_rounding": [
+      {
+        "n_negative": 23,
+        "n_positive": 22,
+        "nearest_TN": [],
+        "nearest_TP": [],
+        "positive_class": "VM",
+        "truncated_TN": [
+          22
+        ],
+        "truncated_TP": [
+          20
+        ]
+      },
+      {
+        "n_negative": 22,
+        "n_positive": 23,
+        "nearest_TN": [
+          21
+        ],
+        "nearest_TP": [],
+        "positive_class": "MD",
+        "truncated_TN": [
+          21
+        ],
+        "truncated_TP": []
+      }
+    ],
+    "any_reduction": {
+      "fisher_p_two_sided": 0.02155416903006,
+      "pearson_chisq": 5.880681818182,
+      "pearson_p_two_sided": 0.01530789276613
+    },
+    "dispersion_bounds": [
+      {
+        "at_most_k_at_rounded_high_mean_sd": {
+          "population": 1,
+          "sample": 1
+        },
+        "min_nominal_sample_sd": 19.77758915268,
+        "min_population_sd_at_rounded_high_mean": 19.18430628645,
+        "n": 17,
+        "target_k": 4
+      },
+      {
+        "at_most_k_at_rounded_high_mean_sd": {
+          "population": 2,
+          "sample": 2
+        },
+        "min_nominal_sample_sd": 16.68960269435,
+        "min_population_sd_at_rounded_high_mean": 16.30352535156,
+        "n": 22,
+        "target_k": 4
+      }
+    ],
+    "eye_type": {
+      "fisher_p_two_sided": 0.1085271317829,
+      "pearson_chisq": 3.36038961039,
+      "pearson_p_two_sided": 0.06678226686518
+    },
+    "hearing_loss_positive_control": {
+      "fisher_p_two_sided": 6.315714763432e-10,
+      "pearson_chisq": 34.37937062937,
+      "pearson_p_two_sided": 4.535047238169e-09
+    },
+    "t_comparisons": {
+      "SPV_after": {
+        "comparisons": [
+          {
+            "minmax_Welch_pooled": [
+              [
+                5.903049388202,
+                5.945842128077
+              ],
+              [
+                5.827563976432,
+                5.869545894678
+              ]
+            ],
+            "n_VM_MD": [
+              17,
+              23
+            ],
+            "nominal_Welch_pooled": [
+              5.924408196394,
+              5.848518556139
+            ]
+          },
+          {
+            "minmax_Welch_pooled": [
+              [
+                6.297235461203,
+                6.342765754224
+              ],
+              [
+                6.285273126351,
+                6.330674917139
+              ]
+            ],
+            "n_VM_MD": [
+              22,
+              23
+            ],
+            "nominal_Welch_pooled": [
+              6.319960858465,
+              6.307934459893
+            ]
+          }
+        ],
+        "published_t": 6.298
+      },
+      "SPV_before": {
+        "comparisons": [
+          {
+            "minmax_Welch_pooled": [
+              [
+                1.315733272029,
+                1.332303447958
+              ],
+              [
+                1.242109411389,
+                1.257606305721
+              ]
+            ],
+            "n_VM_MD": [
+              17,
+              23
+            ],
+            "nominal_Welch_pooled": [
+              1.324009473451,
+              1.249849991947
+            ]
+          },
+          {
+            "minmax_Welch_pooled": [
+              [
+                1.37672857466,
+                1.393995153575
+              ],
+              [
+                1.3650662704,
+                1.382162888249
+              ]
+            ],
+            "n_VM_MD": [
+              22,
+              23
+            ],
+            "nominal_Welch_pooled": [
+              1.385352824125,
+              1.373605700661
+            ]
+          }
+        ],
+        "published_t": 1.38
+      },
+      "TSI": {
+        "comparisons": [
+          {
+            "minmax_Welch_pooled": [
+              [
+                12.95184472845,
+                12.96676626277
+              ],
+              [
+                12.70752192797,
+                12.72197637954
+              ]
+            ],
+            "n_VM_MD": [
+              17,
+              23
+            ],
+            "nominal_Welch_pooled": [
+              12.95930260391,
+              12.71474640506
+            ]
+          },
+          {
+            "minmax_Welch_pooled": [
+              [
+                13.78070774823,
+                13.79649879767
+              ],
+              [
+                13.74198606295,
+                13.75770308068
+              ]
+            ],
+            "n_VM_MD": [
+              22,
+              23
+            ],
+            "nominal_Welch_pooled": [
+              13.78860023717,
+              13.7498415587
+            ]
+          }
+        ],
+        "published_t": 8.584
+      }
+    },
+    "threshold_60_among_reduced_positive_control": {
+      "fisher_p_two_sided": 2.755054054744e-05,
+      "pearson_chisq": 19.15771526002,
+      "pearson_p_two_sided": 1.203500583288e-05
+    }
+  },
+  "mdpi": {
+    "ECochG": [
+      {
+        "FN": 21,
+        "FP": 14,
+        "TN": 96,
+        "TP": 89
+      }
+    ],
+    "HL_conditional_standard_chi_square": [
+      {
+        "df_allowing_rounding": [],
+        "nearest_above": {
+          "df": 8,
+          "min_max": [
+            0.8031480977228,
+            0.8032491553029
+          ],
+          "nominal": 0.8031986285038
+        },
+        "nearest_below": {
+          "df": 7,
+          "min_max": [
+            0.7131787374858,
+            0.71329954148
+          ],
+          "nominal": 0.7132391402078
+        },
+        "published_P": 0.727,
+        "published_chi_square": 4.562,
+        "tail_monotone_in_positive_integer_df": true
+      },
+      {
+        "df_allowing_rounding": [],
+        "nearest_above": {
+          "df": 6,
+          "min_max": [
+            0.4772967575356,
+            0.4774170574989
+          ],
+          "nominal": 0.4773569054331
+        },
+        "nearest_below": {
+          "df": 5,
+          "min_max": [
+            0.3541776600241,
+            0.3542864664919
+          ],
+          "nominal": 0.3542320601442
+        },
+        "published_P": 0.372,
+        "published_chi_square": 5.534,
+        "tail_monotone_in_positive_integer_df": true
+      }
+    ],
+    "HST": [
+      {
+        "FN": 46,
+        "FP": 16,
+        "TN": 94,
+        "TP": 64
+      }
+    ],
+    "Wald": {
+      "CI95_nominal": [
+        3.926417499322,
+        685.5850543268
+      ],
+      "CI_upper_rounding_range": [
+        684.5711512564,
+        686.6004590664
+      ],
+      "P_df1": 0.002720558665483,
+      "exp_beta": 51.88345742703,
+      "neighbor_printed_and_expected_P": [
+        [
+          "X5",
+          0.02,
+          0.0204156345378
+        ],
+        [
+          "X13",
+          0.008,
+          0.007812320967561
+        ],
+        [
+          "X18",
+          0.013,
+          0.01273180017991
+        ],
+        [
+          "X27",
+          0.002,
+          0.001900745417165
+        ]
+      ],
+      "printed_P": 0.03
+    },
+    "attack_frequency": [
+      {
+        "FN": 32,
+        "FP": 16,
+        "TN": 94,
+        "TP": 78
+      }
+    ],
+    "diagnostic_model": [],
+    "horizontal_gain": [
+      {
+        "FN": 8,
+        "FP": 14,
+        "TN": 96,
+        "TP": 102
+      }
+    ],
+    "model_accuracy_bound_in_pp": {
+      "equal_prevalence_nominal_accuracy": 93.9,
+      "minimum_gap": 1.3,
+      "minimum_possible_printed_accuracy": 95.85,
+      "supremum_from_sensitivity_and_specificity": 94.55
+    },
+    "o_VEMP": [
+      {
+        "FN": 12,
+        "FP": 54,
+        "TN": 56,
+        "TP": 98
+      }
+    ],
+    "phonophobia": [
+      {
+        "FN": 15,
+        "FP": 25,
+        "TN": 85,
+        "TP": 95
+      }
+    ],
+    "table2_HST_MD_max_abnormal_count_at_n_at_most_110": 43,
+    "table2_horizontal_gain_nearest_possible_cells_VM_MD": [
+      [
+        [
+          7
+        ],
+        [
+          7
+        ],
+        [
+          96
+        ]
+      ],
+      [
+        [
+          95
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ]
+    ],
+    "table2_nearest_positive_counts_VM_MD": {
+      "ECochG": [
+        [
+          14
+        ],
+        [
+          89
+        ]
+      ],
+      "o_VEMP": [
+        [
+          28
+        ],
+        [
+          82
+        ]
+      ],
+      "phonophobia": [
+        [
+          85
+        ],
+        [
+          15
+        ]
+      ]
+    }
+  }
+}
