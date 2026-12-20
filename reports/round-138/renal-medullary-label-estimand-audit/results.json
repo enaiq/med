@@ -1,0 +1,125 @@
+{
+  "original_OR_and_time_models": {
+    "common_calendar_years": 19,
+    "haupt": {
+      "n": 100,
+      "published_ci": [
+        1.09,
+        26.9
+      ],
+      "published_or": 5.4,
+      "published_p": 0.04,
+      "registries": 18,
+      "wald_p_implied_approx": 0.0392108117,
+      "years": [
+        1996,
+        2018
+      ]
+    },
+    "purely_arithmetic_OR_to_RR_at_5_4": [
+      {
+        "baseline_risk": 0.1,
+        "event_risk": 0.375,
+        "risk_ratio": 3.75
+      },
+      {
+        "baseline_risk": 0.25,
+        "event_risk": 0.6428571428571429,
+        "risk_ratio": 2.57142857
+      },
+      {
+        "baseline_risk": 0.5,
+        "event_risk": 0.84375,
+        "risk_ratio": 1.6875
+      },
+      {
+        "baseline_risk": 0.75,
+        "event_risk": 0.9418604651162791,
+        "risk_ratio": 1.25581395
+      }
+    ],
+    "wang": {
+      "cox_ci": [
+        0.71,
+        1.93
+      ],
+      "fine_gray_ci": [
+        0.58,
+        1.76
+      ],
+      "n_analysed": 147,
+      "n_identified": 148,
+      "published_cox_hr": 1.17,
+      "published_dropped_cell_p": 1.0,
+      "published_fine_gray_shr": 1.01,
+      "years": [
+        2000,
+        2022
+      ]
+    }
+  },
+  "pathology_public_comparison": {
+    "chinese_2025_case_series_n": 3,
+    "elwood_loss_n": 3,
+    "elwood_loss_pct": 15.0,
+    "elwood_total_n": 20,
+    "gupta_comparator_total_n": 52,
+    "ohe_CDC_n": 38,
+    "ohe_FH_Rcc_n": 29,
+    "ohe_rmc_n": 33,
+    "ohe_total_n": 100,
+    "sirohi_medullary_like_n": 5
+  },
+  "synthetic_design_five_race_groups": {
+    "complete": {
+      "full_rank": 10,
+      "incremental_interaction_rank": 4,
+      "main_rank": 6
+    },
+    "each_deleted": {
+      "full_rank": 9,
+      "incremental_interaction_rank": 3,
+      "main_rank": 6
+    },
+    "groups_tried_for_deletion": 10
+  },
+  "synthetic_design_two_race_groups": {
+    "complete": {
+      "full_rank": 4,
+      "incremental_interaction_rank": 1,
+      "main_rank": 3
+    },
+    "each_deleted": {
+      "full_rank": 3,
+      "incremental_interaction_rank": 0,
+      "main_rank": 3
+    },
+    "groups_tried_for_deletion": 4,
+    "ordered_deleted_cell_then_product_column": [
+      [
+        "11",
+        "0"
+      ],
+      [
+        "10",
+        "x"
+      ],
+      [
+        "01",
+        "y"
+      ],
+      [
+        "00",
+        "x+y-1"
+      ]
+    ]
+  },
+  "white_reclassification": {
+    "earlier_white_n": 17,
+    "hypothetical_minimum_if_all_the_earlier_white_were_in_the_later_white": 5,
+    "percent_hispanic_of_later_white": 58.62068966,
+    "published_later_hispanic_white_n": 17,
+    "published_later_nonhispanic_white_n": 12,
+    "published_later_white_n": 29
+  }
+}
