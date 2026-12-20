@@ -1,0 +1,879 @@
+{
+  "he_2024": {
+    "binary_metrics": {
+      "C-TIRADS": {
+        "BA": 0.8725089422586,
+        "J": 0.7450178845171,
+        "NPV": 0.8648648648649,
+        "PPV": 0.8857142857143,
+        "accuracy": 0.877094972067,
+        "kappa": 0.7475964619921,
+        "sensitivity": 0.9029126213592,
+        "specificity": 0.8421052631579
+      },
+      "deep_learning": {
+        "BA": 0.8194302503832,
+        "J": 0.6388605007665,
+        "NPV": 0.7282608695652,
+        "PPV": 0.8965517241379,
+        "accuracy": 0.8100558659218,
+        "kappa": 0.621705619095,
+        "sensitivity": 0.7572815533981,
+        "specificity": 0.8815789473684
+      },
+      "joint": {
+        "BA": 0.967424629535,
+        "J": 0.93484925907,
+        "NPV": 0.9487179487179,
+        "PPV": 0.980198019802,
+        "accuracy": 0.9664804469274,
+        "kappa": 0.9316359007002,
+        "sensitivity": 0.9611650485437,
+        "specificity": 0.9736842105263
+      }
+    },
+    "conditional_regression_checks": [
+      {
+        "ordinary_Wald_CI": [
+          -2.671859183064,
+          -0.4061408169358
+        ],
+        "ordinary_Wald_P": 0.007753267022747,
+        "published_CI_low_high": [
+          -1.631,
+          -0.08
+        ],
+        "published_P": 0.006,
+        "variable": "age"
+      },
+      {
+        "ordinary_Wald_CI": [
+          -24.10917603918,
+          17.68117603918
+        ],
+        "ordinary_Wald_P": 0.7630540969897,
+        "published_CI_low_high": [
+          -19.768,
+          23.415
+        ],
+        "published_P": 0.525,
+        "variable": "diameter"
+      },
+      {
+        "ordinary_Wald_CI": [
+          -58.995939487,
+          -26.288060513
+        ],
+        "ordinary_Wald_P": 3.213097578572e-07,
+        "published_CI_low_high": [
+          -47.284,
+          -19.093
+        ],
+        "published_P": 0.006,
+        "variable": "structure"
+      },
+      {
+        "ordinary_Wald_CI": [
+          -40.30387424016,
+          -4.848125759835
+        ],
+        "ordinary_Wald_P": 0.01256151291944,
+        "published_CI_low_high": [
+          -41.406,
+          -3.476
+        ],
+        "published_P": 0.034,
+        "variable": "orientation"
+      },
+      {
+        "ordinary_Wald_CI": [
+          -65.76446217499,
+          -28.99553782501
+        ],
+        "ordinary_Wald_P": 4.391058138613e-07,
+        "published_CI_low_high": [
+          -48.316,
+          -6.288
+        ],
+        "published_P": 0.011,
+        "variable": "edge"
+      },
+      {
+        "ordinary_Wald_CI": [
+          -30.44406409698,
+          1.762064096981
+        ],
+        "ordinary_Wald_P": 0.08089846516357,
+        "published_CI_low_high": [
+          -33.366,
+          -2.767
+        ],
+        "published_P": 0.017,
+        "variable": "echo"
+      },
+      {
+        "ordinary_Wald_CI": [
+          -60.90659807098,
+          -30.22140192902
+        ],
+        "ordinary_Wald_P": 5.862136724817e-09,
+        "published_CI_low_high": [
+          -47.629,
+          -16.079
+        ],
+        "published_P": 0.006,
+        "variable": "focal_strong_echo"
+      }
+    ],
+    "pair_bounds_joint_vs_single": {
+      "C-TIRADS": {
+        "accuracy": {
+          "discordants_range": [
+            16,
+            28
+          ],
+          "exact_P_range": [
+            3.0517578125e-05,
+            0.003719165921211
+          ],
+          "first_success": 173,
+          "minimum_uncorrected_P": 6.334248366624e-05,
+          "minimum_yates_P": 0.0001768345704016,
+          "n": 179,
+          "rounded_printed_uncorrected_matches": null,
+          "rounded_printed_yates_matches": null,
+          "second_success": 157,
+          "tables": 7,
+          "uncorrected_chi_square_range": [
+            9.142857142857,
+            16.0
+          ],
+          "yates_chi_square_range": [
+            8.035714285714,
+            14.0625
+          ]
+        },
+        "sensitivity": {
+          "discordants_range": [
+            6,
+            14
+          ],
+          "exact_P_range": [
+            0.03125,
+            0.1795654296875
+          ],
+          "first_success": 99,
+          "minimum_uncorrected_P": 0.01430587843543,
+          "minimum_yates_P": 0.04122683333716,
+          "n": 103,
+          "rounded_printed_uncorrected_matches": null,
+          "rounded_printed_yates_matches": null,
+          "second_success": 93,
+          "tables": 5,
+          "uncorrected_chi_square_range": [
+            2.571428571429,
+            6.0
+          ],
+          "yates_chi_square_range": [
+            1.785714285714,
+            4.166666666667
+          ]
+        },
+        "specificity": {
+          "discordants_range": [
+            10,
+            14
+          ],
+          "exact_P_range": [
+            0.001953125,
+            0.012939453125
+          ],
+          "first_success": 74,
+          "minimum_uncorrected_P": 0.001565402258003,
+          "minimum_yates_P": 0.00442652585792,
+          "n": 76,
+          "rounded_printed_uncorrected_matches": null,
+          "rounded_printed_yates_matches": null,
+          "second_success": 64,
+          "tables": 3,
+          "uncorrected_chi_square_range": [
+            7.142857142857,
+            10.0
+          ],
+          "yates_chi_square_range": [
+            5.785714285714,
+            8.1
+          ]
+        }
+      },
+      "deep_learning": {
+        "accuracy": {
+          "discordants_range": [
+            28,
+            40
+          ],
+          "exact_P_range": [
+            7.450580596924e-09,
+            8.364584573428e-06
+          ],
+          "first_success": 173,
+          "minimum_uncorrected_P": 1.213154508366e-07,
+          "minimum_yates_P": 3.351596306608e-07,
+          "n": 179,
+          "rounded_printed_uncorrected_matches": null,
+          "rounded_printed_yates_matches": null,
+          "second_success": 145,
+          "tables": 7,
+          "uncorrected_chi_square_range": [
+            19.6,
+            28.0
+          ],
+          "yates_chi_square_range": [
+            18.225,
+            26.03571428571
+          ]
+        },
+        "sensitivity": {
+          "discordants_range": [
+            21,
+            29
+          ],
+          "exact_P_range": [
+            9.536743164062e-07,
+            0.0001037158071995
+          ],
+          "first_success": 99,
+          "minimum_uncorrected_P": 4.592833711754e-06,
+          "minimum_yates_P": 1.27496749211e-05,
+          "n": 103,
+          "rounded_printed_uncorrected_matches": null,
+          "rounded_printed_yates_matches": null,
+          "second_success": 78,
+          "tables": 5,
+          "uncorrected_chi_square_range": [
+            15.20689655172,
+            21.0
+          ],
+          "yates_chi_square_range": [
+            13.79310344828,
+            19.04761904762
+          ]
+        },
+        "specificity": {
+          "discordants_range": [
+            7,
+            11
+          ],
+          "exact_P_range": [
+            0.015625,
+            0.0654296875
+          ],
+          "first_success": 74,
+          "minimum_uncorrected_P": 0.008150971593503,
+          "minimum_yates_P": 0.02334220201289,
+          "n": 76,
+          "rounded_printed_uncorrected_matches": null,
+          "rounded_printed_yates_matches": null,
+          "second_success": 67,
+          "tables": 3,
+          "uncorrected_chi_square_range": [
+            4.454545454545,
+            7.0
+          ],
+          "yates_chi_square_range": [
+            3.272727272727,
+            5.142857142857
+          ]
+        }
+      }
+    },
+    "raw_count_bounds": [
+      {
+        "feature_count_sum": 252,
+        "features": [
+          "solid",
+          "blurred_irregular_or_invasion",
+          "microcalcification"
+        ],
+        "minimum_raw_score_above_1": 46
+      },
+      {
+        "feature_count_sum": 305,
+        "features": [
+          "solid",
+          "vertical",
+          "blurred_irregular_or_invasion",
+          "microcalcification"
+        ],
+        "minimum_raw_score_above_1": 50
+      },
+      {
+        "feature_count_sum": 313,
+        "features": [
+          "solid",
+          "vertical",
+          "blurred_irregular_or_invasion",
+          "very_hypoechoic",
+          "microcalcification"
+        ],
+        "minimum_raw_score_above_1": 36
+      }
+    ],
+    "three_group_independent_P": {
+      "NPV": 0.0003782830035508,
+      "PPV": 0.02449938713291,
+      "sensitivity": 3.363309518572e-05,
+      "specificity": 0.02192454568296
+    },
+    "three_group_independent_chi_square": {
+      "NPV": 15.75973591166,
+      "PPV": 7.418214353455,
+      "sensitivity": 20.6,
+      "specificity": 7.640296924708
+    }
+  },
+  "jun_li_2023": {
+    "chi1_P_for_printed_statistic": [
+      0.2871363369904,
+      3.994475231105e-07,
+      0.0001406813398999,
+      7.473234627692e-08,
+      0.003680668815293,
+      0.1029007345134
+    ],
+    "conditional_independent_pearson": {
+      "NPV": 4.157120102698,
+      "PPV": 14.88410586445,
+      "accuracy": 0.02709076915702,
+      "sensitivity": 14.23128593728,
+      "specificity": 28.60029453274
+    },
+    "n_benign_malignant": [
+      3018,
+      1688,
+      1330
+    ],
+    "normal_P_for_printed_auc_statistic": 0.007814065149706,
+    "paired": {
+      "accuracy": {
+        "discordants_range": [
+          5,
+          1137
+        ],
+        "exact_P_range": [
+          0.0625,
+          0.9055784935484
+        ],
+        "first_success": 2452,
+        "minimum_uncorrected_P": 0.02534731867747,
+        "minimum_yates_P": 0.0736382701203,
+        "n": 3018,
+        "rounded_printed_uncorrected_matches": 0,
+        "rounded_printed_yates_matches": 0,
+        "second_success": 2447,
+        "tables": 567,
+        "uncorrected_chi_square_range": [
+          0.02198768689534,
+          5.0
+        ],
+        "yates_chi_square_range": [
+          0.01407211961302,
+          3.2
+        ]
+      },
+      "sensitivity": {
+        "discordants_range": [
+          89,
+          793
+        ],
+        "exact_P_range": [
+          3.231174267785e-27,
+          0.001760823448526
+        ],
+        "first_success": 889,
+        "minimum_uncorrected_P": 3.948125300164e-21,
+        "minimum_yates_P": 1.079064015588e-20,
+        "n": 1330,
+        "rounded_printed_uncorrected_matches": 0,
+        "rounded_printed_yates_matches": 0,
+        "second_success": 978,
+        "tables": 353,
+        "uncorrected_chi_square_range": [
+          9.988650693569,
+          89.0
+        ],
+        "yates_chi_square_range": [
+          9.765447667087,
+          87.01123595506
+        ]
+      },
+      "specificity": {
+        "discordants_range": [
+          94,
+          344
+        ],
+        "exact_P_range": [
+          1.009741958683e-28,
+          4.550564485343e-07
+        ],
+        "first_success": 1563,
+        "minimum_uncorrected_P": 3.155238601206e-22,
+        "minimum_yates_P": 8.62117789262e-22,
+        "n": 1688,
+        "rounded_printed_uncorrected_matches": 0,
+        "rounded_printed_yates_matches": 0,
+        "second_success": 1469,
+        "tables": 126,
+        "uncorrected_chi_square_range": [
+          25.68604651163,
+          94.0
+        ],
+        "yates_chi_square_range": [
+          25.14244186047,
+          92.01063829787
+        ]
+      }
+    },
+    "systems": {
+      "ACR": {
+        "all_cutoffs": [
+          {
+            "cells": [
+              1330,
+              1688,
+              0,
+              0
+            ],
+            "metrics": {
+              "BA": 0.5,
+              "J": 0.0,
+              "NPV": null,
+              "PPV": 0.4406891981445,
+              "accuracy": 0.4406891981445,
+              "kappa": 0.0,
+              "sensitivity": 1.0,
+              "specificity": 0.0
+            },
+            "minimum_positive_grade": "TR1"
+          },
+          {
+            "cells": [
+              1328,
+              1430,
+              2,
+              258
+            ],
+            "metrics": {
+              "BA": 0.5756699212486,
+              "J": 0.1513398424972,
+              "NPV": 0.9923076923077,
+              "PPV": 0.4815083393764,
+              "accuracy": 0.5255135851557,
+              "kappa": 0.135870165061,
+              "sensitivity": 0.9984962406015,
+              "specificity": 0.1528436018957
+            },
+            "minimum_positive_grade": "TR2"
+          },
+          {
+            "cells": [
+              1325,
+              1112,
+              5,
+              576
+            ],
+            "metrics": {
+              "BA": 0.668736414496,
+              "J": 0.3374728289919,
+              "NPV": 0.9913941480207,
+              "PPV": 0.5437012720558,
+              "accuracy": 0.629887342611,
+              "kappa": 0.3101023946942,
+              "sensitivity": 0.9962406015038,
+              "specificity": 0.3412322274882
+            },
+            "minimum_positive_grade": "TR3"
+          },
+          {
+            "cells": [
+              1290,
+              623,
+              40,
+              1065
+            ],
+            "metrics": {
+              "BA": 0.8004244913231,
+              "J": 0.6008489826462,
+              "NPV": 0.9638009049774,
+              "PPV": 0.6743335075797,
+              "accuracy": 0.7803180914513,
+              "kappa": 0.5741600929941,
+              "sensitivity": 0.9699248120301,
+              "specificity": 0.6309241706161
+            },
+            "minimum_positive_grade": "TR4"
+          },
+          {
+            "cells": [
+              889,
+              125,
+              441,
+              1563
+            ],
+            "metrics": {
+              "BA": 0.7971844599651,
+              "J": 0.5943689199302,
+              "NPV": 0.7799401197605,
+              "PPV": 0.8767258382643,
+              "accuracy": 0.8124585818423,
+              "kappa": 0.6097311553794,
+              "sensitivity": 0.6684210526316,
+              "specificity": 0.9259478672986
+            },
+            "minimum_positive_grade": "TR5"
+          }
+        ],
+        "max_youden": {
+          "cells": [
+            1290,
+            623,
+            40,
+            1065
+          ],
+          "metrics": {
+            "BA": 0.8004244913231,
+            "J": 0.6008489826462,
+            "NPV": 0.9638009049774,
+            "PPV": 0.6743335075797,
+            "accuracy": 0.7803180914513,
+            "kappa": 0.5741600929941,
+            "sensitivity": 0.9699248120301,
+            "specificity": 0.6309241706161
+          },
+          "minimum_positive_grade": "TR4"
+        },
+        "ordinal_auc": 0.8918371164879,
+        "published_threshold_match": {
+          "cells": [
+            889,
+            125,
+            441,
+            1563
+          ],
+          "metrics": {
+            "BA": 0.7971844599651,
+            "J": 0.5943689199302,
+            "NPV": 0.7799401197605,
+            "PPV": 0.8767258382643,
+            "accuracy": 0.8124585818423,
+            "kappa": 0.6097311553794,
+            "sensitivity": 0.6684210526316,
+            "specificity": 0.9259478672986
+          },
+          "minimum_positive_grade": "TR5"
+        }
+      },
+      "C-TIRADS": {
+        "all_cutoffs": [
+          {
+            "cells": [
+              1330,
+              1688,
+              0,
+              0
+            ],
+            "metrics": {
+              "BA": 0.5,
+              "J": 0.0,
+              "NPV": null,
+              "PPV": 0.4406891981445,
+              "accuracy": 0.4406891981445,
+              "kappa": 0.0,
+              "sensitivity": 1.0,
+              "specificity": 0.0
+            },
+            "minimum_positive_grade": "2"
+          },
+          {
+            "cells": [
+              1323,
+              1138,
+              7,
+              550
+            ],
+            "metrics": {
+              "BA": 0.6602831129958,
+              "J": 0.3205662259915,
+              "NPV": 0.9874326750449,
+              "PPV": 0.5375863470134,
+              "accuracy": 0.6206096752816,
+              "kappa": 0.2940499426147,
+              "sensitivity": 0.9947368421053,
+              "specificity": 0.3258293838863
+            },
+            "minimum_positive_grade": "3"
+          },
+          {
+            "cells": [
+              1269,
+              646,
+              61,
+              1042
+            ],
+            "metrics": {
+              "BA": 0.7857169582725,
+              "J": 0.5714339165449,
+              "NPV": 0.9446962828649,
+              "PPV": 0.6626631853786,
+              "accuracy": 0.7657388999337,
+              "kappa": 0.5459684094725,
+              "sensitivity": 0.9541353383459,
+              "specificity": 0.6172985781991
+            },
+            "minimum_positive_grade": "4A"
+          },
+          {
+            "cells": [
+              978,
+              219,
+              352,
+              1469
+            ],
+            "metrics": {
+              "BA": 0.8027995046859,
+              "J": 0.6055990093718,
+              "NPV": 0.8066996155958,
+              "PPV": 0.8170426065163,
+              "accuracy": 0.8108018555335,
+              "kappa": 0.6120897717619,
+              "sensitivity": 0.7353383458647,
+              "specificity": 0.8702606635071
+            },
+            "minimum_positive_grade": "4B"
+          },
+          {
+            "cells": [
+              732,
+              104,
+              598,
+              1584
+            ],
+            "metrics": {
+              "BA": 0.744382282721,
+              "J": 0.488764565442,
+              "NPV": 0.7259395050412,
+              "PPV": 0.8755980861244,
+              "accuracy": 0.7673956262425,
+              "kappa": 0.5088050063665,
+              "sensitivity": 0.5503759398496,
+              "specificity": 0.9383886255924
+            },
+            "minimum_positive_grade": "4C"
+          },
+          {
+            "cells": [
+              11,
+              1,
+              1319,
+              1687
+            ],
+            "metrics": {
+              "BA": 0.5038391298151,
+              "J": 0.007678259630118,
+              "NPV": 0.5612109115103,
+              "PPV": 0.9166666666667,
+              "accuracy": 0.5626242544732,
+              "kappa": 0.008579884307442,
+              "sensitivity": 0.008270676691729,
+              "specificity": 0.9994075829384
+            },
+            "minimum_positive_grade": "5"
+          }
+        ],
+        "max_youden": {
+          "cells": [
+            978,
+            219,
+            352,
+            1469
+          ],
+          "metrics": {
+            "BA": 0.8027995046859,
+            "J": 0.6055990093718,
+            "NPV": 0.8066996155958,
+            "PPV": 0.8170426065163,
+            "accuracy": 0.8108018555335,
+            "kappa": 0.6120897717619,
+            "sensitivity": 0.7353383458647,
+            "specificity": 0.8702606635071
+          },
+          "minimum_positive_grade": "4B"
+        },
+        "ordinal_auc": 0.883519447315,
+        "published_threshold_match": {
+          "cells": [
+            978,
+            219,
+            352,
+            1469
+          ],
+          "metrics": {
+            "BA": 0.8027995046859,
+            "J": 0.6055990093718,
+            "NPV": 0.8066996155958,
+            "PPV": 0.8170426065163,
+            "accuracy": 0.8108018555335,
+            "kappa": 0.6120897717619,
+            "sensitivity": 0.7353383458647,
+            "specificity": 0.8702606635071
+          },
+          "minimum_positive_grade": "4B"
+        }
+      }
+    }
+  },
+  "mao_2021": [
+    {
+      "SeSp_matches": [
+        [
+          493,
+          194,
+          26,
+          284
+        ],
+        [
+          720,
+          97,
+          38,
+          142
+        ]
+      ],
+      "all_five_metrics_match": [
+        [
+          720,
+          97,
+          38,
+          142
+        ]
+      ],
+      "n": 997
+    },
+    {
+      "SeSp_matches": [
+        [
+          379,
+          60,
+          50,
+          543
+        ]
+      ],
+      "all_five_metrics_match": [
+        [
+          379,
+          60,
+          50,
+          543
+        ]
+      ],
+      "n": 1032
+    }
+  ],
+  "weimin_li_2025": {
+    "category_add_only_sensitivity": {
+      "only_add_benign_records_and_match_table_5_TN_auc_rounding_matches": 14,
+      "only_add_benign_records_auc_range": [
+        0.6643336245086,
+        0.6889670555937
+      ],
+      "only_add_benign_records_auc_rounding_matches": 14,
+      "only_add_benign_records_pearson_range": [
+        201.9664372692,
+        244.3975008235
+      ],
+      "only_add_benign_records_pearson_rounding_matches": 0,
+      "partitions": 210
+    },
+    "delong_z_two_sided_normal_P": [
+      0.0001645607026275,
+      0.01778808526067
+    ],
+    "systems": {
+      "ACR": {
+        "sum_benign_malignant": [
+          235,
+          1364
+        ],
+        "table_4_at_its_max_Youden_cells": [
+          1223,
+          137,
+          141,
+          98
+        ],
+        "table_4_max_Youden_threshold": "5",
+        "table_4_ordinal_auc": 0.658431085044,
+        "table_4_pearson": 172.2297251672,
+        "table_5_1_minus_NPV": 0.5899581589958,
+        "table_5_reconstructed_metrics": {
+          "BA": 0.6568244212891,
+          "J": 0.3136488425781,
+          "NPV": 0.4100418410042,
+          "PPV": 0.8992647058824,
+          "accuracy": 0.8261413383365,
+          "kappa": 0.3114548417276,
+          "sensitivity": 0.8966275659824,
+          "specificity": 0.4170212765957
+        },
+        "table_5_unique_cells": [
+          1223,
+          137,
+          141,
+          98
+        ]
+      },
+      "C-TIRADS": {
+        "sum_benign_malignant": [
+          229,
+          1364
+        ],
+        "table_4_at_its_max_Youden_cells": [
+          1211,
+          130,
+          153,
+          99
+        ],
+        "table_4_max_Youden_threshold": "4C",
+        "table_4_ordinal_auc": 0.6808177208057,
+        "table_4_pearson": 213.3183867771,
+        "table_5_1_minus_NPV": 0.5968992248062,
+        "table_5_reconstructed_metrics": {
+          "BA": 0.6648249828415,
+          "J": 0.3296499656829,
+          "NPV": 0.4031007751938,
+          "PPV": 0.9023117076808,
+          "accuracy": 0.8217636022514,
+          "kappa": 0.3168172557556,
+          "sensitivity": 0.8870967741935,
+          "specificity": 0.4425531914894
+        },
+        "table_5_unique_cells": [
+          1210,
+          131,
+          154,
+          104
+        ]
+      }
+    },
+    "table_5_independent_P": {
+      "NPV": 0.8749234042705,
+      "PPV": 0.7911342174803,
+      "sensitivity": 0.4228636610134,
+      "specificity": 0.5761219343508
+    },
+    "table_5_independent_pearson": {
+      "NPV": 0.02477724039137,
+      "PPV": 0.07013919685365,
+      "sensitivity": 0.6423429260103,
+      "specificity": 0.3125461799911
+    }
+  }
+}

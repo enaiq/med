@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [甲状腺透明变梁状肿瘤](thyroid-hyalinizing-trabecular-evidence/report-zh.md) | 原刊摘要全检出与正文15/19分开，核对检测分母及标记引文范围。 |
+| [甲状腺 C-TIRADS 诊断统计](ctirads-thyroid-diagnostic-coherence/report-zh.md) | 五院配对检验下界、微小结节阴性预测值补数，以及4A入组计数。 |
 
 ## 证据边界
 

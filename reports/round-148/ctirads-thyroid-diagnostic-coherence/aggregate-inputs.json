@@ -1,0 +1,388 @@
+{
+  "reviewed_utc": "2026-12-20",
+  "order_for_diagnostic_cells": [
+    "TP",
+    "FP",
+    "FN",
+    "TN"
+  ],
+  "jun_li_2023": {
+    "hospitals_table_1_n_benign_malignant": [
+      [
+        993,
+        510,
+        483
+      ],
+      [
+        1300,
+        770,
+        530
+      ],
+      [
+        293,
+        173,
+        120
+      ],
+      [
+        218,
+        111,
+        107
+      ],
+      [
+        214,
+        124,
+        90
+      ]
+    ],
+    "systems": [
+      {
+        "name": "ACR",
+        "categories": [
+          "TR1",
+          "TR2",
+          "TR3",
+          "TR4",
+          "TR5"
+        ],
+        "benign": [
+          258,
+          318,
+          489,
+          498,
+          125
+        ],
+        "malignant": [
+          2,
+          3,
+          35,
+          401,
+          889
+        ],
+        "published": [
+          0.812,
+          0.668,
+          0.926,
+          0.877,
+          0.78,
+          0.892
+        ]
+      },
+      {
+        "name": "C-TIRADS",
+        "categories": [
+          "2",
+          "3",
+          "4A",
+          "4B",
+          "4C",
+          "5"
+        ],
+        "benign": [
+          550,
+          492,
+          427,
+          115,
+          103,
+          1
+        ],
+        "malignant": [
+          7,
+          54,
+          291,
+          246,
+          721,
+          11
+        ],
+        "published": [
+          0.811,
+          0.735,
+          0.87,
+          0.817,
+          0.807,
+          0.884
+        ]
+      }
+    ],
+    "table_4_metric_order": [
+      "accuracy",
+      "sensitivity",
+      "specificity",
+      "PPV",
+      "NPV",
+      "AUC"
+    ],
+    "table_4_statistic_row_printed_chi_square": [
+      1.133,
+      25.697,
+      14.493,
+      28.938,
+      8.435,
+      2.66
+    ],
+    "table_4_p": [
+      ".013",
+      "<.001",
+      "<.001",
+      "<.001",
+      ".004",
+      ".008"
+    ]
+  },
+  "weimin_li_2025": {
+    "people": 1213,
+    "benign": 235,
+    "malignant": 1364,
+    "systems": [
+      {
+        "name": "ACR",
+        "categories": [
+          "3",
+          "4",
+          "5"
+        ],
+        "benign": [
+          8,
+          90,
+          137
+        ],
+        "malignant": [
+          1,
+          140,
+          1223
+        ],
+        "reported_classification_auc": 0.658,
+        "reported_crosstab_pearson": 172.23,
+        "table_5_percentages": [
+          "89.66",
+          "41.70",
+          "89.93",
+          "59.00"
+        ]
+      },
+      {
+        "name": "C-TIRADS",
+        "categories": [
+          "3",
+          "4A",
+          "4B",
+          "4C",
+          "5"
+        ],
+        "benign": [
+          0,
+          34,
+          65,
+          127,
+          3
+        ],
+        "malignant": [
+          0,
+          11,
+          142,
+          1115,
+          96
+        ],
+        "reported_classification_auc": 0.686,
+        "reported_crosstab_pearson": 244.298,
+        "table_5_percentages": [
+          "88.71",
+          "44.26",
+          "90.23",
+          "59.69"
+        ]
+      }
+    ],
+    "table_5_metric_order": [
+      "sensitivity",
+      "specificity",
+      "PPV",
+      "NPV"
+    ],
+    "table_5_chi_square": [
+      0.642,
+      0.313,
+      0.07,
+      0.025
+    ],
+    "table_5_p": [
+      0.423,
+      0.576,
+      0.791,
+      0.875
+    ],
+    "delong_score_vs_grade_Z": [
+      3.768,
+      2.37
+    ],
+    "delong_score_vs_grade_p": [
+      0.0002,
+      0.0178
+    ]
+  },
+  "he_2024": {
+    "benign": 76,
+    "malignant": 103,
+    "training_design_images_reported": 3562,
+    "feature_count_order": [
+      "solid",
+      "vertical",
+      "blurred_irregular_or_invasion",
+      "very_hypoechoic",
+      "microcalcification"
+    ],
+    "feature_counts_malignant": [
+      96,
+      53,
+      82,
+      8,
+      74
+    ],
+    "feature_counts_benign": [
+      21,
+      3,
+      16,
+      3,
+      7
+    ],
+    "manual_4A_net_score": 1,
+    "one_negative_indicator_at_most": 1,
+    "classifiers": [
+      "C-TIRADS",
+      "deep_learning",
+      "joint"
+    ],
+    "table_4_cells": [
+      [
+        93,
+        12,
+        10,
+        64
+      ],
+      [
+        78,
+        9,
+        25,
+        67
+      ],
+      [
+        99,
+        2,
+        4,
+        74
+      ]
+    ],
+    "reported_kappa": [
+      0.748,
+      0.622,
+      0.932
+    ],
+    "table_5_chi_square": [
+      20.6,
+      7.64,
+      7.418,
+      15.76
+    ],
+    "table_5_p": [
+      "<.001",
+      ".022",
+      ".024",
+      "<.001"
+    ],
+    "table_6_auc": [
+      0.873,
+      0.819,
+      0.967
+    ],
+    "table_3_regression": [
+      [
+        "age",
+        -1.539,
+        0.578,
+        0.006,
+        -0.08,
+        -1.631
+      ],
+      [
+        "diameter",
+        -3.214,
+        10.661,
+        0.525,
+        23.415,
+        -19.768
+      ],
+      [
+        "structure",
+        -42.642,
+        8.344,
+        0.006,
+        -19.093,
+        -47.284
+      ],
+      [
+        "orientation",
+        -22.576,
+        9.045,
+        0.034,
+        -3.476,
+        -41.406
+      ],
+      [
+        "edge",
+        -47.38,
+        9.38,
+        0.011,
+        -6.288,
+        -48.316
+      ],
+      [
+        "echo",
+        -14.341,
+        8.216,
+        0.017,
+        -2.767,
+        -33.366
+      ],
+      [
+        "focal_strong_echo",
+        -45.564,
+        7.828,
+        0.006,
+        -16.079,
+        -47.629
+      ]
+    ]
+  },
+  "mao_2021": {
+    "largest_subsets_mm": [
+      "at_most_10",
+      "above_10"
+    ],
+    "n_by_group": [
+      997,
+      1032
+    ],
+    "order": [
+      "sensitivity",
+      "specificity",
+      "accuracy",
+      "PPV",
+      "NPV"
+    ],
+    "published_percentages": [
+      [
+        "94.99",
+        "59.41",
+        "86.46",
+        "88.13",
+        "78.89"
+      ],
+      [
+        "88.34",
+        "90.05",
+        "89.34",
+        "86.33",
+        "91.57"
+      ]
+    ]
+  }
+}
