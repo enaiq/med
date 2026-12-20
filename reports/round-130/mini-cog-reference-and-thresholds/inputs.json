@@ -1,0 +1,400 @@
+{
+  "guideline": {
+    "ref": 20,
+    "mini_cog_figure": [
+      "0.85",
+      "84",
+      "79"
+    ],
+    "meta_dementia": {
+      "studies": 6,
+      "n": 4772,
+      "auc": ".85",
+      "auc_ci": [
+        ".73",
+        ".90"
+      ],
+      "se": "76",
+      "sp": "83"
+    },
+    "meta_mci": {
+      "studies": 2,
+      "n": 270,
+      "auc": null,
+      "se": "84",
+      "sp": "79",
+      "i2_se": 96,
+      "i2_sp": 0
+    },
+    "meta_combined": {
+      "studies": 8,
+      "n": 2152,
+      "auc": ".84",
+      "se": "67",
+      "sp": "83"
+    },
+    "meta_published_mci_aggregate": {
+      "thailand": {
+        "tp": 27,
+        "fn": 15,
+        "tn": 87,
+        "fp": 21
+      },
+      "iran": {
+        "tp": 59,
+        "fn": 1,
+        "tn": 46,
+        "fp": 14
+      }
+    },
+    "thai_original": {
+      "total": 150,
+      "ncn": 108,
+      "nmild": 42,
+      "table1_mc1": {
+        "true_positive": 27,
+        "false_positive": 20,
+        "pct_abnormal_mild": "65.3"
+      },
+      "table2_mc1": {
+        "se": "57.4",
+        "sp": "85.4",
+        "auc": ".73"
+      },
+      "table1_mc2": {
+        "true_positive": 29,
+        "false_positive": 29
+      },
+      "table2_mc2": {
+        "se": "69",
+        "sp": "73.1",
+        "auc": ".71"
+      }
+    }
+  },
+  "zhang": {
+    "n_enrolled": 908,
+    "n_dementia_excluded": 523,
+    "n_baseline_analyzed": 385,
+    "n_followup": 167,
+    "baseline": {
+      "mini_cog": {
+        "tp": 90,
+        "fn": 74,
+        "tn": 189,
+        "fp": 32,
+        "se": "54.88",
+        "sp": "85.52",
+        "ppv": ".7377",
+        "npv": ".7186",
+        "youden": ".4040"
+      },
+      "ad8": {
+        "tp": 94,
+        "fn": 70,
+        "tn": 191,
+        "fp": 30,
+        "se": "57.32",
+        "sp": "86.43",
+        "ppv": ".7580",
+        "npv": ".7318",
+        "youden": ".4375"
+      }
+    },
+    "table2": {
+      "baseline": {
+        "mini_cog": [
+          47,
+          120
+        ],
+        "ad8": [
+          40,
+          127
+        ]
+      },
+      "followup": {
+        "mini_cog": [
+          114,
+          53
+        ],
+        "ad8": [
+          98,
+          69
+        ]
+      }
+    },
+    "normal": {
+      "n": 106,
+      "text_stable_decline": [
+        52,
+        54
+      ],
+      "mini_cog": {
+        "tn": 49,
+        "fp": 3,
+        "fn": 45,
+        "tp": 9,
+        "published_kappa": ".105"
+      },
+      "ad8": {
+        "tn": 51,
+        "fp": 0,
+        "fn": 53,
+        "tp": 2,
+        "published_kappa": ".018",
+        "strictly_greater_than": 3
+      },
+      "text_baseline_ad8_positive_stable_decline": [
+        2,
+        7
+      ]
+    },
+    "mci": {
+      "n": 61,
+      "text_stable_decline": [
+        25,
+        36
+      ],
+      "mini_cog": {
+        "tn": 14,
+        "fp": 11,
+        "fn": 12,
+        "tp": 24,
+        "published_kappa": ".225"
+      },
+      "ad8": {
+        "tn": 26,
+        "fp": 7,
+        "fn": 7,
+        "tp": 21,
+        "published_kappa": ".524",
+        "strictly_greater_than": 1
+      },
+      "text_baseline_ad8_positive_stable_decline": [
+        10,
+        24
+      ]
+    }
+  },
+  "li": {
+    "n_initial": 229,
+    "groups_initial": [
+      119,
+      110
+    ],
+    "n_analysis": 207,
+    "groups_final": [
+      105,
+      102
+    ],
+    "mini_cog": {
+      "tp": 90,
+      "fn": 15,
+      "tn": 81,
+      "fp": 21,
+      "se": "85.71",
+      "sp": "79.41",
+      "ppv": ".8108",
+      "npv": ".8438",
+      "youden": ".6550"
+    },
+    "mmse": {
+      "tp": 68,
+      "fn": 37,
+      "tn": 73,
+      "fp": 29,
+      "se": "64.76",
+      "sp": "71.57",
+      "ppv": ".7010",
+      "npv": ".6364",
+      "youden": ".3370"
+    },
+    "printed_test": {
+      "se_chi2": "12.37",
+      "sp_chi2": "1.69"
+    },
+    "reported_raw_mini_cog_max": 9,
+    "age_groups": {
+      "mci": {
+        "n": 105,
+        "text": [
+          "67.4",
+          "10.3"
+        ],
+        "table1": [
+          "68.7",
+          "10.3"
+        ],
+        "education_text": [
+          "12.2",
+          "7.3"
+        ],
+        "education_table1": [
+          "6.2",
+          "4.9"
+        ],
+        "strata": [
+          [
+            28,
+            "57.2",
+            "5.3"
+          ],
+          [
+            59,
+            "69.1",
+            "6.3"
+          ],
+          [
+            18,
+            "85.3",
+            "3.4"
+          ]
+        ]
+      },
+      "control": {
+        "n": 102,
+        "text": [
+          "73.1",
+          "8.3"
+        ],
+        "table1": [
+          "66.1",
+          "11.6"
+        ],
+        "education_text": [
+          "12.2",
+          "7.3"
+        ],
+        "education_table1": [
+          "6.7",
+          "4.3"
+        ],
+        "strata": [
+          [
+            32,
+            "55.4",
+            "3.8"
+          ],
+          [
+            54,
+            "67.5",
+            "8.1"
+          ],
+          [
+            16,
+            "83.5",
+            "2.7"
+          ]
+        ]
+      }
+    },
+    "age_table1_p": ".93"
+  },
+  "yang": {
+    "n_total": 2015,
+    "n_dem_baseline": 444,
+    "n_control_baseline": 1571,
+    "n_dem_estimation_prose": 433,
+    "n_control_estimation_prose": 1582,
+    "table2": {
+      "mmse": {
+        "n_positive": 705,
+        "se": "92.79",
+        "sp": "81.35",
+        "ppv": "58.44",
+        "npv": "97.56",
+        "youden": "74.14",
+        "auc": "87.11"
+      },
+      "mini_cog": {
+        "n_positive": 620,
+        "se": "87.61",
+        "sp": "85.30",
+        "ppv": "62.74",
+        "npv": "96.06",
+        "youden": "72.91",
+        "auc": "86.52"
+      },
+      "cdt": {
+        "n_positive": 686,
+        "se": "90.09",
+        "sp": "81.77",
+        "ppv": "58.31",
+        "npv": "96.68",
+        "youden": "71.86",
+        "auc": "85.94"
+      },
+      "ad8": {
+        "n_positive": 737,
+        "se": "89.64",
+        "sp": "78.42",
+        "ppv": "54.00",
+        "npv": "96.40",
+        "youden": "68.06",
+        "auc": "84.02"
+      }
+    },
+    "serial_ppv_mmse_ad8": {
+      "point": "68.31",
+      "ci": [
+        "76.03",
+        "72.47"
+      ]
+    },
+    "pair_columns": [
+      "serial_se",
+      "serial_sp",
+      "parallel_se",
+      "parallel_sp"
+    ],
+    "pairs": {
+      "mmse+mini_cog": [
+        "83.11",
+        "91.22",
+        "97.30",
+        "75.43"
+      ],
+      "mmse+ad8": [
+        "84.46",
+        "88.92",
+        "97.97",
+        "70.85"
+      ],
+      "mmse+cdt": [
+        "84.91",
+        "90.44",
+        "97.97",
+        "72.66"
+      ],
+      "mini_cog+ad8": [
+        "81.53",
+        "91.92",
+        "95.72",
+        "71.80"
+      ],
+      "mini_cog+cdt": [
+        "85.59",
+        "87.89",
+        "92.12",
+        "79.16"
+      ],
+      "ad8+cdt": [
+        "82.66",
+        "90.69",
+        "97.07",
+        "69.47"
+      ]
+    },
+    "all_four": [
+      "76.58",
+      "94.07",
+      "99.55",
+      "63.16"
+    ],
+    "downstream_triplet": [
+      "86.52",
+      "87.61",
+      "85.30"
+    ]
+  }
+}
