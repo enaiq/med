@@ -1,0 +1,331 @@
+{
+  "as_of": "2026-12-20",
+  "repository": {
+    "branch": "review/med-audits",
+    "pinned": "b16fdd01b49cc93ca5b41cfe4f752ad0a06e6274a9fdbd02883f8cb73e09c356",
+    "tree_entries": 5749,
+    "prior_reports_read": [
+      "reports/round-46/gastric-perioperative-enrollment-endpoints/README.md",
+      "reports/round-52/ovarian-hipec-timing/report-zh.md",
+      "reports/round-95/crc-peritoneal-provenance/report-zh.md",
+      "reports/round-109/overview-zh.md"
+    ]
+  },
+  "links": {
+    "registry": {
+      "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR-IIR-16009802",
+      "primary_url": "https://www.chictr.org.cn/showproj.html?proj=15613",
+      "locator": "WHO ICTRP mirror of ChiCTR project 15613, Date of registration/Target sample size/Primary Outcome(s); current published record, not asserted immutable history"
+    },
+    "protocol_paper": {
+      "doi": "10.2217/fon-2021-1414",
+      "url": "https://www.tandfonline.com/doi/full/10.2217/fon-2021-1414",
+      "locator": "Future Oncology 2022;18(10):1175–1182, printed p1180, Endpoints and Statistics"
+    },
+    "asco": {
+      "doi": "10.1200/JCO.2025.43.4_suppl.327",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2025.43.4_suppl.327",
+      "archive": "https://www.asco.org/abstracts-presentations/241180",
+      "locator": "2025 ASCO Gastrointestinal Cancers Symposium abstract 327, Methods and Results"
+    },
+    "jama": {
+      "doi": "10.1001/jamaoncol.2026.1347",
+      "url": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2849433",
+      "archive": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13195509/",
+      "locator": "JAMA Oncology 2026;12:732–740, Methods—Study Design/Interventions/Statistical Analysis, Figure 1 caption, Tables 1–2, Figure 3 caption, Efficacy Outcomes",
+      "audit_examined": "Trial protocol version history (Supplement 1, p1); SAP title page (p1), §4 p4 and §5.1–5.2 p5 visually read in public PDF viewer"
+    },
+    "jama_supplement_1": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13195509/",
+      "locator": "Supplement 1 Trial protocol, English translation of protocol v1.2; PDF page 1, Version history (visually inspected)"
+    },
+    "jama_supplement_2": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13195509/",
+      "locator": "Supplement 2 Statistical analysis plan, visually inspected pp1,4,5; §4 Sample Size Justification; §5.1 mITT; §5.2 safety"
+    },
+    "chinese": {
+      "doi": "10.13267/j.cnki.syzlzz.2026.017",
+      "url": "https://html.rhhz.net/syzlzz/html/4433f5749ec70c4b72a6d178b1c0f750.htm",
+      "bibliography": "https://syzz.cbpt.cnki.net/portal/journal/portal/client/paper/4433f5749ec70c4b72a6d178b1c0f750",
+      "locator": "《实用肿瘤杂志》原刊晚期治疗‘胃癌腹膜转移’段、文献[21]"
+    },
+    "phoenix": {
+      "doi": "10.1200/JCO.2018.77.8613",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2018.77.8613",
+      "index": "https://pubmed.ncbi.nlm.nih.gov/29746229/",
+      "locator": "Original 2018 JCO, Results, efficacy/FAS and PPS, Figure 2"
+    },
+    "phoenix_previous": {
+      "doi": "10.1200/JCO.18.00364",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.18.00364",
+      "locator": "Published 2019 PHOENIX-GC power commentary, previously known"
+    },
+    "phoenix_cn": {
+      "doi": "10.3760/cma.j.cn441530-20230608-00196",
+      "url": "https://doi.org/10.3760/cma.j.cn441530-20230608-00196",
+      "locator": "《中华胃肠外科杂志》2023腹膜转移共识§腹腔治疗，文献70"
+    }
+  },
+  "registry": {
+    "id": "ChiCTR-IIR-16009802",
+    "registration_date_displayed": "2016-11-09",
+    "target_by_arm": [
+      145,
+      72
+    ],
+    "primary": "Overall Survival"
+  },
+  "supplement_1": {
+    "first_version": {
+      "date": "2016-02-05",
+      "version": "1.0",
+      "initial_target_total": 217,
+      "protocol_ethics_date_on_title_page": "2016-07-06"
+    },
+    "versions": [
+      {
+        "date": "2018-11-30",
+        "version": "1.1",
+        "sample_transition": [
+          217,
+          238
+        ],
+        "updates": [
+          "CTCAE v4 to v5",
+          "TNM edition 7 to 8",
+          "study sites"
+        ]
+      },
+      {
+        "date": "2022-01-31",
+        "version": "1.2",
+        "sample_transition": [
+          238,
+          222
+        ],
+        "primary_analysis_transition": [
+          "ITT",
+          "mITT"
+        ]
+      }
+    ]
+  },
+  "protocol_2022": {
+    "os_median_assumed": [
+      22,
+      11
+    ],
+    "alpha": 0.1,
+    "sided": 1,
+    "power": 0.8,
+    "sample_before_increment": 216,
+    "allowance": 0.1,
+    "sample_n": 238,
+    "accrual_years": 6,
+    "followup_years": 3,
+    "ctcae_written": 4,
+    "path_response_rule": "CSCO tumor regression grade 0–2"
+  },
+  "supplement_2": {
+    "date_on_cover": "2022-01-31",
+    "version": "1.1",
+    "linked_protocol_version": "1.2",
+    "os_median_assumed": [
+      19,
+      11
+    ],
+    "alpha": 0.05,
+    "sided": 2,
+    "power": 0.9,
+    "sample_before_increment": 171,
+    "allowance": 0.3,
+    "sample_n": 222,
+    "sample_by_arm": [
+      148,
+      74
+    ],
+    "accrual_years": 6,
+    "followup_years": 3,
+    "primary_rule": {
+      "original": "all randomized, ITT",
+      "revised": "randomized and (started protocol therapy or did not withdraw consent before treatment initiation)",
+      "safety": "one or more doses of study drug"
+    },
+    "planned_full_itt_sensitivity": true,
+    "plan_restriction": "those who withdrew and prohibited data use excluded, with appropriate censoring or missing data notation where applicable"
+  },
+  "abstract_2025": {
+    "data_cutoff": "2024-03-09",
+    "meeting": "ASCO GI 2025",
+    "number": "327",
+    "planned_os_label": "ITT",
+    "results_set": "mITT",
+    "results_by_arm": [
+      148,
+      74
+    ],
+    "sample_design_total": 238,
+    "design_alpha": 0.1,
+    "design_sided": 1,
+    "design_power": 0.8,
+    "os_median": [
+      19.4,
+      13.9
+    ],
+    "os_hr": [
+      0.66,
+      0.49,
+      0.88
+    ],
+    "os_p": 0.005,
+    "os_1y": [
+      69.6,
+      54.1
+    ],
+    "os_2y": [
+      37.2,
+      20.3
+    ],
+    "grade_34_pct": {
+      "leukopenia": [
+        21.7,
+        24.7
+      ],
+      "neutropenia": [
+        19.9,
+        23.4
+      ]
+    }
+  },
+  "jama_2026": {
+    "enrollment_start": "2017-05-10",
+    "enrollment_end": "2022-03-09",
+    "data_cutoff": "2025-03-11",
+    "screened": 246,
+    "randomized_by_arm": [
+      158,
+      80
+    ],
+    "withdrawals_before_protocol_therapy": [
+      10,
+      6
+    ],
+    "mitt_by_arm": [
+      148,
+      74
+    ],
+    "randomized_ip_body_pct": 66.9,
+    "randomized_ip_figure_caption_pct": 66.4,
+    "baseline_cy_positive": [
+      73,
+      38
+    ],
+    "baseline_cy_negative": [
+      75,
+      36
+    ],
+    "os_median": [
+      19.4,
+      13.9
+    ],
+    "os_deaths": [
+      132,
+      69
+    ],
+    "os_hr": [
+      0.67,
+      0.5,
+      0.9
+    ],
+    "os_p": 0.01,
+    "full_itt_hr": [
+      0.68,
+      0.51,
+      0.9
+    ],
+    "full_itt_p": 0.01,
+    "full_itt_text_label": "post hoc sensitivity analysis",
+    "no_substantive_changes_after_initiation_statement": true,
+    "routes_label_only": {
+      "ip_regimen_iv": 50,
+      "ip_regimen_ip": 20,
+      "ps_regimen_iv": 70,
+      "unit": "mg/m² per administration day, reported trial assignment only"
+    },
+    "grade_34": {
+      "leukopenia": [
+        32,
+        18
+      ],
+      "neutropenia": [
+        29,
+        17
+      ],
+      "any": [
+        57,
+        31
+      ]
+    },
+    "grade_34_pct": {
+      "leukopenia": [
+        21.6,
+        24.3
+      ],
+      "neutropenia": [
+        19.6,
+        23
+      ],
+      "any": [
+        38.5,
+        41.9
+      ]
+    },
+    "figure3_subgroup_variables": [
+      "sex",
+      "age",
+      "ECOG performance status",
+      "P1a/b/c classification",
+      "peritoneal cancer index",
+      "histologic type",
+      "ascites volume"
+    ],
+    "study_design_excerpt": "No substantive protocol changes were made after trial initiation."
+  },
+  "chinese": {
+    "printed_claim_group": "CY0P1",
+    "reference_printed": "2024 ASCO Gastrointestinal Cancers Symposium, G125"
+  },
+  "phoenix": {
+    "randomized_n": 183,
+    "fas_by_arm": [
+      114,
+      50
+    ],
+    "fas_os_median": [
+      17.7,
+      15.2
+    ],
+    "fas_hr": [
+      0.72,
+      0.49,
+      1.04
+    ],
+    "fas_p": 0.08,
+    "per_protocol_os_median": [
+      17.7,
+      14.3
+    ],
+    "per_protocol_hr": [
+      0.64,
+      0.43,
+      0.94
+    ],
+    "per_protocol_p": 0.022,
+    "ascites_adjusted_fas_hr": [
+      0.59,
+      0.39,
+      0.87
+    ],
+    "ascites_adjusted_fas_p": 0.008
+  }
+}
