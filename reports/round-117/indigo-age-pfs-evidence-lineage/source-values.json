@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "published_aggregate_only": true,
+  "arm_order": [
+    "Vorasidenib",
+    "Placebo"
+  ],
+  "indigo": {
+    "n": [
+      168,
+      163
+    ],
+    "histology_oligo_astro": [
+      172,
+      159
+    ],
+    "minimum_protocol_age_years": 12,
+    "maximum_protocol_age_years": null,
+    "baseline_age_range_by_arm": [
+      [
+        21,
+        71
+      ],
+      [
+        16,
+        65
+      ]
+    ],
+    "reported_under_18_by_arm": [
+      0,
+      1
+    ],
+    "first_report": {
+      "cutoff": "2022-09-06",
+      "median_followup_months": 14.2,
+      "BIRC_pfs_median_months": [
+        27.7,
+        11.1
+      ],
+      "pfs_events": [
+        47,
+        88
+      ],
+      "pfs_censored": [
+        121,
+        75
+      ],
+      "BIRC_pfs_hr_ci95": [
+        0.39,
+        0.27,
+        0.56
+      ],
+      "INV_pfs_hr_ci95": [
+        0.35,
+        0.23,
+        0.54
+      ],
+      "TTNI_median_months": [
+        null,
+        17.8
+      ],
+      "TTNI_hr_ci95": [
+        0.26,
+        0.15,
+        0.43
+      ],
+      "interventions_after_discontinuation_people": [
+        19,
+        58
+      ],
+      "people_in_placebo_arm_with_crossover": [
+        52
+      ],
+      "reported_p_values": {
+        "FDA_one_sided_PFS": 6.7e-8,
+        "NLM_two_sided_PFS": 1.35e-7,
+        "conference_one_sided_TTNI": 1.9e-8,
+        "NLM_two_sided_TTNI": 3.7e-8
+      }
+    },
+    "extension_blind": {
+      "cutoff": "2023-03-07",
+      "BIRC_pfs_median_months": [
+        null,
+        11.4
+      ],
+      "pfs_events": [
+        54,
+        104
+      ],
+      "pfs_censored": [
+        114,
+        59
+      ],
+      "BIRC_pfs_hr_ci95": [
+        0.35,
+        0.25,
+        0.49
+      ],
+      "INV_pfs_hr_ci95": [
+        0.34,
+        0.23,
+        0.5
+      ],
+      "TTNI_median_months": [
+        null,
+        20.1
+      ],
+      "TTNI_hr_ci95": [
+        0.25,
+        0.16,
+        0.4
+      ]
+    },
+    "conference_extended": {
+      "data_cutoff": "2025-01-17",
+      "reported_original_vor_arm_n": 168,
+      "on_vor_n": 98,
+      "median_follow_up_months": 41.6,
+      "BIRC_pfs_median_months": 44.1,
+      "BIRC_pfs_ci95_months": [
+        27.7,
+        null
+      ]
+    }
+  },
+  "domestic": {
+    "PKU_publication_reported_age_range_of_331": [
+      12,
+      80
+    ],
+    "BJ_health_report_average_labeled_pfs": [
+      27.7,
+      11.1
+    ],
+    "CN_consensus_2025": {
+      "BIRC_pfs_medians_months": [
+        null,
+        11.4
+      ],
+      "BIRC_pfs_hr": 0.35,
+      "TTNI_medians_months": [
+        null,
+        20.1
+      ],
+      "TTNI_hr": 0.25,
+      "printed_domains": {
+        "NCCN": "caca.org.cn",
+        "CACA": "nccn.org"
+      },
+      "weight_branches": {
+        "boundary_kg": 40,
+        "upper_comparator": ">",
+        "lower_comparator": "<"
+      }
+    }
+  },
+  "independent_regulator": {
+    "organization_domains": {
+      "NCCN": "nccn.org",
+      "CACA": "caca.org.cn"
+    },
+    "FDA_weight_branches": {
+      "boundary_kg": 40,
+      "upper_comparator": ">=",
+      "lower_comparator": "<"
+    },
+    "erased_median_from_FDA_label_explanation_seen": true
+  },
+  "FDA_curves": {
+    "early_with_tail_risk": [
+      [
+        25,
+        4
+      ],
+      [
+        26,
+        4
+      ],
+      [
+        27,
+        4
+      ],
+      [
+        28,
+        0
+      ]
+    ],
+    "early_figure9A_risk_at_27_and_30": [
+      4,
+      0
+    ],
+    "later_figure9B_risk_at_27_and_30": [
+      12,
+      5
+    ],
+    "curve_pixel_calibrations": {
+      "early_figure8_xref_780": {
+        "axes_y_pixel_one_zero": [
+          16,
+          450
+        ],
+        "before_plateau_y": 229.5,
+        "after_plateau_y": 339.5,
+        "axes_x_pixel_at_month_0_and_29": [
+          144,
+          1173
+        ],
+        "last_drop_x_mid": 1126.5
+      },
+      "early_figure9A_xref_804": {
+        "axes_y_pixel_one_zero": [
+          22,
+          311
+        ],
+        "before_plateau_y": 164.5,
+        "after_plateau_y": 238.5
+      },
+      "later_figure9B_xref_805": {
+        "axes_y_pixel_one_zero": [
+          26,
+          287
+        ],
+        "tail_plateau_y": 151
+      }
+    },
+    "axis_and_trace_pixel_uncertainty": 2
+  },
+  "asian_bridge": {
+    "indigo_reg": "NCT04164901",
+    "bridge_reg": "NCT06780930",
+    "bridge_id": "CL3-95032-016",
+    "plan_2024_people": 58,
+    "enrollment_2026_06_04_people": 57,
+    "enrollment_count_status": "ACTUAL",
+    "planned_domestic_hospitals_2024": 17,
+    "global_trial_prior_surgery_window_summed_years": [
+      1,
+      5
+    ],
+    "registered_bridge_primary_result_is_available": false
+  }
+}

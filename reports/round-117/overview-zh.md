@@ -9,6 +9,8 @@
 | [KEYNOTE-811：单臂生存与随机响应](keynote811-source-chain/report-zh.md) | 国内综述把 37 人单臂研究的生存中位数与 Ⅲ 期的反应率列为同一项。 |
 | [痴呆安宁疗护：国内引文与 IN-PEACE](in-peace-palliative-evidence/report-zh.md) | 疼痛组内变化与随机组间结果分开；终末期派生稿系数和正文方向相反。 |
 | [补核：肺黏液腺癌 STAS 单因素合并](pulmonary-ima-grading-stas/addendum-stas-unadjusted-zh.md) | 原三行复得 P=.0155；仅留一个共同母队列条目时，两种 95% 区间均跨 1。 |
+| [致密乳腺 MRI：荟萃图文与 DENSE 两轮](dense-breast-mri-evidence-lineage/report-zh.md) | 合并灵敏度图文差 17 个百分点，两轮总人数至少重计 3,436。 |
+| [INDIGO：年龄、PFS 与跨版曲线](indigo-age-pfs-evidence-lineage/report-zh.md) | 实际入组 16–71 岁；27.7／11.1 月为中位数，早期曲线尾部与后续版分读。 |
 
 ## 证据边界
 

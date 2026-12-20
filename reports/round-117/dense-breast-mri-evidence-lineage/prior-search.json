@@ -1,0 +1,96 @@
+{
+  "as_of_utc": "2026-12-20",
+  "new_tests": "Article-specific forest plot arithmetic, within-article text and figure differences, nominal enrollment sum and the exact overlap bound, and domestic target formulations. Trial linkage and broad screening evidence are previously published context.",
+  "targets": [
+    "10.62347/BMWY7899",
+    "10.3760/cma.j.cn112152-20210119-00061",
+    "10.16139/j.1007-9610.2024.05.03"
+  ],
+  "bounded_web_queries": [
+    "\"10.62347/BMWY7899\" PubPeer Retraction Watch evidence guide Lian",
+    "\"10.3760/cma.j.cn112152-20210119-00061\" 勘误 PubPeer",
+    "\"10.16139/j.1007-9610.2024.05.03\" Bakker 勘误 PubPeer",
+    "\"10.62347/BMWY7899\" \"Veenhuizen\" correction DENSE overlap \"0.86\"",
+    "\"110.60\" \"6.63\" 乳腺 指南 勘误 2021 北京",
+    "site:pubpeer.com \"BMWY7899\" OR \"20210119-00061\" OR \"2024.05.03\" dense breast MRI Lian Cao",
+    "\"10.62347/BMWY7899\" OR \"110.60\" \"乳腺\" correction site:pubpeer.com OR site:retractionwatch.com OR site:evidence.guide"
+  ],
+  "index_checks": [
+    {
+      "index": "Blacklight public seed-reporting index",
+      "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+      "exact_doi_matches_for_targets": 0,
+      "scope": "Checked available seeded_in_paper CSV extract; not a comprehensive screening database."
+    },
+    {
+      "index": "Metascience Observatory Europe PMC RNG project",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+      "exact_doi_matches_for_targets": 0,
+      "scope": "Checked project CSV export snapshot, ~1.38 MB of text."
+    },
+    {
+      "index": "PubPeer / Retraction Watch / Evidence Guide",
+      "scope": "Public web indexes and exact DOI/title queries; direct PubPeer search did not return readable results.",
+      "same_finding_in_returned_results": null
+    },
+    {
+      "index": "Publisher / PubMed and dated prior journal outputs",
+      "scope": "Reviewed original article and target DOI/erratum queries; publication of another distinct EA1141 affiliation correction is documented separately.",
+      "same_finding_in_returned_results": null
+    }
+  ],
+  "known_precedents": [
+    {
+      "landing": "https://pubs.rsna.org/doi/10.1148/radiol.2021203633",
+      "point": "The second-round primary paper states prior-MRI and repeat-negative mammogram eligibility and presents first-round results separately."
+    },
+    {
+      "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9997620/",
+      "point": "A different secondary analysis explicitly states that 3,436 retained participants also came from 4,783 first-round MRI participants."
+    },
+    {
+      "landing": "https://onlinelibrary.wiley.com/doi/10.1002/jmri.29716",
+      "point": "Table 1 represents both papers under one DENSE trial family."
+    },
+    {
+      "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11445669/",
+      "point": "Tables 21–24 separate the rounds and explain that repeat-round interval cancers lay outside the available assessment."
+    }
+  ],
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "frozen_commit": "604008ca3786043da1859be5129d943391e8feabca3828f4e157632e4bd36217",
+    "listed_entries": 5420,
+    "read_different_scope": [
+      {
+        "path": "reports/round-01/overview-zh.md",
+        "scope": "MIST China risk-factor and mammographic density table contrast."
+      },
+      {
+        "path": "reports/round-19/mammography-label-lineage/README.md",
+        "scope": "CBIS-DDSM and MIAS label definitions."
+      },
+      {
+        "path": "reports/round-22/breast-screening-comparison/report-zh.md",
+        "scope": "Common ACRIN 6666 primary paper but separate ultrasound/mammography invasive-case denominator; current work examines MRI-substudy 612 versus parent 2,809 inside Lian’s MRI meta-analysis and other sources."
+      },
+      {
+        "path": "reports/round-69/breast-mri-cohort-output-reuse/report-zh.md",
+        "scope": "Guo/Sutton diagnostic subtype MRI shared panels and classifier statistics."
+      },
+      {
+        "path": "reports/round-69/breast-mri-four-curves/report-zh.md",
+        "scope": "Guo/Sutton figure-curve follow-up."
+      },
+      {
+        "path": "reports/round-96/cmmd-lineage/report-zh.md",
+        "scope": "CMMD image-level splitting and BI-RADS evaluation."
+      },
+      {
+        "path": "reports/round-116/21-gene-tailorx-rxponder-evidence/report-zh.md",
+        "scope": "21-gene prognosis, adjuvant decision and endpoints."
+      }
+    ]
+  }
+}
