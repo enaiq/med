@@ -8,6 +8,7 @@
 | [肺原发多形性癌的生存与区间](pulmonary-pleomorphic-cox-and-survival-audit/report-zh.md) | 上海60例稿三个 HR 高于同行区间；两项生存结果给出常规模型下的条件界。 |
 | [胆囊癌与黄色肉芽肿性胆囊炎鉴别](xgc-gallbladder-differential-evidence/report-zh.md) | 两套指标指向不同正类；另核同刊年龄对调及独立研究检查人次。 |
 | [真性红细胞增多症的试验结局与分母](polycythemia-cytopv-response-lineage/report-zh.md) | 国内解读把两套 CYTO‑PV 复合结局分别简写为死亡与表浅血栓；ECLAP 原始随机518。 |
+| [FIRE‑3 与 CALGB 80405 的引文和分组](fire3-calgb80405-provenance/report-zh.md) | 国内评述把早期 FIRE‑3 数值附在另一综述，另有表格调换同一版的 PFS 组别。 |
 
 ## 证据边界
 
