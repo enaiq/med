@@ -1,0 +1,194 @@
+{
+  "audit": {
+    "round": 174,
+    "trial": "CheckMate 9DW",
+    "registry": "NCT04039607",
+    "dedup_base": "4e99d40936a1a40b0d1ad53c6a5698d97d873df19344edb43452162c09a9667d",
+    "independent_fields": [
+      "published OS data in the PFS columns",
+      "randomised versus treated denominator",
+      "grade label at displayed precision",
+      "global versus China extension proportion"
+    ]
+  },
+  "sources": {
+    "jho": {
+      "url": "https://link.springer.com/article/10.1186/s13045-025-01734-x",
+      "doi": "10.1186/s13045-025-01734-x",
+      "location": "HCC first-line prose; publisher PDF page 35, Table 5, CheckMate 9DW lines and PFS or DoR heading; table figures verified from publisher's previously public text index"
+    },
+    "china_journal": {
+      "url": "https://html.rhhz.net/syzlzz/html/20240403.htm",
+      "location": "《实用肿瘤杂志》2024;39(4):305–310; 9DW discussion, citation [3], Table 1 and note"
+    },
+    "lancet": {
+      "url": "https://doi.org/10.1016/S0140-6736(25)00403-9",
+      "doi": "10.1016/S0140-6736(25)00403-9",
+      "location": "Public original abstract, Methods and Findings; global randomised analysis and grade 3–4; median follow-up 35.2 months"
+    },
+    "asco": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2024.42.17_suppl.LBA4008",
+      "doi": "10.1200/JCO.2024.42.17_suppl.LBA4008",
+      "location": "LBA4008 Results and safety table; global, actual treated"
+    },
+    "fda": {
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-nivolumab-ipilimumab-unresectable-or-metastatic-hepatocellular-carcinoma",
+      "location": "11 April 2025, CHECKMATE-9DW efficacy and two control choices"
+    },
+    "label": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+      "location": "§14.12, CHECKMATE-9DW arms and treated percentage per comparator"
+    },
+    "hospital": {
+      "url": "https://www.shanghaigobroadhospital.com/article/1714332903669792",
+      "location": "Named interview reprint; 9DW global/China extension recruitment paragraph; secondary propagation only"
+    },
+    "chinese_abstract_record": {
+      "url": "https://doi.org/10.1016/j.annonc.2025.05.170",
+      "doi": "10.1016/j.annonc.2025.05.170",
+      "location": "157P, bibliographic identification only"
+    },
+    "registry": {
+      "url": "https://clinicaltrials.gov/study/NCT04039607",
+      "location": "Study Overview > Enrollment (Actual); separate from published global primary-analysis denominator"
+    }
+  },
+  "arms": [
+    "nivolumab plus ipilimumab",
+    "lenvatinib or sorafenib"
+  ],
+  "endpoint_display": {
+    "jho_pfs": {
+      "median_months": [
+        23.7,
+        20.6
+      ],
+      "median_ci": [
+        [
+          18.8,
+          29.4
+        ],
+        [
+          17.5,
+          22.5
+        ]
+      ],
+      "hr": 0.79,
+      "hr_ci": [
+        0.65,
+        0.96
+      ]
+    },
+    "jho_os": {
+      "median_months": [
+        23.7,
+        20.6
+      ],
+      "median_ci": [
+        [
+          18.8,
+          29.4
+        ],
+        [
+          17.5,
+          22.5
+        ]
+      ],
+      "hr": 0.79,
+      "hr_ci": [
+        0.65,
+        0.96
+      ]
+    },
+    "lancet_os": {
+      "median_months": [
+        23.7,
+        20.6
+      ],
+      "median_ci": [
+        [
+          18.8,
+          29.4
+        ],
+        [
+          17.5,
+          22.5
+        ]
+      ],
+      "hr": 0.79,
+      "hr_ci": [
+        0.65,
+        0.96
+      ]
+    },
+    "fda_os": {
+      "median_months": [
+        23.7,
+        20.6
+      ],
+      "median_ci": [
+        [
+          18.8,
+          29.4
+        ],
+        [
+          17.5,
+          22.5
+        ]
+      ],
+      "hr": 0.79,
+      "hr_ci": [
+        0.65,
+        0.96
+      ]
+    },
+    "original_os_p": 0.018,
+    "china_journal_pfs": {
+      "median_months": [
+        9.1,
+        9.2
+      ],
+      "hr": 0.87,
+      "hr_ci": [
+        0.72,
+        1.06
+      ]
+    },
+    "jho_control_prose": "sorafenib monotherapy",
+    "jho_control_table": "lenvatinib or sorafenib"
+  },
+  "participant_layers": {
+    "global_randomised": [
+      335,
+      333
+    ],
+    "global_treated": [
+      332,
+      325
+    ],
+    "treated_control_lenvatinib": 275,
+    "treated_control_sorafenib": 50,
+    "china_journal_control_n_in_recruitment_prose": 325
+  },
+  "safety": {
+    "original_grade_label": "3–4",
+    "china_journal_prose_grade_label": "≥3",
+    "china_journal_table_grade_label": "3–4",
+    "grade_3_to_4_n": [
+      137,
+      138
+    ],
+    "grade_3_to_4_display_pct": [
+      41,
+      42
+    ]
+  },
+  "china": {
+    "mother_trial_total": 668,
+    "china_inside_mother_trial": 144,
+    "additional_bridge": 64,
+    "expanded_china": 208,
+    "registry_total_actual": 732,
+    "hospital_display_pct": 31.1
+  }
+}
