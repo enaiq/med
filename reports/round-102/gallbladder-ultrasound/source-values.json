@@ -1,0 +1,66 @@
+{
+  "basu_cvpr_2022": {
+    "patients_by_category": [71, 100, 47],
+    "images_by_category": [432, 558, 265],
+    "train_by_category": [401, 509, 223],
+    "test_by_category": [31, 49, 42],
+    "category_order": ["normal", "benign", "malignant"],
+    "binary_test_table_1_percent": {
+      "GBCNet": {"accuracy": "91.0", "specificity": "90.0", "sensitivity": "92.9"},
+      "GBCNet_VA": {"accuracy": "95.9", "specificity": "95.0", "sensitivity": "97.6"}
+    },
+    "GBCNet_cv_table_1_percent": {
+      "accuracy": ["88.2", "5.1"], "specificity": ["94.2", "3.7"], "sensitivity": ["92.3", "7.1"]
+    }
+  },
+  "hasan_sr_2025": {
+    "images": 1255, "split_n_train_valid_test": [1005, 126, 125],
+    "figure_10_matrix_true_rows_pred_columns": [[42, 1, 0], [2, 53, 1], [0, 1, 25]],
+    "figure_10_malignant_diagonal_described_p11": 22,
+    "metric_percent_table_3": {
+      "accuracy": "96.21", "recall": "96.15", "precision": "95.99", "specificity": "97.88",
+      "npv": "97.82", "fpr": "18.83", "fdr": "4.06", "fnr": "3.07", "f1": "96.06", "mcc": "93.92"
+    },
+    "peak_crossval_accuracy_p14_percent": {"folds": 9, "accuracy": "96.13"}
+  },
+  "yang_cjgs_2025": {"body_GBCHV_overall_accuracy_percent": "96.21"},
+  "yin_shsmu_2025": {
+    "section_1_1_slices_per_patient": [1, 2],
+    "table_1_patients_all_train_test": [887, 709, 178],
+    "table_1_slices_all_train_test": [1774, 1419, 355],
+    "table_1_males_all_train_test": [447, 360, 87],
+    "table_1_printed_test_males_pct": "49.2",
+    "table_1_printed_male_chi2_p": "0.712",
+    "table_2_accuracy_5fold": {
+      "VJK-GIN": ["0.773", "0.748", "0.798"],
+      "GCN": ["0.668", "0.644", "0.692"],
+      "GraphSAGE": ["0.713", "0.695", "0.731"],
+      "GAT": ["0.728", "0.708", "0.748"],
+      "GIN": ["0.740", "0.718", "0.762"],
+      "ConvNeXt": ["0.777", "0.758", "0.797"],
+      "ViT": ["0.752", "0.731", "0.774"],
+      "EfficientNetV2": ["0.620", "0.592", "0.647"]
+    }
+  },
+  "li_zhou_plos_2025": {
+    "reported_cv_iterations": 10,
+    "table_1_GBCNet": {"accuracy": ["0.882", "0.051"], "specificity": ["0.942", "0.037"], "sensitivity": ["0.923", "0.071"]},
+    "table_1_ASGBC": {"accuracy": ["0.884", "0.038"], "specificity": ["0.932", "0.047"], "sensitivity": ["0.912", "0.091"]},
+    "table_1_accuracy_p_GBCNet": ">0.05",
+    "table_1_macro_f1_p_SwAV": "0.053",
+    "body_upper_p_accuracy_all_comparators": "0.05",
+    "body_upper_p_macro_f1_SwAV": "0.05",
+    "table_1_macro_f1_baseline_full": [["0.782", "0.097"], ["0.865", "0.069"]],
+    "table_5_macro_f1_baseline_full": [["0.746", "0.118"], ["0.877", "0.096"]]
+  },
+  "gupta_lansea_2026": {
+    "same_archive_images": 1255, "patient_folders": 235, "malignant_folders": 48,
+    "external_centre_2_table_1_n": 20,
+    "external_centre_2_table_1_pct": {
+      "GAIA-MIL": ["90.0", "100.0", "100.0", "50.0", "95.0", "95.0"],
+      "CLAM-SB": ["90.0", "0.0", "90.0", "0.0", "90.0", "45.0"],
+      "TransMIL": ["85.0", "0.0", "89.5", "0.0", "87.2", "42.5"],
+      "DS-MIL": ["55.0", "0.0", "84.6", "0.0", "66.7", "27.5"]
+    }
+  }
+}

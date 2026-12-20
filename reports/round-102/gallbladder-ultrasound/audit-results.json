@@ -1,0 +1,244 @@
+{
+  "basu_control_binary_tp_fn_tn_fp": {
+    "GBCNet": [
+      [
+        39,
+        3,
+        72,
+        8
+      ]
+    ],
+    "GBCNet_VA": [
+      [
+        41,
+        1,
+        76,
+        4
+      ]
+    ]
+  },
+  "gupta": {
+    "all_four_integer_solution_matching_at_least_5_metrics_each_first_fit": {
+      "n": 22,
+      "solutions_by_positive_n": {
+        "20": {
+          "CLAM-SB": [
+            {
+              "matched_metrics": 6,
+              "tp_fn_tn_fp": [
+                18,
+                2,
+                0,
+                2
+              ]
+            }
+          ],
+          "DS-MIL": [
+            {
+              "matched_metrics": 6,
+              "tp_fn_tn_fp": [
+                11,
+                9,
+                0,
+                2
+              ]
+            }
+          ],
+          "GAIA-MIL": [
+            {
+              "matched_metrics": 5,
+              "tp_fn_tn_fp": [
+                18,
+                2,
+                2,
+                0
+              ]
+            }
+          ],
+          "TransMIL": [
+            {
+              "matched_metrics": 6,
+              "tp_fn_tn_fp": [
+                17,
+                3,
+                0,
+                2
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "archive_patient_folders_minus_original_patients": 17,
+    "competitor_minimum_shared_integer_solution_if_n_can_increase": {
+      "n": 22,
+      "solutions_by_positive_n": {
+        "20": {
+          "CLAM-SB": [
+            {
+              "matched_metrics": 6,
+              "tp_fn_tn_fp": [
+                18,
+                2,
+                0,
+                2
+              ]
+            }
+          ],
+          "DS-MIL": [
+            {
+              "matched_metrics": 6,
+              "tp_fn_tn_fp": [
+                11,
+                9,
+                0,
+                2
+              ]
+            }
+          ],
+          "TransMIL": [
+            {
+              "matched_metrics": 6,
+              "tp_fn_tn_fp": [
+                17,
+                3,
+                0,
+                2
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "competitor_shared_integer_solution_up_to_printed_center_2_n": null,
+    "malignant_folders_minus_original_patients": 1,
+    "other_folders_minus_original_patients": 16
+  },
+  "hasan": {
+    "adjacent_integer_count_percent": {
+      "120": 96.0,
+      "121": 96.8
+    },
+    "china_review_repeats_same_accuracy_value": true,
+    "conditional_test_split_finite_set": {
+      "max_common_images": 106,
+      "min_basu_test_outside_hasan_test": 16,
+      "min_hasan_test_outside_basu_test": 19
+    },
+    "difference_reported_minus_figure_percentage_points": 0.21,
+    "difference_to_printed_total": 1,
+    "figure_10": {
+      "correct": 120,
+      "macro_percent": {
+        "accuracy": 96.0,
+        "f1": 96.06702193,
+        "fdr": 4.00932401,
+        "fnr": 3.84295937,
+        "fpr": 2.11589204,
+        "mcc": 93.74505579,
+        "npv": 97.8232056,
+        "precision": 95.99067599,
+        "recall": 96.15704063,
+        "specificity": 97.88410796
+      },
+      "malignant_vs_rest_tp_fn_tn_fp": [
+        25,
+        1,
+        98,
+        1
+      ],
+      "n": 125,
+      "predicted_category_n": [
+        44,
+        55,
+        26
+      ],
+      "true_category_n": [
+        43,
+        56,
+        26
+      ]
+    },
+    "integer_correct_counts_matching_printed_accuracy_at_figure_n": [],
+    "p11_using_printed_22_instead": {
+      "correct": 117,
+      "macro_percent": {
+        "accuracy": 95.90163934,
+        "f1": 95.89979785,
+        "fdr": 4.17654809,
+        "fnr": 4.01018345,
+        "fpr": 2.1906832,
+        "mcc": 93.50892322,
+        "npv": 97.74341192,
+        "precision": 95.82345191,
+        "recall": 95.98981655,
+        "specificity": 97.8093168
+      },
+      "malignant_vs_rest_tp_fn_tn_fp": [
+        22,
+        1,
+        98,
+        1
+      ],
+      "n": 122,
+      "predicted_category_n": [
+        44,
+        55,
+        23
+      ],
+      "true_category_n": [
+        43,
+        56,
+        23
+      ]
+    },
+    "printed_fpr_minus_complement_of_printed_specificity_pp": 16.71,
+    "printed_split_sum": 1256
+  },
+  "li_zhou": {
+    "Macro_F1_table_5_minus_table_1_percentage_points": [
+      -3.6,
+      1.2
+    ],
+    "p_bound_given_ten_paired_fold_values": {
+      "allow_three_decimal_rounding": {
+        "max_abs_t": 0.79056942,
+        "minimum_two_sided_p": 0.44952448
+      },
+      "as_printed": {
+        "max_abs_t": 0.48650426,
+        "minimum_two_sided_p": 0.63823716
+      }
+    },
+    "published_comparator_GBCNet_mean_sd_entries_equal_to_basu": 6
+  },
+  "yin": {
+    "VJK_minus_ConvNeXt_accuracy_percentage_points": -0.4,
+    "accuracy_ranking": [
+      "ConvNeXt",
+      "VJK-GIN",
+      "ViT",
+      "GIN",
+      "GAT",
+      "GraphSAGE",
+      "GCN",
+      "EfficientNetV2"
+    ],
+    "chi2_p_Yates_correction_male": 0.71191509,
+    "if_all_retained_under_stated_cap": {
+      "expected_train_test_given_patient_split": [
+        1418,
+        356
+      ],
+      "minimum_slice_reallocations_to_match_margins": 1,
+      "patients_with_1_slice": 0,
+      "patients_with_2_slices": 887,
+      "printed_minus_expected_train_test": [
+        1,
+        -1
+      ]
+    },
+    "ordinary_Pearson_chi2_p_male": 0.65045978,
+    "test_male_share_percent": 48.87640449
+  }
+}
