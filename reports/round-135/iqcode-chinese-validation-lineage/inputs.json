@@ -1,0 +1,356 @@
+{
+  "scope": {
+    "repository": "enaiq/med",
+    "branch_for_pinned_read": "review/med-audits",
+    "snapshot": "c9786fa9c56e80978cb0168e8745e99acf60fca1ac4a566a021702b8b2b3511e",
+    "tree_entries": 6256,
+    "scan_candidates": 505,
+    "new_scan_failures_initial": 36,
+    "checked_utc": "2026-12-20",
+    "narrow_rescan_candidates": 119,
+    "narrow_rescan_timeouts": 16,
+    "on_connector_additional_checks": 10
+  },
+  "cma2025": {
+    "ref": 32,
+    "threshold": 3.19,
+    "se": 0.89,
+    "sp": 0.88,
+    "issue_page_claim": 207,
+    "issue_page_reference": 217
+  },
+  "li2012": {
+    "n": {
+      "mci_total": 657,
+      "mci_fn": 300,
+      "mci_fi": 357,
+      "nc": 274,
+      "mild_ad": 280
+    },
+    "fields": [
+      "contrast_vs_normal",
+      "cutoff",
+      "sensitivity",
+      "specificity"
+    ],
+    "iqcode": [
+      [
+        "mci_total",
+        3.19,
+        0.979,
+        0.714
+      ],
+      [
+        "mci_fn",
+        3.19,
+        0.9,
+        0.817
+      ],
+      [
+        "mci_fi",
+        3.25,
+        0.978,
+        0.701
+      ],
+      [
+        "mild_ad",
+        3.31,
+        0.893,
+        0.779
+      ]
+    ],
+    "mmse": [
+      [
+        "mci_total",
+        26,
+        0.892,
+        0.755
+      ],
+      [
+        "mci_fn",
+        26,
+        0.867,
+        0.745
+      ],
+      [
+        "mci_fi",
+        26,
+        0.913,
+        0.745
+      ],
+      [
+        "mild_ad",
+        24,
+        0.807,
+        0.836
+      ]
+    ]
+  },
+  "ding2018": {
+    "n": [
+      107,
+      194,
+      93
+    ],
+    "groups": [
+      "mild",
+      "moderate",
+      "severe"
+    ],
+    "item_range": [
+      1,
+      5
+    ],
+    "table3_columns": [
+      "mild_mean",
+      "mild_sd",
+      "moderate_mean",
+      "moderate_sd",
+      "severe_mean",
+      "severe_sd",
+      "printed_F"
+    ],
+    "table3": [
+      [
+        4.07,
+        0.72,
+        4.32,
+        0.76,
+        4.92,
+        0.3,
+        43.82
+      ],
+      [
+        4.58,
+        0.8,
+        4.79,
+        0.56,
+        4.94,
+        0.25,
+        9.474
+      ],
+      [
+        4.73,
+        0.56,
+        4.81,
+        0.52,
+        4.92,
+        0.27,
+        3.763
+      ],
+      [
+        3.71,
+        1.01,
+        4.34,
+        0.92,
+        4.71,
+        0.72,
+        32.13
+      ],
+      [
+        3.6,
+        0.93,
+        3.51,
+        0.79,
+        4,
+        0.88,
+        10.832
+      ],
+      [
+        3.74,
+        0.92,
+        4.07,
+        0.79,
+        4.59,
+        0.61,
+        29.307
+      ],
+      [
+        3.92,
+        0.84,
+        4.25,
+        0.77,
+        4.8,
+        0.48,
+        36.338
+      ],
+      [
+        3.75,
+        0.89,
+        4.11,
+        0.81,
+        4.7,
+        0.62,
+        36.349
+      ],
+      [
+        3.86,
+        0.92,
+        4.27,
+        0.72,
+        4.77,
+        0.53,
+        37.726
+      ],
+      [
+        3.94,
+        0.88,
+        4.34,
+        0.72,
+        4.86,
+        0.46,
+        40.532
+      ],
+      [
+        4.59,
+        0.75,
+        4.78,
+        0.6,
+        4.91,
+        0.32,
+        7.711
+      ],
+      [
+        3.62,
+        0.78,
+        3.86,
+        0.91,
+        4.51,
+        0.62,
+        31.684
+      ],
+      [
+        3.71,
+        0.88,
+        4.08,
+        0.91,
+        4.75,
+        0.6,
+        39.38
+      ],
+      [
+        3.64,
+        0.92,
+        4.08,
+        0.92,
+        4.75,
+        0.54,
+        42.858
+      ],
+      [
+        3.79,
+        0.87,
+        4.1,
+        0.89,
+        4.8,
+        0.47,
+        40.895
+      ],
+      [
+        4.17,
+        0.57,
+        4.4,
+        0.73,
+        4.82,
+        0.55,
+        25.291
+      ],
+      [
+        63.38,
+        9.49,
+        68.4,
+        8.73,
+        75.96,
+        3.52,
+        60.627
+      ]
+    ],
+    "third_item_printed_p": 0.024,
+    "prose_total_mean": [
+      63.38,
+      68.39,
+      75.96
+    ],
+    "threshold_fields": [
+      "pair",
+      "cutoff_total",
+      "sensitivity",
+      "specificity",
+      "AUC",
+      "CI_lower",
+      "CI_upper"
+    ],
+    "threshold_rows": [
+      [
+        "mild-moderate",
+        65,
+        0.661,
+        0.598,
+        0.666,
+        0.601,
+        0.732
+      ],
+      [
+        "moderate-severe",
+        75,
+        0.739,
+        0.677,
+        0.768,
+        0.715,
+        0.822
+      ]
+    ],
+    "table1_male_count": [
+      52,
+      90,
+      42
+    ],
+    "table1_female_count": [
+      55,
+      104,
+      51
+    ],
+    "table1_age_mean": [
+      70.1,
+      70.57,
+      68.72
+    ],
+    "table1_sex_printed_F": 0.124,
+    "table1_sex_printed_p": 0.883
+  },
+  "bmjopen2024": {
+    "ref": 51,
+    "threshold": 3.19,
+    "se": 0.979,
+    "sp": 0.714
+  },
+  "cochrane2021": {
+    "version": "CD010079.pub3",
+    "context": "current community dementia detection at 3.3 or nearest available",
+    "threshold": 3.3,
+    "sp_point": 0.84,
+    "sp_ci": {
+      "english": [
+        0.78,
+        0.9
+      ],
+      "traditional": [
+        0.78,
+        0.9
+      ],
+      "simplified": [
+        0.87,
+        0.9
+      ]
+    },
+    "plr_print": {
+      "english": "5.2",
+      "traditional": "5.2",
+      "simplified": "5.2%"
+    },
+    "plr_ci": [
+      3.7,
+      7.5
+    ]
+  }
+}
