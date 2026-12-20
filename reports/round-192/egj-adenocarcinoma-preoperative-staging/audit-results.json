@@ -1,0 +1,587 @@
+{
+  "ding_2016": {
+    "cross_table_tests": {
+      "all": {
+        "pearson": 12.677411873840445,
+        "pearson_yates": 10.85385101010101,
+        "pearson_yates_p": 0.0009859051525208469,
+        "prediction_T4_pair": {
+          "chi_square_corrected": 8.45,
+          "chi_square_uncorrected": 9.8,
+          "discordant_total": 20,
+          "exact_two_sided_p": 0.0025768280029296875,
+          "first_only": 3,
+          "second_only": 17
+        },
+        "rounded_yates_matches_printed": true
+      },
+      "lower": {
+        "pearson": 0.8683040935672515,
+        "pearson_yates": 0.2596856725146199,
+        "pearson_yates_p": 0.610336184227025,
+        "prediction_T4_pair": {
+          "chi_square_corrected": 5.785714285714286,
+          "chi_square_uncorrected": 7.142857142857143,
+          "discordant_total": 14,
+          "exact_two_sided_p": 0.012939453125,
+          "first_only": 2,
+          "second_only": 12
+        },
+        "rounded_yates_matches_printed": true
+      },
+      "other": {
+        "pearson": 15.802597402597403,
+        "pearson_yates": 13.019844155844156,
+        "pearson_yates_p": 0.0003082074636932312,
+        "prediction_T4_pair": {
+          "chi_square_corrected": 1.5,
+          "chi_square_uncorrected": 2.6666666666666665,
+          "discordant_total": 6,
+          "exact_two_sided_p": 0.21875,
+          "first_only": 1,
+          "second_only": 5
+        },
+        "rounded_yates_matches_printed": true
+      }
+    },
+    "overall_T4_binary_TN_tus_ct": [
+      13,
+      14
+    ],
+    "overall_binary_correctness_pair": {
+      "chi_square_corrected": 11.25,
+      "chi_square_uncorrected": 12.8,
+      "discordant_total": 20,
+      "exact_two_sided_p": 0.0004024505615234375,
+      "first_only": 2,
+      "second_only": 18
+    },
+    "overall_binary_correctness_tus_ct": [
+      30,
+      46
+    ],
+    "overall_exact_T_stage_correct_tus_ct": [
+      22,
+      41
+    ],
+    "siewert_I_vs_non_I_control_percent": [
+      85.71428571428571,
+      92.15686274509804,
+      90.76923076923077
+    ],
+    "stratum_paired_correctness_scenarios": [
+      {
+        "lower": {
+          "chi_square_corrected": 12.071428571428571,
+          "chi_square_uncorrected": 14.0,
+          "discordant_total": 14,
+          "exact_two_sided_p": 0.0001220703125,
+          "first_only": 0,
+          "second_only": 14
+        },
+        "other": {
+          "chi_square_corrected": 0.16666666666666666,
+          "chi_square_uncorrected": 0.6666666666666666,
+          "discordant_total": 6,
+          "exact_two_sided_p": 0.6875,
+          "first_only": 2,
+          "second_only": 4
+        }
+      },
+      {
+        "lower": {
+          "chi_square_corrected": 8.642857142857142,
+          "chi_square_uncorrected": 10.285714285714286,
+          "discordant_total": 14,
+          "exact_two_sided_p": 0.0018310546875,
+          "first_only": 1,
+          "second_only": 13
+        },
+        "other": {
+          "chi_square_corrected": 1.5,
+          "chi_square_uncorrected": 2.6666666666666665,
+          "discordant_total": 6,
+          "exact_two_sided_p": 0.21875,
+          "first_only": 1,
+          "second_only": 5
+        }
+      },
+      {
+        "lower": {
+          "chi_square_corrected": 5.785714285714286,
+          "chi_square_uncorrected": 7.142857142857143,
+          "discordant_total": 14,
+          "exact_two_sided_p": 0.012939453125,
+          "first_only": 2,
+          "second_only": 12
+        },
+        "other": {
+          "chi_square_corrected": 4.166666666666667,
+          "chi_square_uncorrected": 6.0,
+          "discordant_total": 6,
+          "exact_two_sided_p": 0.03125,
+          "first_only": 0,
+          "second_only": 6
+        }
+      }
+    ],
+    "stratum_possible_aggregate_truth_splits": 208
+  },
+  "li_2021": {
+    "modal_agreement_positive_controls": {
+      "ct_all": {
+        "acc_percent": 83.58208955223881,
+        "correct": 56,
+        "kappa": 0.6722987994664296,
+        "type_II_positive_matrix": [
+          28,
+          7,
+          4,
+          28
+        ]
+      },
+      "ct_both": {
+        "acc_percent": 75.0,
+        "correct": 30,
+        "kappa": 0.5,
+        "type_II_positive_matrix": [
+          14,
+          6,
+          4,
+          16
+        ]
+      },
+      "mri_all": {
+        "acc_percent": 89.79591836734694,
+        "correct": 44,
+        "kappa": 0.7911338448422848,
+        "type_II_positive_matrix": [
+          26,
+          1,
+          4,
+          18
+        ]
+      },
+      "mri_both": {
+        "acc_percent": 92.5,
+        "correct": 37,
+        "kappa": 0.85,
+        "type_II_positive_matrix": [
+          19,
+          1,
+          2,
+          18
+        ]
+      }
+    },
+    "n_by_imaging_intersection": 76,
+    "n_stated": 76,
+    "printed_pathological_subtypes_added": 77,
+    "printed_pathological_type_II_III": [
+      40,
+      37
+    ],
+    "same_40_possible_exact_McNemar_correctness_p_range": [
+      0.015625,
+      0.09228515625
+    ],
+    "type_II_III_union_under_one_stable_class_per_patient": [
+      42,
+      34
+    ]
+  },
+  "wang_2013": {
+    "N_agreement_count_unique_at_printed_kappa": 65,
+    "N_agreement_implied_OR_percent": [
+      89.70588235294117,
+      60.869565217391305,
+      82.41758241758242
+    ],
+    "N_agreement_implied_ordinary_OR_matrix": [
+      61,
+      7,
+      9,
+      14
+    ],
+    "N_agreement_kappa": 0.4140663694898465,
+    "N_correct_counts": [
+      79,
+      53
+    ],
+    "N_correct_pct": [
+      86.81318681318682,
+      58.24175824175824
+    ],
+    "N_paired_by_correctness": {
+      "chi_square_corrected": 24.03846153846154,
+      "chi_square_uncorrected": 26.0,
+      "discordant_total": 26,
+      "exact_two_sided_p": 2.9802322387695312e-08,
+      "first_only": 26,
+      "second_only": 0
+    },
+    "N_paired_by_raw_positive_call": {
+      "chi_square_corrected": 11.115384615384615,
+      "chi_square_uncorrected": 12.461538461538462,
+      "discordant_total": 26,
+      "exact_two_sided_p": 0.0005335211753845215,
+      "first_only": 22,
+      "second_only": 4
+    },
+    "N_published_total_and_cell_total": [
+      67,
+      91
+    ],
+    "T_exact_correct_counts": [
+      74,
+      53
+    ],
+    "T_exact_correct_pct": [
+      81.31868131868131,
+      58.24175824175824
+    ],
+    "T_individual_binary_controls": {
+      "ct": {
+        "T1": {
+          "matrix": [
+            4,
+            3,
+            5,
+            79
+          ],
+          "percent_list": [
+            57.142857142857146,
+            94.04761904761905,
+            91.20879120879121
+          ],
+          "rounded_match": [
+            true,
+            true,
+            true
+          ]
+        },
+        "T2": {
+          "matrix": [
+            7,
+            5,
+            14,
+            65
+          ],
+          "percent_list": [
+            58.333333333333336,
+            82.27848101265823,
+            79.12087912087912
+          ],
+          "rounded_match": [
+            true,
+            true,
+            true
+          ]
+        },
+        "T3": {
+          "matrix": [
+            23,
+            16,
+            13,
+            39
+          ],
+          "percent_list": [
+            58.97435897435897,
+            75.0,
+            68.13186813186813
+          ],
+          "rounded_match": [
+            true,
+            true,
+            true
+          ]
+        },
+        "T4": {
+          "matrix": [
+            19,
+            14,
+            6,
+            52
+          ],
+          "percent_list": [
+            57.57575757575758,
+            89.65517241379311,
+            78.02197802197803
+          ],
+          "rounded_match": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "eus": {
+        "T1": {
+          "matrix": [
+            6,
+            1,
+            3,
+            81
+          ],
+          "percent_list": [
+            85.71428571428571,
+            96.42857142857143,
+            95.6043956043956
+          ],
+          "rounded_match": [
+            true,
+            true,
+            true
+          ]
+        },
+        "T2": {
+          "matrix": [
+            9,
+            3,
+            5,
+            74
+          ],
+          "percent_list": [
+            75.0,
+            93.67088607594937,
+            91.20879120879121
+          ],
+          "rounded_match": [
+            true,
+            true,
+            true
+          ]
+        },
+        "T3": {
+          "matrix": [
+            33,
+            6,
+            7,
+            45
+          ],
+          "percent_list": [
+            84.61538461538461,
+            86.53846153846153,
+            85.71428571428571
+          ],
+          "rounded_match": [
+            true,
+            true,
+            true
+          ]
+        },
+        "T4": {
+          "matrix": [
+            26,
+            7,
+            2,
+            56
+          ],
+          "percent_list": [
+            78.78787878787878,
+            96.55172413793103,
+            90.10989010989012
+          ],
+          "rounded_match": [
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "T_joint_one_vs_rest_TP_FN_FP_TN_sums": [
+      74,
+      17,
+      222,
+      51
+    ],
+    "T_joint_point_from_pair_of_rates": [
+      {
+        "accuracy_rounded_match": true,
+        "computed_accuracy_percent": 24.175824175824175,
+        "individual_false_positives": [
+          3,
+          5
+        ],
+        "matrix_from_reports_Se_Sp": [
+          6,
+          1,
+          68,
+          16
+        ],
+        "minimum_possible_or_specificity_percent": 90.47619047619048,
+        "or_false_positive_upper": 8,
+        "reference_n": 7,
+        "same_true_positive_as_eus": true,
+        "stage": "T1"
+      },
+      {
+        "accuracy_rounded_match": true,
+        "computed_accuracy_percent": 25.274725274725274,
+        "individual_false_positives": [
+          5,
+          14
+        ],
+        "matrix_from_reports_Se_Sp": [
+          9,
+          3,
+          65,
+          14
+        ],
+        "minimum_possible_or_specificity_percent": 75.9493670886076,
+        "or_false_positive_upper": 19,
+        "reference_n": 12,
+        "same_true_positive_as_eus": true,
+        "stage": "T2"
+      },
+      {
+        "accuracy_rounded_match": true,
+        "computed_accuracy_percent": 48.35164835164835,
+        "individual_false_positives": [
+          7,
+          13
+        ],
+        "matrix_from_reports_Se_Sp": [
+          33,
+          6,
+          41,
+          11
+        ],
+        "minimum_possible_or_specificity_percent": 61.53846153846154,
+        "or_false_positive_upper": 20,
+        "reference_n": 39,
+        "same_true_positive_as_eus": true,
+        "stage": "T3"
+      },
+      {
+        "accuracy_rounded_match": false,
+        "computed_accuracy_percent": 39.56043956043956,
+        "individual_false_positives": [
+          2,
+          6
+        ],
+        "matrix_from_reports_Se_Sp": [
+          26,
+          7,
+          48,
+          10
+        ],
+        "minimum_possible_or_specificity_percent": 86.20689655172414,
+        "or_false_positive_upper": 8,
+        "reference_n": 33,
+        "same_true_positive_as_eus": true,
+        "stage": "T4"
+      }
+    ],
+    "T_modality_agreement_count_unique_at_printed_kappa": 65,
+    "T_modality_agreement_kappa": 0.5896635449184877,
+    "T_paired_correctness_chisq_upper_from_marginal_difference": 21,
+    "T_possible_correctness_comparisons_at_printed_kappa": [
+      {
+        "chi_square_corrected": 16.0,
+        "chi_square_uncorrected": 17.64,
+        "discordant_total": 25,
+        "exact_two_sided_p": 1.9431114196777344e-05,
+        "first_only": 23,
+        "second_only": 2
+      },
+      {
+        "chi_square_corrected": 17.391304347826086,
+        "chi_square_uncorrected": 19.17391304347826,
+        "discordant_total": 23,
+        "exact_two_sided_p": 5.7220458984375e-06,
+        "first_only": 22,
+        "second_only": 1
+      },
+      {
+        "chi_square_corrected": 19.047619047619047,
+        "chi_square_uncorrected": 21.0,
+        "discordant_total": 21,
+        "exact_two_sided_p": 9.5367431640625e-07,
+        "first_only": 21,
+        "second_only": 0
+      }
+    ],
+    "n_observed_and_table_caption": [
+      91,
+      [
+        67,
+        67,
+        67
+      ]
+    ]
+  },
+  "zheng_2018_abstract": {
+    "N2_chinese_instead_of_english_independent_candidates": [],
+    "N_all_witness_correct_counts": [
+      110,
+      94
+    ],
+    "N_all_witness_pearson": 4.231646146830825,
+    "T_CT_numerator_matching_chisq_when_using_131_for_EUS_and_independent_Pearson": [
+      92
+    ],
+    "T_total_witness_CT_accuracy_percent": 63.44827586206897,
+    "T_total_witness_pearson": 29.522120340004015,
+    "conditional_paired_p_ranges_per_unique_margins": {
+      "N1": [
+        0.0078125,
+        0.09625244140625
+      ],
+      "N2_en": [
+        0.001953125,
+        0.11018416518345475
+      ],
+      "T1": [
+        0.00390625,
+        0.0224609375
+      ],
+      "T2": [
+        0.0009765625,
+        0.0192108154296875
+      ]
+    },
+    "overall_T_EUS_CT_one_step_rounding_candidates": [
+      [
+        131
+      ],
+      []
+    ],
+    "per_stage_independent_Pearson_integer_candidates": {
+      "N1": [
+        [
+          28,
+          23,
+          15,
+          5.239766081871345
+        ]
+      ],
+      "N2_en": [
+        [
+          53,
+          42,
+          32,
+          4.476351351351352
+        ]
+      ],
+      "T1": [
+        [
+          19,
+          17,
+          8,
+          9.47076923076923
+        ]
+      ],
+      "T2": [
+        [
+          45,
+          41,
+          30,
+          8.072646404744255
+        ]
+      ],
+      "T3": []
+    }
+  }
+}

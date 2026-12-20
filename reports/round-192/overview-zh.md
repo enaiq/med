@@ -9,6 +9,7 @@
 | [复发宫颈癌 EMPOWER 与 GOG‑240 引文](cervical-empower-gog240-label-lineage/report-zh.md) | 两篇二次来源混用开放盲法与全因安全标签；GOG‑240 双语摘要的终点不一。 |
 | [十二指肠神经内分泌瘤的区间与分析集](duodenal-net-css-and-analytic-denominators/report-zh.md) | 原刊分期行区间与另一行逐位相同；独立转移模型的公开深度分母可分层。 |
 | [KEYNOTE‑204 与霍奇金淋巴瘤引文](keynote204-cpi-endpoint-lineage/report-zh.md) | 正式会报疗效表套用安全分母；国内转述把含CPI的分析写作指定联用。 |
+| [食管胃结合部腺癌术前分期](egj-adenocarcinoma-preoperative-staging/report-zh.md) | 91人普通配对正确性统计上限21；联合四阶段的假阳与假阴总数分离。 |
 
 ## 证据边界
 

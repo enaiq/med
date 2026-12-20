@@ -1,0 +1,374 @@
+{
+  "record_date_utc": "2026-12-20",
+  "matrix_conventions": "Wang: rows pathological, columns modality class; Ding: rows TUS, columns CT, [T1–3,T4]; all entries published human clinical aggregates unless output explicitly labeled conditional.",
+  "wang2013": {
+    "observed_n": 91,
+    "table_caption_n": [
+      67,
+      67,
+      67
+    ],
+    "table3_printed_total_n": 67,
+    "table1_siewert": [
+      8,
+      37,
+      46
+    ],
+    "T": {
+      "labels": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "eus": [
+        [
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          33,
+          2
+        ],
+        [
+          1,
+          1,
+          5,
+          26
+        ]
+      ],
+      "ct": [
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          7,
+          3,
+          0
+        ],
+        [
+          2,
+          9,
+          23,
+          5
+        ],
+        [
+          1,
+          4,
+          9,
+          19
+        ]
+      ],
+      "eus_reported_percent": [
+        [
+          "85.7",
+          "96.4",
+          "95.6"
+        ],
+        [
+          "75.0",
+          "93.7",
+          "91.2"
+        ],
+        [
+          "84.6",
+          "86.5",
+          "85.7"
+        ],
+        [
+          "78.8",
+          "96.6",
+          "90.1"
+        ]
+      ],
+      "ct_reported_percent": [
+        [
+          "57.1",
+          "94.0",
+          "91.2"
+        ],
+        [
+          "58.3",
+          "82.3",
+          "79.1"
+        ],
+        [
+          "59.0",
+          "75.0",
+          "68.1"
+        ],
+        [
+          "57.6",
+          "89.7",
+          "78.0"
+        ]
+      ],
+      "overall_correctness_percent": [
+        "81.3",
+        "58.2"
+      ],
+      "reported_paired_chisq": "118.5",
+      "reported_between_modality_kappa": "0.59",
+      "combined_reported_percent": [
+        [
+          "85.7",
+          "19.0",
+          "24.2"
+        ],
+        [
+          "75.0",
+          "17.7",
+          "25.3"
+        ],
+        [
+          "84.6",
+          "21.2",
+          "48.4"
+        ],
+        [
+          "78.8",
+          "17.2",
+          "40.0"
+        ]
+      ]
+    },
+    "N": {
+      "labels": [
+        "N0",
+        "N1"
+      ],
+      "eus": [
+        [
+          18,
+          5
+        ],
+        [
+          7,
+          61
+        ]
+      ],
+      "ct": [
+        [
+          14,
+          9
+        ],
+        [
+          29,
+          39
+        ]
+      ],
+      "overall_correctness_percent": [
+        "86.8",
+        "58.3"
+      ],
+      "reported_paired_chisq": "18.675",
+      "reported_between_modality_kappa": "0.414",
+      "combined_reported_percent": [
+        "89.7",
+        "60.9",
+        "82.4"
+      ]
+    }
+  },
+  "ding2016": {
+    "n": 65,
+    "pathology_by_T1to3_and_T4": [
+      17,
+      48
+    ],
+    "table3_exact_T_correct_tus_ct": [
+      22,
+      41
+    ],
+    "table3_correct_T4_tus_ct": [
+      17,
+      32
+    ],
+    "table3_reported_T1to3_correct_tus_ct": [
+      5,
+      9
+    ],
+    "table4_cross_tus_by_ct": {
+      "lower": [
+        [
+          7,
+          12
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "other": [
+        [
+          20,
+          5
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "all": [
+        [
+          27,
+          17
+        ],
+        [
+          3,
+          18
+        ]
+      ]
+    },
+    "table4_reported_chisq": {
+      "lower": "0.26",
+      "other": "13.02",
+      "all": "10.85"
+    },
+    "table4_reported_p_sign": {
+      "lower": ">0.05",
+      "other": "<0.05",
+      "all": "<0.05"
+    },
+    "siewert_I_vs_non_I": [
+      [
+        12,
+        2
+      ],
+      [
+        4,
+        47
+      ]
+    ],
+    "siewert_reported_percent": [
+      "85.7",
+      "92.2",
+      "90.8"
+    ]
+  },
+  "li2021": {
+    "cohort_n": 76,
+    "ct_only_n": 27,
+    "mri_only_n": 9,
+    "both_n": 40,
+    "overall_pathological_type_II_III": [
+      40,
+      37
+    ],
+    "ct_all": {
+      "reference": [
+        35,
+        32
+      ],
+      "predicted": [
+        32,
+        35
+      ],
+      "correct": 56,
+      "reported_kappa": "0.672",
+      "correct_type_II_III": [
+        28,
+        28
+      ]
+    },
+    "mri_all": {
+      "reference": [
+        27,
+        22
+      ],
+      "predicted": [
+        30,
+        19
+      ],
+      "correct": 44,
+      "reported_kappa": "0.791",
+      "correct_type_II_III": [
+        26,
+        18
+      ]
+    },
+    "ct_both": {
+      "reference": [
+        20,
+        20
+      ],
+      "predicted": [
+        18,
+        22
+      ],
+      "reported_kappa": "0.500"
+    },
+    "mri_both": {
+      "reference": [
+        20,
+        20
+      ],
+      "predicted": [
+        21,
+        19
+      ],
+      "reported_kappa": "0.850"
+    },
+    "nodal_group_accuracy_ct_mri_both": [
+      "28/67",
+      "29/49",
+      "25/40"
+    ]
+  },
+  "zheng2018": {
+    "abstract_n": 145,
+    "overall_T_percent": [
+      "90.3",
+      "63.5"
+    ],
+    "overall_T_chisq": "29.52",
+    "overall_N_percent": [
+      "75.9",
+      "64.8"
+    ],
+    "overall_N_chisq": "4.23",
+    "reported_staging_sensitivity_EUS_CT_chisq": {
+      "T1": [
+        "89.5",
+        "42.1",
+        "9.47"
+      ],
+      "T2": [
+        "91.1",
+        "66.7",
+        "8.07"
+      ],
+      "T3": [
+        "85.2",
+        "29.6",
+        "17.40"
+      ],
+      "N1": [
+        "82.1",
+        "53.6",
+        "5.24"
+      ],
+      "N2_en": [
+        "79.2",
+        "60.4",
+        "4.48"
+      ]
+    },
+    "N2_chinese_sensitivity": "79.3",
+    "downstream_cited_CT_T_overall_percent": "63.5"
+  }
+}
