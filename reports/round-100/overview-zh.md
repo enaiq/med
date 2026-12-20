@@ -11,6 +11,7 @@
 | [轻度认知障碍双向转归：指标及分层上界](nacc-mci-hierarchy-metrics/REPORT.md) | 六项F1均与预测值调和平均吻合；按原图同批硬分流，两个末层正确数分别超出首层48、5人。 |
 | [食管小细胞癌补证：表7人数和 P](scec-lineage/table7-followup/README.md) | 匹配前唯一单格修复复得 .014；匹配后可由43人对44人的印刷计数复得 .582。 |
 | [卵巢癌一线 PARP：终点、亚组及指南引文](ovarian-first-line-parp/report-zh.md) | 国内指南将 SOLO1 七年全因死亡写为复发或死亡；下游森林图把 VELIA 广义 BRCA 野生型放入 HRD 阳性亚组。 |
+| [跨轮七案原件复验索引](evidence-strength-index/report-zh.md) | 固定提交独立复跑七个已公开案例，八份结果逐字节相同；按对象身份、刊载归属及推论影响分层。 |
 
 ## 证据边界
 
