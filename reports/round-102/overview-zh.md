@@ -7,6 +7,7 @@
 | [胰腺癌 Hmodel：测试选择与跨折节点](hmodel-test-selection/REPORT.md) | 公开程序用测试折 AUC 选择全局节点；合成复演只改一折测试标签，五份节点名单都改变。 |
 | [肛管鳞癌：POD1UM-303 的亚组和锁库](anal-scc-podium-source-chain/report-zh.md) | 原图四行 HR 点估计方向与摘要“所有”不符；正式及事后总生存分析分开对应126、172、176事件。 |
 | [胆囊癌影像：两份国内刊稿与公开基准](gallbladder-ultrasound/report-zh.md) | 国内 CT 原著称五项均优，表中准确率0.773低于0.777；国内综述转引96.21%，被引原图复得120/125。 |
+| [III期肺癌 PACIFIC：放化疗次序、亚组及单位](pacific-chemoradiation-lineage/report-zh.md) | 国内原刊把117人序贯放化疗写成同步；另一原刊将附表暴露中位48.4/28.3周写成月。 |
 
 ## 证据边界
 
