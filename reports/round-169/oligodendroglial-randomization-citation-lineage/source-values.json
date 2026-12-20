@@ -1,0 +1,474 @@
+{
+  "pin": "121c1867e0fcdf0230353a56430b34c36548267b837c831018c5ea55ae78add8",
+  "arms_order": "RT only, clinical arm adding PCV; no operational details.",
+  "source_registry": {
+    "R9402-2006": {
+      "doi": "10.1200/JCO.2005.04.3414",
+      "selection": "newly diagnosed anaplastic oligodendroglial histology",
+      "drug": "PCV",
+      "relative_timing": "before RT",
+      "role": "first-line clinical randomized trial"
+    },
+    "R9402-2013": {
+      "doi": "10.1200/JCO.2012.43.2674",
+      "selection": "newly diagnosed anaplastic oligodendroglial histology",
+      "drug": "PCV",
+      "relative_timing": "before RT",
+      "role": "long-term same randomized study"
+    },
+    "E26951-2013": {
+      "doi": "10.1200/JCO.2012.43.2229",
+      "selection": "newly diagnosed anaplastic oligodendroglial histology",
+      "drug": "PCV",
+      "relative_timing": "after RT",
+      "role": "long-term randomized clinical study"
+    },
+    "CATNON-2017": {
+      "doi": "10.1016/S0140-6736(17)31442-3",
+      "selection": "non-codeleted anaplastic glioma",
+      "drug": "TMZ",
+      "relative_timing": "factorial; initial positive adjuvant comparison",
+      "role": "first interim analysis"
+    },
+    "CATNON-2021": {
+      "doi": "10.1016/S1470-2045(21)00090-5",
+      "selection": "non-codeleted anaplastic glioma",
+      "drug": "TMZ",
+      "relative_timing": "factorial; adjuvant and concurrent separately",
+      "role": "second interim analysis"
+    },
+    "Perry-2017": {
+      "doi": "10.1056/NEJMoa1611977",
+      "selection": "elderly glioblastoma",
+      "drug": "TMZ",
+      "relative_timing": "concurrent and adjuvant collective randomization",
+      "role": "independent randomized clinical trial"
+    }
+  },
+  "chinese_rows": [
+    {
+      "edition": "NHC 2018",
+      "location": "online §放射治疗→联合放化疗",
+      "refs": [
+        111
+      ],
+      "drug": "TMZ",
+      "population": "non-codeleted anaplastic glioma",
+      "cite_ids": [
+        "R9402-2006"
+      ],
+      "scope": "claimed interim efficacy"
+    },
+    {
+      "edition": "NHC 2022",
+      "location": "PDF page 34 §放射治疗→联合放化疗",
+      "refs": [
+        92
+      ],
+      "drug": "TMZ",
+      "population": "non-codeleted anaplastic glioma",
+      "cite_ids": [
+        "R9402-2006"
+      ],
+      "scope": "claimed interim efficacy"
+    },
+    {
+      "edition": "NHC 2018",
+      "location": "§药物治疗 高级别胶质瘤",
+      "refs": [
+        109,
+        110
+      ],
+      "drug": "TMZ",
+      "population": "codeleted anaplastic oligodendroglioma",
+      "cite_ids": [
+        "E26951-2013",
+        "R9402-2013"
+      ],
+      "scope": "additional TMZ evidence"
+    },
+    {
+      "edition": "NHC 2022",
+      "location": "PDF page 39 §药物治疗 高级别胶质瘤",
+      "refs": [
+        90,
+        91
+      ],
+      "drug": "TMZ",
+      "population": "codeleted anaplastic oligodendroglioma",
+      "cite_ids": [
+        "E26951-2013",
+        "R9402-2013"
+      ],
+      "scope": "additional TMZ evidence"
+    },
+    {
+      "edition": "CACA 2024",
+      "location": "p456 §8",
+      "refs": [
+        63
+      ],
+      "drug": "PCV",
+      "timing": "after RT",
+      "population": "oligodendroglioma grade 3",
+      "cite_ids": [
+        "R9402-2013"
+      ],
+      "scope": "initial management; article's cited comparison timing"
+    },
+    {
+      "edition": "CACA 2024",
+      "location": "p456 §8 right column",
+      "refs": [
+        63
+      ],
+      "drug": "TMZ",
+      "population": "newly diagnosed elderly glioblastoma context",
+      "cite_ids": [
+        "R9402-2013"
+      ],
+      "scope": "over 70, methylation-negative or uncertain context"
+    },
+    {
+      "edition": "CACA 2024",
+      "location": "p456 §8 adjacent reference",
+      "refs": [
+        65
+      ],
+      "drug": "TMZ",
+      "population": "elderly glioblastoma",
+      "cite_ids": [
+        "Perry-2017"
+      ],
+      "scope": "adjacent same-disease late-adult clinical trial"
+    },
+    {
+      "edition": "NHC 2022",
+      "location": "PDF page 39 §药物治疗 高级别胶质瘤",
+      "refs": [
+        114
+      ],
+      "drug": "TMZ",
+      "population": "non-codeleted anaplastic glioma",
+      "cite_ids": [
+        "CATNON-2021"
+      ],
+      "scope": "actual separate adjuvant citation in same document"
+    }
+  ],
+  "mature": {
+    "doi": "10.1200/JCO.21.02543",
+    "population_rows": [
+      {
+        "study": "E26951",
+        "population": "all",
+        "n": 368,
+        "median": [
+          2.6,
+          3.5
+        ],
+        "os14": [
+          13.4,
+          25.1
+        ],
+        "os20_probable": [
+          10.1,
+          16.8
+        ],
+        "hr": [
+          0.78,
+          0.63,
+          0.98,
+          0.033
+        ]
+      },
+      {
+        "study": "E26951",
+        "population": "codeleted",
+        "n": 80,
+        "median": [
+          9.3,
+          14.2
+        ],
+        "os14": [
+          26.2,
+          51
+        ],
+        "os20_probable": [
+          13.6,
+          37.1
+        ],
+        "hr": [
+          0.6,
+          0.35,
+          1.03,
+          0.063
+        ]
+      },
+      {
+        "study": "R9402",
+        "population": "all",
+        "n": 289,
+        "median": [
+          4.8,
+          4.8
+        ],
+        "os14": [
+          16.5,
+          29.1
+        ],
+        "os20_probable": [
+          11.2,
+          24.6
+        ],
+        "hr": [
+          0.79,
+          0.61,
+          1.03,
+          0.08
+        ]
+      },
+      {
+        "study": "R9402",
+        "population": "codeleted",
+        "n": 125,
+        "median": [
+          7.3,
+          13.2
+        ],
+        "os14": [
+          25,
+          46.1
+        ],
+        "os20_probable": [
+          14.9,
+          37
+        ],
+        "hr": [
+          0.61,
+          0.4,
+          0.94,
+          0.02
+        ]
+      }
+    ],
+    "clocks": [
+      {
+        "study": "E26951",
+        "earliest_start_from_month": "1996-08-01",
+        "cutoff": "2019-06-21",
+        "survivors_range_upper": 21.7,
+        "survivor_median": 17.8,
+        "overall_median_followup": 19,
+        "alive": 61,
+        "total": 368,
+        "codeletion_n": 80,
+        "assessed_n": 316
+      },
+      {
+        "study": "R9402",
+        "earliest_start_from_month": "1994-07-01",
+        "cutoff": "2018-05-21",
+        "survivors_range_upper": 23.1,
+        "survivor_median": 18.1,
+        "alive": 61,
+        "total": 289,
+        "codeletion_n": 125,
+        "assessed_n": 261
+      }
+    ]
+  },
+  "domestic_launch": {
+    "source": "https://www.brainmed.com/info/detail?id=36698",
+    "followup_years": 30,
+    "chosen_all_fields": {
+      "median_os": 4.8,
+      "probable_os20": 16.8
+    },
+    "claimed_all_fields_higher": true,
+    "codeletion_median_os": 14.2,
+    "claimed_codeletion_median_significant": true
+  },
+  "bjuh_news": {
+    "source": "https://www.bjcancer.org/Hospitals/Journals/ArticleIndex/10574",
+    "headline_word": "大部分",
+    "raw_arrays": [
+      [
+        2.6,
+        3.5,
+        13.4,
+        25.1,
+        10.1,
+        16.8,
+        0.78,
+        0.63,
+        0.98,
+        0.033
+      ],
+      [
+        9.3,
+        14.2,
+        26.2,
+        51,
+        13.6,
+        37.1,
+        0.6,
+        0.35,
+        1.03,
+        0.063
+      ],
+      [
+        4.8,
+        4.8,
+        16.5,
+        29.1,
+        11.2,
+        24.6,
+        0.79,
+        0.61,
+        1.03,
+        0.08
+      ],
+      [
+        7.3,
+        13.2,
+        25,
+        46.1,
+        14.9,
+        37,
+        0.61,
+        0.4,
+        0.94,
+        0.02
+      ]
+    ]
+  },
+  "older": {
+    "r9402_2004": {
+      "n": 291,
+      "arms": [
+        143,
+        148
+      ],
+      "median_os": [
+        4.5,
+        4.8
+      ],
+      "median_pfs": [
+        1.9,
+        2.6
+      ],
+      "hr_os": [
+        1.04,
+        0.74,
+        1.45,
+        0.83
+      ]
+    },
+    "r9402_2006": {
+      "median_pfs": [
+        1.7,
+        2.6
+      ],
+      "hr_pfs": [
+        0.69,
+        0.52,
+        0.91,
+        0.004
+      ]
+    },
+    "r9402_2013": {
+      "median_os_all": [
+        4.7,
+        4.6
+      ],
+      "median_os_codeleted": [
+        7.3,
+        14.7
+      ],
+      "hr_os_all": [
+        0.79,
+        0.6,
+        1.04,
+        0.1
+      ],
+      "hr_os_codeleted": [
+        0.59,
+        0.37,
+        0.95,
+        0.03
+      ],
+      "prognostic_in_added_group": [
+        0.36,
+        0.23,
+        0.57
+      ],
+      "prognostic_in_rt": [
+        0.4,
+        0.27,
+        0.6
+      ]
+    },
+    "e26951_2013": {
+      "n": 368,
+      "median_os_months": [
+        30.6,
+        42.3
+      ],
+      "hr_os_all": [
+        0.75,
+        0.6,
+        0.95
+      ]
+    },
+    "catnon_2017": {
+      "planned_n": 748,
+      "enrolled_at_cutoff": 745,
+      "os5_adjuvant": [
+        44.1,
+        55.9
+      ],
+      "hr_os": [
+        0.65,
+        0.45,
+        0.93
+      ],
+      "ci_level": 0.99145
+    },
+    "catnon_2021": {
+      "arms": [
+        189,
+        188,
+        186,
+        188
+      ],
+      "n": 751,
+      "concurrent": [
+        0.97,
+        0.73,
+        1.28,
+        0.76
+      ],
+      "adjuvant": [
+        0.64,
+        0.52,
+        0.79
+      ],
+      "ci_level_concurrent": 0.991
+    },
+    "perry": {
+      "mgmt_unmethylated_n": 189,
+      "os_months": [
+        7.9,
+        10
+      ],
+      "hr_os": [
+        0.75,
+        0.56,
+        1.01,
+        0.055
+      ],
+      "interaction_p": 0.08
+    }
+  }
+}

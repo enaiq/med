@@ -9,6 +9,7 @@
 | [恶性外周神经鞘瘤的随访与再次复发](mpnst-recurrence-clock-audit/report-zh.md) | 同济最长随访刊160月，同一确诊时钟至刊期最多149月30日；BJS原刊同组再复发正文分子为8，表为4。 |
 | [腹膜间皮瘤分期边界及验证分母](peritoneal-mesothelioma-staging-and-validation/report-zh.md) | 原刊摘要与国内后续文字把 PCI 30 分同时列入 T3、T4；同院模型的72.7%来自44名获预测者，即测试集47人扣除3人。 |
 | [中文版 NCSE 卒中筛查的转引和诊断分母](cognistat-ncse-early-stroke-lineage/report-zh.md) | 国内原刊所列 MMSE、CCSE 假阴性率与引文的具名次序相反；26.3% 与35.2%分别来自不同终点与分母。 |
+| [少突胶质瘤随机试验与国内指南的引文](oligodendroglial-randomization-citation-lineage/report-zh.md) | 两版国内文件的替莫唑胺句均引向同一 PCV 随机；2024年共识把放疗前与放疗后及老年场景接入同一引文。 |
 
 ## 证据边界
 
