@@ -1,0 +1,2112 @@
+{
+  "LR_validation_balanced_sensitivity_analysis": [
+    {
+      "expected_accuracy_pct_if_15_15": 63.333333333333336,
+      "half_credit_AUC_numerators_if_13_17": [
+        280
+      ],
+      "integer_candidates_under_forced_balancing": {
+        "FN": 7,
+        "FP": 4,
+        "TN": 11,
+        "TP": 8
+      },
+      "model": "T2WI+MbV",
+      "printed_accuracy_pct": "65.33"
+    },
+    {
+      "expected_accuracy_pct_if_15_15": 70.0,
+      "half_credit_AUC_numerators_if_13_17": [],
+      "integer_candidates_under_forced_balancing": {
+        "FN": 8,
+        "FP": 1,
+        "TN": 14,
+        "TP": 7
+      },
+      "model": "T2WI+DbV",
+      "printed_accuracy_pct": "64.00"
+    },
+    {
+      "expected_accuracy_pct_if_15_15": 70.0,
+      "half_credit_AUC_numerators_if_13_17": [],
+      "integer_candidates_under_forced_balancing": {
+        "FN": 4,
+        "FP": 5,
+        "TN": 10,
+        "TP": 11
+      },
+      "model": "DWI+MbV",
+      "printed_accuracy_pct": "73.78"
+    },
+    {
+      "expected_accuracy_pct_if_15_15": 66.66666666666667,
+      "half_credit_AUC_numerators_if_13_17": [
+        295
+      ],
+      "integer_candidates_under_forced_balancing": {
+        "FN": 1,
+        "FP": 9,
+        "TN": 6,
+        "TP": 14
+      },
+      "model": "DWI+DbV",
+      "printed_accuracy_pct": "72.44"
+    },
+    {
+      "expected_accuracy_pct_if_15_15": 76.66666666666667,
+      "half_credit_AUC_numerators_if_13_17": [
+        368
+      ],
+      "integer_candidates_under_forced_balancing": {
+        "FN": 4,
+        "FP": 3,
+        "TN": 12,
+        "TP": 11
+      },
+      "model": "T2WI+DWI+MbV",
+      "printed_accuracy_pct": "73.78"
+    },
+    {
+      "expected_accuracy_pct_if_15_15": 73.33333333333333,
+      "half_credit_AUC_numerators_if_13_17": [],
+      "integer_candidates_under_forced_balancing": {
+        "FN": 5,
+        "FP": 3,
+        "TN": 12,
+        "TP": 10
+      },
+      "model": "T2WI+DWI+DbV",
+      "printed_accuracy_pct": "70.22"
+    }
+  ],
+  "common_validation_accuracy_grids_1_through_1000": [
+    450,
+    900
+  ],
+  "dice_control_n2_extremum": 0.7071067811865476,
+  "dice_printed_bounds": [
+    {
+      "coarse_sd_upper": 0.32093474587696347,
+      "compatible_by_upper_bound_only": true,
+      "modality": "T2WI",
+      "model": "nnU-Net v2",
+      "printed_mean": "0.886",
+      "printed_plus_minus": "0.112",
+      "printed_sd_min_after_rounding": 0.1115,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.3154369104027689
+    },
+    {
+      "coarse_sd_upper": 0.5016733902412909,
+      "compatible_by_upper_bound_only": false,
+      "modality": "T2WI",
+      "model": "3D U-Net",
+      "printed_mean": "0.548",
+      "printed_plus_minus": "0.743",
+      "printed_sd_min_after_rounding": 0.7425,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.5010655313096947
+    },
+    {
+      "coarse_sd_upper": 0.4903226019349444,
+      "compatible_by_upper_bound_only": true,
+      "modality": "T2WI",
+      "model": "3D V-Net",
+      "printed_mean": "0.616",
+      "printed_plus_minus": "0.101",
+      "printed_sd_min_after_rounding": 0.1005,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.4864495275536228
+    },
+    {
+      "coarse_sd_upper": 0.29483554738192613,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "nnU-Net v2",
+      "printed_mean": "0.906",
+      "printed_plus_minus": "0.065",
+      "printed_sd_min_after_rounding": 0.0645,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.29378482569650155
+    },
+    {
+      "coarse_sd_upper": 0.49704523763332475,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "3D U-Net",
+      "printed_mean": "0.583",
+      "printed_plus_minus": "0.187",
+      "printed_sd_min_after_rounding": 0.1865,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.4938157229716043
+    },
+    {
+      "coarse_sd_upper": 0.49947553445970655,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "3D V-Net",
+      "printed_mean": "0.433",
+      "printed_plus_minus": "0.166",
+      "printed_sd_min_after_rounding": 0.1655,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.49643989709588354
+    }
+  ],
+  "figure_5C_6C": {
+    "5C": {
+      "auc_by_x_order_ignoring_ties": 0.7647058823529411,
+      "auc_interval_by_endpoint_uncertainty_px": [
+        {
+          "lower": 0.7601809954751131,
+          "tolerance_px_per_bar": 0,
+          "upper": 0.7737556561085973
+        },
+        {
+          "lower": 0.755656108597285,
+          "tolerance_px_per_bar": 1,
+          "upper": 0.7782805429864253
+        },
+        {
+          "lower": 0.751131221719457,
+          "tolerance_px_per_bar": 2,
+          "upper": 0.7918552036199095
+        },
+        {
+          "lower": 0.7420814479638009,
+          "tolerance_px_per_bar": 3,
+          "upper": 0.8009049773755657
+        },
+        {
+          "lower": 0.7420814479638009,
+          "tolerance_px_per_bar": 4,
+          "upper": 0.8099547511312217
+        },
+        {
+          "lower": 0.7330316742081447,
+          "tolerance_px_per_bar": 5,
+          "upper": 0.8190045248868778
+        },
+        {
+          "lower": 0.7285067873303167,
+          "tolerance_px_per_bar": 6,
+          "upper": 0.8235294117647058
+        },
+        {
+          "lower": 0.7104072398190046,
+          "tolerance_px_per_bar": 8,
+          "upper": 0.8280542986425339
+        },
+        {
+          "lower": 0.7058823529411765,
+          "tolerance_px_per_bar": 10,
+          "upper": 0.8416289592760181
+        }
+      ],
+      "cross_class_pairs": 221,
+      "largest_endpoint_difference_across_nine_methods_px": 1,
+      "negative_red": 17,
+      "positive_blue": 13,
+      "printed_validation_auc_same_model_label": "0.833",
+      "wins_bounds": [
+        [
+          168,
+          171
+        ],
+        [
+          167,
+          172
+        ],
+        [
+          166,
+          175
+        ],
+        [
+          164,
+          177
+        ],
+        [
+          164,
+          179
+        ],
+        [
+          162,
+          181
+        ],
+        [
+          161,
+          182
+        ],
+        [
+          157,
+          183
+        ],
+        [
+          156,
+          186
+        ]
+      ],
+      "x_order_wins": 169
+    },
+    "6C": {
+      "auc_by_x_order_ignoring_ties": 0.7731481481481481,
+      "auc_interval_by_endpoint_uncertainty_px": [
+        {
+          "lower": 0.7731481481481481,
+          "tolerance_px_per_bar": 0,
+          "upper": 0.7777777777777778
+        },
+        {
+          "lower": 0.7638888888888888,
+          "tolerance_px_per_bar": 1,
+          "upper": 0.7777777777777778
+        },
+        {
+          "lower": 0.7546296296296297,
+          "tolerance_px_per_bar": 2,
+          "upper": 0.7824074074074074
+        },
+        {
+          "lower": 0.7453703703703703,
+          "tolerance_px_per_bar": 3,
+          "upper": 0.7870370370370371
+        },
+        {
+          "lower": 0.7361111111111112,
+          "tolerance_px_per_bar": 4,
+          "upper": 0.7870370370370371
+        },
+        {
+          "lower": 0.7314814814814815,
+          "tolerance_px_per_bar": 5,
+          "upper": 0.8009259259259259
+        },
+        {
+          "lower": 0.7314814814814815,
+          "tolerance_px_per_bar": 6,
+          "upper": 0.8009259259259259
+        },
+        {
+          "lower": 0.7175925925925926,
+          "tolerance_px_per_bar": 8,
+          "upper": 0.8148148148148148
+        },
+        {
+          "lower": 0.7037037037037037,
+          "tolerance_px_per_bar": 10,
+          "upper": 0.8240740740740741
+        }
+      ],
+      "cross_class_pairs": 216,
+      "largest_endpoint_difference_across_nine_methods_px": 3,
+      "negative_red": 18,
+      "positive_blue": 12,
+      "printed_validation_auc_same_model_label": "0.800",
+      "wins_bounds": [
+        [
+          167,
+          168
+        ],
+        [
+          165,
+          168
+        ],
+        [
+          163,
+          169
+        ],
+        [
+          161,
+          170
+        ],
+        [
+          159,
+          170
+        ],
+        [
+          158,
+          173
+        ],
+        [
+          158,
+          173
+        ],
+        [
+          155,
+          176
+        ],
+        [
+          152,
+          178
+        ]
+      ],
+      "x_order_wins": 167
+    }
+  },
+  "point_estimates_outside_printed_interval": [
+    [
+      "CART",
+      "DWI+MbV",
+      "training",
+      "0.625",
+      "0.551",
+      "0.599"
+    ]
+  ],
+  "preprint_18_dice_mean_sd_cells": [
+    {
+      "coarse_sd_upper": 0.4923284428632718,
+      "compatible_by_upper_bound_only": false,
+      "modality": "T2WI",
+      "model": "3D U-Net",
+      "phase": "training",
+      "printed_SD": "0.893",
+      "printed_mean": "0.599",
+      "printed_sd_min_after_rounding": 0.8925,
+      "sample_n": 116,
+      "sharp_sd_upper": 0.4901642581829075
+    },
+    {
+      "coarse_sd_upper": 0.46869338266773275,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "3D U-Net",
+      "phase": "training",
+      "printed_SD": "0.291",
+      "printed_mean": "0.320",
+      "printed_sd_min_after_rounding": 0.2905,
+      "sample_n": 116,
+      "sharp_sd_upper": 0.46776559532944817
+    },
+    {
+      "coarse_sd_upper": 0.4939839106290771,
+      "compatible_by_upper_bound_only": false,
+      "modality": "T2WI",
+      "model": "3D U-Net",
+      "phase": "validation",
+      "printed_SD": "0.949",
+      "printed_mean": "0.592",
+      "printed_sd_min_after_rounding": 0.9485,
+      "sample_n": 102,
+      "sharp_sd_upper": 0.4917529716722766
+    },
+    {
+      "coarse_sd_upper": 0.47820467157984986,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "3D U-Net",
+      "phase": "validation",
+      "printed_SD": "0.294",
+      "printed_mean": "0.346",
+      "printed_sd_min_after_rounding": 0.2935,
+      "sample_n": 102,
+      "sharp_sd_upper": 0.47598065003518875
+    },
+    {
+      "coarse_sd_upper": 0.5016733902412909,
+      "compatible_by_upper_bound_only": false,
+      "modality": "T2WI",
+      "model": "3D U-Net",
+      "phase": "test",
+      "printed_SD": "0.743",
+      "printed_mean": "0.548",
+      "printed_sd_min_after_rounding": 0.7425,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.5010655313096947
+    },
+    {
+      "coarse_sd_upper": 0.49704523763332475,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "3D U-Net",
+      "phase": "test",
+      "printed_SD": "0.187",
+      "printed_mean": "0.583",
+      "printed_sd_min_after_rounding": 0.1865,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.4938157229716043
+    },
+    {
+      "coarse_sd_upper": 0.45119253578469815,
+      "compatible_by_upper_bound_only": true,
+      "modality": "T2WI",
+      "model": "3D V-Net",
+      "phase": "training",
+      "printed_SD": "0.134",
+      "printed_mean": "0.720",
+      "printed_sd_min_after_rounding": 0.1335,
+      "sample_n": 116,
+      "sharp_sd_upper": 0.44879098456418104
+    },
+    {
+      "coarse_sd_upper": 0.4919205573897158,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "3D V-Net",
+      "phase": "training",
+      "printed_SD": "0.195",
+      "printed_mean": "0.399",
+      "printed_sd_min_after_rounding": 0.1945,
+      "sample_n": 116,
+      "sharp_sd_upper": 0.4901642581829075
+    },
+    {
+      "coarse_sd_upper": 0.4744966535787431,
+      "compatible_by_upper_bound_only": true,
+      "modality": "T2WI",
+      "model": "3D V-Net",
+      "phase": "validation",
+      "printed_SD": "0.127",
+      "printed_mean": "0.665",
+      "printed_sd_min_after_rounding": 0.1265,
+      "sample_n": 102,
+      "sharp_sd_upper": 0.47304946573239354
+    },
+    {
+      "coarse_sd_upper": 0.4874082853559871,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "3D V-Net",
+      "phase": "validation",
+      "printed_SD": "0.213",
+      "printed_mean": "0.378",
+      "printed_sd_min_after_rounding": 0.2125,
+      "sample_n": 102,
+      "sharp_sd_upper": 0.4849793248629826
+    },
+    {
+      "coarse_sd_upper": 0.4903226019349444,
+      "compatible_by_upper_bound_only": true,
+      "modality": "T2WI",
+      "model": "3D V-Net",
+      "phase": "test",
+      "printed_SD": "0.101",
+      "printed_mean": "0.616",
+      "printed_sd_min_after_rounding": 0.1005,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.4864495275536228
+    },
+    {
+      "coarse_sd_upper": 0.49947553445970655,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "3D V-Net",
+      "phase": "test",
+      "printed_SD": "0.166",
+      "printed_mean": "0.433",
+      "printed_sd_min_after_rounding": 0.1655,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.49643989709588354
+    },
+    {
+      "coarse_sd_upper": 0.367730182275703,
+      "compatible_by_upper_bound_only": true,
+      "modality": "T2WI",
+      "model": "nnU-Net v2",
+      "phase": "training",
+      "printed_SD": "0.135",
+      "printed_mean": "0.841",
+      "printed_sd_min_after_rounding": 0.1345,
+      "sample_n": 116,
+      "sharp_sd_upper": 0.364762400331575
+    },
+    {
+      "coarse_sd_upper": 0.30723523065644953,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "nnU-Net v2",
+      "phase": "training",
+      "printed_SD": "0.121",
+      "printed_mean": "0.896",
+      "printed_sd_min_after_rounding": 0.1205,
+      "sample_n": 116,
+      "sharp_sd_upper": 0.30584757499518417
+    },
+    {
+      "coarse_sd_upper": 0.3603061198481092,
+      "compatible_by_upper_bound_only": true,
+      "modality": "T2WI",
+      "model": "nnU-Net v2",
+      "phase": "validation",
+      "printed_SD": "0.129",
+      "printed_mean": "0.849",
+      "printed_sd_min_after_rounding": 0.1285,
+      "sample_n": 102,
+      "sharp_sd_upper": 0.35688530897527326
+    },
+    {
+      "coarse_sd_upper": 0.27648362170173285,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "nnU-Net v2",
+      "phase": "validation",
+      "printed_SD": "0.075",
+      "printed_mean": "0.918",
+      "printed_sd_min_after_rounding": 0.0745,
+      "sample_n": 102,
+      "sharp_sd_upper": 0.27210196654566793
+    },
+    {
+      "coarse_sd_upper": 0.32093474587696347,
+      "compatible_by_upper_bound_only": true,
+      "modality": "T2WI",
+      "model": "nnU-Net v2",
+      "phase": "test",
+      "printed_SD": "0.112",
+      "printed_mean": "0.886",
+      "printed_sd_min_after_rounding": 0.1115,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.3154369104027689
+    },
+    {
+      "coarse_sd_upper": 0.29483554738192613,
+      "compatible_by_upper_bound_only": true,
+      "modality": "DWI",
+      "model": "nnU-Net v2",
+      "phase": "test",
+      "printed_SD": "0.065",
+      "printed_mean": "0.906",
+      "printed_sd_min_after_rounding": 0.0645,
+      "sample_n": 64,
+      "sharp_sd_upper": 0.29378482569650155
+    }
+  ],
+  "preprint_to_published_metric_transitions": {
+    "cells_compared": 240,
+    "changed": [
+      {
+        "field": "train_spec",
+        "journal": "87.82",
+        "model": "SVM T2WI+MbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "train_spec",
+        "journal": "92.88",
+        "model": "SVM T2WI+DbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_spec",
+        "journal": "80.23",
+        "model": "SVM T2WI+DbV",
+        "preprint": "80.00"
+      },
+      {
+        "field": "train_spec",
+        "journal": "92.34",
+        "model": "SVM DWI+DbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_auc",
+        "journal": "0.632",
+        "model": "SVM DWI+DbV",
+        "preprint": "0.667"
+      },
+      {
+        "field": "train_spec",
+        "journal": "77.92",
+        "model": "SVM T2WI+DWI+MbV",
+        "preprint": "97.92"
+      },
+      {
+        "field": "validation_auc",
+        "journal": "0.712",
+        "model": "SVM T2WI+DWI+MbV",
+        "preprint": "0.700"
+      },
+      {
+        "field": "train_sens",
+        "journal": "50.91",
+        "model": "SVM T2WI+DWI+DbV",
+        "preprint": "40.91"
+      },
+      {
+        "field": "train_spec",
+        "journal": "80.23",
+        "model": "SVM T2WI+DWI+DbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_spec",
+        "journal": "82.90",
+        "model": "SVM T2WI+DWI+DbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_spec",
+        "journal": "81.32",
+        "model": "KNN T2WI+MbV",
+        "preprint": "80.00"
+      },
+      {
+        "field": "validation_sens",
+        "journal": "53.27",
+        "model": "KNN T2WI+DbV",
+        "preprint": "53.33"
+      },
+      {
+        "field": "train_sens",
+        "journal": "45.00",
+        "model": "KNN T2WI+DWI+MbV",
+        "preprint": "15.00"
+      },
+      {
+        "field": "train_spec",
+        "journal": "73.33",
+        "model": "KNN T2WI+DWI+MbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_auc",
+        "journal": "0.713",
+        "model": "KNN T2WI+DWI+MbV",
+        "preprint": "0.700"
+      },
+      {
+        "field": "validation_sens",
+        "journal": "80.00",
+        "model": "KNN T2WI+DWI+MbV",
+        "preprint": "40.00"
+      },
+      {
+        "field": "validation_spec",
+        "journal": "66.63",
+        "model": "KNN T2WI+DWI+MbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_spec",
+        "journal": "82.00",
+        "model": "KNN T2WI+DWI+DbV",
+        "preprint": "80.00"
+      },
+      {
+        "field": "train_acc",
+        "journal": "75.00",
+        "model": "RF T2WI+MbV",
+        "preprint": "84.51"
+      },
+      {
+        "field": "train_spec",
+        "journal": "75.00",
+        "model": "RF T2WI+MbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "train_spec",
+        "journal": "91.82",
+        "model": "RF DWI+MbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_auc",
+        "journal": "0.592",
+        "model": "RF DWI+MbV",
+        "preprint": "0.600"
+      },
+      {
+        "field": "train_sens",
+        "journal": "48.57",
+        "model": "RF DWI+DbV",
+        "preprint": "28.57"
+      },
+      {
+        "field": "train_spec",
+        "journal": "82.60",
+        "model": "RF DWI+DbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_sens",
+        "journal": "43.33",
+        "model": "RF DWI+DbV",
+        "preprint": "13.33"
+      },
+      {
+        "field": "validation_spec",
+        "journal": "66.67",
+        "model": "RF DWI+DbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "train_sens",
+        "journal": "55.00",
+        "model": "RF T2WI+DWI+MbV",
+        "preprint": "65.22"
+      },
+      {
+        "field": "train_spec",
+        "journal": "79.17",
+        "model": "RF T2WI+DWI+MbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_auc",
+        "journal": "0.602",
+        "model": "RF T2WI+DWI+MbV",
+        "preprint": "0.600"
+      },
+      {
+        "field": "train_sens",
+        "journal": "47.83",
+        "model": "CART T2WI+MbV",
+        "preprint": "24.00"
+      },
+      {
+        "field": "train_auc",
+        "journal": "0.625",
+        "model": "CART DWI+MbV",
+        "preprint": "0.602"
+      },
+      {
+        "field": "train_sens",
+        "journal": "31.76",
+        "model": "CART DWI+MbV",
+        "preprint": "11.76"
+      },
+      {
+        "field": "validation_sens",
+        "journal": "30.00",
+        "model": "CART DWI+MbV",
+        "preprint": "20.00"
+      },
+      {
+        "field": "validation_spec",
+        "journal": "90.48",
+        "model": "CART DWI+MbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "train_sens",
+        "journal": "35.00",
+        "model": "CART DWI+DbV",
+        "preprint": "5.00"
+      },
+      {
+        "field": "validation_sens",
+        "journal": "23.33",
+        "model": "CART DWI+DbV",
+        "preprint": "13.33"
+      },
+      {
+        "field": "train_acc",
+        "journal": "70.45",
+        "model": "CART T2WI+DWI+MbV",
+        "preprint": "80.28"
+      },
+      {
+        "field": "train_sens",
+        "journal": "60.12",
+        "model": "CART T2WI+DWI+MbV",
+        "preprint": "17.65"
+      },
+      {
+        "field": "train_spec",
+        "journal": "70.83",
+        "model": "CART T2WI+DWI+MbV",
+        "preprint": "100.00"
+      },
+      {
+        "field": "validation_auc",
+        "journal": "0.581",
+        "model": "CART T2WI+DWI+MbV",
+        "preprint": "0.567"
+      },
+      {
+        "field": "train_sens",
+        "journal": "34.76",
+        "model": "CART T2WI+DWI+DbV",
+        "preprint": "4.76"
+      },
+      {
+        "field": "train_spec",
+        "journal": "88.00",
+        "model": "CART T2WI+DWI+DbV",
+        "preprint": "98.00"
+      },
+      {
+        "field": "validation_sens",
+        "journal": "33.39",
+        "model": "CART T2WI+DWI+DbV",
+        "preprint": "13.33"
+      },
+      {
+        "field": "validation_spec",
+        "journal": "80.00",
+        "model": "CART T2WI+DWI+DbV",
+        "preprint": "100.00"
+      }
+    ],
+    "field_change_counts": {
+      "train_acc": 2,
+      "train_auc": 1,
+      "train_sens": 9,
+      "train_spec": 12,
+      "validation_acc": 0,
+      "validation_auc": 6,
+      "validation_sens": 6,
+      "validation_spec": 8
+    },
+    "validation_accuracy_identical": 30
+  },
+  "stage_selection": {
+    "LNM_radiomics_training": 102,
+    "LNM_radiomics_validation": 30,
+    "LNM_validation_also_in_segmentation_test": 30,
+    "LNM_validation_fraction_previously_used_for_upstream_architecture_comparison": 1.0,
+    "classification_labels_distinct_from_upstream_mask_labels": true,
+    "initial_assessed": 373,
+    "retained": 282,
+    "segmentation_test": 64,
+    "segmentation_training": 116,
+    "segmentation_validation": 102
+  },
+  "table2_positive_controls": {
+    "pN": {
+      "Pearson_chi2": 0.20610463540254811,
+      "p": 0.6498378354081629,
+      "printed": [
+        "0.206",
+        "0.650"
+      ]
+    },
+    "pT": {
+      "Pearson_chi2": 0.4605066427442437,
+      "p": 0.4973872881886055,
+      "printed": [
+        "0.461",
+        "0.497"
+      ]
+    },
+    "sex": {
+      "Pearson_chi2": 0.07423816355810617,
+      "p": 0.785263106565561,
+      "printed": [
+        "0.074",
+        "0.785"
+      ]
+    }
+  },
+  "table3": {
+    "training": {
+      "convex_gap_models": [
+        "SVM T2WI+DWI+MbV",
+        "SVM T2WI+DWI+DbV",
+        "KNN T2WI+DWI+MbV",
+        "RF T2WI+DWI+MbV"
+      ],
+      "fit_printed_counts": [],
+      "fits_some_pool_at_or_below_printed_total": [
+        {
+          "candidates": [
+            {
+              "N+": 25,
+              "N-": 46,
+              "TP_FP_FN_TN": [
+                12,
+                6,
+                13,
+                40
+              ],
+              "n": 71
+            }
+          ],
+          "model": "LR T2WI+MbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 21,
+              "N-": 50,
+              "TP_FP_FN_TN": [
+                11,
+                5,
+                10,
+                45
+              ],
+              "n": 71
+            }
+          ],
+          "model": "LR T2WI+DbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 23,
+              "N-": 48,
+              "TP_FP_FN_TN": [
+                8,
+                1,
+                15,
+                47
+              ],
+              "n": 71
+            }
+          ],
+          "model": "LR DWI+MbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 21,
+              "N-": 50,
+              "TP_FP_FN_TN": [
+                7,
+                1,
+                14,
+                49
+              ],
+              "n": 71
+            }
+          ],
+          "model": "LR DWI+DbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 51,
+              "N-": 51,
+              "TP_FP_FN_TN": [
+                44,
+                12,
+                7,
+                39
+              ],
+              "n": 102
+            }
+          ],
+          "model": "LR T2WI+DWI+MbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 24,
+              "N-": 27,
+              "TP_FP_FN_TN": [
+                20,
+                4,
+                4,
+                23
+              ],
+              "n": 51
+            },
+            {
+              "N+": 48,
+              "N-": 54,
+              "TP_FP_FN_TN": [
+                40,
+                8,
+                8,
+                46
+              ],
+              "n": 102
+            }
+          ],
+          "model": "LR T2WI+DWI+DbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 27,
+              "N-": 44,
+              "TP_FP_FN_TN": [
+                13,
+                1,
+                14,
+                43
+              ],
+              "n": 71
+            }
+          ],
+          "model": "SVM DWI+MbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 21,
+              "N-": 50,
+              "TP_FP_FN_TN": [
+                7,
+                7,
+                14,
+                43
+              ],
+              "n": 71
+            }
+          ],
+          "model": "KNN T2WI+MbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 26,
+              "N-": 45,
+              "TP_FP_FN_TN": [
+                11,
+                4,
+                15,
+                41
+              ],
+              "n": 71
+            }
+          ],
+          "model": "KNN T2WI+DbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 20,
+              "N-": 51,
+              "TP_FP_FN_TN": [
+                8,
+                6,
+                12,
+                45
+              ],
+              "n": 71
+            }
+          ],
+          "model": "KNN DWI+MbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 22,
+              "N-": 49,
+              "TP_FP_FN_TN": [
+                11,
+                5,
+                11,
+                44
+              ],
+              "n": 71
+            }
+          ],
+          "model": "KNN DWI+DbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 25,
+              "N-": 46,
+              "TP_FP_FN_TN": [
+                9,
+                5,
+                16,
+                41
+              ],
+              "n": 71
+            }
+          ],
+          "model": "KNN T2WI+DWI+DbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 25,
+              "N-": 46,
+              "TP_FP_FN_TN": [
+                10,
+                1,
+                15,
+                45
+              ],
+              "n": 71
+            }
+          ],
+          "model": "RF T2WI+DbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 22,
+              "N-": 49,
+              "TP_FP_FN_TN": [
+                11,
+                1,
+                11,
+                48
+              ],
+              "n": 71
+            }
+          ],
+          "model": "RF T2WI+DWI+DbV"
+        },
+        {
+          "candidates": [
+            {
+              "N+": 23,
+              "N-": 48,
+              "TP_FP_FN_TN": [
+                8,
+                6,
+                15,
+                42
+              ],
+              "n": 71
+            }
+          ],
+          "model": "CART T2WI+DbV"
+        }
+      ],
+      "marginal_individual_metric_grid_counts": {
+        "acc_numerator_given_printed_total": 2,
+        "sensitivity_numerator_given_printed_N_plus": 1,
+        "specificity_numerator_given_printed_N_minus": 0
+      },
+      "printed_Nminus": 53,
+      "printed_Nplus": 49,
+      "triads": [
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "LR T2WI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "73.24",
+            "48.00",
+            "86.96"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "LR T2WI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "78.87",
+            "52.38",
+            "90.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "LR DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "77.46",
+            "34.78",
+            "97.92"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "LR DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "78.87",
+            "33.33",
+            "98.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [
+            83
+          ],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "LR T2WI+DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "81.37",
+            "86.27",
+            "76.47"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [
+            86
+          ],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "LR T2WI+DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "84.31",
+            "83.33",
+            "85.19"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "SVM T2WI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "87.32",
+            "57.14",
+            "87.82"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [
+            28
+          ],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "SVM T2WI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "77.46",
+            "33.33",
+            "92.88"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "SVM DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "78.87",
+            "48.15",
+            "97.73"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "SVM DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "77.46",
+            "33.33",
+            "92.34"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": true,
+          "model": "SVM T2WI+DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "87.32",
+            "65.22",
+            "77.92"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": true,
+          "model": "SVM T2WI+DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "81.69",
+            "50.91",
+            "80.23"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "KNN T2WI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "70.42",
+            "33.33",
+            "86.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "KNN T2WI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "73.24",
+            "42.31",
+            "91.11"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "KNN DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "74.65",
+            "40.00",
+            "88.24"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "KNN DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "77.46",
+            "50.00",
+            "89.80"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": true,
+          "model": "KNN T2WI+DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "76.06",
+            "45.00",
+            "73.33"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "KNN T2WI+DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "70.42",
+            "36.00",
+            "89.13"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "RF T2WI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "75.00",
+            "52.17",
+            "75.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "RF T2WI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "77.46",
+            "40.00",
+            "97.83"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "RF DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "80.28",
+            "41.67",
+            "91.82"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "RF DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "78.87",
+            "48.57",
+            "82.60"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": true,
+          "model": "RF T2WI+DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "88.73",
+            "55.00",
+            "79.17"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "RF T2WI+DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "83.10",
+            "50.00",
+            "97.96"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "CART T2WI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "63.38",
+            "47.83",
+            "84.78"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "CART T2WI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "70.42",
+            "34.78",
+            "87.50"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "CART DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "71.83",
+            "31.76",
+            "90.74"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "CART DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "70.42",
+            "35.00",
+            "96.08"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "CART T2WI+DWI+MbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "70.45",
+            "60.12",
+            "70.83"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "model": "CART T2WI+DWI+DbV",
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "70.42",
+            "34.76",
+            "88.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        }
+      ]
+    },
+    "validation": {
+      "convex_gap_models": [
+        "LR DWI+MbV",
+        "RF DWI+MbV"
+      ],
+      "fit_printed_counts": [],
+      "fits_some_pool_at_or_below_printed_total": [
+        {
+          "candidates": [
+            {
+              "N+": 5,
+              "N-": 5,
+              "TP_FP_FN_TN": [
+                2,
+                1,
+                3,
+                4
+              ],
+              "n": 10
+            },
+            {
+              "N+": 10,
+              "N-": 10,
+              "TP_FP_FN_TN": [
+                4,
+                2,
+                6,
+                8
+              ],
+              "n": 20
+            },
+            {
+              "N+": 15,
+              "N-": 15,
+              "TP_FP_FN_TN": [
+                6,
+                3,
+                9,
+                12
+              ],
+              "n": 30
+            }
+          ],
+          "model": "SVM T2WI+MbV"
+        }
+      ],
+      "marginal_individual_metric_grid_counts": {
+        "acc_numerator_given_printed_total": 5,
+        "sensitivity_numerator_given_printed_N_plus": 0,
+        "specificity_numerator_given_printed_N_minus": 1
+      },
+      "printed_Nminus": 17,
+      "printed_Nplus": 13,
+      "triads": [
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            280
+          ],
+          "model": "LR T2WI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            294
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "65.33",
+            "53.33",
+            "73.33"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "LR T2WI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            288
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "64.00",
+            "46.67",
+            "93.33"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": true,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "LR DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            332
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "73.78",
+            "73.33",
+            "66.67"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            295
+          ],
+          "model": "LR DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            326
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "72.44",
+            "93.33",
+            "40.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            368
+          ],
+          "model": "LR T2WI+DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            332
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "73.78",
+            "73.33",
+            "80.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "LR T2WI+DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            316
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "70.22",
+            "66.67",
+            "80.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [
+            18
+          ],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            324
+          ],
+          "model": "SVM T2WI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            270
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "60.00",
+            "40.00",
+            "80.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [
+            19
+          ],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            265
+          ],
+          "model": "SVM T2WI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            285
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "63.33",
+            "56.67",
+            "80.23"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            295
+          ],
+          "model": "SVM DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            286
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "63.56",
+            "73.33",
+            "60.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "SVM DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            238
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "52.89",
+            "46.67",
+            "86.67"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "SVM T2WI+DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            334
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "74.22",
+            "53.33",
+            "86.67"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "SVM T2WI+DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            358
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "79.56",
+            "40.00",
+            "82.90"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [
+            20
+          ],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            295
+          ],
+          "model": "KNN T2WI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            300
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "66.67",
+            "53.33",
+            "81.32"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            324
+          ],
+          "model": "KNN T2WI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            314
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "69.78",
+            "53.27",
+            "93.33"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            339
+          ],
+          "model": "KNN DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            333
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "74.00",
+            "73.33",
+            "80.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            339
+          ],
+          "model": "KNN DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            333
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "74.00",
+            "80.00",
+            "73.33"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            315
+          ],
+          "model": "KNN T2WI+DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            303
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "67.33",
+            "80.00",
+            "66.63"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [
+            21
+          ],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "KNN T2WI+DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            315
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "70.00",
+            "60.00",
+            "82.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "RF T2WI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            302
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "67.11",
+            "33.33",
+            "80.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            265
+          ],
+          "model": "RF T2WI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            328
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "72.89",
+            "26.67",
+            "93.33"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": true,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "RF DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            282
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "62.67",
+            "60.00",
+            "60.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "RF DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            256
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "56.89",
+            "43.33",
+            "66.67"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            266
+          ],
+          "model": "RF T2WI+DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            320
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "71.11",
+            "46.67",
+            "73.33"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [
+            20
+          ],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            280
+          ],
+          "model": "RF T2WI+DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            300
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "66.67",
+            "26.67",
+            "100.0"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": [
+            17
+          ]
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "CART T2WI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            267
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "59.33",
+            "33.33",
+            "73.33"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "CART T2WI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            307
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "68.22",
+            "26.67",
+            "86.67"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            265
+          ],
+          "model": "CART DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            256
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "56.89",
+            "30.00",
+            "90.48"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            221
+          ],
+          "model": "CART DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            219
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "48.67",
+            "23.33",
+            "86.67"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [
+            257
+          ],
+          "model": "CART T2WI+DWI+MbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            239
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "53.11",
+            "26.67",
+            "86.67"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        },
+        {
+          "acc_numerator_given_printed_total": [],
+          "accuracy_outside_the_convex_hull_of_sensitivity_specificity": false,
+          "half_credit_AUC_numerators_if_Nplus13_and_Nminus17": [],
+          "model": "CART T2WI+DWI+DbV",
+          "numerator_when_accuracy_grid_denominator_is_450": [
+            281
+          ],
+          "printed_accuracy_sensitivity_specificity_pct": [
+            "62.44",
+            "33.39",
+            "80.00"
+          ],
+          "sensitivity_numerator_given_printed_N_plus": [],
+          "specificity_numerator_given_printed_N_minus": []
+        }
+      ]
+    }
+  }
+}

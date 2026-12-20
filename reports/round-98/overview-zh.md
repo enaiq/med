@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [ADMET 2：试验分母、淡漠评分与严重事件](admet2-apathy-adherence/report-zh.md) | 中文译刊把72/80名完整剂量自报者写成两臂样本；首报摘要17件严重事件，正文分臂合计27件。 |
+| [直肠癌 MRI 淋巴结模型：图版与验证](rectal-mri-node-validation/REPORT.md) | 同称验证集的图5C/6C分别有13和12根阳性柱；原刊 Dice 标准差 .743 超过普通 Dice 的理论上界。 |
 
 ## 证据边界
 
