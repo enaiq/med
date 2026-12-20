@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文 Hopkins 词语学习测验](chinese-hvlt-diagnostic-lineage/report-zh.md) | 原刊阈值方向、预测值与分母可由刊值复核；电子版 42 与 43 的两条分析轨迹分开。 |
+| [胰腺实体占位的超声内镜诊断](pancreatic-eus-diagnostic-evidence/report-zh.md) | 瑞金表格十二个满格区间与同表的精确区间计算口径分离；另核联合诊断分母及引文。 |
+| [硬纤维瘤系统治疗试验](desmoid-systemic-trial-lineage/report-zh.md) | 核实 DESMOPAZ 的分析集、应答率和非比较设计，以及 DeFi 的不同安全性随访状态。 |
 
 ## 证据边界
 
