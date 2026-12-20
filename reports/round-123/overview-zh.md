@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [ALK 阳性肺癌术后治疗](alk-adjuvant-population-endpoints/report-zh.md) | 国内共识按肿瘤≥4 cm 概述 ALINA 全组；同一队列至少 147/257 人肿瘤≤3 cm。 |
+| [阴道原发黑色素瘤](vaginal-melanoma-evidence/report-zh.md) | 四川原刊中位 25 月与 36 月生存 53.3% 不能来自同一 KM 曲线；图读与正文分开核验。 |
 
 ## 证据边界
 
