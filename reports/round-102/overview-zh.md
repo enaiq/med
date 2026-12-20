@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [胰腺癌 Hmodel：测试选择与跨折节点](hmodel-test-selection/REPORT.md) | 公开程序用测试折 AUC 选择全局节点；合成复演只改一折测试标签，五份节点名单都改变。 |
+| [肛管鳞癌：POD1UM-303 的亚组和锁库](anal-scc-podium-source-chain/report-zh.md) | 原图四行 HR 点估计方向与摘要“所有”不符；正式及事后总生存分析分开对应126、172、176事件。 |
 
 ## 证据边界
 
