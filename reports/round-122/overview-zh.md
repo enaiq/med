@@ -10,6 +10,7 @@
 | [套细胞淋巴瘤维持治疗](mcl-maintenance-shine-triangle/report-zh.md) | 表1骨髓受累 37/67 实为 55.22%，刊 46.2%；只改末格为 31 可复现总数和 P 值。 |
 | [肛管鳞癌国内队列](anal-scc-cohort-outcomes/report-zh.md) | 原刊血红蛋白 t＝3.723 超出独立样本复算上界；11 人组的 90.09% 位于标准 KM 相邻可行值之间。 |
 | [CDR-SB 分期和诊断](cdr-staging-and-validation/report-zh.md) | 国内文献把分期的 94% 一致率写成诊断正确率；婚姻组比较的公开计数与正文方向相反。 |
+| [套细胞淋巴瘤维持人数补证](mcl-cohort-denominator-addendum/supplement-zh.md) | 前一版母队列列三套维持人数 306、308、309，同一 PFS 比较的图文 P 为 .54、.520。 |
 
 ## 证据边界
 
