@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [LAURA 安全性与生存口径](laura-safety-os-provenance/report-zh.md) | 国内述评将≥3级的35%／12%标为3–4级；原表为47/143与7/73。复核监管OS阈值、事件分母与申办方中位数。 |
+| [甲状旁腺癌复发与生存证据](parathyroid-survival-evidence/report-zh.md) | 91例两组中位数约束均值至少14.64个月，正文写12；核实Cox指数、重复表项和逐结局比较分母。 |
 
 ## 证据边界
 
