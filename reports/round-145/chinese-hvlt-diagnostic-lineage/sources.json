@@ -1,0 +1,602 @@
+{
+  "scope": {
+    "audit_date_utc": "2026-12-20",
+    "baseline_ref": "review/med-audits",
+    "baseline_commit": "a177f23397e00e501fbd2a54b13881ae89302e6c5bbe1b433dd0c6e3e89aa909",
+    "pinned_tree_entries": 6708,
+    "targeted_text_files_read": 440,
+    "matched_hvlt_contexts": [
+      "round-48 VITACOG trial participant/risk set overlap and secondary recall endpoint",
+      "round-141 Frontiers 10.3389/fnagi.2024.1468246 Table1 fNIRS study",
+      "round-143 Cai multi-form HVLT-R p9 Table9, distinct article and score fields",
+      "round-144 FCSRT-specific rows of the same Chinese consensus"
+    ],
+    "distinct_main_doi_field_hits": 0,
+    "search_terms": [
+      "1471-2377-12-136",
+      "1124731",
+      "23130844",
+      "PMC3551776",
+      "j.jalz.2012.05.988",
+      "HVLT",
+      "霍普金斯"
+    ],
+    "external_prior": [
+      {
+        "source": "Casey Handmer Alzheimer audit",
+        "landing": "https://science.caseyhandmer.com/alzheimers/",
+        "checked": "public web in-page identifiers, author/title, tool acronym"
+      },
+      {
+        "source": "Blacklight",
+        "landing": "https://blacklight.science/posts/papers-report-rng-data/",
+        "checked": "public indexed article, exact DOI/title query; not a full database hit test"
+      },
+      {
+        "source": "Metascience Observatory",
+        "landing": "https://metascienceobservatory.org/",
+        "checked": "public index exact DOI/title query; not a full database hit test"
+      },
+      {
+        "source": "PubPeer",
+        "landing": "https://pubpeer.com/",
+        "checked": "public web index exact DOI/title query"
+      },
+      {
+        "source": "Retraction Watch",
+        "landing": "https://retractionwatch.com/",
+        "checked": "public web index exact DOI/title query"
+      },
+      {
+        "source": "Publisher",
+        "checked": "two individual article landing pages plus exact DOI and correction/erratum/更正 and field-specific phrases"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "shi",
+      "doi": "10.1186/1471-2377-12-136",
+      "landing": "https://link.springer.com/article/10.1186/1471-2377-12-136",
+      "archive": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3551776/",
+      "index": "https://pubmed.ncbi.nlm.nih.gov/23130844/",
+      "locators": [
+        "BMC Neurol. 2012;12:136",
+        "Native PDF p3–4, Methods/Analysis definitions and Results group totals",
+        "p5 Table 1, aMCI results prose",
+        "p6 Table 2; PDF first <12.50 NPV has 099 in extracted glyphs, curated PMC table prints 0.99; rest of row confirms .99",
+        "pp6–7 Results and Discussion, same thresholds"
+      ],
+      "fields": {
+        "group_n_normal_amci_ad_all_dementia": [
+          249,
+          134,
+          97,
+          161
+        ],
+        "table1_means_centi": [
+          [
+            591,
+            854,
+            963,
+            2376,
+            1129,
+            3534
+          ],
+          [
+            448,
+            648,
+            721,
+            1804,
+            1032,
+            2849
+          ],
+          [
+            146,
+            228,
+            255,
+            609,
+            342,
+            965
+          ],
+          [
+            157,
+            241,
+            271,
+            637,
+            395,
+            1054
+          ]
+        ],
+        "amci_roc_rows": [
+          [
+            21.5,
+            691,
+            707
+          ],
+          [
+            32.5,
+            687,
+            707
+          ],
+          [
+            11.5,
+            589,
+            699
+          ]
+        ],
+        "table2_positive_rule": "X<c in cutoff column",
+        "table2_prior_pct": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "table2_rows_cut_se_sp_ppv_npv": [
+          [
+            10.5,
+            1000,
+            762,
+            [
+              18,
+              32,
+              43,
+              51
+            ],
+            [
+              100,
+              100,
+              100,
+              100
+            ]
+          ],
+          [
+            11.5,
+            996,
+            781,
+            [
+              19,
+              34,
+              45,
+              53
+            ],
+            [
+              99,
+              99,
+              99,
+              99
+            ]
+          ],
+          [
+            12.5,
+            996,
+            841,
+            [
+              25,
+              41,
+              53,
+              61
+            ],
+            [
+              99,
+              99,
+              99,
+              99
+            ]
+          ],
+          [
+            13.5,
+            967,
+            854,
+            [
+              26,
+              42,
+              54,
+              62
+            ],
+            [
+              96,
+              96,
+              96,
+              96
+            ]
+          ],
+          [
+            14.5,
+            963,
+            901,
+            [
+              34,
+              52,
+              63,
+              71
+            ],
+            [
+              96,
+              96,
+              96,
+              96
+            ]
+          ],
+          [
+            15.5,
+            947,
+            934,
+            [
+              43,
+              61,
+              72,
+              78
+            ],
+            [
+              95,
+              95,
+              95,
+              95
+            ]
+          ],
+          [
+            16.5,
+            919,
+            947,
+            [
+              48,
+              66,
+              75,
+              81
+            ],
+            [
+              92,
+              92,
+              92,
+              92
+            ]
+          ],
+          [
+            17.5,
+            898,
+            947,
+            [
+              47,
+              65,
+              75,
+              81
+            ],
+            [
+              90,
+              90,
+              90,
+              90
+            ]
+          ],
+          [
+            18.5,
+            858,
+            974,
+            [
+              63,
+              79,
+              85,
+              89
+            ],
+            [
+              87,
+              87,
+              87,
+              87
+            ]
+          ],
+          [
+            19.5,
+            801,
+            974,
+            [
+              62,
+              77,
+              84,
+              89
+            ],
+            [
+              83,
+              83,
+              83,
+              83
+            ]
+          ],
+          [
+            20.5,
+            756,
+            980,
+            [
+              67,
+              81,
+              87,
+              90
+            ],
+            [
+              80,
+              80,
+              80,
+              80
+            ]
+          ],
+          [
+            21.5,
+            691,
+            980,
+            [
+              65,
+              79,
+              86,
+              90
+            ],
+            [
+              76,
+              76,
+              76,
+              76
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shi_abstract",
+      "doi": "10.1016/j.jalz.2012.05.988",
+      "landing": "https://doi.org/10.1016/j.jalz.2012.05.988",
+      "locators": [
+        "Alzheimer's & Dementia 2012 conference abstract P2‑280",
+        "Methods and Results"
+      ],
+      "fields": {
+        "n_and_categories": [
+          631,
+          249,
+          134,
+          97,
+          14,
+          50
+        ],
+        "amci_cut_and_rates": [
+          21.5,
+          691,
+          707
+        ]
+      }
+    },
+    {
+      "id": "jiang",
+      "doi": "10.3389/fnagi.2023.1124731",
+      "landing": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2023.1124731/full",
+      "index": "https://pubmed.ncbi.nlm.nih.gov/37377673/",
+      "locators": [
+        "Front. Aging Neurosci. 2023;15:1124731, official HTML and publisher native PDF",
+        "p1 Abstract; pp2–3 §2.1 and Table 1; p5 §3.2.2 and Table3; p6 Table6; p7 Tables7–8; p8 Discussion"
+      ],
+      "fields": {
+        "ad_recruited_excluded_retained": [
+          49,
+          7,
+          42
+        ],
+        "table7_headers": [
+          42,
+          42
+        ],
+        "table7_sex_and_chi_square": [
+          [
+            24,
+            19
+          ],
+          [
+            20,
+            23
+          ],
+          0.745
+        ],
+        "table7_t_rows": [
+          [
+            "age",
+            68.35,
+            11.04,
+            72.26,
+            8.41,
+            -1.847
+          ],
+          [
+            "education",
+            8.42,
+            4.59,
+            8.19,
+            4.37,
+            0.236
+          ],
+          [
+            "total",
+            21.07,
+            9.74,
+            8.95,
+            5.44,
+            7.119
+          ],
+          [
+            "short",
+            6.93,
+            3.34,
+            1.07,
+            1.98,
+            9.892
+          ],
+          [
+            "long",
+            6.35,
+            2.95,
+            0.88,
+            1.83,
+            10.323
+          ],
+          [
+            "rdi",
+            8.02,
+            2.83,
+            2.47,
+            2.77,
+            9.192
+          ]
+        ],
+        "table6_control_total_recall": [
+          [
+            "total",
+            22.04,
+            5.95,
+            16.67,
+            6.74,
+            4.012
+          ],
+          [
+            45,
+            45
+          ]
+        ],
+        "table8_ad_rates_milli": [
+          [
+            953,
+            628
+          ],
+          [
+            814,
+            860
+          ],
+          [
+            791,
+            930
+          ],
+          [
+            814,
+            837
+          ]
+        ],
+        "table8_mci_rates_milli": [
+          [
+            756,
+            600
+          ],
+          [
+            733,
+            556
+          ],
+          [
+            578,
+            778
+          ],
+          [
+            800,
+            556
+          ]
+        ],
+        "auc_ad_total_recall": [
+          0.834,
+          0.834,
+          0.811,
+          16.5,
+          953,
+          628
+        ],
+        "retest_n_abstract_invited_excluded_table": [
+          38,
+          44,
+          2,
+          42
+        ],
+        "retest_direct_mean_centi": [
+          [
+            2007,
+            2286
+          ],
+          [
+            640,
+            805
+          ],
+          [
+            607,
+            781
+          ],
+          [
+            898,
+            991
+          ]
+        ],
+        "retest_r_text_table": [
+          0.62,
+          0.65
+        ],
+        "repeats_shi_amci_cut_and_rates": [
+          21.5,
+          691,
+          707
+        ]
+      }
+    },
+    {
+      "id": "cn2018",
+      "doi": "10.3760/cma.j.issn.0376-2491.2018.17.003",
+      "landing": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.issn.0376-2491.2018.17.003",
+      "locators": [
+        "中华医学杂志 98(17):1294–1301",
+        "神经心理学评估/记忆力评估，HVLT句"
+      ],
+      "fields": {
+        "mci_se_sp_milli": [
+          691,
+          707
+        ],
+        "evidence_grade": "II"
+      }
+    },
+    {
+      "id": "cn2022",
+      "doi": "10.3760/cma.j.cn113694-20211004-00679",
+      "landing": "https://rs.yiigle.com/cmaid/1374660",
+      "locators": [
+        "中华神经科杂志 2022;55(5):421–440，文题标2021",
+        "p425记忆力评估，p437参考文献[63]"
+      ],
+      "fields": {
+        "mci_se_sp_milli": [
+          691,
+          707
+        ],
+        "inline_ref": 63,
+        "actual_doi": "10.1186/1471-2377-12-136"
+      }
+    },
+    {
+      "id": "cn2024",
+      "doi": "10.3760/cma.j.cn113694-20240320-00172",
+      "landing": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn113694-20240320-00172",
+      "locators": [
+        "中华神经科杂志 2024;57(7):715–737",
+        "pp720–721记忆力评估，p732参考文献[78]"
+      ],
+      "fields": {
+        "inline_ref": 78,
+        "actual_doi": "10.3389/fnagi.2023.1124731",
+        "role": "validation in middle-aged and older Chinese; distinguishing healthy and AD"
+      }
+    },
+    {
+      "id": "cn2025",
+      "doi": "10.3724/SP.J.1329.2025.06003",
+      "landing": "https://www.sciengine.com/doi/10.3724/SP.J.1329.2025.06003",
+      "locators": [
+        "康复学报 2025;35(6):556–567",
+        "p558记忆功能评估，p565参考文献[19]，正式印版"
+      ],
+      "fields": {
+        "inline_ref": 19,
+        "actual_doi": "10.3389/fnagi.2023.1124731",
+        "role": "validation in middle-aged and older Chinese; distinguishing healthy and AD"
+      }
+    }
+  ]
+}
