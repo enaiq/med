@@ -1,0 +1,118 @@
+{
+  "checked_utc": "2026-12-20",
+  "dedup": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "4acdf1911eb0ca33f1d19b8b3928602fc06c5ba8ea1ed0ea96f056ba1de7dd5d",
+    "reviewed_round_indexes": [
+      7,
+      16,
+      49,
+      77,
+      108,
+      118
+    ],
+    "scope": "Exact SCD-Q9 sources and fields are separate from SILCODE p-tau, Memory Guard/SMT, menopause earlier cohort, and DCM."
+  },
+  "sources": [
+    {
+      "id": "hao2019",
+      "doi": "10.12114/j.issn.1007-9572.2019.00.045",
+      "landing": "https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2019.00.045",
+      "title": "郝立晓、胡笑晨、韩璎、贾建国. 英文版主观认知下降问卷的汉化及信效度分析. 中国全科医学 2019;22(26):3238–3245.",
+      "locators": [
+        "印3238页中文、英文摘要：4/5、n=200和整表α",
+        "印3240页 §1.2、1.4：计分方向与Spearman方法",
+        "印3241页表3：作答编号与计分脚注；表4：两个各54人的极端组、Z与分位；表5：Spearman；§2.3整表α",
+        "印3242页表6：删项均值、方差、校正相关、删项α；表8：旋转载荷",
+        "印3243页讨论：项目2、9分域的原版与汉化差别"
+      ],
+      "verification": "Authoritative typeset PDF indexed in journal gateway and in the Science Press/SCIEngine edition; Table 4 and Table 6 independently cross-read from those publisher records. Printed pages cited from their manuscript layout.",
+      "independent_landing": "https://www.sciengine.com/CGP/issue/22/26",
+      "inputs": [
+        "upstream"
+      ]
+    },
+    {
+      "id": "song2023",
+      "doi": "10.12114/j.issn.1007-9572.2022.0800",
+      "landing": "https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2022.0800",
+      "title": "宋银华等. 老年人主观认知下降与慢性病共病的相关性分析. 中国全科医学 2023;26(10):1241–1249.",
+      "locators": [
+        "正式排印文第3页 §1.1.2.2：SCD框架、正式计分、α区间、引郝等[25]",
+        "摘要、Results：612人及250/362分组",
+        "参考文献[25] DOI"
+      ],
+      "verification": "Official indexed print and journal abstracts/reference list.",
+      "inputs": [
+        "downstream.guangzhou"
+      ]
+    },
+    {
+      "id": "fu2025",
+      "doi": "10.12114/j.issn.1007-9572.2024.0213",
+      "landing": "https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2024.0213",
+      "independent_landing": "https://cs.medjournals.cn/article/doi/full/10.12114/j.issn.1007-9572.2024.0213",
+      "title": "付春迎等. 女性生育因素对主、客观认知功能的影响：基于平阴队列的横断面研究. 中国全科医学 2025;28(8):980–988,995.",
+      "locators": [
+        "印980页摘要：两组异常比分母",
+        "印982页 §1.3.2：引用[9]的α区间与6/3归属、≥5口径",
+        "印988页参考文献[9]与[10]"
+      ],
+      "verification": "Publisher original typeset abstract and p982; China Medical Journals full text confirms methods and references.",
+      "inputs": [
+        "downstream.pingyin"
+      ]
+    },
+    {
+      "id": "ge2026",
+      "doi": "10.3389/fpubh.2026.2029257",
+      "landing": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2029257/full",
+      "independent_landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13851752/",
+      "title": "Ge et al. Differential associations of memory and functional concerns with motivational beliefs in subjective cognitive decline. Frontiers in Public Health 2026;14:2029257.",
+      "locators": [
+        "Methods 2.5.1, printed p3: item numbering, scoring, threshold and citations [6]/[21]",
+        "Results 3.1/Table 1: 471/497 and patient count",
+        "Results, Table 2 and footnote: SD and α for 9, 4, and 5 items, domain sum scores and n=968"
+      ],
+      "verification": "Publisher PDF print p3 and publisher HTML (Table 2); independent NLM archive confirms article metadata and methods.",
+      "inputs": [
+        "downstream.shanghai"
+      ]
+    },
+    {
+      "id": "hao_mci",
+      "doi": "10.1080/13607863.2021.1980860",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/34583593/",
+      "independent_landing": "https://www.tandfonline.com/doi/abs/10.1080/13607863.2021.1980860",
+      "title": "Hao et al. An application study-subjective cognitive decline Questionnaire9 in detecting mild cognitive impairment (MCI).",
+      "locators": [
+        "Original abstract: 84 healthy controls and 205 MCI participants; AUC and cutoff 3; corresponding specificity and sensitivity"
+      ],
+      "verification": "Publisher and NLM original study abstracts.",
+      "inputs": [
+        "downstream.hao_mci_validation"
+      ]
+    },
+    {
+      "id": "verfaillie2019_science",
+      "doi": "10.3389/fnagi.2019.00007",
+      "landing": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2019.00007/full",
+      "independent_landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6362417/",
+      "title": "Verfaillie et al. SCIENCe amyloid-β and cognitive complaints in 106 memory-clinic patients",
+      "locators": [
+        "Methods, Subjective Memory Measures: CCI self/informant and SCF; clinical assessment, amyloid PET and cognitive testing",
+        "Ge et al. reference [21] for comparison to SCD-Q9 threshold"
+      ],
+      "verification": "Publisher primary report for the actual instrument; citation identity read from Ge et al. reference list.",
+      "inputs": [
+        "downstream.shanghai"
+      ]
+    }
+  ],
+  "prior_check": {
+    "handmer_public_register": "https://science.caseyhandmer.com/alzheimers/",
+    "blacklight_public_home": "https://blacklight.science/",
+    "scope": "Exact study DOI/title and anomaly markers in indexed primary publisher pages and with PubPeer, Blacklight, Metascience Observatory, and correction/erratum terms. No result specifically identifying these published discrepancies was returned by the documented searches. Full independent database coverage is not asserted."
+  }
+}
