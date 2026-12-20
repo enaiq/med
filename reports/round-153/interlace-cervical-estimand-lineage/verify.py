@@ -43,7 +43,7 @@ for i, label in enumerate(("pfs","os")):
     assert m[place+"_pct"][::-1] == first[label+"_5y"]
     assert m[place+"_p"] == first[label+"_p"]
     assert (pub["china_review_interlace_2026"][label+"_5y"],pub["china_review_interlace_2026"][label+"_p"]) == (last[label+"_5y"],last[label+"_p"])
-    print(f"2023 media {place} rate/P fingerprint -> original {label.upper()}; 2026 review agrees with Lancet")
+    print(f"2024 media {place} rate/P fingerprint -> 2023 meeting {label.upper()}; 2026 review agrees with Lancet")
 assert last["first_relapses"] + last["deaths_without_prior_relapse"] == last["pfs_events"]
 assert sum(last["os_deaths_by_arm"]) == last["os_deaths"]
 print(f"OS observed / original planned count: {last['os_deaths']}/{last['planned_os_events']} = {float(ratio_percent(last['os_deaths'],last['planned_os_events'])):.3f}%")
