@@ -1,0 +1,895 @@
+{
+  "DCA_chart_scope": {
+    "dimension": [
+      1370,
+      956
+    ],
+    "nominal_axes_x_0_x_1_y_0_y_1": [
+      106.5,
+      1343.5,
+      603.0,
+      58.5
+    ],
+    "plot_samples": [
+      {
+        "clinical_NB_mid_approx": 0.4315886134067952,
+        "clinical_blue_y_band": [
+          367,
+          369
+        ],
+        "clinical_minus_fusion_geometry_NB_bounds": [
+          0.020202020202020204,
+          0.03489439853076217
+        ],
+        "fusion_NB_mid_approx": 0.40404040404040403,
+        "fusion_orange_y_band": [
+          380,
+          386
+        ],
+        "native_column": 1225,
+        "threshold_nominal": 0.9042037186742118,
+        "threshold_under_2px_axis_bound": [
+          0.902586903799515,
+          0.9058205335489087
+        ]
+      },
+      {
+        "clinical_NB_mid_approx": 0.4315886134067952,
+        "clinical_blue_y_band": [
+          367,
+          369
+        ],
+        "clinical_minus_fusion_geometry_NB_bounds": [
+          0.027548209366391185,
+          0.04224058769513315
+        ],
+        "fusion_NB_mid_approx": 0.39669421487603307,
+        "fusion_orange_y_band": [
+          384,
+          390
+        ],
+        "native_column": 1227,
+        "threshold_nominal": 0.9058205335489087,
+        "threshold_under_2px_axis_bound": [
+          0.9042037186742118,
+          0.9074373484236055
+        ]
+      },
+      {
+        "clinical_NB_mid_approx": 0.4315886134067952,
+        "clinical_blue_y_band": [
+          367,
+          369
+        ],
+        "clinical_minus_fusion_geometry_NB_bounds": [
+          0.03489439853076217,
+          0.051423324150596875
+        ],
+        "fusion_NB_mid_approx": 0.3884297520661157,
+        "fusion_orange_y_band": [
+          388,
+          395
+        ],
+        "native_column": 1229,
+        "threshold_nominal": 0.9074373484236055,
+        "threshold_under_2px_axis_bound": [
+          0.9058205335489087,
+          0.9090541632983024
+        ]
+      }
+    ],
+    "published_threshold_interval": [
+      0.06,
+      0.91
+    ]
+  },
+  "confusion_matrices_and_CI": {
+    "Table_2_CI": [
+      0.826,
+      0.987
+    ],
+    "abstract_CI": [
+      0.86,
+      0.98
+    ],
+    "at_fixed_test_size_39_abstract_and_table_n_correct": {
+      "Table_2_dot92": [
+        36
+      ],
+      "abstract_87_percent": [
+        34
+      ]
+    },
+    "figure2": [
+      {
+        "TN_FP_FN_TP": [
+          6,
+          2,
+          10,
+          21
+        ],
+        "computed": [
+          0.6923076923076923,
+          0.6774193548387096,
+          0.9130434782608695,
+          0.7777777777777778,
+          0.31176470588235294,
+          0.35087798113269913
+        ],
+        "model": "clinical_LDA",
+        "non_chordoma_specificity": 0.75,
+        "ordinary_rounding_matches": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "proportion_test": 39,
+        "quantity_order": [
+          "accuracy",
+          "recall",
+          "precision",
+          "binary_F1",
+          "Cohen_kappa",
+          "MCC"
+        ],
+        "table_two_decimal": [
+          ".69",
+          ".68",
+          ".91",
+          ".78",
+          ".31",
+          ".35"
+        ]
+      },
+      {
+        "TN_FP_FN_TP": [
+          1,
+          7,
+          2,
+          29
+        ],
+        "computed": [
+          0.7692307692307693,
+          0.9354838709677419,
+          0.8055555555555556,
+          0.8656716417910447,
+          0.07874015748031496,
+          0.0916544468883458
+        ],
+        "model": "radiomics_LDA",
+        "non_chordoma_specificity": 0.125,
+        "ordinary_rounding_matches": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "proportion_test": 39,
+        "quantity_order": [
+          "accuracy",
+          "recall",
+          "precision",
+          "binary_F1",
+          "Cohen_kappa",
+          "MCC"
+        ],
+        "table_two_decimal": [
+          ".77",
+          ".94",
+          ".81",
+          ".86",
+          ".08",
+          ".09"
+        ]
+      },
+      {
+        "TN_FP_FN_TP": [
+          6,
+          2,
+          1,
+          30
+        ],
+        "computed": [
+          0.9230769230769231,
+          0.967741935483871,
+          0.9375,
+          0.9523809523809523,
+          0.7526427061310782,
+          0.7552142095486204
+        ],
+        "model": "fusion_LR",
+        "non_chordoma_specificity": 0.75,
+        "ordinary_rounding_matches": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "proportion_test": 39,
+        "quantity_order": [
+          "accuracy",
+          "recall",
+          "precision",
+          "binary_F1",
+          "Cohen_kappa",
+          "MCC"
+        ],
+        "table_two_decimal": [
+          ".92",
+          ".97",
+          ".94",
+          ".95",
+          ".75",
+          ".75"
+        ]
+      }
+    ],
+    "positive_class": "chordoma (published 31:8 test margins)"
+  },
+  "contrast_different_estimands": {
+    "clinical_accuracy_vs_fusion_same_39": [
+      0.00390625,
+      0.03515625
+    ],
+    "radiomics_accuracy_vs_fusion_same_39_with_class_margins": [
+      0.03125,
+      0.109375
+    ]
+  },
+  "roc_and_paired_delong_bound": {
+    "Figure_1_y_trace": {
+      "clinical": {
+        "counts": [
+          19,
+          21,
+          24,
+          26,
+          28,
+          29,
+          30,
+          31
+        ],
+        "distance_px": [
+          1.3225806451612812,
+          0.9354838709677438,
+          0.3548387096774377,
+          0.46774193548384346,
+          0.5806451612903061,
+          0.3870967741935374,
+          0.19354838709682554,
+          0.0
+        ],
+        "y_native_median": [
+          267.5,
+          232.5,
+          180,
+          144.5,
+          109,
+          91.5,
+          74,
+          56.5
+        ]
+      },
+      "fusion": {
+        "counts": [
+          null,
+          29,
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "distance_px": [
+          null,
+          0.3870967741935374,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "y_native_median_or_overlaid": [
+          null,
+          91.5,
+          56.5,
+          56.5,
+          56.5,
+          56.5,
+          56.5,
+          56.5
+        ]
+      },
+      "radiomics": {
+        "counts": [
+          13,
+          21,
+          21,
+          26,
+          28,
+          29,
+          29,
+          30
+        ],
+        "distance_px": [
+          0.9838709677419502,
+          0.9354838709677438,
+          0.43548387096774377,
+          0.46774193548384346,
+          0.5806451612903061,
+          0.11290322580646261,
+          0.8870967741935374,
+          0.19354838709682554
+        ],
+        "y_native_median_or_overlaid": [
+          374,
+          232.5,
+          233,
+          144.5,
+          109,
+          92,
+          91,
+          74
+        ]
+      }
+    },
+    "axis_endpoints_approx": [
+      93.0,
+      781.0,
+      605.0,
+      56.5
+    ],
+    "clinical_radiomics_U": [
+      208,
+      197
+    ],
+    "clinical_radiomics_auc": [
+      0.8387096774193549,
+      0.7943548387096774
+    ],
+    "dimension": [
+      826,
+      685
+    ],
+    "fixed_grid_bin_midpoints_x": [
+      136,
+      222,
+      308,
+      394,
+      480,
+      566,
+      652,
+      738
+    ],
+    "no_cross_class_ties_conditional": true,
+    "tests": [
+      {
+        "delta_wins": 19,
+        "eligible_pairs_on_superset_lattice": [],
+        "fusion_AUC": 0.9153225806451613,
+        "fusion_wins": 227,
+        "nearest_pair_on_superset_lattice": {
+          "dS2_neg": 201,
+          "dS2_pos": 93,
+          "eligible": false,
+          "z": 1.1733548425423177
+        },
+        "printed_Z": "1.2275",
+        "q_covered_fusion_first_bin": 12,
+        "rank_difference_square_sum_ranges_under_reordering": [
+          [
+            93,
+            199
+          ],
+          [
+            201,
+            693
+          ]
+        ],
+        "test": "clinical_to_fusion"
+      },
+      {
+        "delta_wins": 30,
+        "eligible_pairs_on_superset_lattice": [],
+        "fusion_AUC": 0.9153225806451613,
+        "fusion_wins": 227,
+        "nearest_pair_on_superset_lattice": {
+          "dS2_neg": 226,
+          "dS2_pos": 154,
+          "eligible": false,
+          "z": 1.864657908337518
+        },
+        "printed_Z": "1.8646",
+        "q_covered_fusion_first_bin": 12,
+        "rank_difference_square_sum_ranges_under_reordering": [
+          [
+            116,
+            236
+          ],
+          [
+            208,
+            886
+          ]
+        ],
+        "test": "radiomics_to_fusion"
+      },
+      {
+        "delta_wins": 20,
+        "eligible_pairs_on_superset_lattice": [],
+        "fusion_AUC": 0.9193548387096774,
+        "fusion_wins": 228,
+        "nearest_pair_on_superset_lattice": {
+          "dS2_neg": 200,
+          "dS2_pos": 104,
+          "eligible": false,
+          "z": 1.227289752957053
+        },
+        "printed_Z": "1.2275",
+        "q_covered_fusion_first_bin": 13,
+        "rank_difference_square_sum_ranges_under_reordering": [
+          [
+            92,
+            198
+          ],
+          [
+            188,
+            656
+          ]
+        ],
+        "test": "clinical_to_fusion"
+      },
+      {
+        "delta_wins": 31,
+        "eligible_pairs_on_superset_lattice": [
+          {
+            "dS2_neg": 277,
+            "dS2_pos": 125,
+            "eligible": true,
+            "z": 1.8645657853253539
+          }
+        ],
+        "fusion_AUC": 0.9193548387096774,
+        "fusion_wins": 228,
+        "nearest_pair_on_superset_lattice": {
+          "dS2_neg": 277,
+          "dS2_pos": 125,
+          "eligible": true,
+          "z": 1.8645657853253539
+        },
+        "printed_Z": "1.8646",
+        "q_covered_fusion_first_bin": 13,
+        "rank_difference_square_sum_ranges_under_reordering": [
+          [
+            115,
+            237
+          ],
+          [
+            207,
+            851
+          ]
+        ],
+        "test": "radiomics_to_fusion"
+      },
+      {
+        "delta_wins": 21,
+        "eligible_pairs_on_superset_lattice": [
+          {
+            "dS2_neg": 193,
+            "dS2_pos": 145,
+            "eligible": true,
+            "z": 1.2274516691308297
+          }
+        ],
+        "fusion_AUC": 0.9233870967741935,
+        "fusion_wins": 229,
+        "nearest_pair_on_superset_lattice": {
+          "dS2_neg": 193,
+          "dS2_pos": 145,
+          "eligible": true,
+          "z": 1.2274516691308297
+        },
+        "printed_Z": "1.2275",
+        "q_covered_fusion_first_bin": 14,
+        "rank_difference_square_sum_ranges_under_reordering": [
+          [
+            91,
+            197
+          ],
+          [
+            177,
+            621
+          ]
+        ],
+        "test": "clinical_to_fusion"
+      },
+      {
+        "delta_wins": 32,
+        "eligible_pairs_on_superset_lattice": [],
+        "fusion_AUC": 0.9233870967741935,
+        "fusion_wins": 229,
+        "nearest_pair_on_superset_lattice": {
+          "dS2_neg": 242,
+          "dS2_pos": 192,
+          "eligible": false,
+          "z": 1.8645271408247774
+        },
+        "printed_Z": "1.8646",
+        "q_covered_fusion_first_bin": 14,
+        "rank_difference_square_sum_ranges_under_reordering": [
+          [
+            116,
+            238
+          ],
+          [
+            208,
+            818
+          ]
+        ],
+        "test": "radiomics_to_fusion"
+      }
+    ],
+    "two_sided_normal_p_from_printed_Z": [
+      0.21963472181357083,
+      0.06223749287081791
+    ]
+  },
+  "segmenter_fence": {
+    "case_stratified_nominal_20pct": [
+      27.2,
+      8.8
+    ],
+    "claimed_proportions": "8:2",
+    "extremal_fold_occupancy": [
+      [
+        36,
+        3,
+        0,
+        0,
+        0
+      ]
+    ],
+    "integer_split_printed": [
+      141,
+      39
+    ],
+    "min_ordered_eval_person_to_other_eval_segmentation_exposures": 216,
+    "min_other_eval_members_enter_segmentation_training_per_eval_ROI": 3,
+    "nominal_exact_split_of_180": [
+      144,
+      36
+    ],
+    "overall_chordoma_chondrosarcoma": [
+      136,
+      44
+    ],
+    "printed_split_actual_proportions": [
+      0.7833333333333333,
+      0.21666666666666667
+    ],
+    "same_pool_equal_segmentation_fold_size": 36,
+    "test_chordoma_chondrosarcoma": [
+      31,
+      8
+    ]
+  },
+  "table1_baseline": {
+    "printed_table1_gender_model_features": [
+      {
+        "Fisher_two_sided": 0.7231676494722015,
+        "Yates_p": 0.8212617820904891,
+        "df": 1,
+        "feature": "sex",
+        "pearson_chisq": 0.1634440764875548,
+        "pearson_matches": true,
+        "pearson_p": 0.6860052321662242,
+        "printed_p": ".686",
+        "table": [
+          [
+            26,
+            18
+          ],
+          [
+            85,
+            51
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.14035071753655481,
+        "Yates_p": 0.1897398033717959,
+        "df": 1,
+        "feature": "remove",
+        "pearson_chisq": 2.8001944579484683,
+        "pearson_matches": true,
+        "pearson_p": 0.09425287500950705,
+        "printed_p": ".094",
+        "table": [
+          [
+            39,
+            5
+          ],
+          [
+            130,
+            6
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.6796636004164807,
+        "Yates_p": 1.0,
+        "df": 1,
+        "feature": "boundary",
+        "pearson_chisq": 0.06716506886517093,
+        "pearson_matches": true,
+        "pearson_p": 0.7955100607943028,
+        "printed_p": ".796",
+        "table": [
+          [
+            42,
+            2
+          ],
+          [
+            131,
+            5
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.5999609372639965,
+        "Yates_p": 0.6814937481481735,
+        "df": 1,
+        "feature": "eccentric_centric",
+        "pearson_chisq": 0.34377387318563835,
+        "pearson_matches": true,
+        "pearson_p": 0.5576589287414987,
+        "printed_p": ".558",
+        "table": [
+          [
+            24,
+            20
+          ],
+          [
+            81,
+            55
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.32845666391073497,
+        "Yates_p": 0.48609216822426626,
+        "df": 1,
+        "feature": "bone_destruction",
+        "pearson_chisq": 0.8973607038123167,
+        "pearson_matches": true,
+        "pearson_p": 0.34349039058691333,
+        "printed_p": ".343",
+        "table": [
+          [
+            36,
+            8
+          ],
+          [
+            119,
+            17
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 1.0,
+        "Yates_p": 1.0,
+        "df": 1,
+        "feature": "soft_tissue_mass",
+        "pearson_chisq": 0.6543291473892927,
+        "pearson_matches": true,
+        "pearson_p": 0.41856913545467134,
+        "printed_p": ".419",
+        "table": [
+          [
+            0,
+            44
+          ],
+          [
+            2,
+            134
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.6352985810630376,
+        "Yates_p": 0.9743074950257681,
+        "df": 1,
+        "feature": "hardened_edge",
+        "pearson_chisq": 0.26553568135718236,
+        "pearson_matches": true,
+        "pearson_p": 0.6063423201188802,
+        "printed_p": ".606",
+        "table": [
+          [
+            42,
+            2
+          ],
+          [
+            132,
+            4
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.04368409476430532,
+        "Yates_p": 0.05552976035212464,
+        "df": 1,
+        "feature": "calcification",
+        "pearson_chisq": 4.479539020275101,
+        "pearson_matches": true,
+        "pearson_p": 0.03430297215975931,
+        "printed_p": ".034",
+        "table": [
+          [
+            28,
+            16
+          ],
+          [
+            108,
+            28
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.28789950410007326,
+        "Yates_p": 0.3108911367401575,
+        "df": 1,
+        "feature": "bone_fibrous_septum",
+        "pearson_chisq": 1.4179794954784872,
+        "pearson_matches": false,
+        "pearson_p": 0.23373625465757342,
+        "printed_p": "<.001",
+        "table": [
+          [
+            30,
+            14
+          ],
+          [
+            79,
+            57
+          ]
+        ]
+      },
+      {
+        "df": 2,
+        "feature": "enhancement_degree",
+        "pearson_chisq": 12.473522466837974,
+        "pearson_matches": true,
+        "pearson_p": 0.0019561808874107847,
+        "printed_p": ".002",
+        "table": [
+          [
+            1,
+            6,
+            37
+          ],
+          [
+            13,
+            49,
+            74
+          ]
+        ]
+      },
+      {
+        "df": 2,
+        "feature": "enhancement_pattern",
+        "pearson_chisq": 3.1263762189367728,
+        "pearson_matches": true,
+        "pearson_p": 0.20946720118447124,
+        "printed_p": ".209",
+        "table": [
+          [
+            7,
+            37,
+            0
+          ],
+          [
+            10,
+            125,
+            1
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.26171618397521024,
+        "Yates_p": 0.42415938203322745,
+        "df": 1,
+        "feature": "T1WI",
+        "pearson_chisq": 1.38722868826675,
+        "pearson_matches": false,
+        "pearson_p": 0.23887366586152173,
+        "printed_p": ".309",
+        "table": [
+          [
+            4,
+            40
+          ],
+          [
+            6,
+            130
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.40641215469412234,
+        "Yates_p": 0.6468070666893957,
+        "df": 1,
+        "feature": "T2WI",
+        "pearson_chisq": 0.7726417734112675,
+        "pearson_matches": true,
+        "pearson_p": 0.3794010373005191,
+        "printed_p": ".379",
+        "table": [
+          [
+            3,
+            41
+          ],
+          [
+            5,
+            131
+          ]
+        ]
+      },
+      {
+        "Fisher_two_sided": 0.24444444444444446,
+        "Yates_p": 0.550968441736169,
+        "df": 1,
+        "feature": "hemorrhage",
+        "pearson_chisq": 3.1081767394616557,
+        "pearson_matches": true,
+        "pearson_p": 0.07790011946377719,
+        "printed_p": ".078",
+        "table": [
+          [
+            43,
+            1
+          ],
+          [
+            136,
+            0
+          ]
+        ]
+      }
+    ],
+    "septum_minimum_count_gap_same_n_same_test": {
+      "Fisher": {
+        "min_aggregate_cell_label_changes": 8,
+        "solutions": [
+          {
+            "new_septum_counts": [
+              6,
+              57
+            ],
+            "p": 0.00049934946726006
+          }
+        ]
+      },
+      "Pearson": {
+        "min_aggregate_cell_label_changes": 8,
+        "solutions": [
+          {
+            "new_septum_counts": [
+              6,
+              57
+            ],
+            "p": 0.0006307297484815769
+          }
+        ]
+      }
+    },
+    "without_edema_two_groups_zero_Fisher": 1.0
+  }
+}
