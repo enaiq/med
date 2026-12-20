@@ -1,0 +1,278 @@
+{
+  "taipei": {
+    "control_exact_DOR_synthetic": 36,
+    "journal_endpoints": {
+      "MCI": {
+        "threshold": 24,
+        "auc": ".85",
+        "printed_metrics": [
+          ".79",
+          ".91",
+          ".99",
+          ".96"
+        ],
+        "dor_from_sens_spec": 38.03703703703704,
+        "dor_from_ppv_npv": 2376.0,
+        "dor_range_sens_spec": [
+          34.782129742962056,
+          41.74605451936872
+        ],
+        "dor_range_ppv_npv": [
+          1393.5925925925926,
+          5486.714285714285
+        ],
+        "dor_ranges_overlap": false,
+        "implied_prevalence_from_ppv": 0.9185567010309278,
+        "implied_prevalence_from_npv": 0.15294117647058825,
+        "implied_prevalence_bands": [
+          [
+            0.8753267119707266,
+            0.9601320467242255
+          ],
+          [
+            0.1324482542337445,
+            0.1737708377294788
+          ]
+        ]
+      },
+      "dementia": {
+        "threshold": 22,
+        "auc": ".78",
+        "printed_metrics": [
+          ".76",
+          ".81",
+          ".83",
+          ".91"
+        ],
+        "dor_from_sens_spec": 13.5,
+        "dor_from_ppv_npv": 49.36601307189542,
+        "dor_range_sens_spec": [
+          12.72161172161172,
+          14.341000575043129
+        ],
+        "dor_range_ppv_npv": [
+          44.909774436090224,
+          54.475935828877006
+        ],
+        "dor_ranges_overlap": false,
+        "implied_prevalence_from_ppv": 0.5496688741721855,
+        "implied_prevalence_from_npv": 0.25025746652935116,
+        "implied_prevalence_bands": [
+          [
+            0.5327225130890052,
+            0.566544885177453
+          ],
+          [
+            0.23385167464114834,
+            0.2668907273354016
+          ]
+        ]
+      }
+    },
+    "thesis_endpoints": {
+      "MCI": {
+        "threshold": 25,
+        "auc": ".82",
+        "printed_metrics": [
+          ".85",
+          ".78",
+          ".98",
+          ".91"
+        ],
+        "dor_from_sens_spec": 20.09090909090909,
+        "dor_from_ppv_npv": 495.44444444444446,
+        "dor_range_sens_spec": [
+          18.77777777777778,
+          21.52927024859663
+        ],
+        "dor_range_ppv_npv": [
+          371.5263157894737,
+          706.8823529411765
+        ],
+        "dor_ranges_overlap": false,
+        "implied_prevalence_from_ppv": 0.9269131556319863,
+        "implied_prevalence_from_npv": 0.33962264150943394,
+        "implied_prevalence_bands": [
+          [
+            0.9074675324675324,
+            0.9459026888604354
+          ],
+          [
+            0.31716417910447764,
+            0.3623663751214772
+          ]
+        ]
+      },
+      "dementia": {
+        "threshold": 22,
+        "auc": ".78",
+        "printed_metrics": [
+          ".76",
+          ".81",
+          ".83",
+          ".91"
+        ],
+        "dor_from_sens_spec": 13.5,
+        "dor_from_ppv_npv": 49.36601307189542,
+        "dor_range_sens_spec": [
+          12.72161172161172,
+          14.341000575043129
+        ],
+        "dor_range_ppv_npv": [
+          44.909774436090224,
+          54.475935828877006
+        ],
+        "dor_ranges_overlap": false,
+        "implied_prevalence_from_ppv": 0.5496688741721855,
+        "implied_prevalence_from_npv": 0.25025746652935116,
+        "implied_prevalence_bands": [
+          [
+            0.5327225130890052,
+            0.566544885177453
+          ],
+          [
+            0.23385167464114834,
+            0.2668907273354016
+          ]
+        ]
+      }
+    },
+    "same_printed_columns_by_endpoint": {
+      "MCI": [],
+      "dementia": [
+        "threshold",
+        "auc",
+        "metrics"
+      ]
+    },
+    "same_dementia_threshold_auc_and_4_metrics": true
+  },
+  "changzhou": {
+    "confirm_public_screened_and_complete": [
+      252,
+      235
+    ],
+    "partitions": {
+      "sex": {
+        "n": 235,
+        "weighted_grand_mean": 22.62595744680851,
+        "grand_mean_rounding_bounds": [
+          22.57595744680851,
+          22.67595744680851
+        ],
+        "exact_mean_bounds_as_fractions": [
+          "106107/4700",
+          "106577/4700"
+        ],
+        "F_degrees_of_freedom": [
+          1,
+          233
+        ],
+        "ordinary_ANOVA_F": 19.997970376530347,
+        "ordinary_ANOVA_p": 1.2114955396960207e-05,
+        "ANOVA_F_outer_bounds": [
+          18.058762464873045,
+          22.086118734886924
+        ],
+        "ANOVA_p_outer_bounds": [
+          4.460001371190712e-06,
+          3.099076577230848e-05
+        ],
+        "printed_F": "3.843",
+        "printed_p": ".158",
+        "printed_F_can_match_group_moments_after_rounded_input": false,
+        "p_if_using_the_printed_F_and_df": 0.05114580306000895,
+        "p_bounds_if_using_printed_F_and_df": [
+          0.05113081418143631,
+          0.05116079661662469
+        ],
+        "printed_p_can_match_printed_F_and_df_after_rounding": false
+      },
+      "age": {
+        "n": 235,
+        "weighted_grand_mean": 23.20255319148936,
+        "grand_mean_rounding_bounds": [
+          23.15255319148936,
+          23.252553191489362
+        ],
+        "exact_mean_bounds_as_fractions": [
+          "108817/4700",
+          "109287/4700"
+        ],
+        "F_degrees_of_freedom": [
+          6,
+          228
+        ],
+        "ordinary_ANOVA_F": 2.6959093460146466,
+        "ordinary_ANOVA_p": 0.015082150876612958,
+        "ANOVA_F_outer_bounds": [
+          2.376229345536036,
+          3.0485066910659775
+        ],
+        "ANOVA_p_outer_bounds": [
+          0.006895817822746063,
+          0.03020310361240956
+        ],
+        "printed_F": "2.597",
+        "printed_p": ".019",
+        "printed_F_can_match_group_moments_after_rounded_input": true,
+        "p_if_using_the_printed_F_and_df": 0.018729973901516216,
+        "p_bounds_if_using_printed_F_and_df": [
+          0.018709544570221955,
+          0.01875042481621857
+        ],
+        "printed_p_can_match_printed_F_and_df_after_rounding": true
+      },
+      "education": {
+        "n": 235,
+        "weighted_grand_mean": 23.197021276595745,
+        "grand_mean_rounding_bounds": [
+          23.147021276595744,
+          23.247021276595746
+        ],
+        "exact_mean_bounds_as_fractions": [
+          "108791/4700",
+          "109261/4700"
+        ],
+        "F_degrees_of_freedom": [
+          4,
+          230
+        ],
+        "ordinary_ANOVA_F": 1.4513918005032727,
+        "ordinary_ANOVA_p": 0.21793799363218957,
+        "ANOVA_F_outer_bounds": [
+          1.2027142842375238,
+          1.736583206182407
+        ],
+        "ANOVA_p_outer_bounds": [
+          0.14274712741591508,
+          0.31042160730491164
+        ],
+        "printed_F": "1.387",
+        "printed_p": ".239",
+        "printed_F_can_match_group_moments_after_rounded_input": true,
+        "p_if_using_the_printed_F_and_df": 0.23921313088224871,
+        "p_bounds_if_using_printed_F_and_df": [
+          0.2390411050321115,
+          0.2393852656484955
+        ],
+        "printed_p_can_match_printed_F_and_df_after_rounding": true
+      }
+    },
+    "age_and_education_grand_mean_common_band": [
+      23.15255319148936,
+      23.247021276595746
+    ],
+    "sex_vs_age_education_grand_mean_minimum_gap": 0.4765957446808511,
+    "sex_vs_age_education_sum_units_minimum_gap": 112.0,
+    "printed_adjusted_education_star_meets_printed_footnote": false
+  },
+  "huzhou_only_conditional_cfa_denominator": {
+    "complete_nominal_sample_standard_unscaled_RMSEA": 0.009318515648619012,
+    "CFA_sample_size_point_inversion": 159.16326530612244,
+    "CFA_n_range_if_same_unscaled_model_N_minus_1_and_assuming_3dp_rounding": [
+      147,
+      173
+    ]
+  }
+}

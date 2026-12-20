@@ -1,0 +1,191 @@
+{
+  "metric_order": [
+    "Se",
+    "Sp",
+    "PPV",
+    "NPV"
+  ],
+  "chen_journal": {
+    "doi": "10.1111/jocn.12941",
+    "reported_n": 130,
+    "thresholds": {
+      "MCI": {
+        "threshold": 24,
+        "auc": ".85",
+        "metrics": [
+          ".79",
+          ".91",
+          ".99",
+          ".96"
+        ]
+      },
+      "dementia": {
+        "threshold": 22,
+        "auc": ".78",
+        "metrics": [
+          ".76",
+          ".81",
+          ".83",
+          ".91"
+        ]
+      }
+    }
+  },
+  "chen_thesis": {
+    "record": "U0007-2307201316052900",
+    "year": 2013,
+    "reported_n": 192,
+    "clinical": 142,
+    "community": 50,
+    "thresholds": {
+      "MCI": {
+        "threshold": 25,
+        "auc": ".82",
+        "metrics": [
+          ".85",
+          ".78",
+          ".98",
+          ".91"
+        ]
+      },
+      "dementia": {
+        "threshold": 22,
+        "auc": ".78",
+        "metrics": [
+          ".76",
+          ".81",
+          ".83",
+          ".91"
+        ]
+      }
+    }
+  },
+  "wang_stroke": {
+    "doi": "10.1111/psyg.13224",
+    "screened": 252,
+    "analysed": 235,
+    "collect_window": [
+      "2018-01",
+      "2020-06"
+    ],
+    "total_partitions": {
+      "sex": {
+        "reported_f": "3.843",
+        "reported_p": ".158",
+        "groups": [
+          {
+            "label": "男",
+            "n": 156,
+            "mean": "23.5",
+            "sd": "4.0"
+          },
+          {
+            "label": "女",
+            "n": 79,
+            "mean": "20.9",
+            "sd": "4.6"
+          }
+        ]
+      },
+      "age": {
+        "reported_f": "2.597",
+        "reported_p": ".019",
+        "groups": [
+          {
+            "label": "≤30",
+            "n": 5,
+            "mean": "24.2",
+            "sd": "3.5"
+          },
+          {
+            "label": "31–40",
+            "n": 6,
+            "mean": "24.8",
+            "sd": "3.3"
+          },
+          {
+            "label": "41–50",
+            "n": 30,
+            "mean": "21.8",
+            "sd": "4.1"
+          },
+          {
+            "label": "51–60",
+            "n": 49,
+            "mean": "24.5",
+            "sd": "4.2"
+          },
+          {
+            "label": "61–70",
+            "n": 81,
+            "mean": "23.7",
+            "sd": "3.9"
+          },
+          {
+            "label": "71–80",
+            "n": 54,
+            "mean": "21.9",
+            "sd": "4.4"
+          },
+          {
+            "label": "≥81",
+            "n": 10,
+            "mean": "22.6",
+            "sd": "5.0"
+          }
+        ]
+      },
+      "education": {
+        "reported_f": "1.387",
+        "reported_p": ".239",
+        "groups": [
+          {
+            "label": "文盲／半文盲",
+            "n": 25,
+            "mean": "22.0",
+            "sd": "3.7"
+          },
+          {
+            "label": "小学",
+            "n": 39,
+            "mean": "22.3",
+            "sd": "4.0"
+          },
+          {
+            "label": "初中",
+            "n": 99,
+            "mean": "23.6",
+            "sd": "4.2"
+          },
+          {
+            "label": "高中／技校",
+            "n": 41,
+            "mean": "23.2",
+            "sd": "4.8"
+          },
+          {
+            "label": "专科／本科及以上",
+            "n": 31,
+            "mean": "24.0",
+            "sd": "4.1"
+          }
+        ]
+      }
+    },
+    "unadjusted_statistic_role": "one_way_analysis_of_variance_on_RUDAS_total",
+    "adjusted_education_p": ".080",
+    "adjusted_education_star": true,
+    "star_footnote_cutoff": ".05",
+    "cited_chen_number": 16
+  },
+  "huzhou_validation": {
+    "doi": "10.3760/cma.j.cn113661-20200815-00366",
+    "registry": "ChiCTR1900020777",
+    "abstract_n": 358,
+    "abstract_all_included_population": "dementia",
+    "reported_chi_square_over_df": "1.031",
+    "reported_rmsea": ".014",
+    "registry_plan": "case screening diagnostic accuracy of RUDAS and MMSE",
+    "registry_reference_label": "MMSE"
+  }
+}
