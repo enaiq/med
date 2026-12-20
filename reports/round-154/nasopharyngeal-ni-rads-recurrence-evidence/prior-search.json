@@ -1,0 +1,64 @@
+{
+  "checked_utc": "2026-12-20",
+  "pinned": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "3d6eab5705b4b25541af518b27505b6a78304aeaf295961a183f81a65f592969",
+    "tree_items": 7114,
+    "truncated": false
+  },
+  "close_old_reports_read": [
+    {
+      "path": "reports/round-109/head-neck-postoperative-provenance/report-zh.md",
+      "sha": "bcfa7cfeab863ee209e78140836a20849bdbef02cbfa53458a0542d43e26f0dc"
+    },
+    {
+      "path": "reports/round-12/pro-npc-001/report-zh.md",
+      "sha": "6c4ee0a55fce51d85bbc43904a743d93119288423d5493ccc7c9fcd0a2fa6a9f"
+    },
+    {
+      "path": "reports/round-122/npc-adjuvant-arm-provenance/report-zh.md",
+      "sha": "beb74c0df48373869742c5ccad9fb65c8a7caf05c0215ad89b941fc015476c0d"
+    },
+    {
+      "path": "reports/round-134/hpv-ctdna-surveillance-evidence/report-zh.md",
+      "sha": "9553dc4cb41ba1cad01fad1bbd74258cc7fa564da0d69619530990f0d1ba21fe"
+    },
+    {
+      "path": "reports/round-149/npc-metastasis-stage-and-metrics/report-zh.md",
+      "sha": "7c5577aef9b148ec3043fb0c9044e37bef709f7fd544838e6be31fe958f21dcd"
+    },
+    {
+      "path": "reports/round-38/npc-forest-and-covariate-audit/report-zh.md",
+      "sha": "5c29051b3572de323c92629384571b46000c5a943142f2b0c550233772c4a01c"
+    },
+    {
+      "path": "reports/round-50/npc-proteomic-subtype-survival-audit/report-zh.md",
+      "sha": "5b75e8caeb4a61d5ebe093538b473134e56a192be5bacbdcfe65f59eab118ea5"
+    }
+  ],
+  "overlap": "R149鼻咽远处转移模型在同一期刊的另一 DOI；R12为整群首次筛查，R38/R50为鼻咽分子和生存，R122为辅助治疗随机，R134为口咽循环标志物，R109是广义头颈术后临床证据。实读这些与本次鼻咽治疗后局部MRI三个精确 DOI 的相关范围，未复用其中结果。",
+  "checks": [
+    {
+      "query": "(\"10.12015/issn.1674-8034.2024.03.027\" OR \"10.3760/cma.j.cn112149-20220602-00484\" OR \"10.1097/MD.0000000000011929\") (site:pubpeer.com OR site:blacklight.science OR site:metascienceobservatory.org OR site:retractionwatch.com)",
+      "observation": "公开索引未返回可核对的同格披露；不是各平台后台全量"
+    },
+    {
+      "query": "\"10.1097/MD.0000000000011929\" \"negative predictive value\" \"correction\" OR \"erratum\" OR \"corrigendum\" OR \"Evidence Guide\"",
+      "observation": "正式著录与原表可定位，未见公开指明同一 NPV 分母的更正或披露"
+    },
+    {
+      "query": "\"Diagnostic value of diffusion-weighted magnetic resonance imaging\" \"0.9268\" \"correction\" OR \"PubPeer\" OR \"Retraction Watch\" OR Blacklight",
+      "observation": "以完整 PMID、DOI 和正式表2为准，相关索引摘要不是更正证据"
+    },
+    {
+      "query": "\"10.3760/cma.j.cn112149-20220602-00484\" 33 37 70 DWI NI-RADS 王志龙 中山 方法",
+      "observation": "出版方正式目录结构式摘要可用；独立 DOI 落地当时不可读，已停止追加检查，未用替代获取正文。"
+    },
+    {
+      "query": "\"NI-RADS MRI\" \"nasopharyngeal\" DWI diagnostic 2021 2022 ACR published before 2024 validation Asia",
+      "observation": "正式的Ashour早期开发、Krieger早期CT/PET和Falzone近期MRI一致性属于已刊的正对照，与本轮新逐格定位分列。"
+    }
+  ],
+  "boundaries": "使用公开整组统计、正式出版页面与纯离线程序；已有版本限制保持停止。"
+}

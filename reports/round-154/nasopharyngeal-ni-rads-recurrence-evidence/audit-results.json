@@ -1,0 +1,259 @@
+{
+  "Krieger2017": {
+    "2a_event_counts_matching_printed_18_4_pct": [],
+    "2a_possible_event_count_min_max": [
+      0,
+      7
+    ],
+    "2a_possible_rate_pct_min_max": [
+      0.0,
+      25.9259259259259
+    ],
+    "category_2a_n": 27,
+    "category_all_n_events": [
+      38,
+      7
+    ],
+    "category_all_rate_pct": 18.4210526315789
+  },
+  "Wang2018": {
+    "clivus_table3": {
+      "dwi": {
+        "binary_AUC": 0.9356060606061,
+        "input_TP_FN_TN_FP": [
+          21,
+          1,
+          44,
+          4
+        ],
+        "metrics": {
+          "NPV": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".9778",
+            "recomputed": 0.9777777777778
+          },
+          "PPV": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".8400",
+            "recomputed": 0.84
+          },
+          "Se": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".9545",
+            "recomputed": 0.9545454545455
+          },
+          "Sp": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".9167",
+            "recomputed": 0.9166666666667
+          }
+        },
+        "predicted_pos_neg": [
+          25,
+          45
+        ],
+        "published_AUC": ".984"
+      },
+      "routine": {
+        "binary_AUC": 0.5577651515152,
+        "input_TP_FN_TN_FP": [
+          14,
+          8,
+          23,
+          25
+        ],
+        "metrics": {
+          "NPV": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".7419",
+            "recomputed": 0.741935483871
+          },
+          "PPV": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".3590",
+            "recomputed": 0.3589743589744
+          },
+          "Se": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".6363",
+            "recomputed": 0.6363636363636
+          },
+          "Sp": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".4791",
+            "recomputed": 0.4791666666667
+          }
+        },
+        "predicted_pos_neg": [
+          39,
+          31
+        ],
+        "published_AUC": ".558"
+      }
+    },
+    "local_original_value_source_fingerprint": {
+      "count_based_DWI_NPV_fraction": [
+        48,
+        53
+      ],
+      "count_based_delta_dwi_minus_routine_pp": 13.0150173276858,
+      "printed_delta_dwi_minus_routine_pp": -2.11,
+      "tn_over_predicted_negative": [
+        38,
+        49
+      ],
+      "tn_over_predicted_positive": [
+        38,
+        41
+      ]
+    },
+    "local_table2": {
+      "dwi": {
+        "binary_AUC": 0.9064856711916,
+        "input_TP_FN_TN_FP": [
+          34,
+          5,
+          48,
+          3
+        ],
+        "metrics": {
+          "NPV": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".9057",
+            "recomputed": 0.9056603773585
+          },
+          "PPV": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".9189",
+            "recomputed": 0.9189189189189
+          },
+          "Se": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".8717",
+            "recomputed": 0.8717948717949
+          },
+          "Sp": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".9411",
+            "recomputed": 0.9411764705882
+          }
+        },
+        "predicted_pos_neg": [
+          37,
+          53
+        ],
+        "published_AUC": ".967"
+      },
+      "routine": {
+        "binary_AUC": 0.7315233785822,
+        "input_TP_FN_TN_FP": [
+          28,
+          11,
+          38,
+          13
+        ],
+        "metrics": {
+          "NPV": {
+            "agreement_by_nearest_or_truncation": false,
+            "printed": ".9268",
+            "recomputed": 0.7755102040816
+          },
+          "PPV": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".6829",
+            "recomputed": 0.6829268292683
+          },
+          "Se": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".7179",
+            "recomputed": 0.7179487179487
+          },
+          "Sp": {
+            "agreement_by_nearest_or_truncation": true,
+            "printed": ".7451",
+            "recomputed": 0.7450980392157
+          }
+        },
+        "predicted_pos_neg": [
+          41,
+          49
+        ],
+        "published_AUC": ".732"
+      }
+    }
+  },
+  "Wang2023_public_abstract": {
+    "base": {
+      "AUC_if_only_this_threshold": 0.9123669123669,
+      "discrete_threshold_TP_FN_TN_FP": [
+        29,
+        4,
+        35,
+        2
+      ],
+      "published_ROC_AUC": "0.932"
+    },
+    "with_dwi": {
+      "AUC_if_only_this_threshold": 0.9561834561835,
+      "discrete_threshold_TP_FN_TN_FP": [
+        31,
+        2,
+        36,
+        1
+      ],
+      "published_ROC_AUC": "0.991"
+    }
+  },
+  "Wang2024": {
+    "among_seven_reclassifications_followup_only_reference_count_bounds": [
+      4,
+      7
+    ],
+    "base_then_dwi_TP_FN_TN_FP": [
+      [
+        21,
+        0,
+        20,
+        9
+      ],
+      [
+        21,
+        0,
+        27,
+        2
+      ]
+    ],
+    "binary_AUCs": [
+      0.8448275862069,
+      0.9655172413793
+    ],
+    "if_excluded_treated_as_no_dwi_diagnosis_successful_exam_yield": 0.6,
+    "n_positive_negative": [
+      21,
+      29
+    ],
+    "negative_NPV_lower_with_all_successes": [
+      0.8315665290169,
+      0.8722971323846
+    ],
+    "negative_pathology_and_followup_only_counts": [
+      3,
+      26
+    ],
+    "paired_binary_DeLong_SE_change_Z_two_sided_P": [
+      0.0404346186192,
+      2.9848100289785,
+      0.0028375448888
+    ],
+    "paired_classification_exact_McNemar_P_among_reference_negative": 0.015625,
+    "positive_n_Clopper_Pearson_lower_with_all_successes": 0.8389023847809,
+    "selected_sample_PPV": [
+      0.7,
+      0.9130434782609
+    ],
+    "selection_who_completed_DWI_eligible_mucosal_recurrence": [
+      21,
+      35
+    ]
+  }
+}
