@@ -6,6 +6,7 @@
 | --- | --- |
 | [鼻咽癌放疗后 MRI：阴性预测与 NI-RADS 分组](nasopharyngeal-ni-rads-recurrence-evidence/report-zh.md) | 常规 MRI 四格复得 NPV 77.55%；另核阴性参照与 NI-RADS 2/2a 分母。 |
 | [晚期黑色素瘤 C-144-01：安全性与靶病灶指标](lifileucel-melanoma-evidence-lineage/report-zh.md) | 30日安全表述的量词与原刊不同；79.3% 是靶病灶直径缩小。 |
+| [中文 MBT：ROC 门槛与病组分母](mbt-roc-threshold-and-denominators/report-zh.md) | 同一经验 ROC 点的双指标门槛高于正文所述最大值；另核两项分母和方向。 |
 
 ## 证据边界
 

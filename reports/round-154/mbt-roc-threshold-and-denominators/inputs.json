@@ -1,0 +1,347 @@
+{
+  "sources_for_inputs": {
+    "group_maxima": [
+      "CN_MBT19",
+      "NLM_MBT19"
+    ],
+    "cutoffs": [
+      "CN_MBT19"
+    ],
+    "table4": [
+      "CN_MBT19"
+    ],
+    "table3": [
+      "CN_MBT19"
+    ],
+    "norm_consensus": [
+      "CN_NORM19",
+      "CN_NORM_NLM"
+    ]
+  },
+  "group_maxima": {
+    "ad": 26,
+    "amci": 67,
+    "sci": 30,
+    "nc": 41
+  },
+  "cutoffs": {
+    "TDPR": {
+      "comparison": "mci_vs_nc",
+      "at_most": 25,
+      "se": ".896",
+      "sp": ".707",
+      "ppv": ".833",
+      "npv": ".806",
+      "youden": ".603"
+    },
+    "TPR": {
+      "comparison": "mci_vs_ad",
+      "at_most": 14,
+      "se": ".808",
+      "sp": ".773",
+      "ppv": ".583",
+      "npv": ".911",
+      "youden": ".580"
+    }
+  },
+  "abstract_dual_rate": ".80",
+  "table4": {
+    "FR": {
+      "mci_vs_nc": {
+        "auc": ".839",
+        "sp": ".781",
+        "se": ".821"
+      },
+      "mci_vs_sci": {
+        "auc": ".815",
+        "sp": ".931",
+        "se": ".597"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".829",
+        "sp": ".743",
+        "se": ".821"
+      },
+      "mci_vs_ad": {
+        "auc": ".823",
+        "sp": ".761",
+        "se": ".808"
+      }
+    },
+    "PFR": {
+      "mci_vs_nc": {
+        "auc": ".851",
+        "sp": ".756",
+        "se": ".791"
+      },
+      "mci_vs_sci": {
+        "auc": ".818",
+        "sp": ".793",
+        "se": ".702"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".837",
+        "sp": ".714",
+        "se": ".791"
+      },
+      "mci_vs_ad": {
+        "auc": ".759",
+        "sp": ".642",
+        "se": ".808"
+      }
+    },
+    "TPR": {
+      "mci_vs_nc": {
+        "auc": ".863",
+        "sp": ".634",
+        "se": ".894"
+      },
+      "mci_vs_sci": {
+        "auc": ".839",
+        "sp": ".724",
+        "se": ".788"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".853",
+        "sp": ".729",
+        "se": ".788"
+      },
+      "mci_vs_ad": {
+        "auc": ".856",
+        "sp": ".773",
+        "se": ".808"
+      }
+    },
+    "PRP": {
+      "mci_vs_nc": {
+        "auc": ".854",
+        "sp": ".902",
+        "se": ".636"
+      },
+      "mci_vs_sci": {
+        "auc": ".842",
+        "sp": ".793",
+        "se": ".758"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".849",
+        "sp": ".786",
+        "se": ".758"
+      },
+      "mci_vs_ad": {
+        "auc": ".854",
+        "sp": ".697",
+        "se": ".923"
+      }
+    },
+    "TDFR": {
+      "mci_vs_nc": {
+        "auc": ".832",
+        "sp": ".878",
+        "se": ".612"
+      },
+      "mci_vs_sci": {
+        "auc": ".852",
+        "sp": ".679",
+        "se": ".866"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".840",
+        "sp": ".884",
+        "se": ".612"
+      },
+      "mci_vs_ad": {
+        "auc": ".803",
+        "sp": ".761",
+        "se": ".808"
+      }
+    },
+    "PDFR": {
+      "mci_vs_nc": {
+        "auc": ".865",
+        "sp": ".829",
+        "se": ".716"
+      },
+      "mci_vs_sci": {
+        "auc": ".855",
+        "sp": ".786",
+        "se": ".776"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".861",
+        "sp": ".768",
+        "se": ".776"
+      },
+      "mci_vs_ad": {
+        "auc": ".800",
+        "sp": ".731",
+        "se": ".808"
+      }
+    },
+    "TDPR": {
+      "mci_vs_nc": {
+        "auc": ".894",
+        "sp": ".707",
+        "se": ".896"
+      },
+      "mci_vs_sci": {
+        "auc": ".821",
+        "sp": ".643",
+        "se": ".896"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".864",
+        "sp": ".681",
+        "se": ".896"
+      },
+      "mci_vs_ad": {
+        "auc": ".850",
+        "sp": ".716",
+        "se": ".880"
+      }
+    },
+    "PDPR": {
+      "mci_vs_nc": {
+        "auc": ".883",
+        "sp": ".683",
+        "se": ".896"
+      },
+      "mci_vs_sci": {
+        "auc": ".824",
+        "sp": ".714",
+        "se": ".836"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".859",
+        "sp": ".667",
+        "se": ".896"
+      },
+      "mci_vs_ad": {
+        "auc": ".835",
+        "sp": ".746",
+        "se": ".880"
+      }
+    },
+    "SPI": {
+      "mci_vs_nc": {
+        "auc": ".780",
+        "sp": ".537",
+        "se": ".896"
+      },
+      "mci_vs_sci": {
+        "auc": ".778",
+        "sp": ".690",
+        "se": ".776"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".779",
+        "sp": ".629",
+        "se": ".806"
+      },
+      "mci_vs_ad": {
+        "auc": ".534",
+        "sp": ".955",
+        "se": ".208"
+      }
+    },
+    "IBI": {
+      "mci_vs_nc": {
+        "auc": ".837",
+        "sp": ".927",
+        "se": ".621"
+      },
+      "mci_vs_sci": {
+        "auc": ".836",
+        "sp": ".828",
+        "se": ".773"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".836",
+        "sp": ".929",
+        "se": ".621"
+      },
+      "mci_vs_ad": {
+        "auc": ".821",
+        "sp": ".712",
+        "se": ".846"
+      }
+    },
+    "DBI": {
+      "mci_vs_nc": {
+        "auc": ".867",
+        "sp": ".683",
+        "se": ".879"
+      },
+      "mci_vs_sci": {
+        "auc": ".822",
+        "sp": ".689",
+        "se": ".879"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".849",
+        "sp": ".681",
+        "se": ".879"
+      },
+      "mci_vs_ad": {
+        "auc": ".781",
+        "sp": ".636",
+        "se": ".875"
+      }
+    },
+    "BRR": {
+      "mci_vs_nc": {
+        "auc": ".665",
+        "sp": "1.00",
+        "se": ".403"
+      },
+      "mci_vs_sci": {
+        "auc": ".564",
+        "sp": ".929",
+        "se": ".403"
+      },
+      "mci_vs_nc_and_sci": {
+        "auc": ".624",
+        "sp": ".971",
+        "se": ".403"
+      },
+      "mci_vs_ad": {
+        "auc": ".595",
+        "sp": ".887",
+        "se": ".412"
+      }
+    }
+  },
+  "table3": {
+    "moca_all_p_below": ".05",
+    "spi_moca": {
+      "r": ".202",
+      "ci": [
+        "-.012",
+        ".432"
+      ]
+    },
+    "brr_moca": {
+      "r": ".227",
+      "ci": [
+        "-.021",
+        ".468"
+      ]
+    }
+  },
+  "norm_consensus": {
+    "expert_survey_criteria": {
+      "median_min": "7",
+      "iqr_max": "2",
+      "cv_exclusive_max": ".30"
+    },
+    "mbt_printed_survey": {
+      "mean": "4.9",
+      "sd": "1.954",
+      "median": "5",
+      "iqr": "2",
+      "cv": ".399"
+    },
+    "included_in_table3": true,
+    "direct_reference": 56
+  }
+}
