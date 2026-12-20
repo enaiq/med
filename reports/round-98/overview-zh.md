@@ -7,6 +7,7 @@
 | [ADMET 2：试验分母、淡漠评分与严重事件](admet2-apathy-adherence/report-zh.md) | 中文译刊把72/80名完整剂量自报者写成两臂样本；首报摘要17件严重事件，正文分臂合计27件。 |
 | [直肠癌 MRI 淋巴结模型：图版与验证](rectal-mri-node-validation/REPORT.md) | 同称验证集的图5C/6C分别有13和12根阳性柱；原刊 Dice 标准差 .743 超过普通 Dice 的理论上界。 |
 | [GlaS/CRAG：结直肠腺体分割重复图版](glas-crag/report-zh.md) | 国内原刊同一组28格图分别标为 GlaS 和 CRAG；逐格配准最低 .933，同列错行对照最高 .552。 |
+| [前列腺癌：三联治疗指南引文与分析人群](mhspc-phase3-lineage/report-zh.md) | 2025共识把 TITAN 的三项总生存数字列在 ARASENS；2026指南将 PEACE-1 全试验结果放入三联比较。 |
 
 ## 证据边界
 
