@@ -9,6 +9,7 @@
 | [胰腺癌术前血管侵犯：配对与合计](pdac-vascular-invasion-evidence/report-zh.md) | 317阴性动脉的普通精确配对P为.5000–.7266；另一研究同342条时总表与分表合计差两个判对。 |
 | [腹膜后畸胎瘤：引文与检查分母](retroperitoneal-teratoma-denominator-audit/report-zh.md) | 4%原引文的年龄和分母范围不同；两项检查的公开边际可组成正反两种配对方向。 |
 | [复发骨髓瘤：缓解计数和独立试验](relapsed-myeloma-response-count-lineage/report-zh.md) | BOSTON各99人复得两种缓解率；DREAMM-8的99／56为人数；STORM正文同段分类合计128。 |
+| [低肿瘤负荷滤泡性淋巴瘤：随机与终点](low-burden-fl-randomization-lineage/report-zh.md) | RESORT会刊289／384对应75.26%、刊71%；首报与长期摘要分别印随机289和299，国内共识并列不同随机设计。 |
 
 ## 证据边界
 
