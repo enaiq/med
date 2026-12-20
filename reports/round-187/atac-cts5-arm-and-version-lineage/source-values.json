@@ -1,0 +1,71 @@
+{
+  "ATAC2002": {
+    "reported_randomized": 9366,
+    "arms": {
+      "alone_anastrozole": 3125,
+      "alone_tamoxifen": 3116,
+      "combination": 3125
+    },
+    "CN16_label": "two agents used alone or in sequence",
+    "CN16_actual_citation": "ATAC2002"
+  },
+  "ATAC100mo": {
+    "monotherapy_itt": 6241
+  },
+  "TransATAC": {
+    "reported_RS": 1231,
+    "clinical_lymph_node_strata": {
+      "N0": 872,
+      "Nplus": 306,
+      "unknown": 53
+    },
+    "distant_recurrences": {
+      "N0": 72,
+      "Nplus": 74,
+      "unknown": 6
+    },
+    "abstract_multivariable_P": {
+      "N0": "<0.001",
+      "Nplus": "0.002"
+    },
+    "CN16_adjacent_HR_pairwise": {
+      "intermediate_vs_low": "1.8",
+      "ci": [
+        "1.0",
+        "3.2"
+      ],
+      "adjacent_p_lt": "0.001",
+      "rounding_decimal": "0.1"
+    },
+    "prior_2014_test_label": "log-rank",
+    "prior_2018_label": "overall difference across the three groups"
+  },
+  "CTS5": {
+    "train_atac_n": 4735,
+    "validation_big_n": 6711,
+    "initial_cutoffs": [
+      "4.35",
+      "5.02"
+    ],
+    "final_cutoffs": [
+      "3.13",
+      "3.86"
+    ],
+    "initial_development_and_validation_population": "postmenopausal",
+    "CN22_cutoffs": [
+      "4.35",
+      "5.02"
+    ],
+    "CN22_population_words": "premenopausal and postmenopausal",
+    "CN22_direct_reference": "Tajiri"
+  },
+  "Tajiri": {
+    "initial_postmenopausal_n": 560,
+    "included_postmenopausal_n": 383,
+    "method_cutoffs": [
+      "3.13",
+      "3.86"
+    ],
+    "only_postmenopausal": true
+  }
+}
