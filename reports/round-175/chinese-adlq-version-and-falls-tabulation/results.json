@@ -1,0 +1,469 @@
+{
+  "hong_kong_scale": {
+    "english_items": 28,
+    "final_items": 23,
+    "added_items_in_review_label": 5,
+    "admissible_denominators_yielding_gap": 23,
+    "unique_gap_fraction": "1/3",
+    "whole_percent_at_gap": 33,
+    "if_weighted_0_to_3_all_23_but_denominator_28_max_percent": 82.142857143,
+    "factor_variance_sum_percent": 85.38
+  },
+  "beijing": {
+    "htn_denominators": [
+      [
+        485
+      ],
+      [
+        78
+      ]
+    ],
+    "nominal_matches": [
+      "Male",
+      "WidDiv",
+      "Care",
+      "Smoking",
+      "BMI",
+      "Hypertension",
+      "Cognitive impairment",
+      "Polypharmacy"
+    ],
+    "ordinal_trend_matches": [
+      "Education",
+      "Income"
+    ],
+    "combined_matches": 10,
+    "adl_comparisons": [
+      {
+        "row": "ADL",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.0552",
+        "pearson_chi_square": 5.757155728,
+        "pearson_p": 0.016421634,
+        "finite_nominal_p": 0.016516485,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.022878929,
+        "fisher_probability_ordering_p": 0.018620885
+      },
+      {
+        "row": "IADL",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.3485",
+        "pearson_chi_square": 0.00000878,
+        "pearson_p": 0.997635849,
+        "finite_nominal_p": 0.997637927,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 1,
+        "fisher_probability_ordering_p": 1
+      }
+    ],
+    "fixed_margin_sensitivity": [
+      {
+        "row": "ADL",
+        "variable_positive_total": 213,
+        "candidates": [
+          {
+            "fall_margin": 81,
+            "tested_tables": 82,
+            "compatible": 0,
+            "closest_p": 0.057183477
+          },
+          {
+            "fall_margin": 96,
+            "tested_tables": 97,
+            "compatible": 0,
+            "closest_p": 0.062399678
+          }
+        ]
+      },
+      {
+        "row": "IADL",
+        "variable_positive_total": 309,
+        "candidates": [
+          {
+            "fall_margin": 81,
+            "tested_tables": 82,
+            "compatible": 0,
+            "closest_p": 0.337256469
+          },
+          {
+            "fall_margin": 96,
+            "tested_tables": 97,
+            "compatible": 0,
+            "closest_p": 0.353372756
+          }
+        ]
+      }
+    ],
+    "positive_control_cognition_followup_crude_or": {
+      "point": 2.136963696,
+      "ci": [
+        1.226984229,
+        3.721819508
+      ]
+    },
+    "table_1_all_categorical_rows": [
+      {
+        "row": "Male",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.5683",
+        "pearson_chi_square": 0.326173676,
+        "pearson_p": 0.5679209,
+        "finite_nominal_p": 0.568261267,
+        "finite_nominal_matches": true,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.654203714,
+        "fisher_probability_ordering_p": 0.623053567
+      },
+      {
+        "row": "Education",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 3,
+        "printed": "0.6620",
+        "pearson_chi_square": 6.477674601,
+        "pearson_p": 0.090547133,
+        "finite_nominal_p": 0.091001454,
+        "finite_nominal_matches": false,
+        "linear_trend_p": 0.66196937,
+        "linear_trend_matches": true
+      },
+      {
+        "row": "WidDiv",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.9645",
+        "pearson_chi_square": 0.001978808,
+        "pearson_p": 0.964518768,
+        "finite_nominal_p": 0.964549939,
+        "finite_nominal_matches": true,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 1,
+        "fisher_probability_ordering_p": 1
+      },
+      {
+        "row": "Care",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.3701",
+        "pearson_chi_square": 0.804778846,
+        "pearson_p": 0.369668403,
+        "finite_nominal_p": 0.370089348,
+        "finite_nominal_matches": true,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.448764905,
+        "fisher_probability_ordering_p": 0.40227039
+      },
+      {
+        "row": "Income",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 3,
+        "printed": "0.6098",
+        "pearson_chi_square": 0.919011254,
+        "pearson_p": 0.8208377,
+        "finite_nominal_p": 0.821227825,
+        "finite_nominal_matches": false,
+        "linear_trend_p": 0.6097887,
+        "linear_trend_matches": true
+      },
+      {
+        "row": "Smoking",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 2,
+        "printed": "0.8326",
+        "pearson_chi_square": 0.367047791,
+        "pearson_p": 0.832331987,
+        "finite_nominal_p": 0.832600488,
+        "finite_nominal_matches": true,
+        "linear_trend_p": null,
+        "linear_trend_matches": null
+      },
+      {
+        "row": "BMI",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 3,
+        "printed": "0.7992",
+        "pearson_chi_square": 1.010168965,
+        "pearson_p": 0.798791386,
+        "finite_nominal_p": 0.799220957,
+        "finite_nominal_matches": true,
+        "linear_trend_p": null,
+        "linear_trend_matches": null
+      },
+      {
+        "row": "Low grip strength",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.5396",
+        "pearson_chi_square": 0.155422773,
+        "pearson_p": 0.693406108,
+        "finite_nominal_p": 0.693661982,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.786195651,
+        "fisher_probability_ordering_p": 0.714163381
+      },
+      {
+        "row": "Low gait speed",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.1737",
+        "pearson_chi_square": 0.394296219,
+        "pearson_p": 0.530049727,
+        "finite_nominal_p": 0.530411433,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.627102527,
+        "fisher_probability_ordering_p": 0.569793873
+      },
+      {
+        "row": "ADL",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.0552",
+        "pearson_chi_square": 5.757155728,
+        "pearson_p": 0.016421634,
+        "finite_nominal_p": 0.016516485,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.022878929,
+        "fisher_probability_ordering_p": 0.018620885
+      },
+      {
+        "row": "IADL",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.3485",
+        "pearson_chi_square": 0.00000878,
+        "pearson_p": 0.997635849,
+        "finite_nominal_p": 0.997637927,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 1,
+        "fisher_probability_ordering_p": 1
+      },
+      {
+        "row": "Anxiety",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.5983",
+        "pearson_chi_square": 0.922515818,
+        "pearson_p": 0.336815266,
+        "finite_nominal_p": 0.337240209,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.444179411,
+        "fisher_probability_ordering_p": 0.33091792
+      },
+      {
+        "row": "Depression",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.0285",
+        "pearson_chi_square": 6.843971738,
+        "pearson_p": 0.008894088,
+        "finite_nominal_p": 0.008954177,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.015256547,
+        "fisher_probability_ordering_p": 0.01318637
+      },
+      {
+        "row": "Poor sleep",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.0034",
+        "pearson_chi_square": 7.624131756,
+        "pearson_p": 0.005759239,
+        "finite_nominal_p": 0.005802191,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.008367577,
+        "fisher_probability_ordering_p": 0.008684426
+      },
+      {
+        "row": "Malnutrition",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.6241",
+        "pearson_chi_square": 0.142968193,
+        "pearson_p": 0.705347877,
+        "finite_nominal_p": 0.705594816,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.845020933,
+        "fisher_probability_ordering_p": 0.715139884
+      },
+      {
+        "row": "Hypertension",
+        "n_no": 485,
+        "n_yes": 78,
+        "df": 1,
+        "printed": "0.8810",
+        "pearson_chi_square": 0.022444056,
+        "pearson_p": 0.880911834,
+        "finite_nominal_p": 0.881016855,
+        "finite_nominal_matches": true,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.987970696,
+        "fisher_probability_ordering_p": 0.893183437
+      },
+      {
+        "row": "CHD",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.2042",
+        "pearson_chi_square": 3.057127505,
+        "pearson_p": 0.080383657,
+        "finite_nominal_p": 0.080649964,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.103422282,
+        "fisher_probability_ordering_p": 0.092990557
+      },
+      {
+        "row": "Diabetes",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.7437",
+        "pearson_chi_square": 0.440967491,
+        "pearson_p": 0.506655858,
+        "finite_nominal_p": 0.507029556,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.594831848,
+        "fisher_probability_ordering_p": 0.510475581
+      },
+      {
+        "row": "Respiratory",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.7524",
+        "pearson_chi_square": 0.165978231,
+        "pearson_p": 0.683711099,
+        "finite_nominal_p": 0.683974128,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.798340549,
+        "fisher_probability_ordering_p": 0.651470728
+      },
+      {
+        "row": "Digestive",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.9209",
+        "pearson_chi_square": 0.018052678,
+        "pearson_p": 0.893117708,
+        "finite_nominal_p": 0.893211107,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.989009404,
+        "fisher_probability_ordering_p": 0.904547198
+      },
+      {
+        "row": "Kidney",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.4718",
+        "pearson_chi_square": 0.64242449,
+        "pearson_p": 0.422834216,
+        "finite_nominal_p": 0.423242086,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.540771655,
+        "fisher_probability_ordering_p": 0.568472283
+      },
+      {
+        "row": "Cognitive impairment",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.0064",
+        "pearson_chi_square": 7.44995698,
+        "pearson_p": 0.006343797,
+        "finite_nominal_p": 0.006390115,
+        "finite_nominal_matches": true,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.009207984,
+        "fisher_probability_ordering_p": 0.005879878
+      },
+      {
+        "row": "Comorbidity",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.3043",
+        "pearson_chi_square": 0.000203521,
+        "pearson_p": 0.988617707,
+        "finite_nominal_p": 0.988627712,
+        "finite_nominal_matches": false,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 1,
+        "fisher_probability_ordering_p": 1
+      },
+      {
+        "row": "Polypharmacy",
+        "n_no": 488,
+        "n_yes": 81,
+        "df": 1,
+        "printed": "0.5346",
+        "pearson_chi_square": 0.386252306,
+        "pearson_p": 0.534275956,
+        "finite_nominal_p": 0.534635395,
+        "finite_nominal_matches": true,
+        "linear_trend_p": null,
+        "linear_trend_matches": null,
+        "yates_p": 0.624808634,
+        "fisher_probability_ordering_p": 0.597395478
+      }
+    ]
+  },
+  "domestic_abstract_pair_delta": 3.42
+}
