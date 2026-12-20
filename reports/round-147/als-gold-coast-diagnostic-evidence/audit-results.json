@@ -1,0 +1,438 @@
+{
+  "TP_FN_FP_TN_audit_by_threshold": {
+    "broad_R_A_G": [
+      {
+        "TP_FN_FP_TN": [
+          989,
+          173,
+          16,
+          7
+        ],
+        "implied_se_pct": 85.11187607573,
+        "index_positive": 1005,
+        "printed_se_pct": "85.1",
+        "tp_compatible_with_print": [
+          989
+        ]
+      },
+      {
+        "TP_FN_FP_TN": [
+          992,
+          170,
+          16,
+          7
+        ],
+        "implied_se_pct": 85.37005163511,
+        "index_positive": 1008,
+        "printed_se_pct": "85.3",
+        "tp_compatible_with_print": [
+          991
+        ]
+      },
+      {
+        "TP_FN_FP_TN": [
+          1122,
+          40,
+          19,
+          4
+        ],
+        "implied_se_pct": 96.55765920826,
+        "index_positive": 1141,
+        "printed_se_pct": "96.6",
+        "tp_compatible_with_print": [
+          1122,
+          1123
+        ]
+      }
+    ],
+    "strict_R_A": [
+      {
+        "TP_FN_FP_TN": [
+          507,
+          655,
+          7,
+          16
+        ],
+        "implied_se_pct": 43.63166953528,
+        "index_positive": 514,
+        "printed_se_pct": "43.6",
+        "tp_compatible_with_print": [
+          507
+        ]
+      },
+      {
+        "TP_FN_FP_TN": [
+          644,
+          518,
+          8,
+          15
+        ],
+        "implied_se_pct": 55.42168674699,
+        "index_positive": 652,
+        "printed_se_pct": "55.4",
+        "tp_compatible_with_print": [
+          644
+        ]
+      }
+    ]
+  },
+  "external_publication_context_transcribed": {
+    "Quednow_2025": {
+      "analysis_thresholds": [
+        "GCC",
+        "rEEC_Possible_plus",
+        "Awaji_Possible_plus",
+        "rEEC_Probable_plus",
+        "Awaji_Probable_plus"
+      ],
+      "doi": "10.1016/j.clinph.2025.2111005",
+      "n_referral_participants": 9656,
+      "n_studies": 9,
+      "sensitivity_pct_approx": [
+        95,
+        84,
+        85,
+        59,
+        54
+      ],
+      "specificity_pct": [
+        66,
+        77,
+        82,
+        94,
+        94
+      ]
+    },
+    "Shrestha_2026": {
+      "doi": "10.1007/s00415-026-14046-y",
+      "includes_Shen_1185": true,
+      "n_participants": 3007,
+      "n_studies": 5,
+      "ordering": [
+        "GCC",
+        "rEEC",
+        "Awaji"
+      ],
+      "sensitivity_pct": [
+        96,
+        87,
+        87
+      ],
+      "source_already_disclosed_Shen_GCC_TN_FP": [
+        4,
+        19
+      ],
+      "specificity_95CI_pct": [
+        [
+          53,
+          81
+        ],
+        [
+          59,
+          83
+        ],
+        [
+          57,
+          83
+        ]
+      ],
+      "specificity_pct": [
+        68,
+        73,
+        72
+      ]
+    },
+    "public_reprint_guidance": {
+      "cited_reference_number_visible": 25,
+      "official_doi": "10.3760/cma.j.cn113694-20260320-00183",
+      "underlying_reference_identity": "not independently verified; formal full text authorization gate honored"
+    }
+  },
+  "other_rEEC_group_conditional_deductions": {
+    "GCC_FP_in_other_group": 3,
+    "GCC_TP_unique_if_printed_sensitivity_same_set": 146,
+    "GCC_positive_total": 149,
+    "rEEC_and_GCC_negative_agreement_among_nonALS": 4,
+    "reference_ALS_n": 173,
+    "true_negative_exact_mcnemar_P_given_same_other_set": 0.25,
+    "true_positive_exact_mcnemar_P_given_same_other_set": 1.208255463869e-29
+  },
+  "specificity_comparison_bounds": {
+    "EMG_broad_R_A_G": {
+      "n_nonALS": 20,
+      "pairwise": {
+        "0_1": {
+          "asymptotic_without_correction_p_bounds": [
+            1.0,
+            1.0
+          ],
+          "independent_pearson_reference": {
+            "X2": 0.0,
+            "df": 1,
+            "p": 1.0
+          },
+          "two_sided_exact_p_bounds": [
+            1,
+            1
+          ],
+          "unique_aggregate_overlap_count": 7
+        },
+        "0_2": {
+          "asymptotic_without_correction_p_bounds": [
+            0.08326451666355,
+            0.3173105078629
+          ],
+          "independent_pearson_reference": {
+            "X2": 1.290322580645,
+            "df": 1,
+            "p": 0.2559885116701
+          },
+          "two_sided_exact_p_bounds": [
+            0.25,
+            0.5078125
+          ],
+          "unique_aggregate_overlap_count": 4
+        },
+        "1_2": {
+          "asymptotic_without_correction_p_bounds": [
+            0.08326451666355,
+            0.3173105078629
+          ],
+          "independent_pearson_reference": {
+            "X2": 1.290322580645,
+            "df": 1,
+            "p": 0.2559885116701
+          },
+          "two_sided_exact_p_bounds": [
+            0.25,
+            0.5078125
+          ],
+          "unique_aggregate_overlap_count": 4
+        }
+      },
+      "printed_P": ".018",
+      "three_paired_Cochran_Q_reference": {
+        "Q_diff_df2_P_range": [
+          0.04978706836786,
+          0.548811636094
+        ],
+        "Q_range": [
+          1.2,
+          6.0
+        ],
+        "conditional_exchangeability_exact_P_range": [
+          0.1111111111111,
+          0.6835622392702
+        ],
+        "distinct_row_total_profiles": 24,
+        "tested_joint_histograms": 99
+      },
+      "true_negatives": [
+        6,
+        6,
+        3
+      ],
+      "unpaired_pearson_reference": {
+        "X2": 1.6,
+        "df": 2,
+        "p": 0.4493289641172
+      }
+    },
+    "EMG_strict_R_A": {
+      "n_nonALS": 20,
+      "pairwise": {
+        "0_1": {
+          "asymptotic_without_correction_p_bounds": [
+            0.3173105078629,
+            0.763024600553
+          ],
+          "independent_pearson_reference": {
+            "X2": 0.1253918495298,
+            "df": 1,
+            "p": 0.7232586094515
+          },
+          "two_sided_exact_p_bounds": [
+            1,
+            1
+          ],
+          "unique_aggregate_overlap_count": 6
+        }
+      },
+      "printed_P": "<.001",
+      "true_negatives": [
+        15,
+        14
+      ],
+      "unpaired_pearson_reference": {
+        "X2": 0.1253918495298,
+        "df": 1,
+        "p": 0.7232586094515
+      }
+    },
+    "total_broad_R_A_G": {
+      "n_nonALS": 23,
+      "pairwise": {
+        "0_1": {
+          "asymptotic_without_correction_p_bounds": [
+            1.0,
+            1.0
+          ],
+          "independent_pearson_reference": {
+            "X2": 0.0,
+            "df": 1,
+            "p": 1.0
+          },
+          "two_sided_exact_p_bounds": [
+            1,
+            1
+          ],
+          "unique_aggregate_overlap_count": 8
+        },
+        "0_2": {
+          "asymptotic_without_correction_p_bounds": [
+            0.08326451666355,
+            0.3657122962815
+          ],
+          "independent_pearson_reference": {
+            "X2": 1.075324675325,
+            "df": 1,
+            "p": 0.2997458174654
+          },
+          "two_sided_exact_p_bounds": [
+            0.25,
+            0.548828125
+          ],
+          "unique_aggregate_overlap_count": 5
+        },
+        "1_2": {
+          "asymptotic_without_correction_p_bounds": [
+            0.08326451666355,
+            0.3657122962815
+          ],
+          "independent_pearson_reference": {
+            "X2": 1.075324675325,
+            "df": 1,
+            "p": 0.2997458174654
+          },
+          "two_sided_exact_p_bounds": [
+            0.25,
+            0.548828125
+          ],
+          "unique_aggregate_overlap_count": 5
+        }
+      },
+      "printed_P": ".004",
+      "three_paired_Cochran_Q_reference": {
+        "Q_diff_df2_P_range": [
+          0.04978706836786,
+          0.6065306597126
+        ],
+        "Q_range": [
+          1.0,
+          6.0
+        ],
+        "conditional_exchangeability_exact_P_range": [
+          0.1111111111111,
+          0.7280235119418
+        ],
+        "distinct_row_total_profiles": 34,
+        "tested_joint_histograms": 186
+      },
+      "true_negatives": [
+        7,
+        7,
+        4
+      ],
+      "unpaired_pearson_reference": {
+        "X2": 1.352941176471,
+        "df": 2,
+        "p": 0.5084082114541
+      }
+    },
+    "total_strict_R_A": {
+      "n_nonALS": 23,
+      "pairwise": {
+        "0_1": {
+          "asymptotic_without_correction_p_bounds": [
+            0.3173105078629,
+            0.7962534147376
+          ],
+          "independent_pearson_reference": {
+            "X2": 0.0989247311828,
+            "df": 1,
+            "p": 0.753123834189
+          },
+          "two_sided_exact_p_bounds": [
+            1,
+            1
+          ],
+          "unique_aggregate_overlap_count": 8
+        }
+      },
+      "printed_P": "<.001",
+      "true_negatives": [
+        16,
+        15
+      ],
+      "unpaired_pearson_reference": {
+        "X2": 0.0989247311828,
+        "df": 1,
+        "p": 0.753123834189
+      }
+    },
+    "without_EMG_broad_R_G": {
+      "n_nonALS": 3,
+      "pairwise": {
+        "0_1": {
+          "asymptotic_without_correction_p_bounds": [
+            1.0,
+            1.0
+          ],
+          "independent_pearson_reference": {
+            "X2": 0.0,
+            "df": 1,
+            "p": 1.0
+          },
+          "two_sided_exact_p_bounds": [
+            1,
+            1
+          ],
+          "unique_aggregate_overlap_count": 2
+        }
+      },
+      "printed_P": ".333",
+      "true_negatives": [
+        1,
+        1
+      ],
+      "unpaired_pearson_reference": {
+        "X2": 0.0,
+        "df": 1,
+        "p": 1.0
+      }
+    }
+  },
+  "strict_R_A_sensitivity_McNemar_control": 1.147943701975e-41,
+  "strict_rEEC_positive_is_nested_in_Awaji_in_table2": true,
+  "without_EMG_table2_Awaji_row_vs_column": {
+    "difference_marginal_minus_row_sum": [
+      59,
+      0,
+      0,
+      0
+    ],
+    "printed_definite_subrow_size": 59,
+    "printed_total_line": [
+      59,
+      124,
+      85,
+      41
+    ],
+    "sum_subrows": [
+      0,
+      124,
+      85,
+      41
+    ]
+  }
+}
