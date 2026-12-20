@@ -1,0 +1,819 @@
+{
+  "title": "Gene expression profiling improves prognostication by nomogram in patients with soft-tissue sarcomas",
+  "doi": "10.1002/cac2.12268",
+  "pmcid": "PMC9198343",
+  "checked_utc": "2026-12-20",
+  "journal_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cac2.12268",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/35132812/",
+  "frozen_files": {
+    "PMC9198343.1.xml": {
+      "bytes": 38096,
+      "sha256": "66cb879d679787c66f2decacfaab7bcbfe25d84629cb9b609b42f13faf6cdb94",
+      "locator": "PMC开放出版XML；正文、Figure 1 图注及正式引证。",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9198343.1/PMC9198343.1.xml"
+    },
+    "CAC2-42-563-g001.jpg": {
+      "bytes": 81788,
+      "sha256": "d879d5b87aad8c79be5c43f0515ed3fa95f613ab153219f6e727d458f8a60939",
+      "locator": "图1原JPEG；按 C/E 与 D/F 分组评估，534×531。",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9198343.1/CAC2-42-563-g001.jpg"
+    },
+    "CAC2-42-563-s001.docx": {
+      "bytes": 949220,
+      "sha256": "c98cdcd93c894620bd1a995e1faedd0b7aa7998e104a549530310d22b78757a2",
+      "locator": "作者补件（六份汇总表及两幅附图）；方法、表S1–S6。",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9198343.1/CAC2-42-563-s001.docx"
+    },
+    "CAC2-42-563-s002.jpg": {
+      "bytes": 977813,
+      "sha256": "bb0264dc50b4e0f11f791ac7a20dadee11a0e50d044573542437c6bd118816b2",
+      "locator": "附图S2原JPEG：UPS（A/B）、平滑肌肉瘤（C/D）K–M及风险表，2048×2398。",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9198343.1/CAC2-42-563-s002.jpg"
+    }
+  },
+  "endpoints": {
+    "N": 227,
+    "MFS": 81,
+    "OS": 122,
+    "figure1_high_risk_start": [
+      34,
+      56
+    ],
+    "figure1_low_intermediate_risk_start": [
+      42,
+      95
+    ],
+    "ANATOMIC_TABLE1": [
+      141,
+      48,
+      35,
+      3
+    ],
+    "first_three_locations": [
+      "Lower limb",
+      "Trunk wall",
+      "Upper limb"
+    ],
+    "fourth_location": "Head and neck"
+  },
+  "cox_field_order": [
+    "supplement_table",
+    "zero_based_body_row_including_heading",
+    "endpoint",
+    "block",
+    "reference_label",
+    "contrast_label",
+    "reference_events",
+    "contrast_events",
+    "hazard_ratio",
+    "lower_95",
+    "upper_95",
+    "p_text"
+  ],
+  "cox_inputs": [
+    [
+      2,
+      3,
+      "MFS",
+      "SARCULATOR",
+      "High",
+      "Intermediate",
+      24,
+      30,
+      "2.33",
+      "1.36",
+      "3.88",
+      "0.002**"
+    ],
+    [
+      2,
+      4,
+      "MFS",
+      "SARCULATOR",
+      "High",
+      "Low",
+      24,
+      27,
+      "1.86",
+      "1.07",
+      "3.22",
+      "0.027*"
+    ],
+    [
+      2,
+      7,
+      "MFS",
+      "CINSARC",
+      "Low risk",
+      "High risk",
+      11,
+      70,
+      "4.57",
+      "2.41",
+      "8.64",
+      "< 0.001***"
+    ],
+    [
+      2,
+      10,
+      "MFS",
+      "In SARCULATOR high",
+      "CINSARC low risk",
+      "CINSARC high risk",
+      4,
+      20,
+      "2.48",
+      "1.16",
+      "5.31",
+      "0.019*"
+    ],
+    [
+      2,
+      13,
+      "MFS",
+      "In SARCULATOR intermediate",
+      "CINSARC low risk",
+      "CINSARC high risk",
+      4,
+      26,
+      "5.00",
+      "1.74",
+      "14.41",
+      "0.003**"
+    ],
+    [
+      2,
+      16,
+      "MFS",
+      "In SARCULATOR low",
+      "CINSARC low risk",
+      "CINSARC high risk",
+      3,
+      24,
+      "5.10",
+      "1.53",
+      "16.98",
+      "0.008*"
+    ],
+    [
+      2,
+      19,
+      "MFS",
+      "In SARCULATOR low + intermediate",
+      "CINSARC low risk",
+      "CINSARC high risk",
+      7,
+      50,
+      "3.14",
+      "1.79",
+      "5.50",
+      "< 0.001***"
+    ],
+    [
+      2,
+      22,
+      "MFS",
+      "CINSARCULATOR",
+      "SARC. high - CINSARC low risk",
+      "SARC. high - CINSARC high risk",
+      4,
+      20,
+      "3.53",
+      "1.21",
+      "10.30",
+      "0.021*"
+    ],
+    [
+      2,
+      23,
+      "MFS",
+      "CINSARCULATOR",
+      "SARC. high - CINSARC low risk",
+      "SARC. low-intermediate - CINSARC low risk",
+      4,
+      7,
+      "1.51",
+      "0.44",
+      "5.15",
+      "0.512"
+    ],
+    [
+      2,
+      24,
+      "MFS",
+      "CINSARCULATOR",
+      "SARC. high - CINSARC low risk",
+      "SARC. low-intermediate - CINSARC high risk",
+      4,
+      50,
+      "7.94",
+      "2.86",
+      "22.00",
+      "< 0.001***"
+    ],
+    [
+      2,
+      27,
+      "OS",
+      "SARCULATOR",
+      "High",
+      "Intermediate",
+      35,
+      37,
+      "2.05",
+      "1.29",
+      "3.26",
+      "0.002**"
+    ],
+    [
+      2,
+      28,
+      "OS",
+      "SARCULATOR",
+      "High",
+      "Low",
+      35,
+      50,
+      "2.43",
+      "1.57",
+      "3.75",
+      "< 0.001***"
+    ],
+    [
+      2,
+      31,
+      "OS",
+      "CINSARC",
+      "Low risk",
+      "High risk",
+      33,
+      89,
+      "1.97",
+      "1.32",
+      "2.95",
+      "< 0.001***"
+    ],
+    [
+      2,
+      34,
+      "OS",
+      "In SARCULATOR high",
+      "CINSARC low risk",
+      "CINSARC high risk",
+      12,
+      23,
+      "1.31",
+      "0.79",
+      "2.15",
+      "0.293"
+    ],
+    [
+      2,
+      37,
+      "OS",
+      "In SARCULATOR intermediate",
+      "CINSARC low risk",
+      "CINSARC high risk",
+      6,
+      31,
+      "4.56",
+      "1.86",
+      "11.15",
+      "< 0.001***"
+    ],
+    [
+      2,
+      40,
+      "OS",
+      "In SARCULATOR low",
+      "CINSARC low risk",
+      "CINSARC high risk",
+      15,
+      35,
+      "1.36",
+      "0.74",
+      "2.51",
+      "0.319"
+    ],
+    [
+      2,
+      43,
+      "OS",
+      "In SARCULATOR low + intermediate",
+      "CINSARC low risk",
+      "CINSARC high risk",
+      21,
+      66,
+      "1.74",
+      "1.22",
+      "2.47",
+      "0.002**"
+    ],
+    [
+      2,
+      46,
+      "OS",
+      "CINSARCULATOR",
+      "SARC. high - CINSARC low risk",
+      "SARC. high - CINSARC high risk",
+      12,
+      23,
+      "1.48",
+      "0.73",
+      "2.98",
+      "0.274"
+    ],
+    [
+      2,
+      47,
+      "OS",
+      "CINSARCULATOR",
+      "SARC. high - CINSARC low risk",
+      "SARC. low-intermediate - CINSARC low risk",
+      12,
+      21,
+      "1.68",
+      "0.82",
+      "3.42",
+      "0.155"
+    ],
+    [
+      2,
+      48,
+      "OS",
+      "CINSARCULATOR",
+      "SARC. high - CINSARC low risk",
+      "SARC. low-intermediate - CINSARC high risk",
+      12,
+      66,
+      "3.73",
+      "2.01",
+      "6.95",
+      "< 0.001***"
+    ],
+    [
+      3,
+      3,
+      "MFS",
+      "Sex",
+      "Female",
+      "Male",
+      37,
+      44,
+      "1.06",
+      "0.69",
+      "1.64",
+      "0.788"
+    ],
+    [
+      3,
+      6,
+      "MFS",
+      "Age",
+      "< median (64 years)",
+      "≥ median",
+      40,
+      41,
+      "1.33",
+      "0.86",
+      "2.05",
+      "0.206"
+    ],
+    [
+      3,
+      9,
+      "MFS",
+      "Size of tumor§",
+      "< median (90 mm)",
+      "≥ median",
+      37,
+      44,
+      "1.31",
+      "0.84",
+      "2.02",
+      "0.232"
+    ],
+    [
+      3,
+      12,
+      "MFS",
+      "Depth of tumor",
+      "Superficial",
+      "Superficial and deep",
+      4,
+      17,
+      "2.26",
+      "0.82",
+      "6.22",
+      "0.114"
+    ],
+    [
+      3,
+      13,
+      "MFS",
+      "Depth of tumor",
+      "Superficial",
+      "Deep",
+      4,
+      60,
+      "2.20",
+      "0.74",
+      "6.54",
+      "0.157"
+    ],
+    [
+      3,
+      16,
+      "MFS",
+      "FNCLCC histological grade§",
+      "1",
+      "2",
+      1,
+      23,
+      "5.15",
+      "0.69",
+      "39.20",
+      "0.109"
+    ],
+    [
+      3,
+      17,
+      "MFS",
+      "FNCLCC histological grade§",
+      "1",
+      "3",
+      1,
+      57,
+      "5.55",
+      "0.77",
+      "40.10",
+      "0.089"
+    ],
+    [
+      3,
+      20,
+      "MFS",
+      "Place of curative surgery§",
+      "Outside network",
+      "Surgeon in network",
+      22,
+      45,
+      "0.88",
+      "0.62",
+      "1.27",
+      "0.502"
+    ],
+    [
+      3,
+      23,
+      "MFS",
+      "Surgical margin§",
+      "R0",
+      "R1 or R2",
+      53,
+      25,
+      "1.11",
+      "0.79",
+      "1.55",
+      "0.547"
+    ],
+    [
+      3,
+      26,
+      "OS",
+      "Sex",
+      "Female",
+      "Male",
+      53,
+      69,
+      "1.15",
+      "0.80",
+      "1.65",
+      "0.449"
+    ],
+    [
+      3,
+      29,
+      "OS",
+      "Age",
+      "< median (64 years)",
+      "≥ median",
+      41,
+      81,
+      "3.32",
+      "2.24",
+      "4.90",
+      "< 0.001***"
+    ],
+    [
+      3,
+      32,
+      "OS",
+      "Size of tumor§",
+      "< median (90 mm)",
+      "≥ median",
+      55,
+      66,
+      "1.31",
+      "0.91",
+      "1.87",
+      "0.143"
+    ],
+    [
+      3,
+      35,
+      "OS",
+      "Depth of tumor",
+      "Superficial",
+      "Superficial and deep",
+      5,
+      33,
+      "3.14",
+      "1.22",
+      "8.07",
+      "0.042*"
+    ],
+    [
+      3,
+      36,
+      "OS",
+      "Depth of tumor",
+      "Superficial",
+      "Deep",
+      5,
+      84,
+      "2.56",
+      "1.04",
+      "6.36",
+      "0.018*"
+    ],
+    [
+      3,
+      39,
+      "OS",
+      "FNCLCC histological grade§",
+      "1",
+      "2",
+      3,
+      35,
+      "3.49",
+      "1.06",
+      "11.50",
+      "0.040*"
+    ],
+    [
+      3,
+      40,
+      "OS",
+      "FNCLCC histological grade§",
+      "1",
+      "3",
+      3,
+      84,
+      "3.16",
+      "0.99",
+      "10.10",
+      "0.052"
+    ],
+    [
+      3,
+      43,
+      "OS",
+      "Place of curative surgery§",
+      "Outside network",
+      "Surgeon in network",
+      37,
+      62,
+      "0.79",
+      "0.59",
+      "1.05",
+      "0.101"
+    ],
+    [
+      3,
+      46,
+      "OS",
+      "Surgical margin§",
+      "R0",
+      "R1 or R2",
+      70,
+      43,
+      "1.27",
+      "0.97",
+      "1.67",
+      "0.081"
+    ]
+  ],
+  "figure_groups_order": [
+    "SARC. high, CIN. low",
+    "SARC. low-int., CIN. low",
+    "SARC. high, CIN. high",
+    "SARC. low-int., CIN. high"
+  ],
+  "figure_groups": [
+    {
+      "label": "UPS",
+      "rows": [
+        10,
+        12,
+        11,
+        13
+      ],
+      "table5": [
+        [
+          8,
+          0.88,
+          0.88
+        ],
+        [
+          8,
+          1,
+          0.88
+        ],
+        [
+          25,
+          0.72,
+          0.72
+        ],
+        [
+          21,
+          0.53,
+          0.46
+        ]
+      ]
+    },
+    {
+      "label": "Leiomyosarcoma",
+      "rows": [
+        22,
+        24,
+        23,
+        25
+      ],
+      "table5": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          13,
+          0.83,
+          0.77
+        ],
+        [
+          8,
+          0.5,
+          0.86
+        ],
+        [
+          32,
+          0.33,
+          0.37
+        ]
+      ]
+    }
+  ],
+  "figure_panel_coordinates": {
+    "A": {
+      "crop": [
+        249,
+        844,
+        302,
+        1033
+      ],
+      "x": [
+        694,
+        697,
+        701
+      ],
+      "y": [
+        116.5,
+        649
+      ],
+      "visual_risk_at0": [
+        8,
+        8,
+        25,
+        21
+      ]
+    },
+    "B": {
+      "crop": [
+        243,
+        1956,
+        321,
+        2160
+      ],
+      "x": [
+        694,
+        697,
+        701
+      ],
+      "y": [
+        1227.5,
+        1760
+      ],
+      "visual_risk_at0": [
+        8,
+        8,
+        25,
+        21
+      ]
+    },
+    "C": {
+      "crop": [
+        1203,
+        844,
+        1260,
+        1033
+      ],
+      "x": [
+        1652,
+        1656,
+        1660
+      ],
+      "y": [
+        116.5,
+        649
+      ],
+      "visual_risk_at0": [
+        3,
+        8,
+        32,
+        13
+      ]
+    },
+    "D": {
+      "crop": [
+        1203,
+        1955,
+        1260,
+        2144
+      ],
+      "x": [
+        1652,
+        1656,
+        1660
+      ],
+      "y": [
+        1227.5,
+        1760
+      ],
+      "visual_risk_at0": [
+        3,
+        8,
+        32,
+        13
+      ]
+    }
+  },
+  "five_year_y_display_support": {
+    "A": [
+      183,
+      116.5,
+      266.5,
+      365.5
+    ],
+    "B": [
+      1294,
+      1294,
+      1376.5,
+      1514.5
+    ],
+    "C": [
+      116.5,
+      382.5,
+      472.5,
+      206.5
+    ],
+    "D": [
+      1227.5,
+      1303.5,
+      1563.5,
+      1350.5
+    ]
+  },
+  "threshold_sources": [
+    {
+      "role": "原始CINSARC开发和先行验证（183及127）",
+      "doi": "10.1038/nm.2174",
+      "url": "https://www.nature.com/articles/nm.2174"
+    },
+    {
+      "role": "CINSARC 跨平台验证；配对样本是明示的",
+      "doi": "10.1016/j.ejca.2015.12.027",
+      "url": "https://doi.org/10.1016/j.ejca.2015.12.027"
+    },
+    {
+      "role": "SARCULATOR 连续 OS/远转移模型开发和外部验证",
+      "doi": "10.1016/S1470-2045(16)00010-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27068860/"
+    },
+    {
+      "role": "此前的三档 Pr-OS 分层，原参考3",
+      "doi": "10.1016/j.ejca.2018.01.071",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29475197/"
+    }
+  ]
+}
