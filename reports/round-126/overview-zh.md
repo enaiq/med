@@ -5,6 +5,8 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [唾液腺 MRI 鉴别](salivary-mri-denominator-audit/report-zh.md) | 济宁三项配对 Z 超过公开 AUC 对应上界，九行准确率与同行分类比例分离；滨州病例与ROC分母不同。 |
+| [乳腺导管原位癌术后内分泌](dcis-endocrine-randomized-lineage/report-zh.md) | 国内述评写两试验4,200人，原刊合计6,084；中国八中心摘要与分析分母、双侧复发条目各异。 |
+| [口腔癌负担与可视筛查](oral-cancer-screening-denominators/report-zh.md) | 长沙2030年三模型均值15,054，刊25,054；关联估计的人群与湖南病例对照原文不同。 |
 
 ## 证据边界
 
