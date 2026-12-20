@@ -10,6 +10,7 @@
 | [乳腺癌 CellSearch：母试验与国内转引](mbc-cellsearch-provenance/report-zh.md) | 同一母试验三条效应占森林图 17.21% 权重；国内共识将早期 DFS 写作 PFS。 |
 | [MIND at Home：居家照护试验与转引](mind-at-home-source-chain/report-zh.md) | 国内建议援引的综述把 18 月平均差与延伸随访检验量写在同一行。 |
 | [POLO：五年效用和模型生存](polo-maintenance-provenance/report-zh.md) | 复得华西模型的 1.91／1.22 QALY，并核出同参数推演存活与全队列 OS 不同。 |
+| [补核：LAP07 的死亡计数与随机分母](pancreatic-consolidation-evidence-lineage/lap07-early-transmission-zh.md) | 正式综述以 109／112 个死亡事件写作随机臂人数；原随机臂为 133／136。 |
 
 ## 证据边界
 
