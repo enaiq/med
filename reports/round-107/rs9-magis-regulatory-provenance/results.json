@@ -1,0 +1,753 @@
+{
+  "J_selection": {
+    "max_with_spec_gt_85": {
+      "J": 0.540131186643,
+      "fp": 15,
+      "rule": [
+        2,
+        9
+      ],
+      "sensitivity": 0.65641025641,
+      "specificity": 0.883720930233,
+      "tp": 128
+    },
+    "points": [
+      {
+        "J": 0.430649970185,
+        "fp": 45,
+        "rule": [
+          1,
+          8
+        ],
+        "sensitivity": 0.779487179487,
+        "specificity": 0.651162790698,
+        "tp": 152
+      },
+      {
+        "J": 0.35014907573,
+        "fp": 62,
+        "rule": [
+          1,
+          9
+        ],
+        "sensitivity": 0.830769230769,
+        "specificity": 0.519379844961,
+        "tp": 162
+      },
+      {
+        "J": 0.306141920096,
+        "fp": 69,
+        "rule": [
+          1,
+          10
+        ],
+        "sensitivity": 0.841025641026,
+        "specificity": 0.46511627907,
+        "tp": 164
+      },
+      {
+        "J": 0.535241502684,
+        "fp": 11,
+        "rule": [
+          2,
+          8
+        ],
+        "sensitivity": 0.620512820513,
+        "specificity": 0.914728682171,
+        "tp": 121
+      },
+      {
+        "J": 0.540131186643,
+        "fp": 15,
+        "rule": [
+          2,
+          9
+        ],
+        "sensitivity": 0.65641025641,
+        "specificity": 0.883720930233,
+        "tp": 128
+      },
+      {
+        "J": 0.50626118068,
+        "fp": 24,
+        "rule": [
+          2,
+          10
+        ],
+        "sensitivity": 0.692307692308,
+        "specificity": 0.813953488372,
+        "tp": 135
+      },
+      {
+        "J": 0.435539654144,
+        "fp": 6,
+        "rule": [
+          3,
+          8
+        ],
+        "sensitivity": 0.482051282051,
+        "specificity": 0.953488372093,
+        "tp": 94
+      },
+      {
+        "J": 0.47656529517,
+        "fp": 6,
+        "rule": [
+          3,
+          9
+        ],
+        "sensitivity": 0.523076923077,
+        "specificity": 0.953488372093,
+        "tp": 102
+      },
+      {
+        "J": 0.471079308289,
+        "fp": 12,
+        "rule": [
+          3,
+          10
+        ],
+        "sensitivity": 0.564102564103,
+        "specificity": 0.906976744186,
+        "tp": 110
+      }
+    ]
+  },
+  "ROC_scope": {
+    "binary_operating_point_AUC": 0.734867902496,
+    "external_non_gastric_malignancies_total_positive": [
+      165,
+      41
+    ],
+    "printed_continuous_AUC_RS9": 0.804,
+    "specificity_reclassifying_other_cancers_and_gd_as_GA_negatives": 0.816689466484,
+    "specificity_reclassifying_other_cancers_as_GA_negatives": 0.825144508671
+  },
+  "comparison_protein": {
+    "GA_ratio_RS9_vs_individual_CEA_CA199_CA724": [
+      3.07619047619,
+      3.047169811321,
+      2.784482758621
+    ],
+    "early_exact_McNemar_bounds_if_same_patients": [
+      4.54747350886e-13,
+      0.000104236705616
+    ],
+    "early_ratio_RS9_vs_three_OR": 2.166666666667,
+    "full_early_RS9_count_n": [
+      102,
+      214
+    ],
+    "matched_GA_counts": [
+      510,
+      323,
+      105,
+      106,
+      116,
+      219
+    ],
+    "matched_early_counts": [
+      163,
+      78,
+      9,
+      11,
+      20,
+      36
+    ],
+    "protein_triplet_n_tn": [
+      127,
+      94
+    ],
+    "proven_control_subset_RS9_specificity_count_bounds_if_exact_subset": [
+      47,
+      127
+    ]
+  },
+  "figure_s1": {
+    "retained": 324,
+    "train_initial": 362,
+    "validation_GA_GD_control_other": [
+      650,
+      39,
+      527,
+      165
+    ],
+    "validation_initial": 1661,
+    "validation_retained": 1381
+  },
+  "figures_s3": {
+    "rnf180_gender": {
+      "fisher_p": 0.003551530669,
+      "pearson_chi2": 8.834669246674,
+      "pearson_p": 0.002955612011,
+      "table_positive_negative": [
+        [
+          201,
+          271
+        ],
+        [
+          99,
+          79
+        ]
+      ],
+      "yates_p": 0.003925369592
+    },
+    "rows_n_test_positive": {
+      "A_GD_I_II_III_IV_NA": [
+        [
+          39,
+          13
+        ],
+        [
+          175,
+          89
+        ],
+        [
+          131,
+          81
+        ],
+        [
+          254,
+          171
+        ],
+        [
+          42,
+          34
+        ],
+        [
+          48,
+          29
+        ]
+      ],
+      "B_GA_age": [
+        [
+          29,
+          13
+        ],
+        [
+          256,
+          143
+        ],
+        [
+          351,
+          239
+        ],
+        [
+          14,
+          9
+        ]
+      ],
+      "C_GA_sex_male_female": [
+        [
+          472,
+          279
+        ],
+        [
+          178,
+          125
+        ]
+      ],
+      "D_GA_Lauren": [
+        [
+          197,
+          112
+        ],
+        [
+          222,
+          146
+        ],
+        [
+          160,
+          102
+        ],
+        [
+          71,
+          44
+        ]
+      ],
+      "E_controls": [
+        [
+          272,
+          38
+        ],
+        [
+          123,
+          18
+        ],
+        [
+          39,
+          7
+        ],
+        [
+          93,
+          17
+        ]
+      ],
+      "F_other_cancers_breast_lung_liver_esophagus_pancreas_colorectal": [
+        [
+          24,
+          3
+        ],
+        [
+          29,
+          5
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          62,
+          13
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          22,
+          14
+        ]
+      ]
+    },
+    "rs9_gender": {
+      "fisher_p": 0.010989655168,
+      "pearson_chi2": 6.788012332506,
+      "pearson_p": 0.009177203457,
+      "table_positive_negative": [
+        [
+          279,
+          193
+        ],
+        [
+          125,
+          53
+        ]
+      ],
+      "yates_p": 0.011913247504
+    },
+    "rs9_gender_printed_P": "0.003",
+    "sept9_gender": {
+      "fisher_p": 0.323618625847,
+      "pearson_chi2": 1.084416460357,
+      "pearson_p": 0.297711660387,
+      "table_positive_negative": [
+        [
+          183,
+          289
+        ],
+        [
+          77,
+          101
+        ]
+      ],
+      "yates_p": 0.341309338215
+    },
+    "trend_controls": {
+      "trend_age": {
+        "n": 650,
+        "p": 0.000530053779,
+        "stat": 12.006849701933
+      },
+      "trend_only_GA_stages": {
+        "n": 602,
+        "p": 2.1449414e-05,
+        "stat": 18.056066095509
+      },
+      "trend_stage_with_GD_excluding_NA": {
+        "n": 641,
+        "p": 5.1606e-08,
+        "stat": 29.655504882364
+      }
+    }
+  },
+  "provenance": {
+    "cmde_case_age_lt40": 29,
+    "cmde_main_without_other_cancers": {
+      "NPV": 0.63687150838,
+      "PPV": 0.84,
+      "accuracy": 0.720394736842,
+      "fn": 260,
+      "fp": 80,
+      "n_case": 680,
+      "n_control": 536,
+      "prevalence": 0.559210526316,
+      "sensitivity": 0.617647058824,
+      "specificity": 0.850746268657,
+      "tn": 456,
+      "tp": 420
+    },
+    "cmde_positive_negative": [
+      500,
+      716
+    ],
+    "cmde_prospective": {
+      "NPV": 0.848874598071,
+      "PPV": 0.631147540984,
+      "accuracy": 0.78752886836,
+      "fn": 47,
+      "fp": 45,
+      "n_case": 124,
+      "n_control": 309,
+      "prevalence": 0.286374133949,
+      "sensitivity": 0.620967741935,
+      "specificity": 0.854368932039,
+      "tn": 264,
+      "tp": 77
+    },
+    "cmde_retrospective": {
+      "NPV": 0.474074074074,
+      "PPV": 0.907407407407,
+      "accuracy": 0.683269476373,
+      "fn": 213,
+      "fp": 35,
+      "n_case": 556,
+      "n_control": 227,
+      "prevalence": 0.710089399745,
+      "sensitivity": 0.61690647482,
+      "specificity": 0.845814977974,
+      "tn": 192,
+      "tp": 343
+    },
+    "cmde_sex_male_female": [
+      735,
+      481
+    ],
+    "cmde_total_all": 1382,
+    "if_only_relabeling_gd_n_reassigned_to_ga": 30,
+    "if_only_relabeling_gd_rows_label_shifted_positive_then_TP_FP": [
+      [
+        4,
+        408,
+        89
+      ],
+      [
+        5,
+        409,
+        88
+      ],
+      [
+        6,
+        410,
+        87
+      ],
+      [
+        7,
+        411,
+        86
+      ],
+      [
+        8,
+        412,
+        85
+      ],
+      [
+        9,
+        413,
+        84
+      ],
+      [
+        10,
+        414,
+        83
+      ],
+      [
+        11,
+        415,
+        82
+      ],
+      [
+        12,
+        416,
+        81
+      ],
+      [
+        13,
+        417,
+        80
+      ]
+    ],
+    "max_shared_if_sex_fixed_and_unique": 1213,
+    "minimum_positive_total_change_if_same_unique_records": 3,
+    "observed_registry_TP_FP": [
+      420,
+      80
+    ],
+    "paper_GA_age_lt40": 29,
+    "paper_positive_negative": [
+      497,
+      719
+    ],
+    "paper_sex_male_female": [
+      738,
+      478
+    ],
+    "paper_total_all": 1381,
+    "ppv_absolute_difference_paper_vs_cmde_prospective": 0.203563202818,
+    "pro_by_inverting_rounded_percent_candidates": [
+      [
+        77
+      ],
+      [
+        264
+      ]
+    ]
+  },
+  "s4_pearson": {
+    "matches_all_labels": 15,
+    "matches_complete": 6,
+    "results": [
+      {
+        "group": "Age (years)",
+        "marker": "RNF180",
+        "matches_all_labels": true,
+        "matches_complete": true,
+        "n_complete": 650,
+        "n_full": 650,
+        "pearson_all_labels": 0.111530937009,
+        "pearson_complete": 0.111530937009,
+        "printed": "0.112"
+      },
+      {
+        "group": "Age (years)",
+        "marker": "SEPT9",
+        "matches_all_labels": true,
+        "matches_complete": true,
+        "n_complete": 650,
+        "n_full": 650,
+        "pearson_all_labels": 0.001158503412,
+        "pearson_complete": 0.001158503412,
+        "printed": "0.001"
+      },
+      {
+        "group": "Sex",
+        "marker": "RNF180",
+        "matches_all_labels": true,
+        "matches_complete": true,
+        "n_complete": 650,
+        "n_full": 650,
+        "pearson_all_labels": 0.002955612011,
+        "pearson_complete": 0.002955612011,
+        "printed": "0.003"
+      },
+      {
+        "group": "Sex",
+        "marker": "SEPT9",
+        "matches_all_labels": true,
+        "matches_complete": true,
+        "n_complete": 650,
+        "n_full": 650,
+        "pearson_all_labels": 0.297711660387,
+        "pearson_complete": 0.297711660387,
+        "printed": "0.298"
+      },
+      {
+        "group": "Primary tumor location",
+        "marker": "RNF180",
+        "matches_all_labels": false,
+        "matches_complete": false,
+        "n_complete": 643,
+        "n_full": 650,
+        "pearson_all_labels": 0.122783315073,
+        "pearson_complete": 0.049678475333,
+        "printed": "0.121"
+      },
+      {
+        "group": "Primary tumor location",
+        "marker": "SEPT9",
+        "matches_all_labels": true,
+        "matches_complete": false,
+        "n_complete": 643,
+        "n_full": 650,
+        "pearson_all_labels": 0.317339463567,
+        "pearson_complete": 0.231546018044,
+        "printed": "0.317"
+      },
+      {
+        "group": "Differentiation",
+        "marker": "RNF180",
+        "matches_all_labels": true,
+        "matches_complete": false,
+        "n_complete": 614,
+        "n_full": 650,
+        "pearson_all_labels": 0.334794166705,
+        "pearson_complete": 0.217990979145,
+        "printed": "0.335"
+      },
+      {
+        "group": "Differentiation",
+        "marker": "SEPT9",
+        "matches_all_labels": true,
+        "matches_complete": false,
+        "n_complete": 614,
+        "n_full": 650,
+        "pearson_all_labels": 0.57743730738,
+        "pearson_complete": 0.35470617615,
+        "printed": "0.577"
+      },
+      {
+        "group": "T stage",
+        "marker": "RNF180",
+        "matches_all_labels": true,
+        "matches_complete": false,
+        "n_complete": 573,
+        "n_full": 650,
+        "pearson_all_labels": 0.23431739166,
+        "pearson_complete": 0.136065588708,
+        "printed": "0.234"
+      },
+      {
+        "group": "T stage",
+        "marker": "SEPT9",
+        "matches_all_labels": true,
+        "matches_complete": true,
+        "n_complete": 573,
+        "n_full": 650,
+        "pearson_all_labels": 3.999547e-06,
+        "pearson_complete": 0.000349805807,
+        "printed": "<0.001"
+      },
+      {
+        "group": "N stage",
+        "marker": "RNF180",
+        "matches_all_labels": true,
+        "matches_complete": false,
+        "n_complete": 566,
+        "n_full": 650,
+        "pearson_all_labels": 0.702427771227,
+        "pearson_complete": 0.57087534355,
+        "printed": "0.702"
+      },
+      {
+        "group": "N stage",
+        "marker": "SEPT9",
+        "matches_all_labels": true,
+        "matches_complete": false,
+        "n_complete": 566,
+        "n_full": 650,
+        "pearson_all_labels": 0.000166538852,
+        "pearson_complete": 0.00599080894,
+        "printed": "<0.001"
+      },
+      {
+        "group": "Lauren subtype",
+        "marker": "RNF180",
+        "matches_all_labels": true,
+        "matches_complete": false,
+        "n_complete": 579,
+        "n_full": 650,
+        "pearson_all_labels": 0.14346204468,
+        "pearson_complete": 0.069673074321,
+        "printed": "0.143"
+      },
+      {
+        "group": "Lauren subtype",
+        "marker": "SEPT9",
+        "matches_all_labels": true,
+        "matches_complete": false,
+        "n_complete": 579,
+        "n_full": 650,
+        "pearson_all_labels": 0.774699064136,
+        "pearson_complete": 0.613005102495,
+        "printed": "0.775"
+      },
+      {
+        "group": "Pathological TNM stage  (AJCC 8th)",
+        "marker": "RNF180",
+        "matches_all_labels": true,
+        "matches_complete": false,
+        "n_complete": 602,
+        "n_full": 650,
+        "pearson_all_labels": 0.483261526618,
+        "pearson_complete": 0.464448350228,
+        "printed": "0.483"
+      },
+      {
+        "group": "Pathological TNM stage  (AJCC 8th)",
+        "marker": "SEPT9",
+        "matches_all_labels": true,
+        "matches_complete": true,
+        "n_complete": 602,
+        "n_full": 650,
+        "pearson_all_labels": 2.71993e-07,
+        "pearson_complete": 4.94656e-07,
+        "printed": "<0.001"
+      }
+    ]
+  },
+  "sample_size_from_printed_formula": {
+    "published_ceil": [
+      363,
+      139
+    ],
+    "replays": [
+      {
+        "E": 0.1,
+        "ceiling": [
+          91,
+          35
+        ],
+        "real_value": [
+          90.508096,
+          34.5744
+        ]
+      },
+      {
+        "E": 0.05,
+        "ceiling": [
+          363,
+          139
+        ],
+        "real_value": [
+          362.032384,
+          138.2976
+        ]
+      }
+    ]
+  },
+  "sources_anchors": "sources.json",
+  "validation_fig1d": {
+    "RNF180": {
+      "NPV": 0.567901234568,
+      "PPV": 0.817438692098,
+      "accuracy": 0.645709430756,
+      "fn": 350,
+      "fp": 67,
+      "n_case": 650,
+      "n_control": 527,
+      "prevalence": 0.552251486831,
+      "sensitivity": 0.461538461538,
+      "specificity": 0.872865275142,
+      "tn": 460,
+      "tp": 300
+    },
+    "RS9": {
+      "NPV": 0.645021645022,
+      "PPV": 0.834710743802,
+      "accuracy": 0.723024638912,
+      "fn": 246,
+      "fp": 80,
+      "n_case": 650,
+      "n_control": 527,
+      "prevalence": 0.552251486831,
+      "sensitivity": 0.621538461538,
+      "specificity": 0.848197343454,
+      "tn": 447,
+      "tp": 404
+    },
+    "SEPT9": {
+      "NPV": 0.564732142857,
+      "PPV": 0.925266903915,
+      "accuracy": 0.650807136788,
+      "fn": 390,
+      "fp": 21,
+      "n_case": 650,
+      "n_control": 527,
+      "prevalence": 0.552251486831,
+      "sensitivity": 0.4,
+      "specificity": 0.960151802657,
+      "tn": 506,
+      "tp": 260
+    }
+  }
+}
