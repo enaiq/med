@@ -10,6 +10,7 @@
 | [胆囊癌术后复发：决策曲线与列线图](gallbladder-recurrence-dca-audit/REPORT.md) | 同队列三年累计结局的全干预零点先降后升，且2、3年由纵轴与零点反推的比例区间分离。 |
 | [丙戊酸与痴呆激越：国内量表及 VALID 登记](valproate-agitation-valid/report-zh.md) | 国内原刊两组年龄离散度均低于已刊极值给出的下界；VALID 单组原表印1117，实际随机160。 |
 | [子宫内膜癌免疫治疗：试验人群和随访栏](endometrial-mmr-trial-lineage/report-zh.md) | 国内原刊将中位无进展生存月数填到12个月率栏；对另一试验以75名筛查者配3/23的回应率。 |
+| [胆囊模型补证：第三年参考线斜率](gallbladder-recurrence-dca-audit/ADDENDUM-DCA-AFFINE.md) | 三年全干预灰线的两段赔率斜率区间分离；一、二年作同方法对照。 |
 
 ## 证据边界
 
