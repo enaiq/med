@@ -1,0 +1,147 @@
+{
+  "date_checked": "2026-12-20",
+  "baseline": "7cf46d26929dc02012950c76702447c7d1eadb25b756932e42ef998196d34a75",
+  "trial": "NCT01812369",
+  "study_name": "GETUG-AFU V05 VESPER",
+  "arm_order": [
+    "dd-MVAC",
+    "GC"
+  ],
+  "sources": {
+    "tcr": {
+      "doi": "10.21037/tcr-2026-1823",
+      "url": "https://tcr.amegroups.org/article/view/127442/html",
+      "locator": "The evolution of cisplatin-based NAC; near end, VESPER paragraph; Table 1 VESPER row"
+    },
+    "primary": {
+      "doi": "10.1200/JCO.21.02051",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.21.02051",
+      "locator": "Abstract, Methods and Results, overall 3-year PFS and time to progression; neoadjuvant 3-year PFS"
+    },
+    "followup": {
+      "doi": "10.1016/S1470-2045(23)00587-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38142702/",
+      "locator": "Lancet Oncology 2024 25(2):255–264, public Methods and Findings; cohort counts, competing-risk cumulative incidence and separately all-cause survival"
+    },
+    "intervening_conference": {
+      "doi": "10.1200/JCO.2023.41.17_suppl.LBA4507",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2023.41.17_suppl.LBA4507",
+      "locator": "Results; reports disease-specific survival separately from all-cause survival"
+    },
+    "registry": {
+      "url": "https://clinicaltrials.gov/study/NCT01812369"
+    }
+  },
+  "published_population": {
+    "randomized": 500,
+    "total_itt": [
+      248,
+      245
+    ],
+    "neoadjuvant": [
+      218,
+      219
+    ],
+    "adjuvant_total": 56,
+    "tcr_total_column": 437
+  },
+  "pfs_all": {
+    "analysis": "total ITT",
+    "year": 3,
+    "percent": [
+      64,
+      56
+    ],
+    "hr": "0.77",
+    "ci": [
+      "0.57",
+      "1.02"
+    ],
+    "p": "0.066"
+  },
+  "time_to_progression_all": {
+    "analysis": "total ITT",
+    "year": 3,
+    "percent": [
+      69,
+      58
+    ],
+    "hr": "0.68",
+    "ci": [
+      "0.50",
+      "0.93"
+    ],
+    "p": "0.014"
+  },
+  "pfs_neoadjuvant": {
+    "analysis": "neoadjuvant subgroup",
+    "year": 3,
+    "percent": [
+      66,
+      56
+    ],
+    "hr": "0.70",
+    "ci": [
+      "0.51",
+      "0.96"
+    ],
+    "p": "0.025"
+  },
+  "os_all": {
+    "analysis": "total ITT",
+    "year": 5,
+    "percent": [
+      64,
+      56
+    ],
+    "hr": "0.79",
+    "ci": [
+      "0.59",
+      "1.05"
+    ]
+  },
+  "os_neoadjuvant": {
+    "analysis": "neoadjuvant subgroup",
+    "year": 5,
+    "percent": [
+      66,
+      57
+    ],
+    "hr": "0.71",
+    "ci": [
+      "0.52",
+      "0.97"
+    ]
+  },
+  "bladder_cancer_death_cumulative_all": {
+    "analysis": "total ITT",
+    "year": 5,
+    "percent": [
+      27,
+      40
+    ],
+    "fine_gray_hr": "0.61",
+    "ci": [
+      "0.45",
+      "0.84"
+    ]
+  },
+  "bladder_cancer_death_cumulative_neoadjuvant": {
+    "analysis": "neoadjuvant subgroup",
+    "year": 5,
+    "percent": [
+      24,
+      38
+    ],
+    "fine_gray_hr": "0.55",
+    "ci": [
+      "0.39",
+      "0.78"
+    ]
+  },
+  "footprint": [
+    "R143 mibc-cystectomy-survival-coherence (Teng 10.3877/cma.j.issn.1674-3253.2025.05.016 / Wang 10.1002/cam4.6088), prognosis models; no matching VESPER IDs in report",
+    "R92 niagara-pathology (NIAGARA and AMBASSADOR), different randomized comparison and endpoint fields",
+    "R106 CheckMate 274, R119 EV-302 and R131 FORT/THOR, distinct randomized comparisons and audited fields"
+  ]
+}
