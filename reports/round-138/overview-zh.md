@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [非小细胞肺癌术后辅助化疗](nsclc-adjuvant-chemotherapy-provenance/report-zh.md) | 国内综述将 JBR.10 肿瘤大小交互 P=.022 接到 ≥4 cm 组；原亚组P=.13。LACE年龄分层与CALGB五年两臂方向也按原刊复核。 |
+| [INAVO120 乳腺癌证据](inavo120-endpoint-safety-lineage/report-zh.md) | 国内原刊把更新PFS配主分析检验；高血糖两个治疗后亚组均用同一164人对照；同锁任一药停用14/161，试验药停用11/161。 |
 
 ## 证据边界
 
