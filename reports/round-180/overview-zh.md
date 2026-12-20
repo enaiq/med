@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文版QUALID：列序与专家比例](chinese-qualid-direction-and-expert-grid/report-zh.md) | 国内刊表2的组别方向与摘要相反；香港验证7位专家的74%在逐项等权下缺少整数计数。 |
+| [下腔静脉平滑肌肉瘤：分母与引文](ivc-leiomyosarcoma-endpoint-and-citation-audit/report-zh.md) | 3／21对应14.3%，刊9.5%；国内引文把无病生存简写为生存率，另核国际登记的错配DOI。 |
 
 ## 证据边界
 
