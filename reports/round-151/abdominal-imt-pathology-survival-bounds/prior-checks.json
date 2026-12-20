@@ -1,0 +1,122 @@
+{
+  "checked_utc": "2026-12-20",
+  "repository": {
+    "location": "enaiq/med",
+    "reference": "review/med-audits",
+    "commit": "ae6137dc9d4a3c835006227156a9ef881dae8351a21205793d044aeefb49ab7f",
+    "tree_items": 6990,
+    "tree_pattern_source": "根席核定固定树的路径索引",
+    "case_insensitive_path_expression": "myofibrobl|inflammatory.*fibro|肌纤维母",
+    "matching_tree_paths": 0,
+    "nearby_reports": [
+      {
+        "path": "reports/round-145/chest-wall-chondrosarcoma-survival-budget/report-zh.md",
+        "title": "# 胸壁与肋骨软骨肉瘤：五年生存、分组复写及间叶型证据口径",
+        "read": true,
+        "exact_doi_matches": []
+      },
+      {
+        "path": "reports/round-126/desmoid-recurrence-evidence/report-zh.md",
+        "title": "# 硬纤维瘤术后复发核查：解剖位置、入院状态与 Cox 风险集",
+        "read": true,
+        "exact_doi_matches": []
+      },
+      {
+        "path": "reports/round-124/gist-pathology-risk-rules/report-zh.md",
+        "title": "# 胃肠间质瘤术后风险分级：同项双分级、胃原发分级错位与 2.0 cm 边界",
+        "read": true,
+        "exact_doi_matches": []
+      },
+      {
+        "path": "reports/round-150/gist-highrisk-summary-bounds/report-zh.md",
+        "title": "# 高风险胃肠间质瘤：两行标准差下界、列线图单位与国内引文",
+        "read": true,
+        "exact_doi_matches": []
+      }
+    ],
+    "scope": "固定树路径查找结合四份邻近正式报告实读；不将路径零命中视作全仓正文索引。"
+  },
+  "public_index_snapshot_search": {
+    "blacklight_official_landing": "https://blacklight.science/posts/papers-report-rng-data/",
+    "description": "逐行比对现存公开列表快照，分别查5个精确DOI和4组主题词，正控各1。",
+    "datasets": {
+      "blacklight": {
+        "rows": 500,
+        "positive_doi": "10.1371/journal.pone.0344573",
+        "positive_rows": 1,
+        "matches": {
+          "10.3971/j.issn.1000-8578.2016.05.016": 0,
+          "10.4143/crt.2022.894": 0,
+          "10.1111/1759-7714.15496": 0,
+          "10.1007/s12672-025-02343-3": 0,
+          "10.1111/1759-7714.70027": 0,
+          "inflammatory myofibroblastic tumor": 0,
+          "inflammatory myofibroblastic tumour": 0,
+          "炎性肌纤维母细胞瘤": 0,
+          "myofibroblastic": 0
+        }
+      },
+      "observatory_rng": {
+        "rows": 418,
+        "positive_doi": "10.1038/s41467-024-50072-y",
+        "positive_rows": 1,
+        "matches": {
+          "10.3971/j.issn.1000-8578.2016.05.016": 0,
+          "10.4143/crt.2022.894": 0,
+          "10.1111/1759-7714.15496": 0,
+          "10.1007/s12672-025-02343-3": 0,
+          "10.1111/1759-7714.70027": 0,
+          "inflammatory myofibroblastic tumor": 0,
+          "inflammatory myofibroblastic tumour": 0,
+          "炎性肌纤维母细胞瘤": 0,
+          "myofibroblastic": 0
+        }
+      },
+      "observatory_supp": {
+        "rows": 26,
+        "positive_doi": "10.1038/s41586-022-05374-w",
+        "positive_rows": 1,
+        "matches": {
+          "10.3971/j.issn.1000-8578.2016.05.016": 0,
+          "10.4143/crt.2022.894": 0,
+          "10.1111/1759-7714.15496": 0,
+          "10.1007/s12672-025-02343-3": 0,
+          "10.1111/1759-7714.70027": 0,
+          "inflammatory myofibroblastic tumor": 0,
+          "inflammatory myofibroblastic tumour": 0,
+          "炎性肌纤维母细胞瘤": 0,
+          "myofibroblastic": 0
+        }
+      }
+    }
+  },
+  "search_notes": [
+    {
+      "scope": "正式原刊及既有披露",
+      "query": "\"10.3971/j.issn.1000-8578.2016.05.016\" 更正 OR 撤稿 OR 勘误 OR PubPeer",
+      "observed": "同题正式原刊有返回；回显中未见针对直径或 S‑100 字段的单独勘误或讨论。"
+    },
+    {
+      "scope": "精确数值",
+      "query": "\"腹腔炎性肌纤维母细胞瘤的临床病理分析\" \"6.6\" \"3.8\" 12.7 复算 更正",
+      "observed": "原刊已给印值；回显中未见同样的区间或整数复算。"
+    },
+    {
+      "scope": "期刊及撤回/更正/公开讨论",
+      "query": "\"10.4143/crt.2022.894\" 或 \"10.1111/1759-7714.15496\" 与 erratum/corrigendum/correction/PubPeer/retraction",
+      "observed": "检得相关文章及混合目录；回显中未见对应这两篇所核字段的更正。目录中的通用 Correction 标签不算本案记录。"
+    },
+    {
+      "scope": "正式引用",
+      "query": "协和全文的 15-Year Single、成人复旦 DOI 与中国专家共识的 DOI/阳性率/生存值",
+      "observed": "协和明确直接引复旦为参考文献6；共识用作分层术语，未将其计为数值下游复制。"
+    },
+    {
+      "scope": "复旦同作机构传播端",
+      "query": "Cancer Research and Treatment Liu 96% 77% inflammatory myofibroblastic Greenwood correction",
+      "observed": "复旦肿瘤医院正式门户公布同题报道，复述30例及三期OS和各区间；属于同作的已刊传播，不是先前方法复算或独立事件来源。",
+      "landing": "https://www.shca.org.cn/english/channel/detail/26307.shtml"
+    }
+  ],
+  "coverage_limits": "搜索词、可读正式文档和上述有限索引覆盖以外，保持未判定；无个体、图像、受限全文或附件。"
+}

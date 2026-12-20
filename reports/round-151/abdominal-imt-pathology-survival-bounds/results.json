@@ -1,0 +1,135 @@
+{
+  "abdominal_imt_2016": {
+    "diameter_cm_printed": {
+      "n_hypothesis": 13,
+      "min": 2,
+      "max": 20,
+      "mean": 6.6,
+      "plus_minus": 3.8,
+      "median": 6.5
+    },
+    "display_rounding_sd_ceiling": 3.85,
+    "diameter_rounding_sensitivity": {
+      "exact_range_only": {
+        "squared_deviations_lower": 207.76,
+        "population_sd_lower": 3.9976916416,
+        "sample_sd_lower": 4.1609293834
+      },
+      "exact_with_median": {
+        "squared_deviations_lower": 214.228,
+        "population_sd_lower": 4.0594429326,
+        "sample_sd_lower": 4.2252021648
+      },
+      "rounded_range_only": {
+        "squared_deviations_lower": 189.2259090909,
+        "population_sd_lower": 3.8152115486,
+        "sample_sd_lower": 3.9709980808
+      },
+      "rounded_with_median": {
+        "squared_deviations_lower": 193.835,
+        "population_sd_lower": 3.8613967182,
+        "sample_sd_lower": 4.0190691294
+      }
+    },
+    "s100_printed_percent": 12.7,
+    "s100_candidate_pairs_for_patient_denominators_1_to_13": 0,
+    "same_text_controls_recomputed_percent": {
+      "6_of_11": 54.5454545455,
+      "5_of_8": 62.5
+    }
+  },
+  "fudan_adult_imt_os": {
+    "population": 30,
+    "bounds_by_endpoint": [
+      {
+        "year": 1,
+        "printed_survival": 0.96,
+        "printed_ci": [
+          0.93,
+          0.99
+        ],
+        "printed_lower_endpoint_rounding_floor": 0.925,
+        "greenwood_se_lower": 0.03355344,
+        "upper_bounds_for_lower_ci_endpoint": {
+          "identity": 0.8992364661,
+          "log": 0.9014272689,
+          "log_minus_log": 0.8530257357,
+          "logit": 0.8564983474
+        }
+      },
+      {
+        "year": 3,
+        "printed_survival": 0.85,
+        "printed_ci": [
+          0.76,
+          0.93
+        ],
+        "printed_lower_endpoint_rounding_floor": 0.755,
+        "greenwood_se_lower": 0.0642845238,
+        "upper_bounds_for_lower_ci_endpoint": {
+          "identity": 0.7290046486,
+          "log": 0.7378484748,
+          "log_minus_log": 0.684068713,
+          "logit": 0.6926180468
+        }
+      },
+      {
+        "year": 5,
+        "printed_survival": 0.77,
+        "printed_ci": [
+          0.66,
+          0.88
+        ],
+        "printed_lower_endpoint_rounding_floor": 0.655,
+        "greenwood_se_lower": 0.0762397534,
+        "upper_bounds_for_lower_ci_endpoint": {
+          "identity": 0.6255728291,
+          "log": 0.639095424,
+          "log_minus_log": 0.589498501,
+          "logit": 0.6000258195
+        }
+      }
+    ],
+    "one_year_if_ordinary_km": {
+      "event_count": 1,
+      "risk_min": 23,
+      "risk_max": 28,
+      "upper_bound_plain_ci_lower_endpoint": 0.8955483419,
+      "upper_bound_log_ci_lower_endpoint": 0.8979410622
+    },
+    "joint_point_support_abstract_states_retaining_risk": [
+      {
+        "year": 1,
+        "reachable_distinct_risk_survival_states": 147
+      },
+      {
+        "year": 3,
+        "reachable_distinct_risk_survival_states": 1632
+      },
+      {
+        "year": 5,
+        "reachable_distinct_risk_survival_states": 3089
+      }
+    ]
+  },
+  "cohort_and_assay_controls": {
+    "jilin_sections_3_1_and_3_4": {
+      "all": 26,
+      "surgery": 24,
+      "postoperative_recurrence_percent": 20.8333333333,
+      "all_cause_death_percent": 11.5384615385,
+      "last_follow_up_count_sum": 26
+    },
+    "pumch_table1_and_sections_3_2_3_3": {
+      "n_all": 72,
+      "n_resected": 65,
+      "postoperative_recurrence_metastasis_percent": 16.9230769231,
+      "ihc_tested": 66,
+      "ihc_positive": 30,
+      "ihc_positive_percent_recomputed": 45.4545454545,
+      "abstract_fusion_count_as_printed": 30,
+      "fudan_referenced_alk_positive_percent_recomputed": 81.4814814815,
+      "absolute_rate_gap_from_the_numerators_pp_descriptive_only": 36.0269360269
+    }
+  }
+}

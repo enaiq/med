@@ -1,0 +1,855 @@
+{
+  "song_2019": {
+    "all_surgeries": 325,
+    "benign": 78,
+    "benign_fraction_among_radical": 0.203225806,
+    "benign_with_radical": 63,
+    "diameter_mm_literal_check": [
+      {
+        "discussion_count_below_18_5_mm": 64,
+        "groups": "total",
+        "minimum_below_18_5_mm": 163,
+        "size": 325,
+        "table1_median_literal_mm": 4.5
+      },
+      {
+        "discussion_count_below_18_5_mm": 30,
+        "groups": "benign",
+        "minimum_below_18_5_mm": 39,
+        "size": 78,
+        "table1_median_literal_mm": 2.5
+      },
+      {
+        "discussion_count_below_18_5_mm": 34,
+        "groups": "malignant",
+        "minimum_below_18_5_mm": 124,
+        "size": 247,
+        "table1_median_literal_mm": 5.0
+      }
+    ],
+    "five_aggregate_logit_control_rows": {
+      "AFP": {
+        "grouped_logistic_OR_95CI_two_sided_Wald_P": [
+          1.701339286,
+          0.927934361,
+          3.119353575,
+          0.08577047164357629
+        ],
+        "published_HR_CI_P": [
+          "1.701",
+          ".928",
+          "3.119",
+          ".086"
+        ],
+        "score_groups_as_malignant_and_benign_counts": [
+          [
+            0,
+            112,
+            37
+          ],
+          [
+            1,
+            103,
+            20
+          ]
+        ]
+      },
+      "HCG": {
+        "grouped_logistic_OR_95CI_two_sided_Wald_P": [
+          12.571428571,
+          5.595815708,
+          28.242677133,
+          8.7990471188937e-10
+        ],
+        "published_HR_CI_P": [
+          "12.571",
+          "5.596",
+          "28.243",
+          "<.001"
+        ],
+        "score_groups_as_malignant_and_benign_counts": [
+          [
+            0,
+            63,
+            44
+          ],
+          [
+            1,
+            144,
+            8
+          ]
+        ]
+      },
+      "cryptorchidism": {
+        "grouped_logistic_OR_95CI_two_sided_Wald_P": [
+          11.050925926,
+          1.483298913,
+          82.331998452,
+          0.019039652336958354
+        ],
+        "published_HR_CI_P": [
+          "11.051",
+          "1.483",
+          "82.332",
+          ".019"
+        ],
+        "score_groups_as_malignant_and_benign_counts": [
+          [
+            0,
+            216,
+            77
+          ],
+          [
+            1,
+            31,
+            1
+          ]
+        ]
+      },
+      "echo_hyper_heterogeneous_hypo": {
+        "grouped_logistic_OR_95CI_two_sided_Wald_P": [
+          3.118440789,
+          2.105213967,
+          4.619327587,
+          1.4006946627768381e-08
+        ],
+        "published_HR_CI_P": [
+          "3.118",
+          "2.105",
+          "4.619",
+          "<.001"
+        ],
+        "score_groups_as_malignant_and_benign_counts": [
+          [
+            0,
+            8,
+            18
+          ],
+          [
+            1,
+            41,
+            21
+          ],
+          [
+            2,
+            197,
+            39
+          ]
+        ]
+      },
+      "flow_none_moderate_high": {
+        "grouped_logistic_OR_95CI_two_sided_Wald_P": [
+          3.699424934,
+          2.612916805,
+          5.237726979,
+          1.6570735812746467e-13
+        ],
+        "published_HR_CI_P": [
+          "3.699",
+          "2.613",
+          "5.238",
+          "<.001"
+        ],
+        "score_groups_as_malignant_and_benign_counts": [
+          [
+            0,
+            18,
+            36
+          ],
+          [
+            1,
+            46,
+            17
+          ],
+          [
+            2,
+            181,
+            25
+          ]
+        ]
+      }
+    },
+    "fraction_of_all_patients_benign_and_radical": 0.193846154,
+    "fraction_of_benign_patients_receiving_radical": 0.807692308,
+    "malignant": 247,
+    "nonmissing_HCG_abnormal_rate": {
+      "benign_printed_counts": [
+        8,
+        44
+      ],
+      "computed": 0.695652174,
+      "computed_benign": 0.153846154,
+      "discussion_benign": 0.154,
+      "discussion_malignant": 0.706,
+      "malignant_printed_counts": [
+        144,
+        63
+      ]
+    },
+    "organ_preserving_all_benign": 15,
+    "overall_benign_fraction": 0.24,
+    "radical": 310
+  },
+  "wang_2021": {
+    "auc_empirical_half_win_grid": {
+      "compatible_numerators": [
+        763
+      ],
+      "compatible_without_ties": [],
+      "denominator": 924
+    },
+    "matrices_matching_accuracy_and_sensitivity": [
+      {
+        "one_decimal_percent_matches": false,
+        "positive_negative_TP_TN": [
+          14,
+          33,
+          14,
+          22
+        ],
+        "true_specificity": 0.666666667,
+        "whole_percent_67_compatible": true
+      },
+      {
+        "one_decimal_percent_matches": false,
+        "positive_negative_TP_TN": [
+          33,
+          14,
+          33,
+          3
+        ],
+        "true_specificity": 0.214285714,
+        "whole_percent_67_compatible": false
+      }
+    ],
+    "printed_threshold_rates": [
+      ".766",
+      "1.000",
+      ".670"
+    ]
+  },
+  "wang_2026": {
+    "external": {
+      "AUC_point_and_empirical_half_win_grid": {
+        "compatible_numerators": [
+          1268,
+          1269
+        ],
+        "compatible_without_ties": [
+          1268
+        ],
+        "denominator": 1400,
+        "print": ".906"
+      },
+      "NPV_minus_malignant_positive_NPV": 0.260582011,
+      "confidence_intervals": [
+        {
+          "clopper_pearson": [
+            0.711969998,
+            0.922341181
+          ],
+          "clopper_pearson_matches": true,
+          "print": [
+            ".712",
+            ".922"
+          ],
+          "wald_clipped": [
+            0.738593949,
+            0.934133324
+          ],
+          "wald_matches": false
+        },
+        {
+          "clopper_pearson": [
+            0.751267237,
+            0.998734911
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".854",
+            "1.000"
+          ],
+          "wald_clipped": [
+            0.854483171,
+            1.0
+          ],
+          "wald_matches": true
+        },
+        {
+          "clopper_pearson": [
+            0.598636744,
+            0.895789568
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".632",
+            ".911"
+          ],
+          "wald_clipped": [
+            0.632313911,
+            0.910543232
+          ],
+          "wald_matches": true
+        },
+        {
+          "clopper_pearson": [
+            0.498186334,
+            0.862473446
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".531",
+            ".876"
+          ],
+          "wald_clipped": [
+            0.531467582,
+            0.875939826
+          ],
+          "wald_matches": true
+        },
+        {
+          "clopper_pearson": [
+            0.816522402,
+            0.999096201
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".896",
+            "1.000"
+          ],
+          "wald_clipped": [
+            0.895548342,
+            1.0
+          ],
+          "wald_matches": true
+        }
+      ],
+      "malignant_false_negatives_under_joint_relabeling": 8,
+      "malignant_positive_fractions_under_joint_relabeling": [
+        [
+          46,
+          55
+        ],
+        [
+          27,
+          35
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          19,
+          27
+        ]
+      ],
+      "malignant_positive_point_under_joint_relabeling": [
+        0.836363636,
+        0.771428571,
+        0.95,
+        0.964285714,
+        0.703703704
+      ],
+      "n": 55,
+      "printed_point": [
+        ".836",
+        ".950",
+        ".771",
+        ".704",
+        ".964"
+      ],
+      "printed_rate_fractions": [
+        [
+          46,
+          55
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          27,
+          35
+        ],
+        [
+          19,
+          27
+        ],
+        [
+          27,
+          28
+        ]
+      ],
+      "printed_rate_replay": [
+        0.836363636,
+        0.95,
+        0.771428571,
+        0.703703704,
+        0.964285714
+      ],
+      "sensitivity_minus_malignant_positive_sensitivity": 0.178571429,
+      "unique_positive_negative_TP_TN": [
+        20,
+        35,
+        19,
+        27
+      ]
+    },
+    "internal": {
+      "AUC_point_and_empirical_half_win_grid": {
+        "compatible_numerators": [
+          3339,
+          3340,
+          3341,
+          3342
+        ],
+        "compatible_without_ties": [
+          3340,
+          3342
+        ],
+        "denominator": 3596,
+        "print": ".929"
+      },
+      "NPV_minus_malignant_positive_NPV": 0.204334365,
+      "confidence_intervals": [
+        {
+          "clopper_pearson": [
+            0.763179756,
+            0.919868983
+          ],
+          "clopper_pearson_matches": true,
+          "print": [
+            ".763",
+            ".920"
+          ],
+          "wald_clipped": [
+            0.780558693,
+            0.927306476
+          ],
+          "wald_matches": false
+        },
+        {
+          "clopper_pearson": [
+            0.742460935,
+            0.979580137
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".799",
+            "1.000"
+          ],
+          "wald_clipped": [
+            0.7991511,
+            1.0
+          ],
+          "wald_matches": true
+        },
+        {
+          "clopper_pearson": [
+            0.705700994,
+            0.914096005
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".730",
+            ".925"
+          ],
+          "wald_clipped": [
+            0.730372676,
+            0.924799738
+          ],
+          "wald_matches": true
+        },
+        {
+          "clopper_pearson": [
+            0.568991756,
+            0.865966277
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".597",
+            ".877"
+          ],
+          "wald_clipped": [
+            0.596834473,
+            0.876849738
+          ],
+          "wald_matches": true
+        },
+        {
+          "clopper_pearson": [
+            0.837577782,
+            0.987700912
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".877",
+            "1.000"
+          ],
+          "wald_clipped": [
+            0.876600035,
+            1.0
+          ],
+          "wald_matches": true
+        }
+      ],
+      "malignant_false_negatives_under_joint_relabeling": 10,
+      "malignant_positive_fractions_under_joint_relabeling": [
+        [
+          76,
+          89
+        ],
+        [
+          48,
+          58
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          48,
+          51
+        ],
+        [
+          28,
+          38
+        ]
+      ],
+      "malignant_positive_point_under_joint_relabeling": [
+        0.853932584,
+        0.827586207,
+        0.903225806,
+        0.941176471,
+        0.736842105
+      ],
+      "n": 89,
+      "printed_point": [
+        ".854",
+        ".903",
+        ".828",
+        ".737",
+        ".941"
+      ],
+      "printed_rate_fractions": [
+        [
+          76,
+          89
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          48,
+          58
+        ],
+        [
+          28,
+          38
+        ],
+        [
+          48,
+          51
+        ]
+      ],
+      "printed_rate_replay": [
+        0.853932584,
+        0.903225806,
+        0.827586207,
+        0.736842105,
+        0.941176471
+      ],
+      "sensitivity_minus_malignant_positive_sensitivity": 0.0756396,
+      "unique_positive_negative_TP_TN": [
+        31,
+        58,
+        28,
+        48
+      ]
+    },
+    "training": {
+      "AUC_point_and_empirical_half_win_grid": {
+        "compatible_numerators": [
+          17607,
+          17608,
+          17609,
+          17610,
+          17611,
+          17612,
+          17613,
+          17614,
+          17615,
+          17616,
+          17617,
+          17618,
+          17619,
+          17620,
+          17621,
+          17622,
+          17623,
+          17624
+        ],
+        "compatible_without_ties": [
+          17608,
+          17610,
+          17612,
+          17614,
+          17616,
+          17618,
+          17620,
+          17622,
+          17624
+        ],
+        "denominator": 18720,
+        "print": ".941"
+      },
+      "NPV_minus_malignant_positive_NPV": 0.241809524,
+      "confidence_intervals": [
+        {
+          "clopper_pearson": [
+            0.817630871,
+            0.913109931
+          ],
+          "clopper_pearson_matches": true,
+          "print": [
+            ".818",
+            ".913"
+          ],
+          "wald_clipped": [
+            0.825341169,
+            0.916285626
+          ],
+          "wald_matches": false
+        },
+        {
+          "clopper_pearson": [
+            0.849866599,
+            0.982980029
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".880",
+            ".997"
+          ],
+          "wald_clipped": [
+            0.880040003,
+            0.996883074
+          ],
+          "wald_matches": true
+        },
+        {
+          "clopper_pearson": [
+            0.770039545,
+            0.895973658
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".780",
+            ".900"
+          ],
+          "wald_clipped": [
+            0.780441998,
+            0.900113558
+          ],
+          "wald_matches": true
+        },
+        {
+          "clopper_pearson": [
+            0.617991769,
+            0.817856171
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".631",
+            ".822"
+          ],
+          "wald_clipped": [
+            0.630832287,
+            0.821548666
+          ],
+          "wald_matches": true
+        },
+        {
+          "clopper_pearson": [
+            0.920093622,
+            0.991213567
+          ],
+          "clopper_pearson_matches": false,
+          "print": [
+            ".937",
+            ".999"
+          ],
+          "wald_clipped": [
+            0.937146407,
+            0.998853593
+          ],
+          "wald_matches": true
+        }
+      ],
+      "malignant_false_negatives_under_joint_relabeling": 23,
+      "malignant_positive_fractions_under_joint_relabeling": [
+        [
+          182,
+          209
+        ],
+        [
+          121,
+          144
+        ],
+        [
+          61,
+          65
+        ],
+        [
+          121,
+          125
+        ],
+        [
+          61,
+          84
+        ]
+      ],
+      "malignant_positive_point_under_joint_relabeling": [
+        0.870813397,
+        0.840277778,
+        0.938461538,
+        0.968,
+        0.726190476
+      ],
+      "n": 209,
+      "printed_point": [
+        ".871",
+        ".938",
+        ".840",
+        ".726",
+        ".968"
+      ],
+      "printed_rate_fractions": [
+        [
+          182,
+          209
+        ],
+        [
+          61,
+          65
+        ],
+        [
+          121,
+          144
+        ],
+        [
+          61,
+          84
+        ],
+        [
+          121,
+          125
+        ]
+      ],
+      "printed_rate_replay": [
+        0.870813397,
+        0.938461538,
+        0.840277778,
+        0.726190476,
+        0.968
+      ],
+      "sensitivity_minus_malignant_positive_sensitivity": 0.098183761,
+      "unique_positive_negative_TP_TN": [
+        65,
+        144,
+        61,
+        121
+      ]
+    }
+  },
+  "wang_2026_Wald_CI_count_for_conditional_rates": 12,
+  "wang_2026_cohort_mapping": [
+    {
+      "benign": [
+        65,
+        31,
+        20
+      ],
+      "malignant": [
+        144,
+        58,
+        35
+      ],
+      "orientation": "BBB"
+    }
+  ],
+  "wang_2026_exact_CI_count_for_accuracy": 3,
+  "zeng_2022": {
+    "accuracy_numerators_if_82": [],
+    "auc_empirical_half_win_grid": {
+      "compatible_numerators": [
+        2453,
+        2454
+      ],
+      "compatible_without_ties": [
+        2454
+      ],
+      "denominator": 2714
+    },
+    "first_denominator_for_accuracy_alone": 166,
+    "first_denominator_numerators_for_accuracy_alone": [
+      145
+    ],
+    "labels": [
+      {
+        "positive_negative": [
+          23,
+          59
+        ],
+        "sensitivity_numerators": [],
+        "specificity_numerators": [
+          57
+        ]
+      },
+      {
+        "positive_negative": [
+          59,
+          23
+        ],
+        "sensitivity_numerators": [],
+        "specificity_numerators": []
+      }
+    ],
+    "pooled_accuracy_rounding_box_given_positive_23_negative_59": [
+      0.885,
+      0.886
+    ],
+    "threshold_rates": {
+      "accuracy": ".8735",
+      "se": ".679",
+      "sp": ".966"
+    },
+    "up_to_82_compatible_with_sensitivity_specificity_only": [
+      {
+        "acc": 0.824561404,
+        "all_three": false,
+        "positive_negative_TP_TN": [
+          28,
+          29,
+          19,
+          28
+        ]
+      },
+      {
+        "acc": 0.780487805,
+        "all_three": false,
+        "positive_negative_TP_TN": [
+          53,
+          29,
+          36,
+          28
+        ]
+      }
+    ]
+  }
+}

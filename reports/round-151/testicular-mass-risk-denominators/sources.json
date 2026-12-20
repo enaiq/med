@@ -1,0 +1,80 @@
+{
+  "round": 151,
+  "title": "睾丸肿块术前鉴别：正类方向、手术分母与原刊阈值",
+  "fixed_review_head": "ae6137dc9d4a3c835006227156a9ef881dae8351a21205793d044aeefb49ab7f",
+  "publication_sources": [
+    {
+      "name": "Wang Cg et al., Scientific Reports 16:17011 (2026)",
+      "doi": "10.1038/s41598-026-47759-1",
+      "url": "https://www.nature.com/articles/s41598-026-47759-1",
+      "locators": [
+        "Methods: Research subjects",
+        "Results: pathological distribution 237 malignant/116 benign",
+        "Results: Analysis of discriminative factors, 209/144",
+        "Results: performance, Validation of the nomogram prediction model, risk stratification",
+        "Discussion references 14 and 15"
+      ],
+      "role": "principal three-split rate and confidence interval audit"
+    },
+    {
+      "name": "Song G et al., Asian Journal of Andrology 21:196–200 (2019)",
+      "doi": "10.4103/aja.aja_119_18",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6413548/",
+      "publisher_landing": "https://www.asiaandro.com/Abstract.asp?doi=10.4103%2Faja.aja_119_18",
+      "locators": [
+        "Abstract and Results, operation totals and malignant/benign distribution",
+        "Table 1 grade units and pathology group counts",
+        "Table 2 univariable columns labeled HR and 95% CI",
+        "Discussion: diameter cutoff, HCG, and total benign fraction"
+      ],
+      "role": "domestic original study cited by Wang 2026, source for 24 percent, model labels and measurement units"
+    },
+    {
+      "name": "Song G, Annals of Oncology 28 suppl 10, 275P (2017)",
+      "doi": "10.1093/annonc/mdx661.003",
+      "url": "https://academic.oup.com/annonc/article/28/suppl_10/mdx661.003/4652543",
+      "locators": [
+        "Abstract Methods, Results, Conclusions"
+      ],
+      "role": "conference version provenance and previously reported 24 percent wording"
+    },
+    {
+      "name": "Zeng XK et al., Journal of China Clinic Medical Imaging 33(3):197–200 (2022)",
+      "doi": null,
+      "catalog_article_id": "548098745",
+      "url": "https://edt.cqvip.com/journal/zglcyxyxzz/article/548098745",
+      "issue_landing": "https://edt.cqvip.com/journal/zglcyxyxzz/archive/2022/03/1373388900?page=2",
+      "locators": [
+        "正式题名，页码，卷期和引文",
+        "摘要 方法和结果",
+        "文章页面信息的日期 2024-05-10 独立于期次"
+      ],
+      "role": "domestic primary public abstract and subtypes; DOI not displayed"
+    },
+    {
+      "name": "Wang JH et al., Radiologic Practice 2021(9):1122–1126",
+      "doi": "10.13609/j.cnki.1000-0313.2021.09.009",
+      "url": "https://fsxsj.tjh.com.cn/ch/reader/view_abstract.aspx?file_no=20210909&flag=1",
+      "locators": [
+        "中文摘要 病理分组和阈值"
+      ],
+      "role": "domestic comparator, rounding sensitivity control"
+    },
+    {
+      "name": "Fang F et al., Journal of Cancer Research and Clinical Oncology 150:18 (2024)",
+      "doi": "10.1007/s00432-023-05549-6",
+      "url": "https://link.springer.com/article/10.1007/s00432-023-05549-6",
+      "locators": [
+        "Abstract, Research subjects, Development and validation of clinical model and CDLR"
+      ],
+      "role": "existing cited comparison; two endpoints and 49-patient external validation, not an originality claim"
+    }
+  ],
+  "reproduction": {
+    "input": "Published aggregate text only",
+    "program": "verify.py",
+    "stdout": "results.json",
+    "command": "python3 verify.py | diff -u results.json -",
+    "requires": "Python standard library"
+  }
+}
