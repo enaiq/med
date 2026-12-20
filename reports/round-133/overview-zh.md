@@ -6,6 +6,7 @@
 | --- | --- |
 | [原发灶不明肿瘤分子溯源](cup-tissue-origin-reference-audit/report-zh.md) | 94.4%来自已知病理标本；分开核对三项预测产出、监管范围与表3百分比。 |
 | [卵巢支持–间质细胞瘤分期转引](ovarian-slct-stage-citation-chain/report-zh.md) | 原协和IC复发在Gouy表列为IA；根治复发3/5/6%与80例化疗分母复核。 |
+| [胰腺癌术前随机试验证据](pancreatic-neoadjuvant-rct-provenance/report-zh.md) | 核查ESPAC5药物组、NUPAT‑01随机分组与R0、PREOPANC及NEONAX发表数字。 |
 
 ## 证据边界
 
