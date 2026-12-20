@@ -1,0 +1,369 @@
+{
+  "schema": "med.aggregate-evidence.v1",
+  "audit_date_utc": "2026-12-20",
+  "fixed_repo": {
+    "repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "pin": "96f172107a928af96ef455a00c854b8373140184518eb017e30c60e1886e8f83",
+    "neighbor_reports_read": [
+      "reports/round-14/prostate-geo-provenance/README.md",
+      "reports/round-15/mp1000-urologic-pivotal-chain/report-zh.md",
+      "reports/round-29/chart-pro-chain/report-zh.md",
+      "reports/round-42/stampede-prostate-guidance-provenance/README.md",
+      "reports/round-69/localized-prostate-monitoring/report-zh.md",
+      "reports/round-113/prostate-radiotherapy-evidence-lineage/report-zh.md",
+      "reports/round-140/postprostatectomy-radiotherapy-evidence/report-zh.md",
+      "reports/round-146/prostate-mri-first-biopsy-evidence-transfers/report-zh.md"
+    ],
+    "same_chinese_guideline_prior_fields": [
+      "R29 CHART疼痛规则",
+      "R42 STAMPEDE-M0 / CHAARTED归属",
+      "R69 ProtecT/PIVOT监测"
+    ]
+  },
+  "source": {
+    "caca_2026": {
+      "label": "《中国癌症杂志》2026年第36卷第9期911–968",
+      "doi": "10.19401/j.cnki.1007-3639.2026.09.010",
+      "url": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2026.09.010/",
+      "locator": "期刊排印印页929（全文物理页19），§3.3.5.1 PROTEUS、CALGB 90203；§3.3.5.2(1) SWOG S9921与ECOG 3886"
+    },
+    "proteus_primary": {
+      "label": "NEJM PROTEUS 主试验；2026-05-31网上发表",
+      "doi": "10.1056/NEJMoa2603878",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42223077/",
+      "locator": "Abstract Methods/Results，双主终点定义与两组"
+    },
+    "proteus_asco": {
+      "label": "ASCO 2026 LBA1正式会摘",
+      "doi": "10.1200/JCO.2026.44.17_suppl.LBA1",
+      "url": "https://www.asco.org/abstracts-presentations/260407/abstract",
+      "locator": "Methods/Results，复合病理结局与中心MFS"
+    },
+    "proteus_astro": {
+      "label": "ASTRO正式点评",
+      "url": "https://www.astro.org/news-and-publications/news-and-media-center/media-resources/proteus-response",
+      "locator": "已公开区分复合终点及主要MFS与仅常规影像"
+    },
+    "proteus_substudy": {
+      "label": "European Urology PROTEUS开放子试验；2026-10-24在线",
+      "doi": "10.1016/j.eururo.2026.10.016",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0302283826024760",
+      "locator": "Abstract及Methods/Study design，两个不同随机集、对照和主终点"
+    },
+    "proteus_register": {
+      "label": "ClinicalTrials.gov NCT03767244",
+      "url": "https://clinicaltrials.gov/study/NCT03767244?viewType=Card",
+      "locator": "公开展示 Last Update Posted 2026-07-31；Enrollment (Actual)；Study Plan / Primary Outcome Measures两行"
+    },
+    "swog_primary": {
+      "label": "JCO SWOG S9921 随机原刊",
+      "doi": "10.1200/JCO.2017.76.4126",
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.2017.76.4126",
+      "locator": "Abstract/Methods/Results：ADT vs ADT+MP、两臂10年OS与设计预期"
+    },
+    "swog_register": {
+      "label": "SWOG S9921 正式项目",
+      "url": "https://www.swog.org/clinical-trials/s9921",
+      "locator": "Trial title/Publication records；NCT00004124"
+    },
+    "ecog_primary": {
+      "label": "Lancet Oncology ECOG EST 3886长期随访",
+      "doi": "10.1016/S1470-2045(06)70700-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16750497/",
+      "locator": "Abstract Methods：pN1术后即刻 vs 延迟ADT随机"
+    },
+    "calgb_primary": {
+      "label": "JCO CALGB 90203 随机原刊",
+      "doi": "10.1200/JCO.20.00315",
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.20.00315",
+      "locator": "Abstract及Discussion，主要3年BPFS、总体BPFS/MFS及后续治疗"
+    },
+    "calgb_open": {
+      "label": "U California 开放机构存档",
+      "url": "https://escholarship.org/uc/item/5d38859g",
+      "locator": "原刊著录及公开摘要入口"
+    },
+    "rtog_early": {
+      "label": "JCO RTOG0521 首报；期刊现行版本",
+      "doi": "10.1200/JCO.18.02158",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.18.02158",
+      "locator": "Abstract、Table 3（分层）、Publisher's Note"
+    },
+    "rtog_early_correction": {
+      "label": "JCO 2021独立正式更正",
+      "doi": "10.1200/JCO.21.01150",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.21.01150",
+      "locator": "印1949，摘要、印1161及表3中DFS"
+    },
+    "rtog_long": {
+      "label": "Eur Urol RTOG0521长期原刊，2023;84:156–163",
+      "doi": "10.1016/j.eururo.2023.04.024",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0302283823027884",
+      "locator": "Abstract 与 §3 Results 远处转移；另见作者稿 PMC10662642"
+    },
+    "rtog_long_correction": {
+      "label": "Eur Urol RTOG0521长期原刊2024更正",
+      "doi": "10.1016/j.eururo.2024.06.009",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0302283824024436",
+      "locator": "Corrigendum的两段正式更正事项（死亡模型和DM P值）；首段摘要仍列原字段"
+    },
+    "chinese_reprint": {
+      "label": "2024-09-08 署名转载；列2020泌尿外科杂志增刊著录",
+      "doi": "10.3760/cma.j.cn112330-20201125-00003",
+      "url": "https://www.cancer361.com/cancer_type/Prostate%20cancer/prostate%20cancer%20drug/2024-09-08/10377.html",
+      "locator": "§三 RTOG 0521段；转载见原数字，正式刊本文字未单独核定"
+    },
+    "proteus_previous_public_discussion": {
+      "label": "既有叙述性综述",
+      "url": "https://tau.amegroups.org/article/view/162073/html",
+      "locator": "PROTEUS 段区分pCR/MRD与pCR、常规影像与聚合影像"
+    },
+    "calgb_author_statement": {
+      "label": "ASCO Post对CALGB 90203研究结果的公开报道",
+      "url": "https://ascopost.com/articles/2020/08-august/does-adding-neoadjuvant-chemohormonal-therapy-to-surgery-in-patients-with-localized-high-risk-prostate-cancer-improve-biochemical-pfs/",
+      "locator": "研究者原文被引的48%、43%、52%和BPFS删失句"
+    }
+  },
+  "proteus": {
+    "nct": "NCT03767244",
+    "registered_total_actual": 2517,
+    "main": {
+      "treatment_order": [
+        "apalutamide plus ADT with surgery",
+        "placebo plus ADT with surgery"
+      ],
+      "n": [
+        1057,
+        1052
+      ],
+      "median_followup_months": 61.7,
+      "main_primary_pathology": "pathological complete response OR minimal residual disease; one composite in both arms",
+      "pathology_composite_reported_percent": [
+        8.9,
+        1
+      ],
+      "published_OR": 10.17,
+      "OR95CI": [
+        5.27,
+        19.64
+      ],
+      "five_year_MFS_percent": [
+        78.2,
+        73.5
+      ],
+      "MFS_HR": 0.8,
+      "MFS_95CI": [
+        0.67,
+        0.96
+      ],
+      "MFS_p_ASCO": 0.0169,
+      "MFS_p_NEJM": 0.02,
+      "primary_MFS_measure": "conventional imaging or PSMA PET, plus prespecified event components"
+    },
+    "substudy": {
+      "n": [
+        102,
+        306
+      ],
+      "cutoff": "2026-07-13",
+      "published_online": "2026-10-24",
+      "nonoverlap_with_main_explicit": true,
+      "comparator": "radical prostatectomy without neoadjuvant treatment; later physician-directed postoperative management",
+      "primary": "EFS",
+      "three_year_efs_percent": [
+        63,
+        41
+      ],
+      "efs_hr": 0.38,
+      "efs_ci": [
+        0.26,
+        0.55
+      ]
+    },
+    "caca_reported_pathology_as_separate_endpoint_pct": {
+      "pCR": 8.9,
+      "MRD": 1
+    },
+    "registry_public_snapshot": {
+      "posted": "2026-07-31",
+      "first_primary_display_label": "Percentage of Participants with Pathologic complete response (pCR)",
+      "first_primary_display_description": "pCR is assessed by a pathology blinded independent central radiology review (BICR) as defined in the pathology charter.",
+      "first_primary_public_description_mentions_MRD": false
+    }
+  },
+  "swog_s9921": {
+    "nct": "NCT00004124",
+    "arm_order": [
+      "postoperative ADT",
+      "postoperative ADT plus mitoxantrone/prednisone"
+    ],
+    "ten_year_os_percent": [
+      87,
+      86
+    ],
+    "control_design_expected_ten_year_os_percent": 50,
+    "HR_addon_vs_control": 1.06,
+    "CI95": [
+      0.79,
+      1.43
+    ]
+  },
+  "calgb90203": {
+    "nct": "NCT00430183",
+    "randomized_n": 788,
+    "median_followup_years": 6.1,
+    "three_year_BPFS_primary_pct": [
+      89,
+      84
+    ],
+    "three_year_difference_CI_pp": [
+      -1,
+      11
+    ],
+    "three_year_p": 0.11,
+    "overall_BPFS_HR": {
+      "point": 0.69,
+      "ci": [
+        0.48,
+        0.99
+      ]
+    },
+    "MFS_HR": {
+      "point": 0.7,
+      "ci": [
+        0.51,
+        0.95
+      ]
+    },
+    "OS_HR": {
+      "point": 0.61,
+      "ci": [
+        0.4,
+        0.94
+      ]
+    },
+    "subsequent_treatment_before_criterion_pct": {
+      "overall": 48,
+      "neoadjuvant": 43,
+      "surgery": 52
+    }
+  },
+  "rtog0521": {
+    "nct": "NCT00288080",
+    "enrolled": 612,
+    "eligible_arm_order": [
+      "ADT + radiotherapy",
+      "ADT + radiotherapy + docetaxel"
+    ],
+    "eligible_per_arm": [
+      281,
+      282
+    ],
+    "early_2019": {
+      "os_4y_pct": [
+        88.7,
+        93.3
+      ],
+      "OS_HR": 0.69,
+      "OS_CI90": [
+        0.49,
+        0.97
+      ],
+      "OS_one_sided_p": 0.034,
+      "dfs_before_erratum": {
+        "pct": [
+          54.9,
+          65.4
+        ],
+        "hr": 0.76,
+        "ci": [
+          0.58,
+          0.99
+        ],
+        "p": 0.043
+      },
+      "dfs_after_2021_erratum": {
+        "pct": [
+          54.9,
+          65.2
+        ],
+        "hr": 0.77,
+        "ci": [
+          0.59,
+          1
+        ],
+        "p": 0.053
+      },
+      "dm_6y_pct": [
+        14,
+        9.1
+      ]
+    },
+    "late_2023": {
+      "median_followup_survivors_years": 10.4,
+      "os_10y_pct": [
+        64,
+        69
+      ],
+      "OS_HR": 0.89,
+      "OS_CI90": [
+        0.7,
+        1.14
+      ],
+      "OS_one_sided_p": 0.22,
+      "DFS_HR": 0.92,
+      "DFS_CI95_in_abstract": [
+        0.73,
+        1.14
+      ],
+      "DM_HR": 0.84,
+      "DM_CI95_in_abstract": [
+        0.73,
+        1.14
+      ],
+      "DM_CI95_in_body": [
+        0.58,
+        1.22
+      ],
+      "DM_p_in_body": 0.59
+    },
+    "corrigendum_2024": {
+      "DM_corrected_logrank_p": 0.29,
+      "DM_CI95_still_shown_in_reproduced_abstract": [
+        0.73,
+        1.14
+      ],
+      "prostate_cancer_death_before": {
+        "hr": 0.65,
+        "ci": [
+          0.41,
+          1.03
+        ],
+        "p": 0.079
+      },
+      "prostate_cancer_death_after": {
+        "hr": 0.66,
+        "ci": [
+          0.41,
+          1.04
+        ],
+        "p": 0.063
+      }
+    }
+  },
+  "prior_check": {
+    "search_terms": [
+      "两组随机、复合结局、随机臂与‘分别’；CACA DOI/PROTEUS/S9921/0521精确词＋PubPeer/Blacklight/Retraction Watch/勘误",
+      "0521正式2021和2024勘误",
+      "相关ASTRO正式说明及叙述性综述"
+    ],
+    "already_known": [
+      "2021首报DFS更正",
+      "2024长期DM P值及前列腺癌死亡更正",
+      "原随机结果和局部指南，对照差异及PROTEUS复合属性已有解释",
+      "早期与长期OS改变已公开讨论"
+    ],
+    "scope": "公开可索引，字段级核对"
+  }
+}
