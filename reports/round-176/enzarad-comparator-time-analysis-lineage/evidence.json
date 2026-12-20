@@ -1,0 +1,176 @@
+{
+  "audit": {
+    "round": 176,
+    "trial": "ENZARAD (ANZUP 1303)",
+    "trial_id": "NCT02446444",
+    "dedup_base": "694ef8a050eaf384015745ed25245920c0819138cca7f79e1cc0558a4adfa393",
+    "dedup_nearby_rounds": [
+      69,
+      113,
+      140,
+      155,
+      171
+    ]
+  },
+  "sources": {
+    "jco": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO-26-01794",
+      "doi": "10.1200/JCO-26-01794",
+      "location": "Published online 2026-10-24; Study Assessments and Primary End Point; Results, Table 1, Efficacy Analyses, Prespecified Subgroup and Alternative End Point Analyses, Safety/Table 2, Discussion"
+    },
+    "jco_nlm": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42921729/",
+      "location": "Publisher-provided formal abstract and publication metadata"
+    },
+    "china": {
+      "url": "https://www.bjcancer.org.cn/Html/News/Articles/1001967.html",
+      "location": "Global Oncology Bulletin of Peking University Cancer Hospital; 2026-12-01, three Results sentences; actual reference to JCO online 2026-10-24"
+    },
+    "early": {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ajco.12432_2",
+      "location": "Asia-Pacific Journal of Clinical Oncology, 2015 poster abstracts, item 273 ENZARAD, Trial Design"
+    },
+    "esmo": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2825%2904872-0/abstract",
+      "location": "Annals of Oncology ESMO 2025 original abstract LBA86 and Table"
+    },
+    "anzup": {
+      "url": "https://anzup.org.au/anzup-at-esmo-2025-enzarad/",
+      "location": "Trial group lay report and original ESMO result page, What was the trial about?; How was the effect of treatment measured?; later summary below Poster presentation"
+    },
+    "urology": {
+      "url": "https://www.urology.com.cn/home/Detail?id=492",
+      "location": "Chinese annual review, Local progression and biochemical recurrence, positive comparison of 2025 meeting coverage"
+    },
+    "prior_medprober": {
+      "url": "https://www.medprober.com/drugs/prostate-cancer/enzarad/",
+      "location": "Existing Chinese explanatory secondary coverage on the interaction and randomized-plan distinction"
+    }
+  },
+  "arms": [
+    "enzalutamide",
+    "conventional nonsteroidal antiandrogen"
+  ],
+  "comparator_labels": {
+    "formal_design": "NSAA",
+    "jco_mfs_component_sentence": "placebo",
+    "cn_recap": "NSAA"
+  },
+  "randomisation": {
+    "n": [
+      401,
+      401
+    ],
+    "total": 802
+  },
+  "mfs_ci": {
+    "five_year_control_assumption_pct": 76,
+    "formal_time_origin": "randomisation",
+    "reported_by_anzup_lay_start": "commencement of treatment",
+    "reported_by_anzup_summary_start": "randomisation",
+    "background_adt_started_before_randomisation_pct": 47,
+    "med_followup_months": 92,
+    "component_metastasis": [
+      46,
+      50
+    ],
+    "component_death_before_metastasis": [
+      52,
+      59
+    ],
+    "event_people": [
+      98,
+      109
+    ],
+    "total_events": 207,
+    "eight_year_pct": [
+      74,
+      72
+    ],
+    "hazard_ratio": 0.88,
+    "ci": [
+      0.67,
+      1.15
+    ],
+    "p": 0.34
+  },
+  "safety": {
+    "population_n": [
+      400,
+      399
+    ],
+    "worst_grade_n": [
+      [
+        36,
+        174,
+        163,
+        19,
+        3
+      ],
+      [
+        49,
+        157,
+        165,
+        16,
+        4
+      ]
+    ],
+    "any_event_people": [
+      395,
+      391
+    ],
+    "worst_grade_3_to_5_people": [
+      185,
+      185
+    ],
+    "cn_unit": "例次",
+    "published_unit": "participants; worst grade per row"
+  },
+  "pelvic": {
+    "planned_by_arm": [
+      162,
+      162
+    ],
+    "not_planned_by_arm": [
+      239,
+      239
+    ],
+    "planned_actual": 299,
+    "not_planned_actual": 36,
+    "cN1_with_plan": 88,
+    "other_with_plan_as_printed": 236,
+    "planned_hr": 0.47,
+    "planned_ci": [
+      0.29,
+      0.76
+    ],
+    "not_planned_hr": 1.25,
+    "not_planned_ci": [
+      0.89,
+      1.76
+    ],
+    "unadjusted_interaction_p_upper": 0.001,
+    "adjusted_interaction_p": 0.004,
+    "cN1_hr": 0.43,
+    "cN1_ci": [
+      0.2,
+      0.92
+    ],
+    "cN0_hr": 0.97,
+    "cN0_ci": [
+      0.72,
+      1.3
+    ],
+    "stage_unadjusted_interaction_p": 0.04,
+    "stage_adjusted_interaction_p": 0.11
+  },
+  "design_versions": {
+    "early_primary": "overall survival",
+    "published_version_4_date": "2020-06-18",
+    "changed_primary": "metastasis-free survival by conventional imaging",
+    "per_author_timing": "before unblinded data review",
+    "trigger_mfs_ci_event": 200,
+    "analysis_event_cutoff": "2025-05-20",
+    "database_lock": "2025-08-13"
+  }
+}
