@@ -6,6 +6,7 @@
 | --- | --- |
 | [唾液腺黏液表皮样癌分级](salivary-mec-grade-outcome-lineage/report-zh.md) | 核对454人年龄分母、Healey与MSK重复比例、AFIP节点人数与10年结局。 |
 | [口咽癌循环HPV DNA随访](hpv-ctdna-surveillance-evidence/report-zh.md) | 12条阴性似然比区间复得阳性方差指纹；核对全阳性子集、Chera勘误及国内转引。 |
+| [Wilson病脂肪肝模型](wilson-steatosis-validation/report-zh.md) | 图示1296/566与表2指标1305/557分母；同一训练ROC最大Youden条件下六条AUC越界。 |
 
 ## 证据边界
 

@@ -1,0 +1,719 @@
+{
+  "input": {
+    "total": 1862,
+    "outcome_positive": 1296,
+    "outcome_negative": 566,
+    "printed_partition": {
+      "train": 1296,
+      "validation": 566
+    },
+    "search_total_range": [
+      2,
+      1862
+    ],
+    "rounding": "nearest .001, half up; also both boundary points included"
+  },
+  "partition": {
+    "train": {
+      "rows_compatible_at_printed_n": [
+        "DT",
+        "XGBoost",
+        "LightGBM"
+      ],
+      "common": [
+        {
+          "n": 1305,
+          "positive": 908,
+          "negative": 397
+        }
+      ],
+      "common_inclusive_endpoints": [
+        {
+          "n": 1305,
+          "positive": 908,
+          "negative": 397
+        }
+      ],
+      "individual_pool_counts": {
+        "LR": 111,
+        "DT": 116,
+        "RF": 3,
+        "XGBoost": 83,
+        "LightGBM": 81,
+        "SVM": 99,
+        "ANN": 197
+      },
+      "per_model_at_minimum_common": [
+        {
+          "model": "LR",
+          "n": 1305,
+          "positive": 908,
+          "TP": 826,
+          "FN": 82,
+          "TN": 124,
+          "FP": 273,
+          "rates": {
+            "accuracy": 0.727969349,
+            "precision": 0.751592357,
+            "sensitivity": 0.90969163,
+            "specificity": 0.312342569,
+            "F1": 0.823119083,
+            "Youden": 0.222034199,
+            "PPV": 0.751592357,
+            "NPV": 0.601941748
+          },
+          "printed": {
+            "accuracy": 0.728,
+            "precision": 0.752,
+            "sensitivity": 0.91,
+            "specificity": 0.312,
+            "F1": 0.823,
+            "Youden": 0.222,
+            "PPV": 0.752,
+            "NPV": 0.602
+          }
+        },
+        {
+          "model": "DT",
+          "n": 1305,
+          "positive": 908,
+          "TP": 907,
+          "FN": 1,
+          "TN": 137,
+          "FP": 260,
+          "rates": {
+            "accuracy": 0.8,
+            "precision": 0.777206512,
+            "sensitivity": 0.998898678,
+            "specificity": 0.345088161,
+            "F1": 0.874216867,
+            "Youden": 0.34398684,
+            "PPV": 0.777206512,
+            "NPV": 0.992753623
+          },
+          "printed": {
+            "accuracy": 0.8,
+            "precision": 0.777,
+            "sensitivity": 0.999,
+            "specificity": 0.345,
+            "F1": 0.874,
+            "Youden": 0.344,
+            "PPV": 0.777,
+            "NPV": 0.993
+          }
+        },
+        {
+          "model": "RF",
+          "n": 1305,
+          "positive": 908,
+          "TP": 903,
+          "FN": 5,
+          "TN": 143,
+          "FP": 254,
+          "rates": {
+            "accuracy": 0.801532567,
+            "precision": 0.780466724,
+            "sensitivity": 0.994493392,
+            "specificity": 0.360201511,
+            "F1": 0.874576271,
+            "Youden": 0.354694903,
+            "PPV": 0.780466724,
+            "NPV": 0.966216216
+          },
+          "printed": {
+            "accuracy": 0.802,
+            "precision": 0.78,
+            "sensitivity": 0.994,
+            "specificity": 0.36,
+            "F1": 0.875,
+            "Youden": 0.355,
+            "PPV": 0.78,
+            "NPV": 0.966
+          }
+        },
+        {
+          "model": "XGBoost",
+          "n": 1305,
+          "positive": 908,
+          "TP": 901,
+          "FN": 7,
+          "TN": 123,
+          "FP": 274,
+          "rates": {
+            "accuracy": 0.78467433,
+            "precision": 0.766808511,
+            "sensitivity": 0.992290749,
+            "specificity": 0.309823678,
+            "F1": 0.865098416,
+            "Youden": 0.302114426,
+            "PPV": 0.766808511,
+            "NPV": 0.946153846
+          },
+          "printed": {
+            "accuracy": 0.785,
+            "precision": 0.767,
+            "sensitivity": 0.992,
+            "specificity": 0.31,
+            "F1": 0.865,
+            "Youden": 0.302,
+            "PPV": 0.767,
+            "NPV": 0.946
+          }
+        },
+        {
+          "model": "LightGBM",
+          "n": 1305,
+          "positive": 908,
+          "TP": 900,
+          "FN": 8,
+          "TN": 140,
+          "FP": 257,
+          "rates": {
+            "accuracy": 0.796934866,
+            "precision": 0.777873812,
+            "sensitivity": 0.991189427,
+            "specificity": 0.352644836,
+            "F1": 0.871670702,
+            "Youden": 0.343834264,
+            "PPV": 0.777873812,
+            "NPV": 0.945945946
+          },
+          "printed": {
+            "accuracy": 0.797,
+            "precision": 0.778,
+            "sensitivity": 0.991,
+            "specificity": 0.353,
+            "F1": 0.872,
+            "Youden": 0.344,
+            "PPV": 0.778,
+            "NPV": 0.946
+          }
+        },
+        {
+          "model": "SVM",
+          "n": 1305,
+          "positive": 908,
+          "TP": 881,
+          "FN": 27,
+          "TN": 86,
+          "FP": 311,
+          "rates": {
+            "accuracy": 0.740996169,
+            "precision": 0.73909396,
+            "sensitivity": 0.970264317,
+            "specificity": 0.216624685,
+            "F1": 0.839047619,
+            "Youden": 0.186889002,
+            "PPV": 0.73909396,
+            "NPV": 0.761061947
+          },
+          "printed": {
+            "accuracy": 0.741,
+            "precision": 0.739,
+            "sensitivity": 0.97,
+            "specificity": 0.217,
+            "F1": 0.839,
+            "Youden": 0.187,
+            "PPV": 0.739,
+            "NPV": 0.761
+          }
+        },
+        {
+          "model": "ANN",
+          "n": 1305,
+          "positive": 908,
+          "TP": 831,
+          "FN": 77,
+          "TN": 160,
+          "FP": 237,
+          "rates": {
+            "accuracy": 0.759386973,
+            "precision": 0.778089888,
+            "sensitivity": 0.915198238,
+            "specificity": 0.40302267,
+            "F1": 0.841093117,
+            "Youden": 0.318220908,
+            "PPV": 0.778089888,
+            "NPV": 0.675105485
+          },
+          "printed": {
+            "accuracy": 0.759,
+            "precision": 0.778,
+            "sensitivity": 0.915,
+            "specificity": 0.403,
+            "F1": 0.841,
+            "Youden": 0.318,
+            "PPV": 0.778,
+            "NPV": 0.675
+          }
+        }
+      ]
+    },
+    "validation": {
+      "rows_compatible_at_printed_n": [],
+      "common": [
+        {
+          "n": 557,
+          "positive": 388,
+          "negative": 169
+        },
+        {
+          "n": 1114,
+          "positive": 776,
+          "negative": 338
+        },
+        {
+          "n": 1671,
+          "positive": 1164,
+          "negative": 507
+        }
+      ],
+      "common_inclusive_endpoints": [
+        {
+          "n": 557,
+          "positive": 388,
+          "negative": 169
+        },
+        {
+          "n": 1114,
+          "positive": 776,
+          "negative": 338
+        },
+        {
+          "n": 1671,
+          "positive": 1164,
+          "negative": 507
+        }
+      ],
+      "individual_pool_counts": {
+        "LR": 212,
+        "DT": 113,
+        "RF": 49,
+        "XGBoost": 29,
+        "LightGBM": 7,
+        "SVM": 30,
+        "ANN": 60
+      },
+      "per_model_at_minimum_common": [
+        {
+          "model": "LR",
+          "n": 557,
+          "positive": 388,
+          "TP": 341,
+          "FN": 47,
+          "TN": 56,
+          "FP": 113,
+          "rates": {
+            "accuracy": 0.712746858,
+            "precision": 0.751101322,
+            "sensitivity": 0.878865979,
+            "specificity": 0.331360947,
+            "F1": 0.809976247,
+            "Youden": 0.210226926,
+            "PPV": 0.751101322,
+            "NPV": 0.54368932
+          },
+          "printed": {
+            "accuracy": 0.713,
+            "precision": 0.751,
+            "sensitivity": 0.879,
+            "specificity": 0.331,
+            "F1": 0.81,
+            "Youden": 0.21,
+            "PPV": 0.751,
+            "NPV": 0.544
+          }
+        },
+        {
+          "model": "DT",
+          "n": 557,
+          "positive": 388,
+          "TP": 386,
+          "FN": 2,
+          "TN": 64,
+          "FP": 105,
+          "rates": {
+            "accuracy": 0.807899461,
+            "precision": 0.786150713,
+            "sensitivity": 0.994845361,
+            "specificity": 0.378698225,
+            "F1": 0.878270762,
+            "Youden": 0.373543586,
+            "PPV": 0.786150713,
+            "NPV": 0.96969697
+          },
+          "printed": {
+            "accuracy": 0.808,
+            "precision": 0.786,
+            "sensitivity": 0.995,
+            "specificity": 0.379,
+            "F1": 0.878,
+            "Youden": 0.374,
+            "PPV": 0.786,
+            "NPV": 0.97
+          }
+        },
+        {
+          "model": "RF",
+          "n": 557,
+          "positive": 388,
+          "TP": 384,
+          "FN": 4,
+          "TN": 69,
+          "FP": 100,
+          "rates": {
+            "accuracy": 0.813285458,
+            "precision": 0.79338843,
+            "sensitivity": 0.989690722,
+            "specificity": 0.408284024,
+            "F1": 0.880733945,
+            "Youden": 0.397974745,
+            "PPV": 0.79338843,
+            "NPV": 0.945205479
+          },
+          "printed": {
+            "accuracy": 0.813,
+            "precision": 0.793,
+            "sensitivity": 0.99,
+            "specificity": 0.408,
+            "F1": 0.881,
+            "Youden": 0.398,
+            "PPV": 0.793,
+            "NPV": 0.945
+          }
+        },
+        {
+          "model": "XGBoost",
+          "n": 557,
+          "positive": 388,
+          "TP": 384,
+          "FN": 4,
+          "TN": 61,
+          "FP": 108,
+          "rates": {
+            "accuracy": 0.798922801,
+            "precision": 0.780487805,
+            "sensitivity": 0.989690722,
+            "specificity": 0.360946746,
+            "F1": 0.872727273,
+            "Youden": 0.350637467,
+            "PPV": 0.780487805,
+            "NPV": 0.938461538
+          },
+          "printed": {
+            "accuracy": 0.799,
+            "precision": 0.78,
+            "sensitivity": 0.99,
+            "specificity": 0.361,
+            "F1": 0.873,
+            "Youden": 0.351,
+            "PPV": 0.78,
+            "NPV": 0.938
+          }
+        },
+        {
+          "model": "LightGBM",
+          "n": 557,
+          "positive": 388,
+          "TP": 386,
+          "FN": 2,
+          "TN": 71,
+          "FP": 98,
+          "rates": {
+            "accuracy": 0.820466786,
+            "precision": 0.797520661,
+            "sensitivity": 0.994845361,
+            "specificity": 0.420118343,
+            "F1": 0.885321101,
+            "Youden": 0.414963704,
+            "PPV": 0.797520661,
+            "NPV": 0.97260274
+          },
+          "printed": {
+            "accuracy": 0.82,
+            "precision": 0.798,
+            "sensitivity": 0.995,
+            "specificity": 0.42,
+            "F1": 0.885,
+            "Youden": 0.415,
+            "PPV": 0.798,
+            "NPV": 0.973
+          }
+        },
+        {
+          "model": "SVM",
+          "n": 557,
+          "positive": 388,
+          "TP": 364,
+          "FN": 24,
+          "TN": 43,
+          "FP": 126,
+          "rates": {
+            "accuracy": 0.73070018,
+            "precision": 0.742857143,
+            "sensitivity": 0.93814433,
+            "specificity": 0.25443787,
+            "F1": 0.829157175,
+            "Youden": 0.1925822,
+            "PPV": 0.742857143,
+            "NPV": 0.641791045
+          },
+          "printed": {
+            "accuracy": 0.731,
+            "precision": 0.743,
+            "sensitivity": 0.938,
+            "specificity": 0.254,
+            "F1": 0.829,
+            "Youden": 0.193,
+            "PPV": 0.743,
+            "NPV": 0.642
+          }
+        },
+        {
+          "model": "ANN",
+          "n": 557,
+          "positive": 388,
+          "TP": 352,
+          "FN": 36,
+          "TN": 68,
+          "FP": 101,
+          "rates": {
+            "accuracy": 0.754039497,
+            "precision": 0.777041943,
+            "sensitivity": 0.907216495,
+            "specificity": 0.402366864,
+            "F1": 0.837098692,
+            "Youden": 0.309583359,
+            "PPV": 0.777041943,
+            "NPV": 0.653846154
+          },
+          "printed": {
+            "accuracy": 0.754,
+            "precision": 0.777,
+            "sensitivity": 0.907,
+            "specificity": 0.402,
+            "F1": 0.837,
+            "Youden": 0.31,
+            "PPV": 0.777,
+            "NPV": 0.654
+          }
+        }
+      ]
+    }
+  },
+  "exact_population_complement": [
+    {
+      "train": {
+        "n": 1305,
+        "positive": 908,
+        "negative": 397
+      },
+      "validation": {
+        "n": 557,
+        "positive": 388,
+        "negative": 169
+      }
+    }
+  ],
+  "ROC_max_Youden": {
+    "train": {
+      "models": {
+        "LR": {
+          "printed_AUC": 0.738,
+          "printed_Youden": 0.222,
+          "AUC_rounding_min": 0.7375,
+          "J_rounding_max": 0.2225,
+          "AUC_max_if_J_is_maximal": 0.697746875,
+          "minimum_excess": 0.039753125,
+          "exceeds_bound": true
+        },
+        "DT": {
+          "printed_AUC": 0.785,
+          "printed_Youden": 0.344,
+          "AUC_rounding_min": 0.7845,
+          "J_rounding_max": 0.3445,
+          "AUC_max_if_J_is_maximal": 0.785159875,
+          "minimum_excess": -0.000659875,
+          "exceeds_bound": false
+        },
+        "RF": {
+          "printed_AUC": 0.84,
+          "printed_Youden": 0.355,
+          "AUC_rounding_min": 0.8395,
+          "J_rounding_max": 0.3555,
+          "AUC_max_if_J_is_maximal": 0.792309875,
+          "minimum_excess": 0.047190125,
+          "exceeds_bound": true
+        },
+        "XGBoost": {
+          "printed_AUC": 0.811,
+          "printed_Youden": 0.302,
+          "AUC_rounding_min": 0.8105,
+          "J_rounding_max": 0.3025,
+          "AUC_max_if_J_is_maximal": 0.756746875,
+          "minimum_excess": 0.053753125,
+          "exceeds_bound": true
+        },
+        "LightGBM": {
+          "printed_AUC": 0.826,
+          "printed_Youden": 0.344,
+          "AUC_rounding_min": 0.8255,
+          "J_rounding_max": 0.3445,
+          "AUC_max_if_J_is_maximal": 0.785159875,
+          "minimum_excess": 0.040340125,
+          "exceeds_bound": true
+        },
+        "SVM": {
+          "printed_AUC": 0.735,
+          "printed_Youden": 0.187,
+          "AUC_rounding_min": 0.7345,
+          "J_rounding_max": 0.1875,
+          "AUC_max_if_J_is_maximal": 0.669921875,
+          "minimum_excess": 0.064578125,
+          "exceeds_bound": true
+        },
+        "ANN": {
+          "printed_AUC": 0.771,
+          "printed_Youden": 0.318,
+          "AUC_rounding_min": 0.7705,
+          "J_rounding_max": 0.3185,
+          "AUC_max_if_J_is_maximal": 0.767778875,
+          "minimum_excess": 0.002721125,
+          "exceeds_bound": true
+        }
+      },
+      "exceeds": 6
+    },
+    "validation": {
+      "models": {
+        "LR": {
+          "printed_AUC": 0.729,
+          "printed_Youden": 0.21,
+          "AUC_rounding_min": 0.7285,
+          "J_rounding_max": 0.2105,
+          "AUC_max_if_J_is_maximal": 0.688344875,
+          "minimum_excess": 0.040155125,
+          "exceeds_bound": true
+        },
+        "DT": {
+          "printed_AUC": 0.785,
+          "printed_Youden": 0.374,
+          "AUC_rounding_min": 0.7845,
+          "J_rounding_max": 0.3745,
+          "AUC_max_if_J_is_maximal": 0.804374875,
+          "minimum_excess": -0.019874875,
+          "exceeds_bound": false
+        },
+        "RF": {
+          "printed_AUC": 0.809,
+          "printed_Youden": 0.398,
+          "AUC_rounding_min": 0.8085,
+          "J_rounding_max": 0.3985,
+          "AUC_max_if_J_is_maximal": 0.819098875,
+          "minimum_excess": -0.010598875,
+          "exceeds_bound": false
+        },
+        "XGBoost": {
+          "printed_AUC": 0.804,
+          "printed_Youden": 0.351,
+          "AUC_rounding_min": 0.8035,
+          "J_rounding_max": 0.3515,
+          "AUC_max_if_J_is_maximal": 0.789723875,
+          "minimum_excess": 0.013776125,
+          "exceeds_bound": true
+        },
+        "LightGBM": {
+          "printed_AUC": 0.815,
+          "printed_Youden": 0.415,
+          "AUC_rounding_min": 0.8145,
+          "J_rounding_max": 0.4155,
+          "AUC_max_if_J_is_maximal": 0.829179875,
+          "minimum_excess": -0.014679875,
+          "exceeds_bound": false
+        },
+        "SVM": {
+          "printed_AUC": 0.722,
+          "printed_Youden": 0.193,
+          "AUC_rounding_min": 0.7215,
+          "J_rounding_max": 0.1935,
+          "AUC_max_if_J_is_maximal": 0.674778875,
+          "minimum_excess": 0.046721125,
+          "exceeds_bound": true
+        },
+        "ANN": {
+          "printed_AUC": 0.734,
+          "printed_Youden": 0.31,
+          "AUC_rounding_min": 0.7335,
+          "J_rounding_max": 0.3105,
+          "AUC_max_if_J_is_maximal": 0.762294875,
+          "minimum_excess": -0.028794875,
+          "exceeds_bound": false
+        }
+      },
+      "exceeds": 3
+    }
+  },
+  "figure3A": {
+    "model": "LightGBM",
+    "axis_pixels": {
+      "x_0": 154.5,
+      "x_1": 873.5,
+      "y_0": 611.5,
+      "y_1": 75.5
+    },
+    "per_coordinate_error_pixels": 3,
+    "points": [
+      {
+        "x": 400,
+        "y": 190,
+        "FPR": 0.341446,
+        "TPR": 0.786381,
+        "J": 0.444934,
+        "J_min_under_pixel_error": 0.425395
+      },
+      {
+        "x": 420,
+        "y": 175,
+        "FPR": 0.369263,
+        "TPR": 0.814366,
+        "J": 0.445103,
+        "J_min_under_pixel_error": 0.425564
+      },
+      {
+        "x": 440,
+        "y": 156,
+        "FPR": 0.397079,
+        "TPR": 0.849813,
+        "J": 0.452734,
+        "J_min_under_pixel_error": 0.433195
+      }
+    ]
+  },
+  "controls": {
+    "table1_sex": {
+      "counts": [
+        [
+          745,
+          551
+        ],
+        [
+          312,
+          254
+        ]
+      ],
+      "printed_P": 0.371,
+      "pearson_P": 0.344203818,
+      "yates_P": 0.370764938
+    },
+    "figure1_flow": {
+      "opened": 2022,
+      "exclusions": [
+        100,
+        35,
+        10,
+        15
+      ],
+      "analyzed": 1862
+    }
+  }
+}

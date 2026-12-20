@@ -1,0 +1,89 @@
+{
+  "audit": "R134",
+  "title": "基于机器学习的Wilson病脂肪肝预测模型的开发与验证",
+  "authors": "史士恒、花代平、项尚、孙兰婷、宣巧玉、杨文明、汪瀚",
+  "collection": "南方医科大学学报 2026;46(8):1861–1869",
+  "published": "2026-08-20",
+  "doi": "10.12122/j.issn.1673-4254.2026.08.13",
+  "PMID": 42576494,
+  "checked_UTC": "2026-12-20",
+  "sources": [
+    {
+      "key": "shi-journal",
+      "landing": "https://www.j-smu.com/jmsu/CN/10.12122/j.issn.1673-4254.2026.08.13",
+      "locators": [
+        "1861 摘要",
+        "1862 §1.1、§1.3、图1流程",
+        "1863 §1.4、§2.1–2.3",
+        "1864 表1",
+        "1865 表2",
+        "1866 图3A–B"
+      ],
+      "official_html": {
+        "bytes": 147910,
+        "sha256": "c1eee41c44c58472b09e178b13fa413faa57487e71e58db1f45aad1c9ecc11b0"
+      },
+      "identified_versions": [
+        {
+          "label": "本刊九页正式印版",
+          "bytes": 2291399,
+          "sha256": "a9b5db508c0d59a20efeb5fff63a92967083446b0a5c6f99700cf65dbdbef3ea"
+        },
+        {
+          "label": "本刊图1原生聚合版本",
+          "bytes": 532209,
+          "sha256": "b9d96fe5dae65afe7d2e332733fb420127f0aa3e53e28f4ea4b7eae00256fe06"
+        },
+        {
+          "label": "本刊图3原生聚合版本",
+          "bytes": 1382930,
+          "dimensions": [
+            1974,
+            2433
+          ],
+          "sha256": "c70b179d6dc1fb18cf98b945b83293ad30c622ba9c556186d09ac2580c988029"
+        }
+      ]
+    },
+    {
+      "key": "shi-hep",
+      "landing": "https://cjournal.hep.com.cn/1673-4254/CN/10.12122/j.issn.1673-4254.2026.08.13",
+      "locators": [
+        "正式全文 §1.1、§§1.3–1.4、§§2.1–2.3、§3",
+        "表1–2、图1及图3"
+      ],
+      "official_html": {
+        "bytes": 312777,
+        "sha256": "3b199224d3a988f598495364441717239ab64c104fd7f34dc71b02f95f37cd38"
+      }
+    },
+    {
+      "key": "shi-pubmed",
+      "landing": "https://pubmed.ncbi.nlm.nih.gov/42576494/",
+      "locators": [
+        "索引身份与刊期"
+      ]
+    },
+    {
+      "key": "rao-cross-study",
+      "doi": "10.1186/s12967-025-06987-1",
+      "landing": "https://link.springer.com/article/10.1186/s12967-025-06987-1",
+      "locators": [
+        "摘要及 Methods 的医院、2014–2024 时间范围、原始池3692与104+104建模样本",
+        "结局 WD–ACLF；此研究为史文参考文献8"
+      ]
+    }
+  ],
+  "reproduction": {
+    "script": "verify.py",
+    "results": "results.json",
+    "command": "python3 -B verify.py | diff -u results.json -",
+    "published_inputs": [
+      "表1性别汇总与结局组总数",
+      "图1病例流程汇总",
+      "表2全部十四行的汇总性能值",
+      "图3A三处紫色曲线坐标及轴标定"
+    ],
+    "staging": "public aggregate transcriptions and offline arithmetic only"
+  }
+}
