@@ -9,6 +9,7 @@
 | [中文 RBANS：模型拟合和分组汇总](chinese-rbans-fit-and-citation-lineage/report-zh.md) | 下游两类模型的 AIC 与邻列相差约90；另核验证研究的相关率和拟合统计。 |
 | [肾原发尤因肉瘤：生存时钟与引文](renal-ewing-os-pathology-lineage/report-zh.md) | 不同刊载时点对同一生存曲线要求不同；两版原始摘要均把24月配给4.5–15.1。 |
 | [脊柱骨巨细胞瘤：复发分母和骨折区间](spinal-gctb-recurrence-lineage/report-zh.md) | 压缩骨折区间的刊载上端与同表系数和标准误分离；另核部位统计和各术式分母。 |
+| [HER2 阳性早期乳腺癌：术后治疗臂与疗程](adjuvant-trastuzumab-duration-evidence/report-zh.md) | KATHERINE 的效应归属不同；HERA 的22.8月另属选择性交叉比较。 |
 
 ## 证据边界
 
