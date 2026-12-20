@@ -1,0 +1,101 @@
+{
+  "assumptions": "Published group labels and sample counts; equal weights and closed rounding intervals. The aggregate alternate computation does not infer the actual expert voting method.",
+  "table_tests": [
+    {
+      "id": "p1421_Table_1_pre",
+      "first_label": "Control",
+      "second_label": "Observation",
+      "printed_t": "0.699",
+      "first_minus_second_from_printed_means": 1.1,
+      "computed_pooled_t": 0.698829526,
+      "computed_t_3d_display": "0.699",
+      "matches_t_at_print_precision": true,
+      "df": 58,
+      "computed_two_sided_p": 0.4874514592808689,
+      "printed_p": "0.487",
+      "observation_minus_control_from_printed_headers": -1.1,
+      "wide_envelope_at_printed_mean_precision": [
+        -1.2,
+        -1
+      ]
+    },
+    {
+      "id": "p1421_Table_2_post",
+      "first_label": "Observation",
+      "second_label": "Control",
+      "printed_t": "11.769",
+      "first_minus_second_from_printed_means": 9.8,
+      "computed_pooled_t": 11.769419305,
+      "computed_t_3d_display": "11.769",
+      "matches_t_at_print_precision": true,
+      "df": 58,
+      "computed_two_sided_p": 5.272121463530198e-17,
+      "printed_p": "<0.001",
+      "observation_minus_control_from_printed_headers": 9.8,
+      "wide_envelope_at_printed_mean_precision": [
+        9.7,
+        9.9
+      ]
+    }
+  ],
+  "panel_approval": {
+    "printed_expert_range": [
+      74,
+      100
+    ],
+    "single_decision_per_panelist": {
+      "n": 7,
+      "percent_window": [
+        73.5,
+        74.5
+      ],
+      "numerator_window": [
+        5.145,
+        5.215
+      ],
+      "compatible_k": []
+    },
+    "same_item_both_reported_dimensions_pooled": {
+      "n": 14,
+      "percent_window": [
+        73.5,
+        74.5
+      ],
+      "numerator_window": [
+        10.29,
+        10.43
+      ],
+      "compatible_k": []
+    },
+    "smallest_compatible_denominator": {
+      "n": 19,
+      "percent_window": [
+        73.5,
+        74.5
+      ],
+      "numerator_window": [
+        13.965,
+        14.155
+      ],
+      "compatible_k": [
+        14
+      ]
+    },
+    "cross_item_averaging_alternative": {
+      "n": 77,
+      "percent_window": [
+        73.5,
+        74.5
+      ],
+      "numerator_window": [
+        56.595,
+        57.365
+      ],
+      "compatible_k": [
+        57
+      ],
+      "sample_candidate_reconstruction": 74.025974026
+    },
+    "overall_agreement_observed_in_prose_percent": 100
+  }
+}
