@@ -9,6 +9,7 @@
 | [ALPINE 的心律失常复合终点与转引](alpine-safety-endpoint-lineage/report-zh.md) | 共识把4.6%与12.0%写成两个事件降幅；正式材料列为两组的房颤或房扑合并率，绝对率差7.4个百分点。 |
 | [涎腺导管癌生存表与淋巴结分母](salivary-duct-statistic-lineage/report-zh.md) | 全组和腮腺亚组有五个χ²出现在不同变量；河北转引的淋巴结比例与原文160／266、151／220分列。 |
 | [肺癌骨转移影像的病灶配对与分母](lung-bone-metastasis-imaging-evidence/report-zh.md) | 同281灶判阳239／262的配对统计界与正文数分离；西南医大原刊在两个版位分别列假阳性21与22。 |
+| [子宫癌肉瘤的GOG试验与国内转引](uterine-carcinosarcoma-gog-lineage/report-zh.md) | 具名共识转载把单臂研究的55例与54%写入Ⅲ期GOG-0261；其子宫主队列合格449例。 |
 
 ## 证据边界
 
