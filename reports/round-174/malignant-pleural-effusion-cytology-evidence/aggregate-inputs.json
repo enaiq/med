@@ -1,0 +1,143 @@
+{
+  "cheng_2026": {
+    "malignant": 61,
+    "benign": 65,
+    "sites_kind": "clinical patient cohort; Table 1 comparator is pathology cytology plus IHC",
+    "names": [
+      "fluid_cytology",
+      "tumor_markers",
+      "combined"
+    ],
+    "table1_cells_order": [
+      "TP",
+      "FP",
+      "FN",
+      "TN"
+    ],
+    "table1": [
+      [
+        56,
+        6,
+        5,
+        59
+      ],
+      [
+        58,
+        12,
+        3,
+        53
+      ],
+      [
+        59,
+        3,
+        2,
+        62
+      ]
+    ],
+    "table2_cols": [
+      "sensitivity",
+      "specificity",
+      "ppv",
+      "npv"
+    ],
+    "table2_pcts": [
+      [
+        91.8,
+        90.7,
+        90.3,
+        92.2
+      ],
+      [
+        95.1,
+        81.5,
+        82.9,
+        94.6
+      ],
+      [
+        96.7,
+        95.4,
+        95.2,
+        96.9
+      ]
+    ],
+    "table2_chi_squared": [
+      14.69,
+      10.83,
+      13.27,
+      11.56
+    ],
+    "table2_p_printed": [
+      "<.001",
+      ".004",
+      ".001",
+      ".003"
+    ],
+    "table1_kappa_printed": [
+      0.825,
+      0.747,
+      0.92
+    ],
+    "printed_rule": "Both binary single tests must be positive for a positive joint result"
+  },
+  "qian_2020": {
+    "malignant": 27,
+    "benign": 12,
+    "methods": [
+      "liquid_based_cytology",
+      "SP70",
+      "combined"
+    ],
+    "print_order": [
+      "total_agreement_pct",
+      "sensitivity_pct",
+      "specificity_pct"
+    ],
+    "table1": [
+      [
+        75,
+        55.6,
+        100
+      ],
+      [
+        83.3,
+        70.4,
+        91.7
+      ],
+      [
+        89.7,
+        81.4,
+        100
+      ]
+    ],
+    "ordinary_reconstruction_assumes_combination_81_4_as_truncation": true,
+    "published_SP70_U": 57,
+    "published_SP70_auc": 0.824,
+    "published_SP70_vs_combined_mcnemar": 0.625,
+    "published_SP70_vs_combined_kappa": 0.794,
+    "published_cytology_vs_combined_mcnemar": 0.004,
+    "published_cytology_vs_combined_kappa": 0.539
+  },
+  "arnold_2018_formal_abstract": {
+    "cohort": 921,
+    "malignant": 515,
+    "printed_cytology_sensitivity_whole_pct": 46,
+    "printed_95ci_whole_pct": [
+      42,
+      58
+    ],
+    "mesothelioma_sensitivity_whole_pct": 6,
+    "adenocarcinoma_sensitivity_whole_pct": 79
+  },
+  "kassirian_2023_formal_abstract": {
+    "studies": 36,
+    "malignant_cohort_total": 6057,
+    "overall_cytology_sensitivity_pct": 58.2,
+    "overall_95ci_pct": [
+      52.5,
+      63.9
+    ],
+    "lung_adenocarcinoma_sensitivity_pct": 83.6,
+    "lung_squamous_sensitivity_pct": 24.2,
+    "mesothelioma_sensitivity_pct": 28.9
+  }
+}
