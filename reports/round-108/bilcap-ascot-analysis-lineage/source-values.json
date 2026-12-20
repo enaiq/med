@@ -1,0 +1,51 @@
+{
+  "bilcap_2019": {
+    "randomized_capecitabine_observation": [223, 224],
+    "per_protocol_capecitabine_observation": [210, 220],
+    "os_itt": {"medians": [51.1, 36.4], "hr": 0.81, "ci": [0.63, 1.04], "p": 0.097},
+    "os_itt_sensitivity": {"hr": 0.71, "ci": [0.55, 0.92], "p": 0.010},
+    "os_pp": {"medians": [53, 36], "hr": 0.75, "ci": [0.58, 0.97], "p": 0.028},
+    "recurrence_n": [134, 146],
+    "rfs_itt": [
+      {"window_months": [0, 24], "hr": 0.75, "ci": [0.58, 0.98], "p": 0.033},
+      {"window_months": [24, 60], "hr": 1.48, "ci": [0.80, 2.77], "p": 0.21}
+    ],
+    "rfs_pp": [
+      {"window_months": [0, 24], "hr": 0.70, "ci": [0.54, 0.92], "p": 0.0093},
+      {"window_months": [24, 60], "hr": 1.55, "ci": [0.82, 2.93], "p": 0.18}
+    ]
+  },
+  "bilcap_2022": {
+    "os_itt": {"medians": [49.6, 36.1], "hr": 0.84, "ci": [0.67, 1.06]},
+    "os_itt_sensitivity": {"hr": 0.74, "ci": [0.59, 0.94]},
+    "rfs_itt": {"medians": [24.3, 17.4], "hr": 0.81, "ci": [0.65, 1.01]},
+    "rfs_itt_piecewise": [
+      {"window_from_0_to_24_months":true,"hr":0.74,"ci":[0.57,0.96]},
+      {"window_from_24_months_onward":true,"hr":1.47,"ci":[0.86,2.52]}
+    ]
+  },
+  "french_324_iptw": {
+    "capecitabine": 200, "surveillance": 124,
+    "dfs": {"hr": 0.76, "ci": [0.60, 0.96], "p": 0.0224},
+    "os": {"hr": 0.85, "ci": [0.65, 1.12], "p": 0.2517}
+  },
+  "ascot": {
+    "groups_observation_s1": [222, 218],
+    "os_3y_percent": [67.6, 77.1],
+    "rfs_3y_percent": [50.9, 62.4],
+    "os_p_one_sided": 0.008,
+    "rfs_p_two_sided": 0.088,
+    "forest_figure3": {
+      "os": {
+        "sex": {"low": {"label":"Male","hr":0.85,"ci":[0.60,1.20],"events":[63,61],"counts":[152,162]}, "favoured": {"label":"Female","hr":0.51,"ci":[0.29,0.89],"events":[37,18],"counts":[70,56]}, "p_interaction":0.11},
+        "nodes": {"low": {"label":"N0","hr":0.95,"ci":[0.60,1.50],"events":[36,36],"counts":[132,132]}, "favoured": {"label":"N1","hr":0.57,"ci":[0.38,0.84],"events":[64,43],"counts":[90,86]}, "p_interaction":0.087},
+        "stage": {"low": {"label":"1-2","hr":0.78,"ci":[0.53,1.13],"events":[62,50],"counts":[166,162]}, "favoured": {"label":"3-4A","hr":0.59,"ci":[0.36,0.96],"events":[38,29],"counts":[56,56]}, "p_interaction":0.39}
+      },
+      "rfs": {
+        "sex": {"low": {"label":"Male","hr":0.92,"ci":[0.67,1.25],"events":[76,81],"counts":[152,162]}, "favoured": {"label":"Female","hr":0.59,"ci":[0.36,0.96],"events":[43,26],"counts":[70,56]}, "p_interaction":0.11},
+        "nodes": {"low": {"label":"N0","hr":0.95,"ci":[0.64,1.42],"events":[48,49],"counts":[132,132]}, "favoured": {"label":"N1","hr":0.63,"ci":[0.45,0.90],"events":[71,58],"counts":[90,86]}, "p_interaction":0.13},
+        "stage": {"low": {"label":"1-2","hr":0.84,"ci":[0.60,1.17],"events":[74,66],"counts":[166,162]}, "favoured": {"label":"3-4A","hr":0.58,"ci":[0.38,0.90],"events":[45,41],"counts":[56,56]}, "p_interaction":0.31}
+      }
+    }
+  }
+}

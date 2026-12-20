@@ -1,0 +1,526 @@
+{
+  "wang": {
+    "age_ge75_scd_vs_mci": {
+      "abstract": [
+        ".910",
+        ".917",
+        ".802"
+      ],
+      "discussion_3_2": [
+        ".910",
+        ".917"
+      ],
+      "order": [
+        "MoCA",
+        "SMT",
+        "P"
+      ],
+      "results_2_5": [
+        ".947",
+        ".868",
+        ".006"
+      ]
+    },
+    "moca26_control_counts_TP_FN_FP_TN": [
+      139,
+      0,
+      210,
+      66
+    ],
+    "moca26_control_from_139_and_276_at_one_decimal": [
+      "100.0",
+      "23.9",
+      "39.8",
+      "100.0",
+      "49.4"
+    ],
+    "nested_fixed_threshold_min_wrong_direction_gap_in_percentage_points": {
+      "sensitivity": "7.23",
+      "specificity": "0.66"
+    },
+    "table1_rank_bounds": {
+      "MCI_max_FN_from_P75": 35,
+      "MCI_min_TP_from_P75": 104,
+      "MCI_min_sensitivity_pct_from_Table1_P75": "74.8201",
+      "NC_SCD_max_specificity_pct_from_P25_at_MoCA_le_24": "75.0000",
+      "NC_SCD_max_specificity_pct_from_median_at_MoCA_le_25": "50.0000",
+      "empirical_subsets": {
+        "MoCA_le_24": {
+          "TP_n_compatible_with_quartile_FN_cap": [
+            [
+              25,
+              48
+            ]
+          ],
+          "TP_n_over_any_MCI_subsets": [
+            [
+              25,
+              48
+            ],
+            [
+              50,
+              96
+            ]
+          ]
+        },
+        "MoCA_le_25": {
+          "TP_n_compatible_with_quartile_FN_cap": [],
+          "TP_n_over_any_MCI_subsets": []
+        },
+        "SMT_le_8": {
+          "TP_n_compatible_with_quartile_FN_cap": [
+            [
+              59,
+              90
+            ]
+          ],
+          "TP_n_over_any_MCI_subsets": [
+            [
+              59,
+              90
+            ]
+          ]
+        }
+      },
+      "first_44_84_percent_pair_TP_n": [
+        100,
+        223
+      ]
+    },
+    "table2_continuous": {
+      "MoCA_le_24": {
+        "baseline_candidate_prevalences": {
+          "NC": "0.61233480",
+          "NC_and_SCD": "0.33493976",
+          "SCD": "0.42507645"
+        },
+        "generous_implied_npv_bounds": [
+          "0.53964239",
+          "0.54017479"
+        ],
+        "generous_implied_ppv_bounds": [
+          "0.99270867",
+          "0.99283034"
+        ],
+        "implied_prevalence": [
+          "0.63830688",
+          "0.63873016"
+        ],
+        "npv_compatible": true,
+        "ppv_compatible": true,
+        "reported_npv_interval": [
+          "0.53985000",
+          "0.53995000"
+        ]
+      },
+      "MoCA_le_25": {
+        "baseline_candidate_prevalences": {
+          "NC": "0.61233480",
+          "NC_and_SCD": "0.33493976",
+          "SCD": "0.42507645"
+        },
+        "generous_implied_npv_bounds": [
+          "0.37348780",
+          "0.37396923"
+        ],
+        "generous_implied_ppv_bounds": [
+          "0.99996326",
+          "1.00000000"
+        ],
+        "implied_prevalence": [
+          "0.75217549",
+          "0.75251564"
+        ],
+        "npv_compatible": false,
+        "ppv_compatible": true,
+        "reported_npv_interval": [
+          "0.38395000",
+          "0.38405000"
+        ]
+      },
+      "MoCA_le_26": {
+        "baseline_candidate_prevalences": {
+          "NC": "0.61233480",
+          "NC_and_SCD": "0.33493976",
+          "SCD": "0.42507645"
+        },
+        "generous_implied_npv_bounds": [
+          "0.99989450",
+          "1.00000000"
+        ],
+        "generous_implied_ppv_bounds": [
+          "0.39825100",
+          "0.39855352"
+        ],
+        "implied_prevalence": [
+          "0.33497602",
+          "0.33521682"
+        ],
+        "npv_compatible": true,
+        "ppv_compatible": false,
+        "reported_npv_interval": [
+          "0.99995000",
+          "1.00000000"
+        ]
+      },
+      "SMT_le_8": {
+        "baseline_candidate_prevalences": {
+          "NC": "0.61233480",
+          "NC_and_SCD": "0.33493976",
+          "SCD": "0.42507645"
+        },
+        "generous_implied_npv_bounds": [
+          "0.77507111",
+          "0.77569698"
+        ],
+        "generous_implied_ppv_bounds": [
+          "0.84858306",
+          "0.84915581"
+        ],
+        "implied_prevalence": [
+          "0.43333333",
+          "0.43411765"
+        ],
+        "npv_compatible": true,
+        "ppv_compatible": true,
+        "reported_npv_interval": [
+          "0.77535000",
+          "0.77545000"
+        ]
+      }
+    },
+    "table3_integer_by_cell": [
+      {
+        "TN_if_MCI_positive": [
+          22
+        ],
+        "TP_if_MCI_positive": [
+          30
+        ],
+        "control": "NC",
+        "group": "edu_le9_age_lt75",
+        "tool": "MoCA"
+      },
+      {
+        "TN_if_MCI_positive": [],
+        "TP_if_MCI_positive": [],
+        "control": "SCD",
+        "group": "edu_le9_age_lt75",
+        "tool": "MoCA"
+      },
+      {
+        "TN_if_MCI_positive": [
+          23
+        ],
+        "TP_if_MCI_positive": [
+          28
+        ],
+        "control": "NC",
+        "group": "edu_le9_age_lt75",
+        "tool": "SMT"
+      },
+      {
+        "TN_if_MCI_positive": [],
+        "TP_if_MCI_positive": [],
+        "control": "SCD",
+        "group": "edu_le9_age_lt75",
+        "tool": "SMT"
+      },
+      {
+        "TN_if_MCI_positive": [
+          11
+        ],
+        "TP_if_MCI_positive": [
+          23
+        ],
+        "control": "NC",
+        "group": "edu_le9_age_ge75",
+        "tool": "MoCA"
+      },
+      {
+        "TN_if_MCI_positive": [],
+        "TP_if_MCI_positive": [],
+        "control": "SCD",
+        "group": "edu_le9_age_ge75",
+        "tool": "MoCA"
+      },
+      {
+        "TN_if_MCI_positive": [],
+        "TP_if_MCI_positive": [
+          22
+        ],
+        "control": "NC",
+        "group": "edu_le9_age_ge75",
+        "tool": "SMT"
+      },
+      {
+        "TN_if_MCI_positive": [],
+        "TP_if_MCI_positive": [],
+        "control": "SCD",
+        "group": "edu_le9_age_ge75",
+        "tool": "SMT"
+      },
+      {
+        "TN_if_MCI_positive": [
+          16
+        ],
+        "TP_if_MCI_positive": [],
+        "control": "NC",
+        "group": "edu_gt9_age_lt75",
+        "tool": "MoCA"
+      },
+      {
+        "TN_if_MCI_positive": [
+          48
+        ],
+        "TP_if_MCI_positive": [
+          40
+        ],
+        "control": "SCD",
+        "group": "edu_gt9_age_lt75",
+        "tool": "MoCA"
+      },
+      {
+        "TN_if_MCI_positive": [
+          16
+        ],
+        "TP_if_MCI_positive": [
+          40
+        ],
+        "control": "NC",
+        "group": "edu_gt9_age_lt75",
+        "tool": "SMT"
+      },
+      {
+        "TN_if_MCI_positive": [
+          52
+        ],
+        "TP_if_MCI_positive": [
+          39
+        ],
+        "control": "SCD",
+        "group": "edu_gt9_age_lt75",
+        "tool": "SMT"
+      },
+      {
+        "TN_if_MCI_positive": [
+          22
+        ],
+        "TP_if_MCI_positive": [
+          35
+        ],
+        "control": "NC",
+        "group": "edu_gt9_age_ge75",
+        "tool": "MoCA"
+      },
+      {
+        "TN_if_MCI_positive": [
+          43
+        ],
+        "TP_if_MCI_positive": [
+          35
+        ],
+        "control": "SCD",
+        "group": "edu_gt9_age_ge75",
+        "tool": "MoCA"
+      },
+      {
+        "TN_if_MCI_positive": [
+          23
+        ],
+        "TP_if_MCI_positive": [
+          24
+        ],
+        "control": "NC",
+        "group": "edu_gt9_age_ge75",
+        "tool": "SMT"
+      },
+      {
+        "TN_if_MCI_positive": [
+          38
+        ],
+        "TP_if_MCI_positive": [],
+        "control": "SCD",
+        "group": "edu_gt9_age_ge75",
+        "tool": "SMT"
+      }
+    ],
+    "table3_same_case_same_threshold_matches": [
+      {
+        "MCI_n": 33,
+        "NC_comparison_sensitivity": ".91",
+        "SCD_comparison_sensitivity": ".74",
+        "SCD_comparison_specificity": ".91",
+        "cutoff": "22.5",
+        "group": "edu_le9_age_lt75",
+        "tool": "MoCA"
+      },
+      {
+        "MCI_n": 33,
+        "NC_comparison_sensitivity": ".85",
+        "SCD_comparison_sensitivity": ".74",
+        "SCD_comparison_specificity": ".85",
+        "cutoff": "8.5",
+        "group": "edu_le9_age_lt75",
+        "tool": "SMT"
+      },
+      {
+        "MCI_n": 24,
+        "NC_comparison_sensitivity": ".96",
+        "SCD_comparison_sensitivity": ".82",
+        "SCD_comparison_specificity": ".96",
+        "cutoff": "22.5",
+        "group": "edu_le9_age_ge75",
+        "tool": "MoCA"
+      },
+      {
+        "MCI_n": 46,
+        "NC_comparison_sensitivity": ".87",
+        "SCD_comparison_sensitivity": ".85",
+        "SCD_comparison_specificity": ".87",
+        "cutoff": "8.5",
+        "group": "edu_gt9_age_lt75",
+        "tool": "SMT"
+      },
+      {
+        "MCI_n": 36,
+        "NC_comparison_sensitivity": ".67",
+        "SCD_comparison_sensitivity": ".88",
+        "SCD_comparison_specificity": ".67",
+        "cutoff": "7.5",
+        "group": "edu_gt9_age_ge75",
+        "tool": "SMT"
+      }
+    ],
+    "table3_special_008_candidates_n_le14": [
+      [
+        12,
+        [
+          1
+        ]
+      ],
+      [
+        13,
+        [
+          1
+        ]
+      ]
+    ]
+  },
+  "xiao": {
+    "benchmark_test_n_at_exact_30_percent": "99.9",
+    "common_n_even_and_any_nearest_tie": [
+      160,
+      320
+    ],
+    "compatible_triplet_confusion_matrices": [
+      {
+        "FN": 3,
+        "FP": 2,
+        "TN": 42,
+        "TP": 33,
+        "in_common_accuracy_grid": false,
+        "kappa": "0.87341772",
+        "n": 80
+      },
+      {
+        "FN": 6,
+        "FP": 4,
+        "TN": 84,
+        "TP": 66,
+        "in_common_accuracy_grid": true,
+        "kappa": "0.87341772",
+        "n": 160
+      },
+      {
+        "FN": 9,
+        "FP": 6,
+        "TN": 126,
+        "TP": 99,
+        "in_common_accuracy_grid": false,
+        "kappa": "0.87341772",
+        "n": 240
+      },
+      {
+        "FN": 12,
+        "FP": 8,
+        "TN": 168,
+        "TP": 132,
+        "in_common_accuracy_grid": true,
+        "kappa": "0.87341772",
+        "n": 320
+      }
+    ],
+    "correct_count_at_n160": {
+      "table4": {
+        "KNN": [
+          126,
+          127
+        ],
+        "Logistic_Regression": [
+          118,
+          122
+        ],
+        "MG_Naive_Bayes": [
+          150,
+          124
+        ],
+        "Random_Forest": [
+          109,
+          117
+        ]
+      },
+      "table5": {
+        "attention_removed": [
+          140,
+          119
+        ],
+        "baseline": [
+          150,
+          124
+        ],
+        "calculation_removed": [
+          146,
+          117
+        ],
+        "education_removed": [
+          141,
+          116
+        ],
+        "language_executive_removed": [
+          141,
+          120
+        ],
+        "memory_removed": [
+          144,
+          120
+        ],
+        "orientation_removed": [
+          144,
+          117
+        ],
+        "recall_removed": [
+          145,
+          115
+        ]
+      }
+    },
+    "implied_test_share_pct_if_all_unique_people": {
+      "160": "48.0480",
+      "320": "96.0961"
+    },
+    "pool_label_count_matches": true,
+    "printed_accuracy_cells": 24,
+    "response_with_333_adjacent_denominators": [
+      [
+        368,
+        "90.4891"
+      ],
+      [
+        369,
+        "90.2439"
+      ]
+    ],
+    "unique_accuracy_values": 17
+  }
+}

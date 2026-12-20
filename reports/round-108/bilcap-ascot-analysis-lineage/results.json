@@ -1,0 +1,293 @@
+{
+  "initial_bilcap_os": {
+    "os_itt": {
+      "medians": [
+        51.1,
+        36.4
+      ],
+      "hr": 0.81,
+      "ci": [
+        0.63,
+        1.04
+      ],
+      "p": 0.097,
+      "ordinary_two_sided_log_wald_approx": 0.099377,
+      "printed_95ci_includes_1": true
+    },
+    "os_itt_sensitivity": {
+      "hr": 0.71,
+      "ci": [
+        0.55,
+        0.92
+      ],
+      "p": 0.01,
+      "ordinary_two_sided_log_wald_approx": 0.009064,
+      "printed_95ci_includes_1": false
+    },
+    "os_pp": {
+      "medians": [
+        53,
+        36
+      ],
+      "hr": 0.75,
+      "ci": [
+        0.58,
+        0.97
+      ],
+      "p": 0.028,
+      "ordinary_two_sided_log_wald_approx": 0.028321,
+      "printed_95ci_includes_1": false
+    }
+  },
+  "initial_bilcap_itt_minus_pp_people": [
+    13,
+    4
+  ],
+  "initial_bilcap_rfs_two_time_segments": {
+    "rfs_itt": [
+      {
+        "window_months": [
+          0,
+          24
+        ],
+        "hr": 0.75,
+        "ci": [
+          0.58,
+          0.98
+        ],
+        "p": 0.033,
+        "ordinary_two_sided_log_wald_approx": 0.03156,
+        "printed_95ci_includes_1": false
+      },
+      {
+        "window_months": [
+          24,
+          60
+        ],
+        "hr": 1.48,
+        "ci": [
+          0.8,
+          2.77
+        ],
+        "p": 0.21,
+        "ordinary_two_sided_log_wald_approx": 0.215957,
+        "printed_95ci_includes_1": true
+      }
+    ],
+    "rfs_pp": [
+      {
+        "window_months": [
+          0,
+          24
+        ],
+        "hr": 0.7,
+        "ci": [
+          0.54,
+          0.92
+        ],
+        "p": 0.0093,
+        "ordinary_two_sided_log_wald_approx": 0.008687,
+        "printed_95ci_includes_1": false
+      },
+      {
+        "window_months": [
+          24,
+          60
+        ],
+        "hr": 1.55,
+        "ci": [
+          0.82,
+          2.93
+        ],
+        "p": 0.18,
+        "ordinary_two_sided_log_wald_approx": 0.177327,
+        "printed_95ci_includes_1": true
+      }
+    ]
+  },
+  "mature_bilcap": {
+    "os_itt": {
+      "medians": [
+        49.6,
+        36.1
+      ],
+      "hr": 0.84,
+      "ci": [
+        0.67,
+        1.06
+      ],
+      "ordinary_two_sided_log_wald_approx": 0.13627,
+      "printed_95ci_includes_1": true
+    },
+    "os_itt_sensitivity": {
+      "hr": 0.74,
+      "ci": [
+        0.59,
+        0.94
+      ],
+      "ordinary_two_sided_log_wald_approx": 0.011271,
+      "printed_95ci_includes_1": false
+    },
+    "rfs_itt": {
+      "medians": [
+        24.3,
+        17.4
+      ],
+      "hr": 0.81,
+      "ci": [
+        0.65,
+        1.01
+      ],
+      "ordinary_two_sided_log_wald_approx": 0.060906,
+      "printed_95ci_includes_1": true
+    }
+  },
+  "mature_bilcap_itt_rfs_piecewise": [
+    {
+      "window_from_0_to_24_months": true,
+      "hr": 0.74,
+      "ci": [
+        0.57,
+        0.96
+      ],
+      "ordinary_two_sided_log_wald_approx": 0.023563,
+      "printed_95ci_includes_1": false
+    },
+    {
+      "window_from_24_months_onward": true,
+      "hr": 1.47,
+      "ci": [
+        0.86,
+        2.52
+      ],
+      "ordinary_two_sided_log_wald_approx": 0.160101,
+      "printed_95ci_includes_1": true
+    }
+  ],
+  "french_separate_iptw_contrasts": {
+    "subjects": 324,
+    "dfs": {
+      "hr": 0.76,
+      "ci": [
+        0.6,
+        0.96
+      ],
+      "p": 0.0224,
+      "ordinary_two_sided_log_wald_approx": 0.022087,
+      "printed_95ci_includes_1": false
+    },
+    "os": {
+      "hr": 0.85,
+      "ci": [
+        0.65,
+        1.12
+      ],
+      "p": 0.2517,
+      "ordinary_two_sided_log_wald_approx": 0.241667,
+      "printed_95ci_includes_1": true
+    }
+  },
+  "ascot_primary_three_year_absolute_effect_pp": {
+    "os": 9.5,
+    "rfs": 11.5
+  },
+  "ascot_forest_same_events_partitioned_by_three_traits": [
+    {
+      "endpoint": "os",
+      "comparison": "sex",
+      "groups_observation_s1": [
+        222,
+        218
+      ],
+      "events_observation_s1": [
+        100,
+        79
+      ],
+      "favoured_group": "Female",
+      "favoured_group_ordinary_two_sided_log_wald_approx": 0.01858,
+      "published_p_interaction": 0.11,
+      "independent_disjoint_log_wald_interaction_approx": 0.128775
+    },
+    {
+      "endpoint": "os",
+      "comparison": "nodes",
+      "groups_observation_s1": [
+        222,
+        218
+      ],
+      "events_observation_s1": [
+        100,
+        79
+      ],
+      "favoured_group": "N1",
+      "favoured_group_ordinary_two_sided_log_wald_approx": 0.005472,
+      "published_p_interaction": 0.087,
+      "independent_disjoint_log_wald_interaction_approx": 0.098489
+    },
+    {
+      "endpoint": "os",
+      "comparison": "stage",
+      "groups_observation_s1": [
+        222,
+        218
+      ],
+      "events_observation_s1": [
+        100,
+        79
+      ],
+      "favoured_group": "3-4A",
+      "favoured_group_ordinary_two_sided_log_wald_approx": 0.03497,
+      "published_p_interaction": 0.39,
+      "independent_disjoint_log_wald_interaction_approx": 0.377123
+    },
+    {
+      "endpoint": "rfs",
+      "comparison": "sex",
+      "groups_observation_s1": [
+        222,
+        218
+      ],
+      "events_observation_s1": [
+        119,
+        107
+      ],
+      "favoured_group": "Female",
+      "favoured_group_ordinary_two_sided_log_wald_approx": 0.03497,
+      "published_p_interaction": 0.11,
+      "independent_disjoint_log_wald_interaction_approx": 0.134063
+    },
+    {
+      "endpoint": "rfs",
+      "comparison": "nodes",
+      "groups_observation_s1": [
+        222,
+        218
+      ],
+      "events_observation_s1": [
+        119,
+        107
+      ],
+      "favoured_group": "N1",
+      "favoured_group_ordinary_two_sided_log_wald_approx": 0.008977,
+      "published_p_interaction": 0.13,
+      "independent_disjoint_log_wald_interaction_approx": 0.127409
+    },
+    {
+      "endpoint": "rfs",
+      "comparison": "stage",
+      "groups_observation_s1": [
+        222,
+        218
+      ],
+      "events_observation_s1": [
+        119,
+        107
+      ],
+      "favoured_group": "3-4A",
+      "favoured_group_ordinary_two_sided_log_wald_approx": 0.013268,
+      "published_p_interaction": 0.31,
+      "independent_disjoint_log_wald_interaction_approx": 0.183117
+    }
+  ],
+  "number_of_printed_ascot_interactions_below_0_05": 0
+}

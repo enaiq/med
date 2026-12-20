@@ -1,0 +1,58 @@
+{
+  "bakr": {"doi":"10.1038/sdata.2018.202", "paper_R01_m_f":[124,38], "paper_AMC_m_f":[16,33], "paper_full_table1_m_f":[135,76],
+           "table4_nonempty_egfr_kras_alk":[206,205,196], "ct_global":211, "rna_geo":130, "rna_paper_analysis":113},
+  "tc_v4": {
+    "all":{"n":211,"male":135,"female":76,"adenocarcinoma":172,"squamous_cell_carcinoma":35,"nsclc_nos":4,"egfr":{"Wildtype":129,"Mutant":43,"Unknown":34,"Not collected":5},"kras":{"Wildtype":133,"Mutant":38,"Unknown":34,"Not collected":6},"alk":{"Wildtype":155,"Unknown":39,"Not collected":15,"Translocated":2}},
+    "R01":{"n":162,"source_VA_Stanford":[93,69],"male":119,"female":43,"ever_never_smoking":[137,25],"published_range_and_median_age_match":true,"adenocarcinoma":123,"squamous_cell_carcinoma":35,"nsclc_nos":4,"egfr":{"Wildtype":102,"Mutant":25,"Unknown":32,"Not collected":3},"kras":{"Wildtype":94,"Mutant":30,"Unknown":34,"Not collected":4},"alk":{"Wildtype":118,"Unknown":38,"Not collected":4,"Translocated":2},"two_genes_jointly_definitive":121,"both_mutations":1,"both_wildtype":69,"single_mutant_other_wt":51,"any_wildtype_proves_nondouble":127,"ambiguous_for_double_mutant":34},
+    "AMC":{"n":49,"male":16,"female":33}
+  },
+  "dong": {
+    "doi":"10.21037/qims-20-600",
+    "training_n":363, "training_m_f":[156,207], "training_ever_never_smoking":[236,127],
+    "training_egfr_mutant_wt":[164,199], "training_kras_mutant_wt":[84,279],
+    "training_joint_mutant_reported_wt":[0,363],
+    "validation_n":162,"validation_m_f":[119,43],"validation_ever_never_smoking":[137,25],
+    "validation_min_max_median_age":[43,87,69],
+    "validation_egfr_mutant_wt_unknown_table1":[25,102,35],
+    "validation_egfr_mutant_wt_unknown_body":[25,102,32],
+    "validation_kras_mutant_wt_unknown_table1":[30,94,38],
+    "validation_joint_mutant_reported_wt":[1,138],
+    "table2_auc_acc_sen_spe_f1":{
+      "EGFR clinical":["71.29","69.25","66.72","78.64","77.37"],
+      "EGFR radiomics":["76.46","77.23","77.96","73.62","79.78"],
+      "EGFR MMDL":["86.56","79.43","78.27","81.35","82.59"],
+      "KRAS clinical":["72.56","70.67","69.48","72.09","72.55"],
+      "KRAS radiomics":["79.63","76.59","78.19","77.67","79.76"],
+      "KRAS MMDL":["78.97","72.25","71.81","74.26","80.94"]
+    },
+    "table3_auc_acc_sen_spe_f1":{
+      "EGFR clinical":["67.50","66.47","62.13","73.57","69.70"],
+      "EGFR radiomics":["72.63","73.84","73.61","73.94","71.02"],
+      "EGFR MMDL":["81.29","75.06","73.94","76.69","77.85"],
+      "KRAS clinical":["69.38","67.28","66.52","68.75","72.83"],
+      "KRAS radiomics":["76.28","73.61","75.42","74.22","78.38"],
+      "KRAS MMDL":["74.23","69.64","68.72","72.57","77.50"]
+    }
+  },
+  "jiang":{
+    "doi":"10.21037/tlcr-2026-0279",
+    "total":384,"table1_nr_n":186,"table1_nr_m_f":[62,124],
+    "table1_nr_egfr_mutant_wt":[36,117],"table1_nr_adenocarcinoma_squamous":[153,29],
+    "table1_gd_n":75,"table1_gd_m_f":[28,47],"table1_gd_egfr_mutant_wt":[30,45],"table1_gd_adenocarcinoma_squamous":[48,12],
+    "table1_lpcd_n":123,"table1_lpcd_m_f":[51,72],"table1_gender_p":".35","table1_lpcd_adenocarcinoma_squamous":[91,32],
+    "figure1_egfr_n_pos_neg_train_val":[228,66,162,137,91],
+    "figure1_subtype_n_adeno_squamous_train_val":[365,292,73,219,146],
+    "table4_acc_f1_sen_spe":{
+      "g1 EGFR":[".79",".75",".71",".79"],"g1 subtype":[".81",".78",".82",".75"],
+      "g2 EGFR":[".62",".64",".71",".58"],"g2 subtype":[".81",".39",".92",".25"],
+      "g3 EGFR":[".79",".75",".70",".83"],"g3 subtype":[".79",".77",".80",".75"],
+      "g4 EGFR":[".88",".87",".86",".88"],"g4 subtype":[".85",".86",".85",".88"]
+    },
+    "table5_acc_f1_sen_spe":{
+      "stacking EGFR":[".80",".71",".85",".79"],"RF subtype":[".85",".91",".98",".33"],
+      "DMDP EGFR":[".88",".87",".86",".88"],"DMDP subtype":[".85",".86",".85",".88"]
+    },
+    "table2_same_stacking_egfr_auc_acc_f1_sen_spe":[".90",".83",".78",".85",".79"],
+    "table5_same_stacking_egfr_auc_acc_f1_sen_spe":[".90",".80",".71",".85",".79"]
+  }
+}

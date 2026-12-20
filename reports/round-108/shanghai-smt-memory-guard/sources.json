@@ -1,0 +1,126 @@
+{
+  "retrieved_utc": "2026-12-20",
+  "assets": [
+    {
+      "filename": "wang-press-pdf-text.txt",
+      "kind": "publisher_pdf_text",
+      "url": "https://www.qk.sjtu.edu.cn/jdcp/CN/article/downloadArticleFile.do?attachType=PDF&id=51273",
+      "locator": "王佳悦等，《诊断学理论与实践》25(2):165–173，物理页1–2（摘要）、4（2.4/2.5/表2）、5（表3）、6（讨论）。SHA 为原刊 PDF 文页的公开提取缓存，非 PDF 原二进制；逐格亦与期刊中英 HTML 表对读。",
+      "sha256": "dc905ded6ba867b7aa30c85d3db4295423d61dc991152eecac447570417b8f0b",
+      "marker_groups": [
+        [
+          "0.917 比 0.910",
+          "=0.802"
+        ],
+        [
+          "0.947、0.868",
+          "=0.006"
+        ],
+        [
+          "44.84%",
+          "38.40%",
+          "58.50%",
+          "52.08%",
+          "99.33%",
+          "69.16%"
+        ],
+        [
+          "NC=14",
+          "0.92",
+          "0.08",
+          "（0.76-1.00）"
+        ],
+        [
+          "Petersen",
+          "415 名受试者",
+          "DeLong"
+        ]
+      ]
+    },
+    {
+      "filename": "xiao-press-pdf-index.txt",
+      "kind": "publisher_pdf_index",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1532046422001241/pdf#page=1",
+      "locator": "Xiao 等 J Biomed Inform 131:104108，原刊 PDF 公开文本索引拼接；物理页5（方法与 MoCA 标签）、6（表3–5），摘要为页1。SHA为本地索引文本，非 PDF 文件。",
+      "sha256": "f3065edf04936ff8ed996d9fa74d5654a84e2354efe2a085a357a60255026824",
+      "marker_groups": [
+        [
+          "≥ 16",
+          "score of > 23"
+        ],
+        [
+          "about 7:3",
+          "333 participants",
+          "90.38%"
+        ],
+        [
+          "93.75%",
+          "0.923",
+          "91.67%",
+          "95.45%"
+        ],
+        [
+          "68.12%",
+          "90.62%",
+          "71.88%"
+        ]
+      ]
+    },
+    {
+      "filename": "xiao-DOI.json",
+      "kind": "crossref",
+      "url": "https://api.crossref.org/works/10.1016/j.jbi.2022.104108",
+      "locator": "出版社 Crossref DOI 记录",
+      "sha256": "592854d81a92719af16f2040a8a829ac5a91384d49c4ec4806e3a85d62138376",
+      "doi": "10.1016/j.jbi.2022.104108"
+    },
+    {
+      "filename": "yu-nlm-bioc.json",
+      "kind": "nlm_bioc",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC12690282/ascii",
+      "locator": "Yu et al. JMIR 10.2196/79274，Outcome Measurements 原刊 BioC，数字位于同段；Jmir HTML引文[32]",
+      "sha256": "ecccbc0e698e7759c39b90afcece7b4e61e4e6edc77727e8dd0cd4e9cbe0eef0",
+      "marker_groups": [
+        [
+          "93.75%",
+          "0.923",
+          "91.67%",
+          "95.45%",
+          "kappa=1.0"
+        ]
+      ]
+    },
+    {
+      "filename": "bian-public-index.txt",
+      "kind": "published_text_index",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12275584/pdf/#page=2",
+      "locator": "Bian et al. 10.1007/s12603-023-1973-2，印刷727页 Methods、726页摘要。SHA为本地公开索引文本。",
+      "sha256": "ffb3aa48dfdd37648c9ab5f8bc5244a113af3836d8b6cd18dec59d3754b4a25b",
+      "marker_groups": [
+        [
+          "230 (31.94%)",
+          "720 community-dwelling"
+        ],
+        [
+          "accuracy of 93.75%",
+          "0.923",
+          "95.45 compared with MoCA"
+        ]
+      ]
+    }
+  ],
+  "independent_primary_locations": {
+    "wang_journal_html_cn": "https://www.qk.sjtu.edu.cn/jdcp/CN/Y2026/V25/I02/165",
+    "wang_journal_html_en": "https://www.qk.sjtu.edu.cn/jdcp/EN/10.16150/j.1671-2870.2026.02.007",
+    "wang_journal_toc": "https://www.qk.sjtu.edu.cn/jter/CN/volumn/volumn_3220.shtml",
+    "xiao_publisher_landing": "https://www.sciencedirect.com/science/article/pii/S1532046422001241",
+    "xiao_ncbi_abstract": "https://pubmed.ncbi.nlm.nih.gov/35660522/",
+    "yu_publisher_fulltext": "https://www.jmir.org/2025/1/e79274/",
+    "bian_fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12275584/"
+  },
+  "prior_repo_paths_checked": [
+    "https://github.com/enaiq/med/tree/main/reports/round-16/digital-mci-screening",
+    "https://github.com/enaiq/med/tree/main/reports/round-107"
+  ],
+  "notes": "同日访问正式PDF文本呈现及中英原刊。两主论文下载对象的原始 PDF 容器哈希在本环境之外，故只标可读公开源缓存；所有对比数值可直接按正式页号、表号另读。只发布医学汇总转写及检验，完整版权文档留其发布站。"
+}
