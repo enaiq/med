@@ -11,6 +11,7 @@
 | [BREAKWATER 与国内指南更新](breakwater-estimand-safety/report-zh.md) | 监管严重事件归因、注册起算点、跨随机部分的比较与药名。 |
 | [BILCAP 与 ASCOT 证据转引](bilcap-ascot-analysis-lineage/report-zh.md) | 国内期刊的分析集与终点转引、分段复发和亚组交互。 |
 | [宁德 IVIM 图2补证](ningde-ad-ivim-roc-grid/roc-grid-zh.md) | 两条 ROC 轴的整数台阶与中文正文组数相容，图区作为独立核验。 |
+| [BREAKWATER 国内综述补证](breakwater-estimand-safety/addendum-review-zh.md) | 核对转引的生存区间与事件数上限、主随机分母及对照定义。 |
 
 ## 证据边界
 
