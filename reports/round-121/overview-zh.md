@@ -11,6 +11,7 @@
 | [脐尿管癌生存与分期](urachal-outcome-evidence/report-zh.md) | 55 人原刊图与正文生存率有差异；另一篇 62 人原刊的Ⅳ期人数分别刊为 21 与 12。 |
 | [Hachinski 缺血量表](hachinski-score-pathology-and-reliability/report-zh.md) | 国内 HIS/GDS 的引文实际比较 MoCA/MMSE；312 人合并均值 5.602，摘要刊 5.4。 |
 | [ICON7 KELIM 删失补证](icon7-kelim-censoring/supplement-zh.md) | 同一层所报 P=.004 仅比较 183 名已死亡者；244 人生存分析的 log-rank P=.10。 |
+| [DLB 联合诊断 ROC 图补证](dlb-mibg-evidence-lineage-addendum/report-zh.md) | 原图假阳性率的阶梯与有效分母 54 相容，独立支持正文比例复算。 |
 
 ## 证据边界
 
