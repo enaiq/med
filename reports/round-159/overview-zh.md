@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [E1910 成人 B-ALL 七年生存和随机人数](e1910-all-os-analysis-lineage/report-zh.md) | 国内综述称对照组七年 OS 略高于 40%，监管表为 53.3%；巩固阶段 286 人包含 18 人直接分配。 |
+| [HDS-R 奠基文与中文应用统计](hds-r-t-statistics-and-threshold-lineage/report-zh.md) | 香港公开文字版两量表同载 t=12.57；台湾应用的 39/23 人描述矩按 Welch 给出 9.1027 而刊为 9.659；国内阈值列实引日本记忆门诊。 |
 
 ## 证据边界
 
