@@ -1,0 +1,128 @@
+{
+  "baseline": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "fixed_head": "b79743d6bcdf43c39b8a32b01b18fbaa62d702a5ad8f8187fd6b0fa54795220d",
+    "tree_items": 6390,
+    "truncated": false,
+    "observed_recursive_response_sha256": "d9d9349a30ff7b0569ccbef67316561fee1708eebdb017e7ebab0ef22ad98dfb"
+  },
+  "date_utc": "2026-12-20",
+  "exact_index_terms": [
+    "10.3779/j.issn.1009-3419.2014.06.12",
+    "10.3978/j.issn.2218-6751.2014.09.13",
+    "10.1200/JCO.2009.24.0335",
+    "10.1056/NEJMoa043623",
+    "10.1200/JCO.2008.16.2727",
+    "10.1200/JCO.2007.13.9030",
+    "10.1200/JCO.2008.16.4855",
+    "10.1200/jco.2006.24.18_suppl.7007",
+    "10.1016/S1470-2045(06)70804-X"
+  ],
+  "archive_tree_path_test": [
+    "lung",
+    "NSCLC",
+    "LACE",
+    "ANITA",
+    "IALT",
+    "cisplatin",
+    "CALGB",
+    "adjuv",
+    "ALINA",
+    "ADAURA",
+    "LAURA"
+  ],
+  "archive_neighbor_reports": [
+    {
+      "path": "reports/round-68/melanoma-clnd/report-zh.md",
+      "sha": "60d588f901c1da325af5bd42f67739e47a37817f33304a753ad575baecce2b37",
+      "exact_case_fields": 0
+    },
+    {
+      "path": "reports/round-07/lung-validation/report-zh.md",
+      "sha": "17c0099ebc893fec89467520437b119b810155bba38865382413344ba2ec3e3d",
+      "exact_case_fields": 0
+    },
+    {
+      "path": "reports/round-108/nsclc-radiogenomics/report-zh.md",
+      "sha": "a24eabea16b8e55a05a2c5939eed814ce4d035a232cb1503584d3c3d38505f4e",
+      "exact_case_fields": 0
+    },
+    {
+      "path": "reports/round-113/lung-breath-diagnostic-audit/report-zh.md",
+      "sha": "5960c7d0be739adcbd295a27d35fb7b7314bf186c116e7f5171b709a4a1ed96e",
+      "exact_case_fields": 0
+    },
+    {
+      "path": "reports/round-123/alk-adjuvant-population-endpoints/report-zh.md",
+      "sha": "1012c24bf04072097c99bcd9c4cb4aacf36e8c19f974e54485e30ea39e3ce1f2",
+      "exact_case_fields": 0
+    },
+    {
+      "path": "reports/round-125/laura-safety-os-provenance/report-zh.md",
+      "sha": "6a1d2cac708dbacfa8358d9ec9f7a98d099511585f0efaa816c7e983277031f9",
+      "exact_case_fields": 0
+    },
+    {
+      "path": "reports/round-31/ncc-lung-screening/report-zh.md",
+      "sha": "32259eb8bae6f9abde97f58fbb45e06a32931e16dcf78df6d4cd23fb0466a533",
+      "exact_case_fields": 0
+    },
+    {
+      "path": "reports/round-39/lung-ldct-endpoints/report-zh.md",
+      "sha": "5fb73f81f2ab1eb8364d3a6c93a4cfc698c9808137006929907348544773bdfc",
+      "exact_case_fields": 0
+    },
+    {
+      "path": "reports/round-47/lung-ldct-mortality/report-zh.md",
+      "sha": "bbcc7f0cabf77f36d381d663700e8cc464e2768e955c4a6ee244d13cc60c200d",
+      "exact_case_fields": 0
+    },
+    {
+      "path": "reports/round-48/lung-segmentectomy-endpoints/report-zh.md",
+      "sha": "3ed5b4797ca931b357c04b363a5f713e77e459e2b9d812a0b8dd7000e9d6b224",
+      "exact_case_fields": 0
+    }
+  ],
+  "snapshot_rows": [
+    {
+      "snapshot": "blacklight.csv",
+      "rows": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "exact_identifiers": []
+    },
+    {
+      "snapshot": "msorng.csv",
+      "rows": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "exact_identifiers": []
+    },
+    {
+      "snapshot": "msosupp.csv",
+      "rows": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "exact_identifiers": []
+    }
+  ],
+  "web_check": {
+    "queries": "Exact DOIs and combinations of target numbers (0.022, 0.13, 57/59, LACE age) with journal correction, erratum, PubPeer and Blacklight terms, plus earlier source summaries.",
+    "matching_formal_prior": [
+      {
+        "id": "CSCO_ARTICLE",
+        "publication": "CSCO article 4693",
+        "result": "Earlier correct Chinese subgroup reporting (P=.13); independent positive control."
+      },
+      {
+        "id": "BESSE_EDITORIAL",
+        "publication": "10.1200/JCO.2008.18.1081",
+        "result": "Prior version-stratified CALGB and IALT analysis. Separately labels 54-month CALGB interval as 90%."
+      },
+      {
+        "id": "CALGB_2006_NEWS",
+        "publication": "MDedge August 2006",
+        "result": "Earlier professional news quoted 59/57; distinguished from author conference abstract and this audit of the domestic publisher text/table."
+      }
+    ],
+    "boundary": "Limited known snapshots plus exact field and repository searches; prior topics outside these anchors are not claimed exhaustive."
+  }
+}
