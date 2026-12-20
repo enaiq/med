@@ -1,0 +1,83 @@
+{
+  "checked_on_utc": "2026-12-20",
+  "archive": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "baseline": "93a17d57a11844ceb50893a95e4e14fbb41c112258e02c1e82fc73214d5cf80d",
+    "recursive_tree_paths": 5375,
+    "truncated": false,
+    "screened_report_paths": [
+      "reports/round-02/colorectal-geo/report-zh.md",
+      "reports/round-09/crc-validation-lineage/report-zh.md",
+      "reports/round-107/colorectal-serrated-lineage/report-zh.md",
+      "reports/round-107/overview-zh.md",
+      "reports/round-27/mimic-crc-validation/report-zh.md",
+      "reports/round-35/gallbladder-polyp-lineage/report-zh.md",
+      "reports/round-37/colon-proteome-external-calibration-audit/report-zh.md",
+      "reports/round-37/overview-zh.md",
+      "reports/round-41/colonoscopy-cade-outcomes/report-zh.md",
+      "reports/round-49/crc-ctdna-find-dynamic/report-zh.md",
+      "reports/round-49/overview-zh.md",
+      "reports/round-51/ccrcc-tf-survival-and-qc-audit/report-zh.md",
+      "reports/round-61/ccrcc-liquid-validation-provenance/REPORT.md",
+      "reports/round-65/ctcl-provenance/report-zh.md",
+      "reports/round-74/crc-tumor-deposits/report-zh.md",
+      "reports/round-83/overview-zh.md",
+      "reports/round-84/colorectal-surveillance-intensity/report-zh.md",
+      "reports/round-90/ct-colonography-provenance/report-zh.md",
+      "reports/round-95/crc-peritoneal-provenance/report-zh.md"
+    ],
+    "exact_title_or_doi_hit_among_read_candidates": 0,
+    "distinction": "R37 结肠蛋白谱外部校准及既有内镜技术；R49 结直肠术后 ctDNA；R83 多癌种 MCED；R90 仿真结肠镜；R107 锯齿病灶定义和治疗。当前为病理核对、同源粪便 DNA 两代诊断验证及转诊 estimand。"
+  },
+  "checked_target_dois": [
+    "10.3877/cma.j.issn.2095-7157.2024.01.008",
+    "10.1002/mco2.345",
+    "10.3760/cma.j.cn112338-20200411-00556",
+    "10.3969/j.issn.1674-5671.2024.02.01",
+    "10.3877/cma.j.issn.2095-3224.2021.03.003",
+    "10.1016/j.amepre.2025.107654",
+    "10.1016/j.focus.2025.100429"
+  ],
+  "queries": [
+    {
+      "scope": "Blacklight 已发布 DOI 名录",
+      "public_url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "material": "网页公开 CSV，使用 DOI 的全字串和关键词",
+      "readable_rows": 500,
+      "matches": [],
+      "limit": "索引范围为该项目这次可读结果"
+    },
+    {
+      "scope": "Metascience Observatory 的 PMC 筛查目录",
+      "public_url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng",
+      "material": "项目公开 CSV，按正式 DOI 的完整字符串核对",
+      "readable_doi_rows": 409,
+      "matches": [],
+      "limit": "仅此公开项目当前版本"
+    },
+    {
+      "scope": "PubPeer、Retraction Watch、正式期刊页面、Crossref/PubMed 关键词",
+      "queries": [
+        "\"10.3877/cma.j.issn.2095-7157.2024.01.008\" PubPeer erratum correction",
+        "\"10.1002/mco2.345\" PubPeer erratum correction Clear-C \"4245\"",
+        "\"10.3969/j.issn.1674-5671.2024.02.01\" PubPeer erratum correlation Cologuard 高危",
+        "\"10.3760/cma.j.cn112338-20200411-00556\" \"4 482\" 更正 erratum PubPeer Blacklight",
+        "\"10.1016/j.amepre.2025.107654\" Erratum correction PubPeer \"DeeP-C\" overlap",
+        "Retraction Watch PubPeer \"10.1002/mco2.345\" OR \"10.1016/j.amepre.2025.107654\" clearance"
+      ],
+      "result": "原刊版本和已公开转引可定位；可见命中未指出本文所列具体国内表格算术、同人转诊边界或全代来源计数的相同复算。"
+    },
+    {
+      "scope": "已知、已披露谱系与外部冲突排除",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11401593/",
+        "https://www.ajpmonline.org/article/S0749-3797(25)00146-1/fulltext",
+        "https://link.springer.com/article/10.1007/s00384-025-04904-y",
+        "https://clinicaltrials.gov/study/NCT04287335"
+      ],
+      "result": "存档论文与 Ebner 主动披露 DeeP-C 部分相同；2025 系统综述另列两行、明确未作荟萃；注册中心已分 CLEAR-C 前瞻筛查/回顾确诊。此三类既有公开事实作已知底图。"
+    }
+  ],
+  "scope": "外部检索结果必须按其网站与版本解释；可定位的既有披露并不等于未见的全世界先例。"
+}
