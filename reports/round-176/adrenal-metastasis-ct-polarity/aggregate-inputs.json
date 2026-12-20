@@ -1,0 +1,174 @@
+{
+  "wang_2015": {
+    "n": 50,
+    "reference_counts": {
+      "adenoma": 22,
+      "metastasis": 28
+    },
+    "test_classified_counts": {
+      "adenoma": 14,
+      "metastasis": 36
+    },
+    "displayed_point": {
+      "cutoff": 0.04,
+      "auc": 0.901,
+      "sensitivity_pct": 91.8,
+      "specificity_pct": 81.8
+    },
+    "slope": {
+      "adenoma": {
+        "mean": -0.23,
+        "sd": 0.12
+      },
+      "metastasis": {
+        "mean": 0.37,
+        "sd": 0.33
+      },
+      "reported_t_absolute": 2.36,
+      "display_decimals": 2
+    }
+  },
+  "dai_2021": {
+    "candidate": {
+      "metastasis": 78,
+      "adenoma": 50
+    },
+    "retained": {
+      "metastasis": 37,
+      "adenoma": 47
+    },
+    "lung_origin_metastasis": 16,
+    "lipid_poor_adenoma": 15,
+    "lipid_rich_adenoma": 32,
+    "row_header": [
+      "stratum",
+      "metric",
+      "metastasis_n",
+      "adenoma_n",
+      "cutoff",
+      "auc",
+      "sensitivity_pct",
+      "specificity_pct"
+    ],
+    "points": [
+      [
+        "all",
+        "plain",
+        37,
+        47,
+        21,
+        0.894,
+        81.1,
+        89.4
+      ],
+      [
+        "lipid_poor",
+        "plain",
+        37,
+        15,
+        28.5,
+        0.746,
+        64.9,
+        86.7
+      ],
+      [
+        "lipid_poor",
+        "absolute",
+        37,
+        15,
+        -21.54,
+        0.733,
+        80,
+        83.8
+      ],
+      [
+        "lipid_poor",
+        "relative",
+        37,
+        15,
+        -9.65,
+        0.76,
+        73.3,
+        89.2
+      ],
+      [
+        "lipid_rich",
+        "plain",
+        37,
+        32,
+        11.5,
+        0.964,
+        91.9,
+        100
+      ],
+      [
+        "lipid_rich",
+        "relative",
+        37,
+        32,
+        -64.1,
+        0.677,
+        89.2,
+        53.1
+      ],
+      [
+        "lung_lipid_poor",
+        "plain",
+        16,
+        15,
+        29.5,
+        0.881,
+        81.3,
+        93.3
+      ],
+      [
+        "lung_lipid_poor",
+        "absolute",
+        16,
+        15,
+        -24.89,
+        0.721,
+        80,
+        81.3
+      ],
+      [
+        "lung_lipid_poor",
+        "relative",
+        16,
+        15,
+        -10.58,
+        0.733,
+        73.3,
+        87.5
+      ]
+    ]
+  },
+  "fuyang_2024": {
+    "n_adenoma": 42,
+    "n_metastasis": 43,
+    "positive_is": "adenoma",
+    "cutoff_pct": 169,
+    "auc": 0.982,
+    "sensitivity_pct": 88,
+    "specificity_pct": 98
+  },
+  "korobkin_1998_dai_reference9": {
+    "n_adenoma": 52,
+    "n_other_than_adenoma": 24,
+    "positive_is": "adenoma"
+  },
+  "wang_g_2023_independent_design": {
+    "centers": 3,
+    "patients_with_cancer_history": 178,
+    "auc_unenhanced_triphasic_validation": [
+      0.878,
+      0.914
+    ],
+    "auc_unenhanced_triphasic_external": [
+      0.9,
+      0.893
+    ],
+    "comparison_p_validation": 0.381,
+    "comparison_p_external": 0.882
+  }
+}

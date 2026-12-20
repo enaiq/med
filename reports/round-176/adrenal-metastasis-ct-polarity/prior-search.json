@@ -1,0 +1,54 @@
+{
+  "date_utc": "2026-12-20",
+  "repository": {
+    "name": "enaiq/med",
+    "review_branch": "review/med-audits",
+    "fixed_head": "694ef8a050eaf384015745ed25245920c0819138cca7f79e1cc0558a4adfa393",
+    "recursive_paths": 8056,
+    "read_neighbours": [
+      {
+        "path": "reports/round-139/adrenal-oncocytic-lwb-denominator-audit/report-zh.md",
+        "read": true
+      },
+      {
+        "path": "reports/round-167/gastric-peritoneal-cytology-lineage/report-zh.md",
+        "read": true
+      },
+      {
+        "path": "reports/round-175/hcc-galad-clinical-validation-evidence/report-zh.md",
+        "read": true
+      },
+      {
+        "path": "reports/round-36/adrenal-incidentaloma-lineage/report-zh.md",
+        "read": true
+      }
+    ],
+    "excluded_overlap": "R36 2024指南解读各临床阈值、493/939及重庆队列；R139 皮质嗜酸细胞病理LWB；R167 胃癌初诊腹膜聚合、R175 GALAD，均与本题不同。"
+  },
+  "bounded_queries": [
+    "\"10.3969/j.issn.1007-9572.2015.11.020\" \"91.8\" PubPeer Blacklight Retraction Watch 勘误",
+    "\"10.12114/j.issn.1007-9572.2021.00.571\" \"83.8\" \"89.2\" 勘误 PubPeer Blacklight",
+    "site:pubpeer.com \"10.3969/j.issn.1007-9572.2015.11.020\" OR \"10.12114/j.issn.1007-9572.2021.00.571\"",
+    "\"王亚宁\" \"双源CT对肾上腺\" (勘误 OR 更正 OR 撤稿 OR 质疑)",
+    "\"戴国娇\" \"肾上腺转移瘤\" (勘误 OR 更正 OR 撤稿 OR PubPeer)"
+  ],
+  "separate_public_landing_checks": [
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "queries": [
+        "2015.11.020",
+        "2021.00.571"
+      ],
+      "result": "网页可检文字无匹配。"
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "queries": [
+        "2015.11.020",
+        "2021.00.571"
+      ],
+      "result": "网页可检文字无匹配。"
+    }
+  ],
+  "conclusion": "本轮的具体分母、组向及t复算在所列可见索引、正式原刊页面和固定仓库近邻内未见先行披露；不把索引检索等同于全库确认。"
+}
