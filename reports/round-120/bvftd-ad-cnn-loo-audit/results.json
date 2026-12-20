@@ -1,0 +1,430 @@
+{
+  "2018_group_sizes": [
+    47,
+    39
+  ],
+  "2018_printed_accuracy_grid_control": {
+    "all_rois_cnn_aal2": {
+      "correct_counts_if_single_n86": [
+        71
+      ],
+      "printed": "82.6"
+    },
+    "all_rois_cnn_harvard_oxford": {
+      "correct_counts_if_single_n86": [
+        72
+      ],
+      "printed": "83.7"
+    },
+    "ordinary_model_aal2": {
+      "correct_counts_if_single_n86": [
+        65
+      ],
+      "printed": "75.6"
+    },
+    "ordinary_model_harvard_oxford": {
+      "correct_counts_if_single_n86": [
+        66
+      ],
+      "printed": "76.7"
+    },
+    "selected_rois_aal2": {
+      "correct_counts_if_single_n86": [
+        68
+      ],
+      "printed": "79.1"
+    },
+    "selected_rois_harvard_oxford": {
+      "correct_counts_if_single_n86": [
+        69
+      ],
+      "printed": "80.2"
+    }
+  },
+  "2024_aggregate": {
+    "AD": 47,
+    "bvFTD": 39,
+    "total": 86
+  },
+  "printed_SHAP_feature_sweep": {
+    "all_120_rois_printed_mean_accuracy_pct": 86.63,
+    "best_printed_accuracy_pct": 91.98,
+    "chosen_subset_size": 7,
+    "number_of_tested_subset_sizes": 13,
+    "printed_improvement_pp": 5.35,
+    "range_inclusive": [
+      3,
+      15
+    ],
+    "total_fold_contributions_if_50_complete_loo_runs": 4300,
+    "train_contributions_if_50_complete_loo_runs": 4250,
+    "train_folds_containing_each_heldout_label_among_other_folds_if_full_loo": 85
+  },
+  "printed_test_spec": {
+    "distinct_model_metric_pairs_in_those_cells": 14,
+    "fold_counts_by_training_AD": {
+      "46": 47,
+      "47": 39
+    },
+    "permutations": 1000,
+    "printed_lt_0_001_cells": 16,
+    "threshold_counts": {
+      "table2_accuracy": {
+        "1D-ICNN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "Bayes": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "LDA": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            4
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            4
+          ],
+          "printed_strict_upper": "0.005"
+        },
+        "SVM1": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "SVM2": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        }
+      },
+      "table2_f1": {
+        "1D-ICNN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "Bayes": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "LDA": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            149
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            149
+          ],
+          "printed_strict_upper": "0.150"
+        },
+        "SVM1": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "SVM2": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        }
+      },
+      "table3_accuracy": {
+        "1D-CNN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "1D-ICNN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "2D-CNN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "GCN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        }
+      },
+      "table3_f1": {
+        "1D-CNN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "1D-ICNN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "2D-CNN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        },
+        "GCN": {
+          "literal_gt_B_exceedance_count_minmax": [
+            0,
+            0
+          ],
+          "plus_one_ge_exceedance_count_minmax_if_used": [
+            0,
+            0
+          ],
+          "printed_strict_upper": "0.001"
+        }
+      }
+    },
+    "training_N_each_fold": 85
+  },
+  "synthetic_global_permutation_control": {
+    "all_size4_vectors_with_two_positives": 6,
+    "can_change_a_local_training_vector_at_same_margin": true,
+    "changed_local_vector_realizable_by_any_margin_preserving_global_vector": false,
+    "global_vectors_preserving_each_original_margin": 1,
+    "original_synthetic_training_margins": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "synthetic_tied_constant_majority_predictor": {
+    "inclusive_ge_count": 1000,
+    "inclusive_plus_one": 1.0,
+    "literal_gt_share": 0.0,
+    "minimum_inclusive_plus_one": 0.000999000999000999,
+    "observed_and_permuted_accuracy_pct": 54.651162790697676,
+    "strict_gt_count": 0
+  },
+  "tables": {
+    "confusion_matrix_column_order": [
+      "TP",
+      "FP",
+      "FN",
+      "TN"
+    ],
+    "constructed_50_repeat_icnn_accuracy_compatibility": {
+      "accuracy_pct": 86.62790697674419,
+      "correct": 3725,
+      "total_test_predictions": 4300
+    },
+    "one_repeat_n86_accuracy_candidates_if_applicable": {
+      "1D-CNN": [],
+      "1D-ICNN": [],
+      "2D-CNN": [],
+      "GCN": []
+    },
+    "table2_pooled_accuracy_f1_controls": {
+      "Bayes": {
+        "correct_count_candidates": [
+          70
+        ],
+        "joint_candidates": {
+          "AD_positive": [],
+          "bvFTD_positive": [
+            [
+              26,
+              3,
+              13,
+              44
+            ]
+          ]
+        },
+        "printed_accuracy_pct": "81.40",
+        "printed_f1_pct": "76.47"
+      },
+      "LDA": {
+        "correct_count_candidates": [
+          48
+        ],
+        "joint_candidates": {
+          "AD_positive": [
+            [
+              20,
+              11,
+              27,
+              28
+            ]
+          ],
+          "bvFTD_positive": [
+            [
+              20,
+              19,
+              19,
+              28
+            ]
+          ]
+        },
+        "printed_accuracy_pct": "55.81",
+        "printed_f1_pct": "51.28"
+      },
+      "SVM1": {
+        "correct_count_candidates": [
+          65
+        ],
+        "joint_candidates": {
+          "AD_positive": [],
+          "bvFTD_positive": []
+        },
+        "printed_accuracy_pct": "75.58",
+        "printed_f1_pct": "72.72"
+      },
+      "SVM2": {
+        "correct_count_candidates": [
+          71
+        ],
+        "joint_candidates": {
+          "AD_positive": [],
+          "bvFTD_positive": [
+            [
+              30,
+              6,
+              9,
+              41
+            ]
+          ]
+        },
+        "printed_accuracy_pct": "82.56",
+        "printed_f1_pct": "80"
+      }
+    },
+    "table2_svm1_f1_truncation_compatible": {
+      "AD_positive": [
+        [
+          28,
+          2,
+          19,
+          37
+        ]
+      ],
+      "bvFTD_positive": [
+        [
+          28,
+          10,
+          11,
+          37
+        ]
+      ]
+    },
+    "table3_repeated_means_printed_pct": {
+      "1D-CNN": [
+        "84.89",
+        "82.74"
+      ],
+      "1D-ICNN": [
+        "86.63",
+        "84.52"
+      ],
+      "2D-CNN": [
+        "82.25",
+        "79.89"
+      ],
+      "GCN": [
+        "79.63",
+        "76.26"
+      ]
+    }
+  }
+}
