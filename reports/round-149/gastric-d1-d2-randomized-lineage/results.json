@@ -1,0 +1,354 @@
+{
+  "sichuan": {
+    "t": {
+      "手术时间": {
+        "printed": 0.134,
+        "computed_abs_t": 0.576772954,
+        "round_envelope": [
+          0.550391741,
+          0.603279483
+        ],
+        "ordinary_p": 0.565271299,
+        "ordinary_p_envelope": [
+          0.547564698,
+          0.583166688
+        ],
+        "printed_in_envelope": false
+      },
+      "失血量": {
+        "printed": 0.201,
+        "computed_abs_t": 2.074907903,
+        "round_envelope": [
+          2.055846819,
+          2.094026562
+        ],
+        "ordinary_p": 0.040327861,
+        "ordinary_p_envelope": [
+          0.038555013,
+          0.042164679
+        ],
+        "printed_in_envelope": false
+      },
+      "取结点数": {
+        "printed": 0.128,
+        "computed_abs_t": 0.406904923,
+        "round_envelope": [
+          0.267838365,
+          0.54958115
+        ],
+        "ordinary_p": 0.68486849,
+        "ordinary_p_envelope": [
+          0.583720758,
+          0.789325323
+        ],
+        "printed_in_envelope": false
+      },
+      "胃肠恢复时长": {
+        "printed": 0.362,
+        "computed_abs_t": 0.289918149,
+        "round_envelope": [
+          0.215959712,
+          0.364896506
+        ],
+        "ordinary_p": 0.772424652,
+        "ordinary_p_envelope": [
+          0.715889273,
+          0.829419109
+        ],
+        "printed_in_envelope": true
+      },
+      "住院时间": {
+        "printed": 0.414,
+        "computed_abs_t": 1.175083792,
+        "round_envelope": [
+          0.961455923,
+          1.396761273
+        ],
+        "ordinary_p": 0.242498533,
+        "ordinary_p_envelope": [
+          0.165297078,
+          0.338431694
+        ],
+        "printed_in_envelope": false
+      }
+    },
+    "incompatible_t_fields": 4,
+    "p_blood_max_welch_conservative_df55": 0.044556172,
+    "chi_pearson_p_pearson_chi_yates_fisher": [
+      [
+        0.120819849,
+        0.728146993,
+        0.0,
+        1.0
+      ],
+      [
+        5.074873537,
+        0.024275043,
+        4.177932516,
+        0.036381421
+      ],
+      [
+        0.291666667,
+        0.589154465,
+        0.072916667,
+        0.787963586
+      ]
+    ],
+    "y3_per_randomized_absolute_pp_range": [
+      -33.928571429,
+      -5.357142857
+    ],
+    "y3_per_randomized_fisher_range": [
+      0.000503856,
+      0.700112498
+    ],
+    "y3_distinct_death_allocations": 80
+  },
+  "population": {
+    "dutch_all": 1078,
+    "dutch_eligible": 996,
+    "dutch_curative": 711,
+    "dutch_alive_last": 174,
+    "dutch_ca_death_percentage": [
+      47.894736842,
+      37.160120846
+    ],
+    "uk_randomized": 400,
+    "hk_randomized": 55,
+    "hk_extracted": 54
+  },
+  "domestic_review": [
+    false,
+    true,
+    true
+  ],
+  "cochrane": {
+    "songun_label": 523,
+    "songun_actual_sum_of_print": 996,
+    "sasako_sum": 523,
+    "printed_five_DL": {
+      "hr": 0.90973886,
+      "ci": [
+        0.705674163,
+        1.172814361
+      ],
+      "Q": 11.525126367,
+      "I2_percent": 65.293222196,
+      "tau2_DL": 0.047525096
+    },
+    "four_without_wu_fixed": {
+      "hr": 0.990438847,
+      "ci": [
+        0.871466499,
+        1.125653265
+      ],
+      "Q": 2.173104273,
+      "I2_percent": 0,
+      "tau2_DL": 0.0
+    },
+    "three_europe_fixed": {
+      "hr": 0.983270765,
+      "ci": [
+        0.864049624,
+        1.118941981
+      ],
+      "Q": 1.559275046,
+      "I2_percent": 0,
+      "tau2_DL": 0.0
+    },
+    "unadjusted_wu_variant_DL": {
+      "hr": 0.954749571,
+      "ci": [
+        0.812783334,
+        1.121512593
+      ],
+      "Q": 5.500846353,
+      "I2_percent": 27.283917002,
+      "tau2_DL": 0.009093957
+    }
+  },
+  "rmst": {
+    "os": [
+      {
+        "t": 12,
+        "estimate": 0.2,
+        "center": -0.21,
+        "center_range_closed": [
+          -0.2375,
+          -0.1825
+        ],
+        "positive_above_upper_printed": false,
+        "positive_strictly_above_upper_after_rounding": false,
+        "negative_sign_band_overlaps_center": true,
+        "ordinary_wald_p_envelope": [
+          0.307534924,
+          0.55637437
+        ],
+        "printed_p_min": 0.365,
+        "normal_CI_implied_min_se": 0.246177993
+      },
+      {
+        "t": 24,
+        "estimate": 0.6,
+        "center": -0.65,
+        "center_range_closed": [
+          -0.7,
+          -0.6
+        ],
+        "positive_above_upper_printed": true,
+        "positive_strictly_above_upper_after_rounding": false,
+        "negative_sign_band_overlaps_center": true,
+        "ordinary_wald_p_envelope": [
+          0.009322376,
+          0.116083134
+        ],
+        "printed_p_min": 0.265,
+        "normal_CI_implied_min_se": 0.561234803
+      },
+      {
+        "t": 36,
+        "estimate": 1.2,
+        "center": -1.25,
+        "center_range_closed": [
+          -1.3,
+          -1.2
+        ],
+        "positive_above_upper_printed": true,
+        "positive_strictly_above_upper_after_rounding": true,
+        "negative_sign_band_overlaps_center": true,
+        "ordinary_wald_p_envelope": [
+          0.141402507,
+          0.226076999
+        ],
+        "printed_p_min": 0.185,
+        "normal_CI_implied_min_se": 0.918384222
+      },
+      {
+        "t": 48,
+        "estimate": 1.7,
+        "center": -1.75,
+        "center_range_closed": [
+          -1.8,
+          -1.7
+        ],
+        "positive_above_upper_printed": true,
+        "positive_strictly_above_upper_after_rounding": true,
+        "negative_sign_band_overlaps_center": true,
+        "ordinary_wald_p_envelope": [
+          0.128074459,
+          0.186835018
+        ],
+        "printed_p_min": 0.145,
+        "normal_CI_implied_min_se": 1.173490951
+      },
+      {
+        "t": 60,
+        "estimate": 1.8,
+        "center": -1.75,
+        "center_range_closed": [
+          -1.8,
+          -1.7
+        ],
+        "positive_above_upper_printed": true,
+        "positive_strictly_above_upper_after_rounding": true,
+        "negative_sign_band_overlaps_center": true,
+        "ordinary_wald_p_envelope": [
+          0.107682907,
+          0.161513318
+        ],
+        "printed_p_min": 0.135,
+        "normal_CI_implied_min_se": 1.224512297
+      },
+      {
+        "t": 72,
+        "estimate": 1.8,
+        "center": -1.75,
+        "center_range_closed": [
+          -1.8,
+          -1.7
+        ],
+        "positive_above_upper_printed": true,
+        "positive_strictly_above_upper_after_rounding": true,
+        "negative_sign_band_overlaps_center": true,
+        "ordinary_wald_p_envelope": [
+          0.202004282,
+          0.258884226
+        ],
+        "printed_p_min": 0.245,
+        "normal_CI_implied_min_se": 1.479619025
+      },
+      {
+        "t": 96,
+        "estimate": 1.8,
+        "center": -1.7,
+        "center_range_closed": [
+          -1.75,
+          -1.65
+        ],
+        "positive_above_upper_printed": false,
+        "positive_strictly_above_upper_after_rounding": false,
+        "negative_sign_band_overlaps_center": true,
+        "ordinary_wald_p_envelope": [
+          0.450187759,
+          0.49254002
+        ],
+        "printed_p_min": 0.475,
+        "normal_CI_implied_min_se": 2.474535266
+      },
+      {
+        "t": 120,
+        "estimate": 1.6,
+        "center": -1.55,
+        "center_range_closed": [
+          -1.6,
+          -1.5
+        ],
+        "positive_above_upper_printed": false,
+        "positive_strictly_above_upper_after_rounding": false,
+        "negative_sign_band_overlaps_center": true,
+        "ordinary_wald_p_envelope": [
+          0.668235142,
+          0.694758945
+        ],
+        "printed_p_min": 0.675,
+        "normal_CI_implied_min_se": 3.877622273
+      }
+    ],
+    "css_60": {
+      "t": 60,
+      "estimate": 1.2,
+      "center": 0.9,
+      "center_range_closed": [
+        0.85,
+        0.95
+      ],
+      "positive_above_upper_printed": false,
+      "positive_strictly_above_upper_after_rounding": false,
+      "negative_sign_band_overlaps_center": false,
+      "ordinary_wald_p_envelope": [
+        0.609908493,
+        0.652003681
+      ],
+      "printed_p_min": 0.715,
+      "normal_CI_implied_min_se": 2.42351392
+    },
+    "dfs_60": {
+      "t": 60,
+      "estimate": 0.8,
+      "center": 0.85,
+      "center_range_closed": [
+        0.8,
+        0.9
+      ],
+      "positive_above_upper_printed": false,
+      "positive_strictly_above_upper_after_rounding": false,
+      "negative_sign_band_overlaps_center": false,
+      "ordinary_wald_p_envelope": [
+        0.496504461,
+        0.578514722
+      ],
+      "printed_p_min": 0.525,
+      "normal_CI_implied_min_se": 1.275533642
+    }
+  }
+}

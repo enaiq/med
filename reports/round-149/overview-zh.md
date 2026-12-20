@@ -9,6 +9,7 @@
 | [肾囊性病变 Bosniak 诊断](bosniak-cystic-renal-diagnostic-evidence/report-zh.md) | 在同一工作点复核八项准确率、瑞金55/54及CT/MRI置信区间。 |
 | [鼻咽癌远处转移 MRI](npc-metastasis-stage-and-metrics/report-zh.md) | 第8版 IVB 与排除定义分开，六项准确率的类别权重及区间可复算。 |
 | [汉语语义流畅性常模](semantic-fluency-norms-and-citation-lineage/report-zh.md) | 核国内分段成绩、PDD引文和台北常模的样本、统计及语言来源。 |
+| [胃癌 D1/D2 清扫证据](gastric-d1-d2-randomized-lineage/report-zh.md) | 四川随机原刊四项t值、荷兰随访与生存、综述分母和效应区间分开复核。 |
 
 ## 证据边界
 
