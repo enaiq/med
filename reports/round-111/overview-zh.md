@@ -6,6 +6,7 @@
 | --- | --- |
 | [认知障碍疼痛量表](mobid2-kappa-and-validity/report-zh.md) | 三组一致性用一张共同汇总表核对，上游总体 F 与分组边缘交叉复算。 |
 | [ADRIATIC 的安全分级和 PCI 比较](adriatic-safety-pci/report-zh.md) | 区分最高3–4级与≥3级，并还原随机治疗与既往分层。 |
+| [子宫内膜癌淋巴结分期](endometrial-nodal-staging-astec/report-zh.md) | 核对 ASTEC 随机人数及复发生存字段，分别计 SENTOR 与 FIRES 的映射分母。 |
 
 ## 证据边界
 
