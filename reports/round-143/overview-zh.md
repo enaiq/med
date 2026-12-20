@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [早期乳腺癌骨健康证据](early-breast-bone-health-evidence/report-zh.md) | 非椎体风险沿用髋部数字；30篇样本量按报告相加，已核两母试验至少42,699个重复名额。 |
+| [PAGE‑B 肝癌风险筛查](hcc-page-b-screening-evidence/report-zh.md) | 中档假阴性率按同组为2/14；同人精确配对与刊载P分离，另核指南风险档和翻译口径。 |
 
 ## 证据边界
 

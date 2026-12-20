@@ -1,0 +1,173 @@
+{
+  "lu_2025": {
+    "doi": "10.3877/cma.j.issn.1672-6448.2025.11.008",
+    "initial_screening_records": 524,
+    "excluded_counts": [
+      25,
+      16,
+      19,
+      2,
+      6,
+      5
+    ],
+    "people": 451,
+    "truth_hcc": 38,
+    "truth_non_hcc": 413,
+    "algorithm_order": [
+      "US",
+      "US_AFP",
+      "domestic_AASLD_rule"
+    ],
+    "true_positive": [
+      21,
+      26,
+      36
+    ],
+    "true_negative": [
+      370,
+      357,
+      330
+    ],
+    "published_aucs": [
+      0.72,
+      0.77,
+      0.87
+    ],
+    "published_auc_ci": [
+      [
+        0.68,
+        0.77
+      ],
+      [
+        0.73,
+        0.81
+      ],
+      [
+        0.84,
+        0.9
+      ]
+    ],
+    "published_p_vs_domestic_rule": {
+      "US": {
+        "sensitivity": "<.001",
+        "specificity": "<.001",
+        "NPV": 0.002,
+        "auc": "<.001"
+      },
+      "US_AFP": {
+        "sensitivity": 0.006,
+        "specificity": 0.015,
+        "NPV": 0.014,
+        "auc": 0.007
+      }
+    },
+    "page_b_tiers": [
+      {
+        "scope": "<10",
+        "people": 102,
+        "disease": 0,
+        "tp": 0,
+        "tn": 87,
+        "printed_ppv": null,
+        "printed_fnr": null
+      },
+      {
+        "scope": "10-17",
+        "people": 241,
+        "disease": 14,
+        "tp": 12,
+        "tn": 180,
+        "printed_ppv": 20,
+        "printed_fnr": 17,
+        "printed_fnr_fraction": [
+          2,
+          12
+        ]
+      },
+      {
+        "scope": ">=18",
+        "people": 108,
+        "disease": 24,
+        "tp": 24,
+        "tn": 63,
+        "printed_ppv": 53,
+        "printed_fnr": null
+      }
+    ],
+    "vis_c": {
+      "people": 59,
+      "hcc": 21
+    },
+    "routine_screening_data_window": [
+      "2018-01",
+      "2022-08"
+    ]
+  },
+  "source_points": {
+    "p_papatheodoridis": {
+      "doi": "10.1016/j.jhep.2015.11.035",
+      "cohorts": [
+        1325,
+        490
+      ],
+      "five_year_incidence_percent_derivation": [
+        0,
+        3,
+        17
+      ],
+      "five_year_incidence_percent_validation": [
+        0,
+        4,
+        16
+      ],
+      "units": "risk in European ancestry treated adult cohort"
+    },
+    "lou_zhejiang": {
+      "doi": "10.1111/jvh.13569",
+      "total": 1786,
+      "patients_on_treatment": 808,
+      "all_detected_hcc_during_followup": 18,
+      "median_followup_months": 43.7,
+      "is_page_b_logrank_significant_at_reported_time": false,
+      "thirty_six_month_roc_auc": [
+        0.815,
+        0.703,
+        0.794,
+        0.825
+      ],
+      "page_b_36_month_low_high_percent": [
+        0.2,
+        1.3
+      ],
+      "mpage_b_36_month_low_high_percent": [
+        0.2,
+        1.7
+      ],
+      "carriers": 978
+    },
+    "yip_hong_kong": {
+      "doi": "10.1016/j.jhep.2019.12.005",
+      "total": 32150,
+      "classified_low_by_either_score": 9417,
+      "reported_5yr_percent": [
+        0.6,
+        0.4,
+        0.8
+      ],
+      "reported_5yr_auc_by_score": [
+        0.77,
+        0.8
+      ],
+      "followup_years_median": 3.9
+    },
+    "kim_mpage_b": {
+      "doi": "10.1016/j.jhep.2018.07.018",
+      "low_upper": 8,
+      "intermediate": [
+        9,
+        12
+      ],
+      "high_lower": 13
+    }
+  }
+}

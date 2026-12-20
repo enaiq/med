@@ -1,0 +1,266 @@
+{
+  "analyses": {
+    "US": {
+      "observed_margins_tp_fn_fp_tn": [
+        21,
+        17,
+        43,
+        370
+      ],
+      "observed_sensitivity_specificity_ppv_npv_pct": [
+        55.263157895,
+        89.588377724,
+        32.8125,
+        95.607235142
+      ],
+      "binary_auc": 0.724257678094,
+      "ordinary_unweighted_binary_delong_se": 0.0415580551424,
+      "ordinary_unweighted_binary_delong_normal_95ci": [
+        0.642805386747,
+        0.80570996944
+      ],
+      "whole_cohort_binomial_proxy_n_successes": [
+        451,
+        327
+      ],
+      "whole_cohort_binomial_proxy_exact_95ci": [
+        0.681352321681,
+        0.765778036602
+      ]
+    },
+    "US_AFP": {
+      "observed_margins_tp_fn_fp_tn": [
+        26,
+        12,
+        56,
+        357
+      ],
+      "observed_sensitivity_specificity_ppv_npv_pct": [
+        68.421052632,
+        86.440677966,
+        31.707317073,
+        96.74796748
+      ],
+      "binary_auc": 0.774308652988,
+      "ordinary_unweighted_binary_delong_se": 0.0391283763868,
+      "ordinary_unweighted_binary_delong_normal_95ci": [
+        0.697618444497,
+        0.85099886148
+      ],
+      "whole_cohort_binomial_proxy_n_successes": [
+        451,
+        349
+      ],
+      "whole_cohort_binomial_proxy_exact_95ci": [
+        0.732387149753,
+        0.811650059061
+      ]
+    },
+    "domestic_AASLD_rule": {
+      "observed_margins_tp_fn_fp_tn": [
+        36,
+        2,
+        83,
+        330
+      ],
+      "observed_sensitivity_specificity_ppv_npv_pct": [
+        94.736842105,
+        79.9031477,
+        30.25210084,
+        99.397590361
+      ],
+      "binary_auc": 0.873199949025,
+      "ordinary_unweighted_binary_delong_se": 0.0208408595311,
+      "ordinary_unweighted_binary_delong_normal_95ci": [
+        0.832352614937,
+        0.914047283113
+      ],
+      "whole_cohort_binomial_proxy_n_successes": [
+        451,
+        394
+      ],
+      "whole_cohort_binomial_proxy_exact_95ci": [
+        0.839370500236,
+        0.902853786251
+      ]
+    }
+  },
+  "contrasts_with_domestic_rule": {
+    "US": {
+      "printed_p": {
+        "sensitivity": "<.001",
+        "specificity": "<.001",
+        "NPV": 0.002,
+        "auc": "<.001"
+      },
+      "two_sample_fisher_if_independent": {
+        "sensitivity": 0.000112662236442,
+        "specificity": 0.00014533679278,
+        "NPV": 0.00163089403475
+      },
+      "additional_screen_positive_hcc": 15,
+      "additional_screen_positive_non_hcc": 40,
+      "exact_paired_mcnemar_for_sensitivity": 6.103515625e-05,
+      "exact_paired_mcnemar_for_specificity": 1.81898940355e-12,
+      "same_negative_pool_complement_vs_residual_fisher_p_not_mcnemar": 3.44228542922e-12,
+      "paired_binary_delong_area_difference": 0.148942270932,
+      "paired_binary_delong_p": 0.000264779995075
+    },
+    "US_AFP": {
+      "printed_p": {
+        "sensitivity": 0.006,
+        "specificity": 0.015,
+        "NPV": 0.014,
+        "auc": 0.007
+      },
+      "two_sample_fisher_if_independent": {
+        "sensitivity": 0.00616591980747,
+        "specificity": 0.0153898314038,
+        "NPV": 0.0137339221073
+      },
+      "additional_screen_positive_hcc": 10,
+      "additional_screen_positive_non_hcc": 27,
+      "exact_paired_mcnemar_for_sensitivity": 0.001953125,
+      "exact_paired_mcnemar_for_specificity": 1.49011611938e-08,
+      "same_negative_pool_complement_vs_residual_fisher_p_not_mcnemar": 1.74936857894e-09,
+      "paired_binary_delong_area_difference": 0.0988912960367,
+      "paired_binary_delong_p": 0.00705524835797
+    }
+  },
+  "page_b_subgroups": [
+    {
+      "tier": "<10",
+      "tp_fn_fp_tn": [
+        0,
+        0,
+        15,
+        87
+      ],
+      "observed_in_cohort_hcc_fraction_pct": 0.0,
+      "observed_sensitivity_specificity_ppv_npv_pct": [
+        null,
+        85.294117647,
+        0.0,
+        100.0
+      ],
+      "observed_fnr_fpr_pct": [
+        null,
+        14.705882353
+      ],
+      "cohort_fraction_exact_95ci": [
+        0.0,
+        0.0355193266579
+      ],
+      "sensitivity_exact_95ci_if_denominator_present": null,
+      "npv_exact_95ci": [
+        0.958485434007,
+        1.0
+      ],
+      "printed_ppv_fnr_pct": [
+        null,
+        null
+      ]
+    },
+    {
+      "tier": "10-17",
+      "tp_fn_fp_tn": [
+        12,
+        2,
+        47,
+        180
+      ],
+      "observed_in_cohort_hcc_fraction_pct": 5.809128631,
+      "observed_sensitivity_specificity_ppv_npv_pct": [
+        85.714285714,
+        79.295154185,
+        20.338983051,
+        98.901098901
+      ],
+      "observed_fnr_fpr_pct": [
+        14.285714286,
+        20.704845815
+      ],
+      "cohort_fraction_exact_95ci": [
+        0.0321194983211,
+        0.095547288216
+      ],
+      "sensitivity_exact_95ci_if_denominator_present": [
+        0.57187083909,
+        0.982205484517
+      ],
+      "npv_exact_95ci": [
+        0.96086962885,
+        0.998666398183
+      ],
+      "printed_ppv_fnr_pct": [
+        20,
+        17
+      ]
+    },
+    {
+      "tier": ">=18",
+      "tp_fn_fp_tn": [
+        24,
+        0,
+        21,
+        63
+      ],
+      "observed_in_cohort_hcc_fraction_pct": 22.222222222,
+      "observed_sensitivity_specificity_ppv_npv_pct": [
+        100.0,
+        75.0,
+        53.333333333,
+        100.0
+      ],
+      "observed_fnr_fpr_pct": [
+        0.0,
+        25.0
+      ],
+      "cohort_fraction_exact_95ci": [
+        0.147870844387,
+        0.312366811092
+      ],
+      "sensitivity_exact_95ci_if_denominator_present": [
+        0.857526402277,
+        1.0
+      ],
+      "npv_exact_95ci": [
+        0.943127647668,
+        1.0
+      ],
+      "printed_ppv_fnr_pct": [
+        53,
+        null
+      ]
+    }
+  ],
+  "visualization_bounds": {
+    "visual_c_share_of_positives_pct_if_all_c_flagged": 49.579831933,
+    "visual_c_hcc_non_hcc_inside_positives_if_all_c_flagged": [
+      21,
+      38
+    ],
+    "visual_ab_hcc_non_hcc_inside_positives_if_all_c_flagged": [
+      15,
+      45
+    ],
+    "hcc_flagged_by_remaining_rules_if_auto_c_removed": [
+      26,
+      36
+    ],
+    "non_hcc_flagged_by_remaining_rules_if_auto_c_removed": [
+      56,
+      83
+    ],
+    "number_cases_which_c_rule_alone_could_contribute": [
+      0,
+      10
+    ],
+    "number_non_cases_which_c_rule_alone_could_contribute": [
+      0,
+      27
+    ]
+  },
+  "original_page_b_total": 1815,
+  "yip_low_either_share_pct": 29.290824261
+}
