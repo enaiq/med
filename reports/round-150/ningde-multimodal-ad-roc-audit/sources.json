@@ -1,0 +1,75 @@
+{
+  "round": 150,
+  "title": "宁德多模态 MRI 鉴别阿尔茨海默病：统计量、阈值分母与验证口径",
+  "doi": "10.12015/issn.1674-8034.2026.10.006",
+  "primary": [
+    {
+      "url": "https://www.med-sci.cn/cgzcx/articlexml.asp?doi=10.12015%2Fissn.1674-8034.2026.10.006&html=",
+      "form": "publisher article landing",
+      "citation": "吴雅琪等，磁共振成像 2026;17(10):44–54",
+      "locators": [
+        [
+          "pp.44–45",
+          "bilingual abstract"
+        ],
+        [
+          "pp.45–46",
+          "§1.1 study roles and dates; §1.2 integer-scale composition"
+        ],
+        [
+          "pp.47–48",
+          "§1.5 two-sided tests, group testing and ROC selection; §1.6; Table 2"
+        ],
+        [
+          "p.49",
+          "Table 6 rows by ROI and three pairs; columns labelled t and P; table note"
+        ],
+        [
+          "p.50",
+          "§2.5; Table 7 threshold values and printed rates; §2.6"
+        ],
+        [
+          "pp.51–52",
+          "§2.6 joint-fit threshold and AUC; §3.4 limitations"
+        ]
+      ],
+      "aggregate_tables_verified_against_native_print_text": true,
+      "image_selection_or_case_data": false
+    },
+    {
+      "url": "https://www.med-sci.cn/cgzcx/articlexml_en.asp?doi=10.12015%2Fissn.1674-8034.2026.10.006&html=",
+      "form": "publisher English landing",
+      "locator": "Abstract, sample split by diagnostic category and ADC_uh ROC role"
+    },
+    {
+      "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120261101517340",
+      "form": "national journal metadata landing",
+      "locator": "DOI, affiliation and Chinese abstract"
+    }
+  ],
+  "same_repository_neighbors": [
+    {
+      "path": "reports/round-108/ningde-ad-mri-statistical-audit/report-zh.md",
+      "relationship": "prior, same institution and different DOI/series, distinct published ethics code and aggregate outcomes"
+    },
+    {
+      "path": "reports/round-108/ningde-ad-ivim-roc-grid/roc-grid-zh.md",
+      "relationship": "prior, same institution, old IVIM thresholds from different article"
+    },
+    {
+      "path": "reports/round-32/adni-miriad-validation/README.md",
+      "relationship": "previous publication of Wang 2026 ADNI and outside cohort; excluded here"
+    },
+    {
+      "path": "reports/round-130/mci-mri-time-fence/report-zh.md",
+      "relationship": "different MRI endpoints: longitudinal hearing loss progression and a different cognitive model"
+    }
+  ],
+  "fixed_review_commit": "6ab0a67adffb286a7f964119be0bca7d5ac9c819843467dba3050740a5c9de60",
+  "reproduction": {
+    "code": "verify.py",
+    "stdout": "results.json",
+    "requires": "Python standard library",
+    "command": "python3 verify.py | diff -u results.json -"
+  }
+}

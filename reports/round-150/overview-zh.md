@@ -9,6 +9,7 @@
 | [儿童髓母细胞瘤风险与生存](medulloblastoma-risk-survival-lineage/report-zh.md) | 四川五年风险集及低危标志与原文核对，另查北京原刊的调整值与引文。 |
 | [早期胃癌内镜切除后 eCura](early-gastric-ecura-diagnostic-evidence/report-zh.md) | 太原共识三项分级条件与所引指南分开，复核三项原刊的分母及检验。 |
 | [高风险胃肠间质瘤模型](gist-highrisk-summary-bounds/report-zh.md) | 训练表两项标准差低于四分位下界，列线图单位与国内引文另列。 |
+| [宁德多模态 MRI 统计](ningde-multimodal-ad-roc-audit/report-zh.md) | 24组原表双侧t/P低于理论界，两项ROC阈值率与组人数分离。 |
 
 ## 证据边界
 
