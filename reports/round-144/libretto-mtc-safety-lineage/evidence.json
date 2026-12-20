@@ -1,0 +1,335 @@
+{
+  "schema": "med-audit.public-aggregate.v1",
+  "review_date_utc": "2026-12-20",
+  "prior_repo_snapshot": "147758be0b022e5de24a0fa491921ae06436c22d06273221375c36d6595aab0f",
+  "published_meta": {
+    "safety": {
+      "grade_3_or_4_china": {
+        "hypertension": "15",
+        "alt_increased": "12",
+        "ast_increased": "12",
+        "thrombocytopenia": "8",
+        "diarrhea": "1",
+        "hyponatremia": "2"
+      },
+      "grade_3_or_4_global": {
+        "hypertension": "21",
+        "alt_increased": "11",
+        "ast_increased": "9",
+        "diarrhea": "6",
+        "hyponatremia": "5"
+      },
+      "grade_5_pct": {
+        "global": "3",
+        "china": "0"
+      }
+    },
+    "china_naive_efficacy": {
+      "n": 17,
+      "confirmed_cr": 1,
+      "cr_pct_printed": "2.1",
+      "pr": 9,
+      "pr_pct_printed": "52.9",
+      "stable": 6,
+      "stable_pct_printed": "35.3",
+      "progression": 0,
+      "not_evaluable": 1,
+      "ne_pct_printed": "5.9"
+    },
+    "figure2a_cr_count": {
+      "events": 1,
+      "n": 17
+    }
+  },
+  "original_china": {
+    "cutoff": "2021-03-25",
+    "safety_set": {
+      "n": 77,
+      "ret_fusion_nsclc": 47,
+      "ret_mutant_mtc": 29,
+      "ret_fusion_thyroid_other": 1,
+      "all_grade_teae": 75,
+      "at_least_grade_3_teae": 46,
+      "at_least_grade_3_trae": 40,
+      "grade_5_teae": 1,
+      "grade_5_trae": 0,
+      "narrative_trae_hypertension_pct": "19.5",
+      "rows": [
+        {
+          "term": "hypertension",
+          "all": [
+            2,
+            11,
+            15,
+            0
+          ],
+          "all_total": 28,
+          "related_g3_g4": [
+            12,
+            0
+          ],
+          "related_total": 26
+        },
+        {
+          "term": "alt_increased",
+          "all": [
+            30,
+            8,
+            11,
+            1
+          ],
+          "all_total": 50,
+          "related_g3_g4": [
+            11,
+            1
+          ],
+          "related_total": 48
+        },
+        {
+          "term": "ast_increased",
+          "all": [
+            31,
+            4,
+            12,
+            0
+          ],
+          "all_total": 47,
+          "related_g3_g4": [
+            12,
+            0
+          ],
+          "related_total": 47
+        },
+        {
+          "term": "thrombocytopenia",
+          "all": [
+            18,
+            4,
+            6,
+            2
+          ],
+          "all_total": 30,
+          "related_g3_g4": [
+            6,
+            2
+          ],
+          "related_total": 29
+        },
+        {
+          "term": "diarrhea",
+          "all": [
+            21,
+            3,
+            1,
+            0
+          ],
+          "all_total": 25,
+          "related_g3_g4": [
+            1,
+            0
+          ],
+          "related_total": 22
+        }
+      ]
+    },
+    "mtc_efficacy": {
+      "pas": {
+        "n": 26,
+        "responders": 15,
+        "naive": {
+          "n": 17,
+          "responders": 10,
+          "confirmed_cr": 1,
+          "pr": 9
+        },
+        "pretreated": {
+          "n": 9,
+          "responders": 5
+        }
+      },
+      "all_mtc": {
+        "n": 29,
+        "responders": 17,
+        "naive": {
+          "n": 17,
+          "responders": 10
+        },
+        "pretreated": {
+          "n": 12,
+          "responders": 7
+        }
+      }
+    }
+  },
+  "original_global": {
+    "thyroid_safety_n": 162,
+    "all_tumor_exposed_n": 531,
+    "grade5_all": 5,
+    "grade5_related": 0,
+    "grade_3_4_hypertension_all": 34,
+    "grade_3_4_hypertension_related": 19,
+    "safety_text_hyponatremia_pct": "8",
+    "mtc_early": {
+      "naive": {
+        "n": 88,
+        "responders": 64
+      },
+      "pretreated": {
+        "n": 55,
+        "responders": 38
+      }
+    },
+    "ret_fusion_thyroid_other": 19,
+    "later": {
+      "cutoff": "2023-01",
+      "all_mtc": 324,
+      "naive_c_v": {
+        "n": 143,
+        "orr_reported_pct": "82.5",
+        "median_pfs": "NR",
+        "os_60mo_pct": "88.8"
+      },
+      "pretreated_c_v": {
+        "n": 152,
+        "orr_reported_pct": "77.6",
+        "median_pfs": "41.4",
+        "median_os": "64.3"
+      }
+    }
+  },
+  "randomized_531": {
+    "cutoff": "2023-05-22",
+    "selpercatinib": {
+      "n": 193,
+      "orr_count": 134,
+      "median_pfs": "NR",
+      "pfs12_pct": "86.8",
+      "median_tffs": "NR",
+      "tffs12_pct": "86.2"
+    },
+    "comparator": {
+      "n": 98,
+      "orr_count": 38,
+      "median_pfs": "16.8",
+      "pfs12_pct": "65.7",
+      "median_tffs": "13.9",
+      "tffs12_pct": "62.1"
+    },
+    "pfs": {
+      "hr": "0.280",
+      "ci95": [
+        "0.165",
+        "0.475"
+      ]
+    },
+    "tffs": {
+      "hr": "0.254",
+      "ci95": [
+        "0.153",
+        "0.423"
+      ]
+    },
+    "early_os": {
+      "approx_follow_months": 15,
+      "deaths": 18,
+      "hr": "0.37",
+      "ci95": [
+        "0.15",
+        "0.95"
+      ]
+    },
+    "final_os_label": {
+      "hr": "0.34",
+      "ci95": [
+        "0.19",
+        "0.59"
+      ]
+    }
+  },
+  "nhsa_quote_values": {
+    "as_of": "2025",
+    "application_id": "YPSW202500463",
+    "author_type": "企业申报公示",
+    "mtc_321_trial_type6_naive_pretr_orr_pct": [
+      "58.8",
+      "58.3"
+    ],
+    "mtc_321_assessment_summary_naive_pretr_orr_pct": [
+      "58.8",
+      "55.6"
+    ],
+    "mtc_531_trial_type8_orr_pct": [
+      "69.4",
+      "38.8"
+    ],
+    "mtc_531_trial_type8_os_hr": "0.37"
+  },
+  "sources": {
+    "meta": {
+      "doi": "10.1016/j.heliyon.2024.e31681",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405844024077120",
+      "parallel_public_fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11152703/",
+      "locator": "Huang 等，Heliyon 2024;10:e31681，§2.3、§3、§4.1、表1、表3、图2A聚合行、表4；PROSPERO ID如原刊所列 CRD42023449288"
+    },
+    "china": {
+      "doi": "10.1177/17588359221119318",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434679/",
+      "publisher": "https://journals.sagepub.com/doi/10.1177/17588359221119318",
+      "nct": "NCT04280081",
+      "registry": "https://clinicaltrials.gov/study/NCT04280081",
+      "locator": "Zheng等，Ther Adv Med Oncol 2022，Results、Safety、表2与表3；原表括号内为样本百分比"
+    },
+    "china_follow": {
+      "doi": "10.1177/17588359241307199",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/17588359241307199",
+      "nct": "NCT04280081",
+      "locator": "Lu等，同试验NSCLC主报随访，Results—Safety；47名肺癌，含甲状腺病种安全总体77"
+    },
+    "global": {
+      "doi": "10.1056/NEJMoa2005651",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2005651",
+      "author_manuscript": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10777663/",
+      "nct": "NCT03157128",
+      "registry": "https://clinicaltrials.gov/study/NCT03157128",
+      "locator": "Wirth等，NEJM 2020，Safety正文与表3（162名甲状腺癌安全总体）；摘要及Results 两个MTC疗效组、全研究531；正式正文低钠血症8%"
+    },
+    "global_follow": {
+      "doi": "10.1200/JCO.23.02503",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.23.02503",
+      "locator": "Wirth等，JCO 2024，表2及Results，2023年1月分析，143指当期指定既往药物初治组"
+    },
+    "phase3": {
+      "doi": "10.1056/NEJMoa2309719",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2309719",
+      "nct": "NCT04211337",
+      "registry": "https://clinicaltrials.gov/study/NCT04211337?tab=results",
+      "locator": "Hadoux等，NEJM 2023,389:1851–1861，Methods和Results；登记结果 PRIMARY PFS 和 SECONDARY TFFS（更新2026-03-19）"
+    },
+    "fda_approval": {
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-selpercatinib-medullary-thyroid-cancer-ret-mutation",
+      "locator": "2024-09-27 监管公告，LIBRETTO-531主要PFS、样本注册"
+    },
+    "nice": {
+      "url": "https://www.nice.org.uk/guidance/ta1039",
+      "locator": "委员会材料 LIBRETTO-531关键疗效表，ORR n(%)为134/193、38/98"
+    },
+    "scotland": {
+      "url": "https://scottishmedicines.org.uk/medicines-advice/selpercatinib-retsevmo-full-smc2732/",
+      "locator": "SMC2732正式评估，表2.2后早期 OS 18 事件与0.37 [0.15, 0.95]"
+    },
+    "label_final": {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828",
+      "locator": "RETEVMO 2026年公开标签§14的LIBRETTO-531部分，最终OS HR 0.34以及随机早期OS成熟程度"
+    },
+    "china_naval": {
+      "doi": "10.16781/j.CN31-2187/R.20230088",
+      "url": "https://html.rhhz.net/dejydxxb/html/2024/9/20240911.htm",
+      "catalog": "https://xuebao.smmu.edu.cn/ajsmmu/article/abstract/20240911",
+      "locator": "滕伟强等，海军军医大学学报 2024,45(9):1127–1133，§3及参考文献[59]"
+    },
+    "china_nhsa": {
+      "url": "https://www.nhsa.gov.cn/art/2025/8/12/art_152_17558.html",
+      "locator": "国家医保局2025年8月12日公示项目总表，YPSW202500463；企业药品信息公示版，试验类型6/7在物理页5、类型8在物理页6，及‘技术审评报告’有效性描述转述栏"
+    }
+  }
+}
