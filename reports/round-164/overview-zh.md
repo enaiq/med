@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [尿路上皮癌 TROPHY／TROPiCS 试验证据](trophy-tropics-urothelial-evidence-lineage/report-zh.md) | 中文联合治疗句的四个区间端点与单药更新吻合；联合原刊正文与图注分别写28/39与28/38；确证试验的两组随机和实际受治分母分开。 |
+| [胆管内乳头状肿瘤的生存与病理分母](bile-duct-ipnb-survival-lineage/report-zh.md) | 国内双语摘要并列OS中位35个月和36月53.3%，同一普通KM曲线下分离；另两份原刊的检验值及恶性分组口径分列。 |
 
 ## 证据边界
 
