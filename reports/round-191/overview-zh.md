@@ -9,6 +9,7 @@
 | [乳腺分泌性癌的生存分母与随访](secretory-breast-survival-and-followup-audit/report-zh.md) | 20年生存的粗率读法与同一常规KM事件界分离；复旦15例中13人有随访。 |
 | [软组织肉瘤两期研究及评估者口径](announce-jgdg-sarcoma-lineage/report-zh.md) | 国内团队汇总同一期混列评估者口径；申办方早期对照标签对照随机原刊。 |
 | [AURELIA 的入组资格及队列对比](aurelia-eligibility-cohort-and-ci-lineage/report-zh.md) | 恰两种先前方案有150人；队列内随机、组间排名及后续区间下端分开。 |
+| [胰腺炎与胰腺导管癌的术前鉴别](pancreatic-inflammatory-mimic-evidence/report-zh.md) | 119人读者五率可由交换参考与预测轴解释；另核 Pearson 统计和指南分母。 |
 
 ## 证据边界
 

@@ -1,0 +1,186 @@
+{
+  "scope": "正式公开人体研究汇总、引文与离线算术；TP/FN/FP/TN依条件正类",
+  "deng_2021": {
+    "doi": "10.3389/fonc.2021.620981",
+    "cohorts": {
+      "training": {
+        "PDAC": 51,
+        "MFCP": 13
+      },
+      "test": {
+        "PDAC": 45,
+        "MFCP": 10
+      }
+    },
+    "radiologists_119_print": {
+      "accuracy": [
+        807,
+        1000
+      ],
+      "sensitivity": [
+        848,
+        1000
+      ],
+      "specificity": [
+        50,
+        100
+      ],
+      "ppv": [
+        927,
+        1000
+      ],
+      "npv": [
+        304,
+        1000
+      ]
+    },
+    "pearson_in_text": [
+      {
+        "where": "readers_vs_pathology",
+        "chi2": 0.152,
+        "p": 0.076
+      },
+      {
+        "where": "class_mix_primary_vs_validation",
+        "chi2": 0.086,
+        "p": 0.769
+      }
+    ],
+    "table4_rate_scale": 1000,
+    "table4": {
+      "training": {
+        "T1WI": [
+          961,
+          769
+        ],
+        "T2WI": [
+          941,
+          769
+        ],
+        "A": [
+          961,
+          923
+        ],
+        "P": [
+          980,
+          1000
+        ],
+        "clinical": [
+          529,
+          692
+        ]
+      },
+      "test": {
+        "T1WI": [
+          1000,
+          733
+        ],
+        "T2WI": [
+          844,
+          900
+        ],
+        "A": [
+          956,
+          900
+        ],
+        "P": [
+          978,
+          900
+        ],
+        "clinical": [
+          422,
+          900
+        ]
+      }
+    },
+    "cited_ren_31_combined_sensitivity_specificity": [
+      94,
+      92
+    ]
+  },
+  "ren_2019": {
+    "doi": "10.3389/fonc.2019.01171",
+    "published_all": {
+      "PDAC": 79,
+      "MFCP": 30
+    },
+    "published_internal_selected": {
+      "PDAC": 30,
+      "MFCP": 10
+    },
+    "published_rate_order": [
+      "sensitivity",
+      "specificity",
+      "accuracy",
+      "ppv",
+      "npv"
+    ],
+    "rate_scale": 100,
+    "table4": {
+      "Model1": [
+        77,
+        86,
+        72,
+        91,
+        57
+      ],
+      "Model2": [
+        96,
+        83,
+        87,
+        74,
+        98
+      ],
+      "Model3": [
+        77,
+        94,
+        89,
+        87,
+        89
+      ],
+      "combined": [
+        94,
+        92,
+        94,
+        96,
+        89
+      ]
+    },
+    "internal_text": {
+      "arterial": [
+        90,
+        81,
+        75,
+        64,
+        96
+      ],
+      "portal": [
+        66,
+        96,
+        74,
+        52,
+        98
+      ]
+    }
+  },
+  "aip_guideline": {
+    "verifiable_fulltext_english_doi": "10.14218/JTG.2026.00015",
+    "reference": 27,
+    "source_pmid": "34108115",
+    "quoted_participant_totals": {
+      "focal_AIP": 42,
+      "PDAC": 334
+    },
+    "metric_order": [
+      "sensitivity",
+      "specificity",
+      "accuracy"
+    ],
+    "metric_scale": 10000,
+    "printed": [
+      9524,
+      9273,
+      9400
+    ]
+  }
+}

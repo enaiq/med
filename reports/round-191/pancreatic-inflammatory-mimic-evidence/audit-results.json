@@ -1,0 +1,310 @@
+{
+  "cells_order": [
+    "TP",
+    "FN",
+    "FP",
+    "TN"
+  ],
+  "deng_2021": {
+    "axis_transpose_candidate": [
+      89,
+      7,
+      16,
+      7
+    ],
+    "axis_transpose_candidate_rates_percent": {
+      "accuracy": 80.672268907563,
+      "npv": 50.0,
+      "ppv": 84.761904761905,
+      "sensitivity": 92.708333333333,
+      "specificity": 30.434782608696
+    },
+    "axis_transpose_same_accuracy": true,
+    "five_rate_matrices_assume_same_119_unknown_reference_split": [
+      [
+        89,
+        16,
+        7,
+        7
+      ]
+    ],
+    "model_table_4": {
+      "test": {
+        "A": {
+          "MFCP_positive": [],
+          "PDAC_positive": [
+            [
+              43,
+              2,
+              1,
+              9
+            ]
+          ]
+        },
+        "P": {
+          "MFCP_positive": [],
+          "PDAC_positive": [
+            [
+              44,
+              1,
+              1,
+              9
+            ]
+          ]
+        },
+        "T1WI": {
+          "MFCP_positive": [
+            [
+              10,
+              0,
+              12,
+              33
+            ]
+          ],
+          "PDAC_positive": []
+        },
+        "T2WI": {
+          "MFCP_positive": [],
+          "PDAC_positive": [
+            [
+              38,
+              7,
+              1,
+              9
+            ]
+          ]
+        },
+        "clinical": {
+          "MFCP_positive": [],
+          "PDAC_positive": [
+            [
+              19,
+              26,
+              1,
+              9
+            ]
+          ]
+        }
+      },
+      "training": {
+        "A": {
+          "MFCP_positive": [],
+          "PDAC_positive": [
+            [
+              49,
+              2,
+              1,
+              12
+            ]
+          ]
+        },
+        "P": {
+          "MFCP_positive": [],
+          "PDAC_positive": [
+            [
+              50,
+              1,
+              0,
+              13
+            ]
+          ]
+        },
+        "T1WI": {
+          "MFCP_positive": [],
+          "PDAC_positive": [
+            [
+              49,
+              2,
+              3,
+              10
+            ]
+          ]
+        },
+        "T2WI": {
+          "MFCP_positive": [],
+          "PDAC_positive": [
+            [
+              48,
+              3,
+              3,
+              10
+            ]
+          ]
+        },
+        "clinical": {
+          "MFCP_positive": [],
+          "PDAC_positive": [
+            [
+              27,
+              24,
+              4,
+              9
+            ]
+          ]
+        }
+      }
+    },
+    "p_check_status": [
+      {
+        "chi2_print": 0.152,
+        "df1_P": 0.696631366856,
+        "df1_P_outer_3_digit_chi2_window": [
+          0.69615762592,
+          0.69710600626
+        ],
+        "p_print": 0.076,
+        "where": "readers_vs_pathology"
+      },
+      {
+        "chi2_print": 0.086,
+        "df1_P": 0.769325285889,
+        "df1_P_outer_3_digit_chi2_window": [
+          0.768674748815,
+          0.769977879953
+        ],
+        "p_print": 0.769,
+        "where": "class_mix_primary_vs_validation"
+      }
+    ],
+    "prediction_split_implied_by_literal_five_rates": [
+      96,
+      23
+    ],
+    "published_five_rate_reproduction_percent": {
+      "accuracy": 80.672268907563,
+      "npv": 30.434782608696,
+      "ppv": 92.708333333333,
+      "sensitivity": 84.761904761905,
+      "specificity": 50.0
+    },
+    "published_pathology_PDAC_MFCP": [
+      96,
+      23
+    ],
+    "quoted_case_mix_pearson_positive_control": [
+      0.086124706645,
+      0.769162841438
+    ],
+    "reference_split_implied_by_literal_five_rates": [
+      105,
+      14
+    ]
+  },
+  "deng_reference31_combined_ren_rates_match": true,
+  "guideline": {
+    "accuracy_numerators_if_denominator_376": [],
+    "aip_share_of_total_selected_percent": 11.170212765957,
+    "applicable_specificity_numerators_with_42_positive_and_three_rate_share": [
+      []
+    ],
+    "hypothetical_totals_if_42_positive_and_three_rates_share_matrix": [
+      83
+    ],
+    "sensitivity_numerators_if_denominator_42": [
+      40
+    ],
+    "specificity_numerators_if_denominator_334": [],
+    "three_rate_implied_aip_share_percent_bounds": [
+      50.199203187251,
+      50.996015936255
+    ],
+    "weighted_accuracy_using_printed_Se_Sp_and_full_nominal_class_share_percent": [
+      93.005372340426,
+      93.010372340426,
+      93.015372340426
+    ]
+  },
+  "ren_2019": {
+    "internal_text": {
+      "arterial": {
+        "MFCP": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": []
+        },
+        "PDAC": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": []
+        },
+        "accuracy_below_both_rate_min_distance_percentage_points_with_rounding": 5
+      },
+      "portal": {
+        "MFCP": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": []
+        },
+        "PDAC": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": []
+        },
+        "accuracy_below_both_rate_min_distance_percentage_points_with_rounding": 0
+      }
+    },
+    "table4": {
+      "Model1": {
+        "MFCP": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": [
+            [
+              23,
+              7,
+              11,
+              68
+            ]
+          ]
+        },
+        "PDAC": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": []
+        },
+        "accuracy_below_both_rate_min_distance_percentage_points_with_rounding": 4
+      },
+      "Model2": {
+        "MFCP": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": []
+        },
+        "PDAC": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": [
+            [
+              76,
+              3,
+              5,
+              25
+            ]
+          ]
+        },
+        "accuracy_below_both_rate_min_distance_percentage_points_with_rounding": 0
+      },
+      "Model3": {
+        "MFCP": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": [
+            [
+              23,
+              7,
+              5,
+              74
+            ]
+          ]
+        },
+        "PDAC": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": []
+        },
+        "accuracy_below_both_rate_min_distance_percentage_points_with_rounding": 0
+      },
+      "combined": {
+        "MFCP": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": []
+        },
+        "PDAC": {
+          "any_all_rate_matrices": [],
+          "any_sensitivity_specificity_matrices": []
+        },
+        "accuracy_below_both_rate_min_distance_percentage_points_with_rounding": 0
+      }
+    }
+  }
+}
