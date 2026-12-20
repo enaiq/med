@@ -1,0 +1,426 @@
+{
+  "question": "Clinical-aggregate provenance and numerical audit; arm order is trial treatment then control.",
+  "baseline": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "8e3066fb5a010d6e32c66c9ac739dea3082e7f5c7b9a85ab6bfee3f221bd324e",
+    "tree_paths": 7513,
+    "verified_neighbours": [
+      "reports/round-02/colorectal-geo/report-zh.md",
+      "reports/round-108/breakwater-estimand-safety/report-zh.md",
+      "reports/round-120/atomic-colon-evidence-lineage/report-zh.md",
+      "reports/round-142/crc-fdr-apcs-screening-evidence/report-zh.md",
+      "reports/round-148/crc-peritoneal-randomized-endpoint-lineage/report-zh.md",
+      "reports/round-158/rel-arc-colon-design-endpoint-lineage/report-zh.md",
+      "reports/round-75/rectal-organ-preservation/report-zh.md",
+      "reports/round-84/colorectal-surveillance-intensity/report-zh.md",
+      "reports/round-95/crc-peritoneal-provenance/report-zh.md"
+    ],
+    "prior_checks": [
+      "public journal records and indexed corrections",
+      "PubMed",
+      "public-index queries for PubPeer, Retraction Watch, Blacklight and Metascience",
+      "case-sensitive and case-insensitive study/DOI and endpoint searches in adjacent repository reports"
+    ],
+    "queries": [
+      "FRESCO NCT02314819 10.1001/jama.2018.7855",
+      "FRESCO-2 NCT04322539 10.1016/S0140-6736(23)00772-9",
+      "10.3390/ph18020280 serious adverse events 63% 50%",
+      "10.3971/j.issn.1000-8578.2021.21.0458 P=0.26 34.0%",
+      "10.1186/s13045-016-0384-9 15 (34.0%) erratum"
+    ],
+    "scope": "Peer-reviewed full text and official aggregate dossiers are distinguished from prior indexed or secondary mentions. Search coverage is bounded."
+  },
+  "sources": {
+    "xie": {
+      "doi": "10.3390/ph18020280",
+      "landing": "https://www.mdpi.com/1424-8247/18/2/280",
+      "location": "Pharmaceuticals 2025;18(2):280, §4.3 body and Table 2, FRESCO [28] and FRESCO-2 [40] rows"
+    },
+    "sun": {
+      "doi": "10.3971/j.issn.1000-8578.2021.21.0458",
+      "landing": "https://html.rhhz.net/ZLFZYJ/html/8578.2021.21.0458.htm",
+      "location": "肿瘤防治研究 2021;48(12):1135–1142, §3.3 first paragraph and §4, refs [21] [22] [26]"
+    },
+    "fresco": {
+      "doi": "10.1001/jama.2018.7855",
+      "landing": "https://jamanetwork.com/journals/jama/fullarticle/2685988",
+      "registration": "https://clinicaltrials.gov/study/NCT02314819",
+      "location": "JAMA 2018;319:2486–2496, Methods, Table 1, Results, Fig. 2; planned cutoff 2017-01-17, OS events 297"
+    },
+    "fresco2": {
+      "doi": "10.1016/S0140-6736(23)00772-9",
+      "landing": "https://www.sciencedirect.com/science/article/abs/pii/S0140673623007729",
+      "registration": "https://clinicaltrials.gov/study/NCT04322539",
+      "location": "Lancet 2023;402:41–53, Summary Methods/Findings and Phase III trial treatment history/safety"
+    },
+    "phase2": {
+      "doi": "10.1186/s13045-016-0384-9",
+      "landing": "https://link.springer.com/article/10.1186/s13045-016-0384-9",
+      "registration": "https://clinicaltrials.gov/study/NCT02196688",
+      "location": "Journal of Hematology & Oncology 2017;10:22, Results, Phase II trial"
+    },
+    "ema": {
+      "id": "EMA/CHMP/462300/2023",
+      "landing": "https://www.ema.europa.eu/en/medicines/human/EPAR/fruzaqla",
+      "location": "Initial public assessment report, §3.6.11.2 Table 29, p.130 of 176"
+    },
+    "fda": {
+      "id": "NDA 217564",
+      "landing": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217564",
+      "location": "2023 multi-disciplinary review, Table 13, printed p.86 (PDF page 87)"
+    },
+    "fda_approval": {
+      "landing": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-fruquintinib-refractory-metastatic-colorectal-cancer",
+      "location": "2023-11-08 approval announcement, Efficacy"
+    },
+    "fda_snapshot": {
+      "landing": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-fruzaqla",
+      "location": "Drug Trials Snapshot, Table 3"
+    },
+    "fda_review_summary": {
+      "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293994/",
+      "location": "FDA-authored published approval summary, §Efficacy (June 24, 2022 cutoff) and Table 2, footnote c"
+    },
+    "cn_guideline": {
+      "doi": "10.12290/xhyxzz.2023-0315",
+      "landing": "https://xhyxzz.pumch.cn/article/doi/10.12290/xhyxzz.2023-0315",
+      "location": "中国结直肠癌诊疗规范（2023版）, metastatic systemic therapy, ref [49]"
+    }
+  },
+  "cohorts": {
+    "fresco": {
+      "randomized": [
+        278,
+        138
+      ],
+      "safety": [
+        278,
+        137
+      ],
+      "cutoff": "2017-01-17",
+      "death_events": 297
+    },
+    "fresco2": {
+      "randomized": [
+        461,
+        230
+      ],
+      "safety": [
+        456,
+        230
+      ],
+      "prior_ftd_only_regorafenib_only_both": [
+        361,
+        58,
+        272
+      ],
+      "pfs_event_breakdown": {
+        "progression": [
+          301,
+          167
+        ],
+        "death": [
+          91,
+          46
+        ],
+        "total": [
+          392,
+          213
+        ]
+      },
+      "cutoff": "2022-06-24",
+      "os_deaths": [
+        317,
+        173
+      ]
+    },
+    "phase2": {
+      "randomized": [
+        47,
+        24
+      ],
+      "safety": [
+        47,
+        24
+      ]
+    }
+  },
+  "endpoint_labels": {
+    "os": "overall survival",
+    "pfs": "progression-free survival",
+    "xie_fresco2_primary": [
+      "OS",
+      "PFS"
+    ],
+    "randomized_fresco2_primary": [
+      "OS"
+    ],
+    "FDA_fresco2_key_secondary": [
+      "PFS"
+    ],
+    "randomized_fresco_primary": [
+      "OS"
+    ],
+    "randomized_fresco_secondary": [
+      "PFS"
+    ]
+  },
+  "fresco_median_intervals": [
+    {
+      "endpoint": "OS",
+      "arm": "fruquintinib",
+      "median": "9.30",
+      "xie": [
+        "8.0",
+        "10.0"
+      ],
+      "jama": [
+        "8.18",
+        "10.45"
+      ],
+      "fda_snapshot": [
+        "8.2",
+        "10.5"
+      ]
+    },
+    {
+      "endpoint": "OS",
+      "arm": "placebo",
+      "median": "6.57",
+      "xie": [
+        "5.97",
+        "7.62"
+      ],
+      "jama": [
+        "5.88",
+        "8.11"
+      ],
+      "fda_snapshot": [
+        "5.9",
+        "8.1"
+      ]
+    },
+    {
+      "endpoint": "PFS",
+      "arm": "fruquintinib",
+      "median": "3.71",
+      "xie": [
+        "2.79",
+        "4.63"
+      ],
+      "jama": [
+        "3.65",
+        "4.63"
+      ]
+    },
+    {
+      "endpoint": "PFS",
+      "arm": "placebo",
+      "median": "1.84",
+      "xie": [
+        "1.81",
+        "2.76"
+      ],
+      "jama": [
+        "1.81",
+        "1.84"
+      ]
+    }
+  ],
+  "fresco_common_HR": {
+    "OS": [
+      ".65",
+      ".51",
+      ".83"
+    ],
+    "PFS": [
+      ".26",
+      ".21",
+      ".34"
+    ]
+  },
+  "fresco2_common_aggregate": {
+    "OS": {
+      "medians": [
+        "7.4",
+        "4.8"
+      ],
+      "HR": [
+        ".66",
+        ".55",
+        ".80"
+      ]
+    },
+    "PFS": {
+      "medians": [
+        "3.7",
+        "1.8"
+      ],
+      "HR": [
+        ".32",
+        ".27",
+        ".39"
+      ]
+    }
+  },
+  "safety_ema_table29": {
+    "order": [
+      "FRESCO drug",
+      "FRESCO placebo",
+      "FRESCO-2 drug",
+      "FRESCO-2 placebo"
+    ],
+    "n": [
+      278,
+      137,
+      456,
+      230
+    ],
+    "any_TEAE": {
+      "n": [
+        274,
+        121,
+        451,
+        213
+      ],
+      "printed_pct": [
+        "98.6",
+        "88.3",
+        "98.9",
+        "92.6"
+      ]
+    },
+    "grade_ge3_TEAE": {
+      "n": [
+        170,
+        27,
+        286,
+        116
+      ],
+      "printed_pct": [
+        "61.2",
+        "19.7",
+        "62.7",
+        "50.4"
+      ]
+    },
+    "any_related_TEAE": {
+      "n": [
+        266,
+        97,
+        395,
+        130
+      ],
+      "printed_pct": [
+        "95.7",
+        "70.8",
+        "86.6",
+        "56.5"
+      ]
+    },
+    "grade_ge3_related_TEAE": {
+      "n": [
+        128,
+        10,
+        164,
+        26
+      ],
+      "printed_pct": [
+        "46.0",
+        "7.3",
+        "36.0",
+        "11.3"
+      ]
+    },
+    "any_serious_TEAE": {
+      "n": [
+        43,
+        8,
+        171,
+        88
+      ],
+      "printed_pct": [
+        "15.5",
+        "5.8",
+        "37.5",
+        "38.3"
+      ]
+    },
+    "any_serious_related_TEAE": {
+      "n": [
+        17,
+        2,
+        43,
+        8
+      ],
+      "printed_pct": [
+        "6.1",
+        "1.5",
+        "9.4",
+        "3.5"
+      ]
+    }
+  },
+  "domestic_claims": {
+    "xie_fresco2_serious_percent": {
+      "n_displayed": [
+        "63",
+        "50"
+      ],
+      "thresholds": [
+        "grade >=3",
+        "grade >=2"
+      ]
+    },
+    "sun_fresco_all_TEAE_claim": {
+      "n": [
+        266,
+        97
+      ],
+      "pct": [
+        "95.7",
+        "70.8"
+      ]
+    },
+    "sun_fresco_labels": {
+      "allowed": [
+        "VEGF",
+        "EGFR"
+      ],
+      "excluded": [
+        "VEGF"
+      ],
+      "jama_allowed": [
+        "VEGF",
+        "EGFR"
+      ],
+      "jama_excluded": [
+        "other VEGFR"
+      ]
+    },
+    "fresco_P_printed_in_sun": "0.26",
+    "jama_nominal_alpha": "0.05",
+    "fresco_prior_vegf": [
+      84,
+      41
+    ],
+    "fresco_prior_egfr": [
+      40,
+      19
+    ]
+  },
+  "phase2_AE_interruption": {
+    "original_and_sun_treatment": {
+      "n": 47,
+      "events": 15,
+      "printed_pct": "34.0"
+    },
+    "original_control": {
+      "n": 24,
+      "events": 4,
+      "printed_pct": "16.7"
+    },
+    "interpretation": "Published numbers and feasible conditional reconstructions only."
+  }
+}
