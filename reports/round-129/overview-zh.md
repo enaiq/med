@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [结直肠癌肝转移术后和围术期试验](crlm-perioperative-provenance/report-zh.md) | JCOG0603 死亡和首次复发的刊载比例分叉；复核 EORTC 40983 分析集与 New EPOC 随访截点。 |
+| [中文 Barthel 指数验证](barthel-psychometrics-age-columns/report-zh.md) | 海南两年龄组20格完全相同，百岁组总α超出删项边界；另复核广州样本流和四川回归表。 |
 
 ## 证据边界
 
