@@ -1,0 +1,620 @@
+{
+  "bfmse_publisher_table_audit": {
+    "CRAG_baseline_Dice_advantage_percentage_points": {
+      "GCSBA-Net": 4.1,
+      "MILD-Net": 2.2
+    },
+    "CRAG_ours_F1_Dice_H": [
+      0.837,
+      0.853,
+      61.572
+    ],
+    "CRAG_train_test_as_in_official_release_and_table3": [
+      173,
+      40
+    ],
+    "GlaS_official_reference_grade_layout_reproduced_by_table2": [
+      [
+        37,
+        33,
+        4
+      ],
+      [
+        48,
+        27,
+        16
+      ]
+    ],
+    "GlaS_ours_testA_F1_Dice_H": [
+      0.923,
+      0.914,
+      40.059
+    ],
+    "GlaS_ours_testB_F1_Dice_H": [
+      0.839,
+      0.853,
+      74.586
+    ],
+    "H_reduction_recalculated": [
+      {
+        "absolute_distance_drop": 10.17,
+        "abstract_pct": 10.17,
+        "nearest_printed_other": 84.756,
+        "ours": 74.586,
+        "relative_reduction_pct": 11.999151
+      },
+      {
+        "absolute_distance_drop": 85.198,
+        "abstract_pct": 85.19,
+        "nearest_printed_other": 146.77,
+        "ours": 61.572,
+        "relative_reduction_pct": 58.048648
+      }
+    ],
+    "abstract_CRAG_F1_Dice_H": [
+      0.839,
+      0.853,
+      61.572
+    ],
+    "abstract_GlaS_F1_Dice_H": [
+      0.923,
+      0.914,
+      74.586
+    ],
+    "as_printed_equation_10_nonempty_range": [
+      1,
+      2
+    ],
+    "rank_sums_from_printed_component_ranks": {
+      "DCAN": {
+        "printed_sum": 40,
+        "sum_of_six_printed_ranks": 40
+      },
+      "GCSBA-Net": {
+        "printed_sum": 20,
+        "sum_of_six_printed_ranks": 20
+      },
+      "MILD-Net": {
+        "printed_sum": 20,
+        "sum_of_six_printed_ranks": 20
+      },
+      "MIMO-Net": {
+        "printed_sum": 38,
+        "sum_of_six_printed_ranks": 36
+      },
+      "Manivannan": {
+        "printed_sum": 31,
+        "sum_of_six_printed_ranks": 31
+      },
+      "Rastogi": {
+        "printed_sum": 30,
+        "sum_of_six_printed_ranks": 30
+      },
+      "XU": {
+        "printed_sum": 29,
+        "sum_of_six_printed_ranks": 29
+      },
+      "ours": {
+        "printed_sum": 9,
+        "sum_of_six_printed_ranks": 9
+      }
+    },
+    "toy_masks_size_A_size_B_overlap_union": [
+      4,
+      4,
+      2,
+      6
+    ],
+    "toy_printed_union_vs_standard_intersection": [
+      1.5,
+      0.5
+    ]
+  },
+  "gai_stated_split_and_compatible_mean_checks": {
+    "GlaS_ours_IoU_table1": "0.873",
+    "GlaS_ours_IoU_text": "0.874",
+    "ISIC_UNet_Dice_IoU_table2": [
+      "0.950",
+      "0.844"
+    ],
+    "ISIC_backbone_Dice_IoU_table5": [
+      "0.905",
+      "0.844"
+    ],
+    "excluded_by_equal_unit_equal_weight_and_empty_rule": [
+      {
+        "Dice_printed": "0.950",
+        "IoU_printed": "0.844",
+        "comparison": "Table 2, ISIC2018",
+        "least_gap_pp": 3.380469,
+        "method": "U-Net",
+        "permitted_Dice_to_display_scale": [
+          0.8435,
+          0.91569531
+        ],
+        "scale": 1,
+        "test": "above_harmonic_upper"
+      },
+      {
+        "Dice_printed": "0.928",
+        "IoU_printed": "0.974",
+        "comparison": "Table 5, Brain Tumors",
+        "least_gap_pp": 4.5,
+        "method": "U w/AGs+ViT",
+        "permitted_Dice_to_display_scale": [
+          0.9735,
+          0.98708534
+        ],
+        "scale": 1,
+        "test": "below_iou"
+      },
+      {
+        "Dice_printed": "0.924",
+        "IoU_printed": "0.962",
+        "comparison": "Table 5, GlaS",
+        "least_gap_pp": 3.7,
+        "method": "U w/AGs+ER",
+        "permitted_Dice_to_display_scale": [
+          0.9615,
+          0.98089172
+        ],
+        "scale": 1,
+        "test": "below_iou"
+      }
+    ],
+    "in_bounds_rows": 81,
+    "official_named_source_ROIs": 165,
+    "printed_train_test": [
+      144,
+      36
+    ],
+    "rows": 84,
+    "split_total_minus_named_source": 15
+  },
+  "input_pdf_checksums": {
+    "bfmse.pdf": "cc6435cf0419d6e2196310aee914d7f1c1be1b8cb6e4b52912e09b34205b0282",
+    "glseg.pdf": "80b58b8a82232355ea6cfcb537008acc501537a7e1f20aa95d0301bfdd7a9e9a",
+    "wang.pdf": "43d46f1c84a1b30e5bba92b9784cc8063faf1ed7f5c59d945a72ba922a4dac79"
+  },
+  "publisher_figures_same_grid": {
+    "cell_results_top_to_bottom_left_to_right": [
+      [
+        {
+          "dx": -2,
+          "dy": 0,
+          "r": 0.945635,
+          "rgb_MAE": 6.26725
+        },
+        {
+          "dx": -2,
+          "dy": 0,
+          "r": 0.996922,
+          "rgb_MAE": 2.283354
+        },
+        {
+          "dx": -2,
+          "dy": 0,
+          "r": 0.995134,
+          "rgb_MAE": 2.434229
+        },
+        {
+          "dx": -1,
+          "dy": 0,
+          "r": 0.996205,
+          "rgb_MAE": 2.434923
+        },
+        {
+          "dx": -1,
+          "dy": 0,
+          "r": 0.997182,
+          "rgb_MAE": 2.440511
+        },
+        {
+          "dx": 0,
+          "dy": 0,
+          "r": 0.994815,
+          "rgb_MAE": 2.506317
+        },
+        {
+          "dx": 0,
+          "dy": 0,
+          "r": 0.99648,
+          "rgb_MAE": 2.360197
+        }
+      ],
+      [
+        {
+          "dx": -2,
+          "dy": 0,
+          "r": 0.932726,
+          "rgb_MAE": 4.786374
+        },
+        {
+          "dx": -2,
+          "dy": 0,
+          "r": 0.996674,
+          "rgb_MAE": 2.123039
+        },
+        {
+          "dx": -2,
+          "dy": 0,
+          "r": 0.996084,
+          "rgb_MAE": 1.600062
+        },
+        {
+          "dx": -1,
+          "dy": 0,
+          "r": 0.995484,
+          "rgb_MAE": 2.071498
+        },
+        {
+          "dx": -1,
+          "dy": 0,
+          "r": 0.996036,
+          "rgb_MAE": 2.24521
+        },
+        {
+          "dx": 0,
+          "dy": 0,
+          "r": 0.993264,
+          "rgb_MAE": 2.405664
+        },
+        {
+          "dx": 0,
+          "dy": 0,
+          "r": 0.995385,
+          "rgb_MAE": 1.911877
+        }
+      ],
+      [
+        {
+          "dx": -2,
+          "dy": 0,
+          "r": 0.943314,
+          "rgb_MAE": 7.554456
+        },
+        {
+          "dx": -2,
+          "dy": 0,
+          "r": 0.991953,
+          "rgb_MAE": 4.18166
+        },
+        {
+          "dx": -2,
+          "dy": 1,
+          "r": 0.982529,
+          "rgb_MAE": 6.567888
+        },
+        {
+          "dx": -1,
+          "dy": 0,
+          "r": 0.991264,
+          "rgb_MAE": 4.662884
+        },
+        {
+          "dx": -1,
+          "dy": 1,
+          "r": 0.988172,
+          "rgb_MAE": 5.239345
+        },
+        {
+          "dx": 0,
+          "dy": 0,
+          "r": 0.982681,
+          "rgb_MAE": 6.612384
+        },
+        {
+          "dx": 0,
+          "dy": 0,
+          "r": 0.991661,
+          "rgb_MAE": 4.205539
+        }
+      ],
+      [
+        {
+          "dx": -2,
+          "dy": 1,
+          "r": 0.932648,
+          "rgb_MAE": 5.953873
+        },
+        {
+          "dx": -2,
+          "dy": 1,
+          "r": 0.992363,
+          "rgb_MAE": 1.948667
+        },
+        {
+          "dx": -2,
+          "dy": 1,
+          "r": 0.986651,
+          "rgb_MAE": 2.59739
+        },
+        {
+          "dx": -1,
+          "dy": 1,
+          "r": 0.991061,
+          "rgb_MAE": 2.03981
+        },
+        {
+          "dx": -1,
+          "dy": 1,
+          "r": 0.992745,
+          "rgb_MAE": 1.986776
+        },
+        {
+          "dx": 0,
+          "dy": 1,
+          "r": 0.980169,
+          "rgb_MAE": 2.71498
+        },
+        {
+          "dx": 0,
+          "dy": 1,
+          "r": 0.990754,
+          "rgb_MAE": 1.947973
+        }
+      ]
+    ],
+    "centres_xy_from_zero_top_left": {
+      "x": [
+        77,
+        214,
+        347,
+        479,
+        610,
+        740,
+        869
+      ],
+      "y": [
+        67,
+        200,
+        334,
+        467
+      ]
+    },
+    "correlation_range_all_same_grid": [
+      0.932648,
+      0.997182
+    ],
+    "correlation_range_four_histology_inputs": [
+      0.932648,
+      0.945635
+    ],
+    "correlation_range_remaining_24_masks": [
+      0.980169,
+      0.997182
+    ],
+    "embedded_bitmap_size": [
+      937,
+      572
+    ],
+    "max_translation_x_y": [
+      8,
+      5
+    ],
+    "native_pdfimage_rgb_png_sha256": [
+      "f05a026e12f296bdbb46fb6693e4517475e0905241e6c70eaf882cf1d84a7415",
+      "6e775a61a9f30d96b3b3449bb74c475c3c7e2a9928ccb7ba678bd999cfa99092"
+    ],
+    "pdf_image_object_numbers": [
+      61,
+      63
+    ],
+    "rows_columns": [
+      4,
+      7
+    ],
+    "same_col_wrong_row_controls_count": 84,
+    "same_col_wrong_row_controls_range": [
+      -0.292072,
+      0.551675
+    ],
+    "substrate": "publisher PDF physical page 8, Fig.5 and Fig.6",
+    "window_width_height": [
+      98,
+      98
+    ]
+  },
+  "wang_published_table_checks": {
+    "conditional_uniform_half_image_test_pair_overlap": {
+      "expected_share": 0.703164239,
+      "expected_test_halves": 416.27323
+    },
+    "ours_SJTU_Table1_Dice": "89.51",
+    "ours_SJTU_Table3_Dice": "88.51",
+    "ours_SJTU_main_text_Dice": "88.51",
+    "table1_SJTU_J_D": {
+      "excluded_by_equal_unit_equal_weight_and_empty_rule": [
+        {
+          "Dice_printed": "87.95",
+          "IoU_printed": "78.42",
+          "comparison": "table1_SJTU_J_D",
+          "least_gap_pp": 0.036915,
+          "method": "VMUnet",
+          "permitted_Dice_to_display_scale": [
+            78.415,
+            87.90808463
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        },
+        {
+          "Dice_printed": "89.51",
+          "IoU_printed": "79.40",
+          "comparison": "table1_SJTU_J_D",
+          "least_gap_pp": 0.984613,
+          "method": "VMDC-Unet",
+          "permitted_Dice_to_display_scale": [
+            79.395,
+            88.52038683
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        }
+      ],
+      "in_bounds_rows": 8,
+      "rows": 10
+    },
+    "table2_GlaS_J_D": {
+      "excluded_by_equal_unit_equal_weight_and_empty_rule": [
+        {
+          "Dice_printed": "87.15",
+          "IoU_printed": "76.22",
+          "comparison": "table2_GlaS_J_D",
+          "least_gap_pp": 0.636275,
+          "method": "R34-U-Net",
+          "permitted_Dice_to_display_scale": [
+            76.215,
+            86.50872464
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        },
+        {
+          "Dice_printed": "87.56",
+          "IoU_printed": "77.03",
+          "comparison": "table2_GlaS_J_D",
+          "least_gap_pp": 0.527011,
+          "method": "UNet++",
+          "permitted_Dice_to_display_scale": [
+            77.025,
+            87.02798882
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        },
+        {
+          "Dice_printed": "91.09",
+          "IoU_printed": "82.87",
+          "comparison": "table2_GlaS_J_D",
+          "least_gap_pp": 0.44932,
+          "method": "VMUnet",
+          "permitted_Dice_to_display_scale": [
+            82.865,
+            90.63568011
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        },
+        {
+          "Dice_printed": "91.63",
+          "IoU_printed": "83.21",
+          "comparison": "table2_GlaS_J_D",
+          "least_gap_pp": 0.786368,
+          "method": "VMDC-Unet",
+          "permitted_Dice_to_display_scale": [
+            83.205,
+            90.83863221
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        }
+      ],
+      "in_bounds_rows": 5,
+      "rows": 9
+    },
+    "table3_GlaS": {
+      "excluded_by_equal_unit_equal_weight_and_empty_rule": [
+        {
+          "Dice_printed": "91.09",
+          "IoU_printed": "82.87",
+          "comparison": "table3_GlaS",
+          "least_gap_pp": 0.44932,
+          "method": "row 1",
+          "permitted_Dice_to_display_scale": [
+            82.865,
+            90.63568011
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        },
+        {
+          "Dice_printed": "90.72",
+          "IoU_printed": "82.66",
+          "comparison": "table3_GlaS",
+          "least_gap_pp": 0.20505,
+          "method": "row 2",
+          "permitted_Dice_to_display_scale": [
+            82.655,
+            90.50994991
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        },
+        {
+          "Dice_printed": "91.35",
+          "IoU_printed": "83.10",
+          "comparison": "table3_GlaS",
+          "least_gap_pp": 0.571946,
+          "method": "row 3",
+          "permitted_Dice_to_display_scale": [
+            83.095,
+            90.77305371
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        },
+        {
+          "Dice_printed": "91.14",
+          "IoU_printed": "83.02",
+          "comparison": "table3_GlaS",
+          "least_gap_pp": 0.409689,
+          "method": "row 4",
+          "permitted_Dice_to_display_scale": [
+            83.015,
+            90.72531075
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        },
+        {
+          "Dice_printed": "91.63",
+          "IoU_printed": "83.21",
+          "comparison": "table3_GlaS",
+          "least_gap_pp": 0.786368,
+          "method": "row 5",
+          "permitted_Dice_to_display_scale": [
+            83.205,
+            90.83863221
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        }
+      ],
+      "in_bounds_rows": 0,
+      "rows": 5
+    },
+    "table3_SJTU": {
+      "excluded_by_equal_unit_equal_weight_and_empty_rule": [
+        {
+          "Dice_printed": "88.43",
+          "IoU_printed": "79.21",
+          "comparison": "table3_SJTU",
+          "least_gap_pp": 0.022802,
+          "method": "row 3",
+          "permitted_Dice_to_display_scale": [
+            79.205,
+            88.40219848
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        },
+        {
+          "Dice_printed": "88.47",
+          "IoU_printed": "79.23",
+          "comparison": "table3_SJTU",
+          "least_gap_pp": 0.050349,
+          "method": "row 4",
+          "permitted_Dice_to_display_scale": [
+            79.225,
+            88.41465116
+          ],
+          "scale": 100,
+          "test": "above_harmonic_upper"
+        }
+      ],
+      "in_bounds_rows": 3,
+      "rows": 5
+    }
+  }
+}
