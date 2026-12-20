@@ -10,6 +10,7 @@
 | [宫颈癌 KEYNOTE-A18 图表](keynote-a18-stage-cutoffs/report-zh.md) | 36月 PFS 图注标69.3%/56.9%，同图曲线约62.9%/54.7%，吻合 EMA 62.7%/54.5%。 |
 | [Centiloid PET 换算与引文](centiloid-calibration/report-zh.md) | 同一式4与 C-PAS 四个已刊字段分离；两版文件把锚点均值写成测值范围。 |
 | [REACH II 照护结果](reach-ii-caregiver-outcomes/report-zh.md) | 五域效应0.2与2.0 SD并见；净人数32/0和改善阈值人数43/24是不同口径。 |
+| [补核：宫颈癌放疗综述](keynote-a18-stage-cutoffs/addendum-review-zh.md) | 综述按试验组在前印 56.9%／69.3%；同表 OS 组序与原 IA2 一致。 |
 
 ## 证据边界
 
