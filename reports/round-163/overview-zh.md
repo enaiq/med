@@ -8,6 +8,7 @@
 | [前列腺活检路径的版本与检出方向](prostate-biopsy-route-evidence/report-zh.md) | 国内荟萃表用 PREVENT 期中人数而引最终版；协和综述表对调 PERFECT 检出率，另一原刊两组 κ 高于观察一致率。 |
 | [简版 CSI-D 的同人配对检验](brief-csid-paired-analysis/report-zh.md) | 国内原刊 χ²40.167 重现分类关联，配对阳性率比较复得22.374；短版原刊中国一格约登指数复为.764，刊.75。 |
 | [FRESCO／FRESCO-2 的终点与不良事件](fresco-fruquintinib-evidence-lineage/report-zh.md) | 两臂63%／50%同为≥3级治疗期间事件，严重事件另为37.5%／38.3%；二期原刊和中文综述同印15/47为34.0%，复算31.9%。 |
+| [霍奇金淋巴瘤 PET 分层与非劣效](hodgkin-pet-assignment-lineage/report-zh.md) | 国内综述所列 HD18 缩短组91%对应原刊标准组取整；AHL2011 区分PET2分流和两次阴性预后，RATHL三版边界分列。 |
 
 ## 证据边界
 
