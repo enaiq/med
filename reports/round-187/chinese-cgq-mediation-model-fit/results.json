@@ -1,0 +1,82 @@
+{
+  "table4_same_model_R_squaring": [
+    {
+      "label": "Total Effect",
+      "printed_R": 0.487,
+      "printed_R_squared": 0.237,
+      "square_at_printed_center": 0.237169,
+      "square_range_at_published_precision": [
+        0.23668225,
+        0.23765625
+      ],
+      "intersects_printed_R_squared_rounding": true
+    },
+    {
+      "label": "Direct Effect",
+      "printed_R": 0.415,
+      "printed_R_squared": 0.172,
+      "square_at_printed_center": 0.172225,
+      "square_range_at_published_precision": [
+        0.17181025,
+        0.17264025
+      ],
+      "intersects_printed_R_squared_rounding": true
+    },
+    {
+      "label": "Indirect Effect",
+      "printed_R": 0.828,
+      "printed_R_squared": 0.658,
+      "square_at_printed_center": 0.685584,
+      "square_range_at_published_precision": [
+        0.68475625,
+        0.68641225
+      ],
+      "intersects_printed_R_squared_rounding": false
+    }
+  ],
+  "conditional_common_sample_ordinary_OLS": {
+    "joint_R_squared": 0.6850601794,
+    "joint_R": 0.82768362277,
+    "joint_R_squared_closed_3_correlations_rounding_range": [
+      0.684010002,
+      0.68611199155
+    ],
+    "adjusted_R_squared_two_predictors_n_312": 0.68302173396,
+    "adjusted_R_squared_rounding_range": [
+      0.68196475929,
+      0.68408035395
+    ],
+    "single_predictor_CGQ_R_squared_at_printed_center": 0.657721
+  },
+  "different_path_roles": {
+    "point_estimates_from_aggregate_centers": {
+      "total": -0.41362020316,
+      "direct_adjusted_for_CGQ": -0.15435097132,
+      "indirect": -0.25926923184,
+      "a_path_BI_to_CGQ": -0.35317155756,
+      "indirect_share": 0.62682922609
+    },
+    "BI_to_CGQ_unadjusted_rounding_range": [
+      -0.35381414056,
+      -0.35252961918
+    ],
+    "direct_pct_from_table4": 37.43961352657,
+    "indirect_pct_from_table4": 62.56038647343
+  },
+  "synthetic_rounding_witness": {
+    "description": "Only a compatible triple of correlations, with published total-score SDs as constants; no individual values and no claim about actual model input.",
+    "BI_ZBI": -0.48718,
+    "BI_CGQ": -0.41452,
+    "CGQ_ZBI": 0.81086812423,
+    "same_sample_joint_R": 0.8276836929,
+    "same_sample_joint_R_squared": 0.68506029549,
+    "CGQ_only_R_squared": 0.65750711489,
+    "estimates": {
+      "total": -0.41377308126,
+      "direct_adjusted_for_CGQ": -0.15491664163,
+      "indirect": -0.25885643964,
+      "a_path_BI_to_CGQ": -0.35276306998,
+      "indirect_share": 0.6256
+    }
+  }
+}

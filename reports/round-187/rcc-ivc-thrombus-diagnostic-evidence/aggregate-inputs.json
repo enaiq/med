@@ -1,0 +1,269 @@
+{
+  "units": "公开临床汇总人次，百分比字段按各正式来源的明示分母",
+  "sun2022": {
+    "source": "SUN22",
+    "total": 91,
+    "table1": {
+      "training": {
+        "invasion": 31,
+        "no_invasion": 33
+      },
+      "validation": {
+        "invasion": 13,
+        "no_invasion": 14
+      }
+    },
+    "table1_validation": {
+      "male_invasion_cell": 20,
+      "occlusion_no_invasion_count": 2,
+      "occlusion_no_invasion_percent": "76.9",
+      "right_kidney_no_invasion_count": 10,
+      "right_kidney_no_invasion_percent": "71.4"
+    },
+    "names_methods": {
+      "1": "radiomics_TT",
+      "2": "radiomics_IVC",
+      "3": "combined_TT",
+      "4": "combined_IVC",
+      "5": "radiological"
+    },
+    "names_table4_footnote": {
+      "1": "radiomics_IVC",
+      "2": "radiomics_TT",
+      "3": "combined_IVC",
+      "4": "combined_TT",
+      "5": "radiological"
+    },
+    "model_rows": {
+      "training": [
+        {
+          "m": 1,
+          "auc": "0.931",
+          "se": "0.867",
+          "sp": "0.912",
+          "acc": "0.875",
+          "se_ci": [
+            "0.693",
+            "0.962"
+          ],
+          "sp_ci": [
+            "0.763",
+            "0.981"
+          ]
+        },
+        {
+          "m": 2,
+          "auc": "0.967",
+          "se": "0.967",
+          "sp": "0.8235",
+          "sp_as_printed_in_fraction_column": "82.35",
+          "acc": "0.890",
+          "se_ci": [
+            "0.828",
+            "0.999"
+          ],
+          "sp_ci": [
+            "0.655",
+            "0.932"
+          ]
+        },
+        {
+          "m": 3,
+          "auc": "1.000",
+          "se": "1.000",
+          "sp": "0.971",
+          "acc": "0.984",
+          "se_ci": [
+            "0.884",
+            "1.000"
+          ],
+          "sp_ci": [
+            "0.847",
+            "0.999"
+          ]
+        },
+        {
+          "m": 4,
+          "auc": "0.999",
+          "se": "1.000",
+          "sp": "0.971",
+          "acc": "0.984",
+          "se_ci": [
+            "0.884",
+            "1.000"
+          ],
+          "sp_ci": [
+            "0.847",
+            "0.999"
+          ]
+        },
+        {
+          "m": 5,
+          "auc": "0.912",
+          "se": "0.767",
+          "sp": "0.971",
+          "acc": "0.860",
+          "se_ci": [
+            "0.577",
+            "0.901"
+          ],
+          "sp_ci": [
+            "0.847",
+            "0.999"
+          ]
+        }
+      ],
+      "validation": [
+        {
+          "m": 1,
+          "auc": "0.881",
+          "se": "0.917",
+          "sp": "0.800",
+          "acc": "0.741",
+          "se_ci": [
+            "0.615",
+            "0.998"
+          ],
+          "sp_ci": [
+            "0.519",
+            "0.957"
+          ]
+        },
+        {
+          "m": 2,
+          "auc": "0.857",
+          "se": "0.846",
+          "sp": "0.857",
+          "acc": "0.741",
+          "se_ci": [
+            "0.516",
+            "0.979"
+          ],
+          "sp_ci": [
+            "0.519",
+            "0.957"
+          ]
+        },
+        {
+          "m": 3,
+          "auc": "0.883",
+          "se": "0.917",
+          "sp": "0.867",
+          "acc": "0.889",
+          "se_ci": [
+            "0.615",
+            "0.998"
+          ],
+          "sp_ci": [
+            "0.595",
+            "0.983"
+          ]
+        },
+        {
+          "m": 4,
+          "auc": "0.889",
+          "se": "0.833",
+          "sp": "0.867",
+          "acc": "0.852",
+          "se_ci": [
+            "0.516",
+            "0.979"
+          ],
+          "sp_ci": [
+            "0.595",
+            "0.983"
+          ]
+        },
+        {
+          "m": 5,
+          "auc": "0.769",
+          "se": "0.750",
+          "sp": "0.733",
+          "acc": "0.630",
+          "se_ci": [
+            "0.428",
+            "0.945"
+          ],
+          "sp_ci": [
+            "0.449",
+            "0.922"
+          ]
+        }
+      ]
+    }
+  },
+  "pei2023": {
+    "source": "PEI23",
+    "total": 165,
+    "whole_composite_positive": 99,
+    "train_to_test": [
+      8,
+      2
+    ],
+    "se": "0.79",
+    "sp": "0.85",
+    "acc": "0.79",
+    "auc": "0.88",
+    "validation_range_sensitivity": [
+      32,
+      33,
+      34
+    ],
+    "reference_category": "术中综合判定，包括粘连与侵壁"
+  },
+  "ceus_two_publications": {
+    "same_reported_center": "中国人民解放军总医院",
+    "accrual_window_months": [
+      "2017-10",
+      "2019-03"
+    ],
+    "coauthors_in_both_publications": 6,
+    "sources": {
+      "LI19": {
+        "n": 60,
+        "reference_condition_positive": 10,
+        "false_positive_described": 2,
+        "inwindow_reported_percent": [
+          "100",
+          "96.0",
+          "96.7",
+          "83.3",
+          "100"
+        ],
+        "separate_MRI_n": 50,
+        "true_positive_closed_from_text_and_rates": 10
+      },
+      "LI20": {
+        "n": 60,
+        "reference_condition_positive": 10,
+        "false_positive_described": 2,
+        "inwindow_reported_percent": [
+          "100.0",
+          "96.0",
+          "96.7",
+          "83.3",
+          "100.0"
+        ],
+        "earlier_window_false_negatives": 2,
+        "earlier_window_reported_percent": [
+          "80.0",
+          "96.0",
+          "93.3",
+          "80.0",
+          "96.0"
+        ],
+        "true_positive_closed_from_text_and_rates": 10
+      }
+    }
+  },
+  "wen2026": {
+    "source": "WEN26",
+    "ref_to_pei_no": 25,
+    "total": 217,
+    "train": 173,
+    "temporal_validation": 44,
+    "train_auc": "0.81",
+    "validation_auc": "0.84",
+    "reference_category": "组织病理"
+  }
+}
