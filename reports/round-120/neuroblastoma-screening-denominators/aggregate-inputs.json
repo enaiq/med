@@ -1,0 +1,226 @@
+{
+  "lia2023": {
+    "positives": 102,
+    "negatives": 163,
+    "body_treated_each_group": 163,
+    "stage_nonrecurrence": [
+      42,
+      56,
+      38,
+      27
+    ],
+    "stage_recurrence": [
+      15,
+      21,
+      39,
+      27
+    ],
+    "radiotherapy_nonrecurrence": 59,
+    "radiotherapy_recurrence": 48,
+    "roc": [
+      [
+        "CA125",
+        79.93,
+        0.71,
+        52.94,
+        87.12,
+        0.4
+      ],
+      [
+        "NSE",
+        63.69,
+        0.74,
+        59.8,
+        79.75,
+        0.39
+      ],
+      [
+        "VMA",
+        79.95,
+        0.76,
+        71.57,
+        71.17,
+        0.43
+      ],
+      [
+        "model",
+        null,
+        0.91,
+        83.33,
+        88.34,
+        0.72
+      ]
+    ],
+    "reported_direct_specificity_improvement_word": "significantly",
+    "marker_score_coeffs": [
+      0.032,
+      0.027,
+      0.03
+    ]
+  },
+  "liang2021": {
+    "neuroblastoma_n": 86,
+    "healthy_controls_n": 50,
+    "summary_rates": [
+      [
+        "CA125",
+        71.88,
+        59.26,
+        0.7049
+      ],
+      [
+        "NSE",
+        68.75,
+        81.48,
+        0.7407
+      ],
+      [
+        "VMA",
+        90.63,
+        59.26,
+        0.7986
+      ]
+    ]
+  },
+  "chang_chrom": {
+    "postoperative_chemotherapy": 22,
+    "followup": 22,
+    "figure": 8,
+    "rows": [
+      [
+        "MC_VMA",
+        8.51,
+        0.905,
+        0.842,
+        0.941,
+        5.73,
+        0.11,
+        9.52,
+        15.79
+      ],
+      [
+        "HPLC_VMA",
+        26.69,
+        0.762,
+        1,
+        0.863,
+        null,
+        0.24,
+        23.81,
+        0
+      ],
+      [
+        "HPLC_HVA",
+        8.18,
+        0.857,
+        0.974,
+        0.964,
+        32.57,
+        0.15,
+        14.79,
+        2.63
+      ],
+      [
+        "HPLC_joint",
+        0.69,
+        0.952,
+        0.974,
+        0.979,
+        36.19,
+        0.05,
+        4.76,
+        2.63
+      ]
+    ],
+    "china_abstract_AUC": [
+      0.94,
+      0.86,
+      0.96,
+      0.98
+    ],
+    "prevalence_scenarios_per100k": [
+      10,
+      30
+    ],
+    "pdf_sha256": "0da3ff00ec1184a59eadc709add49d4802323d30322aa324a8d498dd6e0dec57",
+    "pdf_page_table": 14,
+    "pdf_page_false_negative": 13,
+    "positive": 21,
+    "negative": 38,
+    "columns": [
+      "marker",
+      "cutoff",
+      "sensitivity_proportion",
+      "specificity_proportion",
+      "AUC",
+      "LRplus",
+      "LRminus",
+      "FNR_percent_prose",
+      "FPR_percent_prose"
+    ],
+    "dual_negative": 1,
+    "hva_only_negative": 2,
+    "vma_only_negative": 4,
+    "control_sampling": "patients with diseases and normal catecholamine metabolism, as described by authors",
+    "figure8_axes_as_proportions": [
+      0,
+      1
+    ],
+    "figure8_pdf_bbox_points": [
+      185.04,
+      577.44,
+      410.16,
+      744.6
+    ]
+  },
+  "germany": {
+    "screened": 1475773,
+    "screen_detected": 149,
+    "false_positive": 1605,
+    "false_negative_2002": 55,
+    "false_negative_final": 80,
+    "printed_2002": [
+      73,
+      99.8,
+      8.5
+    ],
+    "final_incidence_per100k_population": [
+      13.4,
+      9.3
+    ],
+    "final_population_mortality_p": 0.78,
+    "final_case_age_window_months": [
+      12,
+      71
+    ]
+  },
+  "quebec": {
+    "invited": 476654,
+    "stage1_count": 425838,
+    "stage2_count": 350150,
+    "any_test_percent": 92,
+    "NB_deaths": 22,
+    "reported_cumulative_mortality_per100k": 4.78,
+    "reported_cumulative_se_per100k": 1.14,
+    "SMR": [
+      1.39,
+      0.85,
+      2.3
+    ],
+    "pre_screened_same_region_OR": [
+      0.98,
+      0.54,
+      1.77
+    ],
+    "followup_years_reported": 9
+  },
+  "metrics_terminology": {
+    "child_cancer_death_share_pct_2007_lancet": 15,
+    "child_cancer_case_share_main_consensus_pct": [
+      8,
+      10
+    ],
+    "China_consensus_pediatric_surgery_reported_case_fatality_pct": 15,
+    "China_review_anti_GD2_reported_case_fatality_pct": 15
+  }
+}
