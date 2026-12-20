@@ -1,0 +1,86 @@
+{
+  "scope": "Published aggregate data, original article/registration entry points, source-check excerpts are local caches. No patient observations are needed.",
+  "verified_utc": "2026-12-20",
+  "primary": {
+    "nursing2026": {
+      "doi": "10.12102/j.issn.1009-6493.2026.17.019",
+      "url": "https://castjournals.cast.org.cn/joweb/hlyj/CN/1322924474076635623",
+      "issue": "https://castjournals.cast.org.cn/joweb/hlyj/CN/2026/40/17",
+      "citation": "Chinese Nursing Research 2026;40(17):3086-3091",
+      "locators": [
+        "§1.2.2: own translation of MOBID-2, source scale and PAINAD threshold",
+        "§1.3–1.4: ICC sample, agreement method",
+        "§2.1: N=134",
+        "§2.2: 83 self reports and stage completion",
+        "§2.5: screening rates and ROC indices",
+        "§2.6: three pairs, activity vs resting",
+        "§3.1 and bibliography [12], [14], [15]"
+      ],
+      "source_version": "Publisher native HTML; PDF button returned a file-not-found message. Duplicate HTML renderings are not counted as independent evidence."
+    },
+    "cui2023": {
+      "url": "https://www.dnzh.org/contriution/13685",
+      "pdf": "https://js.dnzh.org/FileUpload/PdfFile/20240119152339.pdf",
+      "pdf_sha256": "0a4d4394861fabc9b7bdcded2e68947ab079e7b28dc77db3f04699d03a626afc",
+      "pdf_bytes": 1858395,
+      "pdf_pages": 3,
+      "citation": "Journal of International Psychiatry 2023;50(6):1416-1418;1422",
+      "locators": [
+        "PDF p2 / print 1417, §1.3 thresholds and test names",
+        "PDF p2 / print 1417, Table 1 and participant/caregiver counts",
+        "PDF p3 / print 1418, Table 2 all strata and F values",
+        "PDF p3 / print 1418, Table 3 pre/post baseline SD; §2.3 criterion correlations"
+      ],
+      "source_version": "Official journal attachment, retrieved and layout-extracted in memory. Exact article table visible in the formal PDF."
+    },
+    "original_MOBID2": {
+      "doi": "10.1111/j.1471-6712.2009.00710.x",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1471-6712.2009.00710.x",
+      "locator": "Husebo et al. 2010 validation, cited as [15] in nursing2026"
+    },
+    "original_C_PAINAD": {
+      "url": "https://ira.lib.polyu.edu.hk/handle/10397/62576",
+      "locator": "Author institution repository for 彭美慈等 2007 original Chinese Nursing Journal version, cited as [14] in nursing2026"
+    },
+    "BMJ_parent_trial": {
+      "doi": "10.1136/bmj.d4065",
+      "url": "https://www.bmj.com/content/343/bmj.d4065",
+      "locator": "Abstract, randomization, 60 clusters 352 residents, week 8 CMAI; supplementary clinical interventions outside audit",
+      "registration_entry": "https://clinicaltrials.gov/study/NCT01021696",
+      "registry_api": "https://clinicaltrials.gov/api/v2/studies/NCT01021696",
+      "registry_api_sha256": "bcdc1b4ead9e057a0bf499f5bed6cc4b61e58e8324d69ba2d9cc4494794da05a"
+    },
+    "mood_secondary": {
+      "doi": "10.1002/gps.4063",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/gps.4063",
+      "locator": "Methods §Statistical analysis; Results §Characteristics and Table 2; 352 person same randomized sample, 341 baseline NPI-NH ratings; U-tests labelled separately"
+    }
+  },
+  "prior_result_check": {
+    "repo_snapshot": {
+      "repo": "enaiq/med",
+      "branch": "review/med-audits",
+      "sha": "da20cdb42111baf4cb98e64c6e8b4641ce53f2848521333944ef3858b034dbcb",
+      "paths": [
+        "README.md",
+        "reports/round-21/overview-zh.md",
+        "reports/round-54/overview-zh.md",
+        "reports/round-110/overview-zh.md"
+      ]
+    },
+    "search_examples": [
+      "\"10.12102/j.issn.1009-6493.2026.17.019\" \"0.571\" \"0.459\" 勘误 更正",
+      "\"痴呆患者照料者活动\" \"11.231\" \"9.822\" 1416 更正",
+      "site:pubpeer.com OR site:blacklight.science OR site:retractionwatch.com \"10.12102/j.issn.1009-6493.2026.17.019\"",
+      "site:pubpeer.com OR site:blacklight.science OR site:retractionwatch.com \"崔宇\" \"MOBID-2\" 1416 2023"
+    ],
+    "result": "No same specific correction or flag found in this bounded scope. Prior clinical comparisons are described separately."
+  },
+  "cache_sha256": {
+    "cui2023-pdf-metadata.json": "efc0f22ed49b2decf8b539b84d5d3453c0896187c8cfe7995459eee12cf29fd1",
+    "cui2023-print-extract.txt": "2d349cdfe9995ae6889659b2c1e04047127e51c1df4d0a3ca16a8202f33dd238",
+    "nursing2026-web-capture.txt": "66ecc2858af5cf6e374ebe43f247aceed0b91409f9a00c5a9a6b9138d787eedb",
+    "husebo-articles-extract.txt": "fea14b1881e2667d7cb9a5251ed1ffd48bfdd6b93d3e1bcff8128ceb930033dd",
+    "nct-public-aggregate.json": "2114e484ba6f3b3982bcb466c8606abb03df0ef0bb0ef6e77c36026e0c497013"
+  }
+}
