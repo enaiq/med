@@ -4,7 +4,7 @@
 
 | 专题 | 主要事实 |
 | --- | --- |
-| [TROPION‑Breast01：既往化疗与分析版本](tropion-breast01-analysis-lineage/report-zh.md) | 中文指南的化疗条件与原试验入口有别；安全归因、OS分母及分析版本另核。 |
+| [TROPION‑Breast01：既往化疗与分析版本](tropion-breast01-analysis-lineage/report-zh.md) | 中文指南的化疗条件与原试验入口有别；安全归因、OS分母及分析版本另核。 [补证：I‑SPY2.2 阶段与初始分母](tropion-breast01-analysis-lineage/ispy22-strategy-denominator-addendum/report-zh.md)。 |
 | [胃癌 HER2：部位分母与配对检验](gastric-her2-pathology-pairing-evidence/report-zh.md) | 部位标题合275例，表内计数及刊载检验对应305例；101对的二值率另复核。 |
 | [骶骨脊索瘤：条件生存与功能评分](sacral-chordoma-conditional-survival/report-zh.md) | 同一曲线的9年上界低于10年下界；泌尿域的满分计数另限制标准差。 |
 | [中文 3MS：腹膜透析验证的 ROC 分母](3ms-peritoneal-dialysis-roc-denominators/report-zh.md) | 两域的相邻阈值要求更大分母；另核特异度点值、区间与下游标签。 |
