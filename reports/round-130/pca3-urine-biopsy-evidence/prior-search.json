@@ -1,0 +1,53 @@
+{
+  "checked_utc_date": "2026-12-20",
+  "fixed_repository": "https://github.com/enaiq/med/tree/7ed91deeb92340f95d68064f77d21702fa6ad8e9ade0d5a82428474e733d1e98/reports",
+  "internal_checks": [
+    {
+      "scope": "5,837 path earlier snapshot; 21 commits / 155-file compare from 183b4c00f905f0b710fa07a0908ff6268ebd1bb6ca81c2c7c727d5050752e0d3 to fixed baseline",
+      "result": "PCA3/ExoDx path search zero; generic prostate biopsy path inspected separately"
+    },
+    {
+      "scope": "R32 prior PHI report, R54 prostate-mri-biopsy report; compared actual scope of R23, R67, R113, R115",
+      "result": "Different primary articles and audited fields; R54 references MRI and PSA strata, not these urine-assay tables."
+    }
+  ],
+  "public_search": {
+    "exact_identifiers": [
+      "10.3389/fonc.2022.1048876",
+      "10.12290/xhyxzz.2021-0774",
+      "36457516",
+      "23223645",
+      "10.1016/j.eururo.2018.08.019",
+      "10.1186/s12894-020-00712-4"
+    ],
+    "additional_terms": [
+      "Accuracy of novel urinary biomarker tests",
+      "前列腺癌尿液肿瘤标志物的研究进展",
+      "correction / erratum / retraction / 勘误 / 订正",
+      "50% / 4913 / 0.76 / Roobol / case correction",
+      "domain-limited PubPeer, Retraction Watch and Blacklight public discovery"
+    ],
+    "journal_versions": "Checked publisher Frontiers HTML plus matching §/table references and PMC repository, Hong Kong journal issue/publisher print, PUMCH publisher print and institution copies for the original EPI primary study.",
+    "public_prior_flags": "No exact-matching report of the specifically tested counts, rate identities, or PUMCH source wording among returned indexed items.",
+    "published_background": "FDA and sponsor already separate marketing authorization from designation; primary studies already publish comparator counts and diagnostic performance. The new checks are exact re-performance and specific downstream print mismatches.",
+    "datasets": [
+      {
+        "site": "Blacklight",
+        "page": "https://blacklight.science/posts/papers-report-rng-data/",
+        "retrieved_snapshot": "2026-12-20, before R130",
+        "search": "Exact DOI, article title strings and accessible PMID fields",
+        "match_count": 0,
+        "coverage": "Published seeded-in-paper CSV snapshot, not full Blacklight history."
+      },
+      {
+        "site": "Metascience Observatory",
+        "page": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/",
+        "retrieved_snapshot": "2026-12-20, before R130",
+        "search": "Same exact identifiers and titles",
+        "match_count": 0,
+        "coverage": "Public Europe PMC RNG results CSV snapshot."
+      }
+    ],
+    "limit": "Indexed results and available snapshots only; no universal novelty claim."
+  }
+}

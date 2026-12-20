@@ -1,0 +1,993 @@
+{
+  "ExoDx": {
+    "initial": {
+      "avoid_all_fraction": 0.2,
+      "avoid_unnecessary_fraction": 0.26,
+      "n_network_table1": 503,
+      "n_primary": 503,
+      "n_pumch_review": 504,
+      "network_table1_GG2plus_sum": 158,
+      "predicted_GG2plus_count_if_common_literal_rule": [
+        247,
+        252
+      ],
+      "primary_minus_network_NPV_percentage_points": 10.0,
+      "published_threshold_network": 15.5,
+      "published_threshold_primary": 15.6,
+      "residual_biopsies_fraction_if_applied": 0.8
+    },
+    "repeat": {
+      "GG2plus_missed_share_of_GG2plus": 0.17857142857142858,
+      "GG2plus_missed_share_of_all": 0.021834061135371178,
+      "NPV_for_deferred": 0.9152542372881356,
+      "risk_rule_deferred_total": 0.2576419213973799,
+      "risk_rule_deferred_unnecessary": 0.26865671641791045
+    }
+  },
+  "Ng_primary": {
+    "noninformative": 6,
+    "pca3_cells": [
+      0.705882353,
+      0.916666667,
+      0.814814815,
+      0.857142857
+    ],
+    "positive_rate": 0.4146341463414634,
+    "psa_cells": [
+      1.0,
+      0.208333333,
+      1.0,
+      0.472222222
+    ]
+  },
+  "PROGENSA_PMA": {
+    "Se_Sp_NPV_PPV": [
+      0.774509804,
+      0.571428571,
+      0.9004329,
+      0.336170213
+    ],
+    "repeat_biopsy_population_N": 466,
+    "score_below_25": 231
+  },
+  "de_la_Taille_primary": {
+    "NPV": [
+      0.757281553,
+      0.761290323
+    ],
+    "PPV": [
+      0.637681159,
+      0.645631068
+    ],
+    "TN": [
+      234,
+      235,
+      236
+    ],
+    "TP": [
+      132,
+      133
+    ],
+    "compatible_tables": 6,
+    "negative": 309,
+    "network_common_2decimal_P": [
+      256,
+      257,
+      258,
+      259,
+      260
+    ],
+    "positive": 207
+  },
+  "network": {
+    "N_multiplied_by_test_rows_sum": 10432,
+    "abstract_minus_sum_N": 5039,
+    "both_50pct_predictive_values": [
+      "Goode | PCA3",
+      "Goode | PSA",
+      "Tinzl | PCA3",
+      "Tinzl | PSA",
+      "de la Taille | PCA3",
+      "de la Taille | PSA",
+      "Ng | PCA3",
+      "Ng | PSA",
+      "Ramos | PCA3",
+      "Ramos | PSA",
+      "van Gils | PCA3",
+      "van Gils | PSA",
+      "Fradet | PCA3",
+      "Fradet | PSA",
+      "Sanda | PSA",
+      "Van Neste | PCA3",
+      "Van Neste | SelectMDx"
+    ],
+    "both_50pct_predictive_values_count": 17,
+    "disjoint_DOR_literal_precision": [
+      "Roobol | PSA"
+    ],
+    "disjoint_DOR_two_decimals": [
+      "Roobol | PSA",
+      "Fiorella | SelectMDx"
+    ],
+    "no_common_positive_n_literal_precision": [
+      "Goode",
+      "Roobol",
+      "Ng",
+      "Ramos",
+      "Salami",
+      "Fiorella"
+    ],
+    "no_common_positive_n_two_decimals": [
+      "Goode",
+      "Roobol",
+      "Ng",
+      "Ramos",
+      "Salami",
+      "Fiorella"
+    ],
+    "no_matrix_literal_precision": [
+      "Roobol | PSA",
+      "Ng | PCA3",
+      "Ng | PSA",
+      "Ramos | PCA3",
+      "Ramos | PSA",
+      "Salami | PCA3",
+      "Salami | MIPS",
+      "Fiorella | SelectMDx"
+    ],
+    "no_matrix_two_decimals": [
+      "Roobol | PSA",
+      "Ng | PCA3",
+      "Ng | PSA",
+      "Ramos | PCA3",
+      "Ramos | PSA",
+      "Salami | PCA3",
+      "Salami | MIPS",
+      "Fiorella | SelectMDx"
+    ],
+    "per_row": {
+      "Busetto | PCA3": {
+        "2decimal_compatible_tables": 1,
+        "2decimal_possible_P": [
+          17
+        ],
+        "DOR_NPV_PPV": [
+          114.385826772,
+          null
+        ],
+        "DOR_Se_Sp": [
+          39.323353293,
+          null
+        ],
+        "center_50pct_NPV_PPV": [
+          1.0,
+          0.546448087
+        ],
+        "literal_compatible_tables": 1,
+        "literal_possible_P_min_max": [
+          17,
+          17
+        ],
+        "published_n": 52
+      },
+      "Busetto | SelectMDx": {
+        "2decimal_compatible_tables": 1,
+        "2decimal_possible_P": [
+          17
+        ],
+        "DOR_NPV_PPV": [
+          139.528138528,
+          212.612903226
+        ],
+        "DOR_Se_Sp": [
+          137.032388664,
+          184.957219251
+        ],
+        "center_50pct_NPV_PPV": [
+          0.93814433,
+          0.912621359
+        ],
+        "literal_compatible_tables": 1,
+        "literal_possible_P_min_max": [
+          17,
+          17
+        ],
+        "published_n": 52
+      },
+      "Fiorella | PCA3": {
+        "2decimal_compatible_tables": 1,
+        "2decimal_possible_P": [
+          43
+        ],
+        "DOR_NPV_PPV": [
+          2.916344205,
+          3.181110029
+        ],
+        "DOR_Se_Sp": [
+          2.829616924,
+          3.102284213
+        ],
+        "center_50pct_NPV_PPV": [
+          0.601626016,
+          0.662337662
+        ],
+        "literal_compatible_tables": 1,
+        "literal_possible_P_min_max": [
+          43,
+          43
+        ],
+        "published_n": 86
+      },
+      "Fiorella | SelectMDx": {
+        "2decimal_compatible_tables": 0,
+        "2decimal_possible_P": [],
+        "DOR_NPV_PPV": [
+          3.051282051,
+          3.330721318
+        ],
+        "DOR_Se_Sp": [
+          4.523366773,
+          4.963494133
+        ],
+        "center_50pct_NPV_PPV": [
+          0.690721649,
+          0.67961165
+        ],
+        "literal_compatible_tables": 0,
+        "literal_possible_P_min_max": [],
+        "published_n": 86
+      },
+      "Fradet | PCA3": {
+        "2decimal_compatible_tables": 14,
+        "2decimal_possible_P": [
+          221,
+          222,
+          223,
+          224,
+          225,
+          226
+        ],
+        "DOR_NPV_PPV": [
+          14.793103448,
+          16.892255892
+        ],
+        "DOR_Se_Sp": [
+          14.610586011,
+          16.92039801
+        ],
+        "center_50pct_NPV_PPV": [
+          0.723577236,
+          0.857142857
+        ],
+        "literal_compatible_tables": 14,
+        "literal_possible_P_min_max": [
+          221,
+          226
+        ],
+        "published_n": 443
+      },
+      "Fradet | PSA": {
+        "2decimal_compatible_tables": 20,
+        "2decimal_possible_P": [
+          222,
+          223,
+          224,
+          225,
+          226
+        ],
+        "DOR_NPV_PPV": [
+          13.307692308,
+          15.222222222
+        ],
+        "DOR_Se_Sp": [
+          12.888544892,
+          15.174344437
+        ],
+        "center_50pct_NPV_PPV": [
+          0.684210526,
+          0.865671642
+        ],
+        "literal_compatible_tables": 20,
+        "literal_possible_P_min_max": [
+          222,
+          226
+        ],
+        "published_n": 443
+      },
+      "Goode | PCA3": {
+        "2decimal_compatible_tables": 5,
+        "2decimal_possible_P": [
+          143,
+          144
+        ],
+        "DOR_NPV_PPV": [
+          7.36457973,
+          8.166853303
+        ],
+        "DOR_Se_Sp": [
+          7.247830614,
+          8.054409006
+        ],
+        "center_50pct_NPV_PPV": [
+          0.705357143,
+          0.761363636
+        ],
+        "literal_compatible_tables": 5,
+        "literal_possible_P_min_max": [
+          143,
+          144
+        ],
+        "published_n": 289
+      },
+      "Goode | PSA": {
+        "2decimal_compatible_tables": 1,
+        "2decimal_possible_P": [
+          145
+        ],
+        "DOR_NPV_PPV": [
+          1.378116507,
+          1.493888134
+        ],
+        "DOR_Se_Sp": [
+          1.331243346,
+          1.445269017
+        ],
+        "center_50pct_NPV_PPV": [
+          0.546511628,
+          0.535087719
+        ],
+        "literal_compatible_tables": 1,
+        "literal_possible_P_min_max": [
+          145,
+          145
+        ],
+        "published_n": 289
+      },
+      "McKiernan | EPI": {
+        "2decimal_compatible_tables": 9,
+        "2decimal_possible_P": [
+          248,
+          249,
+          250,
+          251,
+          252
+        ],
+        "DOR_NPV_PPV": [
+          5.146819837,
+          5.697380307
+        ],
+        "DOR_Se_Sp": [
+          5.33604336,
+          6.219660722
+        ],
+        "center_50pct_NPV_PPV": [
+          0.795918367,
+          0.59602649
+        ],
+        "literal_compatible_tables": 18,
+        "literal_possible_P_min_max": [
+          247,
+          252
+        ],
+        "published_n": 503
+      },
+      "McKiernan | PSA": {
+        "2decimal_compatible_tables": 11,
+        "2decimal_possible_P": [
+          250,
+          251,
+          252,
+          253,
+          254
+        ],
+        "DOR_NPV_PPV": [
+          2.098398169,
+          2.283903065
+        ],
+        "DOR_Se_Sp": [
+          2.064773736,
+          2.456471367
+        ],
+        "center_50pct_NPV_PPV": [
+          0.666666667,
+          0.529411765
+        ],
+        "literal_compatible_tables": 129,
+        "literal_possible_P_min_max": [
+          247,
+          258
+        ],
+        "published_n": 503
+      },
+      "Ng | PCA3": {
+        "2decimal_compatible_tables": 0,
+        "2decimal_possible_P": [],
+        "DOR_NPV_PPV": [
+          26.267249757,
+          31.011198208
+        ],
+        "DOR_Se_Sp": [
+          25.725822532,
+          30.941520468
+        ],
+        "center_50pct_NPV_PPV": [
+          0.760330579,
+          0.898734177
+        ],
+        "literal_compatible_tables": 0,
+        "literal_possible_P_min_max": [],
+        "published_n": 47
+      },
+      "Ng | PSA": {
+        "2decimal_compatible_tables": 0,
+        "2decimal_possible_P": [],
+        "DOR_NPV_PPV": [
+          248.191011236,
+          null
+        ],
+        "DOR_Se_Sp": [
+          51.314465409,
+          null
+        ],
+        "center_50pct_NPV_PPV": [
+          1.0,
+          0.558659218
+        ],
+        "literal_compatible_tables": 0,
+        "literal_possible_P_min_max": [],
+        "published_n": 47
+      },
+      "Ouyang | PCA3": {
+        "2decimal_compatible_tables": 1,
+        "2decimal_possible_P": [
+          43
+        ],
+        "DOR_NPV_PPV": [
+          3.66037331,
+          4.007518797
+        ],
+        "DOR_Se_Sp": [
+          3.536461636,
+          3.873176207
+        ],
+        "center_50pct_NPV_PPV": [
+          0.67816092,
+          0.637168142
+        ],
+        "literal_compatible_tables": 1,
+        "literal_possible_P_min_max": [
+          43,
+          43
+        ],
+        "published_n": 92
+      },
+      "Ouyang | PSA": {
+        "2decimal_compatible_tables": 1,
+        "2decimal_possible_P": [
+          43
+        ],
+        "DOR_NPV_PPV": [
+          2.604744462,
+          2.841959845
+        ],
+        "DOR_Se_Sp": [
+          2.610120759,
+          2.875637105
+        ],
+        "center_50pct_NPV_PPV": [
+          0.661764706,
+          0.583333333
+        ],
+        "literal_compatible_tables": 1,
+        "literal_possible_P_min_max": [
+          43,
+          43
+        ],
+        "published_n": 92
+      },
+      "Ramos | PCA3": {
+        "2decimal_compatible_tables": 0,
+        "2decimal_possible_P": [],
+        "DOR_NPV_PPV": [
+          6.746742399,
+          7.500541712
+        ],
+        "DOR_Se_Sp": [
+          6.803741886,
+          7.736842105
+        ],
+        "center_50pct_NPV_PPV": [
+          0.644444444,
+          0.8
+        ],
+        "literal_compatible_tables": 0,
+        "literal_possible_P_min_max": [],
+        "published_n": 64
+      },
+      "Ramos | PSA": {
+        "2decimal_compatible_tables": 0,
+        "2decimal_possible_P": [],
+        "DOR_NPV_PPV": [
+          1.222000222,
+          1.324336847
+        ],
+        "DOR_Se_Sp": [
+          1.215633423,
+          1.386025864
+        ],
+        "center_50pct_NPV_PPV": [
+          0.552631579,
+          0.512345679
+        ],
+        "literal_compatible_tables": 0,
+        "literal_possible_P_min_max": [],
+        "published_n": 64
+      },
+      "Roobol | PCA3": {
+        "2decimal_compatible_tables": 1,
+        "2decimal_possible_P": [
+          359
+        ],
+        "DOR_NPV_PPV": [
+          2.664643662,
+          2.902323029
+        ],
+        "DOR_Se_Sp": [
+          2.475767231,
+          2.697612732
+        ],
+        "center_50pct_NPV_PPV": [
+          0.629213483,
+          0.603603604
+        ],
+        "literal_compatible_tables": 1,
+        "literal_possible_P_min_max": [
+          359,
+          359
+        ],
+        "published_n": 721
+      },
+      "Roobol | PSA": {
+        "2decimal_compatible_tables": 0,
+        "2decimal_possible_P": [],
+        "DOR_NPV_PPV": [
+          1.222000222,
+          1.324336847
+        ],
+        "DOR_Se_Sp": [
+          0.280952738,
+          0.315654405
+        ],
+        "center_50pct_NPV_PPV": [
+          0.290909091,
+          0.420689655
+        ],
+        "literal_compatible_tables": 0,
+        "literal_possible_P_min_max": [],
+        "published_n": 721
+      },
+      "Salami | MIPS": {
+        "2decimal_compatible_tables": 0,
+        "2decimal_possible_P": [],
+        "DOR_NPV_PPV": [
+          31.280830281,
+          39.152011923
+        ],
+        "DOR_Se_Sp": [
+          33.055749129,
+          39.326585695
+        ],
+        "center_50pct_NPV_PPV": [
+          0.888888889,
+          0.818181818
+        ],
+        "literal_compatible_tables": 0,
+        "literal_possible_P_min_max": [],
+        "published_n": 45
+      },
+      "Salami | PCA3": {
+        "2decimal_compatible_tables": 0,
+        "2decimal_possible_P": [],
+        "DOR_NPV_PPV": [
+          6.757984705,
+          7.956521739
+        ],
+        "DOR_Se_Sp": [
+          7.089238845,
+          8.630769231
+        ],
+        "center_50pct_NPV_PPV": [
+          0.840909091,
+          0.596153846
+        ],
+        "literal_compatible_tables": 0,
+        "literal_possible_P_min_max": [],
+        "published_n": 45
+      },
+      "Salami | PSA": {
+        "2decimal_compatible_tables": 1,
+        "2decimal_possible_P": [
+          15
+        ],
+        "DOR_NPV_PPV": [
+          9.003201281,
+          10.031697785
+        ],
+        "DOR_Se_Sp": [
+          8.052341598,
+          9.791208791
+        ],
+        "center_50pct_NPV_PPV": [
+          0.607843137,
+          0.85106383
+        ],
+        "literal_compatible_tables": 1,
+        "literal_possible_P_min_max": [
+          15,
+          15
+        ],
+        "published_n": 45
+      },
+      "Sanda | MIPS": {
+        "2decimal_compatible_tables": 15,
+        "2decimal_possible_P": [
+          277,
+          278,
+          279,
+          280,
+          281,
+          282
+        ],
+        "DOR_NPV_PPV": [
+          4.939808482,
+          5.466647076
+        ],
+        "DOR_Se_Sp": [
+          5.017677782,
+          5.924760602
+        ],
+        "center_50pct_NPV_PPV": [
+          0.795454545,
+          0.583333333
+        ],
+        "literal_compatible_tables": 15,
+        "literal_possible_P_min_max": [
+          277,
+          282
+        ],
+        "published_n": 561
+      },
+      "Sanda | PCA3": {
+        "2decimal_compatible_tables": 3,
+        "2decimal_possible_P": [
+          281,
+          282,
+          283
+        ],
+        "DOR_NPV_PPV": [
+          5.822417726,
+          6.529953917
+        ],
+        "DOR_Se_Sp": [
+          5.848484848,
+          8.852760736
+        ],
+        "center_50pct_NPV_PPV": [
+          0.857142857,
+          0.541899441
+        ],
+        "literal_compatible_tables": 3,
+        "literal_possible_P_min_max": [
+          281,
+          283
+        ],
+        "published_n": 561
+      },
+      "Sanda | PSA": {
+        "2decimal_compatible_tables": 14,
+        "2decimal_possible_P": [
+          277,
+          278,
+          279,
+          280,
+          281
+        ],
+        "DOR_NPV_PPV": [
+          1.929287063,
+          2.098398169
+        ],
+        "DOR_Se_Sp": [
+          1.882445635,
+          2.28342246
+        ],
+        "center_50pct_NPV_PPV": [
+          0.653846154,
+          0.522988506
+        ],
+        "literal_compatible_tables": 14,
+        "literal_possible_P_min_max": [
+          277,
+          281
+        ],
+        "published_n": 561
+      },
+      "Tinzl | PCA3": {
+        "2decimal_compatible_tables": 2,
+        "2decimal_possible_P": [
+          99,
+          100
+        ],
+        "DOR_NPV_PPV": [
+          13.438625205,
+          15.174174174
+        ],
+        "DOR_Se_Sp": [
+          13.575841147,
+          15.346504559
+        ],
+        "center_50pct_NPV_PPV": [
+          0.808510638,
+          0.773584906
+        ],
+        "literal_compatible_tables": 2,
+        "literal_possible_P_min_max": [
+          99,
+          100
+        ],
+        "published_n": 201
+      },
+      "Tinzl | PSA": {
+        "2decimal_compatible_tables": 2,
+        "2decimal_possible_P": [
+          100,
+          101
+        ],
+        "DOR_NPV_PPV": [
+          1.222000222,
+          1.324336847
+        ],
+        "DOR_Se_Sp": [
+          1.175323252,
+          1.383233533
+        ],
+        "center_50pct_NPV_PPV": [
+          0.551724138,
+          0.50877193
+        ],
+        "literal_compatible_tables": 2,
+        "literal_possible_P_min_max": [
+          100,
+          101
+        ],
+        "published_n": 201
+      },
+      "Van Neste | PCA3": {
+        "2decimal_compatible_tables": 12,
+        "2decimal_possible_P": [
+          257,
+          258,
+          259,
+          260,
+          261
+        ],
+        "DOR_NPV_PPV": [
+          2.403508772,
+          2.621716905
+        ],
+        "DOR_Se_Sp": [
+          2.307616868,
+          2.775804661
+        ],
+        "center_50pct_NPV_PPV": [
+          0.689655172,
+          0.532163743
+        ],
+        "literal_compatible_tables": 21,
+        "literal_possible_P_min_max": [
+          256,
+          261
+        ],
+        "published_n": 519
+      },
+      "Van Neste | SelectMDx": {
+        "2decimal_compatible_tables": 16,
+        "2decimal_possible_P": [
+          258,
+          259,
+          260,
+          261,
+          262,
+          263
+        ],
+        "DOR_NPV_PPV": [
+          5.466647076,
+          6.064893954
+        ],
+        "DOR_Se_Sp": [
+          5.243166055,
+          6.187586846
+        ],
+        "center_50pct_NPV_PPV": [
+          0.8,
+          0.587096774
+        ],
+        "literal_compatible_tables": 31,
+        "literal_possible_P_min_max": [
+          258,
+          264
+        ],
+        "published_n": 519
+      },
+      "Vlaeminck-Guillem | PCA3": {
+        "2decimal_compatible_tables": 3,
+        "2decimal_possible_P": [
+          124,
+          125,
+          126
+        ],
+        "DOR_NPV_PPV": [
+          3.040430758,
+          3.317682318
+        ],
+        "DOR_Se_Sp": [
+          3.051282051,
+          3.330721318
+        ],
+        "center_50pct_NPV_PPV": [
+          0.62962963,
+          0.652173913
+        ],
+        "literal_compatible_tables": 3,
+        "literal_possible_P_min_max": [
+          124,
+          126
+        ],
+        "published_n": 240
+      },
+      "Vlaeminck-Guillem | PSA": {
+        "2decimal_compatible_tables": 3,
+        "2decimal_possible_P": [
+          126,
+          127
+        ],
+        "DOR_NPV_PPV": [
+          0.886503358,
+          0.960649287
+        ],
+        "DOR_Se_Sp": [
+          0.873056173,
+          0.955776672
+        ],
+        "center_50pct_NPV_PPV": [
+          0.484848485,
+          0.492537313
+        ],
+        "literal_compatible_tables": 3,
+        "literal_possible_P_min_max": [
+          126,
+          127
+        ],
+        "published_n": 240
+      },
+      "de la Taille | PCA3": {
+        "2decimal_compatible_tables": 19,
+        "2decimal_possible_P": [
+          256,
+          257,
+          258,
+          259,
+          260,
+          261
+        ],
+        "DOR_NPV_PPV": [
+          5.475524476,
+          6.031446541
+        ],
+        "DOR_Se_Sp": [
+          5.361196533,
+          5.914593947
+        ],
+        "center_50pct_NPV_PPV": [
+          0.678571429,
+          0.727272727
+        ],
+        "literal_compatible_tables": 19,
+        "literal_possible_P_min_max": [
+          256,
+          261
+        ],
+        "published_n": 516
+      },
+      "de la Taille | PSA": {
+        "2decimal_compatible_tables": 10,
+        "2decimal_possible_P": [
+          256,
+          257,
+          258,
+          259,
+          260
+        ],
+        "DOR_NPV_PPV": [
+          1.847337947,
+          2.008154188
+        ],
+        "DOR_Se_Sp": [
+          1.747430707,
+          2.12715745
+        ],
+        "center_50pct_NPV_PPV": [
+          0.64,
+          0.52
+        ],
+        "literal_compatible_tables": 10,
+        "literal_possible_P_min_max": [
+          256,
+          260
+        ],
+        "published_n": 516
+      },
+      "van Gils | PCA3": {
+        "2decimal_compatible_tables": 29,
+        "2decimal_possible_P": [
+          266,
+          267,
+          268,
+          269,
+          270,
+          271,
+          272
+        ],
+        "DOR_NPV_PPV": [
+          3.449479486,
+          3.768764871
+        ],
+        "DOR_Se_Sp": [
+          3.449479486,
+          3.768764871
+        ],
+        "center_50pct_NPV_PPV": [
+          0.653465347,
+          0.656565657
+        ],
+        "literal_compatible_tables": 29,
+        "literal_possible_P_min_max": [
+          266,
+          272
+        ],
+        "published_n": 534
+      },
+      "van Gils | PSA": {
+        "2decimal_compatible_tables": 19,
+        "2decimal_possible_P": [
+          265,
+          266,
+          267,
+          268,
+          269
+        ],
+        "DOR_NPV_PPV": [
+          1.555766073,
+          1.687376074
+        ],
+        "DOR_Se_Sp": [
+          1.579175991,
+          1.71773637
+        ],
+        "center_50pct_NPV_PPV": [
+          0.573170732,
+          0.550847458
+        ],
+        "literal_compatible_tables": 19,
+        "literal_possible_P_min_max": [
+          265,
+          269
+        ],
+        "published_n": 534
+      }
+    },
+    "printed_abstract_N": 9952,
+    "studies": 16,
+    "sum_of_16_table_N": 4913,
+    "test_rows": 34
+  }
+}
