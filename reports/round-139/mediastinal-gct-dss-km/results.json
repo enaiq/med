@@ -1,0 +1,236 @@
+{
+  "CI": {
+    "each": {
+      "3yr": {
+        "conditional_greenwood_95_linear_half_width_min_pp_using_N_only": 3.7977720641399437,
+        "conditional_greenwood_95_linear_half_width_min_pp_using_deaths": 5.149309751495985,
+        "conditional_greenwood_SE_min_using_N_only": 0.019376744134567195,
+        "conditional_greenwood_SE_min_using_deaths": 0.02627247129086598,
+        "conditional_simple_binomial_limits_n845_at_printed_s": [
+          0.8216630988296715,
+          0.8703369011703285
+        ],
+        "conditional_simple_binomial_limits_n845_at_printed_s_pct": [
+          "82.2",
+          "87.0"
+        ],
+        "integer_count_candidates_n845_with_point_rounding": [
+          {
+            "k": 715,
+            "matches_both_original_limits_as_integer_fraction": true,
+            "printed_limits_pct": [
+              "82.2",
+              "87.0"
+            ]
+          }
+        ],
+        "minimum_binomial_N_nominal_midpoint_and_half_width": 868.889967005752,
+        "printed_CI": [
+          "0.822",
+          "0.870"
+        ],
+        "printed_CI_half_width_pp": 2.4,
+        "printed_point": "0.846"
+      },
+      "5yr": {
+        "conditional_greenwood_95_linear_half_width_min_pp_using_N_only": 3.895905521375311,
+        "conditional_greenwood_95_linear_half_width_min_pp_using_deaths": 5.450239813882615,
+        "conditional_greenwood_SE_min_using_N_only": 0.01987743423912744,
+        "conditional_greenwood_SE_min_using_deaths": 0.027807856965094323,
+        "conditional_simple_binomial_limits_n845_at_printed_s": [
+          0.8110342395379855,
+          0.8609657604620145
+        ],
+        "conditional_simple_binomial_limits_n845_at_printed_s_pct": [
+          "81.1",
+          "86.1"
+        ],
+        "integer_count_candidates_n845_with_point_rounding": [
+          {
+            "k": 706,
+            "matches_both_original_limits_as_integer_fraction": false,
+            "printed_limits_pct": [
+              "81.1",
+              "86.0"
+            ]
+          }
+        ],
+        "minimum_binomial_N_nominal_midpoint_and_half_width": 842.6869922439155,
+        "printed_CI": [
+          "0.811",
+          "0.861"
+        ],
+        "printed_CI_half_width_pp": 2.5,
+        "printed_point": "0.836"
+      },
+      "8yr": {
+        "conditional_greenwood_95_linear_half_width_min_pp_using_N_only": 3.924317073815271,
+        "conditional_greenwood_95_linear_half_width_min_pp_using_deaths": 5.539672245328648,
+        "conditional_greenwood_SE_min_using_N_only": 0.02002239380299732,
+        "conditional_greenwood_SE_min_using_deaths": 0.028264153265186897,
+        "conditional_simple_binomial_limits_n845_at_printed_s": [
+          0.8078521724912673,
+          0.8581478275087326
+        ],
+        "conditional_simple_binomial_limits_n845_at_printed_s_pct": [
+          "80.8",
+          "85.8"
+        ],
+        "integer_count_candidates_n845_with_point_rounding": [
+          {
+            "k": 704,
+            "matches_both_original_limits_as_integer_fraction": true,
+            "printed_limits_pct": [
+              "80.8",
+              "85.8"
+            ]
+          }
+        ],
+        "minimum_binomial_N_nominal_midpoint_and_half_width": 855.0226848089285,
+        "printed_CI": [
+          "0.808",
+          "0.858"
+        ],
+        "printed_CI_half_width_pp": 2.5,
+        "printed_point": "0.833"
+      }
+    },
+    "fixed_printed_center_n_search_upper": 1462,
+    "n_matching_all_6_clinical_print_endpoints": [
+      834,
+      835,
+      836,
+      837,
+      838,
+      839,
+      840,
+      841,
+      842,
+      843,
+      844,
+      845,
+      846,
+      847,
+      848,
+      849,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      862,
+      863,
+      864,
+      865,
+      866,
+      867,
+      868,
+      869,
+      870,
+      871,
+      872,
+      873,
+      874,
+      875,
+      876,
+      877
+    ]
+  },
+  "KM_point_bound": {
+    "assumption": "One unweighted fixed-entry Kaplan-Meier cohort for each printed point, with at least the same definitions and total number of deaths as Table 1.",
+    "late_risk_set_max_from_5_point_and_all_deaths": 143,
+    "late_risk_set_min_from_5_to_8_points": 210,
+    "max_5_to_8_survival_drop_after_rounding": 0.004,
+    "max_deaths_through_5yr_if_points_differ": 28,
+    "minimum_3_to_5yr_conditioning_on_late_risk_min": 3,
+    "minimum_deaths_through_5yr": 41,
+    "minimum_through_3yr_conditioning_on_later_risk_min": 39,
+    "minimum_through_8yr_from_only_5_and_8yr": 42,
+    "minimum_through_8yr_using_3_5_8yr": 43,
+    "rounding_intervals": {
+      "3yr": [
+        "1691/2000",
+        "1693/2000"
+      ],
+      "5yr": [
+        "1671/2000",
+        "1673/2000"
+      ],
+      "8yr": [
+        "333/400",
+        "1667/2000"
+      ]
+    }
+  },
+  "qi": {
+    "all_n": 845,
+    "observed_training_pct": 75.14792899408285,
+    "observed_validation_pct": 24.85207100591716,
+    "printed_training_to_validation": "7:3",
+    "train_C_index": "0.714",
+    "train_C_index_abstract_CI": [
+      "0.695",
+      "0.743"
+    ],
+    "train_C_index_results_CI": [
+      "0.695",
+      "0.733"
+    ],
+    "training_n": 635,
+    "validation_C_index_and_matching_CI": [
+      "0.756",
+      "0.735",
+      "0.787"
+    ],
+    "validation_n": 210
+  },
+  "zheng": {
+    "cn_abstract_n": 347,
+    "dropped_between_eligible_and_complete": 563,
+    "dropped_between_eligible_and_complete_pct": 61.86813186813187,
+    "en_abstract_n": 325,
+    "en_abstract_reference_PubMed_n": 325,
+    "figure4A_auc": "0.824",
+    "figure4A_literal": "Training Set AUC=0.824 (n=347, Test)",
+    "flow": {
+      "complete_analysis": 347,
+      "extract": 1462,
+      "intersection_of_eligibility": 910
+    },
+    "method_unknown_tumor_size_count": 40,
+    "p_mapping": {
+      "age_22_to_40_vs_over_40": {
+        "discussion_multivariable": "0.019",
+        "table2_univariate": "0.019",
+        "table3_multivariable": "0.034"
+      },
+      "surgery_yes_vs_no_positive_control": {
+        "discussion_multivariable": "0.001",
+        "table2_univariate": "0.022",
+        "table3_multivariable": "0.001"
+      },
+      "tumor_size_at_least_15_vs_below_15": {
+        "discussion_multivariable": "0.037",
+        "table2_univariate": "0.037",
+        "table3_multivariable": "0.043"
+      }
+    },
+    "table1": {
+      "all_deaths": 29,
+      "size_no_known_measurement_alive_and_dead": [
+        40,
+        5
+      ],
+      "size_no_known_measurement_total": 45,
+      "survival": 318,
+      "total": 347
+    }
+  }
+}
