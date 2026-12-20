@@ -9,6 +9,7 @@
 | [R-ALPS 肺癌试验的直接比较与阶段](r-alps-stage-comparator-lineage/report-zh.md) | 国内早期报道写联合组较单药组显著提升，原会摘直接比较为P=.1218；安慰剂只在第一阶段。 |
 | [直肠癌侧方淋巴结 MRI 的四格与外验分母](rectal-lateral-node-mri-evidence/report-zh.md) | 19中心两阈值同刊四率，单一四格反推出两段分离的病理阳性率；英文CSCO将4 mm标在腹股沟，SAR标在髂内。 |
 | [皮肤汗孔癌的转移分母与转引](porocarcinoma-denominator-lineage/report-zh.md) | 453例中的110例为24.28%，刊载31%指向350–360的候选分母；另一转引把远处转移或死亡的11%写成内脏转移。 |
+| [慢性髓性白血病首线随机证据与指南数字](cml-firstline-randomization-lineage/report-zh.md) | 两版指南的Sokal指数括号与公开统计方案不同；IRIS十年终点换列，ENESTchina正式随机134／133，指南印282／283。 |
 
 ## 证据边界
 
