@@ -1,0 +1,491 @@
+{
+  "He_2019_published_one_decimal_percentage_grid": {
+    "Clopper_Pearson_95percent_examples": {
+      "(18, 28)": [
+        44.06503127466665,
+        81.35933399995545
+      ],
+      "(21, 28)": [
+        55.12845484713915,
+        89.30920081707734
+      ],
+      "(22, 28)": [
+        59.04689734941717,
+        91.70393876123615
+      ],
+      "(6, 7)": [
+        42.12768029568048,
+        99.63897031380995
+      ],
+      "(7, 12)": [
+        27.66696856821058,
+        84.83477701915699
+      ],
+      "(7, 8)": [
+        47.34903291247934,
+        99.68402764687481
+      ]
+    },
+    "accuracy_on_n28": {
+      "CNN": {
+        "CI_only_candidates": [
+          [
+            21,
+            28
+          ]
+        ],
+        "point_and_CI_candidates": [],
+        "point_only_candidates": [],
+        "printed_CI_percent": [
+          55.1,
+          89.3
+        ],
+        "printed_percent": 75.5
+      },
+      "CNN_plus_regression": {
+        "CI_only_candidates": [
+          [
+            22,
+            28
+          ]
+        ],
+        "point_and_CI_candidates": [
+          [
+            22,
+            28
+          ]
+        ],
+        "point_only_candidates": [
+          [
+            22,
+            28
+          ]
+        ],
+        "printed_CI_percent": [
+          59.0,
+          91.7
+        ],
+        "printed_percent": 78.6
+      },
+      "radiologists": {
+        "CI_only_candidates": [
+          [
+            18,
+            28
+          ]
+        ],
+        "point_and_CI_candidates": [
+          [
+            18,
+            28
+          ]
+        ],
+        "point_only_candidates": [
+          [
+            18,
+            28
+          ]
+        ],
+        "printed_CI_percent": [
+          44.1,
+          81.4
+        ],
+        "printed_percent": 64.3
+      }
+    },
+    "n_test_printed": 28,
+    "sensitivity_n1_through_28": {
+      "CNN": {
+        "CI_only_candidates": [
+          [
+            6,
+            7
+          ]
+        ],
+        "point_and_CI_candidates": [
+          [
+            6,
+            7
+          ]
+        ],
+        "point_only_candidates": [
+          [
+            6,
+            7
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            24,
+            28
+          ]
+        ],
+        "printed_CI_percent": [
+          42.1,
+          99.6
+        ],
+        "printed_percent": 85.7
+      },
+      "CNN_plus_regression": {
+        "CI_only_candidates": [
+          [
+            7,
+            8
+          ]
+        ],
+        "point_and_CI_candidates": [
+          [
+            7,
+            8
+          ]
+        ],
+        "point_only_candidates": [
+          [
+            7,
+            8
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            21,
+            24
+          ]
+        ],
+        "printed_CI_percent": [
+          47.3,
+          99.7
+        ],
+        "printed_percent": 87.5
+      },
+      "radiologists": {
+        "CI_only_candidates": [
+          [
+            7,
+            12
+          ]
+        ],
+        "point_and_CI_candidates": [
+          [
+            7,
+            12
+          ]
+        ],
+        "point_only_candidates": [
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            24
+          ]
+        ],
+        "printed_CI_percent": [
+          27.7,
+          84.8
+        ],
+        "printed_percent": 58.3
+      }
+    }
+  },
+  "Wang_Table1_surgery_prose_comparison": {
+    "Table1_3way_Pearson_chi2": 1.1221719457013575,
+    "Table1_3way_Pearson_df2_P": 0.5705890830155205,
+    "discussion_percent_non_total_then_TES": [
+      44,
+      30
+    ],
+    "two_year_TES_recurrence": [
+      6,
+      26
+    ],
+    "two_year_other_two_listed_groups_pooled_recurrence": [
+      11,
+      36
+    ]
+  },
+  "Wang_Table2_position": {
+    "CT_text_vs_table_paravertebral_mass_P": {
+      "Results_prose": 0.539,
+      "Table2": 0.938,
+      "adjacent_bony_septa_Table2": 0.539,
+      "paravertebral_continuity_corrected": 0.937856454575103
+    },
+    "as_printed_analysis": {
+      "Fisher_exact_two_sided_P": 0.1988436820588148,
+      "Pearson_chi2": 2.3445161978356768,
+      "Pearson_two_sided_asymptotic_P": 0.1257245891463686,
+      "continuity_corrected_P": 0.22653199947410152,
+      "continuity_corrected_chi2": 1.462504809847108,
+      "matrix": [
+        [
+          34,
+          15
+        ],
+        [
+          15,
+          2
+        ]
+      ]
+    },
+    "coherent_count_candidate_analysis": {
+      "Fisher_exact_two_sided_P": 0.4850444405138629,
+      "Pearson_chi2": 1.1971106391274458,
+      "Pearson_two_sided_asymptotic_P": 0.27389993410911156,
+      "continuity_corrected_P": 0.4566003273817251,
+      "continuity_corrected_chi2": 0.5542155323667929,
+      "matrix": [
+        [
+          34,
+          11
+        ],
+        [
+          15,
+          2
+        ]
+      ]
+    },
+    "consistent_candidate_arch_count_nonrecurrence": 11,
+    "nonrecurrence_n": 45,
+    "percentage_compatibility_at_fixed_45": [
+      11
+    ],
+    "positive_controls": {
+      "compression_Pearson": {
+        "Fisher_exact_two_sided_P": 0.04083512737981634,
+        "Pearson_chi2": 5.004772301713478,
+        "Pearson_two_sided_asymptotic_P": 0.02527752836261035,
+        "continuity_corrected_P": 0.051539225797325776,
+        "continuity_corrected_chi2": 3.7906631337219574,
+        "matrix": [
+          [
+            22,
+            23
+          ],
+          [
+            3,
+            14
+          ]
+        ]
+      },
+      "expansile_continuity_corrected": {
+        "Fisher_exact_two_sided_P": 0.6621380152645033,
+        "Pearson_chi2": 0.6839419404125286,
+        "Pearson_two_sided_asymptotic_P": 0.4082326270702698,
+        "continuity_corrected_P": 0.7060014697455705,
+        "continuity_corrected_chi2": 0.1423037093625329,
+        "matrix": [
+          [
+            6,
+            39
+          ],
+          [
+            1,
+            16
+          ]
+        ]
+      },
+      "paravertebral_continuity_corrected": {
+        "Fisher_exact_two_sided_P": 1.0,
+        "Pearson_chi2": 0.7807407407407407,
+        "Pearson_two_sided_asymptotic_P": 0.37691469065527206,
+        "continuity_corrected_P": 0.937856454575103,
+        "continuity_corrected_chi2": 0.00607843137254902,
+        "matrix": [
+          [
+            2,
+            43
+          ],
+          [
+            0,
+            17
+          ]
+        ]
+      }
+    },
+    "reported_position_row_sum_nonrecurrence": 49,
+    "reported_test_chi2_P": [
+      0.554,
+      0.274
+    ]
+  },
+  "Wang_Table4_spinal_fracture": {
+    "conditional_events": 17,
+    "conditional_n": 62,
+    "largest_diameter_positive_control": {
+      "OR_at_printed_coefficient": 1.5840739849944818,
+      "OR_envelope": [
+        1.5832821459782354,
+        1.584866220029233
+      ],
+      "P_envelope_from_B_SE": [
+        0.011174626122333898,
+        0.0118087599641084
+      ],
+      "Wald_P_from_printed_statistic": 0.011613101990292357,
+      "log_Wald_interval_at_printed_centers": [
+        1.108809098140726,
+        2.263049964276022
+      ],
+      "max_log_OR_distance_right": 0.3577163970175741,
+      "max_log_wald_SE_from_CI_width_given_endpoint_rounding": 0.1824647714750803,
+      "printed": {
+        "B": 0.46,
+        "CI": [
+          1.108,
+          2.264
+        ],
+        "OR": 1.584,
+        "P": 0.012,
+        "SE": 0.182,
+        "Wald_chi2": 6.369
+      },
+      "printed_OR_overlaps_B_envelope": true,
+      "printed_lower_endpoint_overlaps_wald_envelope": true,
+      "printed_upper_endpoint_overlaps_wald_envelope": true,
+      "wald_chi2_at_printed_B_SE": 6.388117377128368,
+      "wald_chi2_envelope": [
+        6.339358228560707,
+        6.437333515470255
+      ],
+      "wald_lower_endpoint_envelope": [
+        1.107169294381941,
+        1.1104513305763004
+      ],
+      "wald_upper_endpoint_envelope": [
+        2.2597031682910678,
+        2.266401717125896
+      ],
+      "wald_upper_endpoint_if_using_printed_OR_and_lower_endpoint": [
+        2.262040820929184,
+        2.266943792325056
+      ]
+    },
+    "ordinary_one_parameter_95_percent_LR_threshold": 3.8414588206941254,
+    "ordinary_wald_check": {
+      "OR_at_printed_coefficient": 8.06876149303228,
+      "OR_envelope": [
+        8.064728120712871,
+        8.072796882542104
+      ],
+      "P_envelope_from_B_SE": [
+        0.01569864290160423,
+        0.01586960583361266
+      ],
+      "Wald_P_from_printed_statistic": 0.01578201470806173,
+      "log_Wald_interval_at_printed_centers": [
+        1.4808720739124603,
+        43.96390017635588
+      ],
+      "max_log_OR_distance_right": 0.30975018035715945,
+      "max_log_wald_SE_from_CI_width_given_endpoint_rounding": 0.5117016310681479,
+      "printed": {
+        "B": 2.088,
+        "CI": [
+          1.481,
+          11.003
+        ],
+        "OR": 8.073,
+        "P": 0.016,
+        "SE": 0.865,
+        "Wald_chi2": 5.827
+      },
+      "printed_OR_overlaps_B_envelope": true,
+      "printed_lower_endpoint_overlaps_wald_envelope": true,
+      "printed_upper_endpoint_overlaps_wald_envelope": false,
+      "wald_chi2_at_printed_B_SE": 5.826782050853688,
+      "wald_chi2_envelope": [
+        5.817264675384576,
+        5.836318228056684
+      ],
+      "wald_lower_endpoint_envelope": [
+        1.4786820309220545,
+        1.4830653605267148
+      ],
+      "wald_upper_endpoint_envelope": [
+        43.898882520132716,
+        44.02901412878018
+      ],
+      "wald_upper_endpoint_if_using_printed_OR_and_lower_endpoint": [
+        43.9859981437732,
+        44.026614150624795
+      ]
+    },
+    "unit_binary_logistic_event_bound_min_model_based_SE": 0.5693707109923619,
+    "unit_binary_logistic_min_95_profile_LR_upper_OR_endpoint": 21.84836135336197,
+    "unit_binary_logistic_upper_printed_CI_endpoint_profile_LR_max": 0.37178755014625964
+  },
+  "spinal_public_correlation_of_cohorts": {
+    "at_least_2022_not_matchable_to_2021_in_TES_class": 54,
+    "consensus_threshold_aggregate_controls": {
+      "compatible_matrices": {
+        "4_2_cm_single_threshold": [
+          16,
+          26,
+          1,
+          19
+        ],
+        "combined_CT_predictors": [
+          8,
+          1,
+          9,
+          44
+        ]
+      },
+      "matrix_order": [
+        "TP",
+        "FP",
+        "FN",
+        "TN"
+      ],
+      "metric_order": [
+        "sensitivity",
+        "specificity",
+        "accuracy",
+        "PPV"
+      ],
+      "replayed_metrics": {
+        "4_2_cm_single_threshold": [
+          0.9411764705882353,
+          0.4222222222222222,
+          0.5645161290322581,
+          0.38095238095238093
+        ],
+        "combined_CT_predictors": [
+          0.47058823529411764,
+          0.9777777777777777,
+          0.8387096774193549,
+          0.8888888888888888
+        ]
+      }
+    },
+    "if_same_TES_classification_overlap_upper_bound_between_2021_and_2022": 26,
+    "overlap_signals_in_both_Wang_2021": {
+      "n": 62,
+      "no_recurrence": 45,
+      "recurrence": 17,
+      "reported_mean_followup_months": [
+        73.66,
+        73.7
+      ],
+      "surgery_recurrence_in_same_order": [
+        6,
+        5,
+        6
+      ],
+      "surgery_total_in_TES_piecemeal_other_or_curettage_order": [
+        26,
+        20,
+        16
+      ]
+    }
+  }
+}
