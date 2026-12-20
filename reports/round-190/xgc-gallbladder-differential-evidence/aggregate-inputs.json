@@ -1,0 +1,289 @@
+{
+  "scope": "公开人体临床合计；不同队列、阈值及阳性类别分别记录",
+  "zhejiang_dual_center_2024": {
+    "pmcid": "PMC10927717",
+    "period": "2011-01 to 2022-01",
+    "train": {
+      "XGC": 93,
+      "GBC": 197
+    },
+    "external": {
+      "XGC": 40,
+      "GBC": 106
+    },
+    "source_n_total": 436,
+    "clinical_training_withdrawal": {
+      "XGC_initial": 109,
+      "XGC_exclusions": [
+        16
+      ],
+      "GBC_initial": 229,
+      "GBC_exclusions": [
+        14,
+        16,
+        2
+      ]
+    },
+    "general_rates_order": [
+      "accuracy",
+      "sensitivity",
+      "specificity",
+      "npv",
+      "ppv"
+    ],
+    "rate_scale": 1000,
+    "unqualified_performance_rates": [
+      872,
+      763,
+      924,
+      826,
+      892
+    ],
+    "unqualified_auc": 0.936,
+    "optimal_cutoff": 0.65,
+    "optimal_sensitivity_specificity": [
+      888,
+      860
+    ],
+    "training_postoperative_pathology_caption_gbc": 193,
+    "display_statement_outcome": "XGC",
+    "display_caption_outcome": "GBC",
+    "aggregate_diagnostic_discussion": {
+      "XGC": [
+        77,
+        93,
+        78.2
+      ],
+      "GBC": [
+        157,
+        197,
+        78.2
+      ],
+      "comprehensive_total": [
+        234,
+        290,
+        80.7
+      ],
+      "enhanced_CT": [
+        161,
+        206,
+        78.2
+      ],
+      "enhanced_MRI": [
+        29,
+        33,
+        87.9
+      ]
+    },
+    "table4_mv": {
+      "GGT": [
+        0.27,
+        0.09,
+        0.82,
+        0.004
+      ],
+      "CEA": [
+        4.05,
+        1.31,
+        12.46,
+        0.004
+      ]
+    }
+  },
+  "zhejiang_single_2023": {
+    "doi": "10.11569/wcjd.v31.i20.863",
+    "period": "2011-01 to 2022-09",
+    "method_XGC": 67,
+    "results_first_sentence_XGC": 69,
+    "GBC": 139,
+    "tabulated_n": 206,
+    "table1_age": {
+      "XGC": {
+        "n": 67,
+        "mean": 63.7,
+        "sample_sd": 15.3
+      },
+      "GBC": {
+        "n": 139,
+        "mean": 65.7,
+        "sample_sd": 11
+      },
+      "all": {
+        "mean": 65,
+        "sample_sd": 12.56
+      }
+    },
+    "prose_2_1_age": {
+      "XGC": {
+        "mean": 65.7,
+        "sample_sd": 11
+      },
+      "GBC": {
+        "mean": 63.7,
+        "sample_sd": 15.3
+      }
+    },
+    "table1_women": {
+      "total_count": 117,
+      "total_published_percent": 57.8,
+      "XGC_count": 24,
+      "GBC_count": 93
+    },
+    "frequency_for_odds": {
+      "sex_female": {
+        "XGC": 24,
+        "GBC": 93
+      },
+      "ggt_high": {
+        "XGC": 62,
+        "GBC": 90
+      },
+      "cea_high": {
+        "XGC": 15,
+        "GBC": 70
+      },
+      "wall_thick": {
+        "XGC": 15,
+        "GBC": 94
+      },
+      "wall_focal": {
+        "XGC": 25,
+        "GBC": 88
+      },
+      "gallstone": {
+        "XGC": 58,
+        "GBC": 63
+      },
+      "retroperitoneal_nodes": {
+        "XGC": 2,
+        "GBC": 32
+      }
+    },
+    "table4_OR_values": {
+      "sex_female": {
+        "unadjusted": 3.62,
+        "adj_point_low_high_decimal_strings": [
+          "4.54",
+          "1.95",
+          "10.58"
+        ],
+        "adj_P": "<0.001"
+      },
+      "ggt_high": {
+        "unadjusted": 0.15,
+        "adj_point_low_high_decimal_strings": [
+          "0.21",
+          "0.07",
+          "0.65"
+        ],
+        "adj_P": "0.007"
+      },
+      "cea_high": {
+        "unadjusted": 3.52,
+        "adj_point_low_high_decimal_strings": [
+          "4.42",
+          "1.83",
+          "10.65"
+        ],
+        "adj_P": "0.001"
+      },
+      "wall_thick": {
+        "unadjusted": 7.24,
+        "adj_point_low_high_decimal_strings": [
+          "3.70",
+          "1.58",
+          "8.68"
+        ],
+        "adj_P": "0.003"
+      },
+      "wall_pattern_unspecified": {
+        "unadjusted": 0.3,
+        "adj_point_low_high_decimal_strings": [
+          "0.40",
+          "0.18",
+          "0.90"
+        ],
+        "adj_P": "0.027"
+      },
+      "gallstone": {
+        "unadjusted": 0.13,
+        "adj_point_low_high_decimal_strings": [
+          "0.16",
+          "0.06",
+          "0.44"
+        ],
+        "adj_P": "<0.001"
+      },
+      "retroperitoneal_nodes": {
+        "unadjusted": 9.72,
+        "adj_point_low_high_decimal_strings": [
+          "5.91",
+          "1.04",
+          "33.6"
+        ],
+        "adj_P": "<0.001"
+      }
+    },
+    "reference_15_CEA_P": 0.007
+  },
+  "shanghai_bo_2019": {
+    "doi": "10.21037/atm.2019.11.35",
+    "initial_people": 245,
+    "excluded_incomplete_imaging": 27,
+    "final_XGC": 109,
+    "final_GBC": 109,
+    "modalities_methods_XGC_GBC": {
+      "US": [
+        50,
+        58
+      ],
+      "CEUS": [
+        20,
+        38
+      ],
+      "CT": [
+        30,
+        51
+      ],
+      "MRI": [
+        45,
+        38
+      ],
+      "PET_CT": [
+        21,
+        30
+      ]
+    },
+    "modalities_per_patient_results": {
+      "1": 75,
+      "2": 58,
+      "3": 45,
+      "4": 21,
+      "5": 19
+    },
+    "single_CEUS_se_sp_ppv_npv_pct": [
+      90,
+      93,
+      86,
+      94
+    ],
+    "US_plus_CEUS_abstract_as_labeled": {
+      "se": 91,
+      "sp": 90,
+      "ppv": 85,
+      "npv": 94
+    },
+    "US_plus_CEUS_results_as_labeled": {
+      "se": 91,
+      "sp": 90,
+      "ppv": 94,
+      "npv": 85
+    }
+  },
+  "xiaocite": {
+    "doi": "10.1002/cam4.4442",
+    "XGC": 90,
+    "GBC": 150,
+    "CEA_P": 0.007
+  }
+}

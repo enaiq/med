@@ -1,0 +1,278 @@
+{
+  "matrix_order": [
+    "TP",
+    "FN",
+    "FP",
+    "TN"
+  ],
+  "shanghai_bo_2019": {
+    "abstract_with_ppv_npv_labeled": {
+      "npv": 94,
+      "ppv": 85,
+      "se": 91,
+      "sp": 90
+    },
+    "difference": 124,
+    "method_ceus_pathology_split_compatible_matrices": {
+      "GBC": [],
+      "XGC": []
+    },
+    "method_counts_by_modality": {
+      "CEUS": 58,
+      "CT": 81,
+      "MRI": 83,
+      "PET_CT": 51,
+      "US": 108
+    },
+    "minimum_single_ceus_common_matrix": {
+      "matrices": [
+        {
+          "rates_percent": {
+            "accuracy": 91.517857142857,
+            "npv": 94.444444444444,
+            "ppv": 86.25,
+            "sensitivity": 89.61038961039,
+            "specificity": 92.517006802721
+          },
+          "tp_fn_fp_tn": [
+            69,
+            8,
+            11,
+            136
+          ]
+        }
+      ],
+      "n": 224
+    },
+    "patients_from_distribution": 218,
+    "person_modalities_from_group_distribution": 505,
+    "person_modalities_from_method_marginals": 381,
+    "results_with_ppv_npv_labeled": {
+      "npv": 85,
+      "ppv": 94,
+      "se": 91,
+      "sp": 90
+    }
+  },
+  "source_citation_check_xiao": true,
+  "zhejiang_dual_center_2024": {
+    "discussion_subgroups_and_ct": {
+      "GBC": {
+        "computed_percent": 79.695431472081,
+        "printed_percent": 78.2
+      },
+      "XGC": {
+        "computed_percent": 82.795698924731,
+        "printed_percent": 78.2
+      },
+      "comprehensive_total": {
+        "computed_percent": 80.689655172414,
+        "printed_percent": 80.7
+      },
+      "enhanced_CT": {
+        "computed_percent": 78.155339805825,
+        "printed_percent": 78.2
+      },
+      "enhanced_MRI": {
+        "computed_percent": 87.878787878788,
+        "printed_percent": 87.9
+      }
+    },
+    "external_n": 146,
+    "general_rates_reconstruction_XGC_positive_percent": {
+      "accuracy": 87.241379310345,
+      "npv": 89.21568627451,
+      "ppv": 82.558139534884,
+      "sensitivity": 76.344086021505,
+      "specificity": 92.38578680203
+    },
+    "optimal_cutoff_reconstruction_GBC_positive_percent": {
+      "accuracy": 87.931034482759,
+      "npv": 78.43137254902,
+      "ppv": 93.085106382979,
+      "sensitivity": 88.832487309645,
+      "specificity": 86.021505376344
+    },
+    "rates_rank_and_classes": {
+      "GBC": {
+        "accuracy_se_sp_matrices": [],
+        "all_five_matrices": [],
+        "optimal_cutoff_se_sp_matrices": [
+          [
+            175,
+            22,
+            13,
+            80
+          ]
+        ]
+      },
+      "XGC": {
+        "accuracy_se_sp_matrices": [
+          [
+            71,
+            22,
+            15,
+            182
+          ]
+        ],
+        "all_five_matrices": [],
+        "optimal_cutoff_se_sp_matrices": []
+      }
+    },
+    "results_training_count_from_exclusions": [
+      93,
+      197
+    ],
+    "same_general_rates_reconstruction_GBC_positive_percent": {
+      "accuracy": 87.241379310345,
+      "npv": 82.558139534884,
+      "ppv": 89.21568627451,
+      "sensitivity": 92.38578680203,
+      "specificity": 76.344086021505
+    }
+  },
+  "zhejiang_single_2023": {
+    "age_reversal": {
+      "prose_section_2_1": {
+        "mean_input_rounding_bounds": [
+          64.300485436893,
+          64.400485436893
+        ],
+        "pooled_mean_and_sample_sd": [
+          64.350485436893,
+          14.05064965974
+        ],
+        "sd_input_rounding_bounds": [
+          13.998326301294,
+          14.103111667371
+        ]
+      },
+      "table1": {
+        "mean_input_rounding_bounds": [
+          64.999514563107,
+          65.099514563107
+        ],
+        "pooled_mean_and_sample_sd": [
+          65.049514563107,
+          12.557919462499
+        ],
+        "sd_input_rounding_bounds": [
+          12.505388798178,
+          12.610603462085
+        ]
+      }
+    },
+    "simple_gbc_odds_ratios": {
+      "cea_high": {
+        "reverse": 0.284340659341,
+        "value": 3.51690821256
+      },
+      "gallstone": {
+        "reverse": 7.774250440917,
+        "value": 0.128629764065
+      },
+      "ggt_high": {
+        "reverse": 6.751111111111,
+        "value": 0.148123765635
+      },
+      "retroperitoneal_nodes": {
+        "reverse": 0.102884615385,
+        "value": 9.719626168224
+      },
+      "sex_female": {
+        "reverse": 0.276069017254,
+        "value": 3.622282608696
+      },
+      "wall_focal": {
+        "reverse": 0.344967532468,
+        "value": 2.898823529412
+      },
+      "wall_thick": {
+        "reverse": 0.138093289689,
+        "value": 7.241481481481
+      }
+    },
+    "standard_log_wald_condition": {
+      "cea_high": {
+        "ci_geometric_center": 4.414691382192,
+        "compatible_within_outer_rounding_interval": true,
+        "outer_p_interval_from_rounding": [
+          0.000912577765,
+          0.000969896476
+        ],
+        "p_at_printed_point": 0.000940857278,
+        "printed_P": "0.001",
+        "se_inferred_from_reported_width": 0.449305175808
+      },
+      "gallstone": {
+        "ci_geometric_center": 0.162480768093,
+        "compatible_within_outer_rounding_interval": true,
+        "outer_p_interval_from_rounding": [
+          0.000120849285,
+          0.000729590659
+        ],
+        "p_at_printed_point": 0.000311624533,
+        "printed_P": "<0.001",
+        "se_inferred_from_reported_width": 0.508282341004
+      },
+      "ggt_high": {
+        "ci_geometric_center": 0.213307290077,
+        "compatible_within_outer_rounding_interval": true,
+        "outer_p_interval_from_rounding": [
+          0.003889629876,
+          0.00910427617
+        ],
+        "p_at_printed_point": 0.00604730905,
+        "printed_P": "0.007",
+        "se_inferred_from_reported_width": 0.568499507751
+      },
+      "retroperitoneal_nodes": {
+        "ci_geometric_center": 5.911345024612,
+        "compatible_within_outer_rounding_interval": false,
+        "outer_p_interval_from_rounding": [
+          0.044586758472,
+          0.045569077994
+        ],
+        "p_at_printed_point": 0.045075863033,
+        "printed_P": "<0.001",
+        "se_inferred_from_reported_width": 0.88657377922
+      },
+      "sex_female": {
+        "ci_geometric_center": 4.54213606137,
+        "compatible_within_outer_rounding_interval": true,
+        "outer_p_interval_from_rounding": [
+          0.000438579087,
+          0.000468742423
+        ],
+        "p_at_printed_point": 0.000453440205,
+        "printed_P": "<0.001",
+        "se_inferred_from_reported_width": 0.431420186084
+      },
+      "wall_pattern_unspecified": {
+        "ci_geometric_center": 0.40249223595,
+        "compatible_within_outer_rounding_interval": true,
+        "outer_p_interval_from_rounding": [
+          0.020907099079,
+          0.031061379448
+        ],
+        "p_at_printed_point": 0.025634342011,
+        "printed_P": "0.027",
+        "se_inferred_from_reported_width": 0.410578440504
+      },
+      "wall_thick": {
+        "ci_geometric_center": 3.703295829393,
+        "compatible_within_outer_rounding_interval": true,
+        "outer_p_interval_from_rounding": [
+          0.002526352538,
+          0.002693348765
+        ],
+        "p_at_printed_point": 0.002608720956,
+        "printed_P": "0.003",
+        "se_inferred_from_reported_width": 0.434598976071
+      }
+    },
+    "total_computed_from_methods": 206,
+    "total_computed_from_results_first_sentence": 208,
+    "women_total_computed_percent": 56.796116504854
+  }
+}

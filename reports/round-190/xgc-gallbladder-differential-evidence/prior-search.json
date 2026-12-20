@@ -1,0 +1,53 @@
+{
+  "checked_utc_date": "2026-12-20",
+  "fixed_repository": {
+    "name": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "571723d3adafd2c7b42530d9cd69e1d4d9a38fafffec3996c08a657f29f7d01a",
+    "tree_size": 8630,
+    "truncated": false,
+    "actual_neighbor_reports_read": [
+      {
+        "path": "reports/round-35/gallbladder-polyp-lineage/report-zh.md",
+        "scope": "多中心息肉、肿瘤性分类与指南阈值；既有 POLYP/759/2272 及相关独立686人，不作新证"
+      },
+      {
+        "path": "reports/round-102/gallbladder-ultrasound/report-zh.md",
+        "scope": "胆囊影像多分类，GBCHV/GBCU/上海 CT 多折分区；不同母题"
+      },
+      {
+        "path": "reports/round-173/gallbladder-model-validation-margins/report-zh.md",
+        "scope": "胆囊癌术前淋巴结与术后预后、复发模型；不同目标"
+      },
+      {
+        "path": "reports/round-137/biliary-fish-brushing-evidence/report-zh.md",
+        "scope": "胆管狭窄、PSC、刷检与活检；不同目标"
+      },
+      {
+        "path": "reports/round-143/gallbladder-squamous-source-lineage/report-zh.md",
+        "scope": "胆囊鳞癌/腺鳞癌治疗与生存；不同病理裁定问题"
+      }
+    ],
+    "exact_scope": "本轮复算的正类五率、2023正文/表格年龄与人数、Bo模态之和均为这些近邻以外的正式原件与字段。"
+  },
+  "bounded_public_precedent_check": {
+    "checked": [
+      "出版商更正、勘误、撤稿",
+      "PubPeer",
+      "Blacklight",
+      "Metascience Observatory",
+      "Evidence Guide",
+      "Retraction Watch"
+    ],
+    "queries": [
+      "\"PMC10927717\" site:pubpeer.com OR site:blacklight.ai OR site:metascience.org OR site:retractionwatch.com",
+      "\"PMC10927717\" \"87.2%\" correction OR erratum OR corrigendum OR retraction",
+      "\"10.21037/atm.2019.11.35\" OR \"10.11569/wcjd.v31.i20.863\" site:pubpeer.com OR site:blacklight.ai OR site:metascience.org OR site:retractionwatch.com",
+      "\"xanthogranulomatous cholecystitis\" \"diagnostic accuracy\" \"Bo\" \"Fu\" Blacklight \"Metascience Observatory\" OR \"Evidence Guide\"",
+      "\"10.21037/atm.2019.11.35\" correction erratum corrigendum retraction \"90%\" OR \"94%\"",
+      "\"10.11569/wcjd.v31.i20.863\" \"5.91\" 勘误 更正 PubPeer Blacklight"
+    ],
+    "result": "查询可见原刊和若干转载；未见对上述精确字段的公开先行逐格复算或更正。覆盖限检索日及公开索引，不保证全集。"
+  },
+  "access_handling": "本包采用已正常可见的正式原刊与作者摘要。另有正文直开失败的上海交大候选，未进入证据，不访问等价路径；后遇验证门的材料只保留此前公开、经独立核验的条目。"
+}
