@@ -9,6 +9,7 @@
 | [中文 AD8：筛查积分与诊断分母](ad8-score-and-diagnostic-denominators/report-zh.md) | 总分频数与八项肯定数跨表相差；筛阳率与临床诊断分母分别核验。 |
 | [心脏血管肉瘤：公开事件信息与引文](cardiac-angiosarcoma-cox-source-lineage/report-zh.md) | 21例队列的二元 Cox 区间在普通模型下需要至少23个事件；6月中位数原指全部心脏肉瘤。 |
 | [膀胱癌围手术期：EV‑303、EV‑304与前驱试验](ev303-ev304-mibc-evidence-lineage/report-zh.md) | EV‑304 两项比例属高级别全因事件；另核登记三臂、两臂分析与已知勘误的后续传播。 |
+| [初诊胶质母细胞瘤：后续用药与分析分母](frontline-gbm-bevacizumab-estimand-lineage/report-zh.md) | 两个‘48%’分别来自不同的选择后人群；安全归因和预设显著性另核。 |
 
 ## 证据边界
 
