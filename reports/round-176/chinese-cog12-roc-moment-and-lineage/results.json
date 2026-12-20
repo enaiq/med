@@ -1,0 +1,214 @@
+{
+  "published_total_n": [
+    513,
+    148
+  ],
+  "n_xuzhou": 87,
+  "score_fields": [
+    {
+      "measure": "means",
+      "group": "control",
+      "abstract": "2.6",
+      "body": "2.6",
+      "abs_gap": 0,
+      "overlap": true
+    },
+    {
+      "measure": "means",
+      "group": "MCI",
+      "abstract": "9.1",
+      "body": "10.6",
+      "abs_gap": 1.5,
+      "overlap": false
+    },
+    {
+      "measure": "means",
+      "group": "AD",
+      "abstract": "22.5",
+      "body": "23.7",
+      "abs_gap": 1.2,
+      "overlap": false
+    },
+    {
+      "measure": "sample_sds",
+      "group": "control",
+      "abstract": "1.4",
+      "body": "1.2",
+      "abs_gap": 0.2,
+      "overlap": false
+    },
+    {
+      "measure": "sample_sds",
+      "group": "MCI",
+      "abstract": "4.2",
+      "body": "2.3",
+      "abs_gap": 1.9,
+      "overlap": false
+    },
+    {
+      "measure": "sample_sds",
+      "group": "AD",
+      "abstract": "7.2",
+      "body": "6.8",
+      "abs_gap": 0.4,
+      "overlap": false
+    }
+  ],
+  "concurrent_correlation_printed_abstract_then_main": [
+    [
+      "ROSA",
+      "-0.844",
+      "-0.676"
+    ],
+    [
+      "MoCA",
+      "-0.897",
+      "-0.569"
+    ],
+    [
+      "MMSE",
+      "-0.881",
+      "-0.578"
+    ]
+  ],
+  "threshold_nominal_grid": [
+    {
+      "location": "abstract",
+      "printed": {
+        "sensitivity_pct": "76.5",
+        "specificity_pct": "90.2",
+        "auc": "0.875"
+      },
+      "sensitivity_at_29": [],
+      "specificity_at_31": [],
+      "sensitivity_at_most_29": [
+        {
+          "numerator": 13,
+          "denominator": 17
+        }
+      ],
+      "specificity_at_most_31": [],
+      "first_sensitivity_denominator": 17,
+      "first_specificity_denominator": 41
+    },
+    {
+      "location": "main",
+      "printed": {
+        "sensitivity_pct": "73.5",
+        "specificity_pct": "88.7",
+        "auc": "0.885"
+      },
+      "sensitivity_at_29": [],
+      "specificity_at_31": [],
+      "sensitivity_at_most_29": [],
+      "specificity_at_most_31": [],
+      "first_sensitivity_denominator": 34,
+      "first_specificity_denominator": 53
+    }
+  ],
+  "threshold_moment_bounds": [
+    {
+      "rule": "integer_ge_6",
+      "MCI_false_negative": {
+        "n": 29,
+        "distance": 5.55,
+        "max_empirical_fraction": 0.147561438,
+        "max_error_n": 4,
+        "min_success": 0.862068966
+      },
+      "AD_false_negative": {
+        "n": 27,
+        "distance": 18.65,
+        "max_empirical_fraction": 0.114971527,
+        "max_error_n": 3,
+        "min_success": 0.888888889
+      },
+      "control_false_positive": {
+        "n": 31,
+        "distance": 3.35,
+        "max_empirical_fraction": 0.118739274,
+        "max_error_n": 3,
+        "min_success": 0.903225806
+      }
+    },
+    {
+      "rule": "score_le_6_can_be_negative",
+      "MCI_false_negative": {
+        "n": 29,
+        "distance": 4.55,
+        "max_empirical_fraction": 0.204807269,
+        "max_error_n": 5,
+        "min_success": 0.827586207
+      },
+      "AD_false_negative": {
+        "n": 27,
+        "distance": 17.65,
+        "max_empirical_fraction": 0.126671507,
+        "max_error_n": 3,
+        "min_success": 0.888888889
+      },
+      "control_false_positive": {
+        "n": 31,
+        "distance": 3.35,
+        "max_empirical_fraction": 0.118739274,
+        "max_error_n": 3,
+        "min_success": 0.903225806
+      }
+    }
+  ],
+  "empirical_auc_moment_bounds": [
+    {
+      "positive": "MCI",
+      "negative": "control",
+      "auc_lower_continuous": 0.901173227,
+      "auc_lower_integer_ties_half": 0.910819998,
+      "variance_max": 6.84416574,
+      "mean_gap_min": 7.9
+    },
+    {
+      "positive": "MCI+AD",
+      "negative": "control",
+      "auc_lower_continuous": 0.902656903
+    },
+    {
+      "positive": "MCI",
+      "negative": "control+AD",
+      "auc_upper_continuous": 0.641610801
+    }
+  ],
+  "internal_matching_checks": {
+    "body_and_discussion_same_rates": true,
+    "ordinary_anova_both_versions": [
+      {
+        "location": "abstract",
+        "df": [
+          2,
+          84
+        ],
+        "F": 129.554200359,
+        "p": 2.1459186e-26
+      },
+      {
+        "location": "main",
+        "df": [
+          2,
+          84
+        ],
+        "F": 195.571144506,
+        "p": 2.4724939e-32
+      }
+    ],
+    "source2014_example_empirical_specificity": [
+      {
+        "numerator": 301,
+        "denominator": 365
+      }
+    ]
+  },
+  "conditions": [
+    "Each diagnostic rate uses one equal-weight classification and nearest tenth of percentage displayed.",
+    "Moment bounds assume Table 2 is mean and standard deviation from the same complete score samples; pass the more conservative rounding endpoints into the bound.",
+    "AUC treats every case-control pair with equal weight, counting ties as 1/2; high scores are positive.",
+    "No person-level data used."
+  ]
+}

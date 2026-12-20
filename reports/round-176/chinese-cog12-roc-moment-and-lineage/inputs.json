@@ -1,0 +1,99 @@
+{
+  "round": 176,
+  "audit": "COG-12 aggregate comparisons only",
+  "source2014": {
+    "source": "A",
+    "group_counts": {
+      "AD": 148,
+      "community_control": 365
+    },
+    "reported_total_in_later_review": 148,
+    "retest_n": 100,
+    "threshold_normal_vs_mild_AD": 6,
+    "reported_specificity_pct": "82.5",
+    "reported_roc_auc": "0.902"
+  },
+  "xuzhou2020": {
+    "source": "B",
+    "groups": [
+      {
+        "key": "control",
+        "n": 31
+      },
+      {
+        "key": "MCI",
+        "n": 29
+      },
+      {
+        "key": "AD",
+        "n": 27
+      }
+    ],
+    "threshold": 6,
+    "abstract": {
+      "positive_group": "MCI",
+      "threshold_role": "≥",
+      "means": [
+        "2.6",
+        "9.1",
+        "22.5"
+      ],
+      "sample_sds": [
+        "1.4",
+        "4.2",
+        "7.2"
+      ],
+      "roc": {
+        "sensitivity_pct": "76.5",
+        "specificity_pct": "90.2",
+        "auc": "0.875"
+      },
+      "concurrent_by_test": {
+        "ROSA": "-0.844",
+        "MoCA": "-0.897",
+        "MMSE": "-0.881"
+      }
+    },
+    "main": {
+      "positive_group": "MCI",
+      "threshold_role": "cutoff",
+      "means": [
+        "2.6",
+        "10.6",
+        "23.7"
+      ],
+      "sample_sds": [
+        "1.2",
+        "2.3",
+        "6.8"
+      ],
+      "roc": {
+        "sensitivity_pct": "73.5",
+        "specificity_pct": "88.7",
+        "auc": "0.885"
+      },
+      "pearson_by_test": {
+        "ROSA": "-0.676",
+        "MoCA": "-0.569",
+        "MMSE": "-0.578"
+      }
+    },
+    "discussion": {
+      "roc": {
+        "sensitivity_pct": "73.5",
+        "specificity_pct": "88.7"
+      }
+    },
+    "cog_total_score_range": [
+      0,
+      48
+    ]
+  },
+  "review": {
+    "source": "C",
+    "ref_label": 40,
+    "page": 416,
+    "header": "Sample Total N",
+    "cog12_value": 148
+  }
+}
