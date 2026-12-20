@@ -1,0 +1,70 @@
+{
+  "checked_utc": "2026-12-20",
+  "repository": {
+    "id": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "2d20951e5fa63c10ede9c6eba6dce683aa5eea3f308adaad4ff67a5e6badaa3f",
+    "recursive_tree_entries": 8179,
+    "scope": "按固定树题名/主题筛选，排除已冻结材料；实读以下最接近的可用索引与报告。",
+    "query_terms": [
+      "myelopathy",
+      "spondyl",
+      "hoffman",
+      "cervic",
+      "spinal-cord",
+      "dcm"
+    ],
+    "closest_read": [
+      {
+        "path": "reports/round-118/dcm-china-agitation-evidence/report-zh.md",
+        "parts": "首栏与分析角色",
+        "result": "该处 DCM 指痴呆照护映射，项目是国内激越与护理证据；不涉及成人颈髓病、孙20210042、同院/外院模型验证字段。"
+      }
+    ],
+    "result": "已筛路径与最邻内容未见本轮同一原刊/字段组合；属于有界去重。"
+  },
+  "visible_checks": [
+    {
+      "service": "Blacklight",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "terms": [
+        "20210042",
+        "898242",
+        "1529545",
+        "1894454"
+      ],
+      "result": "这一个公开结果页面可见文本未命中。"
+    },
+    {
+      "service": "Metascience Observatory",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "terms": [
+        "myelopathy",
+        "20210042",
+        "898242",
+        "1529545",
+        "1894454"
+      ],
+      "result": "公开 Findings 页面可见文本未命中。"
+    },
+    {
+      "service": "通用公开索引：PubPeer、Retraction Watch、Evidence Guide 与期刊更正页",
+      "terms": [
+        "霍夫曼征对颈椎退变性疾病患者临床表现和术后功能恢复的预测价值 + 846.5 + .859 + 勘误/质疑",
+        "10.3389/fpubh.2022.898242 + MCC 46.87 + correction/retraction",
+        "+10.3389/fbioe.2025.1529545 +10.3389/fneur.2026.1894454 + external validation + correction"
+      ],
+      "result": "返回原刊等相关条目；可见结果未定位本轮精确的秩和上界、建模汇总矛盾或综述内部验证措辞差。对受限或未索引内容不作全库声明。"
+    },
+    {
+      "service": "PubMed 文献身份索引",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35712279/",
+        "https://pubmed.ncbi.nlm.nih.gov/40104769/",
+        "https://pubmed.ncbi.nlm.nih.gov/42698584/"
+      ],
+      "result": "分别核对王、周、赵 DOI；原刊正文负责证据。"
+    }
+  ],
+  "notes": "期刊不同入口的可用性与既有冻结相互独立；原本已正常实读文字与聚合可以复核，后来异常路径及时停止。未访问材料不支撑发现。"
+}
