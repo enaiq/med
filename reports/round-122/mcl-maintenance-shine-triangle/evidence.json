@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-20",
+  "repo_baseline": {
+    "branch": "review/med-audits",
+    "sha": "125e3a24ee48db82f746f15d00f912d4f80f2a6aa64e9b49293b0b4d97b8ea33",
+    "paths": 5653,
+    "truncated": false,
+    "actually_reviewed_prior": "reports/round-89/mcl-ibrutinib-km-precision/REPORT.md (10.1002/cac2.12150, Korea relapsed/refractory 88)"
+  },
+  "sources": {
+    "yang_cn": {
+      "doi": "10.3760/cma.j.cn121090-20240118-00032",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn121090-20240118-00032",
+      "archive": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11388122/",
+      "locators": [
+        "p.660–661 bilingual abstracts, Methods §§1,2,4,5",
+        "p.662 Table 1 and Results §§1–3",
+        "p.663 Table 2 and Discussion refs[16],[21],[22],[23]"
+      ]
+    },
+    "yang_earlier": {
+      "doi": "10.1002/cam4.6009",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10315753/",
+      "locators": [
+        "Methods §2.1",
+        "Results §§3.2–3.3",
+        "Figure 4 and its preceding results paragraph"
+      ]
+    },
+    "shine_ne_jm": {
+      "doi": "10.1056/NEJMoa2201817",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2201817",
+      "locators": [
+        "Abstract",
+        "Statistical Analysis, Figure 1A",
+        "Table 2; Adverse Events"
+      ]
+    },
+    "shine_reg": {
+      "nct": "NCT01776840",
+      "url": "https://clinicaltrials.gov/study/NCT01776840?tab=results",
+      "locators": [
+        "Outcome Measures → PFS → Statistical Analysis 1, pValue",
+        "Study Design; Arms and Interventions"
+      ]
+    },
+    "fil": {
+      "doi": "10.1016/S2352-3026(20)30358-6",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352302620303586",
+      "archive": "https://iris.unito.it/handle/2318/1791026",
+      "locators": [
+        "Abstract and Results",
+        "Figure 1—Trial profile, lenalidomide branch"
+      ]
+    },
+    "fil_reg": {
+      "nct": "NCT02354313",
+      "url": "https://clinicaltrials.gov/study/NCT02354313"
+    },
+    "triangle_registry": {
+      "nct": "NCT02858258",
+      "url": "https://clinicaltrials.gov/study/NCT02858258",
+      "last_post": "2017-12-19",
+      "locators": [
+        "Outcome Measures—Primary FFS and Secondary OS/PFS",
+        "Each outcome's timeFrame field"
+      ]
+    },
+    "triangle_eudract": {
+      "id": "2014-001363-12",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2014-001363-12/DE",
+      "locators": [
+        "E.5.1",
+        "E.5.2"
+      ]
+    },
+    "triangle_2024": {
+      "doi": "10.1016/S0140-6736(24)00184-3",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0140673624001843",
+      "locators": [
+        "Methods—Outcomes; Statistical analysis",
+        "Figure 2",
+        "Discussion"
+      ]
+    },
+    "triangle_2026": {
+      "doi": "10.1016/S0140-6736(26)00362-4",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0140673626003624",
+      "locators": [
+        "Methods and Outcomes",
+        "Figures 2 and 4",
+        "Findings"
+      ]
+    },
+    "cn_consensus": {
+      "doi": "10.3760/cma.j.cn121090-20260207-00084",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13416537/",
+      "locators": [
+        "一、老年的定义",
+        "三、初治老年MCL的治疗，BR+BTKi方案，refs[9],[10]"
+      ]
+    },
+    "echo": {
+      "doi": "10.1200/JCO-25-00690",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12225732/",
+      "locators": [
+        "Abstract, Methods, Table 3, Appendix Table A5"
+      ]
+    },
+    "echo_reg": {
+      "nct": "NCT02972840",
+      "url": "https://clinicaltrials.gov/study/NCT02972840"
+    }
+  },
+  "domestic": {
+    "subjects": 693,
+    "maintenance_N": 309,
+    "sites": 19,
+    "from_diagnosis": "1999-04",
+    "last_diagnosis": "2019-12",
+    "followup_cutoff": "2022-01",
+    "arms": [
+      "rituximab",
+      "lenalidomide",
+      "BTKi",
+      "dual"
+    ],
+    "n": [
+      152,
+      43,
+      47,
+      67
+    ],
+    "table1": {
+      "marrow": {
+        "x": [
+          68,
+          17,
+          22,
+          37
+        ],
+        "body_total": 138,
+        "last_print_percent": 46.2,
+        "printed_p": 0.893
+      },
+      "age_ge65": {
+        "x": [
+          39,
+          12,
+          17,
+          21
+        ],
+        "printed_p": 0.531
+      },
+      "gi": {
+        "x": [
+          41,
+          9,
+          13,
+          16
+        ],
+        "printed_p": 0.837
+      },
+      "high_dose_cytarabine": {
+        "x": [
+          68,
+          13,
+          13,
+          22
+        ],
+        "printed_p": 0.074
+      },
+      "first_line_BTKi": {
+        "x": [
+          15,
+          2,
+          28,
+          30
+        ],
+        "printed_p_upper": 0.001
+      },
+      "before_maintenance_cr_pr_other": [
+        [
+          99,
+          50,
+          3
+        ],
+        [
+          28,
+          13,
+          2
+        ],
+        [
+          21,
+          21,
+          5
+        ],
+        [
+          29,
+          29,
+          9
+        ]
+      ],
+      "b_symptoms": {
+        "x": [
+          45,
+          12,
+          14,
+          21
+        ],
+        "printed_p": 0.985,
+        "criterion": "B symptoms"
+      }
+    },
+    "group_5yr_km_pfs_os_pct": [
+      53.6,
+      82.7
+    ],
+    "group_5yr_os_plus_minus_pp": 3.2,
+    "group_3yr_os_pct_and_pm": [
+      94.2,
+      1.5
+    ],
+    "four_strategy_pfs_os_logrank_p": [
+      0.632,
+      0.313
+    ],
+    "table2": [
+      {
+        "outcome": "PFS",
+        "label": "MIPI中/高危",
+        "hr_ci": [
+          1.548,
+          1.187,
+          2.017
+        ],
+        "p_print": "0.001"
+      },
+      {
+        "outcome": "PFS",
+        "label": "维持治疗前未达完全缓解",
+        "hr_ci": [
+          2.532,
+          1.716,
+          3.738
+        ],
+        "p_print": "<0.001"
+      },
+      {
+        "outcome": "OS",
+        "label": "MIPI中/高危",
+        "hr_ci": [
+          2.545,
+          1.603,
+          4.042
+        ],
+        "p_print": "<0.001"
+      },
+      {
+        "outcome": "OS",
+        "label": "未使用高剂量阿糖胞苷",
+        "hr_ci": [
+          0.365,
+          0.14,
+          0.95
+        ],
+        "p_print": "0.039"
+      },
+      {
+        "outcome": "OS",
+        "label": "治疗线数≥3线",
+        "hr_ci": [
+          1.41,
+          1.093,
+          1.819
+        ],
+        "p_print": "0.008"
+      },
+      {
+        "outcome": "OS",
+        "label": "24个月内疾病进展",
+        "hr_ci": [
+          2.334,
+          1.651,
+          3.3
+        ],
+        "p_print": "<0.001"
+      }
+    ],
+    "abstracts_label_cr": "维持治疗前完全缓解 / achieving complete remission before maintenance treatment",
+    "methods_survival_origin": "首次诊断",
+    "discussion_shine_p": 0.023,
+    "discussion_fil_percent_purpose": "39% 因死亡或疾病进展停用"
+  },
+  "earlier": {
+    "screened_or_collected": 805,
+    "analyzed": 693,
+    "maintenance_stated": 309,
+    "maintenance_listed_n": [
+      151,
+      43,
+      47,
+      67
+    ],
+    "sites": 19,
+    "from_diagnosis": "1999-04",
+    "last_diagnosis": "2019-12",
+    "cohort_followup_cutoff_stated": "2021-06",
+    "all_deaths": 222,
+    "maintenance_five_year_pfs_os_pct": [
+      53.6,
+      82.7
+    ],
+    "four_strategy_pfs_os_logrank_p": [
+      0.52,
+      0.27
+    ]
+  },
+  "shine": {
+    "arm_order": [
+      "ibrutinib+BR strategy",
+      "placebo+BR strategy"
+    ],
+    "min_age": 65,
+    "n_randomized": [
+      261,
+      262
+    ],
+    "n_safety": [
+      259,
+      260
+    ],
+    "median_followup_mo": 84.7,
+    "investigator_pfs_median_mo": [
+      80.6,
+      52.9
+    ],
+    "investigator_pfs_hr_ci": [
+      0.75,
+      0.59,
+      0.96
+    ],
+    "registry_p": 0.011,
+    "journal_p": 0.01,
+    "one_sided_final_boundary_strict": 0.023,
+    "safety_counts": {
+      "any_grade_3_or_4": [
+        211,
+        201
+      ],
+      "atrial_fibrillation_all_grades": [
+        36,
+        17
+      ],
+      "atrial_fibrillation_grade_3_or_4": [
+        10,
+        2
+      ],
+      "pneumonia_all_grades": [
+        87,
+        61
+      ],
+      "pneumonia_grade_3_or_4": [
+        52,
+        37
+      ]
+    }
+  },
+  "fil": {
+    "n_assigned": [
+      104,
+      101
+    ],
+    "not_started": 11,
+    "started": 93,
+    "completed": 52,
+    "ongoing": 2,
+    "flowchart_discontinued": 39,
+    "abstract_discontinued": 41,
+    "reasons": {
+      "adverse_events": 25,
+      "disease_recurrence": 7,
+      "toxic_deaths": 2,
+      "medical_decision": 2,
+      "poor_compliance": 2,
+      "withdrawal": 1
+    },
+    "trial_median_followup_rand_mo": 38,
+    "pfs_3yr_pct": [
+      80,
+      64
+    ],
+    "pfs_stratified_logrank_p": 0.012
+  },
+  "triangle": {
+    "arms": [
+      "A",
+      "A+I",
+      "I"
+    ],
+    "n": [
+      288,
+      292,
+      290
+    ],
+    "published_age_range": [
+      18,
+      65
+    ],
+    "reg_os_literal": "From start of treatment until the date of first documented progression, assessed up to 120 months.",
+    "reg_ffs_origin": "start of treatment",
+    "eu_protocol_ffs_origin": "randomisation",
+    "published_os_origin_and_event": "randomisation to death from any cause",
+    "published_ffs_event": "stable disease at end of induction, progression or death",
+    "early": {
+      "median_followup": 31,
+      "ffs_3yr": [
+        72,
+        88,
+        86
+      ],
+      "contrast_a_plus_i_vs_a_hr": 0.52,
+      "contrast_a_plus_i_vs_a_p": 0.0008,
+      "contrast_a_vs_i_hr": 1.77,
+      "contrast_a_vs_i_one_sided_p": 0.9979,
+      "contrast_a_plus_i_vs_i": "ongoing"
+    },
+    "update": {
+      "median_followup": 54.9,
+      "ffs_4yr": [
+        70,
+        82,
+        81
+      ],
+      "os_4yr": [
+        81,
+        88,
+        90
+      ],
+      "contrast_a_plus_i_vs_i_hr": 0.86,
+      "contrast_a_plus_i_vs_i_one_sided_ci_upper": 1.27,
+      "contrast_a_plus_i_vs_i_one_sided_p": 0.21,
+      "contrast_a_plus_i_vs_a_hr": 0.63,
+      "contrast_a_plus_i_vs_a_p": 0.0026
+    }
+  },
+  "chinese_consensus_and_echo": {
+    "guideline_min_age": 60,
+    "trial_min_age": 65,
+    "efficacy_primary_assessor": "IRC",
+    "pfs_median_mo": [
+      66.4,
+      49.6
+    ],
+    "pfs_hr_ci": [
+      0.73,
+      0.57,
+      0.94
+    ],
+    "pfs_p": 0.016,
+    "arms": [
+      "acalabrutinib+BR",
+      "placebo+BR"
+    ],
+    "safety_n": [
+      297,
+      297
+    ],
+    "grade_ge3_teae": [
+      264,
+      262
+    ],
+    "grade5_teae": [
+      36,
+      30
+    ]
+  }
+}
