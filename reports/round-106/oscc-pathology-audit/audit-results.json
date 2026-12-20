@@ -1,0 +1,701 @@
+{
+  "bray_vs_intro": {
+    "cited": {
+      "all_sites_incidence_death": [
+        19964811,
+        9736779
+      ],
+      "lip_oral_incidence_death": [
+        389485,
+        188230
+      ]
+    },
+    "ratio_printed_approx_over_cited_lip_oral": [
+      51.34985943,
+      53.12649418
+    ]
+  },
+  "sobahi_binary": {
+    "figure6_by_printed_axes": {
+      "acc_macro_ppv_recall_spec_f1_percent": [
+        96.21212121,
+        88.63636364,
+        97.82608696,
+        97.82608696,
+        92.47863248
+      ],
+      "correct": 127,
+      "per_class_ppv_recall_spec_f1_percent": [
+        [
+          77.27272727,
+          100.0,
+          95.65217391,
+          87.17948718
+        ],
+        [
+          100.0,
+          95.65217391,
+          100.0,
+          97.77777778
+        ]
+      ],
+      "predicted_col_counts": [
+        22,
+        110
+      ],
+      "true_row_counts": [
+        17,
+        115
+      ]
+    },
+    "figure6_if_axes_transposed": {
+      "acc_macro_ppv_recall_spec_f1_percent": [
+        96.21212121,
+        97.82608696,
+        88.63636364,
+        88.63636364,
+        92.47863248
+      ],
+      "correct": 127,
+      "per_class_ppv_recall_spec_f1_percent": [
+        [
+          100.0,
+          77.27272727,
+          100.0,
+          87.17948718
+        ],
+        [
+          95.65217391,
+          100.0,
+          77.27272727,
+          97.77777778
+        ]
+      ],
+      "predicted_col_counts": [
+        17,
+        115
+      ],
+      "true_row_counts": [
+        22,
+        110
+      ]
+    },
+    "figure7_reordered_normal_oscc_by_printed_axes": {
+      "acc_macro_ppv_recall_spec_f1_percent": [
+        89.65517241,
+        87.37096774,
+        87.37096774,
+        87.37096774,
+        87.37096774
+      ],
+      "correct": 156,
+      "per_class_ppv_recall_spec_f1_percent": [
+        [
+          82.0,
+          82.0,
+          92.74193548,
+          82.0
+        ],
+        [
+          92.74193548,
+          92.74193548,
+          82.0,
+          92.74193548
+        ]
+      ],
+      "predicted_col_counts": [
+        50,
+        124
+      ],
+      "true_row_counts": [
+        50,
+        124
+      ]
+    },
+    "fixed_n_and_at_least_4_5_matching_matrix_search": {
+      "100x": {
+        "ResNet18": [
+          {
+            "matched_columns_strict_rounding": 5,
+            "matrix_true_rows_normal_oscc": [
+              [
+                16,
+                0
+              ],
+              [
+                6,
+                110
+              ]
+            ],
+            "percent_acc_ppv_recall_spec_f1": [
+              95.45454545,
+              72.72727273,
+              100.0,
+              94.82758621,
+              84.21052632
+            ],
+            "predicted_normal": 22,
+            "true_normal": 16
+          }
+        ],
+        "ResTransNet": [
+          {
+            "matched_columns_strict_rounding": 4,
+            "matrix_true_rows_normal_oscc": [
+              [
+                17,
+                0
+              ],
+              [
+                5,
+                110
+              ]
+            ],
+            "percent_acc_ppv_recall_spec_f1": [
+              96.21212121,
+              77.27272727,
+              100.0,
+              95.65217391,
+              87.17948718
+            ],
+            "predicted_normal": 22,
+            "true_normal": 17
+          }
+        ],
+        "ViT": [
+          {
+            "matched_columns_strict_rounding": 5,
+            "matrix_true_rows_normal_oscc": [
+              [
+                17,
+                9
+              ],
+              [
+                5,
+                101
+              ]
+            ],
+            "percent_acc_ppv_recall_spec_f1": [
+              89.39393939,
+              77.27272727,
+              65.38461538,
+              95.28301887,
+              70.83333333
+            ],
+            "predicted_normal": 22,
+            "true_normal": 26
+          }
+        ]
+      },
+      "400x": {
+        "ResNet18": [
+          {
+            "matched_columns_strict_rounding": 5,
+            "matrix_true_rows_normal_oscc": [
+              [
+                33,
+                7
+              ],
+              [
+                17,
+                117
+              ]
+            ],
+            "percent_acc_ppv_recall_spec_f1": [
+              86.20689655,
+              66.0,
+              82.5,
+              87.31343284,
+              73.33333333
+            ],
+            "predicted_normal": 50,
+            "true_normal": 40
+          }
+        ],
+        "ResTransNet": [
+          {
+            "matched_columns_strict_rounding": 5,
+            "matrix_true_rows_normal_oscc": [
+              [
+                41,
+                9
+              ],
+              [
+                9,
+                115
+              ]
+            ],
+            "percent_acc_ppv_recall_spec_f1": [
+              89.65517241,
+              82.0,
+              82.0,
+              92.74193548,
+              82.0
+            ],
+            "predicted_normal": 50,
+            "true_normal": 50
+          }
+        ],
+        "ViT": [
+          {
+            "matched_columns_strict_rounding": 5,
+            "matrix_true_rows_normal_oscc": [
+              [
+                24,
+                17
+              ],
+              [
+                26,
+                107
+              ]
+            ],
+            "percent_acc_ppv_recall_spec_f1": [
+              75.28735632,
+              48.0,
+              58.53658537,
+              80.45112782,
+              52.74725275
+            ],
+            "predicted_normal": 50,
+            "true_normal": 41
+          }
+        ]
+      }
+    },
+    "rahman_n_raw_quarter": [
+      132.0,
+      174.0
+    ],
+    "rahman_normal_raw_quarter": [
+      22.25,
+      50.25
+    ]
+  },
+  "sobahi_mcnemar": {
+    "b_minus_c": 6,
+    "b_plus_c": 78,
+    "compatibility_named_single_runs_or_distinct_poolings": {
+      "100": {
+        "correct_difference": 1,
+        "correct_res_net": 126,
+        "correct_res_trans": 127,
+        "discordant_upper_bound": 11,
+        "fits_printed_pair": false,
+        "n": 132
+      },
+      "100+400": {
+        "correct_difference": 7,
+        "correct_res_net": 276,
+        "correct_res_trans": 283,
+        "discordant_upper_bound": 53,
+        "fits_printed_pair": false,
+        "n": 306
+      },
+      "100+400+p_ndb_ufes": {
+        "correct_difference": 16,
+        "correct_res_net": 832,
+        "correct_res_trans": 848,
+        "discordant_upper_bound": 186,
+        "fits_printed_pair": false,
+        "n": 933
+      },
+      "100+p_ndb_ufes": {
+        "correct_difference": 10,
+        "correct_res_net": 682,
+        "correct_res_trans": 692,
+        "discordant_upper_bound": 144,
+        "fits_printed_pair": false,
+        "n": 759
+      },
+      "400": {
+        "correct_difference": 6,
+        "correct_res_net": 150,
+        "correct_res_trans": 156,
+        "discordant_upper_bound": 42,
+        "fits_printed_pair": false,
+        "n": 174
+      },
+      "400+p_ndb_ufes": {
+        "correct_difference": 15,
+        "correct_res_net": 706,
+        "correct_res_trans": 721,
+        "discordant_upper_bound": 175,
+        "fits_printed_pair": false,
+        "n": 801
+      },
+      "p_ndb_ufes": {
+        "correct_difference": 9,
+        "correct_res_net": 556,
+        "correct_res_trans": 565,
+        "discordant_upper_bound": 133,
+        "fits_printed_pair": false,
+        "n": 627
+      }
+    },
+    "continuity_corrected_chi_square": 0.32051282,
+    "p_1df": 0.57129962
+  },
+  "sobahi_three_class": {
+    "figure8_by_printed_axes": {
+      "acc_macro_ppv_recall_spec_f1_percent": [
+        90.11164274,
+        89.44785257,
+        89.52014652,
+        94.47376924,
+        89.47569243
+      ],
+      "correct": 565,
+      "per_class_ppv_recall_spec_f1_percent": [
+        [
+          90.90909091,
+          93.40659341,
+          96.17977528,
+          92.14092141
+        ],
+        [
+          90.99378882,
+          90.15384615,
+          90.39735099,
+          90.57187017
+        ],
+        [
+          86.44067797,
+          85.0,
+          96.84418146,
+          85.71428571
+        ]
+      ],
+      "predicted_col_counts": [
+        187,
+        322,
+        118
+      ],
+      "true_row_counts": [
+        182,
+        325,
+        120
+      ]
+    },
+    "figure8_column_minus_predefined_test_vector": [
+      0,
+      0,
+      0
+    ],
+    "figure8_if_axes_transposed": {
+      "acc_macro_ppv_recall_spec_f1_percent": [
+        90.11164274,
+        89.52014652,
+        89.44785257,
+        94.41485941,
+        89.47569243
+      ],
+      "correct": 565,
+      "per_class_ppv_recall_spec_f1_percent": [
+        [
+          93.40659341,
+          90.90909091,
+          97.27272727,
+          92.14092141
+        ],
+        [
+          90.15384615,
+          90.99378882,
+          89.50819672,
+          90.57187017
+        ],
+        [
+          85.0,
+          86.44067797,
+          96.46365422,
+          85.71428571
+        ]
+      ],
+      "predicted_col_counts": [
+        182,
+        325,
+        120
+      ],
+      "true_row_counts": [
+        187,
+        322,
+        118
+      ]
+    },
+    "figure8_row_minus_predefined_test_vector": [
+      -5,
+      3,
+      2
+    ],
+    "figure8_test_fraction_percent": 16.66223758,
+    "five_fold_accuracy_weighted_correct": 3404,
+    "five_fold_recall_mean_sd": [
+      89.108,
+      1.0132966
+    ],
+    "five_folds_candidates_if_near_equal_partition_3763": [
+      {
+        "752": [
+          670
+        ],
+        "753": []
+      },
+      {
+        "752": [],
+        "753": [
+          685
+        ]
+      },
+      {
+        "752": [],
+        "753": [
+          686
+        ]
+      },
+      {
+        "752": [],
+        "753": [
+          681
+        ]
+      },
+      {
+        "752": [
+          682
+        ],
+        "753": []
+      }
+    ],
+    "previously_published_lineage": {
+      "front_oncol_1957542_table2_all_oscc_with_without": [
+        1126,
+        1930,
+        707
+      ],
+      "front_oncol_1957542_table2_test_oscc_with_without": [
+        187,
+        322,
+        118
+      ],
+      "maia_public_part_cases_old_split_total_cross_folds": [
+        61,
+        61
+      ],
+      "maia_public_part_new_cross_fold_cases_parent_pictures": [
+        0,
+        0
+      ],
+      "maia_public_part_parent_pictures_old_split_total_cross_folds": [
+        203,
+        203
+      ],
+      "maia_public_part_patches": 3111,
+      "maia_sab_only_patches": 652
+    },
+    "printed_abstract_possible_correct_of_627": [],
+    "published_patch_pool": 3763,
+    "resnet18_exact_macro_solutions_at_627_fixed_columns_as_frontiers": [
+      {
+        "diagonal": [
+          168,
+          298,
+          90
+        ],
+        "matrices_in_family": 1,
+        "one_compatible_matrix": [
+          [
+            168,
+            8,
+            0
+          ],
+          [
+            19,
+            298,
+            28
+          ],
+          [
+            0,
+            16,
+            90
+          ]
+        ],
+        "predicted_cols": [
+          187,
+          322,
+          118
+        ],
+        "true_rows": [
+          176,
+          345,
+          106
+        ]
+      },
+      {
+        "diagonal": [
+          168,
+          298,
+          90
+        ],
+        "matrices_in_family": 2,
+        "one_compatible_matrix": [
+          [
+            168,
+            9,
+            1
+          ],
+          [
+            19,
+            298,
+            27
+          ],
+          [
+            0,
+            15,
+            90
+          ]
+        ],
+        "predicted_cols": [
+          187,
+          322,
+          118
+        ],
+        "true_rows": [
+          178,
+          344,
+          105
+        ]
+      }
+    ],
+    "resnet18_exact_macro_solutions_at_627_fixed_true_as_frontiers": [],
+    "resnet18_exact_macro_solutions_at_627_fixed_true_as_printed_figure8": [],
+    "table12_minus_table5_class_mean_recall_pp": 3.032,
+    "table8_vit_possible_correct_of_627": [],
+    "ten_runs_common_n_le_public_pool": {
+      "1880": [
+        1722,
+        1704,
+        1678,
+        1676,
+        1674,
+        1696,
+        1734,
+        1698,
+        1682,
+        1674
+      ],
+      "2820": [
+        2583,
+        2556,
+        2517,
+        2514,
+        2511,
+        2544,
+        2601,
+        2547,
+        2523,
+        2511
+      ],
+      "3760": [
+        3444,
+        3408,
+        3356,
+        3352,
+        3348,
+        3392,
+        3468,
+        3396,
+        3364,
+        3348
+      ],
+      "940": [
+        861,
+        852,
+        839,
+        838,
+        837,
+        848,
+        867,
+        849,
+        841,
+        837
+      ]
+    },
+    "test_quarter_of_3763_exact": 940.75
+  },
+  "yan": {
+    "development_test_people": [
+      12,
+      3
+    ],
+    "figure4_margins": {
+      "T1_T2": [
+        10,
+        12
+      ],
+      "T3_T4": [
+        3,
+        3
+      ],
+      "moderately_differentiated": [
+        7,
+        7
+      ],
+      "node_negative": [
+        4,
+        6
+      ],
+      "node_positive": [
+        9,
+        9
+      ],
+      "poorly_differentiated": [
+        2,
+        3
+      ],
+      "smoking_negative": [
+        5,
+        6
+      ],
+      "smoking_positive": [
+        8,
+        9
+      ],
+      "well_differentiated": [
+        4,
+        5
+      ]
+    },
+    "h_and_e_parents_train_validation_test": [
+      20,
+      4,
+      6
+    ],
+    "minimum_development_source_in_subgroup_given_3_held_out_tumors": {
+      "T1_T2": 9,
+      "T3_T4": 0,
+      "moderately_differentiated": 4,
+      "node_negative": 3,
+      "node_positive": 6,
+      "poorly_differentiated": 0,
+      "smoking_negative": 3,
+      "smoking_positive": 6,
+      "well_differentiated": 2
+    },
+    "only_possible_held_out_correct_tissue_review_count_bounds": [
+      6,
+      18,
+      18
+    ],
+    "reader_figure3_correct_by_tissue_class_per_reader": [
+      13,
+      15
+    ],
+    "reader_figure3_correct_reviews_any_partition": [
+      78,
+      90
+    ],
+    "regions_train_validation_test": [
+      160,
+      32,
+      48
+    ]
+  }
+}
