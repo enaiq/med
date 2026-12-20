@@ -8,6 +8,7 @@
 | [晚期黑色素瘤 C-144-01：安全性与靶病灶指标](lifileucel-melanoma-evidence-lineage/report-zh.md) | 30日安全表述的量词与原刊不同；79.3% 是靶病灶直径缩小。 |
 | [中文 MBT：ROC 门槛与病组分母](mbt-roc-threshold-and-denominators/report-zh.md) | 同一经验 ROC 点的双指标门槛高于正文所述最大值；另核两项分母和方向。 |
 | [胃肠道 GNET：两年事件、分级和随访分母](gnet-pathology-endpoint-lineage/report-zh.md) | 两年复发或转移在下游改为单指转移；另核各事件分母与 G2 口径。 |
+| [睡眠呼吸暂停与认知：出版版本和秩检验](osa-psg-cognition-versions/report-zh.md) | 同一研究网页摘要用 MMSE、印版用 MoCA；按刊载分组另核 t 值及相关检验。 |
 
 ## 证据边界
 
