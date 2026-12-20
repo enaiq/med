@@ -1,0 +1,283 @@
+{
+  "direction": "olaparib; placebo; if geography: China; United States",
+  "li": {
+    "cycle_days": 21,
+    "years": 5,
+    "days_per_year_assumed": 365,
+    "annual_discount": 0.05,
+    "utilities": [
+      0.85,
+      0.73,
+      0
+    ],
+    "reported_qalys": [
+      13.99,
+      5.22
+    ],
+    "reported_increment": 8.77,
+    "reported_icers": [
+      6694,
+      13327
+    ],
+    "historical_incremental_costs": [
+      58704,
+      116881
+    ],
+    "historical_thresholds": [
+      30829,
+      50000
+    ],
+    "arm_costs": [
+      [
+        61477,
+        2773
+      ],
+      [
+        208504,
+        91623
+      ]
+    ],
+    "price": {
+      "guy_pack_price": 13886,
+      "guy_pack_days": 30,
+      "guy_pack_tablets": 120,
+      "guy_table_units_per_day": 4,
+      "li_us_cycle_price": 13886,
+      "said_method_source": "Guy et al. 2019",
+      "printed_us_cell_reference": "Rawla et al. 2019"
+    }
+  },
+  "zhan": {
+    "months": 60,
+    "months_per_year": 12,
+    "annual_discount": 0.03,
+    "utilities": [
+      0.81,
+      0.73,
+      0
+    ],
+    "params": {
+      "pfs": [
+        {
+          "lambda": 0.0964,
+          "shape": 1.0291,
+          "intercept": 2.2734,
+          "log_scale": 0.0287
+        },
+        {
+          "lambda": 0.0609,
+          "shape": 1.7117,
+          "intercept": 1.6354,
+          "log_scale": 0.5375
+        }
+      ],
+      "os": [
+        {
+          "lambda": 0.0158,
+          "shape": 1.2308,
+          "intercept": 3.3695,
+          "log_scale": 0.2076
+        },
+        {
+          "lambda": 0.0046,
+          "shape": 1.7663,
+          "intercept": 3.0509,
+          "log_scale": 0.5689
+        }
+      ]
+    },
+    "printed": [
+      1.91,
+      1.22
+    ],
+    "increment_rounded": 0.69,
+    "costs": [
+      54402.18,
+      30857.83
+    ],
+    "incremental_cost": 23544.35,
+    "icer": 34122.25,
+    "wtp": 28255.55,
+    "printed_multiplier": 2.7,
+    "rounding_tolerance_lambda_or_shape": 0.00005
+  },
+  "polo": {
+    "screened": 3315,
+    "classified_gBRCA_pos": 247,
+    "randomized": [
+      92,
+      62
+    ],
+    "primary_centrally_reviewed_pfs": {
+      "dates": [
+        "2019-01-15"
+      ],
+      "progressions": [
+        55,
+        44
+      ],
+      "deaths_before_progression": [
+        5,
+        0
+      ],
+      "composite_events": [
+        60,
+        44
+      ],
+      "medians": [
+        7.4,
+        3.8
+      ],
+      "hr": 0.53,
+      "article_patient_percentages": [
+        65.2,
+        71
+      ],
+      "article_ci": [
+        0.35,
+        0.82
+      ],
+      "article_p": 0.004
+    },
+    "local_investigator_pfs": {
+      "median": [
+        6.3,
+        3.7
+      ],
+      "events": [
+        54,
+        48
+      ],
+      "hr": 0.51,
+      "ci": [
+        0.34,
+        0.78
+      ],
+      "p": 0.0017
+    },
+    "os_first": {
+      "median": [
+        18.9,
+        18.1
+      ],
+      "hr": 0.91,
+      "ci": [
+        0.56,
+        1.46
+      ],
+      "p": 0.68
+    },
+    "os_final": {
+      "date": "2020-07-21",
+      "median": [
+        19,
+        19.2
+      ],
+      "hr": 0.83,
+      "ci": [
+        0.56,
+        1.22
+      ],
+      "p": 0.3487,
+      "events": [
+        61,
+        47
+      ]
+    },
+    "safety": {
+      "early": {
+        "denominators": [
+          91,
+          60
+        ],
+        "all_grade_all_cause": [
+          87,
+          56
+        ],
+        "all_cause_grade3_or_higher": [
+          36,
+          14
+        ],
+        "causally_related_any_grade": [
+          73,
+          36
+        ],
+        "sae_all_cause": [
+          22,
+          9
+        ],
+        "discontinued_due_to_ae": [
+          5,
+          1
+        ]
+      },
+      "final": {
+        "denominators": [
+          90,
+          61
+        ],
+        "all_grade_all_cause": [
+          89,
+          56
+        ],
+        "all_cause_grade3_or_higher": [
+          44,
+          15
+        ],
+        "causally_related_any_grade": [
+          75,
+          37
+        ],
+        "sae_all_cause": [
+          28,
+          10
+        ],
+        "discontinued_due_to_ae": [
+          8,
+          1
+        ]
+      }
+    },
+    "tumor_response_measurable": [
+      [
+        18,
+        78
+      ],
+      [
+        6,
+        52
+      ]
+    ],
+    "dor": [
+      24.9,
+      3.7
+    ],
+    "exposure_median_first": [
+      6,
+      3.7
+    ]
+  },
+  "propagation": {
+    "cheng": [
+      151,
+      40,
+      23
+    ],
+    "pku_approval": {
+      "hr": 0.51,
+      "advertised_reduction_pct": 47,
+      "primary_pfs_medians": [
+        7.4,
+        3.8
+      ]
+    },
+    "sec_title_treatment_duration": [
+      24.9,
+      3.7
+    ],
+    "published_nci_dco1_event_pct": [
+      40,
+      23
+    ]
+  }
+}
