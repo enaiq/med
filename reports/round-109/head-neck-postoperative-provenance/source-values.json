@@ -1,0 +1,53 @@
+{
+  "registries": {
+    "china_2015_forecast_thousands": {"lip_oral_pharynx_except_nasopharynx": 48.1, "larynx": 26.4},
+    "china_registry_input": {"period": [2009,2011], "number_of_registries":72},
+    "china_2017_article_implied_per_100000": [48.1,26.4],
+    "usa_2017": {
+      "all_sites":1688780,
+      "oral_cavity_pharynx":49670,
+      "larynx_separate":13360,
+      "text_percent_of_all":2.94
+    }
+  },
+  "rtog_0234": {
+    "group_order": ["cisplatin", "docetaxel"],
+    "meeting_2007": {
+      "denominators":[66,81],
+      "acute_90_day_nonhematologic_grade_4_5_percent":[10.6,6.2]
+    },
+    "jco_2014": {
+      "denominators":[97,106],
+      "design_unacceptable_toxicity_counts":[9,13],
+      "design_unacceptable_toxicity_percent":[9.3,12.3],
+      "historical_rtog_9501_target_percent":15
+    },
+    "chinese_2017_reprint_nonhematologic_grade_4_5_percent":10.6
+  },
+  "liu_2022": {
+    "group_order":["PORT","POCRT"],
+    "entire_n":[181,156],
+    "matched_n":[132,132],
+    "text_and_table1": {
+      "male":{"text_n":299,"text_denominator":338,"text_pct":88.7,"table1":[157,142]},
+      "age_le_60":{"text_n":202,"text_denominator":338,"text_pct":59.9,"table1":[103,99]},
+      "stage_III_IV":{"text_n":271,"text_denominator":388,"text_pct":80.4,"table1":[134,137]},
+      "pT3_4":{"text_n":142,"text_denominator":337,"text_pct":41.2,"table1":[72,67]},
+      "pN2_3":{"text_n":136,"text_denominator":337,"text_pct":38.3,"table1":[57,72]},
+      "PNI":{"text_n":68,"text_denominator":337,"text_pct":21.1,"table1":[35,36]},
+      "LVI":{"text_n":45,"text_denominator":337,"text_pct":12.8,"table1":[20,23]}
+    },
+    "primary_site_text": [143,130,38,27],
+    "entire_grade":{"table1":[[48,85,48],[38,82,36]],"exact_p_printed":"0.588"},
+    "matched_grade":{"table1":[[39,60,133],[34,72,26]],"printed_pct_of_poor_for_port":25.0,"exact_p_printed":"0.336"},
+    "matched_binary_controls": {
+      "sex":{"table1":[[117,15],[118,14]],"p_printed":"1.000"},
+      "age":{"table1":[[47,85],[44,88]],"p_printed":"0.796"},
+      "pT":{"table1":[[50,82],[56,76]],"p_printed":"0.530"},
+      "pN":{"table1":[[54,78],[50,82]],"p_printed":"0.706"},
+      "PNI":{"table1":[[21,111],[29,103]],"p_printed":"0.271"},
+      "LVI":{"table1":[[14,118],[13,119]],"p_printed":"1.000"},
+      "stage":{"table1":[[27,105],[17,115]],"p_printed":"0.137"}
+    }
+  }
+}

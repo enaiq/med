@@ -1,0 +1,90 @@
+{
+  "checked_utc": "2026-12-20",
+  "catalogue_snapshots_utc": "2026-12-19",
+  "catalogues": {
+    "blacklight.csv": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+      "rows": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "identifier_counts": {
+        "10.19401/j.cnki.1007-3639.2017.06.011": 0,
+        "10.19401/j.cnki.1007-3639.2017.02.011": 0,
+        "10.1186/s13014-022-02152-w": 0,
+        "pmc9656079": 0,
+        "10.1200/jco.2013.53.9163": 0,
+        "10.1016/j.ijrobp.2007.07.024": 0,
+        "rtog 0234": 0,
+        "10.16781/j.cn31-2187/r.20230088": 0,
+        "10.12259/j.issn.2095-610x.s20230223": 0,
+        "10.3322/caac.21338": 0
+      }
+    },
+    "msorng.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv",
+      "rows": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "identifier_counts": {
+        "10.19401/j.cnki.1007-3639.2017.06.011": 0,
+        "10.19401/j.cnki.1007-3639.2017.02.011": 0,
+        "10.1186/s13014-022-02152-w": 0,
+        "pmc9656079": 0,
+        "10.1200/jco.2013.53.9163": 0,
+        "10.1016/j.ijrobp.2007.07.024": 0,
+        "rtog 0234": 0,
+        "10.16781/j.cn31-2187/r.20230088": 0,
+        "10.12259/j.issn.2095-610x.s20230223": 0,
+        "10.3322/caac.21338": 0
+      }
+    },
+    "msosupp.csv": {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv",
+      "rows": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "identifier_counts": {
+        "10.19401/j.cnki.1007-3639.2017.06.011": 0,
+        "10.19401/j.cnki.1007-3639.2017.02.011": 0,
+        "10.1186/s13014-022-02152-w": 0,
+        "pmc9656079": 0,
+        "10.1200/jco.2013.53.9163": 0,
+        "10.1016/j.ijrobp.2007.07.024": 0,
+        "rtog 0234": 0,
+        "10.16781/j.cn31-2187/r.20230088": 0,
+        "10.12259/j.issn.2095-610x.s20230223": 0,
+        "10.3322/caac.21338": 0
+      }
+    }
+  },
+  "repo": {
+    "reference": "review/med-audits",
+    "pinned_commit_and_tree_lookup": "480b1f18b5baf7b5f5d8fb4d9516e57072ea1e2f94a3ec95c847ed5e3ea35504",
+    "entries": 5057,
+    "truncated": false,
+    "verified_neighbor_sources": {
+      "reports/round-76/larynx-preservation-provenance/report-zh.md": "Different RTOG 91-11, GORTEC 2000-01 and TAX324 preservation questions, not the postoperative records here.",
+      "reports/round-106/keynote-689-evidence-lineage/report-zh.md": "Different trial and drug registry collision; no discussion of 2017 China Oncology page, Liu matched table or RTOG 0234 adverse events.",
+      "reports/round-34/oral-screening-lineage/report-zh.md": "Different oral leukoplakia cohorts and screening evidence, not the unit error in 2017, trial adverse events or matched publication."
+    }
+  },
+  "prior": [
+    {
+      "entry": "https://doi.org/10.1016/j.annonc.2025.07.004",
+      "description": "Already published interaction reanalysis of RTOG 9501/EORTC 22931. It is not treated as a discovery in this report."
+    },
+    {
+      "entry": "https://www.redjournal.org/article/S0360-3016%2807%2901207-2/fulltext",
+      "description": "Already published up-to 10.6% and historical comparator; present findings concern the subsequent Chinese text and exact analysis objects."
+    },
+    {
+      "entry": "https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21338",
+      "description": "Publication already notes a correction to the ASR definition in Table 3, separate from the Chinese transfer of Table 2 counts."
+    }
+  ],
+  "search_examples": [
+    "site:pubpeer.com \"10.1186/s13014-022-02152-w\"",
+    "site:pubpeer.com \"10.19401/j.cnki.1007-3639.2017.06.011\" OR \"10.1200/JCO.2013.53.9163\"",
+    "\"10.1186/s13014-022-02152-w\" correction \"133\" Liu \"271/388\"",
+    "\"2017.06.011\" \"2017.02.011\" DOI 勘误 \"术后辅助放化疗\" OR \"BRAF\"",
+    "\"48.1/100 000\" \"26.4/100 000\" 头颈 术后 勘误 2017.06.011"
+  ],
+  "index_scope": "No earlier public identification of these particular body/table positions and title mapping was visible in the audited index subset; the date and fixed repository snapshot define scope."
+}

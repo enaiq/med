@@ -6,6 +6,9 @@
 | --- | --- |
 | [膀胱癌 MRI 病理分级](bladder-t2wi-grade-validation/report-zh.md) | 两个独立 ROC 数格复得测试分母；核对中心内患者分区和置信区间。 |
 | [SPOTLIGHT／GLOW 胃癌一线证据](spotlight-glow-conditional-estimands/report-zh.md) | 两项转引点估计越出相应区间；核对随机分母、删失前后及条件比例。 |
+| [食管腺癌与 Barrett 表达谱](esophageal-gse-controls/report-zh.md) | 核对项目编号、癌／正常单位、供者重复测定和真正比较对象。 |
+| [北京 ICOPE 试验](icope-beijing-adl-swap/report-zh.md) | 招募流程差1,000、高风险两臂年龄落在 ADL 基线行，核对摘要区间及国内转引。 |
+| [头颈鳞癌术后证据](head-neck-postoperative-provenance/report-zh.md) | 全国预测单位、RTOG 0234 的一臂百分比、DOI 路由及匹配表精确复算。 |
 
 ## 证据边界
 

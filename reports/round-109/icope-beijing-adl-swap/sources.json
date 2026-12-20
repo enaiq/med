@@ -1,0 +1,115 @@
+{
+  "scope": "Published aggregate inputs and original article/registration entry points. Cache textual extracts are local only, not redistribution copies.",
+  "audited_utc": "2026-12-20",
+  "prior_repo_snapshot": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "480b1f18b5baf7b5f5d8fb4d9516e57072ea1e2f94a3ec95c847ed5e3ea35504",
+    "reviewed_paths": [
+      "README.md",
+      "reports/round-16/overview-zh.md",
+      "reports/round-107/overview-zh.md",
+      "reports/round-108/overview-zh.md"
+    ]
+  },
+  "links": {
+    "wang2024": {
+      "url": "https://academic.oup.com/ageing/article/53/1/afad249/7584442",
+      "doi": "10.1093/ageing/afad249",
+      "where": "Abstract, Methods screening/participants, Figure 1 (print page 5); Table 1 (print page 4), Table 2 and footnote; Figure 2 and Discussion limitations. Use the article's PDF link for formal typography."
+    },
+    "wang2024_nlm": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38251736/",
+      "where": "Abstract / Results for MNA-SF, SPPB, GDS-5"
+    },
+    "registration": {
+      "url": "https://clinicaltrials.gov/study/NCT05933798",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT05933798",
+      "where": "Study Overview, Outcome Measures, Eligibility, Record History"
+    },
+    "who_plan": {
+      "url": "https://iris.who.int/bitstream/handle/10665/350961/9789240041196-eng.pdf#page=26",
+      "where": "WHO 2020 Clinical Consortium report, print p17, Table 5: Beijing Chaoyang protocol"
+    },
+    "who_later": {
+      "url": "https://iris.who.int/bitstream/handle/10665/378710/9789240093546-eng.pdf#page=38",
+      "where": "WHO 2023 Clinical Consortium report, print p26, preliminary results on nutrition, mobility and psychological domains"
+    },
+    "zhu_2024": {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/agm2.12351",
+      "full_text_alternate": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11369331/",
+      "where": "§1 second long paragraph and bibliography [10] (Wang 2024), Beijing Hospital-hosted journal"
+    },
+    "zhu_journal_ownership": {
+      "url": "https://onlinelibrary.wiley.com/page/journal/24750360/homepage/productinformation.html",
+      "where": "Aims and Scope / host and official society"
+    },
+    "li_chinagp_zh": {
+      "url": "https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2024.0227",
+      "where": "Chinese General Practice 2026;29(22):3199–3205, 摘要 and 表2–3"
+    },
+    "li_chinagp_en": {
+      "url": "https://www.chinagp.net/EN/10.12114/j.issn.1007-9572.2024.0227",
+      "where": "English abstract, Table 2 paired totals and Table 3 contingency cells"
+    }
+  },
+  "search_log": {
+    "publisher_issue": {
+      "url": "https://academic.oup.com/ageing/issue/53/1",
+      "result": "Indexed January 2024 issue correction concerns a different article (hip fracture/zoledronate). Exact-keyword publisher searches and NLM record checked."
+    },
+    "crossref": {
+      "url": "https://api.crossref.org/works/10.1093/ageing/afad249",
+      "result": "Returned empty update-to and relation. ChinaGP Crossref API timed out; scanned publisher index instead."
+    },
+    "blacklight": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "result": "Hosted indexed find on exact afad249 returned no matching text; direct endpoint was not fetchable in this session. Site-restricted exact DOI queries were also used, not a full mirror comparison."
+    },
+    "exact_query_terms": [
+      "\"afad249\" \"84.1\" \"ADL\" correction ICOPE",
+      "\"afad249\" \"33,504\" \"25,022\" ICOPE discrepancy correction Blacklight PubPeer",
+      "\"10.12114/j.issn.1007-9572.2024.0227\" 勘误 95.96 95.98 ICOPE",
+      "\"afad249\" PubPeer correction Crossref Retraction Watch Blacklight ICOPE Wang 38251736",
+      "\"ICOPE\" \"afad249\" site:github.com/enaiq/med"
+    ],
+    "same_field_prior_observation": "Within searched/indexed material only, no exact prior notice concerning these specific numeric fields was found."
+  },
+  "snapshots": {
+    "nct05933798.json": {
+      "source": "registration.api",
+      "format": "Public official API JSON; registry person fields outside audit omitted from results.",
+      "sha256": "f2ea11d1e280bb10558940d928201bff5a794069c8ae97211f8ecf483ad054d6"
+    },
+    "oup-fig1.jpeg": {
+      "source": "wang2024 figure 1's rendered image",
+      "format": "Official OUP JPEG 520×488; cached public figure reviewed visually; retrieve from the original article instead of retaining an expiring CDN URL.",
+      "sha256": "69b122c9f262cca7f29e58a02c907faeb464e33faf173a4e0129ff84e82ec058"
+    },
+    "oup-tables.txt": {
+      "source": "wang2024",
+      "format": "Local browser text extraction of the aggregate rows from Tables 1–2.",
+      "sha256": "0ac876cb9f350abb38cb00de160b578acf2dd55a6729e69d09d4f0f174591c9b"
+    },
+    "oup-pdf-extract.txt": {
+      "source": "wang2024",
+      "format": "Local hosted extraction from the official printed PDF, Abstract, Table 2 and selected locators.",
+      "sha256": "9eb593c7051b75975576255c93a596f88e4e018b0d7627aadfab15a94efce048"
+    },
+    "chinagp-tables.txt": {
+      "source": "li_chinagp_zh and li_chinagp_en",
+      "format": "Local hosted text extraction of the publisher's two aggregate table excerpts.",
+      "sha256": "b162ac6115f0f1288059a4ff419a2645383d9f8a8d24ef37f77eda9bbcb07db6"
+    },
+    "who-2020-and-2023.txt": {
+      "source": "who_plan and who_later",
+      "format": "Local hosted text extraction from two formal WHO releases.",
+      "sha256": "8ae433fb4975a37a5d9a663776b25d84258522f85d52fbe641acbae707cedd5e"
+    },
+    "agingmedicine-text.txt": {
+      "source": "zhu_2024",
+      "format": "Local hosted text extraction from the section that directly cites the trial.",
+      "sha256": "770de842ad038dac7c6eff444a531e863f483d235197003492191cb01baa12d8"
+    }
+  }
+}
