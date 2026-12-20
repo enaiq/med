@@ -1,0 +1,186 @@
+{
+  "xie2014": {
+    "source": "xie2014",
+    "total": 1544,
+    "threshold_positive_min": 2,
+    "frequencies_by_score": [
+      1015,
+      269,
+      120,
+      60,
+      30,
+      14,
+      19,
+      8,
+      9
+    ],
+    "percent_by_score": [
+      "65.7",
+      "17.4",
+      "7.8",
+      "3.9",
+      "2.0",
+      "0.9",
+      "1.2",
+      "0.5",
+      "0.6"
+    ],
+    "percent_by_group": {
+      "high": "16.9",
+      "low": "83.1"
+    },
+    "item_endorsed_high": [
+      82,
+      110,
+      86,
+      108,
+      70,
+      67,
+      123,
+      216
+    ],
+    "item_endorsed_low": [
+      5,
+      32,
+      16,
+      34,
+      4,
+      2,
+      15,
+      156
+    ],
+    "item_endorsed_total": [
+      87,
+      142,
+      102,
+      142,
+      74,
+      69,
+      138,
+      372
+    ],
+    "item_pct_high": [
+      "31.5",
+      "42.3",
+      "33.1",
+      "41.5",
+      "26.9",
+      "25.8",
+      "47.3",
+      "83.1"
+    ],
+    "item_pct_low": [
+      "0.4",
+      "2.5",
+      "1.2",
+      "2.6",
+      "0.3",
+      "0.2",
+      "1.2",
+      "12.1"
+    ],
+    "item_pct_total": [
+      "5.6",
+      "9.2",
+      "6.6",
+      "9.2",
+      "4.8",
+      "4.5",
+      "8.9",
+      "24.1"
+    ],
+    "ageband_high": [
+      0,
+      2,
+      9,
+      12,
+      20,
+      24,
+      50,
+      96,
+      47
+    ],
+    "ageband_low": [
+      30,
+      64,
+      189,
+      173,
+      244,
+      155,
+      167,
+      190,
+      72
+    ],
+    "table3_ad_or_mci": 65,
+    "table3_pdd_or_vascular_dementia": 14,
+    "table3_undiagnosed": 181,
+    "reported_mean_sd": {
+      "total": [
+        "0.73",
+        "1.39"
+      ],
+      "high": [
+        "3.3",
+        "1.7"
+      ],
+      "low": [
+        "0.2",
+        "0.4"
+      ]
+    },
+    "national_comparator": {
+      "source": "jia2014",
+      "prevalence_percent": "5.14"
+    }
+  },
+  "independent_roc": [
+    {
+      "source": "li2012",
+      "contrast": "AD vs normal",
+      "case_n": 165,
+      "reference_negative_n": 75,
+      "sens": "93.9",
+      "spec": "76.0",
+      "cutoff_positive_min": 2
+    },
+    {
+      "source": "yang2011",
+      "contrast": "dementia vs normal",
+      "case_n": 125,
+      "reference_negative_n": 114,
+      "sens": "97.6",
+      "spec": "78.1",
+      "cutoff_positive_min": 2
+    },
+    {
+      "source": "yang2011",
+      "contrast": "very mild dementia vs normal",
+      "case_n": 73,
+      "reference_negative_n": 114,
+      "sens": "95.9",
+      "spec": "78.1",
+      "cutoff_positive_min": 2
+    }
+  ],
+  "jining2026": {
+    "source": "jining2026",
+    "reference": "li2012",
+    "total": 752,
+    "observed_positive_percent": "49.9",
+    "model_sens": "90.6",
+    "model_spec": "62.7",
+    "auc": "0.857"
+  },
+  "transport_control": {
+    "source": "ni2022",
+    "reference": "chen2018",
+    "n_studies": 7,
+    "n_subjects": 3728,
+    "contrast_a": "cognitive impairment (MCI or dementia) vs normal",
+    "sens_a": "0.72",
+    "spec_a": "0.67",
+    "contrast_b": "dementia vs non-dementia",
+    "sens_b": "0.91",
+    "spec_b": "0.78"
+  }
+}

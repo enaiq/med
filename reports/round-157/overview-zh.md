@@ -6,6 +6,8 @@
 | --- | --- |
 | [病理性乳头溢液：乳管镜联合规则与参照分母](nipple-discharge-ductoscopy-evidence/report-zh.md) | 同文联合诊断三率对应另一矩阵；两篇广西原刊的分母也可由刊率复算。 |
 | [儿童肾母细胞瘤：术前分期及验证口径](wilms-staging-unit-audit/report-zh.md) | 五类二值合并与逐人全分期是不同准确率；同人二值Ⅱ期与整期检验另复算。 |
+| [中文 AD8：筛查积分与诊断分母](ad8-score-and-diagnostic-denominators/report-zh.md) | 总分频数与八项肯定数跨表相差；筛阳率与临床诊断分母分别核验。 |
+| [心脏血管肉瘤：公开事件信息与引文](cardiac-angiosarcoma-cox-source-lineage/report-zh.md) | 21例队列的二元 Cox 区间在普通模型下需要至少23个事件；6月中位数原指全部心脏肉瘤。 |
 
 ## 证据边界
 
