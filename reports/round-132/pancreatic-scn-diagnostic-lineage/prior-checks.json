@@ -1,0 +1,128 @@
+{
+  "as_of_utc": "2026-12-20",
+  "scope": "Publication-cell and cohort-label-level novelty, using indexed public results and fixed registry snapshots.",
+  "repository": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "a4f3ca520c3a7b92d6360314a150543c29686acd3c20377f4838e9c44cc7495a",
+    "archive_regular_files": 5146,
+    "readable_text_files": 5053,
+    "exact_core_key_hits": {
+      "10.21037/atm.2019.12.70": 0,
+      "10.3760/cma.j.issn.0529-5815.2018.01.007": 0,
+      "10.3760/cma.j.issn.0529-5815.2018.08.008": 0,
+      "10.1111/1751-2980.13299": 0,
+      "1160132363146683261": 0,
+      "胰腺浆液性囊腺瘤104例临床诊治分析": 0
+    },
+    "adjacent_manual_read": [
+      {
+        "path": "reports/round-69/cbm-pancreatic-cyst-validation/REPORT.md",
+        "primary_source_doi": "10.20892/j.issn.2095-3941.2022.0258",
+        "separation": "天津204＋青岛86恶性模型、指数化风险差、CRP标签和MCHC门槛。"
+      },
+      {
+        "path": "reports/round-103/ipmn-lineage/report-zh.md",
+        "primary_source_dois": [
+          "10.16139/j.1007-9610.2025.06.09",
+          "10.3389/fonc.2023.1087852",
+          "10.1186/s12957-020-02063-8"
+        ],
+        "separation": "IPMN病理、囊液拉丝和清澈度诊断、时序与生存终点。"
+      },
+      {
+        "path": "reports/round-130/pancreatic-spn-outcome-audit/report-zh.md",
+        "primary_source_dois": [
+          "10.1186/s12876-025-04076-7",
+          "10.16781/j.0258-879x.2019.12.1292",
+          "10.3760/cma.j.cn311367-20230327-00155"
+        ],
+        "separation": "SPN登记复发可用性、影像配对界、术后侵袭性结果。"
+      }
+    ]
+  },
+  "frozen_public_lists": [
+    {
+      "dataset": "Blacklight",
+      "landing": "https://blacklight.science/",
+      "rows": 500,
+      "sha256": "5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+      "control_doi": "10.1371/journal.pone.0344573",
+      "control_found": true,
+      "exact_target_hits": 0
+    },
+    {
+      "dataset": "Metascience Observatory / RNG",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "rows": 418,
+      "sha256": "5e5c6913b370ecb1084d745f7295d2fbf336f6e9e1b0430131ed634482651fcf",
+      "control_doi": "10.1038/s41467-024-50072-y",
+      "control_found": true,
+      "exact_target_hits": 0
+    },
+    {
+      "dataset": "Metascience Observatory / supplement",
+      "landing": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "rows": 26,
+      "sha256": "c562788cafa327241f9f5959a6e6a288ba9a3f0e7b158d3236e57f9aae84fb82",
+      "control_doi": "10.1038/s41586-022-05374-w",
+      "control_found": true,
+      "exact_target_hits": 0
+    }
+  ],
+  "catalog_exact_targets": [
+    "10.21037/atm.2019.12.70",
+    "10.3760/cma.j.issn.0529-5815.2018.01.007",
+    "10.3760/cma.j.issn.0529-5815.2018.08.008",
+    "10.21037/apc.2018.ab028",
+    "1160132363146683261",
+    "10.1111/1751-2980.13299",
+    "10.4103/eus.eus_8_17",
+    "胰腺浆液性囊腺瘤104例临床诊治分析",
+    "serous cystic neoplasms of the pancreas",
+    "pancreatic serous cystic neoplasms"
+  ],
+  "public_web_index": [
+    {
+      "target": "PubPeer (site query)",
+      "landing": "https://pubpeer.com/",
+      "terms": "Wu DOI + two Chinese Journal of Surgery DOIs + Chinese anchor title",
+      "incident_matches": 0
+    },
+    {
+      "target": "Retraction Watch (site query)",
+      "landing": "https://retractionwatch.com/",
+      "terms": "Wu DOI, exact research title, and Chinese phrase",
+      "incident_matches": 0
+    },
+    {
+      "target": "Evidence Guide (site query)",
+      "landing": "https://evidence.guide/",
+      "terms": "Wu DOI / Huashan DOI",
+      "incident_matches": 0
+    },
+    {
+      "target": "Publisher + PubMed indexing",
+      "terms": "DOIs, titles, DGE/49/6.7, 649/560, correction, erratum, 撤稿, 勘误, 更正",
+      "incident_matches": 0,
+      "original_article_positive_controls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32042823/",
+        "https://pubmed.ncbi.nlm.nih.gov/29325350/",
+        "https://pubmed.ncbi.nlm.nih.gov/30107701/",
+        "https://cjournal.hep.com.cn/1005-6947/CN/1160132363146683261"
+      ]
+    }
+  ],
+  "already_public": [
+    "2018 CJS surgical parent results and published type-specific weights as used in Wu 2019.",
+    "Pu 2018 AB028 already gave the 678/99 design, 4 SCC, 3/9/4 pathology categories and 2.9% outcome.",
+    "Original publications already reported the aggregate rates and displayed OR/CI cells."
+  ],
+  "independent_cell_level_verification": [
+    "Wu Table 3 DGE arithmetic including comparison with recorded known group Pf counts.",
+    "Wu Table 1 single-lesion denominator and closure using neighboring Table 4.",
+    "Reconstruction of subtype-specific integer counts and conditional leave-index-positive-out standardization bounds.",
+    "Lin conditional confusion matrices with positive-case and total-rate distinction; Zhu sorted interval containment and a conditional Wald relabeling."
+  ],
+  "limitations": "No indexed matches is limited to these search terms, query returns, and list versions. It is not comprehensive novelty certification; some records or prior discussions lie outside the index and a formal publication precedent is distinct from an independent report of a discrepancy."
+}

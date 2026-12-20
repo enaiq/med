@@ -7,6 +7,7 @@
 | [INSCOC营养与恶液质](inscoc-cachexia-validation/report-zh.md) | 表10三套分母，参照定义、表3区间及外部验证阶段复核。 |
 | [胸膜间皮瘤一线证据](mesothelioma-surgery-immunotherapy-evidence/report-zh.md) | BEAT-meso截点、IND.227登记终点与MARS2试验证据核对。 |
 | [正常压力脑积水 MRI](inph-roc-orientation/report-zh.md) | 八行 ROC 以健康者为正类，原图复得541/572；五组量表矩与六项相关统计指向18人。 |
+| [胰腺浆液性囊性肿瘤](pancreatic-scn-diagnostic-lineage/report-zh.md) | 表3胃排空延迟分组少35例；同文单病灶分母、2251例手术母档和主胰管OR区间复核。 |
 
 ## 证据边界
 

@@ -1,0 +1,291 @@
+{
+  "A_DGE_PF_Wu_Table3": {
+    "PF_with_death_pathology_SCN_known": {
+      "denominator": 583,
+      "numerator": 1,
+      "percent": 0.17152659
+    },
+    "complete_other_binary_rows_index_positive": {
+      "PF_infection": 99,
+      "PF_puncture": 99,
+      "PF_reoperation": 99,
+      "PF_with_death": 99,
+      "VTE": 99,
+      "biliary_fistula": 99
+    },
+    "index_positive_DGE": {
+      "column_n": 99,
+      "gap": 35,
+      "grades_A_B_C": [
+        5,
+        1,
+        0
+      ],
+      "none": 49,
+      "none_when_partition_is_complete": 84,
+      "printed_known_percent": 10.90909091,
+      "printed_sum": 64,
+      "rate_with_published_unknown_percent": 6.66666667,
+      "unknown": 9
+    },
+    "index_positive_DGE_denominator_from_rate_alone": [
+      89,
+      90
+    ],
+    "index_positive_DGE_denominator_with_9_unknown": 90,
+    "index_positive_PF": {
+      "column_n": 99,
+      "gap": 0,
+      "grades_A_B_C": [
+        36,
+        5,
+        0
+      ],
+      "none": 49,
+      "none_when_partition_is_complete": 49,
+      "printed_known_percent": 45.55555556,
+      "printed_sum": 99,
+      "rate_with_published_unknown_percent": 45.55555556,
+      "unknown": 9
+    },
+    "pathology_SCN_DGE": {
+      "column_n": 678,
+      "gap": 0,
+      "grades_A_B_C": [
+        53,
+        14,
+        5
+      ],
+      "none": 537,
+      "none_when_partition_is_complete": 537,
+      "printed_known_percent": 11.8226601,
+      "printed_sum": 678,
+      "rate_with_published_unknown_percent": 11.8226601,
+      "unknown": 69
+    },
+    "pathology_SCN_PF": {
+      "column_n": 678,
+      "gap": 0,
+      "grades_A_B_C": [
+        206,
+        52,
+        4
+      ],
+      "none": 334,
+      "none_when_partition_is_complete": 334,
+      "printed_known_percent": 43.95973154,
+      "printed_sum": 678,
+      "rate_with_published_unknown_percent": 43.95973154,
+      "unknown": 82
+    }
+  },
+  "B_lesion_count_Wu": {
+    "index_positive": {
+      "Table1_single": [
+        93,
+        99
+      ],
+      "Table4_two_pathology_groups_multiple": [
+        4,
+        2
+      ],
+      "Table4_two_pathology_groups_single": [
+        79,
+        14
+      ],
+      "single_percent": 93.93939394
+    },
+    "operative_time_printed_mean_converted_to_days": 10.12541667,
+    "operative_time_printed_unit_hours_aggregate_mean_SD": [
+      243.01,
+      95.64
+    ],
+    "pathology_SCN": {
+      "prose_single_n": 649,
+      "prose_single_percent": 95.72271386,
+      "single_count_possible_range": [
+        560,
+        653
+      ],
+      "table_frequency_1_2_3_gt3": [
+        560,
+        7,
+        3,
+        15
+      ],
+      "table_known_n": 585,
+      "table_known_single_percent": 95.72649573,
+      "table_single_over_whole_group_percent": 82.59587021,
+      "table_unknown": 93,
+      "unknown_positions_needed_for_prose": 89
+    }
+  },
+  "C_source_and_weight_model": {
+    "if_index_99_is_subset": {
+      "index_group_malignant_count_bounds_without_cross_tab": [
+        0,
+        20
+      ],
+      "remaining_subtype_denominators": [
+        595,
+        492,
+        356,
+        709
+      ],
+      "remaining_subtype_malignant_count_bounds": [
+        [
+          0,
+          4
+        ],
+        [
+          156,
+          159
+        ],
+        [
+          29,
+          38
+        ],
+        [
+          84,
+          88
+        ]
+      ],
+      "weighted_standardized_risk_bounds_percent": [
+        2.18007322,
+        3.01479137
+      ]
+    },
+    "integer_counts_compatible_with_printed_subtype_rates": [
+      4,
+      159,
+      38,
+      88
+    ],
+    "labels": [
+      "SCN",
+      "IPMN",
+      "MCN",
+      "SPT"
+    ],
+    "pathology_resected_subtypes": [
+      678,
+      495,
+      365,
+      713
+    ],
+    "postoperative_SCN_malignant_fraction_percent": 0.5899705,
+    "preoperative_Scn_positive_pathology_mix": [
+      83,
+      3,
+      9,
+      4
+    ],
+    "published_malignancy_rates_percent": [
+      "0.6",
+      "32.1",
+      "10.4",
+      "12.3"
+    ],
+    "total_resected": 2251,
+    "weighted_using_printed_percent_expected_count": "2889/1000",
+    "weighted_using_printed_percent_risk_percent": 2.91818182,
+    "weighted_using_reconstructed_counts_risk_percent": 2.913118
+  },
+  "D_diagnostic_aggregates": {
+    "Lin": {
+      "always_non_SCN_accuracy_percent": 62.11764706,
+      "clinical_diagnosis_25_5_compatible_numerator": [
+        41
+      ],
+      "correct_total_if_common_n425": 267,
+      "counterfactual_IF_41_clinical_matches_replaces_TP": {
+        "FN": 120,
+        "FP": 38,
+        "TN": 226,
+        "TP": 41,
+        "accuracy_percent": 62.82352941,
+        "balanced_accuracy_percent": 55.53594956,
+        "sensitivity_percent": 25.46583851,
+        "specificity_percent": 85.60606061
+      },
+      "printed_accuracy_percent": 62.8,
+      "strict_accuracy_increment_percent_points": 0.70588235,
+      "strict_three_matches_if_common_table": {
+        "FN": 158,
+        "FP": 0,
+        "TN": 264,
+        "TP": 3,
+        "accuracy_percent": 62.82352941,
+        "balanced_accuracy_percent": 50.93167702,
+        "sensitivity_percent": 1.86335404,
+        "specificity_percent": 100.0
+      },
+      "true_SCN": 161,
+      "true_other": 264
+    },
+    "Wu": {
+      "PPV_percent": 83.83838384,
+      "count_gap_if_same_threshold": 10,
+      "false_discovery_percent": 16.16161616,
+      "false_positive": 16,
+      "index_positive": 99,
+      "pathology_SCN_count": 678,
+      "reported_13_7_compatible_numerator_if_n678": [
+        93
+      ],
+      "sensitivity_if_common_frame_percent": 12.24188791,
+      "true_positive": 83,
+      "union_if_common_frame": 694
+    },
+    "Zhang_lesion_series": {
+      "16_3_percent_compatible_lesion_count": [
+        49
+      ],
+      "31_3_percent_compatible_lesion_count": [
+        94
+      ],
+      "36_3_percent_compatible_lesion_count": [
+        109
+      ],
+      "SCN_lesions": 300,
+      "SCN_patients": 294
+    },
+    "Zhu": {
+      "case_detection_percent": 32.69230769,
+      "duct_conditional_Wald_relabel_OR_lower_inferred_upper_P": [
+        0.184,
+        0.042,
+        0.80609524,
+        0.02470724
+      ],
+      "duct_printed_OR_CI_lower_CI_upper_P": [
+        0.025,
+        0.184,
+        0.042,
+        0.025
+      ],
+      "exact_preop_correct": 34,
+      "pathology_SCN": 104,
+      "pathology_other": 127,
+      "patients_total": 231,
+      "septation_positive_control_p": 0.01454572,
+      "solid_printed_OR_CI_lower_CI_upper_P": [
+        0.334,
+        0.107,
+        1.039,
+        0.058
+      ]
+    },
+    "known_MCN_vs_SCN_control_41": {
+      "FN": 3,
+      "FP": 4,
+      "TN": 16,
+      "TP": 18,
+      "accuracy_percent": 82.92682927,
+      "balanced_accuracy_percent": 82.85714286,
+      "sensitivity_percent": 85.71428571,
+      "specificity_percent": 80.0
+    }
+  },
+  "data_basis": "aggregate values in sources.json; arithmetic only"
+}
