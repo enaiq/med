@@ -11,6 +11,7 @@
 | [MIND at Home：居家照护试验与转引](mind-at-home-source-chain/report-zh.md) | 国内建议援引的综述把 18 月平均差与延伸随访检验量写在同一行。 |
 | [POLO：五年效用和模型生存](polo-maintenance-provenance/report-zh.md) | 复得华西模型的 1.91／1.22 QALY，并核出同参数推演存活与全队列 OS 不同。 |
 | [补核：LAP07 的死亡计数与随机分母](pancreatic-consolidation-evidence-lineage/lap07-early-transmission-zh.md) | 正式综述以 109／112 个死亡事件写作随机臂人数；原随机臂为 133／136。 |
+| [补核：CellSearch 效应方向与检测分组](mbc-cellsearch-zhao-sensitivity/report-zh.md) | 2023 年荟萃将阴性对阳性的 HR .386 排入另一检测组；统一方向后复算。 |
 
 ## 证据边界
 
