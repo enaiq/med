@@ -1,0 +1,19 @@
+# 肝纤维板层癌：分期、原发病例及切除分母的原刊溯源
+
+## 核实的问题
+
+1. **国内期刊的分期数字与同一参考文献表内的另一项原研究对应。** 《Chinese Clinical Oncology》Chaudhari等在 *Staging* 列纤维板层癌（FLC）AJCC Ⅲ期 **37.2%**、Ⅳ期 **42.3%**，紧接参考[45]。该引文是 Watanabe 等的 **660例肝细胞癌连续尸检**及淋巴结转移统计。双数与 Kaseb 等94例FLC的公开作者稿完全相同；Kaseb 是该综述的参考[47]。Kaseb采用 **AJCC第六版**，其正式排版 p198 改印为 **38.2%／42.3%**，人数仍为35／39。p199表1六个分期加总 **92**；用此分母为 **38.04%／42.39%**，用全94人为 **37.23%／41.49%**。正式正文Ⅲ期38.2又恰等于同版表中三个Ⅲ期子级印刷百分数 **5.5＋8.8＋23.9**。[Chaudhari，Staging与参考43、45、47](https://cco.amegroups.org/article/view/21275/html)；[Watanabe，期刊原著摘要](https://academic.oup.com/jjco/article-abstract/24/1/37/1802972)；[Kaseb，正式刊页，pp.198–199](https://doi.org/10.1159/000354698)；[Kaseb，作者稿，Methods及Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3913463/)
+2. **同一综述把肿瘤直径频率标作“T2”，把分子标记比例挂到一项早期人口登记研究。** *Staging* 把FLC **16%**、普通肝细胞癌 **37%** 置于“小于5公分（T2）”语句；参考[7]的原表3实际是最大径 **≤5 cm**，按全组人数分别为 **31/191**、**16,988/46,392**。综述自己引用的AJCC第八版则依肿瘤数、大小与血管侵犯共同界定T2。*Pathology* 所列特定人源分子标记 **>95%** 的直引[6]是 El-Serag与Davila **2004年** SEER 人口研究（68例FLC、7,896例HCC）；同综述的 *Molecular genetics* 另引[36] Honeyman等 **2014年** 的原始组织研究，后者报告所检样本 **15/15**。[Chaudhari，原文及参考6、7、36、43](https://cco.amegroups.org/article/view/21275/html)；[Eggert，原表3](https://pmc.ncbi.nlm.nih.gov/articles/PMC4040774/)；[AJCC第八版，NCI所载肝脏TNM分期表](https://www.cancer.gov/types/liver/hp/adult-liver-treatment-pdq)；[El-Serag与Davila，原始登记研究](https://onlinelibrary.wiley.com/doi/full/10.1002/hep.20096)；[Honeyman，原始研究摘要](https://pubmed.ncbi.nlm.nih.gov/24578576/)
+3. **同一Kaseb队列、同一枚复发相关估计，正文和表5的P值相差一位小数。** 正式 p200 *Factors Predictive of Recurrence-Free Survival* 对性别写 HR **3.1**、95% CI **1.09–8.71**、P **.3**；p201表5的男对女行列相同HR与区间、P **.03**。以同一系数按对数Wald口径从印刷区间复算，双侧 P 为 **.03285**。[Kaseb，正式卷期页，p200正文、p201表5](https://doi.org/10.1159/000354698)；[作者稿，相关正文及Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3913463/)
+4. **南京团队的50,218例登记分析，流程图的原发证据排除和基线表的原发字段出现两个计数口径；手术比例另有一处算术差。** Chen等 *Patients* 要求原发肿瘤证据，图1注明因此排除 **71**；但入组后表1的 **Primary tumor = No** 仍合计 **259**（普通型254、FLC 2、透明细胞型3），与单列的 **First malignant** 不同。图1的四项排除数恰能从91,087闭合到50,218，表1各类的原发字段也各自闭合。讨论把FLC肝切除写为 **89.2%（122/142）**；本分数为 **85.92%**，表1的全FLC分母241给 **50.62%**。表1的142包含局部治疗5、切除122、移植13和方式未知2；同一句的大范围切除比例 **67/122=54.92%** 则与印刷54.9%一致。[Chen，Patients、图1、表1、Discussion](https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.864106/full)
+5. **2026年FLC专病指南把初次切除亚组的61%并在全队列41人之后。** O’Neill等 *Section II: Surgery* 以来自Stipa的 **17例（61%）／41例** 描述再次手术。Stipa的原研究把41人分为 **28例初次完整肉眼切除、13例最初不可切除**；17例再次手术对应初次切除组 **60.71%**，以入组全队列为分母为 **41.46%**，相差 **19.25个百分点**。再次手术后的中位生存26个月在两端一致。[O’Neill，指南正文 Section II、参考78](https://pmc.ncbi.nlm.nih.gov/articles/PMC13307593/)；[Stipa，原著 Methods、Results、Discussion](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.1002/cncr.21703)
+
+## 核验口径及对照
+
+- **病理与人数分层：** 复旦大学附属肿瘤医院翁微微等在《中华病理学杂志》独立报告9例，正式摘要分开列两种标记证据类别 **6与3**，随访分母 **8与9** 也分开。该小样本只作为分母写法对照。Eggert两组由人数算回16%、37%，确证文献保留的是大小频率。2004年的登记研究、2014年的组织研究、国内九例组织研究及2022年的扩大登记分析，分别计量登记病例或所检标本，不作同一祖队列合并。[翁等，期刊卷期](https://uatwk.yiigle.com/cn/zhblxzz/toc/73515)；[NLM正式摘要](https://pubmed.ncbi.nlm.nih.gov/42706111/)
+- **算术和舍入：** 以精确十进制按刊载末位给出聚合率，Ⅲ期合并表中ⅢA—ⅢC，依次核全队列94和列出期别的92。采用常规一位小数四舍五入并枚举整数分母，35在1–94内只有分母94给37.2%，而印刷38.2%与42.3%分别不对应同计数范围内的整数分母；39/92截取一位可得42.3%。Cox核对仅比较印刷的对应关系，并按正态对数区间给补充P值。登记队列 Fig. 1 与表1的字段各自求和，同段67/122、同表122/241和Stipa的26个月均作正对照。
+- **可再跑和排重：** 在报告目录运行 `python3 -I -S verify.py | cmp results.json -`。具体版位与查重范围见 [sources.json](sources.json)、[registered-scope.md](registered-scope.md)、[prior-checks.json](prior-checks.json)。沿用 [Handmer](https://science.caseyhandmer.com/alzheimers/) 的原刊定位、比对和去重程序，检验对象为来源与公开聚合数字。
+
+## 局限与解释边界
+
+作者稿数对吻合用于定位证据谱系，不能单凭此确认综述作者打开过哪个版本或推断意图。Kaseb终稿与作者稿的百分数、原生P编辑或检验口径需要以作者输出核对；本报告不更改原始终点结论。Chen 的流程“有原发证据”与表1“Primary tumor”若来自不同登记字段或时间窗，两者可有不同编码；汇总表无法确定是哪条SEER变量。两组目录的检索范围有限；结果不等于领域中无既有报告，也不构成实验、临床操作或作者动机的结论。
