@@ -1,0 +1,100 @@
+{
+  "qingdao_imaging": {
+    "reported_cohort_n": 18,
+    "enhanced_ct_certain_diagnosis_and_tested": [
+      12,
+      15
+    ],
+    "ultrasound_certain_diagnosis_and_tested": [
+      1,
+      5
+    ],
+    "enhanced_ct_and_ultrasound_crude_percent": [
+      80.0,
+      20.0
+    ],
+    "compatible_overlap_range": [
+      2,
+      5
+    ],
+    "per_overlap": [
+      {
+        "n_in_both": 2,
+        "ct_minus_ultrasound_diagnoses": [
+          -1,
+          2
+        ],
+        "min_two_sided_exact_mcnemar_p": 0.5
+      },
+      {
+        "n_in_both": 3,
+        "ct_minus_ultrasound_diagnoses": [
+          -1,
+          3
+        ],
+        "min_two_sided_exact_mcnemar_p": 0.25
+      },
+      {
+        "n_in_both": 4,
+        "ct_minus_ultrasound_diagnoses": [
+          0,
+          4
+        ],
+        "min_two_sided_exact_mcnemar_p": 0.125
+      },
+      {
+        "n_in_both": 5,
+        "ct_minus_ultrasound_diagnoses": [
+          1,
+          4
+        ],
+        "min_two_sided_exact_mcnemar_p": 0.125
+      }
+    ],
+    "minimum_two_sided_exact_mcnemar_p": 0.125,
+    "independent_fisher_p_inapplicable_as_unpaired_design_diagnostic": 0.030701754386,
+    "full_cohort_hypothetical_result_count_bounds_ct_and_ultrasound": [
+      [
+        12,
+        15
+      ],
+      [
+        1,
+        14
+      ]
+    ],
+    "full_cohort_hypothetical_ct_minus_us_percent_point_bounds": [
+      -11.111111111,
+      77.777777778
+    ]
+  },
+  "miao_687_rating_context": {
+    "all_retroperitoneal_tumors": 687,
+    "primary_and_secondary": [
+      592,
+      95
+    ],
+    "benign_and_malignant_teratoma_counts": [
+      34,
+      12
+    ],
+    "printed_benign_teratoma_percent_all_chinese": "5%",
+    "printed_benign_teratoma_percent_all_english": "5.0%",
+    "computed_benign_teratoma_percent": 4.949053857351,
+    "numerator_half_open_interval_for_direct_5_0_rounding": [
+      34.0065,
+      34.6935
+    ],
+    "compatible_integer_numerators_for_direct_5_0_rounding": [],
+    "direct_half_up_at_integer_percent": "5",
+    "direct_half_up_at_one_decimal_percent": "4.9",
+    "two_step_nearest_via_two_decimals": "5.0"
+  },
+  "citation_4_percent_labels": {
+    "qingdao_numerator": "adult retroperitoneal teratomas",
+    "qingdao_denominator": "all teratomas",
+    "sasi_review_numerator": "retroperitoneal teratomas without an adult restriction",
+    "sasi_review_denominator": "all primary teratomas",
+    "printed_percentage_both": 4
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "lu_1997_historical_unresectability_of_vessels": {
+    "recomputed_sensitivity_specificity_ppv_npv_pct": [
+      84.0,
+      98.1818181818,
+      95.4545454545,
+      93.1034482759
+    ],
+    "tp_fp_fn_tn": [
+      21,
+      1,
+      4,
+      54
+    ]
+  },
+  "she_2024": {
+    "arterial_specificity_discordants_mri_only_false_positive_ct_only_false_positive_and_p": [
+      [
+        3,
+        5,
+        0.7265625
+      ],
+      [
+        2,
+        4,
+        0.6875
+      ],
+      [
+        1,
+        3,
+        0.625
+      ],
+      [
+        0,
+        2,
+        0.5
+      ]
+    ],
+    "arterial_specificity_independent_pearson_chi2_and_p": [
+      0.5063897764,
+      0.4767058845
+    ],
+    "arterial_specificity_mri_ct_pct": [
+      99.0536277603,
+      98.4227129338
+    ],
+    "arterial_specificity_paired_two_sided_exact_p_min_max": [
+      0.5,
+      0.7265625
+    ],
+    "table4_binary_workpoint_auc_controls": {
+      "CT": {
+        "artery": {
+          "binary_score_auc_equals_balanced_accuracy": 0.7648408374,
+          "published_auc": 0.765,
+          "reference_positive_negative": [
+            11,
+            317
+          ],
+          "three_decimal_match": true,
+          "tp_fp_fn_tn": [
+            6,
+            5,
+            5,
+            312
+          ]
+        },
+        "vein": {
+          "binary_score_auc_equals_balanced_accuracy": 0.7122171946,
+          "published_auc": 0.712,
+          "reference_positive_negative": [
+            17,
+            65
+          ],
+          "three_decimal_match": true,
+          "tp_fp_fn_tn": [
+            8,
+            3,
+            9,
+            62
+          ]
+        }
+      },
+      "MRI": {
+        "artery": {
+          "binary_score_auc_equals_balanced_accuracy": 0.8589045024,
+          "published_auc": 0.859,
+          "reference_positive_negative": [
+            11,
+            317
+          ],
+          "three_decimal_match": true,
+          "tp_fp_fn_tn": [
+            8,
+            3,
+            3,
+            314
+          ]
+        },
+        "vein": {
+          "binary_score_auc_equals_balanced_accuracy": 0.8669683258,
+          "published_auc": 0.867,
+          "reference_positive_negative": [
+            17,
+            65
+          ],
+          "three_decimal_match": true,
+          "tp_fp_fn_tn": [
+            13,
+            2,
+            4,
+            63
+          ]
+        }
+      },
+      "combined": {
+        "artery": {
+          "binary_score_auc_equals_balanced_accuracy": 0.9012044738,
+          "published_auc": 0.901,
+          "reference_positive_negative": [
+            11,
+            317
+          ],
+          "three_decimal_match": true,
+          "tp_fp_fn_tn": [
+            9,
+            5,
+            2,
+            312
+          ]
+        },
+        "vein": {
+          "binary_score_auc_equals_balanced_accuracy": 0.8809954751,
+          "published_auc": 0.881,
+          "reference_positive_negative": [
+            17,
+            65
+          ],
+          "three_decimal_match": true,
+          "tp_fp_fn_tn": [
+            14,
+            4,
+            3,
+            61
+          ]
+        }
+      }
+    }
+  },
+  "wang_2024": {
+    "all_candidates_for_each_row_up_to_total_vessels": {
+      "all": [
+        {
+          "margins": {
+            "imaging_positive_negative": [
+              272,
+              70
+            ],
+            "n": 342,
+            "reference_positive_negative": [
+              285,
+              57
+            ]
+          },
+          "rates_and_kappa": [
+            93.2748538012,
+            93.6842105263,
+            91.2280701754,
+            98.1617647059,
+            74.2857142857,
+            0.7781350482
+          ],
+          "tp_fp_fn_tn": [
+            267,
+            5,
+            18,
+            52
+          ]
+        }
+      ],
+      "artery": [
+        {
+          "margins": {
+            "imaging_positive_negative": [
+              192,
+              36
+            ],
+            "n": 228,
+            "reference_positive_negative": [
+              196,
+              32
+            ]
+          },
+          "rates_and_kappa": [
+            95.6140350877,
+            96.4285714286,
+            90.625,
+            98.4375,
+            80.5555555556,
+            0.8272727273
+          ],
+          "tp_fp_fn_tn": [
+            189,
+            3,
+            7,
+            29
+          ]
+        }
+      ],
+      "vein": [
+        {
+          "margins": {
+            "imaging_positive_negative": [
+              80,
+              34
+            ],
+            "n": 114,
+            "reference_positive_negative": [
+              89,
+              25
+            ]
+          },
+          "rates_and_kappa": [
+            86.8421052632,
+            86.5168539326,
+            88.0,
+            96.25,
+            64.7058823529,
+            0.6597692002
+          ],
+          "tp_fp_fn_tn": [
+            77,
+            3,
+            12,
+            22
+          ]
+        },
+        {
+          "margins": {
+            "imaging_positive_negative": [
+              160,
+              68
+            ],
+            "n": 228,
+            "reference_positive_negative": [
+              178,
+              50
+            ]
+          },
+          "rates_and_kappa": [
+            86.8421052632,
+            86.5168539326,
+            88.0,
+            96.25,
+            64.7058823529,
+            0.6597692002
+          ],
+          "tp_fp_fn_tn": [
+            154,
+            6,
+            24,
+            44
+          ]
+        },
+        {
+          "margins": {
+            "imaging_positive_negative": [
+              240,
+              102
+            ],
+            "n": 342,
+            "reference_positive_negative": [
+              267,
+              75
+            ]
+          },
+          "rates_and_kappa": [
+            86.8421052632,
+            86.5168539326,
+            88.0,
+            96.25,
+            64.7058823529,
+            0.6597692002
+          ],
+          "tp_fp_fn_tn": [
+            231,
+            9,
+            36,
+            66
+          ]
+        }
+      ]
+    },
+    "component_sum_rates_and_kappa": [
+      92.6900584795,
+      93.3333333333,
+      89.4736842105,
+      97.7941176471,
+      72.8571428571,
+      0.7588424437
+    ],
+    "difference_in_agreements": 2,
+    "printed_whole_minus_component_sum_tp_fp_fn_tn": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "summed_artery_and_vein_tp_fp_fn_tn": [
+      266,
+      6,
+      19,
+      51
+    ],
+    "two_disjoint_groups_exhausting_342_unique_artery_and_vein": [
+      [
+        189,
+        3,
+        7,
+        29
+      ],
+      [
+        77,
+        3,
+        12,
+        22
+      ]
+    ]
+  }
+}

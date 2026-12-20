@@ -1,0 +1,151 @@
+{
+  "she_2024": {
+    "participants": 82,
+    "participant_reference_positive": 25,
+    "participant_reference_negative": 57,
+    "published_arterial_specificity_mri_vs_ct_p_below": 0.001,
+    "counts_order": [
+      "TP",
+      "FP",
+      "FN",
+      "TN"
+    ],
+    "venue": {
+      "MRI": {
+        "vein": [
+          13,
+          2,
+          4,
+          63
+        ],
+        "artery": [
+          8,
+          3,
+          3,
+          314
+        ]
+      },
+      "CT": {
+        "vein": [
+          8,
+          3,
+          9,
+          62
+        ],
+        "artery": [
+          6,
+          5,
+          5,
+          312
+        ]
+      }
+    },
+    "table4_columns": [
+      "sensitivity",
+      "specificity",
+      "auc"
+    ],
+    "table4": {
+      "MRI": {
+        "vein": [
+          0.765,
+          0.969,
+          0.867
+        ],
+        "artery": [
+          0.727,
+          0.991,
+          0.859
+        ]
+      },
+      "CT": {
+        "vein": [
+          0.471,
+          0.954,
+          0.712
+        ],
+        "artery": [
+          0.545,
+          0.984,
+          0.765
+        ]
+      },
+      "combined": {
+        "vein": [
+          0.824,
+          0.938,
+          0.881
+        ],
+        "artery": [
+          0.818,
+          0.984,
+          0.901
+        ]
+      }
+    }
+  },
+  "wang_2024": {
+    "participants": 57,
+    "reference_vessels": {
+      "affected": 285,
+      "unaffected": 57
+    },
+    "rates_columns": [
+      "accuracy_pct",
+      "sensitivity_pct",
+      "specificity_pct",
+      "ppv_pct",
+      "npv_pct",
+      "kappa"
+    ],
+    "printed": {
+      "all": [
+        93.27,
+        93.68,
+        91.23,
+        98.16,
+        74.29,
+        0.778
+      ],
+      "artery": [
+        95.61,
+        96.43,
+        90.63,
+        98.44,
+        80.56,
+        0.827
+      ],
+      "vein": [
+        86.84,
+        86.52,
+        88,
+        96.25,
+        64.71,
+        0.66
+      ]
+    }
+  },
+  "lu_1997_historical": {
+    "vessels_by_grades_0_to_4": [
+      48,
+      3,
+      7,
+      8,
+      14
+    ],
+    "unresectable_by_grades_0_to_4": [
+      0,
+      0,
+      4,
+      7,
+      14
+    ],
+    "high_group_starting_grade": 3,
+    "reported_sensitivity_specificity_ppv_npv_pct": [
+      84,
+      98,
+      95,
+      93
+    ]
+  }
+}
