@@ -1,0 +1,78 @@
+{
+  "lin": {
+    "doi":"10.3389/fonc.2025.1613093", "published_total":197,
+    "published_intrahepatic_recurrence_over_followup":122,
+    "published_positive_by_one_year":37,
+    "printed_test_percent":20,
+    "table1_fields":["total","male","age_ge60","bmi_lt24","bmi24_to28","bmi_gt28","major_comorbidity","node_positive","synchronous","multiple_metastases","crs_high","crs_low","crs_missing","cea_lt5","cea_ge5","cea_missing","tumor_ge5cm","bilobar","preop_chemo","preop_pve","nash_yes"],
+    "table1_all":[197,117,110,55,62,80,109,69,111,114,51,117,29,66,102,29,41,86,122,23,70],
+    "table1_early":[37,26,20,15,8,14,17,14,23,24,12,21,4,12,21,4,10,21,30,7,11],
+    "table2_radiomics_acc_ppv_recall_auc":{
+      "AdaBoost":["62.07","84.21","66.67","63.23"],
+      "Bagging":["63.80","86.49","66.67","55.62"],
+      "BernoulliNB":["17.24","0","0","50.00"],
+      "Calibrated Classifier":["65.52","93.75","62.50","71.46"],
+      "Decision Tree":["63.80","82.93","70.83","50.42"],
+      "Extra Tree":["62.07","84.21","66.67","56.77"],
+      "Gaussian NB":["53.45","92.00","47.92","70.83"],
+      "Gradient Boosting":["72.41","88.10","77.08","66.15"],
+      "Kneighbors":["55.17","92.31","50.00","60.00"],
+      "LightGBM":["67.24","89.19","68.75","62.29"],
+      "LDA":["63.80","90.91","62.50","63.54"],
+      "Logistic Regression":["50","82.76","50.00","67.50"],
+      "MLP":["27.59","100","12.50","56.67"],
+      "QDA":["67.24","85.37","72.92","67.29"],
+      "Random Forest":["65.52","83.33","72.92","58.33"]
+    },
+    "table3_combined_acc_ppv_recall_auc":{
+      "AdaBoost":["72.41","86.36","79.17","63.54"],
+      "Bagging":["70.69","86.05","77.08","54.37"],
+      "BernoulliNB":["70.69","87.80","75.00","65.52"],
+      "Calibrated Classifier":["56.90","84.85","58.33","66.25"],
+      "Decision Tree":["67.24","87.18","70.83","60.42"],
+      "Extra Tree":["74.14","83.67","85.42","67.50"],
+      "Gaussian NB":["55.17","89.29","52.08","65.62"],
+      "Gradient Boosting":["75.86","85.42","85.42","63.54"],
+      "Kneighbors":["56.90","82.86","60.42","45.62"],
+      "LightGBM":["77.59","83.02","91.67","62.08"],
+      "LDA":["62.07","88.24","62.50","73.33"],
+      "Logistic Regression":["51.72","83.33","52.08","61.04"],
+      "MLP":["44.83","86.36","39.58","63.96"],
+      "QDA":["82.76","82.76","100.00","49.48"],
+      "Random Forest":["75.86","84.00","87.50","70.83"]
+    }
+  },
+  "zhou": {
+    "doi":"10.1002/cai2.70000",
+    "cluster1_cluster2":[96,101],
+    "table1_liver_recurrences":[47,34],
+    "table1_crs_low":[48,69], "table1_crs_high":[29,22],
+    "table2_cindex_crs_tbs_habitat":[0.52,0.57,0.52],
+    "table2_ibs_crs_tbs_habitat":[0.30,0.29,0.26],
+    "figure3_axis_label":["Time (year)","Time (year)","Time (year)"],
+    "figure3_axis_ticks_in_each_panel":[0,20,40,60,80,100,120],
+    "figure5_per_color_solid_y_min_max":{"CRS_low":[7,816],"CRS_high":[824,1173],"habitat_C2":[8,636],"habitat_C1":[642,1173]}
+  },
+  "simpson": {
+    "cohort_2017_n":198,"cohort_2017_actual_any_recurrence":132,
+    "cohort_2017_actual_liver_involvement":81,"cohort_2017_actual_liver_only":43,
+    "source_workbook_hash":"5bf16bf1baba8ce0f60e80a920365da8a0907e0ed4db561b0690ad6c952af38b"
+  },
+  "tcia_v2_frozen_public_aggregates":{
+    "n":197,
+    "all_column_matches":21,
+    "actual_death":107,"actual_any_recurrence":131,"actual_liver_recurrence":81,
+    "actual_any_recurrence_but_liver_flag_0":50,"dfs_composite_any_or_death":138,
+    "hepatic_dfs_composite_liver_or_death":122,"death_without_liver_flag":41,
+    "strict_liver_n_le12_months":35,"strict_liver_n_lt12_months":35,
+    "strict_liver_n_le12_low_bmi":16,"marginal_matches_strict_liver_le12":8,
+    "widened_liver_n_lt13_months":37,"marginal_matches_widened_liver_lt13":12,
+    "any_recurrence_only_le12_months":58,"dfs_composite_any_or_death_le12_months":58,
+    "hepatic_composite_le12_months":38,"hepatic_composite_le12_actual_liver":35,
+    "hepatic_composite_le12_death_no_liver":3,
+    "single_reclassification_match_count":1,
+    "marginal_matches_after_unique_reclassification":21,
+    "marginal_matched_positive_count":37,"matched_actual_liver":34,"matched_death_no_liver":3,
+    "maximum_months_ceil_os_dfs_hdfs":[132,132,132]
+  }
+}
