@@ -6,6 +6,7 @@
 | --- | --- |
 | [ENZARAD 对照标签与安全计数](enzarad-comparator-time-analysis-lineage/report-zh.md) | 原刊同段对照写作NSAA与安慰剂；中文报道两臂‘185例次’实际是每臂按个体最高等级计算的185人。 |
 | [COG-12 的截点与同样本 ROC 下界](chinese-cog12-roc-moment-and-lineage/report-zh.md) | 徐州摘要与正文刊两套率；按表2同完整样本等权计分时，经验AUC保守下界.90117，原刊为.875与.885。 |
+| [外阴鳞癌模型的分组与验证](vulvar-prognostic-model-validation/report-zh.md) | 表1的20个类别块及对应统计都闭合在5,140／1,652；表头和正文为5,094／1,698。 |
 
 ## 证据边界
 

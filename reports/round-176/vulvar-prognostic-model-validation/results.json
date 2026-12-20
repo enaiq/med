@@ -1,0 +1,660 @@
+{
+  "Hu_2019_initial_official_indexed_p924_abstract": {
+    "crude_recurrence_fraction_not_survival_estimate": 0.392156862745,
+    "deaths": 3,
+    "recurrences": 20,
+    "stage_IA_IB": [
+      12,
+      39
+    ],
+    "stage_I_n": 51
+  },
+  "Lei_2020_internal_observed_split": {
+    "calibration_years": [
+      3,
+      5
+    ],
+    "compatible_same_value_range": [
+      0.7545,
+      0.755
+    ],
+    "printed_lower_endpoints": [
+      0.75,
+      0.755
+    ],
+    "total": 2166,
+    "train": 1518,
+    "validation": 648
+  },
+  "Zhang_2023_Cox_nomogram": {
+    "OS_printed_selection_P_less_than": 0.02,
+    "OS_published_over_threshold": [
+      "PD-L1",
+      "CD8"
+    ],
+    "PFS_invariant_ratio": {
+      "comparison": "PFS lymph-node positivity over high Ki-67 coefficient contrast",
+      "log_HR_ratio_range": [
+        1.240866926791,
+        1.241278112757
+      ],
+      "points_ratio_range": [
+        0.801526717557,
+        0.829457364341
+      ]
+    },
+    "points": {
+      "OS": {
+        "CD8": {
+          "points_range_with_published_inputs_rounding": [
+            64.051930591052,
+            65.188348595179
+          ],
+          "printed_HR": 0.214,
+          "printed_P": 0.024,
+          "printed_adverse_state_points": 60,
+          "rounding_windows_intersect": false,
+          "same_coefficient_points": 64.618641270691
+        },
+        "HPV": {
+          "points_range_with_published_inputs_rounding": [
+            99.5,
+            100.5
+          ],
+          "printed_HR": 0.092,
+          "printed_P": 0.016,
+          "printed_adverse_state_points": 100,
+          "rounding_windows_intersect": true,
+          "same_coefficient_points": 100.0
+        },
+        "Ki-67": {
+          "points_range_with_published_inputs_rounding": [
+            85.988353342122,
+            87.254474816467
+          ],
+          "printed_HR": 7.899,
+          "printed_P": 0.006,
+          "printed_adverse_state_points": 88,
+          "rounding_windows_intersect": false,
+          "same_coefficient_points": 86.620495060045
+        },
+        "PD-L1": {
+          "points_range_with_published_inputs_rounding": [
+            64.70274024477,
+            65.660337673545
+          ],
+          "printed_HR": 4.736,
+          "printed_P": 0.077,
+          "printed_adverse_state_points": null,
+          "rounding_windows_intersect": null,
+          "same_coefficient_points": 65.180829905199
+        },
+        "age": {
+          "points_range_with_published_inputs_rounding": [
+            73.840116668331,
+            74.929930535363
+          ],
+          "printed_HR": 5.899,
+          "printed_P": 0.009,
+          "printed_adverse_state_points": null,
+          "rounding_windows_intersect": null,
+          "same_coefficient_points": 74.384225210814
+        }
+      },
+      "PFS": {
+        "CD8": {
+          "points_range_with_published_inputs_rounding": [
+            66.463199999261,
+            67.59844266025
+          ],
+          "printed_HR": 0.236,
+          "printed_P": 0.014,
+          "printed_adverse_state_points": null,
+          "rounding_windows_intersect": null,
+          "same_coefficient_points": 67.029378671269
+        },
+        "HPV": {
+          "points_range_with_published_inputs_rounding": [
+            99.5,
+            100.5
+          ],
+          "printed_HR": 0.116,
+          "printed_P": 0.011,
+          "printed_adverse_state_points": 100,
+          "rounding_windows_intersect": true,
+          "same_coefficient_points": 100.0
+        },
+        "Ki-67": {
+          "points_range_with_published_inputs_rounding": [
+            60.054303816877,
+            60.913799753787
+          ],
+          "printed_HR": 3.68,
+          "printed_P": 0.042,
+          "printed_adverse_state_points": 65,
+          "rounding_windows_intersect": false,
+          "same_coefficient_points": 60.483421605614
+        },
+        "LNM": {
+          "points_range_with_published_inputs_rounding": [
+            74.534943013457,
+            75.595198408558
+          ],
+          "printed_HR": 5.038,
+          "printed_P": 0.056,
+          "printed_adverse_state_points": 53,
+          "rounding_windows_intersect": false,
+          "same_coefficient_points": 75.064310856739
+        },
+        "PD-L1": {
+          "points_range_with_published_inputs_rounding": [
+            76.967769337709,
+            78.061851725451
+          ],
+          "printed_HR": 5.311,
+          "printed_P": 0.045,
+          "printed_adverse_state_points": 65,
+          "rounding_windows_intersect": false,
+          "same_coefficient_points": 77.514028559753
+        },
+        "age": {
+          "points_range_with_published_inputs_rounding": [
+            49.103970083938,
+            49.812466918181
+          ],
+          "printed_HR": 2.902,
+          "printed_P": 0.058,
+          "printed_adverse_state_points": 51,
+          "rounding_windows_intersect": false,
+          "same_coefficient_points": 49.457683650077
+        }
+      }
+    },
+    "proof_condition": "Same additive binary Cox coefficients, each axis has its minimum zero, common point scale fixed by HPV negative. Alternative fits or graphical read-offs change interpretation."
+  },
+  "Zhang_2023_reports_and_tests": {
+    "CD8_PDL1_binary_results_P": 0.036,
+    "binary_margins_CD8_high_PDL1_positive": [
+      48,
+      57
+    ],
+    "body_calibration_compares_years": [
+      3,
+      5
+    ],
+    "bootstrap_repetitions": 1000,
+    "patients": 69,
+    "positive_control_Fisher_for_stage_and_CD8": 0.027100112464,
+    "published_FIGO_CD8_counts": [
+      [
+        15,
+        16
+      ],
+      [
+        33,
+        53
+      ]
+    ],
+    "published_figure_2_caption_calibration_years": [
+      2,
+      3
+    ],
+    "same_margins_positive_sign_and_published_P_compatible_Fisher_results": [
+      0.035605927468
+    ]
+  },
+  "Zhou_Yue_2021_Table1": {
+    "absolute_difference_each_column": 46,
+    "all_frequency_columns": [
+      5140,
+      1652
+    ],
+    "body_and_table_header": [
+      5094,
+      1698
+    ],
+    "both_totals": 6792,
+    "complete_categorical_blocks": 20,
+    "denominators_consistent_with_row_percentages_alone": [
+      [
+        5140
+      ],
+      [
+        1652
+      ]
+    ],
+    "details": {
+      "AJCC stage": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.925925492602,
+        "P_reported": "0.926",
+        "category_count": 6,
+        "df": 5,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 1.385198797601,
+        "percentages_matching_observed_margins": [
+          6,
+          6
+        ],
+        "percentages_matching_printed_denominators": [
+          2,
+          0
+        ]
+      },
+      "Age": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.859494834604,
+        "P_reported": "0.859",
+        "category_count": 4,
+        "df": 3,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 0.757955255358,
+        "percentages_matching_observed_margins": [
+          4,
+          4
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          0
+        ]
+      },
+      "Chemotherapy": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.797344082874,
+        "P_reported": "0.797",
+        "category_count": 2,
+        "df": 1,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 0.065938980135,
+        "percentages_matching_observed_margins": [
+          2,
+          2
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          0
+        ]
+      },
+      "FIGO stage": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.809234609955,
+        "P_reported": "0.809",
+        "category_count": 5,
+        "df": 4,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 1.597537757131,
+        "percentages_matching_observed_margins": [
+          5,
+          5
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          0
+        ]
+      },
+      "Historic stage": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.385913446915,
+        "P_reported": "0.386",
+        "category_count": 4,
+        "df": 3,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 3.037276882373,
+        "percentages_matching_observed_margins": [
+          4,
+          4
+        ],
+        "percentages_matching_printed_denominators": [
+          1,
+          0
+        ]
+      },
+      "Insurance": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.594212660689,
+        "P_reported": "0.594",
+        "category_count": 4,
+        "df": 3,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 1.896270604233,
+        "percentages_matching_observed_margins": [
+          4,
+          4
+        ],
+        "percentages_matching_printed_denominators": [
+          1,
+          0
+        ]
+      },
+      "Invasion depth": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.846336769005,
+        "P_reported": "0.846",
+        "category_count": 3,
+        "df": 2,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 0.333675852952,
+        "percentages_matching_observed_margins": [
+          3,
+          3
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          0
+        ]
+      },
+      "Lymphadenectomy": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.257711426731,
+        "P_reported": "0.258",
+        "category_count": 3,
+        "df": 2,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 2.711829642185,
+        "percentages_matching_observed_margins": [
+          3,
+          3
+        ],
+        "percentages_matching_printed_denominators": [
+          1,
+          1
+        ]
+      },
+      "M stage": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.493896100996,
+        "P_reported": "0.494",
+        "category_count": 3,
+        "df": 2,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 1.41086021157,
+        "percentages_matching_observed_margins": [
+          3,
+          3
+        ],
+        "percentages_matching_printed_denominators": [
+          2,
+          0
+        ]
+      },
+      "Marital status": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.810327888746,
+        "P_reported": "0.81",
+        "category_count": 4,
+        "df": 3,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 0.96248712891,
+        "percentages_matching_observed_margins": [
+          4,
+          4
+        ],
+        "percentages_matching_printed_denominators": [
+          1,
+          0
+        ]
+      },
+      "N stage": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.333041165972,
+        "P_reported": "0.333",
+        "category_count": 5,
+        "df": 4,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 4.581082471348,
+        "percentages_matching_observed_margins": [
+          5,
+          5
+        ],
+        "percentages_matching_printed_denominators": [
+          1,
+          1
+        ]
+      },
+      "Outcome": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.500395788569,
+        "P_reported": "0.500",
+        "category_count": 4,
+        "df": 3,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 2.363869228953,
+        "percentages_matching_observed_margins": [
+          4,
+          4
+        ],
+        "percentages_matching_printed_denominators": [
+          1,
+          0
+        ]
+      },
+      "Pathological grade": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.175940452924,
+        "P_reported": "0.176",
+        "category_count": 4,
+        "df": 3,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 4.944046930274,
+        "percentages_matching_observed_margins": [
+          4,
+          4
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          0
+        ]
+      },
+      "Primary site": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.346438406835,
+        "P_reported": "0.346",
+        "category_count": 5,
+        "df": 4,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 4.467334062533,
+        "percentages_matching_observed_margins": [
+          5,
+          5
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          1
+        ]
+      },
+      "Radiotherapy": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.146991931769,
+        "P_reported": "0.147",
+        "category_count": 2,
+        "df": 1,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 2.103192649232,
+        "percentages_matching_observed_margins": [
+          2,
+          2
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          0
+        ]
+      },
+      "SLNB": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.124685373427,
+        "P_reported": "0.125",
+        "category_count": 3,
+        "df": 2,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 4.163923454528,
+        "percentages_matching_observed_margins": [
+          3,
+          3
+        ],
+        "percentages_matching_printed_denominators": [
+          2,
+          1
+        ]
+      },
+      "Surgery type": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.146249323803,
+        "P_reported": "0.146",
+        "category_count": 4,
+        "df": 3,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 5.375950238552,
+        "percentages_matching_observed_margins": [
+          4,
+          4
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          0
+        ]
+      },
+      "T stage": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.688803473776,
+        "P_reported": "0.689",
+        "category_count": 5,
+        "df": 4,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 2.255931534249,
+        "percentages_matching_observed_margins": [
+          5,
+          5
+        ],
+        "percentages_matching_printed_denominators": [
+          2,
+          1
+        ]
+      },
+      "Tumor size": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.999487722103,
+        "P_reported": "0.999",
+        "category_count": 4,
+        "df": 3,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 0.015528854751,
+        "percentages_matching_observed_margins": [
+          4,
+          4
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          0
+        ]
+      },
+      "Year of diagnosis": {
+        "P_matches_at_published_precision": true,
+        "P_recomputed": 0.637594157382,
+        "P_reported": "0.638",
+        "category_count": 2,
+        "df": 1,
+        "observed_margins": [
+          5140,
+          1652
+        ],
+        "pearson_chi_square": 0.221902446354,
+        "percentages_matching_observed_margins": [
+          2,
+          2
+        ],
+        "percentages_matching_printed_denominators": [
+          0,
+          0
+        ]
+      }
+    },
+    "empirical_split": [
+      0.756772673734,
+      0.243227326266
+    ],
+    "matching_pearson_P_count": 20,
+    "paired_category_rows": 76,
+    "percent_matches_from_counts": [
+      76,
+      76
+    ],
+    "percent_matches_from_header": [
+      14,
+      5
+    ]
+  },
+  "Zhu_2025_public_abstract": {
+    "C_index_training_external": [
+      0.785,
+      0.729
+    ],
+    "endpoint": "CSS",
+    "publicly_stated_diagnosis_window": [
+      2010,
+      2019
+    ],
+    "reference_numbers_Zhou_Yue_Lei_Zhang": [
+      17,
+      18,
+      19
+    ],
+    "stage": 1
+  }
+}

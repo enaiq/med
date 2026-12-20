@@ -1,0 +1,63 @@
+{
+  "checked_date_utc": "2026-12-20",
+  "repository": {
+    "name": "enaiq/med",
+    "branch": "review/med-audits",
+    "pinned_commit": "694ef8a050eaf384015745ed25245920c0819138cca7f79e1cc0558a4adfa393",
+    "entries": 8056,
+    "truncated": false,
+    "scope": "Public path scan and read of nearby reports/sources after exclusions."
+  },
+  "nearest": [
+    {
+      "path": "reports/round-131/vulvar-sentinel-evidence/report-zh.md",
+      "distinct": "GROINSS and GOG sentinel-node study citation and recurrence evidence, rather than indexed model table splits or Cox point conversion."
+    },
+    {
+      "path": "reports/round-74/vulvar-hsil-provenance/report-zh.md",
+      "distinct": "Pre-invasive HSIL treatment and natural history, not the present invasive prognosis models."
+    },
+    {
+      "path": "reports/round-123/vaginal-melanoma-evidence/report-zh.md",
+      "distinct": "Vaginal melanoma with vulvar comparison, different histology and outcome data."
+    }
+  ],
+  "web_checks": [
+    {
+      "search": "Visible Blacklight case page text",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "exact_identifiers": [
+        "10.3389/fmed.2021.777605",
+        "10.1186/s12885-023-11039-2",
+        "10.21037/atm-20-3240",
+        "10.1177/10732748251357144",
+        "10.3969/j.issn.0253-9802.2019.12.011"
+      ],
+      "result": "Zero matches for the listed exact identifiers in returned visible page text."
+    },
+    {
+      "search": "Visible Metascience Observatory findings text",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "exact_identifiers": [
+        "10.3389/fmed.2021.777605",
+        "10.1186/s12885-023-11039-2",
+        "10.21037/atm-20-3240",
+        "10.1177/10732748251357144",
+        "10.3969/j.issn.0253-9802.2019.12.011"
+      ],
+      "result": "Zero matches for the listed exact identifiers in returned visible page text."
+    },
+    {
+      "search": "Publicly indexed PubPeer/correction/retraction and published count-pair fingerprint queries",
+      "keys": [
+        "10.3389/fmed.2021.777605",
+        "10.1186/s12885-023-11039-2",
+        "10.21037/atm-20-3240",
+        "10.1177/10732748251357144",
+        "Zhou Yue vulvar 5140 1652 5094 1698"
+      ],
+      "result": "Returned journal papers and related citation, without a surfaced prior report reproducing the four-count split or conditional Cox coefficient point inversion. The downstream original openly cites the three upstream papers."
+    }
+  ],
+  "limitation": "Searches are bounded by visible indexing and sampled adjacent reports; publication relationships do not establish individual-level overlap."
+}
