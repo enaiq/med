@@ -6,6 +6,7 @@
 | --- | --- |
 | [晚期胃癌二线随机证据与间接比较](rainbow-second-line-evidence/report-zh.md) | FRUTIGA–RAINBOW-Asia 的20个月RMST比正文1.25〔1.03–1.52〕、表2为1.21〔0.48–3.04〕；国内解读的 DESTINY-Gastric 入组与锁库数字复核。 |
 | [胰腺实性假乳头状肿瘤](pancreatic-spn-outcome-audit/report-zh.md) | 455人训练的五例治疗后复发与已列SEER发布字段口径相离；国内影像表七组闭合37/67，MRI/CT同队列配对可行区复算。 |
+| [早期口腔鳞癌择期颈清](oral-neck-dissection-evidence/report-zh.md) | 观察组高分化19人的普通KM上界与95.0%分离，生存及转移指向同套互换分母；刘等RFS/RRFS文字方向与数字相反。 |
 
 ## 证据边界
 
