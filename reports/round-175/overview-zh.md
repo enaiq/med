@@ -8,6 +8,7 @@
 | [STARGLO 的不良事件方向与随机设计](starglo-safety-allocation-evidence/report-zh.md) | 国内转引把CRS方向写反，正式汇总为76／172对0／88；原随机分配为2∶1，国内编译写等比。 |
 | [中文版 ADLQ 的项数与跌倒基线统计](chinese-adlq-version-and-falls-tabulation/report-zh.md) | 中文最终版为23项，后续综述列28项；北京队列两项功能障碍的刊载P与公布计数的复算分离。 |
 | [缺血性卒中模型的测试四格与校准分母](ischemic-stroke-outcome-validation-audit/report-zh.md) | 南京表3两行各对应两套真阴性数；汕头验证如以不良结局为正类，需要305–308例而全队列仅301例。 |
+| [肝癌血清评分的阈值与预测值](hcc-galad-clinical-validation-evidence/report-zh.md) | 同截点下肝硬化对照假阳性率18.99%，全体对照15.92%；低AFP验证与全体验证有四个同值字段。 |
 
 ## 证据边界
 

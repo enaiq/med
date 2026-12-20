@@ -1,0 +1,93 @@
+{
+  "audit_date_utc": "2026-12-20",
+  "repository": {
+    "name": "enaiq/med",
+    "review_branch": "review/med-audits",
+    "fixed_head": "bc576d9e838eac0cb527e8a357a92be79bc16a66d0004a1879ef43bfd3ec9d73",
+    "recursive_tree_entries": 8022,
+    "completed_related_report_reads": [
+      {
+        "path": "reports/round-02/cupi/report-zh.md",
+        "exact_hits": []
+      },
+      {
+        "path": "reports/round-101/chcc-cca-lineage/report-zh.md",
+        "exact_hits": []
+      },
+      {
+        "path": "reports/round-124/hcc-transplant-hangzhou-evidence-audit/report-zh.md",
+        "exact_hits": []
+      },
+      {
+        "path": "reports/round-125/ceus-li-rads-prospectivity/report-zh.md",
+        "exact_hits": []
+      },
+      {
+        "path": "reports/round-135/proliferative-hcc-ct-threshold/report-zh.md",
+        "exact_hits": []
+      },
+      {
+        "path": "reports/round-143/hcc-page-b-screening-evidence/report-zh.md",
+        "exact_hits": []
+      },
+      {
+        "path": "reports/round-15/hcc-screening-provenance/report-zh.md",
+        "exact_hits": [
+          "GALAD"
+        ]
+      },
+      {
+        "path": "reports/round-26/hccdb-cohort-and-sorafenib-audit/report-zh.md",
+        "exact_hits": []
+      }
+    ],
+    "known_scope_excluded": "R15 三个国内肝癌指南对GALAD 85.6%/93.3%的引用与Best 2016及2020分期；R143 PAGE-B、R125 CEUS LI-RADS，R02 CUPI，其他记录为不同研究、工具或评价指标。"
+  },
+  "scope_terms": [
+    "10.12449/JCH250819",
+    "10.3389/fonc.2022.1037742",
+    "G-GADA",
+    "GAADPB",
+    "69.05/80.29",
+    "80.42/65.90",
+    "0.945/0.941"
+  ],
+  "public_index_queries": [
+    "\"10.12449/JCH250819\" \"69.05\" \"80.29\" PubPeer Blacklight erratum 勘误",
+    "\"10.12449/JCH250819\" \"80.42\" \"65.90\" \"假阳性率\" 更正 学术核查",
+    "site:pubpeer.com \"10.12449/JCH250819\" OR \"10.3389/fonc.2022.1037742\"",
+    "\"10.3389/fonc.2022.1037742\" \"0.945\" \"0.941\" correction PubPeer Blacklight Retraction Watch Metascience",
+    "\"JCH250819\" OR \"1037742\" (\"PubPeer\" OR \"Blacklight\" OR \"Metascience Observatory\" OR \"corrigendum\")",
+    "站点 blacklight.science：\"JCH250819\" OR \"10.3389/fonc.2022.1037742\""
+  ],
+  "original_disclosure_surfaces": [
+    {
+      "name": "Casey Handmer Alzheimer research audit",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "checked": "用于方法对照；本审计采用原刊定位、同组/同字段控制与可复算的独立临床汇总。"
+    },
+    {
+      "name": "Blacklight 正式公布文章",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "queries": [
+        "JCH250819",
+        "1037742"
+      ],
+      "result": "公开网页文字无匹配；不把这一步外推到可下载或未索引材料。"
+    },
+    {
+      "name": "Metascience Observatory 公开结果入口",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "queries": [
+        "JCH250819",
+        "1037742"
+      ],
+      "result": "公开网页文字无匹配。"
+    },
+    {
+      "name": "PubPeer、刊物更正/勘误与Retraction Watch公开索引",
+      "result": "按确切DOI与字段组合检索；结果中未见对本核查所列字段的具体先行披露。"
+    }
+  ],
+  "scope_result": "可见结果和固定仓库记录支持本次具体算术的独立贡献；结论限于列明查询、可见版本与同时期公开索引。"
+}
