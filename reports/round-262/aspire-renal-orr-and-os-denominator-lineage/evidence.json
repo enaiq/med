@@ -1,0 +1,154 @@
+{
+  "trial": {
+    "name": "ASPIRE",
+    "registration": "NCT01080391",
+    "first_doi": "10.1056/NEJMoa1411321",
+    "final_doi": "10.1200/JCO.2017.76.5032",
+    "group_order": [
+      "KRd",
+      "Rd"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "中国正式期刊指南",
+      "title": "多发性骨髓瘤肾损伤诊治指南（2024版）",
+      "citation": "中华内科杂志2024;63(4):343–354",
+      "doi": "10.3760/cma.j.cn112138-20240111-00027",
+      "journal_url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112138-20240111-00027",
+      "url": "https://www.ddzxhospital.com/library/up_f/file/20240510/202405100856404658.pdf#page=7",
+      "locators": {
+        "caption": "表5 L258",
+        "ASPIRE_rows": "L265–266，CrCl30至低于60、79/82，ORR87.1/66.7无上标b",
+        "footnote": "L283：b为肾损伤亚组数据",
+        "citations": "L430–432，[47]终末JCO，[48]首报NEJM"
+      }
+    },
+    {
+      "id": "S2",
+      "kind": "试验作者正式终末分析",
+      "citation": "Siegel et al. J Clin Oncol. 2018;36(8):728–734",
+      "doi": "10.1200/JCO.2017.76.5032",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.2017.76.5032",
+      "locators": {
+        "population": "Results总随机792，各396；安全分析L157实际受治392/389",
+        "OS": "摘要、Results终末中位48.3/40.4，HR 0.79 [0.67–0.95]；肾亚组CrCl30至低于60，n79/82及HR 0.72 [0.51–1.02]"
+      }
+    },
+    {
+      "id": "S3",
+      "kind": "试验作者正式首报，先得公开字段",
+      "citation": "Stewart et al. N Engl J Med. 2015;372(2):142–152",
+      "doi": "10.1056/NEJMoa1411321",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1411321",
+      "locator": "Abstract/Results，全组PFS 26.3/17.6及ORR 87.1/66.7"
+    },
+    {
+      "id": "S4",
+      "kind": "FDA历史正式ASPIRE临床结果表",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/202714s025lbl.pdf#page=45",
+      "locator": "表19，分别列整体PFS与终末OS及总体随机两组"
+    },
+    {
+      "id": "S5",
+      "kind": "苏格兰药品委员会公开评估",
+      "url": "https://scottishmedicines.org.uk/media/5461/carfilzomib-kyprolis-resub-final-sept-2020-for-website.pdf#page=4",
+      "locator": "整体ORR分式345/396、264/396，终末OS中位48.3/40.4"
+    },
+    {
+      "id": "S6",
+      "kind": "2022正式在先综述",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8980434/pdf/#page=5",
+      "locator": "表2题名图例文字L171；ASPIRE两行L191–192与国内相同ORR及肾组HR，不据表格截图"
+    },
+    {
+      "id": "S7",
+      "kind": "中国行业资讯原网页",
+      "title": "数据 | 2021年7月中美欧批准上市的新药",
+      "date": "2021-08-04",
+      "url": "https://m.cnpharm.com/c/2021-08-04/798485.shtml",
+      "locator": "L95，792人接受治疗、平均OS 48.3/40.4"
+    }
+  ],
+  "values": {
+    "renal_table": {
+      "n": [
+        79,
+        82
+      ],
+      "orr_percent": [
+        "87.1",
+        "66.7"
+      ],
+      "crcl_interval": "30 to <60",
+      "os_hr": "0.72",
+      "os_ci": [
+        "0.51",
+        "1.02"
+      ],
+      "orr_b_mark": [
+        false,
+        false
+      ],
+      "b_note": "肾损伤亚组数据"
+    },
+    "randomized": {
+      "n": [
+        396,
+        396
+      ],
+      "orr_events": [
+        345,
+        264
+      ]
+    },
+    "actual_treated": {
+      "n": [
+        392,
+        389
+      ]
+    },
+    "chinese_news": {
+      "named_treated_total": 792,
+      "os_role": "平均",
+      "os_months": [
+        "48.3",
+        "40.4"
+      ]
+    },
+    "author_final_OS": {
+      "role": "median",
+      "months": [
+        "48.3",
+        "40.4"
+      ]
+    },
+    "author_first_PFS": {
+      "months": [
+        "26.3",
+        "17.6"
+      ]
+    }
+  },
+  "prior_checks": {
+    "branch": "review/med-audits",
+    "fixed_commit": "9dcc809a7c2bfa1549b76cbee2c54eaa34aae61ff0a8554f06be1a733158ec3a",
+    "entries": 11493,
+    "truncated": false,
+    "identity_terms": [
+      "ASPIRE",
+      "NCT01080391",
+      "NEJMoa1411321"
+    ],
+    "exact_paths": [],
+    "actual_adjacent_reports": [
+      "reports/round-151/early-myeloma-transplant-evidence-lineage/report-zh.md",
+      "reports/round-180/relapsed-myeloma-response-count-lineage/report-zh.md",
+      "reports/round-197/griffin-myeloma-risk-and-safety-lineage/report-zh.md",
+      "reports/round-218/maia-duration-and-followup-lineage/report-zh.md",
+      "reports/round-253/eloquent2-event-threshold-and-citation/report-zh.md"
+    ],
+    "known_precedent": "2022肾损伤综述表2已有同一两层并排及图例；同一国产媒体表述还见后续转载。这里只记录国内正式表的分母核对，以及行业资讯的平均／受治标签。"
+  }
+}
