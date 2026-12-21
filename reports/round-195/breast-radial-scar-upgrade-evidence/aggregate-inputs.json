@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "scope": "Formally published aggregate human clinical counts; no clinical operations, individual observations or image data.",
+  "tianjin_zhao_2021": {
+    "doi": "10.11958/20210758",
+    "reference_group_counts": {
+      "RS": 40,
+      "IDC": 40
+    },
+    "combined_score": {
+      "sensitivity": "0.833",
+      "specificity": "0.652",
+      "AUC": "0.802",
+      "AUC_95_CI": [
+        "0.673",
+        "0.930"
+      ]
+    },
+    "reported_analysis": "Comparative diagnostic study, pathology reference; exact working-point denominator not identified in the public abstract."
+  },
+  "hangzhou_dai_2023": {
+    "doi": "10.3877/cma.j.issn.1672-6448.2023.12.003",
+    "total": 171,
+    "verified_by_pathology": 143,
+    "pathology_benign": 62,
+    "pathology_malignant": 81,
+    "imaging_followup_benign": 28,
+    "pathology_benign_types": [
+      17,
+      11,
+      14,
+      9,
+      7,
+      4
+    ],
+    "pathology_malignant_types": [
+      53,
+      16,
+      7,
+      3,
+      1,
+      1
+    ],
+    "RS_CSL_label_count": 17,
+    "table2_cell_order": [
+      "TP",
+      "FP",
+      "FN",
+      "TN"
+    ],
+    "table2": {
+      "AB_US": [
+        79,
+        56,
+        2,
+        34
+      ],
+      "FFDM": [
+        71,
+        74,
+        10,
+        16
+      ],
+      "MRI": [
+        55,
+        27,
+        0,
+        26
+      ],
+      "AB_US_plus_FFDM": [
+        81,
+        47,
+        0,
+        43
+      ]
+    },
+    "table2_p_as_printed": {
+      "sensitivity": "0.933",
+      "specificity": "0.012",
+      "accuracy": "0.151",
+      "PPV": "0.487",
+      "NPV": "0.601"
+    }
+  },
+  "ha_2018": {
+    "doi": "10.1186/s12880-018-0279-z",
+    "women": 80,
+    "lesions": 82,
+    "reported_diagnostic_route_counts": [
+      51,
+      1,
+      38
+    ],
+    "lesion_subgroups": {
+      "without_initial_high_risk": {
+        "total": 53,
+        "excised": 37,
+        "followed": 16,
+        "upgrades_to_DCIS": 2,
+        "upgrades_to_other_high_risk": 2
+      },
+      "with_initial_high_risk": {
+        "total": 29,
+        "excised": 27,
+        "followed": 2,
+        "upgrades_to_DCIS": 0,
+        "upgrades_to_other_high_risk": 0
+      }
+    },
+    "reported_percent": {
+      "DCIS_after_excision": "3.1",
+      "combined_high_risk_or_DCIS_total": "4.8"
+    }
+  },
+  "yan_2021": {
+    "doi": "10.1148/rycan.2021210036",
+    "RS_without_atypia_or_malignancy": 117,
+    "excised": 78,
+    "imaging_followup": 30,
+    "lost_to_followup": 9,
+    "observed_malignant_upgrade": 1,
+    "printed_percent": "0.9",
+    "printed_CI_percent": [
+      "0.02",
+      "4.7"
+    ]
+  },
+  "elfgen_2023": {
+    "doi": "10.1007/s00428-023-03566-x",
+    "reported_range_percent": [
+      "0.9",
+      "1.6"
+    ],
+    "references_for_range": [
+      46,
+      49,
+      50,
+      51
+    ],
+    "yan_reference_number": 46
+  }
+}

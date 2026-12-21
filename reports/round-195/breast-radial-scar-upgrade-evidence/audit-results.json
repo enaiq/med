@@ -1,0 +1,360 @@
+{
+  "dai": {
+    "binary_paired_marginal_bounds": {
+      "AB_US__vs__FFDM": {
+        "accuracy": {
+          "discordant_low_high": [
+            [
+              26,
+              0
+            ],
+            [
+              84,
+              58
+            ]
+          ],
+          "discordant_pair_count": 59,
+          "two_sided_exact_p_min_max": [
+            2.9802e-08,
+            0.035537462077
+          ]
+        },
+        "sensitivity": {
+          "discordant_low_high": [
+            [
+              8,
+              0
+            ],
+            [
+              10,
+              2
+            ]
+          ],
+          "discordant_pair_count": 3,
+          "two_sided_exact_p_min_max": [
+            0.0078125,
+            0.03857421875
+          ]
+        }
+      },
+      "AB_US_plus_FFDM__vs__AB_US": {
+        "accuracy": {
+          "discordant_low_high": [
+            [
+              11,
+              0
+            ],
+            [
+              58,
+              47
+            ]
+          ],
+          "discordant_pair_count": 48,
+          "two_sided_exact_p_min_max": [
+            0.0009765625,
+            0.329137126166
+          ]
+        },
+        "sensitivity": {
+          "discordant_low_high": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "discordant_pair_count": 1,
+          "two_sided_exact_p_min_max": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "AB_US_plus_FFDM__vs__FFDM": {
+        "accuracy": {
+          "discordant_low_high": [
+            [
+              37,
+              0
+            ],
+            [
+              84,
+              47
+            ]
+          ],
+          "discordant_pair_count": 48,
+          "two_sided_exact_p_min_max": [
+            1.5e-11,
+            0.001558170611
+          ]
+        },
+        "sensitivity": {
+          "discordant_low_high": [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "discordant_pair_count": 1,
+          "two_sided_exact_p_min_max": [
+            0.001953125,
+            0.001953125
+          ]
+        }
+      }
+    },
+    "rates_from_printed_counts": {
+      "AB_US": {
+        "NPV_pct": 94.444444444444,
+        "PPV_pct": 58.518518518519,
+        "accuracy_pct": 66.081871345029,
+        "correct": 113,
+        "negative": 90,
+        "positive": 81,
+        "sensitivity_pct": 97.530864197531,
+        "specificity_pct": 37.777777777778,
+        "total": 171
+      },
+      "AB_US_plus_FFDM": {
+        "NPV_pct": 100.0,
+        "PPV_pct": 63.28125,
+        "accuracy_pct": 72.514619883041,
+        "correct": 124,
+        "negative": 90,
+        "positive": 81,
+        "sensitivity_pct": 100.0,
+        "specificity_pct": 47.777777777778,
+        "total": 171
+      },
+      "FFDM": {
+        "NPV_pct": 61.538461538462,
+        "PPV_pct": 48.965517241379,
+        "accuracy_pct": 50.877192982456,
+        "correct": 87,
+        "negative": 90,
+        "positive": 81,
+        "sensitivity_pct": 87.654320987654,
+        "specificity_pct": 17.777777777778,
+        "total": 171
+      },
+      "MRI": {
+        "NPV_pct": 100.0,
+        "PPV_pct": 67.073170731707,
+        "accuracy_pct": 75.0,
+        "correct": 81,
+        "negative": 53,
+        "positive": 55,
+        "sensitivity_pct": 100.0,
+        "specificity_pct": 49.056603773585,
+        "total": 108
+      }
+    },
+    "three_modalities_on_same_reference_positive_cases_conditional_omnibus": [
+      {
+        "Q": 14.0,
+        "Q_asymptotic_df2_p": 0.000911881966,
+        "conditional_exchangeability_p": 0.000886269595,
+        "per_case_number_of_true_positives_1_2_3": [
+          0,
+          12,
+          69
+        ],
+        "shared_A_B_misses": 0
+      },
+      {
+        "Q": 15.272727272727,
+        "Q_asymptotic_df2_p": 0.000482580102,
+        "conditional_exchangeability_p": 0.000372571932,
+        "per_case_number_of_true_positives_1_2_3": [
+          1,
+          10,
+          70
+        ],
+        "shared_A_B_misses": 1
+      },
+      {
+        "Q": 16.8,
+        "Q_asymptotic_df2_p": 0.000224867324,
+        "conditional_exchangeability_p": 0.000101610527,
+        "per_case_number_of_true_positives_1_2_3": [
+          2,
+          8,
+          71
+        ],
+        "shared_A_B_misses": 2
+      }
+    ]
+  },
+  "ha": {
+    "DCIS_per_all_excised_pct": 3.125,
+    "DCIS_per_initial_lower_risk_excised_pct": 5.405405405405,
+    "composite_per_all_enrolled_pct": 4.878048780488,
+    "composite_per_all_excised_pct": 6.25,
+    "composite_per_initial_lower_risk_excised_pct": 10.810810810811,
+    "excess_route_counts_if_same_lesion_universe": 8,
+    "excised": 64,
+    "followed": 18,
+    "joint_A_and_C_range_if_routes_cover_all_lesions": [
+      7,
+      8
+    ],
+    "minimum_A_and_C_overlap_if_same_lesion_universe": 7,
+    "observed_DCIS_per_all_enrolled_pct": 2.439024390244,
+    "reported_route_sum": 90
+  },
+  "yan": {
+    "observed_event_rate_by_denominator": {
+      "108": {
+        "binomial_exact_95_CI_pct": [
+          0.0234396673,
+          5.0510533657
+        ],
+        "count": 1,
+        "percent": 0.925925925926
+      },
+      "117": {
+        "binomial_exact_95_CI_pct": [
+          0.021636811,
+          4.6700852454
+        ],
+        "count": 1,
+        "percent": 0.854700854701
+      },
+      "78": {
+        "binomial_exact_95_CI_pct": [
+          0.0324534609,
+          6.9372740786
+        ],
+        "count": 1,
+        "percent": 1.282051282051
+      }
+    },
+    "published_verification_categories": [
+      78,
+      30,
+      9
+    ]
+  },
+  "zhao": {
+    "all_working_point_matrices_under_cap": [
+      {
+        "AUC_double_rank_credit_candidates": [],
+        "AUC_double_rank_credit_denominator": 276,
+        "TP_FP_FN_TN": [
+          5,
+          8,
+          1,
+          15
+        ],
+        "total": 29
+      },
+      {
+        "AUC_double_rank_credit_candidates": [],
+        "AUC_double_rank_credit_denominator": 552,
+        "TP_FP_FN_TN": [
+          10,
+          8,
+          2,
+          15
+        ],
+        "total": 35
+      },
+      {
+        "AUC_double_rank_credit_candidates": [
+          664
+        ],
+        "AUC_double_rank_credit_denominator": 828,
+        "TP_FP_FN_TN": [
+          15,
+          8,
+          3,
+          15
+        ],
+        "total": 41
+      },
+      {
+        "AUC_double_rank_credit_candidates": [
+          885
+        ],
+        "AUC_double_rank_credit_denominator": 1104,
+        "TP_FP_FN_TN": [
+          20,
+          8,
+          4,
+          15
+        ],
+        "total": 47
+      },
+      {
+        "AUC_double_rank_credit_candidates": [
+          1107
+        ],
+        "AUC_double_rank_credit_denominator": 1380,
+        "TP_FP_FN_TN": [
+          25,
+          8,
+          5,
+          15
+        ],
+        "total": 53
+      },
+      {
+        "AUC_double_rank_credit_candidates": [
+          1328
+        ],
+        "AUC_double_rank_credit_denominator": 1656,
+        "TP_FP_FN_TN": [
+          30,
+          8,
+          6,
+          15
+        ],
+        "total": 59
+      }
+    ],
+    "max_total_also_AUC_grid_compatible": 59,
+    "maximum_working_point_total": 59,
+    "minimum_gap_from_enrolled_total": 21,
+    "same_n40_has_sensitivity_match": false,
+    "same_n40_has_specificity_match": false,
+    "sensitivity_candidate_success_total": [
+      [
+        5,
+        6
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        20,
+        24
+      ],
+      [
+        25,
+        30
+      ],
+      [
+        30,
+        36
+      ]
+    ],
+    "specificity_candidate_success_total": [
+      [
+        15,
+        23
+      ]
+    ]
+  }
+}
