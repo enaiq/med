@@ -1,0 +1,141 @@
+{
+  "subject": {
+    "name": "RADIANT-3",
+    "registry": "NCT00510068",
+    "adult": "age ≥18 in JCO Methods",
+    "setting": "advanced pancreatic neuroendocrine tumors",
+    "arm_order": [
+      "everolimus",
+      "placebo"
+    ],
+    "randomized": [
+      207,
+      203
+    ]
+  },
+  "sources": {
+    "N": {
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1009290",
+      "doi": "10.1056/NEJMoa1009290",
+      "role": "2011 作者首次随机报告",
+      "locator": "Results / Patients and Treatment，随机窗口及410人；首报摘要 Results 列初始PFS；使用后续报错前正常获得的出版者字段",
+      "year": 2011
+    },
+    "J": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5791842/",
+      "published_abstract": "https://ascopubs.org/doi/abs/10.1200/JCO.2016.68.0702",
+      "doi": "10.1200/JCO.2016.68.0702",
+      "pmid": 27621394,
+      "role": "2016 同一母试验作者正式终末OS报告",
+      "locators": [
+        "Abstract Results L163：410 enrolled 2007‑07至2014‑03，OS数对、HR、CI、P",
+        "Methods L177、L180、L183：成人；主要PFS截点2010‑02‑28；最终OS数据截点2014‑03‑05",
+        "Results / Patients and Treatment L203：同一410 randomly assigned、207/203、2007‑07至2014‑03"
+      ]
+    },
+    "M": {
+      "url": "https://www.medsci.cn/article/show_article.do?id=52d8819890c",
+      "role": "中国临床资讯，明确页末引用后续作者2016 JCO",
+      "locator": "结果段410人招募窗口2007‑07至2014‑03；页末原始出处，题名对JCO"
+    },
+    "H": {
+      "url": "https://www.haodf.com/neirong/wenzhang/4869546860.html",
+      "role": "中国医疗资讯，作为可见的同数同月传播实例",
+      "locator": "结果 / 患者与治疗，410人入组2007‑07至2014‑03；将传播途径与文本对照分开"
+    },
+    "NCI": {
+      "url": "https://www.cancer.gov/types/pancreatic/research/neuroendocrine-sunitinib-everolimus",
+      "role": "美国NCI机构报道，非作者原刊",
+      "locator": "First Treatments Shown to Improve Outcomes in PNET，L24；实际内嵌链接跳转至PubMed PMID 27621394"
+    },
+    "A": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2819%2952546-7/fulltext",
+      "role": "2014 作者正式会摘1132O",
+      "locator": "Results：44.0／37.7 月与 .0249 检验边界"
+    },
+    "G": {
+      "url": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2025.01.010/",
+      "doi": "10.19401/j.cnki.1007-3639.2025.01.010",
+      "role": "国内同行期刊正式指南，正对照",
+      "locator": "印115页 §4.3.1.2.2 RADIANT-3［15］行，410与11.0/4.6 PFS；旁列RADIANT-4与本件区分"
+    }
+  },
+  "data": {
+    "initial_random_months": [
+      "2007-07",
+      "2009-05"
+    ],
+    "jco_abstract_enrolled_months": [
+      "2007-07",
+      "2014-03"
+    ],
+    "jco_results_random_months": [
+      "2007-07",
+      "2014-03"
+    ],
+    "lead_pfs_cutoff": "2010-02-28",
+    "final_os_cutoff": "2014-03-05",
+    "chinese_media_end_months": {
+      "MedSci": "2014-03",
+      "Haodf": "2014-03"
+    },
+    "median_months": {
+      "primary_pfs": [
+        11,
+        4.6
+      ],
+      "final_jco_os": [
+        44,
+        37.7
+      ],
+      "nci_os": [
+        44,
+        37.3
+      ],
+      "author_1132O_os": [
+        44,
+        37.7
+      ]
+    },
+    "pfs_hr": 0.35,
+    "pfs_ci95": [
+      0.27,
+      0.45
+    ],
+    "final_os_hr": 0.94,
+    "final_os_ci95": [
+      0.73,
+      1.2
+    ],
+    "os_p": 0.3,
+    "os_prespecified_boundary_1132O": 0.0249,
+    "caca": {
+      "n": 410,
+      "endpoint": "PFS",
+      "median_months": [
+        11,
+        4.6
+      ]
+    }
+  },
+  "priors": {
+    "repository": "enaiq/med",
+    "fixed_tree_sha": "c3aa49c5dbc18479b0da018a82a3eeb58705f9cd576d86f944c1b59e63245e39",
+    "paths_total": 11229,
+    "truncated": false,
+    "reads": [
+      "reports/round-137/thymic-net-pathology-riskset-audit/report-zh.md",
+      "reports/round-131/gastric-net-cohort-lineage/report-zh.md",
+      "reports/round-225/radiant-net-comparator-and-endpoint-lineage/sources.md",
+      "reports/round-186/middle-ear-net-followup-source-audit/report-zh.md",
+      "reports/round-225/radiant-net-comparator-and-endpoint-lineage/report-zh.md",
+      "reports/round-126/netter-prrt-evidence/report-zh.md",
+      "reports/round-196/cabinet-net-classification-lineage/report-zh.md",
+      "reports/round-147/promid-clarinet-evidence-lineage/report-zh.md",
+      "reports/round-62/pannet-provenance/report-zh.md"
+    ],
+    "distinct": "R225 管理COOPERATE-2、RADIANT-2及RADIANT-4，R126是NETTER，R196是CABINET，R147是PROMID／CLARINET。均与本件RADIANT-3母及具体刊位分开。",
+    "original_scope": "按NCT、两篇主DOI、年月／对照月数和关键词检索可索引期刊更正与PubPeer、Blacklight、Retraction Watch；两件中文转引早有上述日期字段，此案仅新增所列刊文和出处的核对。"
+  },
+  "gates": "NEJM首报公开出版者字段正常见后，后续入口报Internal Error，同与等价保持停止；未用受限材料。正文仅组级结果、日期、引文，无实施参数。"
+}

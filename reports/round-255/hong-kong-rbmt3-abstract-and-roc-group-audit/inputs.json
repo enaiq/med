@@ -1,0 +1,148 @@
+{
+  "sources": [
+    "S1",
+    "S2"
+  ],
+  "cohort": {
+    "ageLowerBound": 60,
+    "n": 100,
+    "labels": "risk for MCI, dementia, normal control",
+    "nRiskMCI": 34,
+    "nDementia": 29,
+    "nNC": 37
+  },
+  "cutoffDisplays": {
+    "scaleCutoffLabels": [
+      "41.5",
+      "102.5",
+      "131.5"
+    ],
+    "abstractSensitivityPercent": [
+      "73",
+      "100",
+      "94.1"
+    ],
+    "acceptedResultsAndTable5SensitivityPercent": [
+      "94.1",
+      "100",
+      "73"
+    ]
+  },
+  "raterReliability": {
+    "definitions": [
+      "inter-rater ICC(2,1)",
+      "intra-rater ICC(3,1)",
+      "parallel form ICC(3,1)"
+    ],
+    "abstract": [
+      ".997",
+      "0",
+      ".990"
+    ],
+    "acceptedResults": [
+      ".997",
+      ".924",
+      ".990"
+    ]
+  },
+  "table4": {
+    "covariateCount": 2,
+    "acceptedResultsDementiaMoCAP": "0.006",
+    "rows": [
+      [
+        "MCI",
+        "MMSE",
+        34,
+        ".322",
+        ".072"
+      ],
+      [
+        "MCI",
+        "MoCA",
+        34,
+        ".359",
+        ".043"
+      ],
+      [
+        "Dementia",
+        "MMSE",
+        29,
+        ".724",
+        ".000"
+      ],
+      [
+        "Dementia",
+        "MoCA",
+        29,
+        ".636",
+        ".000"
+      ],
+      [
+        "NC",
+        "MMSE",
+        37,
+        ".198",
+        ".255"
+      ],
+      [
+        "NC",
+        "MoCA",
+        37,
+        ".343",
+        ".044"
+      ]
+    ]
+  },
+  "table5RiskMciVersusNC": [
+    [
+      "124.5",
+      "83.8",
+      "41.2"
+    ],
+    [
+      "127.0",
+      "81.1",
+      "41.2"
+    ],
+    [
+      "128.5",
+      "75.7",
+      "41.2"
+    ],
+    [
+      "129.5",
+      "73",
+      "41.2"
+    ],
+    [
+      "130.5",
+      "73",
+      "47.1"
+    ],
+    [
+      "131.5",
+      "73",
+      "50"
+    ],
+    [
+      "132.5",
+      "70.3",
+      "52.9"
+    ],
+    [
+      "133.5",
+      "64.9",
+      "52.9"
+    ],
+    [
+      "134.5",
+      "56.8",
+      "52.9"
+    ],
+    [
+      "135.5",
+      "51.4",
+      "58.8"
+    ]
+  ]
+}
