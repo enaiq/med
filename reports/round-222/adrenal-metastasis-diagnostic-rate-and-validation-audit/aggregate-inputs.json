@@ -1,0 +1,115 @@
+{
+  "scope": "author-published aggregate diagnostic fields, no patient rows",
+  "liu_2025": {
+    "publication": "Journal of Clinical Radiology 44(6):1062–1067",
+    "n": 160,
+    "adrenal_metastases": 100,
+    "benign_lesions": 60,
+    "combined_auc": ".987",
+    "combined_rates": {
+      "se": "100.0",
+      "sp": "93.3",
+      "acc": "96.7",
+      "ppv": "93.8",
+      "npv": "100.0"
+    }
+  },
+  "zhu_2026": {
+    "doi": "10.1186/s12880-026-02851-w",
+    "version": "Article in Press, publisher PDF",
+    "training_AM_LPA": [
+      127,
+      129
+    ],
+    "internal_AM_LPA": [
+      51,
+      60
+    ],
+    "external_AM_LPA": [
+      34,
+      24
+    ],
+    "total_AM_and_LPA": [
+      212,
+      213
+    ],
+    "pathologically_confirmed_AM": 31,
+    "clinically_imaging_classified_AM": 181,
+    "external_median_and_iqr_age": {
+      "AM": [
+        59,
+        52,
+        64
+      ],
+      "LPA": [
+        52,
+        44,
+        61
+      ]
+    },
+    "test_repeated_sampling_rounds": 30,
+    "explicit_averaging": "ROC curves and AUC values",
+    "table2_lr_auc": {
+      "internal": {
+        "CTU": ".94",
+        "CTA": ".94",
+        "CTV": ".96"
+      },
+      "external": {
+        "CTU": ".93",
+        "CTA": ".92",
+        "CTV": ".96"
+      }
+    },
+    "table3_lr_se_sp_acc": {
+      "internal": {
+        "CTU": [
+          "90.0",
+          "92.2",
+          "91.0"
+        ],
+        "CTA": [
+          "90.0",
+          "92.1",
+          "91.9"
+        ],
+        "CTV": [
+          "93.3",
+          "92.2",
+          "92.8"
+        ]
+      },
+      "external": {
+        "CTU": [
+          "81.7",
+          "79.4",
+          "84.5"
+        ],
+        "CTA": [
+          "85.7",
+          "86.7",
+          "86.2"
+        ],
+        "CTV": [
+          "86.6",
+          "90.6",
+          "87.9"
+        ]
+      }
+    },
+    "abstract_ctv": {
+      "internal": [
+        ".96",
+        "93.3",
+        "92.2",
+        "92.8"
+      ],
+      "external": [
+        ".96",
+        "86.6",
+        "90.6",
+        "87.9"
+      ]
+    }
+  }
+}
