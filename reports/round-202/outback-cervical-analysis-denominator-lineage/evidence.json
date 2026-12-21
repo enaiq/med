@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "review_date_utc": "2026-12-21",
+  "round": 202,
+  "trial": "OUTBACK",
+  "trial_ids": [
+    "NCT01414608",
+    "ACTRN12610000732088",
+    "ANZGOG 0902",
+    "RTOG 1174",
+    "NRG/GOG 0274"
+  ],
+  "fixed_repository": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "7981a2efffbbd9ae0303204a40e69edf6f856d5d66264b2f455426f7af200826",
+    "tree_entries": 9122,
+    "tree_truncated": false,
+    "path_exact_outback": 0,
+    "nearby_reports_read": [
+      "reports/round-13/cervical-guideline-attribution/report-zh.md",
+      "reports/round-30/compassion16-cervical-chain/report-zh.md",
+      "reports/round-105/keynote-a18-stage-cutoffs/report-zh.md",
+      "reports/round-149/innovatv-301-china-extension-lineage/report-zh.md",
+      "reports/round-192/cervical-empower-gog240-label-lineage/report-zh.md",
+      "reports/round-153/interlace-cervical-estimand-lineage/report-zh.md",
+      "reports/round-185/cervical-clear-cell-risk-and-denominator-audit/report-zh.md",
+      "reports/round-87/shape-cervical-surgery/report-zh.md"
+    ]
+  },
+  "sources": {
+    "G": {
+      "title": "中国妇科肿瘤临床实践指南（2023版）",
+      "url": "https://lcez.cogonline.com/uploadfiles/133640411011658447.pdf#page=74",
+      "locator": "子宫颈癌·各期的治疗方案，PDF p74公开锚，首次合法 PDF 文本行1698–1699；同件参考文献 [52] 行1994",
+      "version": "2023",
+      "only_prior_public_material": true
+    },
+    "M": {
+      "title": "The randomized phase III OUTBACK Trial (ANZGOG 0902, RTOG 1174, NRG 0274)",
+      "citation": "J Clin Oncol. 2021;39(15_suppl):LBA3.",
+      "doi": "10.1200/JCO.2021.39.15_suppl.LBA3",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2021.39.15_suppl.LBA3",
+      "locator": "Results；最初合法公开会刊索引及 ASCO摘要页面初始索引，计数与五年终点版本；网站后遇不可访问即停同物。"
+    },
+    "A": {
+      "title": "ASCO original program abstract LBA3",
+      "url": "https://www.asco.org/abstracts-presentations/196619/abstract",
+      "locator": "首次合法会务公开索引 Results：919/926、463/456、361(78%)、81%实验分配且实际接受 vs 62%对照",
+      "only_prior_public_material": true
+    },
+    "L": {
+      "title": "OUTBACK phase 3 trial",
+      "citation": "Lancet Oncol. 2023;24(5):468–482.",
+      "doi": "10.1016/S1470-2045(23)00147-X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37080223/",
+      "locator": "NLM展示原刊摘要 Findings 公开文本 L279–281；Methods 安全集资格紧邻；全文路径停止"
+    },
+    "C": {
+      "title": "局部晚期宫颈癌临床治疗新进展",
+      "journal": "实用肿瘤杂志",
+      "citation": "2026;41(5):393–399",
+      "doi": "10.3785/syzlzz.2026.056",
+      "url": "https://html.rhhz.net/syzlzz/html/ac50adab74c9a2fe9baa430a57e5295e.htm",
+      "locator": "§1 OUTBACK 独立段 L40，引用 [11] L76"
+    }
+  },
+  "roles": {
+    "order": [
+      "assigned_adjuvant",
+      "assigned_control"
+    ],
+    "guideline_2023_printed": {
+      "stated_total": 919,
+      "reported_arms": [
+        463,
+        465
+      ],
+      "underlying_reference_marker": 52
+    },
+    "abstract_2021": {
+      "primary_analysis": 919,
+      "primary_analysis_arms": [
+        463,
+        456
+      ],
+      "started_adjuvant": 361,
+      "percent_started_of_eligible_experiment": 78,
+      "recruited": 926
+    },
+    "journal_2023": {
+      "randomized": 926,
+      "randomized_arms": [
+        465,
+        461
+      ],
+      "eligible_itt": 919,
+      "eligible_itt_arms": [
+        463,
+        456
+      ],
+      "os_deaths_as_of_cutoff": [
+        105,
+        116
+      ],
+      "cutoff": "2021-04-12"
+    },
+    "conference_safety_1y": {
+      "grade_label": "3–5",
+      "percent": [
+        81,
+        62
+      ],
+      "experimental_scope": "assigned and received adjuvant treatment",
+      "control_label": "assigned control"
+    },
+    "journal_safety": {
+      "grade3_4_neutrophils_people": [
+        71,
+        34
+      ],
+      "grade3_4_neutrophils_percent": [
+        20,
+        8
+      ],
+      "grade3_4_anemia_people": [
+        66,
+        34
+      ],
+      "grade3_4_anemia_percent": [
+        18,
+        8
+      ],
+      "serious_ae_people": [
+        107,
+        98
+      ],
+      "serious_ae_percent": [
+        30,
+        22
+      ],
+      "analysis_scope": "实验侧实际接受辅助治疗；对照侧开始该组所分配的同步治疗。严重不良事件与 3–5 级严重度另列。"
+    }
+  },
+  "versions": {
+    "conference_2021": {
+      "five_year_OS_percent": [
+        72,
+        71
+      ],
+      "OS_difference_print": "<1个百分点",
+      "OS_HR": 0.91,
+      "OS_HR_CI": [
+        0.7,
+        1.18
+      ],
+      "OS_fixed_time_test_p": 0.91,
+      "five_year_PFS_percent": [
+        63,
+        61
+      ],
+      "PFS_HR": 0.87,
+      "PFS_HR_CI": [
+        0.7,
+        1.08
+      ],
+      "PFS_fixed_time_test_p": 0.61
+    },
+    "journal_2023_abstract": {
+      "five_year_OS_percent": [
+        72,
+        71
+      ],
+      "OS_difference_print": "1个百分点",
+      "OS_HR": 0.9,
+      "OS_HR_CI": [
+        0.7,
+        1.17
+      ],
+      "OS_reported_p": 0.81
+    },
+    "chinese_review_2026_citing_2023": {
+      "source_marker": 11,
+      "five_year_OS_percent": [
+        72,
+        71
+      ],
+      "OS_reported_p": 0.81,
+      "five_year_PFS_percent": [
+        63,
+        62
+      ],
+      "PFS_reported_p": 0.58,
+      "AE_grade_label": "≥3",
+      "AE_percent": [
+        81,
+        62
+      ]
+    }
+  },
+  "checks": {
+    "prior_world_search": [
+      "site:pubpeer.com exact OUTBACK trial id and Lancet DOI",
+      "site:retractionwatch.com OR site:blacklight.science OR site:scienceaudit.org OR site:metascience-observatory.org exact trial id or DOI",
+      "指南相同措辞 仅同期放化疗 465例",
+      "官方勘误与 Comment in(PMID37414017)"
+    ],
+    "prior_correct_field_external": {
+      "title": "中国恶性肿瘤学科发展报告（2021）――妇科肿瘤研究进展篇",
+      "url": "https://kxds.kexuejia.org.cn/article/detail?id=6149243",
+      "role": "公开转载，2021报告转引463/456，作为传播例"
+    },
+    "prior_mislabel_external": {
+      "title": "Is There a Place for Adjuvant Chemotherapy in the Treatment of Locally Advanced Cervical Cancer?",
+      "doi": "10.3390/curroncol29080415",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9332289/",
+      "locator": "早先开放索引 §3.2.1，正文写实验461、对照465；出版社另一次尝试不可访问后已停止该路及等价。",
+      "role": "已传播的另一组别换写；不同于中国指南463/465并列且冠以919。"
+    },
+    "peer_comment_index": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37414017/",
+      "role": "明见正式 Comment 书目，范围按可见题录；不据此判有无相同-count 更正。"
+    }
+  },
+  "stops": [
+    "国内指南 PDF 后续打开失败，停止同路径与等效，仅保阻碍前已直接读到的 L1698–1699 和 L1994。",
+    "ASCO会务直接入口失败、PMC正式母刊全文CAPTCHA，停止该源及等效；正式先得会议索引、Lancet 原刊的正常 NLM 公开摘要分别保留。",
+    "旁证Curr Oncol出版社尝试失败后不追该原件，保先得独立公开索引。"
+  ]
+}
