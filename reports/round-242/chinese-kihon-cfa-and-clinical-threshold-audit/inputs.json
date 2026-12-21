@@ -1,0 +1,133 @@
+{
+  "taiyuan": {
+    "versionItems": 24,
+    "factors": 7,
+    "efaContributionPct": [
+      14.023,
+      12.384,
+      9.957,
+      9.369,
+      9.157,
+      7.161,
+      7.095
+    ],
+    "printedCumulativePct": 69.146,
+    "cfa": [
+      {
+        "label": "RMSEA",
+        "value": 0.067,
+        "cutoff": 0.08,
+        "direction": "lt"
+      },
+      {
+        "label": "CMIN/df",
+        "value": 2.388,
+        "cutoff": 3,
+        "direction": "lt"
+      },
+      {
+        "label": "NFI",
+        "value": 0.848,
+        "cutoff": 0.9,
+        "direction": "gt"
+      },
+      {
+        "label": "IFI",
+        "value": 0.906,
+        "cutoff": 0.9,
+        "direction": "gt"
+      },
+      {
+        "label": "TLI",
+        "value": 0.884,
+        "cutoff": 0.9,
+        "direction": "gt"
+      },
+      {
+        "label": "CFI",
+        "value": 0.905,
+        "cutoff": 0.9,
+        "direction": "gt"
+      }
+    ]
+  },
+  "beijing": {
+    "n": 300,
+    "comparator": "Fried frailty phenotype",
+    "reported": {
+      "rocAuc": 0.96,
+      "sensitivityThousandths": 831,
+      "specificityThousandths": 934
+    }
+  },
+  "taichung": {
+    "n": 278,
+    "ageMin": 65,
+    "versionItems": 25,
+    "methods": {
+      "robustStrictlyBelow": 3,
+      "prefrailBounds": [
+        4,
+        7
+      ],
+      "frailStrictlyAbove": 7
+    },
+    "table1": {
+      "robustAtMost": 3,
+      "prefrailBounds": [
+        4,
+        7
+      ],
+      "frailAtLeast": 8,
+      "groupCounts": [
+        100,
+        131,
+        47
+      ],
+      "printedPct": [
+        36,
+        47.1,
+        16.9
+      ],
+      "percentDec": [
+        0,
+        1,
+        1
+      ]
+    },
+    "table2": {
+      "crudeWalkingText": {
+        "or": 0.09,
+        "ci": [
+          0.29,
+          0.279
+        ]
+      },
+      "crudeWalkingTable": {
+        "or": 0.09,
+        "ci": [
+          0.029,
+          0.279
+        ]
+      },
+      "adjusted2": {
+        "or": 0.961,
+        "ci": [
+          0.897,
+          1.031
+        ],
+        "p": 0.961,
+        "numberOfDecimals": 3
+      },
+      "adjusted2Walking": {
+        "or": 0.542,
+        "ci": [
+          0.122,
+          2.407
+        ],
+        "p": 0.421,
+        "numberOfDecimals": 3
+      }
+    }
+  }
+}
