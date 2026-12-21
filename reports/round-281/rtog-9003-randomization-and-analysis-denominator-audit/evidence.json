@@ -1,0 +1,126 @@
+{
+  "packet": "R281-RTOG-9003",
+  "scope": "Publication wording and adult group-level denominator provenance; analyze roles, not protocol, individual histories, author intent, or efficacy.",
+  "fixed": {
+    "repository": "enaiq/med",
+    "reviewRef": "review/med-audits",
+    "sha": "857a67ebbf4ef688fd588baf93eaecc83ef3899e3b7a354583c27c7be0e9caad",
+    "untruncatedRecursiveEntries": 12199,
+    "exactTerms": [
+      "RTOG 9003",
+      "RTOG 90-03",
+      "9003",
+      "NCT00771641",
+      "ijrobp.2013.12.027",
+      "s0360-3016(00)00663-5"
+    ],
+    "actualOlderBodies": [
+      {
+        "path": "reports/round-109/head-neck-postoperative-provenance/report-zh.md",
+        "sha": "bcfa7cfeab863ee209e78140836a20849bdbef02cbfa53458a0542d43e26f0dc",
+        "characters": 5887,
+        "title": "头颈鳞癌术后证据：登记单位、试验安全百分比与 DOI 串接"
+      },
+      {
+        "path": "reports/round-182/rtog0617-safety-statistic-lineage/report-zh.md",
+        "sha": "c1646087444f610e13acdf32473848c5c682961b5dc52214b6696300f1df174e",
+        "characters": 4013,
+        "title": "RTOG 0617：国内肺炎方向、原刊随访四分位及两类生存率"
+      },
+      {
+        "path": "reports/round-186/npc-0099-9902-survival-provenance/report-zh.md",
+        "sha": "c6da5d6079bec80219f2bf8d4d8516823dbfe682fc0a468e671107620b5f7909",
+        "characters": 3512,
+        "title": "局部晚期鼻咽癌：NPC‑9902 组别、Chan 五年总生存与 Intergroup 0099 版本"
+      },
+      {
+        "path": "reports/round-200/jcog1008-head-neck-risk-and-estimand-lineage/report-zh.md",
+        "sha": "b9577a04570ea2412899ea180937e78c817af1661db30ef2bd421d7e7aeaa988",
+        "characters": 3590,
+        "title": "JCOG1008 头颈鳞癌术后证据：纳入条件、主要终点与完成率"
+      },
+      {
+        "path": "reports/round-207/bonner-head-neck-survival-endpoint-audit/report-zh.md",
+        "sha": "809e0f6329c9e1a486fe1591431d6c25af6772ad0dfc5956fd9fb78c4c3d22b7",
+        "characters": 1737,
+        "title": "头颈鳞癌 Bonner 随机试验：中文转引的终点、区间与五年生存率"
+      },
+      {
+        "path": "reports/round-76/larynx-preservation-provenance/report-zh.md",
+        "sha": "704e4f1c0d3244559c1df089714835ef35d6614fb695ab40502f4346045a2f0b",
+        "characters": 4481,
+        "title": "喉癌保喉证据：三个基石随机试验在国内出版物中的数字与端点"
+      }
+    ]
+  },
+  "id": {
+    "trial": "RTOG 9003 (RTOG 90-03)",
+    "registry": "NCT00771641",
+    "firstDOI": "10.1016/S0360-3016(00)00663-5",
+    "finalDOI": "10.1016/j.ijrobp.2013.12.027"
+  },
+  "sources": {
+    "first": {
+      "role": "First author report in 2000, formal public PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10924966/",
+      "loc": "Results",
+      "entered": 1113,
+      "analyzableForOutcome": 1073
+    },
+    "final": {
+      "role": "2014 final original, publisher abstract and Results",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0360301613036833",
+      "loc": [
+        "Abstract / Methods and Materials",
+        "Results / first paragraph L39"
+      ],
+      "abstractCount": 1076,
+      "abstractWordRole": "were randomized",
+      "abstractArms": 4,
+      "bodyAccrued": 1113,
+      "bodyExcluded": 37,
+      "exclusionCounts": {
+        "withdrewConsent": 1,
+        "ineligible": 33,
+        "withoutFollowUp": 3
+      },
+      "bodyAnalyzed": 1076
+    },
+    "registry": {
+      "role": "U.S. government registry, sponsor-provided adult eligibility and actual enrollment",
+      "url": "https://clinicaltrials.gov/study/NCT00771641",
+      "loc": [
+        "Enrollment (Actual)",
+        "Ages Eligible for Study (L91)"
+      ],
+      "actualEnrolled": 1113,
+      "minimumEligibleAgeYears": 18
+    },
+    "chineseFirst": {
+      "role": "China journal consensus, actual first-paper citation",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.issn.1004-4221.2019.09.001",
+      "doi": "10.3760/cma.j.issn.1004-4221.2019.09.001",
+      "loc": "Bibliography [21]",
+      "refNumber": 21,
+      "refTargetDOI": "10.1016/S0360-3016(00)00663-5"
+    },
+    "chineseFinal": {
+      "role": "Xiangya journal article on a separate Indian cohort; intro cites the 2014 report",
+      "url": "https://jxym.amegroups.org/article/view/8169/html",
+      "doi": "10.21037/jxym-21-34",
+      "loc": [
+        "Introduction L99-100",
+        "Bibliography [10] L332"
+      ],
+      "refNumber": 10,
+      "refTargetDOI": "10.1016/j.ijrobp.2013.12.027",
+      "quotedVersionYear": 2014
+    }
+  },
+  "search": {
+    "date": "2026-12-21",
+    "coverage": "Fixed tree path + read actual nearby report bodies; targeted publication DOI/registry/title along with correction/erratum, PubPeer, Retraction Watch, Blacklight, Metascience Observatory and Handmer public indexing",
+    "foundSpecificPriorNotice": false,
+    "fullBlacklightDatasetChecked": false
+  }
+}
