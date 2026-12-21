@@ -8,6 +8,7 @@
 | [中文版SCIDS-C的验证检验与回归归属](chinese-scids-test-and-regression-audit/report-zh.md) | 验证表t=1.516的标准双侧P下界约.12939，刊.120；基层论文正文的两组系数复现表中另行。 |
 | [NORPACT-1辅助治疗分母与发表截点](norpact1-adjuvant-denominators-and-publication-versions/report-zh.md) | 国内期刊把切除亚组P=.593配给全随机百分率；另一述评引终刊，却列与早会一致的三个P。 |
 | [成人肾上腺皮质癌的双语风险估计](adrenocortical-carcinoma-bilingual-risk-and-estimands/report-zh.md) | 英文摘要两协变量同列HR 23.60及同一区间和P；中文第一项HR 14.53、P=.042。 |
+| [Bonner头颈癌试验的中文终点转引](bonner-head-neck-survival-endpoint-audit/report-zh.md) | 国内原刊把原OS的49.0／29.3个月写为PFS，把局控区间上限 .89写作点估计；源刊局控HR为 .68。 |
 
 ## 证据边界
 
