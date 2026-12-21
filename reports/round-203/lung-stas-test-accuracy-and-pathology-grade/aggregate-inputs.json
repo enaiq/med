@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "doi": "10.21037/tlcr-24-985",
+  "reference": "postoperative pathology for STAS",
+  "site": "Tianjin Medical University Cancer Institute and Hospital",
+  "enrollment": "2016-03 to 2020-01",
+  "sample_counts": {
+    "train": {
+      "positive": 88,
+      "negative": 115,
+      "total": 203
+    },
+    "test": {
+      "positive": 38,
+      "negative": 49,
+      "total": 87
+    },
+    "overall": {
+      "positive": 126,
+      "negative": 164,
+      "total": 290
+    }
+  },
+  "paper_table4_MCS": [
+    {
+      "model": "STAS-MCS",
+      "sample": "train",
+      "auc": "0.842",
+      "accuracy": "0.773",
+      "sensitivity": "0.670",
+      "specificity": "0.852",
+      "ppv": "0.776",
+      "npv": "0.772"
+    },
+    {
+      "model": "STAS-MCS",
+      "sample": "test",
+      "auc": "0.714",
+      "accuracy": "0.291",
+      "sensitivity": "0.868",
+      "specificity": "0.531",
+      "ppv": "0.589",
+      "npv": "0.838"
+    }
+  ],
+  "paper_table5": [
+    {
+      "model": "STAS-DL_tumor",
+      "sample": "train",
+      "auc": "0.751",
+      "accuracy": "0.685",
+      "sensitivity": "0.670",
+      "specificity": "0.696",
+      "ppv": "0.628",
+      "npv": "0.734"
+    },
+    {
+      "model": "STAS-DL_tumor",
+      "sample": "test",
+      "auc": "0.682",
+      "accuracy": "0.632",
+      "sensitivity": "0.605",
+      "specificity": "0.653",
+      "ppv": "0.575",
+      "npv": "0.681"
+    },
+    {
+      "model": "STAS-DL_t5",
+      "sample": "train",
+      "auc": "0.809",
+      "accuracy": "0.685",
+      "sensitivity": "0.955",
+      "specificity": "0.478",
+      "ppv": "0.583",
+      "npv": "0.932"
+    },
+    {
+      "model": "STAS-DL_t5",
+      "sample": "test",
+      "auc": "0.723",
+      "accuracy": "0.621",
+      "sensitivity": "0.789",
+      "specificity": "0.490",
+      "ppv": "0.545",
+      "npv": "0.750"
+    },
+    {
+      "model": "STAS-DL_t10",
+      "sample": "train",
+      "auc": "0.790",
+      "accuracy": "0.695",
+      "sensitivity": "0.739",
+      "specificity": "0.661",
+      "ppv": "0.625",
+      "npv": "0.768"
+    },
+    {
+      "model": "STAS-DL_t10",
+      "sample": "test",
+      "auc": "0.742",
+      "accuracy": "0.713",
+      "sensitivity": "0.632",
+      "specificity": "0.776",
+      "ppv": "0.686",
+      "npv": "0.731"
+    },
+    {
+      "model": "STAS-DL_t15",
+      "sample": "train",
+      "auc": "0.787",
+      "accuracy": "0.744",
+      "sensitivity": "0.795",
+      "specificity": "0.704",
+      "ppv": "0.673",
+      "npv": "0.818"
+    },
+    {
+      "model": "STAS-DL_t15",
+      "sample": "test",
+      "auc": "0.717",
+      "accuracy": "0.655",
+      "sensitivity": "0.632",
+      "specificity": "0.673",
+      "ppv": "0.600",
+      "npv": "0.702"
+    },
+    {
+      "model": "STAS-HYBRID_tumor",
+      "sample": "train",
+      "auc": "0.879",
+      "accuracy": "0.808",
+      "sensitivity": "0.716",
+      "specificity": "0.878",
+      "ppv": "0.818",
+      "npv": "0.802"
+    },
+    {
+      "model": "STAS-HYBRID_tumor",
+      "sample": "test",
+      "auc": "0.785",
+      "accuracy": "0.678",
+      "sensitivity": "0.605",
+      "specificity": "0.735",
+      "ppv": "0.639",
+      "npv": "0.706"
+    },
+    {
+      "model": "STAS-HYBRID_t5",
+      "sample": "train",
+      "auc": "0.888",
+      "accuracy": "0.813",
+      "sensitivity": "0.693",
+      "specificity": "0.904",
+      "ppv": "0.847",
+      "npv": "0.794"
+    },
+    {
+      "model": "STAS-HYBRID_t5",
+      "sample": "test",
+      "auc": "0.774",
+      "accuracy": "0.713",
+      "sensitivity": "0.579",
+      "specificity": "0.816",
+      "ppv": "0.710",
+      "npv": "0.714"
+    },
+    {
+      "model": "STAS-HYBRID_t10",
+      "sample": "train",
+      "auc": "0.874",
+      "accuracy": "0.798",
+      "sensitivity": "0.659",
+      "specificity": "0.904",
+      "ppv": "0.841",
+      "npv": "0.776"
+    },
+    {
+      "model": "STAS-HYBRID_t10",
+      "sample": "test",
+      "auc": "0.801",
+      "accuracy": "0.701",
+      "sensitivity": "0.526",
+      "specificity": "0.837",
+      "ppv": "0.714",
+      "npv": "0.695"
+    },
+    {
+      "model": "STAS-HYBRID_t15",
+      "sample": "train",
+      "auc": "0.863",
+      "accuracy": "0.778",
+      "sensitivity": "0.716",
+      "specificity": "0.826",
+      "ppv": "0.759",
+      "npv": "0.792"
+    },
+    {
+      "model": "STAS-HYBRID_t15",
+      "sample": "test",
+      "auc": "0.786",
+      "accuracy": "0.713",
+      "sensitivity": "0.632",
+      "specificity": "0.776",
+      "ppv": "0.686",
+      "npv": "0.731"
+    }
+  ],
+  "paper_discussion_accuracy_comparison": {
+    "train": {
+      "hybrid_t10": "0.798",
+      "MCS": "0.773"
+    },
+    "test": {
+      "hybrid_t10": "0.701",
+      "MCS": "0.291"
+    }
+  },
+  "paper_auc_test_Delong": {
+    "hybrid_t10": "0.801",
+    "MCS": "0.714",
+    "P": "0.03"
+  }
+}

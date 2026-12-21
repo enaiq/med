@@ -1,0 +1,919 @@
+{
+  "table4_MCS_point_audits": [
+    {
+      "row": {
+        "model": "STAS-MCS",
+        "sample": "train",
+        "auc": "0.842",
+        "accuracy": "0.773",
+        "sensitivity": "0.670",
+        "specificity": "0.852",
+        "ppv": "0.776",
+        "npv": "0.772"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 59,
+          "FN": 29,
+          "TN": 98,
+          "FP": 17,
+          "compared": {
+            "accuracy": {
+              "fraction": "157/203",
+              "value": 0.7733990147783252,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "59/88",
+              "value": 0.6704545454545454,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "98/115",
+              "value": 0.8521739130434782,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "59/76",
+              "value": 0.7763157894736842,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "98/127",
+              "value": 0.7716535433070866,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-MCS",
+        "sample": "test",
+        "auc": "0.714",
+        "accuracy": "0.291",
+        "sensitivity": "0.868",
+        "specificity": "0.531",
+        "ppv": "0.589",
+        "npv": "0.838"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 33,
+          "FN": 5,
+          "TN": 26,
+          "FP": 23,
+          "compared": {
+            "accuracy": {
+              "fraction": "59/87",
+              "value": 0.6781609195402298,
+              "three_place_match": false
+            },
+            "sensitivity": {
+              "fraction": "33/38",
+              "value": 0.868421052631579,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "26/49",
+              "value": 0.5306122448979592,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "33/56",
+              "value": 0.5892857142857143,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "26/31",
+              "value": 0.8387096774193549,
+              "three_place_match": false
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "table5_point_audits": [
+    {
+      "row": {
+        "model": "STAS-DL_tumor",
+        "sample": "train",
+        "auc": "0.751",
+        "accuracy": "0.685",
+        "sensitivity": "0.670",
+        "specificity": "0.696",
+        "ppv": "0.628",
+        "npv": "0.734"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 59,
+          "FN": 29,
+          "TN": 80,
+          "FP": 35,
+          "compared": {
+            "accuracy": {
+              "fraction": "139/203",
+              "value": 0.6847290640394089,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "59/88",
+              "value": 0.6704545454545454,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "80/115",
+              "value": 0.6956521739130435,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "59/94",
+              "value": 0.6276595744680851,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "80/109",
+              "value": 0.7339449541284404,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-DL_tumor",
+        "sample": "test",
+        "auc": "0.682",
+        "accuracy": "0.632",
+        "sensitivity": "0.605",
+        "specificity": "0.653",
+        "ppv": "0.575",
+        "npv": "0.681"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 23,
+          "FN": 15,
+          "TN": 32,
+          "FP": 17,
+          "compared": {
+            "accuracy": {
+              "fraction": "55/87",
+              "value": 0.632183908045977,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "23/38",
+              "value": 0.6052631578947368,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "32/49",
+              "value": 0.6530612244897959,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "23/40",
+              "value": 0.575,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "32/47",
+              "value": 0.6808510638297872,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-DL_t5",
+        "sample": "train",
+        "auc": "0.809",
+        "accuracy": "0.685",
+        "sensitivity": "0.955",
+        "specificity": "0.478",
+        "ppv": "0.583",
+        "npv": "0.932"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 84,
+          "FN": 4,
+          "TN": 55,
+          "FP": 60,
+          "compared": {
+            "accuracy": {
+              "fraction": "139/203",
+              "value": 0.6847290640394089,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "84/88",
+              "value": 0.9545454545454546,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "55/115",
+              "value": 0.4782608695652174,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "84/144",
+              "value": 0.5833333333333334,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "55/59",
+              "value": 0.9322033898305084,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-DL_t5",
+        "sample": "test",
+        "auc": "0.723",
+        "accuracy": "0.621",
+        "sensitivity": "0.789",
+        "specificity": "0.490",
+        "ppv": "0.545",
+        "npv": "0.750"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 30,
+          "FN": 8,
+          "TN": 24,
+          "FP": 25,
+          "compared": {
+            "accuracy": {
+              "fraction": "54/87",
+              "value": 0.6206896551724138,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "30/38",
+              "value": 0.7894736842105263,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "24/49",
+              "value": 0.4897959183673469,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "30/55",
+              "value": 0.5454545454545454,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "24/32",
+              "value": 0.75,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-DL_t10",
+        "sample": "train",
+        "auc": "0.790",
+        "accuracy": "0.695",
+        "sensitivity": "0.739",
+        "specificity": "0.661",
+        "ppv": "0.625",
+        "npv": "0.768"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 65,
+          "FN": 23,
+          "TN": 76,
+          "FP": 39,
+          "compared": {
+            "accuracy": {
+              "fraction": "141/203",
+              "value": 0.6945812807881774,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "65/88",
+              "value": 0.7386363636363636,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "76/115",
+              "value": 0.6608695652173913,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "65/104",
+              "value": 0.625,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "76/99",
+              "value": 0.7676767676767676,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-DL_t10",
+        "sample": "test",
+        "auc": "0.742",
+        "accuracy": "0.713",
+        "sensitivity": "0.632",
+        "specificity": "0.776",
+        "ppv": "0.686",
+        "npv": "0.731"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 24,
+          "FN": 14,
+          "TN": 38,
+          "FP": 11,
+          "compared": {
+            "accuracy": {
+              "fraction": "62/87",
+              "value": 0.7126436781609196,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "24/38",
+              "value": 0.631578947368421,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "38/49",
+              "value": 0.7755102040816326,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "24/35",
+              "value": 0.6857142857142857,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "38/52",
+              "value": 0.7307692307692307,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-DL_t15",
+        "sample": "train",
+        "auc": "0.787",
+        "accuracy": "0.744",
+        "sensitivity": "0.795",
+        "specificity": "0.704",
+        "ppv": "0.673",
+        "npv": "0.818"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 70,
+          "FN": 18,
+          "TN": 81,
+          "FP": 34,
+          "compared": {
+            "accuracy": {
+              "fraction": "151/203",
+              "value": 0.7438423645320197,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "70/88",
+              "value": 0.7954545454545454,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "81/115",
+              "value": 0.7043478260869566,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "70/104",
+              "value": 0.6730769230769231,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "81/99",
+              "value": 0.8181818181818182,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-DL_t15",
+        "sample": "test",
+        "auc": "0.717",
+        "accuracy": "0.655",
+        "sensitivity": "0.632",
+        "specificity": "0.673",
+        "ppv": "0.600",
+        "npv": "0.702"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 24,
+          "FN": 14,
+          "TN": 33,
+          "FP": 16,
+          "compared": {
+            "accuracy": {
+              "fraction": "57/87",
+              "value": 0.6551724137931034,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "24/38",
+              "value": 0.631578947368421,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "33/49",
+              "value": 0.673469387755102,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "24/40",
+              "value": 0.6,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "33/47",
+              "value": 0.7021276595744681,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-HYBRID_tumor",
+        "sample": "train",
+        "auc": "0.879",
+        "accuracy": "0.808",
+        "sensitivity": "0.716",
+        "specificity": "0.878",
+        "ppv": "0.818",
+        "npv": "0.802"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 63,
+          "FN": 25,
+          "TN": 101,
+          "FP": 14,
+          "compared": {
+            "accuracy": {
+              "fraction": "164/203",
+              "value": 0.8078817733990148,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "63/88",
+              "value": 0.7159090909090909,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "101/115",
+              "value": 0.8782608695652174,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "63/77",
+              "value": 0.8181818181818182,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "101/126",
+              "value": 0.8015873015873016,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-HYBRID_tumor",
+        "sample": "test",
+        "auc": "0.785",
+        "accuracy": "0.678",
+        "sensitivity": "0.605",
+        "specificity": "0.735",
+        "ppv": "0.639",
+        "npv": "0.706"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 23,
+          "FN": 15,
+          "TN": 36,
+          "FP": 13,
+          "compared": {
+            "accuracy": {
+              "fraction": "59/87",
+              "value": 0.6781609195402298,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "23/38",
+              "value": 0.6052631578947368,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "36/49",
+              "value": 0.7346938775510204,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "23/36",
+              "value": 0.6388888888888888,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "36/51",
+              "value": 0.7058823529411765,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-HYBRID_t5",
+        "sample": "train",
+        "auc": "0.888",
+        "accuracy": "0.813",
+        "sensitivity": "0.693",
+        "specificity": "0.904",
+        "ppv": "0.847",
+        "npv": "0.794"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 61,
+          "FN": 27,
+          "TN": 104,
+          "FP": 11,
+          "compared": {
+            "accuracy": {
+              "fraction": "165/203",
+              "value": 0.812807881773399,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "61/88",
+              "value": 0.6931818181818182,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "104/115",
+              "value": 0.9043478260869565,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "61/72",
+              "value": 0.8472222222222222,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "104/131",
+              "value": 0.7938931297709924,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-HYBRID_t5",
+        "sample": "test",
+        "auc": "0.774",
+        "accuracy": "0.713",
+        "sensitivity": "0.579",
+        "specificity": "0.816",
+        "ppv": "0.710",
+        "npv": "0.714"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 22,
+          "FN": 16,
+          "TN": 40,
+          "FP": 9,
+          "compared": {
+            "accuracy": {
+              "fraction": "62/87",
+              "value": 0.7126436781609196,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "22/38",
+              "value": 0.5789473684210527,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "40/49",
+              "value": 0.8163265306122449,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "22/31",
+              "value": 0.7096774193548387,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "40/56",
+              "value": 0.7142857142857143,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-HYBRID_t10",
+        "sample": "train",
+        "auc": "0.874",
+        "accuracy": "0.798",
+        "sensitivity": "0.659",
+        "specificity": "0.904",
+        "ppv": "0.841",
+        "npv": "0.776"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 58,
+          "FN": 30,
+          "TN": 104,
+          "FP": 11,
+          "compared": {
+            "accuracy": {
+              "fraction": "162/203",
+              "value": 0.7980295566502463,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "58/88",
+              "value": 0.6590909090909091,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "104/115",
+              "value": 0.9043478260869565,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "58/69",
+              "value": 0.8405797101449275,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "104/134",
+              "value": 0.7761194029850746,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-HYBRID_t10",
+        "sample": "test",
+        "auc": "0.801",
+        "accuracy": "0.701",
+        "sensitivity": "0.526",
+        "specificity": "0.837",
+        "ppv": "0.714",
+        "npv": "0.695"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 20,
+          "FN": 18,
+          "TN": 41,
+          "FP": 8,
+          "compared": {
+            "accuracy": {
+              "fraction": "61/87",
+              "value": 0.7011494252873564,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "20/38",
+              "value": 0.5263157894736842,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "41/49",
+              "value": 0.8367346938775511,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "20/28",
+              "value": 0.7142857142857143,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "41/59",
+              "value": 0.6949152542372882,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-HYBRID_t15",
+        "sample": "train",
+        "auc": "0.863",
+        "accuracy": "0.778",
+        "sensitivity": "0.716",
+        "specificity": "0.826",
+        "ppv": "0.759",
+        "npv": "0.792"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 63,
+          "FN": 25,
+          "TN": 95,
+          "FP": 20,
+          "compared": {
+            "accuracy": {
+              "fraction": "158/203",
+              "value": 0.7783251231527094,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "63/88",
+              "value": 0.7159090909090909,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "95/115",
+              "value": 0.8260869565217391,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "63/83",
+              "value": 0.7590361445783133,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "95/120",
+              "value": 0.7916666666666666,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "row": {
+        "model": "STAS-HYBRID_t15",
+        "sample": "test",
+        "auc": "0.786",
+        "accuracy": "0.713",
+        "sensitivity": "0.632",
+        "specificity": "0.776",
+        "ppv": "0.686",
+        "npv": "0.731"
+      },
+      "candidates_by_sensitivity_specificity": [
+        {
+          "TP": 24,
+          "FN": 14,
+          "TN": 38,
+          "FP": 11,
+          "compared": {
+            "accuracy": {
+              "fraction": "62/87",
+              "value": 0.7126436781609196,
+              "three_place_match": true
+            },
+            "sensitivity": {
+              "fraction": "24/38",
+              "value": 0.631578947368421,
+              "three_place_match": true
+            },
+            "specificity": {
+              "fraction": "38/49",
+              "value": 0.7755102040816326,
+              "three_place_match": true
+            },
+            "ppv": {
+              "fraction": "24/35",
+              "value": 0.6857142857142857,
+              "three_place_match": true
+            },
+            "npv": {
+              "fraction": "38/52",
+              "value": 0.7307692307692307,
+              "three_place_match": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "table5_one_point_matches": 80,
+  "MCS_test_printed_accuracy_possible_correct_counts": [],
+  "MCS_test_convexity_Acc_lower_bound_with_print_precision": 0.5305000000000001,
+  "discussion": {
+    "from_reported_accuracies": 0.41,
+    "delta_TP": -13,
+    "delta_TN": 15,
+    "from_reconstructed_accuracies": 0.022988505747126436,
+    "AUC_comparison_distinct": {
+      "hybrid_t10": "0.801",
+      "MCS": "0.714",
+      "P": "0.03"
+    }
+  },
+  "repeats": [
+    [
+      "test|0.713|0.632|0.776|0.686|0.731",
+      [
+        {
+          "model": "STAS-DL_t10",
+          "AUC": "0.742"
+        },
+        {
+          "model": "STAS-HYBRID_t15",
+          "AUC": "0.786"
+        }
+      ]
+    ]
+  ],
+  "hybrid_auc_rankings": {
+    "test": [
+      [
+        "STAS-HYBRID_t10",
+        "0.801"
+      ],
+      [
+        "STAS-HYBRID_t15",
+        "0.786"
+      ],
+      [
+        "STAS-HYBRID_tumor",
+        "0.785"
+      ],
+      [
+        "STAS-HYBRID_t5",
+        "0.774"
+      ]
+    ],
+    "train": [
+      [
+        "STAS-HYBRID_t5",
+        "0.888"
+      ],
+      [
+        "STAS-HYBRID_tumor",
+        "0.879"
+      ],
+      [
+        "STAS-HYBRID_t10",
+        "0.874"
+      ],
+      [
+        "STAS-HYBRID_t15",
+        "0.863"
+      ]
+    ]
+  }
+}
