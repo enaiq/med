@@ -1,0 +1,205 @@
+{
+  "round": 241,
+  "fixed_repository": {
+    "repository": "enaiq/med",
+    "review_commit": "4502e5ffc2f3bebd3e2cf2e52fc9631a973df6c88f3a928c3af46759c0450eb0",
+    "tree_entries": 10676,
+    "truncated": false,
+    "read_neighbours": [
+      "R76 larynx preservation / GORTEC 2000-01",
+      "R106 KEYNOTE-689 / NCT03765918",
+      "R109 postoperative head and neck lineage",
+      "R200 JCOG1008",
+      "R207 Bonner",
+      "R227 adjacent indexed content",
+      "R240 KEYNOTE-412"
+    ],
+    "retired_exact_alternative": "R195 TRIBE2 already covered, excluded"
+  },
+  "study": {
+    "trial": "NIVOPOSTOP",
+    "protocol": "GORTEC 2018-01",
+    "nct": "NCT03576417",
+    "eudract": "2017-004936-13",
+    "arm_order": [
+      "B",
+      "A"
+    ],
+    "arms": {
+      "B": "nivolumab plus CRT",
+      "A": "CRT alone"
+    },
+    "trial_age_eligibility": "age >18 and <75 years in EU form E.3 item 1",
+    "analysis_cutoff": "2024-04-30"
+  },
+  "sources": [
+    {
+      "id": "CN_MEDIA",
+      "type": "domestic specialist-media interview, not primary research or peer-reviewed paper",
+      "title": "2025 ASCO｜突破生存瓶颈，陶运淦教授深度解析NIVOPOSTOP，畅谈头颈癌免疫治疗全程管理新趋势",
+      "url": "https://www-search.liangyihui.net/doc/149513",
+      "location": "date line 06月04日; Results paragraph L112; reference [1] at L150",
+      "actual_reference": "ASCO_LBA2"
+    },
+    {
+      "id": "CN_HOSPITAL",
+      "type": "domestic institutional website conference report, labelled 中国医学论坛报今日肿瘤",
+      "title": "国家队领学，2025ASCO头颈部肿瘤放疗进展荟萃",
+      "published": "2025-06-30",
+      "url": "https://www.bjcancer.org/Html/News/Articles/1000178.html",
+      "location": "研究详情, LBA2 label L253–255 and Methods/Results L260, L262",
+      "actual_abstract": "ASCO_LBA2"
+    },
+    {
+      "id": "ASCO_LBA2",
+      "type": "original author conference abstract, JCO supplement",
+      "url": "https://www.asco.org/abstracts-presentations/245968",
+      "publication": "https://ascopubs.org/doi/10.1200/JCO.2025.43.17_suppl.LBA2",
+      "doi": "10.1200/JCO.2025.43.17_suppl.LBA2",
+      "location": "Methods and Results, ASCO abstract L88; NCT03576417"
+    },
+    {
+      "id": "EU_REGISTER",
+      "type": "public approved sponsor registry form (Greece)",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-004936-13/GR",
+      "location": "E.2.1, E.2.2, E.3 items 1 and 7; E.5.1 and E.5.2; L222, L226, L238, L244, L347, L354"
+    },
+    {
+      "id": "THE_LANCET",
+      "type": "original journal paper; publisher-open abstract and Results preview previously read",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0140673625018501",
+      "doi": "10.1016/S0140-6736(25)01850-1",
+      "publication": "Lancet 2026;407(10526):363–374",
+      "location": "Abstract Methods and Findings; publicly visible Results first paragraph L107"
+    },
+    {
+      "id": "ENTD_CONTROL",
+      "type": "domestic journal, independent publication positive control",
+      "url": "https://doi.org/10.15302/ENTD.2026.030003",
+      "doi": "10.15302/ENTD.2026.030003",
+      "location": "ENT Discovery 2026;2(1):1–6, p. 1, NIVOPOST-OP summary"
+    }
+  ],
+  "published_fields": {
+    "asco_landmark": {
+      "order": [
+        "B",
+        "A"
+      ],
+      "years": 3,
+      "rates_pct": [
+        "63.1",
+        "52.5"
+      ],
+      "ci95_pct": [
+        [
+          "57.0",
+          "68.7"
+        ],
+        [
+          "46.2",
+          "58.4"
+        ]
+      ]
+    },
+    "media_landmark": {
+      "order": [
+        "B",
+        "A"
+      ],
+      "rates_pct": [
+        "52.5",
+        "63.1"
+      ],
+      "hr": "0.76",
+      "ci95": [
+        "0.60",
+        "0.98"
+      ]
+    },
+    "hospital_landmark": {
+      "order": [
+        "B",
+        "A"
+      ],
+      "rates_pct": [
+        "63.1",
+        "52.5"
+      ],
+      "p_log_rank_reported_next_to_landmark": "0.034"
+    },
+    "entd_positive_control": {
+      "order": [
+        "A",
+        "B"
+      ],
+      "rates_pct": [
+        "52.5",
+        "63.1"
+      ],
+      "scope": "direction only; total randomized count is a separate field"
+    },
+    "lancet_whole_dfs": {
+      "hr": "0.76",
+      "ci95": [
+        "0.60",
+        "0.98"
+      ],
+      "p": "0.034",
+      "test": "stratified log-rank",
+      "event": "relapse or death",
+      "assessor": "investigator"
+    },
+    "hospital_labels": {
+      "main": "无病生存（DFS）率",
+      "stage_summary": "III–IVb (AJCC 第 8 版)"
+    },
+    "sponsor_registry_labels": {
+      "main": "DFS, investigator assessment",
+      "secondary": "DFS, blinded independent central review",
+      "eligible_stage_addition": "pStage II p16-positive oropharyngeal cancer subject to additional eligibility criteria; AJCC 8th edition",
+      "actual_stage_ii_count": null
+    },
+    "count_cutoff": {
+      "order": [
+        "B",
+        "A"
+      ],
+      "n": [
+        332,
+        334
+      ],
+      "total": 666,
+      "dfs_events_asco": 252,
+      "planned_dfs_events": 230,
+      "median_followup_months": "30.3"
+    },
+    "count_total": {
+      "order": [
+        "B",
+        "A"
+      ],
+      "n": [
+        339,
+        341
+      ],
+      "total": 680
+    }
+  },
+  "prior_search": {
+    "terms": [
+      "NIVOPOSTOP",
+      "GORTEC 2018-01",
+      "NCT03576417",
+      "10.1200/JCO.2025.43.17_suppl.LBA2",
+      "10.1016/S0140-6736(25)01850-1",
+      "访谈标题 + 52.5% + 63.1%",
+      "correction",
+      "PubPeer",
+      "Academic Audit",
+      "Retraction Watch",
+      "Metascience Observatory"
+    ],
+    "scope": "bounded publicly visible search; exact disputed passages and ordinary correct retellings distinguished; Blacklight CSV outside attempted scope"
+  }
+}
