@@ -1,0 +1,193 @@
+{
+  "sources": {
+    "bmc": {
+      "url": "https://link.springer.com/article/10.1186/s12916-026-04643-z",
+      "doi": "10.1186/s12916-026-04643-z",
+      "citation": "BMC Medicine 2026;24:108",
+      "institutions": "河南省肿瘤医院／郑州大学附属肿瘤医院及多个国内中心，作者单位L420–448。",
+      "location": "Discussion L194–196；References L402–403；［28］是成人全球SOPHIA，［29］是Zhang等的中国随机Ⅱ期桥接原刊。",
+      "named_bridge_phase": 3,
+      "reference": 29,
+      "reported_experimental_prior_pct": [
+        77.4,
+        25.8
+      ],
+      "reported_median_bicr_pfs": [
+        5.52,
+        4.14
+      ]
+    },
+    "roundtable": {
+      "url": "https://tbcr.amegroups.org/article/view/69542/html",
+      "journal": "Translational Breast Cancer Research",
+      "title": "Strategies for the treatment of HER2+ advanced breast cancer based on clinical practice in Chinese patients: a roundtable discussion",
+      "location": "Ouyang等，L117与后段L140–144；实际参考［29］L205",
+      "cited_reference": 29,
+      "earlier_pct": 72.4,
+      "earlier_shared_phrase": "and then received margetuximab therapy",
+      "later_randomization": [
+        62,
+        61
+      ],
+      "later_label": "基线曾接受吡咯替尼、附近另列两随机组；仅判早句的作用域歧义。"
+    },
+    "bridge": {
+      "url": "https://tbcr.amegroups.org/article/view/68480/html",
+      "abstract": "https://pubmed.ncbi.nlm.nih.gov/38751523/",
+      "doi": "10.21037/tbcr-22-35",
+      "citation": "Transl Breast Cancer Res 2022;3:31",
+      "location": "Zhang等题名及Methods L104，预定义统计L126，表1头L140和L182–188，表3头L218–221（安全集），Results截点L191–192，Discussion比例L282。"
+    },
+    "global": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33480963/",
+      "doi": "10.1001/jamaoncol.2020.7932",
+      "citation": "JAMA Oncol 2021;7(4):573–584",
+      "location": "正式首报摘要的试验相位、总人数和中央审查PFS；另用会刊注明截点。",
+      "congress": "https://ascopubs.org/doi/10.1200/JCO.2020.38.15_suppl.1040"
+    },
+    "local_positive": {
+      "url": "https://wap.china-pharmacy.com/attached/wenjian/14/202405/20240311_143301_937_865.pdf#page=4",
+      "entry": "https://journal.china-pharmacy.com/zh/article/doi/10.6039/j.issn.1001-0408.2024.05.22/",
+      "doi": "10.6039/j.issn.1001-0408.2024.05.22",
+      "location": "《中国药房》正文§3，明确全球Ⅲ期与中国桥接分别叙述，列中国桥接5.5／4.1与一致性门槛；只用合法公开印字作正控。"
+    }
+  },
+  "global": {
+    "name": "SOPHIA",
+    "id": "NCT02492711",
+    "phase": 3,
+    "arms": [
+      "马吉妥昔单抗组合组",
+      "曲妥珠单抗组合组"
+    ],
+    "randomized": [
+      266,
+      270
+    ],
+    "primary_bicr_pfs_median": [
+      5.8,
+      4.9
+    ],
+    "primary_pfs_hr": 0.76,
+    "ci": [
+      0.59,
+      0.98
+    ],
+    "primary_pfs_cutoff": "2018-10-10"
+  },
+  "china": {
+    "name": "SOPHIA CHINA",
+    "id": "NCT04262804",
+    "phase": 2,
+    "arms": [
+      "马吉妥昔单抗组合组",
+      "曲妥珠单抗组合组"
+    ],
+    "randomized": [
+      62,
+      61
+    ],
+    "safety": [
+      62,
+      60
+    ],
+    "data_cutoff": "2021-09-03",
+    "table1_prior": {
+      "pyrotinib": {
+        "count": [
+          48,
+          41
+        ],
+        "display_percent": [
+          77.4,
+          67.2
+        ],
+        "overall_percent": 72.4
+      },
+      "lapatinib": {
+        "count": [
+          16,
+          15
+        ],
+        "display_percent": [
+          25.8,
+          24.6
+        ]
+      }
+    },
+    "bicr": {
+      "events": [
+        33,
+        37
+      ],
+      "display_event_percent": [
+        53.2,
+        60.7
+      ],
+      "median": [
+        5.52,
+        4.14
+      ],
+      "hr": 0.69,
+      "ci": [
+        0.43,
+        1.12
+      ],
+      "p": 0.128,
+      "bridge_point_threshold": 0.88
+    },
+    "investigator": {
+      "rounded_median": [
+        5.5,
+        4
+      ],
+      "hr": 0.63,
+      "ci": [
+        0.41,
+        0.96
+      ],
+      "p": 0.032
+    }
+  },
+  "prior": {
+    "fixed_commit": "b697eaa8acd30042692b6e7647ea5a8d3546b40961420eaee4c4f69dce2e7452",
+    "count": 10143,
+    "truncated": false,
+    "path_terms": [
+      "sophia",
+      "02492711",
+      "04262804",
+      "margetuximab",
+      "tbcr-22-35",
+      "04643-z"
+    ],
+    "paths_matching_topic": [],
+    "near_reports": [
+      "reports/round-11/breast-her2-provenance/report-zh.md",
+      "reports/round-110/destiny-breast04-06-eligibility/report-zh.md",
+      "reports/round-124/destiny-breast09-phila-provenance/report-zh.md",
+      "reports/round-155/adjuvant-trastuzumab-duration-evidence/report-zh.md",
+      "reports/round-158/gastric-her2-pathology-pairing-evidence/report-zh.md",
+      "reports/round-171/her2climb-brain-os-citation-lineage/report-zh.md",
+      "reports/round-193/cleopatra-puffin-endpoint-lineage/report-zh.md",
+      "reports/round-209/tropics02-her2-subgroup-and-orr-lineage/report-zh.md",
+      "reports/round-213/early-breast-cancer-age-and-her2-attribution/report-zh.md",
+      "reports/round-226/nala-cns-and-eligibility-lineage/report-zh.md",
+      "reports/round-50/her2-adjuvant-endpoints/report-zh.md"
+    ],
+    "abandoned_enza_reason": "R98 mhspc-phase3-lineage 正文已经实审。不是本案证据。",
+    "web_queries": [
+      "SOPHIA CHINA 10.1186/s12916-026-04643-z phase 3 bridging correction erratum PubPeer",
+      "SOPHIA-China 72.4% and then received phase 2 correction",
+      "NCT02492711 10.1001/jamaoncol.2020.7932 PubPeer Blacklight Retraction Watch",
+      "SOPHIA CHINA 04262804 10.21037/tbcr-22-35 独立勘误"
+    ],
+    "novelty": "可见原刊及先行正式材料已写中国试验为Ⅱ期。对本次点名的2026期别贴签和圆桌作用域未定位独立公开更正，限于可见索引。"
+  },
+  "bounds": [
+    "两NCT为独立随机试验；以中国桥接为外部转引对读对象，全球试验只作身份和端点对照。",
+    "圆桌的后段同时提供总体分母与组别，早句按语法邻接而非证明任何患者的实际随机后治疗。",
+    "表1是随机集，某些基线字段存在缺失；均以印表n为分母。既往不同用药各自统计，不相加。",
+    "只用正式公开成人组级统计、措辞与文献字段；不记录个案或药物操作。PMC圆桌入口返回验证后停止；仅使用此前分别取得的出版社公开正文。"
+  ]
+}
