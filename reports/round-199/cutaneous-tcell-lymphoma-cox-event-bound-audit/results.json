@@ -1,0 +1,132 @@
+{
+  "domestic": {
+    "clinical_group_counts": [
+      48,
+      8,
+      8,
+      6,
+      6,
+      4
+    ],
+    "mf_patients": 48,
+    "mf_deaths": 10,
+    "other_patients": 32,
+    "other_deaths": 8,
+    "groups_total": 80,
+    "all_deaths": 18,
+    "mf_and_other_crude_death_pct": [
+      20.833333333333332,
+      25
+    ],
+    "abstract_four_rows": [
+      {
+        "id": "MF_III_vs_IA",
+        "printed": [
+          "4.60",
+          "1.96",
+          "10.79"
+        ],
+        "geometric_log_wald_center": 4.598738957583915,
+        "printed_center_rounding_interval": [
+          4.595,
+          4.6049999999999995
+        ],
+        "log_wald_center_rounding_interval": [
+          4.591805200571993,
+          4.605667704035974
+        ],
+        "ordinary_log_wald_centers_intersect": true,
+        "se_implied_if_ordinary_log_wald_95": 0.4351292471396838,
+        "se_rounding_bounds": [
+          0.434361051516837,
+          0.4358990481476683
+        ],
+        "minimum_events_for_se_even_at_most_generous_printing": 22
+      },
+      {
+        "id": "MF_IV_vs_IA",
+        "printed": [
+          "31.28",
+          "4.35",
+          "86.26"
+        ],
+        "geometric_log_wald_center": 19.370880207156308,
+        "printed_center_rounding_interval": [
+          31.275000000000002,
+          31.285
+        ],
+        "log_wald_center_rounding_interval": [
+          19.359183221406838,
+          19.38257142383332
+        ],
+        "ordinary_log_wald_centers_intersect": false,
+        "se_implied_if_ordinary_log_wald_95": 0.7620523054713452,
+        "se_rounding_bounds": [
+          0.7617444602284271,
+          0.7623604868988858
+        ],
+        "minimum_events_for_se_even_at_most_generous_printing": 7
+      },
+      {
+        "id": "primary_cutaneous_extranodal_NKT_vs_MF",
+        "printed": [
+          "18.50",
+          "1.90",
+          "179.90"
+        ],
+        "geometric_log_wald_center": 18.48810428356569,
+        "printed_center_rounding_interval": [
+          18.495,
+          18.505
+        ],
+        "log_wald_center_rounding_interval": [
+          18.463505219757163,
+          18.512672011354816
+        ],
+        "ordinary_log_wald_centers_intersect": true,
+        "se_implied_if_ordinary_log_wald_95": 1.160875222881193,
+        "se_rounding_bounds": [
+          1.1601976808365657,
+          1.1615545314019717
+        ],
+        "minimum_events_for_se_even_at_most_generous_printing": 3
+      },
+      {
+        "id": "primary_cutaneous_peripheral_T_NOS_vs_MF",
+        "printed": [
+          "8.76",
+          "1.11",
+          "68.94"
+        ],
+        "geometric_log_wald_center": 8.747765428953842,
+        "printed_center_rounding_interval": [
+          8.754999999999999,
+          8.765
+        ],
+        "log_wald_center_rounding_interval": [
+          8.727724502984728,
+          8.767763397811326
+        ],
+        "ordinary_log_wald_centers_intersect": true,
+        "se_implied_if_ordinary_log_wald_95": 1.0533041878148088,
+        "se_rounding_bounds": [
+          1.0521391360360544,
+          1.0544744145627734
+        ],
+        "minimum_events_for_se_even_at_most_generous_printing": 4
+      }
+    ]
+  },
+  "cohort_death_event_scenarios_for_stage_se": [
+    {
+      "D": 10,
+      "min_se_for_unweighted_binary_cox": 0.6324555320336759,
+      "min_upper_lower_wald95_ratio": 11.931478136347032
+    },
+    {
+      "D": 18,
+      "min_se_for_unweighted_binary_cox": 0.47140452079103173,
+      "min_upper_lower_wald95_ratio": 6.346298729995294
+    }
+  ]
+}

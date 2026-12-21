@@ -1,0 +1,54 @@
+{
+  "date_utc": "2026-12-21",
+  "repo": "enaiq/med",
+  "branch": "review/med-audits",
+  "fixed_pin": "e7fcf3b477a0a7e3fe1aed81420707d928e282b6bbc34686760de97ba9f42be2",
+  "paths": 8999,
+  "truncated": false,
+  "search_paths": [
+    "mycosis",
+    "ctcl",
+    "cutaneous lymphoma",
+    "fungoides",
+    "sezary",
+    "anaplastic large"
+  ],
+  "closest": [
+    {
+      "path": "reports/round-65/ctcl-provenance/report-zh.md",
+      "difference": "Same disease domain but different exact endpoints and source papers: Leng 10.1002/cac2.12266 tissue-proteomics, Li 10.35541/cjd.20250389 CD103 subtype comparison, and Qiu histology. Distinct from the 20250073 adult Peking University Third Hospital prognostic Cox outputs."
+    },
+    {
+      "path": "reports/round-65/ctcl-provenance/sources.json",
+      "difference": "Exact old publication and field identities checked; no 20250073 or 2023.2634 prognosis result."
+    },
+    {
+      "path": "reports/round-109/alcl-pathology-lineage/report-zh.md",
+      "difference": "Systemic anaplastic large cell lymphoma, unrelated source cohorts and case definitions; present analysis draws only on primary cutaneous subtype comparisons in the separately named adult series."
+    },
+    {
+      "path": "reports/round-109/alcl-pathology-lineage/sources.json",
+      "difference": "Original old journal DOIs checked against the two current works."
+    }
+  ],
+  "public_disclosure_checks": [
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "query": "cjd.20250073",
+      "result": "Visible exact text search yielded no match."
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "query": "cjd.20250073",
+      "result": "Visible exact text search yielded no match."
+    },
+    {
+      "queries": [
+        "exact DOI restricted to PubPeer, Retraction Watch, Evidence Guide and the two sites above",
+        "cjd.20250073 with 86.26 and correction/erratum terms",
+        "exact Chinese title with 31.28 and correction terms"
+      ],
+      "result": "No keyed earlier disclosure was returned. Coverage is bounded."
+    }
+  ]
+}
