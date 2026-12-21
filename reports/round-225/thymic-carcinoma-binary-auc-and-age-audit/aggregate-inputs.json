@@ -1,0 +1,99 @@
+{
+  "jiang_binary": {
+    "n_by_histology": [
+      17,
+      8,
+      23
+    ],
+    "reference_labels": [
+      "low-risk thymoma",
+      "high-risk thymoma",
+      "thymic carcinoma"
+    ],
+    "roc_positive_groups": [
+      1,
+      2
+    ],
+    "features": {
+      "capsule": {
+        "yes_by_histology": [
+          15,
+          3,
+          5
+        ],
+        "printed_auc": 0.188,
+        "printed_r": 0.921
+      },
+      "mediastinal_invasion": {
+        "yes_by_histology": [
+          0,
+          2,
+          10
+        ],
+        "printed_auc": 0.694,
+        "printed_r": 0.452
+      },
+      "surrounding_invasion": {
+        "yes_by_histology": [
+          3,
+          6,
+          22
+        ],
+        "printed_auc": 0.952,
+        "printed_r": 0.865
+      },
+      "nodal_metastasis": {
+        "yes_by_histology": [
+          0,
+          1,
+          11
+        ],
+        "printed_auc": 0.694,
+        "printed_r": 0.505
+      },
+      "distant_metastasis": {
+        "yes_by_histology": [
+          0,
+          2,
+          8
+        ],
+        "printed_auc": 0.661,
+        "printed_r": 0.383
+      }
+    }
+  },
+  "ohira_age_and_positive_control": {
+    "counts": [
+      28,
+      17,
+      16
+    ],
+    "group_means_as_printed": [
+      "60",
+      "65",
+      "62.5"
+    ],
+    "range_in_years": [
+      27,
+      81
+    ],
+    "total_n": 61,
+    "total_mean_as_printed": "59",
+    "age_footnote": "mean [range]",
+    "adjusted_workpoint": {
+      "pathology_positive": 16,
+      "pathology_negative": 45,
+      "sensitivity_pct": 62.5,
+      "specificity_pct": 100
+    }
+  },
+  "guo_li_cohort_context": {
+    "guo_pathology_roles": [
+      84,
+      121
+    ],
+    "liu_ct_selected_n": 37,
+    "liu_pathologic_carcinoma": 28,
+    "liu_pathologic_invasive_thymoma": 9
+  }
+}
