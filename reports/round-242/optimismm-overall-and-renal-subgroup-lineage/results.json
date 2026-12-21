@@ -1,0 +1,46 @@
+{
+  "analysis_sets": {
+    "whole": 559,
+    "first_relapse": 226,
+    "first_relapse_renal": 63,
+    "independent_med_trial": 82
+  },
+  "whole": {
+    "pfs_months": [
+      11.2,
+      7.1
+    ],
+    "pfs_gap_months": 4.1,
+    "vgpr_pct": [
+      52.7,
+      18.3
+    ]
+  },
+  "first_relapse_renal": {
+    "pfs_months": [
+      15.1,
+      9.5
+    ],
+    "pfs_gap_months": 5.6,
+    "orr_pct": [
+      91.4,
+      53.6
+    ],
+    "vgpr_pct": [
+      54.3,
+      21.4
+    ],
+    "pfs_ci_contains_one": true
+  },
+  "checks": {
+    "primary_counts_reproduce_2019": true,
+    "renal_orr_counts_reproduce": true,
+    "renal_vgpr_counts_reproduce": true,
+    "med_pfs_equals_primary": true,
+    "med_vgpr_equals_primary": true,
+    "media_equals_med": true,
+    "chinese_2025_orr_equals_first_relapse_renal_active_arm": true,
+    "guideline_2022_correct_first_relapse": true,
+    "med_own_counts_match_own_vgpr": true
+  }
+}
