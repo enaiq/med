@@ -1,0 +1,79 @@
+{
+  "published": {
+    "citedInRuijin": {
+      "summary": "mean",
+      "diagnosisYears": [
+        3,
+        4
+      ],
+      "onsetYears": [
+        5.3,
+        13
+      ]
+    },
+    "originalReview": {
+      "diagnosisSummary": "mean",
+      "diagnosisYears": [
+        3,
+        4
+      ],
+      "onsetSummary": "median",
+      "onsetYears": [
+        5.3,
+        10.2
+      ],
+      "separateEstimate": 13,
+      "separateReference": 43,
+      "separateHighRisk": true
+    },
+    "ref43": {
+      "doi": "10.1007/s12311-015-0668-6",
+      "paperPopulation": "MSA",
+      "roleInReviewSensitivity": "MSA-P versus MSA-C"
+    }
+  },
+  "asPublished": {
+    "n": 59,
+    "death": 19,
+    "deathPrint": 32.2,
+    "deathMedianYears": 12,
+    "functionStage": 31,
+    "functionStagePrint": 52.5,
+    "functionStageMedianYears": 9
+  },
+  "check": {
+    "countPercentages": {
+      "death": 32.20338983050848,
+      "functionStage": 52.54237288135593,
+      "matchBothPrinted": true
+    },
+    "phenotypePartition": [
+      59,
+      16
+    ],
+    "deathMedianClosedKm": {
+      "minimumPriorCensors": 21,
+      "minimumSurvivalAtThatBound": 0.5,
+      "minimumSurvivalOneFewerCensor": 0.5128205128205128
+    },
+    "functionStageMedianClosedKm": {
+      "minimumPriorCensors": 0,
+      "minimumSurvivalAtThatBound": 0.4745762711864407,
+      "minimumSurvivalOneFewerCensor": null
+    },
+    "caseIfFewerDeathsAtCrossing": [
+      {
+        "atMostD": 19,
+        "bound": 21
+      },
+      {
+        "atMostD": 18,
+        "bound": 23
+      },
+      {
+        "atMostD": 17,
+        "bound": 25
+      }
+    ]
+  }
+}
