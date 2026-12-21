@@ -1,0 +1,325 @@
+{
+  "schema": "public-aggregate-evidence-v1",
+  "round": 209,
+  "trial": "TROPiCS-02",
+  "registration": "NCT03901339",
+  "repository_baseline": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "1b792645df72642ef9639cac3b01ef56d18496fab21fcc77ad965b4bb5442e69",
+    "paths_parent_verified": 9392,
+    "worker_scope": "完整递归树本席一次公开读取超时后停止；上述树共计条数由根席独立固定。以下具体报告正文及相关证据读取成功。"
+  },
+  "order": [
+    "SG",
+    "TPC"
+  ],
+  "sources": {
+    "science_tech_review": {
+      "doi": "10.3981/j.issn.1000-7857.2024.07.00797",
+      "url": "https://castjournals.cast.org.cn/joweb/kjdb/CN/1207692034962464855",
+      "journal": "科技导报",
+      "title": "HER2低表达乳腺癌的诊治研究进展",
+      "year_volume_pages": "2025;43(13):90–100",
+      "locators": "§2.1.2；出版社网络正文目标段曾返回L315、刷新布局后为L319；引用［43］为书目L599，刷新后L600–603。",
+      "data_role": "500列为招募；下句将‘这些患者’等比分配；HER2低表达句5.5、4.0月；同段ORR 38%、16%。实际［43］为Rugo等2022 JCO 40:3365–3376，非214MO。"
+    },
+    "china_new_drug": {
+      "doi": "10.14109/j.cnki.xyylc.2024.03.01",
+      "url": "https://castjournals.cast.org.cn/joweb/zgxyylczz/CN/1239201872666481052",
+      "journal": "中国新药与临床杂志",
+      "year_volume": "2024;43(3)",
+      "locators": "正式HTML L397–400，［40］L664–667；出版项 L307、L806–810；以期号与刊期记录2024。",
+      "data_role": "同段列543、272/271、PFS 5.5/4.0 HR .66，及Trop-2比例95%/58%。段末唯一引文［40］为Rugo等2020 Future Oncology 16:705–715。"
+    },
+    "protocol": {
+      "doi": "10.2217/fon-2020-0163",
+      "url": "https://www.tandfonline.com/doi/full/10.2217/fon-2020-0163",
+      "bibliography": "https://pubmed.ncbi.nlm.nih.gov/32223649/",
+      "formal_print_locator": "公开出版正文登记 NCT03901339、稿型 Clinical Trial Protocol、计划约400人；印页711可对照。",
+      "publication_online": "2020-03-30",
+      "plan_target_approx": 400
+    },
+    "pfs_first": {
+      "doi": "10.1200/JCO.22.01002",
+      "url": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.22.01002#page=1",
+      "bibliography": "https://pubmed.ncbi.nlm.nih.gov/36027558/",
+      "publication_online": "2022-08-26",
+      "locators": "正式印页3365摘要，3367 Results（L104 明示数据截点，L106 Efficacy）与表1；PubMed书目L181列在线首发；PFS按独立中心评审。",
+      "cutoff": "2022-01-03",
+      "cutoff_role": "首要PFS分析数据截点，日期与在线发表分列",
+      "analysis": "ITT 全随机首要分析",
+      "median_pfs_ci_months": [
+        [
+          5.5,
+          4.2,
+          7
+        ],
+        [
+          4,
+          3.1,
+          4.4
+        ]
+      ],
+      "pfs_hr_ci": [
+        0.66,
+        0.53,
+        0.83
+      ],
+      "pfs_p": 0.0003,
+      "pfs_events": 329,
+      "median_followup_months": 10.2
+    },
+    "her2_214mo": {
+      "doi": "10.1016/j.annonc.2022.07.253",
+      "url": "https://www.annalsofoncology.org/article/S0923753422021044/pdf#page=1",
+      "locators": "Annals of Oncology 33 Suppl 7 S635–S636；会摘214MO表 L85–89，脚注 L94，登记 L98。",
+      "analysis": "post hoc 按HER2状态。表的ORR为n(%)。脚注说明低表达含39项ISH结果缺失且按入组定义归类；会摘说排除此批也观察到相似结果，本文复算仍按原表原分母。"
+    },
+    "lancet_os": {
+      "doi": "10.1016/S0140-6736(23)01245-X",
+      "url": "https://www.thelancet.com/article/S014067362301245X/pdf#page=5",
+      "abstract_url": "https://pubmed.ncbi.nlm.nih.gov/37633306/",
+      "locators": "刊页1423摘要，表1和Results正文印页1427（L218–228、L265）；表2刊页1428（L278–288）。Trop-2的高评分类别只作为公开分层标签，不讨论检测与实施。",
+      "analysis": "方案规定的OS终析，亦为第二次计划期中",
+      "cutoff": "2022-07-01",
+      "os_events_by_arm": [
+        191,
+        199
+      ],
+      "median_os_months": [
+        14.4,
+        11.2
+      ],
+      "os_hr_ci": [
+        0.79,
+        0.65,
+        0.96
+      ],
+      "os_p": 0.02,
+      "os_p_type": "正式层级检验",
+      "median_followup_months": 12.5
+    },
+    "asco_1003": {
+      "doi": "10.1200/JCO.2023.41.16_suppl.1003",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2023.41.16_suppl.1003",
+      "locators": "原作者会刊，Background、Methods 和 Results L85–89。",
+      "analysis": "全随机的延长随访探索性OS，也单列HER2可分类集",
+      "cutoff": "2022-12-01",
+      "os_events_total": 437,
+      "new_events_by_arm": [
+        22,
+        25
+      ],
+      "median_os_months": [
+        14.5,
+        11.2
+      ],
+      "os_hr_ci": [
+        0.79,
+        0.65,
+        0.95
+      ],
+      "os_p": 0.01,
+      "os_p_type": "名义",
+      "median_followup_months": 12.75
+    },
+    "fda_label": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761115s063lbl.pdf#page=36",
+      "locators": "2026 FDA标签 PDF 物理第36页 Table 18；All Randomized，PFS/ORR由盲法中心评审，OS脚注为第二次计划期中390个事件。",
+      "analysis": "监管表为正式统计且与报告各版按角色区分。"
+    },
+    "prior_method_letter": {
+      "doi": "10.1200/JCO.22.02234",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36608304/",
+      "role": "2023正式来信的明确主题是PFS信息性删失；回应载 PMID36608309。"
+    },
+    "prior_hera_counts_meta": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11580099/pdf/#page=8",
+      "role": "2024同领域已刊荟萃分析的公开出版索引在低表达ORR行列38/149、16/134。此前已公开原亚组数据，当前新核针对中文文字。"
+    },
+    "blacklight_index": {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "role": "正式索引公开；点击其官方全量 CSV 返回 Internal Error，停止该材料及等效路径。本轮只能称公开索引查重，未核全表。"
+    }
+  },
+  "clinical_aggregates": {
+    "itt": {
+      "screened": 776,
+      "randomized": [
+        272,
+        271
+      ],
+      "n": 543,
+      "pfs_median": [
+        5.5,
+        4
+      ],
+      "orr_n": [
+        57,
+        38
+      ],
+      "orr_pct_display": [
+        21,
+        14
+      ]
+    },
+    "her2_low": {
+      "n": [
+        149,
+        134
+      ],
+      "pfs_median": [
+        6.4,
+        4.2
+      ],
+      "pfs_hr_ci": [
+        0.58,
+        0.42,
+        0.79
+      ],
+      "orr_n": [
+        38,
+        16
+      ],
+      "orr_pct_display": [
+        26,
+        12
+      ]
+    },
+    "her2_ihc0": {
+      "n": [
+        101,
+        116
+      ],
+      "pfs_median": [
+        5,
+        3.4
+      ],
+      "pfs_hr_ci": [
+        0.72,
+        0.51,
+        1
+      ],
+      "orr_n": [
+        16,
+        17
+      ],
+      "orr_pct_display": [
+        16,
+        15
+      ]
+    },
+    "her2_evaluable": {
+      "n_by_arm": [
+        250,
+        250
+      ],
+      "n_total": 500,
+      "n_subgroup": [
+        217,
+        283
+      ]
+    },
+    "trop2_evaluable": {
+      "n_by_arm": [
+        238,
+        224
+      ],
+      "n_total": 462,
+      "expression_present_n": 437,
+      "score_lower_n": 192,
+      "score_higher_n": 270,
+      "print_percent_present_and_higher": [
+        95,
+        58
+      ]
+    },
+    "china_tech_review": {
+      "n_on_recruitment_and_randomization": 500,
+      "her2_low_label_pfs_median": [
+        5.5,
+        4
+      ],
+      "her2_low_context_orr_pct": [
+        38,
+        16
+      ]
+    },
+    "china_new_drug": {
+      "same_paragraph_randomized_total": 543,
+      "print_percent_present_and_higher": [
+        95,
+        58
+      ],
+      "pfs_median": [
+        5.5,
+        4
+      ]
+    }
+  },
+  "checks": {
+    "public_index_exact_date_utc": "2026-12-21",
+    "lookup_keys": [
+      "10.3981/j.issn.1000-7857.2024.07.00797",
+      "10.14109/j.cnki.xyylc.2024.03.01",
+      "10.1200/JCO.22.01002",
+      "10.1016/S0140-6736(23)01245-X",
+      "NCT03901339",
+      "TROPiCS-02 500名 38% 16% 审阅 勘误"
+    ],
+    "indexed_sources": [
+      "出版社及学术搜索",
+      "PubPeer",
+      "Blacklight",
+      "Metascience Observatory",
+      "Retraction Watch",
+      "PubMed comments and corrections"
+    ],
+    "result": "公开精确检索的典型先例和受限范围在sources；同母JCO及Lancet有关评论并不据题录推及其全部内容。只在所见材料中识别本轮中文刊字和具体统计角色，不主张覆盖任何数据库全仓。",
+    "repo_files": [
+      {
+        "ref": "R141",
+        "path": "reports/round-141/ascent-tnbc-endpoint-lineage/report-zh.md",
+        "sha": "941ca313bd29e8f76c51759e9b76874971e912c617dc1c546f5700bd07101088",
+        "overlap": "主稿ASCENT为晚期三阴性乳癌的另一随机；未收本轮刊字。"
+      },
+      {
+        "ref": "R141 supplement",
+        "path": "reports/round-141/ascent-tnbc-endpoint-lineage/sacituzumab-meta-estimand-addendum/report-zh.md",
+        "sha": "695db4d209adebfe39c78a51511f955e6b6a1d32dd5d036c24c1917cce858fda",
+        "evidence_sha": "95b1b47e4e9e9de6d89026e6b33cbb40ad2d6cae5a15a7683bab2437de95e15e",
+        "overlap": "同一TROPiCS-02确为Meta输入，整体随机分母、总体HR和对照中位年龄已在表；本轮的中文实际引文、HER2亚组、Trop-2可评价尚属不同字段。"
+      },
+      {
+        "ref": "R158",
+        "path": "reports/round-158/tropion-breast01-analysis-lineage/report-zh.md",
+        "sha": "8a5d314ff6fb098824d44f4298609a5ebee66a71b0103d1b3dc5006f65c11eae",
+        "overlap": "独立TROPION-Breast01。"
+      },
+      {
+        "ref": "R164",
+        "path": "reports/round-164/trophy-tropics-urothelial-evidence-lineage/report-zh.md",
+        "sha": "19d8c06905baf4d09dbc9022f5279775db232fc605dbaaeaa04b49b2579242fd",
+        "overlap": "同药另一病种，TROPHY-U-01及TROPiCS-04。"
+      },
+      {
+        "ref": "R171",
+        "path": "reports/round-171/her2climb-brain-os-citation-lineage/report-zh.md",
+        "sha": "f15c53c62988606b19ed8e6f622774571413187a0d547d57fade77a94251536a",
+        "overlap": "独立HER2阳性药物及脑转移终点。"
+      },
+      {
+        "ref": "R193",
+        "path": "reports/round-193/cleopatra-puffin-endpoint-lineage/report-zh.md",
+        "sha": "d1ca387ece4ec776a3c9734267a8725979ec685353a1c99976ce3fed5810527d",
+        "overlap": "独立HER2阳性首线试验与桥接。"
+      }
+    ],
+    "stopped": [
+      "2024中国晚期乳癌指南英文版 PMC12629868 reCAPTCHA，原与等效停止，未用其正文。",
+      "Annals 2024 PS3-2期刊同源报错，停止；延长随访数据只取已正常公开的独立2023 ASCO会摘。",
+      "Blacklight 官方CSV读取错误后停止，保留项目页及有界检索。"
+    ]
+  }
+}
