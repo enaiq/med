@@ -1,0 +1,90 @@
+{
+  "baseline_commit": "cac58ea1005d700c81730ae2b49e974dd2207c710a38e91de2835c580b45e6f4",
+  "tree_count": 9836,
+  "sources": [
+    {
+      "id": "Fang2019",
+      "doi": "10.1186/s12885-019-5969-6",
+      "pmid": 31366378,
+      "url": "https://link.springer.com/article/10.1186/s12885-019-5969-6",
+      "title": "Oncologic outcome and potential prognostic factors in primary squamous cell carcinoma of the parotid gland",
+      "locators": [
+        "Abstract, Results (HTML L49–52)",
+        "Methods, eligibility/endpoint/model (L87–89)",
+        "Results, population, binary finding and percentages (L92–93)",
+        "Results, locally or regionally recurrent endpoint and Table 3 accompanying text (L98–99)",
+        "Results, DSS and Table 4 accompanying text (L109)"
+      ],
+      "scope": "Publisher main article and aggregate Results wording. No tables accessed after separate routes returned errors; named tables label their corresponding Results passages.",
+      "published": {
+        "adult_n": 53,
+        "age_range_years": [
+          32,
+          78
+        ],
+        "sex_counts": {
+          "male": 43,
+          "female": 10
+        },
+        "T_stage_counts": [
+          10,
+          22,
+          13,
+          8
+        ],
+        "positive_IPN_count": 23,
+        "printed_IPN_pct": 43.3,
+        "DSS_events": 27,
+        "LRC_events": 35,
+        "LRC_event_parts": [
+          10,
+          14,
+          11
+        ],
+        "LRC_event_n_within_two_years": 24,
+        "cox": [
+          {
+            "endpoint": "DSS",
+            "predictor": "perineural invasion",
+            "point": 2.113,
+            "interval": [
+              1.278,
+              7.645
+            ],
+            "p": ".004"
+          },
+          {
+            "endpoint": "DSS",
+            "predictor": "disease stage",
+            "point": 5.956,
+            "interval": [
+              1.875,
+              17.324
+            ],
+            "p": "<.001"
+          },
+          {
+            "endpoint": "LRC",
+            "predictor": "intraparotid node metastasis",
+            "point": 2.347,
+            "interval": [
+              1.279,
+              5.612
+            ],
+            "p": ".007"
+          },
+          {
+            "endpoint": "LRC",
+            "predictor": "disease stage",
+            "point": 4.122,
+            "interval": [
+              1.578,
+              16.142
+            ],
+            "p": "<.001"
+          }
+        ]
+      }
+    }
+  ]
+}
