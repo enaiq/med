@@ -1,0 +1,213 @@
+{
+  "round": 217,
+  "date_utc": "2026-12-21",
+  "fixed_commit": "ee5d6485e95da874cd8ebfc0958e6336dfc43a0be11b42f78ce2e29c151fb832",
+  "kunming": {
+    "n": 220,
+    "age_range": [
+      31,
+      89
+    ],
+    "path_positive": 113,
+    "path_negative": 107,
+    "sequence_order": [
+      "T2WI",
+      "DCE",
+      "DWI",
+      "VI-RADS"
+    ],
+    "table1": {
+      "T2WI": {
+        "negative": [
+          25,
+          42,
+          37,
+          3,
+          0
+        ],
+        "positive": [
+          0,
+          3,
+          23,
+          21,
+          66
+        ]
+      },
+      "DCE": {
+        "negative": [
+          25,
+          58,
+          19,
+          5,
+          0
+        ],
+        "positive": [
+          0,
+          3,
+          18,
+          31,
+          61
+        ]
+      },
+      "DWI": {
+        "negative": [
+          25,
+          60,
+          17,
+          5,
+          0
+        ],
+        "positive": [
+          0,
+          3,
+          18,
+          30,
+          62
+        ]
+      },
+      "VI-RADS": {
+        "negative": [
+          25,
+          58,
+          19,
+          5,
+          0
+        ],
+        "positive": [
+          0,
+          3,
+          17,
+          31,
+          62
+        ]
+      }
+    },
+    "low_specificity_results_percent": [
+      "62.6",
+      "79.4",
+      "77.6",
+      "77.6"
+    ],
+    "low_sensitivity_results_percent": "97.3",
+    "high_sensitivity_results_percent": [
+      "77.0",
+      "81.4",
+      "81.4",
+      "82.3"
+    ],
+    "high_specificity_results_percent": [
+      "97.2",
+      "95.3",
+      "95.3",
+      "95.3"
+    ],
+    "ordinal_auc_results": [
+      "0.941",
+      "0.959",
+      "0.961",
+      "0.960"
+    ],
+    "high_vi_rads_accuracy_abstract_percent": "88.64"
+  },
+  "chinese_meta": {
+    "english_abstract_study_count_word": "Twenty",
+    "chinese_results_study_count": 12,
+    "patients_print": 1508,
+    "lesions_print": 1624,
+    "summary_roc_area_print": "0.89",
+    "table1_rows": [
+      [
+        "Ueno Y [6]",
+        74,
+        74
+      ],
+      [
+        "Wang H [7]",
+        340,
+        340
+      ],
+      [
+        "Makboul M [8]",
+        50,
+        50
+      ],
+      [
+        "Barchetti G [9]",
+        75,
+        103
+      ],
+      [
+        "张添辉 [10]",
+        193,
+        217
+      ],
+      [
+        "于学炜 [11]",
+        166,
+        166
+      ],
+      [
+        "胡恒龙 [12]",
+        59,
+        59
+      ],
+      [
+        "Del Giudice F [13]",
+        231,
+        231
+      ],
+      [
+        "Marchioni M [14]",
+        38,
+        68
+      ],
+      [
+        "Hong SB [15]",
+        32,
+        66
+      ],
+      [
+        "Wang Z [16]",
+        220,
+        220
+      ],
+      [
+        "Vaz A [17]",
+        30,
+        30
+      ]
+    ],
+    "Wang_Z_TP_FP_FN_TN": [
+      93,
+      5,
+      20,
+      102
+    ]
+  },
+  "downstream_tables": [
+    {
+      "id": "gmeiner",
+      "table": "5",
+      "year": 2021,
+      "row_year": 2020,
+      "row_n": 220,
+      "row_cutoff": "score > 3",
+      "row_se_pct": "82.3",
+      "row_sp_pct": "95.3",
+      "row_AUC": "0.89"
+    },
+    {
+      "id": "barkondaj",
+      "table": "15",
+      "year": 2026,
+      "Wang_reference": 22,
+      "Gmeiner_reference": 10,
+      "row_year": 2020,
+      "row_n": 220,
+      "row_cutoff": "score > 3",
+      "row_se_pct": "82.3",
+      "row_sp_pct": "95.3",
+      "row_AUC": "0.89"
+    }
+  ]
+}
