@@ -1,0 +1,60 @@
+{
+  "review_date_utc": "2026-12-21",
+  "baseline": {
+    "repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "e11f0d9eb82bb531ac985113571fb81558851137dcfda0d27232e1ee672486c2",
+    "recursive_entries": 8876,
+    "truncated": false
+  },
+  "paths_screened": [
+    "encephalit",
+    "anti-nmd",
+    "antibody",
+    "neos-",
+    "encephalopathy",
+    "mogad",
+    "direct NEOS and AE title identifiers"
+  ],
+  "nearest_reads": [
+    {
+      "path": "reports/round-191/mogad-relapse-disability-aggregate-audit/report-zh.md",
+      "difference": "Wang 10.1002/acn3.70460 and Sun 10.19845/j.cnki.zfysjjbzz.2025.0067: different MOGAD cohorts, onset subtype and relapse/long term findings; no specific Beijing NCT02443350 short-term model or Fujian discharge ROC."
+    },
+    {
+      "path": "reports/round-191/mogad-relapse-disability-aggregate-audit/sources.json",
+      "difference": "Exact mother records and analytic groups identified independently of current AE cohorts."
+    },
+    {
+      "path": "reports/round-172/ms-relapse-disability-endpoint-audit/report-zh.md",
+      "difference": "MS and NMOSD exposure/annual disability phenotypes and relapse; different source identifiers and statistical fields."
+    }
+  ],
+  "external": [
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "inputs": [
+        "03724-x",
+        "20210828-00546"
+      ],
+      "result": "Visible page exact text tests no matching identifier."
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "inputs": [
+        "03724-x",
+        "1213532"
+      ],
+      "result": "Visible page exact text tests no matching identifier."
+    },
+    {
+      "queries": [
+        "exact DOIs in PubPeer/Retraction Watch/Evidence Guide domain-limited index",
+        "03724-x and 85.9% with correction/PubPeer",
+        "cma.j.cn114452-20210828-00546 with 83.87% plus correction"
+      ],
+      "result": "No indexed notice of these particular fields was returned; unrestricted correction query also surfaced the original paper."
+    }
+  ],
+  "scope": "Bounded check of preexisting disclosure; the common registry was disclosed by both primary authors and is credited, not asserted as original discovery by this audit."
+}
