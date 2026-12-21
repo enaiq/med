@@ -1,0 +1,308 @@
+{
+  "schema": "med-aggregate-provenance-v1",
+  "round": 229,
+  "pinned": {
+    "branch": "review/med-audits",
+    "commit": "4cff7bb2280ce65a2179b8519329dbb5157a9d08e5a16e6611b7efcdbd28756b",
+    "tree_entries": 10184,
+    "tree_truncated": false,
+    "reviewed_neighbor_rounds": [
+      23,
+      99,
+      114,
+      133,
+      179,
+      191,
+      198,
+      205,
+      207,
+      217,
+      228
+    ],
+    "distinctions": "CONKO-007/LAP07, ESPAC-4, ESPAC5/PREOPANC, first-line metastatic NAPOLI-3 and ACCORD 11, CONKO-003/PANCREOX, NORPACT-1 and diagnostic cohorts are different trials or studies."
+  },
+  "sources": {
+    "chinese_report": {
+      "url": "https://oncol.dxy.cn/article/613134",
+      "loc": "2019-06-04 post, credited to 肿瘤综合治疗电子杂志, author 周军 (北京大学肿瘤医院); heading 胰腺癌辅助治疗, APACT 摘要号4000, results paragraph L53 after L49 identifies the abstract."
+    },
+    "asco_4000": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2019.37.15_suppl.4000",
+      "loc": "ASCO 2019 abstract 4000, Results; initial official publisher index visible; later direct access failed."
+    },
+    "primary": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10082313/",
+      "doi": "10.1200/JCO.22.01134",
+      "loc": "Methods Statistical Analysis L413; Results Patients/analysis-cutoff L420/L433; Efficacy L438/L445–450; Safety L462–463; Discussion L475–476."
+    },
+    "asia_190p": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2820%2942945-X/fulltext",
+      "loc": "ESMO Asia 2020 author meeting abstract 190P, author table Asian population and ITT population, notes a/b. Table directly exposed initially by the official publication in open indexing; subsequent direct opening returned Internal Error and stopped."
+    },
+    "lb1": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2821%2902057-3/fulltext",
+      "loc": "WCGIC 2021 LBA‑1, original author's meeting abstract, Results and Background/Methods; primary, post hoc updated and long-term numbers in publisher's public text."
+    },
+    "bjc": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/12752.html",
+      "loc": "北大肿瘤医院《全球肿瘤快讯》2020年胰腺癌药物治疗进展盘点, 2.辅助治疗进展, HTML L234 APACT paragraph."
+    },
+    "wjcc": {
+      "url": "https://www.wjgnet.com/2307-8960/full/v8/i13/2778",
+      "doi": "10.12998/wjcc.v8.i13.2778",
+      "loc": "Yin et al., 2020;8(13):2778–2786. Metadata and institution L99–105; abstract L137–143; Stat. L182–185; Results Adverse events L236–237; Table 2 L238–263 (sensory L262; neutropenia L253); Discussion L273–278; reference [24]/[25] L346–347; HTML line counts may vary by indexing date."
+    },
+    "prior_comment": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36854094/",
+      "doi": "10.1200/JCO.23.00039",
+      "loc": "Manji & Wang-Gillam 2023 commentary bibliographic record; formal publication's public index describes the unsuccessful primary endpoint and recurrence definition question."
+    },
+    "concordance": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2020.38.15_suppl.4618",
+      "loc": "Author conference abstract 4618 on assessor concordance; an already discussed difference, not a new finding."
+    },
+    "chinese_control": {
+      "url": "https://www.jebm.cn/fileXZYX/journal/article/xzyx/html/2019/1671-5144-19-5-273.html",
+      "loc": "《循证医学》2019;19(5):273–276, trial commentary APACT and reference [8]; retains principal 19.4/18.8, HR .88, P .1824 and separates investigator DFS/OS."
+    }
+  },
+  "apact": {
+    "trial": "NCT01964430",
+    "arm_order": [
+      "AG",
+      "G"
+    ],
+    "itt": [
+      432,
+      434
+    ],
+    "dfs_cutoff": "2018-12-31",
+    "dfs": {
+      "independent": {
+        "role": "primary",
+        "months": [
+          19.4,
+          18.8
+        ],
+        "hr": 0.88,
+        "ci": [
+          0.729,
+          1.063
+        ],
+        "p_meeting": 0.1824,
+        "p_print": 0.18,
+        "events": [
+          226,
+          213
+        ]
+      },
+      "investigator": {
+        "role": "prespecified sensitivity analysis, nominal/descriptive",
+        "months": [
+          16.6,
+          13.7
+        ],
+        "hr": 0.82,
+        "ci": [
+          0.694,
+          0.965
+        ],
+        "p_meeting": 0.0168,
+        "p_print": 0.02,
+        "events": [
+          282,
+          289
+        ]
+      },
+      "china_investigator": {
+        "months": [
+          16.6,
+          13.7
+        ],
+        "hr": 0.82,
+        "ci": [
+          0.694,
+          10.965
+        ],
+        "p": 0.0168
+      },
+      "china_independent": {
+        "months": [
+          19.4,
+          18.8
+        ],
+        "hr": 0.88,
+        "ci": [
+          0.729,
+          1.063
+        ],
+        "p": 0.1824
+      }
+    },
+    "safety": {
+      "grade_ge3_all_attribution_teae_percent": [
+        86,
+        68
+      ],
+      "chinese_attribution_label": "治疗相关",
+      "original_label": "grade ≥3 treatment-emergent adverse events"
+    },
+    "os": [
+      {
+        "cutoff": "2018-12-31",
+        "months": [
+          40.5,
+          36.2
+        ],
+        "hr": 0.82,
+        "ci": [
+          0.68,
+          0.996
+        ],
+        "p": 0.045,
+        "events_total": 427
+      },
+      {
+        "cutoff": "2020-04-03",
+        "months": [
+          41.8,
+          37.7
+        ],
+        "hr": 0.82,
+        "ci": [
+          0.687,
+          0.973
+        ],
+        "p_meeting": 0.0232,
+        "p_print": 0.023,
+        "events": [
+          248,
+          263
+        ]
+      },
+      {
+        "cutoff": "2021-04-09",
+        "months": [
+          41.8,
+          37.7
+        ],
+        "hr": 0.8,
+        "ci": [
+          0.678,
+          0.947
+        ],
+        "p": 0.0091,
+        "events": [
+          268,
+          287
+        ]
+      }
+    ],
+    "asia_os": {
+      "cutoff": "2020-04-03",
+      "role": "Asian sites (not exclusively mainland China); descriptive",
+      "n": [
+        55,
+        53
+      ],
+      "events": [
+        30,
+        32
+      ],
+      "months": [
+        46.8,
+        40.6
+      ],
+      "hr": 0.85,
+      "ci": [
+        0.513,
+        1.398
+      ],
+      "nominal_p_in_190p": "dash"
+    },
+    "hospital_os": {
+      "population_wording": "靶向治疗人群",
+      "months": [
+        41.8,
+        37.7
+      ],
+      "p": 0.0232,
+      "four_year_meeting_percent": [
+        44,
+        38
+      ]
+    }
+  },
+  "wjcc": {
+    "design": "retrospective, single center, nonrandomized, independent of the APACT trial",
+    "institution": "解放军总医院第一医学中心，北京",
+    "arm_order": [
+      "AG",
+      "GEM"
+    ],
+    "n": [
+      30,
+      30
+    ],
+    "published_severity_bins": [
+      "Grade 1/2",
+      "Grade 3/4",
+      "Grade 5"
+    ],
+    "neuropathy": {
+      "AG": [
+        14,
+        15,
+        1
+      ],
+      "GEM": [
+        7,
+        0,
+        0
+      ],
+      "prose_percent": [
+        53.3,
+        23.3
+      ],
+      "prose_p": "<.001",
+      "table_p": [
+        "<.001",
+        "<.001"
+      ]
+    },
+    "neutropenia": {
+      "AG": [
+        5,
+        13,
+        0
+      ],
+      "GEM": [
+        4,
+        9,
+        0
+      ],
+      "results_percent": [
+        43.3,
+        30
+      ],
+      "discussion_print_order_after_AG_comparator_phrase": [
+        30,
+        43.3
+      ],
+      "table_grade_ge3_p": 0.284
+    },
+    "ref_24": "Okusaka and Furuse. J Gastroenterol 2020;55:369–382 (review).",
+    "ref_25": "Parmar et al. Crit Rev Oncol Hematol 2020;145:102817 (network meta-analysis)."
+  },
+  "prior": {
+    "terms": [
+      "NCT01964430",
+      "10.1200/JCO.22.01134",
+      "10.12998/wjcc.v8.i13.2778",
+      "613134 10.965 APACT",
+      "neuropathy 53.3 23.3 Yin"
+    ],
+    "checked": "repository fixed tree and actual near-neighbor texts; public indexed PubPeer, Blacklight, correction and Retraction Watch queries; abstracts and published commentary acknowledge difference in the assessor analyses.",
+    "scope": "The search returned existing discussion of assessor differences. No exact match to the individual Chinese transcribed CI or to the WJCC cross-grade numerator was identified in this bounded search; not a claim of global priority."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "taipei": {
+    "denominators": {
+      "all": 168,
+      "symptomatic": 149,
+      "predictionWithinSymptomatic": 86,
+      "allOthers": 82,
+      "symptomaticOthers": 63
+    },
+    "positiveControl": {
+      "symptomFraction": [
+        149,
+        168
+      ],
+      "symptomPercent": 88.69047619047619,
+      "predictorGivenSymptomFraction": [
+        86,
+        149
+      ],
+      "predictorGivenSymptomPercent": 57.718120805369125,
+      "predictorCountPerEnrolleePercent": 51.19047619047619
+    },
+    "sameCompleteUnweightedWholeCohortAssumption": {
+      "allRhythm": [
+        105,
+        168
+      ],
+      "predictorRhythm": [
+        62,
+        86
+      ],
+      "comparisonRhythm": [
+        43,
+        82
+      ],
+      "comparisonRhythmPercent": 52.4390243902439,
+      "pearson": {
+        "chi": 6.918207600680658,
+        "p": 0.008532245429632318
+      }
+    },
+    "reported534OnFixedOtherDenominators": {
+      "allOthers": [],
+      "symptomaticOthers": []
+    },
+    "smallerUnweightedAvailableCaseCandidates": {
+      "predictor": [
+        [
+          31,
+          43
+        ],
+        [
+          44,
+          61
+        ],
+        [
+          49,
+          68
+        ],
+        [
+          62,
+          86
+        ]
+      ],
+      "allOther": [
+        [
+          31,
+          58
+        ],
+        [
+          39,
+          73
+        ]
+      ],
+      "symptomaticOthers": [
+        [
+          31,
+          58
+        ]
+      ],
+      "pearsonPRange": [
+        0.014813056724038829,
+        0.05704141508158334
+      ]
+    }
+  },
+  "beijing": {
+    "telephoneEligibility": {
+      "contact": [
+        60,
+        80
+      ],
+      "validationCoverage": [
+        56,
+        366
+      ]
+    },
+    "exactTelephoneCheck": {
+      "fraction": [
+        55,
+        56
+      ],
+      "percent": 98.21428571428571,
+      "ciPercent": [
+        90.44740973676682,
+        99.9547998469481
+      ]
+    },
+    "differentLevels": {
+      "formalHospitalDiagnosis": [
+        197,
+        366
+      ],
+      "extraOperationalGroup": [
+        77,
+        366
+      ],
+      "sameGroupAmongPrimary": [
+        77,
+        279
+      ]
+    }
+  }
+}
