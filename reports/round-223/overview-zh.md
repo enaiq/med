@@ -9,6 +9,7 @@
 | [POSEIDON 独立国内引文补证](poseidon-independent-citation-addendum/report-zh.md) | 一篇国内原刊将比较臂T写作替雷利珠单抗，所引为tremelimumab；另一刊的ORR为事后确认口径。 |
 | [香港成人共济失调功能评估](adult-cerebellar-ataxia-function-threshold-and-visit-audit/report-zh.md) | 原刊AUC阈值方向与所引方法相反；摘要将两项量表的12月AUC与6月响应均值并列。 |
 | [成年颌下腺鳞癌登记组T分期](adult-submandibular-scc-registry-stage-audit/report-zh.md) | 原刊两组T分期刊P=.008，四种常见检验得.006304至.008854；单因素与调整后结果分列。 |
+| [肺癌胸壁受侵与术前T分期](lung-chest-wall-staging-and-citation-audit/report-zh.md) | 协和45例的四个病理层至少有9个配对分歧，总比较刊P=.564；另核名古屋区间配对与国内引文。 |
 
 ## 证据边界
 
