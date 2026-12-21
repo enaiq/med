@@ -1,0 +1,166 @@
+{
+  "trial": {
+    "name": "NEJ009",
+    "registry": "UMIN000006340",
+    "doi": "10.1200/JCO.19.01488",
+    "eligible_age_years": [
+      20,
+      75
+    ],
+    "group_order": [
+      "combined",
+      "gefitinib alone"
+    ],
+    "randomized": [
+      172,
+      173
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "role": "中国正式期刊印版",
+      "title": "EGFR共突变对非小细胞肺癌患者治疗和预后影响的研究进展",
+      "journal": "中南药学 2021;19(10)",
+      "doi": "10.7539/j.issn.1672-2981.2021.10.021",
+      "url": "https://www.hnpa.org.cn/uploadfile/20211027.pdf#page=121",
+      "anchors": {
+        "title_doi": "L7066–7077",
+        "assertion": "§3.1 NEJ009段 L7151",
+        "body_ref": "段末 L7177 [34]",
+        "bibliography": "L7273 [34] Hosomi et al. J Clin Oncol. 2020;38(2):115–123"
+      }
+    },
+    {
+      "id": "S2",
+      "role": "试验作者首报正式刊",
+      "citation": "Hosomi et al. J Clin Oncol 2020;38(2):115–123",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.19.01488",
+      "doi": "10.1200/JCO.19.01488",
+      "anchors": {
+        "abstract": "L86–88，三终点顺序、PFS摘要与预设PFS2",
+        "methods": "L120–125 Study End Points；资格20–75岁见Patients",
+        "randomization": "L135，173单组／172联用",
+        "pfs_results": "L138，20.9／11.2、HR 0.49 CI 0.39–0.62及P<.001",
+        "os_status": "Discussion L164–167，依方案OS属事后探索"
+      }
+    },
+    {
+      "id": "S3",
+      "role": "同篇作者摘要的正式书目",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31682542/",
+      "anchor": "Abstract Results，20.9／11.9，P<.001；当期OS中的名义显著措辞"
+    },
+    {
+      "id": "S4",
+      "role": "正式先例，日本肺癌学会指南2022",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2022/1/2/220102070100.html",
+      "anchor": "b项L222；50.9／38.8、0.722列为探索性，PFS对照11.9；另列PFS2数字不用于复算原作者预设PFS2"
+    }
+  ],
+  "printed": {
+    "source_abstract": {
+      "pfs_median_months": [
+        "20.9",
+        "11.9"
+      ],
+      "pfs_p": {
+        "op": "<",
+        "value": "0.001"
+      },
+      "orr_percent": [
+        84,
+        67
+      ],
+      "orr_p": {
+        "op": "<",
+        "value": "0.001"
+      },
+      "os_median_months": [
+        "50.9",
+        "38.8"
+      ],
+      "os_hr": "0.722",
+      "os_nominal_p": "0.021",
+      "os_language": "significantly"
+    },
+    "source_results": {
+      "pfs_median_months": [
+        "20.9",
+        "11.2"
+      ],
+      "pfs_p": {
+        "op": "<",
+        "value": "0.001"
+      }
+    },
+    "source_testing": {
+      "prespecified_sequence": [
+        "PFS",
+        "PFS2",
+        "OS"
+      ],
+      "preplanned_pfs2_median_months": [
+        "20.9",
+        "18.0"
+      ],
+      "preplanned_pfs2_p": "0.092",
+      "os_formally_reached": false,
+      "source_discussion_status": "ad hoc and exploratory"
+    },
+    "downstream": {
+      "pfs_median_months": [
+        "20.9",
+        "11.9"
+      ],
+      "pfs_p": {
+        "op": "=",
+        "value": "0.001"
+      },
+      "orr_percent": [
+        84,
+        67
+      ],
+      "orr_p": {
+        "op": "<",
+        "value": "0.001"
+      },
+      "os_median_months": [
+        "50.9",
+        "38.8"
+      ],
+      "os_hr": "0.722",
+      "os_p": "0.021",
+      "os_language": "显著长于",
+      "reference_number": 34
+    }
+  },
+  "prior_check": {
+    "fixed_commit": "ae69a868e8ba4485a6e61cc0cb7c62076ecd28adebafe67c1b6dfd829a2069fe",
+    "branch": "review/med-audits",
+    "entries": 11345,
+    "truncated": false,
+    "path_identity_terms": [
+      "NEJ009",
+      "UMIN000006340"
+    ],
+    "same_mother_paths": [],
+    "actual_adjacent_reads": [
+      "reports/round-184/mariposa-brain-history-os-lineage/report-zh.md",
+      "reports/round-226/ipass-endpoint-and-china-denominator-lineage/report-zh.md",
+      "reports/round-226/ipass-endpoint-and-china-denominator-lineage/sources.md",
+      "reports/round-245/lux-lung7-pfs-ttf-and-survival-interval-lineage/report-zh.md",
+      "reports/round-245/lux-lung7-pfs-ttf-and-survival-interval-lineage/sources.md",
+      "reports/round-252/orient11-randomized-count-and-endpoint-lineage/report-zh.md",
+      "reports/round-256/saturn-enrollment-geography-and-asian-subgroup-audit/report-zh.md",
+      "reports/round-256/saturn-enrollment-geography-and-asian-subgroup-audit/sources.md"
+    ],
+    "external_search": [
+      "NEJ009 UMIN000006340 PubPeer Blacklight Retraction Watch",
+      "NEJ009 11.9 11.2 correction erratum JCO 19.01488",
+      "NEJ009 11.9个月 11.2个月 摘要 更正",
+      "NEJ009 50.9 38.8 PFS2 中国中南药学"
+    ],
+    "finding": "日本学会指南已标探索性；公开范围内检索到不同刊载中位数的传播，中文原刊及其P符号为本次特定证据。"
+  }
+}
