@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [中文版痴呆态度量表的信度归属](chinese-das-bilingual-reliability-audit/report-zh.md) | 同刊中英文摘要交换正、负向社会舒适度的 α=.704/.752；下游得分率的两个印值可由取整顺序复现。 |
+| [老年转移性结直肠癌计数与试验转引](elderly-crc-avex-and-response-count-audit/report-zh.md) | 赵等76人队列疾病控制及进展的复算为72%／28%；同文把所引Feliu无对照Ⅱ期写作随机试验。 |
 
 ## 证据边界
 
