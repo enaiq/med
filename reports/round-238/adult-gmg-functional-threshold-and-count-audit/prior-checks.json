@@ -1,0 +1,62 @@
+{
+  "date_utc": "2026-12-21",
+  "repository": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "pinned_tree": "7cbc0b5bbb461fe344472530d32c407e2c256d304771b3060a0ddef59b2f5f98",
+    "path_count": 10553,
+    "truncated": false,
+    "filename_scan": "myasthen|mg-crisis|ocular-mg|adlar|efgart|ravuliz|rozano|eculiz",
+    "opened_near": [
+      {
+        "path": "reports/round-166/mg-crisis-model-denominators/report-zh.md",
+        "chars": 3674,
+        "scope": "董、欧、Pang危象/术后呼吸风险：危象或通气分母，另院/队列字段。",
+        "matches_exact_candidate_ids": false
+      },
+      {
+        "path": "reports/round-206/ocular-mg-generalization-sex-denominator-audit/report-zh.md",
+        "chars": 1569,
+        "scope": "赵眼肌起病转全身，时间与性别分母，独立原刊。",
+        "matches_exact_candidate_ids": false
+      },
+      {
+        "path": "reports/round-213/cidp-adhere-adult-function-and-sensitivity-denominator-audit/report-zh.md",
+        "chars": 1994,
+        "scope": "中国ADHERE成人CIDP，阶段分母与不同量表。",
+        "matches_exact_candidate_ids": false
+      },
+      {
+        "path": "reports/round-237/adult-mmn-naming-citation-and-count-audit/report-zh.md",
+        "chars": 2057,
+        "scope": "MMN的命名引文及英国、荷兰聚合，非重症肌无力。",
+        "matches_exact_candidate_ids": false
+      }
+    ]
+  },
+  "external_queries": [
+    "\"10.1002/cns.71104\" (\"123\" OR \"522\") (erratum OR corrigendum OR correction OR PubPeer)",
+    "\"10.3389/fimmu.2026.1752846\" (\"-3.88\" OR \"0.360\" OR \"50.61\") (erratum OR corrigendum OR correction OR PubPeer)",
+    "(\"10.3389/fimmu.2026.1752846\" OR \"10.1002/cns.71104\") (\"Retraction Watch\" OR \"Blacklight\" OR \"Metascience Observatory\" OR \"Evidence Guide\")",
+    "(\"10.3389/fimmu.2026.1752846\" OR \"10.1002/cns.71104\") Crossref PubMed",
+    "\"10.3389/fimmu.2026.1752846\" site:pubpeer.com OR site:retractionwatch.com OR site:metascienceobservatory.org OR site:evidenceguide.org OR site:blacklight.ai correction erratum"
+  ],
+  "external_scope": "所见公开索引命中正式两篇原刊；未识别针对本稿所列具体字段的既有更正或独立复算。此为有界外部查重，Blacklight CSV保持关闭。",
+  "excluded": [
+    {
+      "source": "MG-China，PMC13815420",
+      "route": "首次访问出现验证码；原刊及等价停。",
+      "status": "无内容入包"
+    },
+    {
+      "source": "2024 Luo中国多中心，10.1002/acn3.52142",
+      "route": "正式刊入组年龄17–86并有另篇正式更正；非本轮明确成年源。",
+      "status": "排"
+    },
+    {
+      "source": "2021 Petersson，10.1212/WNL.0000000000012604",
+      "route": "正式Neurology路径Internal Error，原件及等价停止。",
+      "status": "不将刘等刊载分类直接归给瑞典文章，也未引入后者临床数字。"
+    }
+  ]
+}
