@@ -1,0 +1,97 @@
+{
+  "checked_on_utc": "2026-12-21",
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "pin": "f088491577aac745012ece8db53bed1641a0b9a165ae9b51a4da07ab58ea2163",
+    "tree_paths": 9268,
+    "truncated": false,
+    "exact_path_filter": "cervic.*(lymphom|dlbcl)|(lymphom|dlbcl).*cervic|宫颈.*淋巴瘤",
+    "exact_paths": [],
+    "read_reports": [
+      "reports/round-123/vaginal-melanoma-evidence/report-zh.md",
+      "reports/round-13/cervical-guideline-attribution/report-zh.md",
+      "reports/round-13/dlbcl-pdl1-meta-chain/report-zh.md",
+      "reports/round-141/cervical-mesonephric-event-budget-audit/report-zh.md",
+      "reports/round-173/dlbcl-interim-pet-criteria-evidence/report-zh.md",
+      "reports/round-184/uterine-imt-pregnancy-citation-and-label-audit/report-zh.md",
+      "reports/round-184/uterine-sarcoma-cox-and-denominator-audit/report-zh.md",
+      "reports/round-185/cervical-clear-cell-risk-and-denominator-audit/report-zh.md",
+      "reports/round-192/cervical-empower-gog240-label-lineage/report-zh.md",
+      "reports/round-192/primary-cardiac-lymphoma-metadata-and-denominators/report-zh.md",
+      "reports/round-196/primary-testicular-dlbcl-survival-and-denominators/report-zh.md",
+      "reports/round-197/endometrial-mla-survival-citation-and-denominators/report-zh.md",
+      "reports/round-199/cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md",
+      "reports/round-199/primary-hepatic-lymphoma-citation-and-denominator-audit/report-zh.md",
+      "reports/round-200/primary-pulmonary-dlbcl-followup-and-cox-audit/report-zh.md",
+      "reports/round-202/outback-cervical-analysis-denominator-lineage/report-zh.md",
+      "reports/round-202/primary-adrenal-dlbcl-statistics-and-citation-audit/report-zh.md",
+      "reports/round-203/primary-thyroid-dlbcl-cox-and-denominator-audit/report-zh.md",
+      "reports/round-204/cervical-nodal-imaging-denominator-audit/report-zh.md",
+      "reports/round-204/renal-dlbcl-age-label-audit/report-zh.md",
+      "reports/round-205/elderly-primary-colorectal-lymphoma-validation-clock-and-histology/report-zh.md"
+    ],
+    "result": "R141宫颈中肾型和R185宫颈透明细胞为不同上皮病理；R123为阴道黑色素；其余为不同淋巴部位或估计量。已读近邻中未见两精确DOI及本组合字段。"
+  },
+  "public_searches": [
+    {
+      "method": "限定 PubPeer、Retraction Watch、Blacklight、Metascience Observatory 域的精确 DOI 检索",
+      "queries": [
+        {
+          "q": "\"10.1186/s12885-023-10548-4\"",
+          "domains": [
+            "pubpeer.com",
+            "retractionwatch.com",
+            "blacklight.science",
+            "metascienceobservatory.org"
+          ]
+        },
+        {
+          "q": "\"10.1016/j.ygyno.2017.02.043\"",
+          "domains": [
+            "pubpeer.com",
+            "retractionwatch.com",
+            "blacklight.science",
+            "metascienceobservatory.org"
+          ]
+        }
+      ],
+      "result": "空结果"
+    },
+    {
+      "method": "Blacklight 与 Metascience Observatory 两页公开正文按两个 DOI 查找",
+      "queries": [
+        {
+          "ref_id": "https://blacklight.science/posts/papers-report-rng-data/",
+          "pattern": "10.1186/s12885-023-10548-4"
+        },
+        {
+          "ref_id": "https://blacklight.science/posts/papers-report-rng-data/",
+          "pattern": "10.1016/j.ygyno.2017.02.043"
+        },
+        {
+          "ref_id": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+          "pattern": "10.1186/s12885-023-10548-4"
+        },
+        {
+          "ref_id": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+          "pattern": "10.1016/j.ygyno.2017.02.043"
+        }
+      ],
+      "result": "四项查找零匹配"
+    },
+    {
+      "method": "DOI、原题、129/21.4或23.015精确查询加 correction/corrigendum/erratum/PubPeer",
+      "queries": [
+        {
+          "q": "\"10.1186/s12885-023-10548-4\" \"129\" \"21.4\" correction corrigendum erratum"
+        },
+        {
+          "q": "\"Advanced Ann Arbor stage\" \"primary cervical lymphoma\" \"23.015\" correction PubPeer"
+        }
+      ],
+      "result": "检索命中为源文章及书目，所读检索范围未见相同已披露问题"
+    }
+  ],
+  "boundary": "公开文字和检索索引的有界核对，不代表全名册；受限正文、表及其等价未纳。"
+}
