@@ -1,0 +1,267 @@
+{
+  "schema": "public-aggregate-evidence-v1",
+  "round": 210,
+  "trial": "RATIONALE-301",
+  "registrations": {
+    "us": "NCT03412773",
+    "eu": "2017-002423-19"
+  },
+  "group_order": [
+    "tislelizumab",
+    "sorafenib"
+  ],
+  "pin": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "b8067c71fdd180ff69bd2706156c5919cd900dd5a24b8ebcff118d108794871f",
+    "tree_paths_parent_verified": 9433
+  },
+  "sources": {
+    "cn_practical_oncology": {
+      "title": "2022年ESMO肝细胞癌治疗进展",
+      "journal": "实用肿瘤杂志",
+      "year_volume_pages": "2023;38(1):5–10",
+      "doi": "10.13267/j.cnki.syzlzz.2023.002",
+      "url": "https://html.rhhz.net/syzlzz/html/bf5fef75-11e3-4330-b097-6a8a811a83cf.htm",
+      "locus": "正式HTML §1.1 L60–61，［6］L93；DOI L21。",
+      "role": "该段排印674例按2∶1随机，实际［6］为2022年9月LBA36；本段PFS是同一会摘2.2/3.6。"
+    },
+    "cn_hpb_surgery": {
+      "title": "最新肝癌诊疗指南中有关系统治疗的更新进展",
+      "journal": "肝胆胰外科杂志",
+      "year_volume_pages": "2025;37(3):157–162",
+      "doi": "10.11952/j.issn.1007-1954.2025.03.003",
+      "url": "https://www.ddzxhospital.com/library/up_f/file/20250703/202507031456246111.pdf#page=2",
+      "bibliography": "https://opaj.napstic.cn/periodical/gdywkzz?activeIssue=003&activeYear=2025&prePage=1",
+      "locus": "作者单位公开寄存的正式排印印页158（物理2）§1.6，网页文字行50–51；印页162［7］著录JAMA Oncol 2023;9(12):1651–1659。",
+      "role": "‘3级的治疗相关不良事件’，22.2%/53.4%。同一未受限院藏PDF的物理页2以Poppler两列文字独立核实该短词与两项百分数；只读文本层。"
+    },
+    "cn_hepatology_consensus": {
+      "title": "肝细胞癌免疫联合治疗多学科中国专家共识（2023版）",
+      "journal": "中华肝脏病杂志",
+      "year_volume_pages": "2023;31(1):16–34",
+      "doi": "10.3760/cma.j.cn501113-20221215-00602",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12814507/",
+      "bibliography": "https://pubmed.ncbi.nlm.nih.gov/36948846/",
+      "locus": "正式公开索引的‘双免疫联合治疗’小段，带［18］的RATIONALE 301句，记录句旁号及原值，不把未读独立书目页当作实际来源。后来直读正文返回三行，保持停止。",
+      "role": "文中用HR=.85，P=.0398紧接非劣效数字，同句仍明确指出优效检验未达到；只比较P字段的含义。"
+    },
+    "esmo_lba36": {
+      "doi": "10.1016/j.annonc.2022.08.033",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2903911-4/fulltext",
+      "publication": "Ann Oncol. 2022;33 Suppl 7:S1402–S1403，2022年9月",
+      "locus": "Methods L16–18（1∶1）；Results L19–21（实际342/332，PFS2.2/3.6，OS置信级别95.003%）；登记 L29。",
+      "data_cutoff": "2022-07-11",
+      "analysis": "global ITT"
+    },
+    "esmo_lba2": {
+      "doi": "10.1016/j.annonc.2022.10.100",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2904291-0/fulltext",
+      "publication": "Ann Oncol. 2022;33 Suppl 9:S1454–S1455，2022年11月",
+      "locus": "Methods等比，Results与表分四列；脚注标ITT、Jul 11, 2022。",
+      "data_cutoff": "2022-07-11",
+      "analysis": "中国子组与全球并列；反解安全分母是有条件的数学判断。"
+    },
+    "jama_final_abstract": {
+      "doi": "10.1001/jamaoncol.2023.4003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37796513/",
+      "publication": "JAMA Oncol. 2023;9(12):1651–1659",
+      "locus": "正式属于PubMed公开的作者摘要，L275–283；期刊全文直路由后来Internal Error，其同内容全文和等效路径停止。",
+      "data_cutoff": "2022-07-11",
+      "analysis": "global ITT；安全分母及级别范围由摘要与原会刊安全表的公开组级复核。"
+    },
+    "author_esmo_slides_design": {
+      "url": "https://www.beonemedinfo.com/CongressDocuments/Qin_BGB-A317-301_ESMO_Presentation_2022.pdf#page=5",
+      "locus": "正式会场作者资料公开寄存，2022 ESMO LBA36 p5 Statistical Design；p8 Overall Survival 的表值及脚注a/c。只取可检索文字。",
+      "role": "作者介绍按 OS 非劣、OS 优效、ORR、PFS 顺序；.0398 为单侧分层检验，预设单侧.0223，95.003% CI 上限1.08。"
+    },
+    "author_esmo_slides_safety": {
+      "url": "https://www.beonemedinfo.com/CongressDocuments/Qin_BGB-A317-301_ESMO_Presentation_2022.pdf#page=12",
+      "locus": "同场p12 Safety Summary，安全组338/324；保留≥3任何归因与≥3治疗相关行。"
+    },
+    "eu_formal_registration": {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-002423-19/results",
+      "locus": "OS L315–352，非劣行／优效行与注4、5、6；独立评审ORR L358–384注8；独立评审PFS L421–447。",
+      "role": "95% 双侧是结构化置信区间，注4列精确95.003%；优效P=.0398按注6为单侧分层log-rank，ORR .0003为名义分层CMH。"
+    },
+    "existing_quantification_letter": {
+      "doi": "10.1001/jamaoncol.2024.0116",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38483380/",
+      "role": "2024正式母试验评论题录，主题为疗效量化；另有正式作者回应 .0119。"
+    },
+    "existing_context_review": {
+      "doi": "10.2147/JHC.S365002",
+      "url": "https://www.tandfonline.com/doi/full/10.2147/JHC.S365002",
+      "role": "2022既刊综述在非劣效句并列同一.0398；作为先行公开传播，不把角色差异称为全球首见。"
+    }
+  },
+  "numeric": {
+    "cutoff": "2022-07-11",
+    "global_itt": {
+      "planned": [
+        1,
+        1
+      ],
+      "n_randomized": [
+        342,
+        332
+      ],
+      "n_total": 674,
+      "median_os_months": [
+        15.9,
+        14.1
+      ],
+      "orr_counts": [
+        49,
+        18
+      ],
+      "orr_report_pct": [
+        14.3,
+        5.4
+      ]
+    },
+    "printed_cn_ratio": [
+      2,
+      1
+    ],
+    "efficacy_versions": {
+      "lba36_global_pfs": [
+        2.2,
+        3.6
+      ],
+      "lba2_global_pfs": [
+        2.1,
+        3.4
+      ],
+      "jama_global_pfs": [
+        2.1,
+        3.4
+      ],
+      "lba2_china_pfs": [
+        2.1,
+        2.4
+      ]
+    },
+    "china_itt": {
+      "n_randomized": [
+        215,
+        210
+      ],
+      "n_total": 425,
+      "median_os_months": [
+        14.2,
+        13.4
+      ]
+    },
+    "global_safety": {
+      "n": [
+        338,
+        324
+      ],
+      "at_least_3_all": [
+        163,
+        212
+      ],
+      "at_least_3_all_pct": [
+        48.2,
+        65.4
+      ],
+      "at_least_3_related": [
+        75,
+        173
+      ],
+      "at_least_3_related_pct": [
+        22.2,
+        53.4
+      ],
+      "china_review_text_grade": "3级"
+    },
+    "china_subgroup_safety": {
+      "at_least_3_related": [
+        53,
+        112
+      ],
+      "at_least_3_related_pct": [
+        24.9,
+        54.6
+      ],
+      "derived_n_condition": [
+        213,
+        205
+      ]
+    },
+    "os": {
+      "stratified_hr": 0.85,
+      "hr_two_sided_ci_level_percent": 95.003,
+      "hr_ci_precise": [
+        0.712,
+        1.019
+      ],
+      "noninferiority_upper_margin": 1.08,
+      "superiority_p_side": "one-sided, stratified log-rank",
+      "superiority_p_observed": 0.0398,
+      "superiority_p_boundary": 0.0223
+    },
+    "birc_orr": {
+      "nominal_stratified_CMH_EU_p": 0.0003
+    }
+  },
+  "preexisting_screen": {
+    "date_utc": "2026-12-21",
+    "external_searched_keys": [
+      "10.13267/j.cnki.syzlzz.2023.002",
+      "10.11952/j.issn.1007-1954.2025.03.003",
+      "10.3760/cma.j.cn501113-20221215-00602",
+      "10.1001/jamaoncol.2023.4003",
+      "10.1016/j.annonc.2022.08.033",
+      "NCT03412773",
+      "RATIONALE-301 674 2∶1",
+      "3级 22.2 53.4 勘误"
+    ],
+    "external_scope": "正式出版物与补正索引、PubMed相关评论、PubPeer/Blacklight/Metascience Observatory/Retraction Watch的公开可索引条目；本次确切国内文字的显式早先核查在已见结果中未定位。Blacklight全量CSV沿用先前失败冻结，未读全表。",
+    "records": [
+      {
+        "round": 115,
+        "path": "reports/round-115/reach-2-china-estimate-lineage/report-zh.md",
+        "report_sha": "c9977dd1c71058361d2a513312cbc6583e7a8f975975cc6a8b448e5bf1a582bf",
+        "related_sha": "dc478a61841b6e5bf0688714e7016e320800a0c19b4dffe123051deeccdd9731",
+        "role": "初选REACH‑2因确切同母整体退出。"
+      },
+      {
+        "round": 169,
+        "path": "reports/round-169/himalaya-arm-survivor-lineage/report-zh.md",
+        "report_sha": "235f7f960d478481673064bd5d891704190767770c86be423ae4c3f5232c801d",
+        "role": "一线HCC的独立HIMALAYA。"
+      },
+      {
+        "round": 174,
+        "path": "reports/round-174/checkmate9dw-endpoint-population-lineage/report-zh.md",
+        "report_sha": "b5f0e48c80d14665466d93a8005542242d42e6394ec9932d4a03598b0a48c799",
+        "role": "一线HCC的独立CheckMate 9DW。"
+      },
+      {
+        "round": 175,
+        "path": "reports/round-175/hcc-galad-clinical-validation-evidence/report-zh.md",
+        "report_sha": "3ae007e58de32d2ea0ce63e95687d1b6848be98b90b62d8735f97275bb3dc69f",
+        "role": "肝癌检测相关，独立于临床随机。"
+      },
+      {
+        "round": 177,
+        "path": "reports/round-177/rationale305-population-safety-lineage/report-zh.md",
+        "report_sha": "59ae343100fbd85045a43c6cf91f55afd87ed409b5a7fc0919dd1395d7c28ac8",
+        "role": "胃癌独立母试验，既冻结补页和等价源保持停止。"
+      },
+      {
+        "round": 163,
+        "path": "reports/round-163/fresco-fruquintinib-evidence-lineage/report-zh.md",
+        "report_sha": "c9a8002d539cb7b3b065f63d76aa1ffc38211abba1e6b8bcf91c74dd261ed438",
+        "role": "肠癌旧报告，只作近邻排除。"
+      }
+    ],
+    "stopped": [
+      "JAMA出版全文后续出现Internal Error，未取回全文、复走等效或补充材料。",
+      "中华肝脏病共识PMC直开后显示三行，停止原与等效，只用前序当前公开索引刊字。",
+      "R115早REACH及REACH‑2同母完全退出；R177已冻结材料继续停；Blacklight旧失败导出不再尝试。"
+    ]
+  }
+}
