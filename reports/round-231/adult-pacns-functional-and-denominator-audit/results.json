@@ -1,0 +1,524 @@
+{
+  "localDeficit": {
+    "printedSmallFraction": [
+      17,
+      29
+    ],
+    "printedSmallPercent": 58.2,
+    "recomputedSmallPercent": 58.62068965517241,
+    "printedLargeFraction": [
+      16,
+      18
+    ],
+    "recomputedLargePercent": 88.88888888888889,
+    "hypotheticalDenominatorIntervalWithNumerator17": [
+      29.184549356223176,
+      29.234737747205504
+    ],
+    "allFractionsDenominatorAtMost47": [],
+    "firstIntegerCandidateOverAllDenominators": [
+      32,
+      55
+    ]
+  },
+  "reportedAgeOnset": {
+    "small": 48,
+    "large": 42.5,
+    "resultsP": 0.347,
+    "table1P": 0.319
+  },
+  "univariate": {
+    "referenceThreshold": 0.05,
+    "ageP": 0.076,
+    "seizuresP": 0.061
+  },
+  "functionalSelection": {
+    "baselineAndOneYear": [
+      29,
+      18
+    ],
+    "twoYearObserved": [
+      19,
+      12
+    ],
+    "year2ObservedProportion": [
+      0.8421052631578947,
+      0.5833333333333334
+    ],
+    "year2ObserveOnlyDifference": 0.2587719298245613,
+    "hypotheticalAllEnrolleeBounds": {
+      "small": [
+        0.5517241379310345,
+        0.896551724137931
+      ],
+      "large": [
+        0.3888888888888889,
+        0.7222222222222222
+      ],
+      "difference": [
+        -0.17049808429118773,
+        0.5076628352490422
+      ]
+    }
+  },
+  "groupComparisons": {
+    "method": "Pearson if minimum expected cell >=5, otherwise probability-order two-sided Fisher exact; candidate rule, not identified implementation",
+    "hits": {
+      "table1": [
+        15,
+        15
+      ],
+      "table2": [
+        3,
+        3
+      ],
+      "table3": [
+        3,
+        3
+      ]
+    },
+    "checks": [
+      {
+        "table": "table1",
+        "field": "female sex",
+        "positivesAndTotals": [
+          [
+            10,
+            29
+          ],
+          [
+            10,
+            18
+          ]
+        ],
+        "minimumExpected": 7.659574468085107,
+        "pPearson": 0.15549238660416076,
+        "pYates": 0.264016614268611,
+        "pFisher": 0.22637640605858658,
+        "matchesHybridRule": true,
+        "reported": "0.155",
+        "hybridMethod": "Pearson"
+      },
+      {
+        "table": "table1",
+        "field": "underlying conditions",
+        "positivesAndTotals": [
+          [
+            9,
+            29
+          ],
+          [
+            6,
+            18
+          ]
+        ],
+        "minimumExpected": 5.74468085106383,
+        "pPearson": 0.8694542532273728,
+        "pYates": 1,
+        "pFisher": 1,
+        "matchesHybridRule": true,
+        "reported": "0.869",
+        "hybridMethod": "Pearson"
+      },
+      {
+        "table": "table1",
+        "field": "headache",
+        "positivesAndTotals": [
+          [
+            11,
+            29
+          ],
+          [
+            5,
+            18
+          ]
+        ],
+        "minimumExpected": 6.127659574468085,
+        "pPearson": 0.4751758423325658,
+        "pYates": 0.6910273149011601,
+        "pFisher": 0.5406202469394537,
+        "matchesHybridRule": true,
+        "reported": "0.475",
+        "hybridMethod": "Pearson"
+      },
+      {
+        "table": "table1",
+        "field": "dizziness",
+        "positivesAndTotals": [
+          [
+            4,
+            29
+          ],
+          [
+            3,
+            18
+          ]
+        ],
+        "minimumExpected": 2.6808510638297873,
+        "pPearson": 0.7879422462703486,
+        "pYates": 1,
+        "pFisher": 1,
+        "matchesHybridRule": true,
+        "reported": "1.000",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table1",
+        "field": "focal neurological deficit",
+        "positivesAndTotals": [
+          [
+            17,
+            29
+          ],
+          [
+            16,
+            18
+          ]
+        ],
+        "minimumExpected": 5.361702127659575,
+        "pPearson": 0.02740382576145295,
+        "pYates": 0.06042886416612692,
+        "pFisher": 0.047348806705775646,
+        "matchesHybridRule": true,
+        "reported": "0.027",
+        "hybridMethod": "Pearson"
+      },
+      {
+        "table": "table1",
+        "field": "limb weakness/sensory",
+        "positivesAndTotals": [
+          [
+            10,
+            29
+          ],
+          [
+            15,
+            18
+          ]
+        ],
+        "minimumExpected": 8.425531914893616,
+        "pPearson": 0.0011036981727232664,
+        "pYates": 0.0030565947050725795,
+        "pFisher": 0.002186748457125081,
+        "matchesHybridRule": true,
+        "reported": "0.001",
+        "hybridMethod": "Pearson"
+      },
+      {
+        "table": "table1",
+        "field": "aphasia",
+        "positivesAndTotals": [
+          [
+            5,
+            29
+          ],
+          [
+            6,
+            18
+          ]
+        ],
+        "minimumExpected": 4.212765957446808,
+        "pPearson": 0.2052922103976461,
+        "pYates": 0.36162874095182185,
+        "pFisher": 0.29102292308607025,
+        "matchesHybridRule": true,
+        "reported": "0.291",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table1",
+        "field": "visual symptoms",
+        "positivesAndTotals": [
+          [
+            5,
+            29
+          ],
+          [
+            1,
+            18
+          ]
+        ],
+        "minimumExpected": 2.297872340425532,
+        "pPearson": 0.2432048320820669,
+        "pYates": 0.4731109963512278,
+        "pFisher": 0.38388619104149513,
+        "matchesHybridRule": true,
+        "reported": "0.384",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table1",
+        "field": "ataxia",
+        "positivesAndTotals": [
+          [
+            1,
+            29
+          ],
+          [
+            1,
+            18
+          ]
+        ],
+        "minimumExpected": 0.7659574468085106,
+        "pPearson": 0.7278968272652442,
+        "pYates": 1,
+        "pFisher": 1,
+        "matchesHybridRule": true,
+        "reported": "1.000",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table1",
+        "field": "encephalopathy",
+        "positivesAndTotals": [
+          [
+            16,
+            29
+          ],
+          [
+            5,
+            18
+          ]
+        ],
+        "minimumExpected": 8.042553191489361,
+        "pPearson": 0.06630720034828597,
+        "pYates": 0.12489073915113347,
+        "pFisher": 0.07963950992287215,
+        "matchesHybridRule": true,
+        "reported": "0.066",
+        "hybridMethod": "Pearson"
+      },
+      {
+        "table": "table1",
+        "field": "seizures",
+        "positivesAndTotals": [
+          [
+            10,
+            29
+          ],
+          [
+            2,
+            18
+          ]
+        ],
+        "minimumExpected": 4.595744680851064,
+        "pPearson": 0.07405438132988607,
+        "pYates": 0.14924617456390088,
+        "pFisher": 0.09521083741250143,
+        "matchesHybridRule": true,
+        "reported": "0.095",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table1",
+        "field": "cognitive dysfunction",
+        "positivesAndTotals": [
+          [
+            9,
+            29
+          ],
+          [
+            2,
+            18
+          ]
+        ],
+        "minimumExpected": 4.212765957446808,
+        "pPearson": 0.11683617096385479,
+        "pYates": 0.2248082732506026,
+        "pFisher": 0.1644482599711114,
+        "matchesHybridRule": true,
+        "reported": "0.164",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table1",
+        "field": "neuropsychiatric manifestations",
+        "positivesAndTotals": [
+          [
+            1,
+            29
+          ],
+          [
+            1,
+            18
+          ]
+        ],
+        "minimumExpected": 0.7659574468085106,
+        "pPearson": 0.7278968272652442,
+        "pYates": 1,
+        "pFisher": 1,
+        "matchesHybridRule": true,
+        "reported": "1.000",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table1",
+        "field": "fever",
+        "positivesAndTotals": [
+          [
+            4,
+            29
+          ],
+          [
+            2,
+            18
+          ]
+        ],
+        "minimumExpected": 2.297872340425532,
+        "pPearson": 0.7888230857721956,
+        "pYates": 1,
+        "pFisher": 1,
+        "matchesHybridRule": true,
+        "reported": "1.000",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table1",
+        "field": "spinal-cord symptoms",
+        "positivesAndTotals": [
+          [
+            1,
+            29
+          ],
+          [
+            0,
+            18
+          ]
+        ],
+        "minimumExpected": 0.3829787234042553,
+        "pPearson": 0.42582513402778643,
+        "pYates": 1,
+        "pFisher": 1,
+        "matchesHybridRule": true,
+        "reported": "1.000",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table2",
+        "field": "baseline mRS <=2",
+        "positivesAndTotals": [
+          [
+            9,
+            29
+          ],
+          [
+            11,
+            18
+          ]
+        ],
+        "minimumExpected": 7.659574468085107,
+        "pPearson": 0.04263249077229736,
+        "pYates": 0.08473593617665254,
+        "pFisher": 0.06852751070486875,
+        "matchesHybridRule": true,
+        "reported": "0.043",
+        "hybridMethod": "Pearson"
+      },
+      {
+        "table": "table2",
+        "field": "year-1 mRS <=2",
+        "positivesAndTotals": [
+          [
+            21,
+            29
+          ],
+          [
+            10,
+            18
+          ]
+        ],
+        "minimumExpected": 6.127659574468085,
+        "pPearson": 0.23576162022265834,
+        "pYates": 0.3848331465339575,
+        "pFisher": 0.34342549549119333,
+        "matchesHybridRule": true,
+        "reported": "0.236",
+        "hybridMethod": "Pearson"
+      },
+      {
+        "table": "table2",
+        "field": "year-2 mRS <=2",
+        "positivesAndTotals": [
+          [
+            16,
+            19
+          ],
+          [
+            7,
+            12
+          ]
+        ],
+        "minimumExpected": 3.096774193548387,
+        "pPearson": 0.10875300306121538,
+        "pYates": 0.23701533460420798,
+        "pFisher": 0.20551267790422406,
+        "matchesHybridRule": true,
+        "reported": "0.206",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table3",
+        "field": "year-1 improvement",
+        "positivesAndTotals": [
+          [
+            20,
+            29
+          ],
+          [
+            10,
+            18
+          ]
+        ],
+        "minimumExpected": 6.51063829787234,
+        "pPearson": 0.3523226536106151,
+        "pYates": 0.536675635697536,
+        "pFisher": 0.3709504965725598,
+        "matchesHybridRule": true,
+        "reported": "0.352",
+        "hybridMethod": "Pearson"
+      },
+      {
+        "table": "table3",
+        "field": "year-1 no improvement",
+        "positivesAndTotals": [
+          [
+            5,
+            29
+          ],
+          [
+            3,
+            18
+          ]
+        ],
+        "minimumExpected": 3.0638297872340425,
+        "pPearson": 0.9593547561596653,
+        "pYates": 1,
+        "pFisher": 1,
+        "matchesHybridRule": true,
+        "reported": "1.000",
+        "hybridMethod": "Fisher"
+      },
+      {
+        "table": "table3",
+        "field": "year-1 relapse/worsening/death",
+        "positivesAndTotals": [
+          [
+            4,
+            29
+          ],
+          [
+            5,
+            18
+          ]
+        ],
+        "minimumExpected": 3.4468085106382977,
+        "pPearson": 0.23622769180107828,
+        "pYates": 0.42187825147329094,
+        "pFisher": 0.2736164231035422,
+        "matchesHybridRule": true,
+        "reported": "0.274",
+        "hybridMethod": "Fisher"
+      }
+    ]
+  }
+}
