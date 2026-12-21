@@ -6,6 +6,9 @@
 | --- | --- |
 | [成年肾盂鳞癌登记研究](adult-renal-pelvis-scc-registry-interval-audit/report-zh.md) | 上尿路合表两点高于同列区间上端；肾盂成年121与合计、摘要人数分列。 |
 | [JAVELIN Ovarian 100](javelin-ovarian100-pfs-and-randomized-arm-lineage/report-zh.md) | 中文表列 PFS 11.6/11.5 月，所引原刊三臂中位数为16.8/18.1月及不可估。 |
+| [台湾 TPIADL](taiwan-tpiadl-mean-and-sex-denominator-audit/report-zh.md) | 完整等权整数条件下49人均值5.19无候选；表1女性80/146为54.8%，正文刊55.2%。 |
+| [南京成人前庭神经炎](adult-vestibular-neuritis-table-test-audit/report-zh.md) | 同一df1条件下统计量0.54与 P=.83 分离；三层边际有与 .83 相容的精确检验候选。 |
+| [GADOLIN 转引](gadolin-fatal-event-and-follicular-denominator-audit/report-zh.md) | 中文资讯的致死归因、PFS事件与全组和滤泡亚组的分母分别核对。 |
 
 ## 证据边界
 
