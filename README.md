@@ -275,5 +275,6 @@
 - [第二百七十三轮核查报告与证据索引](reports/round-273/overview-zh.md)
 - [第二百七十四轮核查报告与证据索引](reports/round-274/overview-zh.md)
 - [第二百七十五轮核查报告与证据索引](reports/round-275/overview-zh.md)
+- [第二百七十六轮核查报告与证据索引](reports/round-276/overview-zh.md)
 
 报告以已核实的问题或筛查结果开头；每项附原始出处和仓库内的复核入口。证据边界与说明统一放在各报告末尾。
