@@ -1,0 +1,8 @@
+# 来源、版次和复核位置
+
+- 王湘、赵林，《结直肠癌辅助化疗回顾与进展》，《实用肿瘤杂志》2019;34(6):479–485，10.13267/j.cnki.syzlzz.2019.06.001。[正式期刊公开版](https://html.rhhz.net/syzlzz/html/138560.htm)：L25、L29–35 题录；表1 L51–63 中 ACCORD［16］（L60）、PETACC‑3［17］（L61）、CALGB 89803［18］（L62）和 IFL 表注（L63）；实际文献［16–18］L125–127。[期刊门户的同版公开题录与书目](https://syzz.cbpt.cnki.net/portal/journal/portal/client/paper/SYZZ_b1337b79-8ed7-4126-bb8f-c5ba8985dd30)。
+- Saltz 等，CALGB 89803，[*J Clin Oncol.* 2007;25(23):3456–3461 正式作者摘要](https://ascopubs.org/doi/10.1200/JCO.2007.11.2144)，DOI 10.1200/JCO.2007.11.2144，PMID17687149。摘要 Methods 明列随机两组组成、1,264 人以及 OS、DFS，Results 区分整体比较。本案未取付费正文。
+- Ychou 等，[ACCORD02/FFCD9802 正式出版页](https://www.sciencedirect.com/science/article/pii/S0923753419406972)，*Ann Oncol.* 2009;20(4):674–680，DOI 10.1093/annonc/mdn680；标题、DOI 及主身份独立确认，仅比较标识。
+- 中国临床肿瘤学会，[《微卫星不稳定性预测伊立替康/5FU/LV辅助治疗III期结肠癌的疗效》公开编译](https://www.csco.org.cn/cn/ncontent.aspx?oid=1897)，网页显示 2012-05-30。L102–106 指向 2006 ASCO 10003，L103 列 1,264、482、143（36%）、75（16%）以及 P=.18；L114 署编译者。
+- Bertagnolli 等，[*J Clin Oncol.* 2006;24(18_suppl):10003 作者会摘](https://ascopubs.org/doi/10.1200/jco.2006.24.18_suppl.10003)，DOI 10.1200/JCO.2006.24.18_suppl.10003，PMID27955350。其首次正常公开索引的 Methods/Results 对应 1,264／482 角色、随访中位 3.8 年、探索阈值 .20，及原印 143/482（36%）、75/482（16%）、P=.18。后续出版者直达出错，停止其正文与等价路径。2009 分层论文为不同后续版且入口遇门，未用。
+- [SWOG C89803 公开试验记录](https://www.swog.org/clinical-trials/c89803) 与 [McCleary 等同母成人公开聚合论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2884300/)，*Cancer* 2010，DOI 10.1002/cncr.24866；Methods → Study population 明列 1,264 试验总体、年龄≥18。[CALGB/Alliance 另一正式公开论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8178799/) Methods → Study Population 公开登记身份 NCT00003835；登记入口自身遇门，随后未重开。

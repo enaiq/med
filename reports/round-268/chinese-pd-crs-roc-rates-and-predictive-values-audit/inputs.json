@@ -1,0 +1,116 @@
+{
+  "design": {
+    "ageYears": [
+      60,
+      85
+    ],
+    "methodN": 92,
+    "table1": {
+      "NC": 37,
+      "MCI": 44,
+      "PDD": 11
+    }
+  },
+  "table6": [
+    {
+      "pair": "NC / MCI",
+      "cutoff": 78.5,
+      "sensitivityPct": 78.4,
+      "specificityPct": 65.9,
+      "ppvPct": 69.7,
+      "npvPct": 75.3
+    },
+    {
+      "pair": "NC / MCI",
+      "cutoff": 80.5,
+      "sensitivityPct": 75.7,
+      "specificityPct": 75,
+      "ppvPct": 75.2,
+      "npvPct": 75.5
+    },
+    {
+      "pair": "NC / MCI",
+      "cutoff": 81.5,
+      "sensitivityPct": 73,
+      "specificityPct": 77.3,
+      "ppvPct": 76.3,
+      "npvPct": 74.1
+    },
+    {
+      "pair": "MCI / PDD",
+      "cutoff": 54.5,
+      "sensitivityPct": 90.9,
+      "specificityPct": 63.6,
+      "ppvPct": 71.4,
+      "npvPct": 87.5
+    },
+    {
+      "pair": "MCI / PDD",
+      "cutoff": 57.5,
+      "sensitivityPct": 84.1,
+      "specificityPct": 72.7,
+      "ppvPct": 75.5,
+      "npvPct": 82.1
+    },
+    {
+      "pair": "MCI / PDD",
+      "cutoff": 58.5,
+      "sensitivityPct": 77.3,
+      "specificityPct": 72.7,
+      "ppvPct": 73.9,
+      "npvPct": 76.2
+    },
+    {
+      "pair": "NC / PDD",
+      "cutoff": 69,
+      "sensitivityPct": 94.6,
+      "specificityPct": 90.9,
+      "ppvPct": 91.2,
+      "npvPct": 94.4
+    },
+    {
+      "pair": "NC / PDD",
+      "cutoff": 73.5,
+      "sensitivityPct": 89.2,
+      "specificityPct": 98.9,
+      "ppvPct": 98.8,
+      "npvPct": 90.1
+    },
+    {
+      "pair": "NC / PDD",
+      "cutoff": 75,
+      "sensitivityPct": 86.5,
+      "specificityPct": 99.6,
+      "ppvPct": 99.5,
+      "npvPct": 88.1
+    }
+  ],
+  "table5": {
+    "comparison": "PD-NC vs PD-MCI, Bonferroni column",
+    "abstractPUpper": 0.001,
+    "resultsSectionPUpper": 0.05,
+    "publicScales": [
+      {
+        "label": "working memory",
+        "p": 0.012
+      },
+      {
+        "label": "alternating verbal fluency",
+        "p": 0.004
+      },
+      {
+        "label": "action verbal fluency",
+        "p": 0.019
+      }
+    ]
+  },
+  "qiu2024": {
+    "ageOver": 50,
+    "screened": 495,
+    "excludedMCI": 51,
+    "excludedDementia": 12,
+    "excludedOther": 10,
+    "final": 422,
+    "referencedThresholdLabel": 73.5
+  }
+}

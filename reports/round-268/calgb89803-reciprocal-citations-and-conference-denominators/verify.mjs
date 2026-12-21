@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const {domestic2019:j,calgbOriginal:o,conference2006:a,domesticCsco:c}=JSON.parse(readFileSync(new URL('./source-values.json',import.meta.url),'utf8'));
+assert.equal(j.actualRefs[j.rows[0].reference].trial,j.rows[1].label);
+assert.equal(j.actualRefs[j.rows[1].reference].trial,j.rows[0].label);
+assert.notEqual(j.actualRefs[j.rows[0].reference].trial,j.rows[0].label);
+assert.notEqual(j.actualRefs[j.rows[1].reference].trial,j.rows[1].label);
+const omitted=o.iflLabelComponents.filter(x=>!j.calgbTableIFLFootnote.includes(x));
+assert.deepEqual(omitted,['氟尿嘧啶','亚叶酸钙']);
+for(const k of ['analyzed','recurrenceOrDeath','printedRecurrenceOrDeathPercent','msiHigh','msiHighPrintedPercent'])assert.equal(a[k],c[k]);
+const exactPct=100*a.recurrenceOrDeath/a.analyzed;
+const controlPct=100*a.msiHigh/a.analyzed;
+assert.notEqual(Math.round(exactPct),a.printedRecurrenceOrDeathPercent);
+assert.equal(Math.round(controlPct),a.msiHighPrintedPercent);
+const compatibleDenominators=Array.from({length:a.analyzed-a.recurrenceOrDeath+1},(_,i)=>i+a.recurrenceOrDeath).filter(n=>Math.round(100*a.recurrenceOrDeath/n)===a.printedRecurrenceOrDeathPercent);
+assert.equal(compatibleDenominators[0],392);assert.equal(compatibleDenominators.at(-1),402);
+assert.ok(a.msiHighContrastP<a.hypothesisScreeningPThreshold);
+console.log(JSON.stringify({citations:j.rows.map(r=>({row:r.label,ref:r.reference,actual:j.actualRefs[r.reference].trial})),omittedLabelComponents:omitted,conferenceAndTranslationIdentical:true,eventPercent:{printed:a.printedRecurrenceOrDeathPercent,recalculated:exactPct,oneDecimal:exactPct.toFixed(1),integerDenominatorRangeIfPrintWereExact:[compatibleDenominators[0],compatibleDenominators.at(-1)]},positiveControl:{printed:a.msiHighPrintedPercent,recalculated:controlPct},exploratoryContext:{p:a.msiHighContrastP,screeningThreshold:a.hypothesisScreeningPThreshold}},null,2));

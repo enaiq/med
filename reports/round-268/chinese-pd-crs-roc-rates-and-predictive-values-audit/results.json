@@ -1,0 +1,657 @@
+{
+  "flow": {
+    "printedN": 92,
+    "summedN": 92,
+    "adultAgeYears": [
+      60,
+      85
+    ],
+    "application": {
+      "ageOver": 50,
+      "screened": 495,
+      "excludedMCI": 51,
+      "excludedDementia": 12,
+      "excludedOther": 10,
+      "final": 422,
+      "referencedThresholdLabel": 73.5,
+      "subtractedN": 422
+    }
+  },
+  "rocIntegerChecks": {
+    "empiricalCompatibilityAssumes": "ordinary unweighted one-person-one-observation, same reference groups, both orientations considered, nearest one-decimal percent with inclusive endpoints",
+    "checks": [
+      {
+        "pair": "NC / MCI",
+        "thresholdLabel": 78.5,
+        "listed": [
+          78.4,
+          65.9,
+          69.7,
+          75.3
+        ],
+        "firstGroupPositive": {
+          "groupSizes": [
+            37,
+            44
+          ],
+          "sensitivityIntegerNumerators": [
+            29
+          ],
+          "specificityIntegerNumerators": [
+            29
+          ],
+          "empiricalPredictiveValues": {
+            "impliedPpvPct": 65.9090909090909,
+            "impliedNpvPct": 78.37837837837837
+          },
+          "balancedPredictiveValuesFromCountCompatibleRates": {
+            "ppvPct": 69.68869470234843,
+            "npvPct": 75.29824561403508
+          }
+        },
+        "secondGroupPositive": {
+          "groupSizes": [
+            44,
+            37
+          ],
+          "sensitivityIntegerNumerators": [],
+          "specificityIntegerNumerators": []
+        },
+        "anySmallerPairDenominatorForSpecificity": [
+          41,
+          44
+        ],
+        "balancedFromPrintedCentres": [
+          69.6888888888889,
+          75.31428571428573
+        ],
+        "balancedJointRoundingWitness": {
+          "sePct": 78.351,
+          "spPct": 65.85884,
+          "ppvPct": 69.65018717748865,
+          "npvPct": 75.26050237327308
+        },
+        "impliedPositiveShareBounds": {
+          "fromPpv": [
+            0.4990136853135377,
+            0.5012494607590408
+          ],
+          "fromNpv": [
+            0.4987517398825639,
+            0.5016326561971789
+          ]
+        },
+        "firstGroupShare": 0.4567901234567901,
+        "secondGroupShare": 0.5432098765432098
+      },
+      {
+        "pair": "NC / MCI",
+        "thresholdLabel": 80.5,
+        "listed": [
+          75.7,
+          75,
+          75.2,
+          75.5
+        ],
+        "firstGroupPositive": {
+          "groupSizes": [
+            37,
+            44
+          ],
+          "sensitivityIntegerNumerators": [
+            28
+          ],
+          "specificityIntegerNumerators": [
+            33
+          ],
+          "empiricalPredictiveValues": {
+            "impliedPpvPct": 71.7948717948718,
+            "impliedNpvPct": 78.57142857142857
+          },
+          "balancedPredictiveValuesFromCountCompatibleRates": {
+            "ppvPct": 75.16778523489933,
+            "npvPct": 75.51020408163265
+          }
+        },
+        "secondGroupPositive": {
+          "groupSizes": [
+            44,
+            37
+          ],
+          "sensitivityIntegerNumerators": [],
+          "specificityIntegerNumerators": []
+        },
+        "anySmallerPairDenominatorForSpecificity": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64,
+          68,
+          72,
+          76,
+          80
+        ],
+        "balancedFromPrintedCentres": [
+          75.17378351539226,
+          75.52870090634441
+        ],
+        "balancedJointRoundingWitness": {
+          "sePct": 75.651,
+          "spPct": 74.9853,
+          "ppvPct": 75.15072164600254,
+          "npvPct": 75.48782243394275
+        },
+        "impliedPositiveShareBounds": {
+          "fromPpv": [
+            0.499015936636699,
+            0.501686694079604
+          ],
+          "fromNpv": [
+            0.499031226767824,
+            0.5017448953471272
+          ]
+        },
+        "firstGroupShare": 0.4567901234567901,
+        "secondGroupShare": 0.5432098765432098
+      },
+      {
+        "pair": "NC / MCI",
+        "thresholdLabel": 81.5,
+        "listed": [
+          73,
+          77.3,
+          76.3,
+          74.1
+        ],
+        "firstGroupPositive": {
+          "groupSizes": [
+            37,
+            44
+          ],
+          "sensitivityIntegerNumerators": [
+            27
+          ],
+          "specificityIntegerNumerators": [
+            34
+          ],
+          "empiricalPredictiveValues": {
+            "impliedPpvPct": 72.97297297297297,
+            "impliedNpvPct": 77.27272727272727
+          },
+          "balancedPredictiveValuesFromCountCompatibleRates": {
+            "ppvPct": 76.25160462130937,
+            "npvPct": 74.08716136631332
+          }
+        },
+        "secondGroupPositive": {
+          "groupSizes": [
+            44,
+            37
+          ],
+          "sensitivityIntegerNumerators": [],
+          "specificityIntegerNumerators": []
+        },
+        "anySmallerPairDenominatorForSpecificity": [
+          22,
+          44,
+          66,
+          75
+        ],
+        "balancedFromPrintedCentres": [
+          76.28004179728318,
+          74.11313518696068
+        ],
+        "balancedJointRoundingWitness": {
+          "sePct": 72.951,
+          "spPct": 77.27843999999999,
+          "ppvPct": 76.25070344098663,
+          "npvPct": 74.07297639048748
+        },
+        "impliedPositiveShareBounds": {
+          "fromPpv": [
+            0.4988626516464472,
+            0.5016889403650248
+          ],
+          "fromNpv": [
+            0.4988951125123981,
+            0.5014470831001678
+          ]
+        },
+        "firstGroupShare": 0.4567901234567901,
+        "secondGroupShare": 0.5432098765432098
+      },
+      {
+        "pair": "MCI / PDD",
+        "thresholdLabel": 54.5,
+        "listed": [
+          90.9,
+          63.6,
+          71.4,
+          87.5
+        ],
+        "firstGroupPositive": {
+          "groupSizes": [
+            44,
+            11
+          ],
+          "sensitivityIntegerNumerators": [
+            40
+          ],
+          "specificityIntegerNumerators": [
+            7
+          ],
+          "empiricalPredictiveValues": {
+            "impliedPpvPct": 90.9090909090909,
+            "impliedNpvPct": 63.63636363636363
+          },
+          "balancedPredictiveValuesFromCountCompatibleRates": {
+            "ppvPct": 71.42857142857142,
+            "npvPct": 87.5
+          }
+        },
+        "secondGroupPositive": {
+          "groupSizes": [
+            11,
+            44
+          ],
+          "sensitivityIntegerNumerators": [
+            10
+          ],
+          "specificityIntegerNumerators": [
+            28
+          ]
+        },
+        "anySmallerPairDenominatorForSpecificity": [
+          11,
+          22,
+          33,
+          44,
+          55
+        ],
+        "balancedFromPrintedCentres": [
+          71.40612725844461,
+          87.48280605226961
+        ],
+        "balancedJointRoundingWitness": {
+          "sePct": 90.8657,
+          "spPct": 63.649,
+          "ppvPct": 71.42592128234736,
+          "npvPct": 87.45000570185744
+        },
+        "impliedPositiveShareBounds": {
+          "fromPpv": [
+            0.49883205206864795,
+            0.5010181565642964
+          ],
+          "fromNpv": [
+            0.4968959605094585,
+            0.5023219911585116
+          ]
+        },
+        "firstGroupShare": 0.8,
+        "secondGroupShare": 0.2
+      },
+      {
+        "pair": "MCI / PDD",
+        "thresholdLabel": 57.5,
+        "listed": [
+          84.1,
+          72.7,
+          75.5,
+          82.1
+        ],
+        "firstGroupPositive": {
+          "groupSizes": [
+            44,
+            11
+          ],
+          "sensitivityIntegerNumerators": [
+            37
+          ],
+          "specificityIntegerNumerators": [
+            8
+          ],
+          "empiricalPredictiveValues": {
+            "impliedPpvPct": 92.5,
+            "impliedNpvPct": 53.333333333333336
+          },
+          "balancedPredictiveValuesFromCountCompatibleRates": {
+            "ppvPct": 75.51020408163266,
+            "npvPct": 82.05128205128204
+          }
+        },
+        "secondGroupPositive": {
+          "groupSizes": [
+            11,
+            44
+          ],
+          "sensitivityIntegerNumerators": [],
+          "specificityIntegerNumerators": [
+            32
+          ]
+        },
+        "anySmallerPairDenominatorForSpecificity": [
+          11,
+          22,
+          33,
+          44,
+          55
+        ],
+        "balancedFromPrintedCentres": [
+          75.49371633752244,
+          82.05417607223477
+        ],
+        "balancedJointRoundingWitness": {
+          "sePct": 84.08529999999999,
+          "spPct": 72.74704,
+          "ppvPct": 75.52237658465293,
+          "npvPct": 82.05009285854302
+        },
+        "impliedPositiveShareBounds": {
+          "fromPpv": [
+            0.4988027351497309,
+            0.5013672820446872
+          ],
+          "fromNpv": [
+            0.4974128292217968,
+            0.5010301743239121
+          ]
+        },
+        "firstGroupShare": 0.8,
+        "secondGroupShare": 0.2
+      },
+      {
+        "pair": "MCI / PDD",
+        "thresholdLabel": 58.5,
+        "listed": [
+          77.3,
+          72.7,
+          73.9,
+          76.2
+        ],
+        "firstGroupPositive": {
+          "groupSizes": [
+            44,
+            11
+          ],
+          "sensitivityIntegerNumerators": [
+            34
+          ],
+          "specificityIntegerNumerators": [
+            8
+          ],
+          "empiricalPredictiveValues": {
+            "impliedPpvPct": 91.89189189189189,
+            "impliedNpvPct": 44.44444444444444
+          },
+          "balancedPredictiveValuesFromCountCompatibleRates": {
+            "ppvPct": 73.91304347826089,
+            "npvPct": 76.19047619047618
+          }
+        },
+        "secondGroupPositive": {
+          "groupSizes": [
+            11,
+            44
+          ],
+          "sensitivityIntegerNumerators": [],
+          "specificityIntegerNumerators": [
+            32
+          ]
+        },
+        "anySmallerPairDenominatorForSpecificity": [
+          11,
+          22,
+          33,
+          44,
+          55
+        ],
+        "balancedFromPrintedCentres": [
+          73.90057361376672,
+          76.20545073375263
+        ],
+        "balancedJointRoundingWitness": {
+          "sePct": 77.25099999999999,
+          "spPct": 72.651,
+          "ppvPct": 73.85372848948376,
+          "npvPct": 76.15408805031444
+        },
+        "impliedPositiveShareBounds": {
+          "fromPpv": [
+            0.49872494340310014,
+            0.5012602558430888
+          ],
+          "fromNpv": [
+            0.4986633430873163,
+            0.501487043644514
+          ]
+        },
+        "firstGroupShare": 0.8,
+        "secondGroupShare": 0.2
+      },
+      {
+        "pair": "NC / PDD",
+        "thresholdLabel": 69,
+        "listed": [
+          94.6,
+          90.9,
+          91.2,
+          94.4
+        ],
+        "firstGroupPositive": {
+          "groupSizes": [
+            37,
+            11
+          ],
+          "sensitivityIntegerNumerators": [
+            35
+          ],
+          "specificityIntegerNumerators": [
+            10
+          ],
+          "empiricalPredictiveValues": {
+            "impliedPpvPct": 97.22222222222223,
+            "impliedNpvPct": 83.33333333333333
+          },
+          "balancedPredictiveValuesFromCountCompatibleRates": {
+            "ppvPct": 91.23222748815168,
+            "npvPct": 94.38775510204081
+          }
+        },
+        "secondGroupPositive": {
+          "groupSizes": [
+            11,
+            37
+          ],
+          "sensitivityIntegerNumerators": [],
+          "specificityIntegerNumerators": []
+        },
+        "anySmallerPairDenominatorForSpecificity": [
+          11,
+          22,
+          33,
+          44
+        ],
+        "balancedFromPrintedCentres": [
+          91.22468659594986,
+          94.39252336448597
+        ],
+        "balancedJointRoundingWitness": {
+          "sePct": 94.55491999999998,
+          "spPct": 90.92842,
+          "ppvPct": 91.24588787617067,
+          "npvPct": 94.35002360607426
+        },
+        "impliedPositiveShareBounds": {
+          "fromPpv": [
+            0.4961670556250603,
+            0.5022935779816512
+          ],
+          "fromNpv": [
+            0.4948305641971793,
+            0.5044642857142849
+          ]
+        },
+        "firstGroupShare": 0.7708333333333334,
+        "secondGroupShare": 0.22916666666666666
+      },
+      {
+        "pair": "NC / PDD",
+        "thresholdLabel": 73.5,
+        "listed": [
+          89.2,
+          98.9,
+          98.8,
+          90.1
+        ],
+        "firstGroupPositive": {
+          "groupSizes": [
+            37,
+            11
+          ],
+          "sensitivityIntegerNumerators": [
+            33
+          ],
+          "specificityIntegerNumerators": [],
+          "empiricalPredictiveValues": null,
+          "balancedPredictiveValuesFromCountCompatibleRates": null
+        },
+        "secondGroupPositive": {
+          "groupSizes": [
+            11,
+            37
+          ],
+          "sensitivityIntegerNumerators": [],
+          "specificityIntegerNumerators": []
+        },
+        "anySmallerPairDenominatorForSpecificity": [],
+        "balancedFromPrintedCentres": [
+          98.78183831672206,
+          90.154968094804
+        ],
+        "balancedJointRoundingWitness": {
+          "sePct": 89.151,
+          "spPct": 98.87158,
+          "ppvPct": 98.7500805831495,
+          "npvPct": 90.11215580522816
+        },
+        "impliedPositiveShareBounds": {
+          "fromPpv": [
+            0.48170731707317005,
+            0.5257978723404224
+          ],
+          "fromNpv": [
+            0.49885874577313294,
+            0.5042289984072438
+          ]
+        },
+        "firstGroupShare": 0.7708333333333334,
+        "secondGroupShare": 0.22916666666666666
+      },
+      {
+        "pair": "NC / PDD",
+        "thresholdLabel": 75,
+        "listed": [
+          86.5,
+          99.6,
+          99.5,
+          88.1
+        ],
+        "firstGroupPositive": {
+          "groupSizes": [
+            37,
+            11
+          ],
+          "sensitivityIntegerNumerators": [
+            32
+          ],
+          "specificityIntegerNumerators": [],
+          "empiricalPredictiveValues": null,
+          "balancedPredictiveValuesFromCountCompatibleRates": null
+        },
+        "secondGroupPositive": {
+          "groupSizes": [
+            11,
+            37
+          ],
+          "sensitivityIntegerNumerators": [],
+          "specificityIntegerNumerators": []
+        },
+        "anySmallerPairDenominatorForSpecificity": [],
+        "balancedFromPrintedCentres": [
+          99.53970080552358,
+          88.06366047745358
+        ],
+        "balancedJointRoundingWitness": {
+          "sePct": 86.48137999999999,
+          "spPct": 99.60882,
+          "ppvPct": 99.54970821626527,
+          "npvPct": 88.05009642222966
+        },
+        "impliedPositiveShareBounds": {
+          "fromPpv": [
+            0.42236985802694577,
+            0.5352150537634409
+          ],
+          "fromNpv": [
+            0.496890400572849,
+            0.5013778425238623
+          ]
+        },
+        "firstGroupShare": 0.7708333333333334,
+        "secondGroupShare": 0.22916666666666666
+      }
+    ],
+    "pddGroupPairN": 48,
+    "pddSpecificity98_9DenominatorsUpToN": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "pddSpecificity99_6DenominatorsUpToN": []
+  },
+  "predictiveValues": {
+    "simultaneousRoundingWitnessAt50PercentRows": 9,
+    "totalRows": 9,
+    "necessaryCommonPositiveShareBoundsPercent": [
+      49.9031226767824,
+      50.101815656429636
+    ]
+  },
+  "pValues": {
+    "comparison": "PD-NC vs PD-MCI, Bonferroni column",
+    "abstractPUpper": 0.001,
+    "resultsSectionPUpper": 0.05,
+    "publicScales": [
+      {
+        "label": "working memory",
+        "p": 0.012
+      },
+      {
+        "label": "alternating verbal fluency",
+        "p": 0.004
+      },
+      {
+        "label": "action verbal fluency",
+        "p": 0.019
+      }
+    ],
+    "aboveAbstractUpper": 3,
+    "belowBodyUpper": 3
+  }
+}
