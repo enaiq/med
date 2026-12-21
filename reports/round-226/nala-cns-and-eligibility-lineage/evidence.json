@@ -1,0 +1,222 @@
+{
+  "adult_trial": {
+    "name": "NALA",
+    "id": "NCT01808573",
+    "setting": "成人既往接受至少两线转移性乳腺癌相关HER2方案的随机Ⅲ期",
+    "arms": [
+      "奈拉替尼＋卡培他滨",
+      "拉帕替尼＋卡培他滨"
+    ],
+    "cutoff": "2018-09-28",
+    "itt": [
+      307,
+      314
+    ],
+    "safety": [
+      303,
+      311
+    ]
+  },
+  "sources": {
+    "review": {
+      "url": "https://link.springer.com/article/10.1186/s10020-023-00736-0",
+      "doi": "10.1186/s10020-023-00736-0",
+      "journal": "Molecular Medicine",
+      "authors_china": "上海交通大学医学院附属瑞金医院、盐城市第一人民医院等，L653–672",
+      "location": "晚期临床段 L159–162，实际书目2020a、2020b L599–600为同一 DOI；公式表入口后失败，仅使用已取得正文。",
+      "cns": {
+        "previous_sentence": "time to intervention for CNS disease",
+        "transferred_label": "time to symptomatic CNS metastasis",
+        "printed_pct": [
+          22.8,
+          29.2
+        ],
+        "p": 0.043,
+        "near_chinese_subgroup_sentence": true
+      },
+      "historical_fda_phrase": "more than 2 lines"
+    },
+    "jco": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.20.00147",
+      "doi": "10.1200/JCO.20.00147",
+      "formal_article": "J Clin Oncol 2020;38:3138–3149",
+      "location": "Methods/Statistical Analysis L132–133、Results/CNS段 L168左右、Discussion L182–183、Publisher’s Note L196–207。",
+      "published_fix": {
+        "field": "摘要中位缓解持续期对照 P",
+        "earlier": 0.004,
+        "corrected": 0.0004,
+        "date": "2020-08-13"
+      }
+    },
+    "jco_print": {
+      "url": "https://escholarship.org/content/qt8rm3k3dn/qt8rm3k3dn.pdf",
+      "location": "原刊出版版大学寄存；Table 1 原印3142页（PDF第5页，L261、L268–275），Table 2（PDF第8页 L361–373、L391）：均值、中位、CNS干预及 Gray 检验脚注。仅用已刊聚合文本。"
+    },
+    "original_conference": {
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.2019.37.15_suppl.1002",
+      "doi": "10.1200/JCO.2019.37.15_suppl.1002",
+      "location": "2019正式会议摘要 Methods 直接标当时时间端点为症状性转移相关的干预。"
+    },
+    "fda_label": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/208051s009lbl.pdf",
+      "version": "FDA 2021 s009",
+      "location": "§1.2 L127（历史适应范围）、§14.2 L1064–1066 和 Table 13 L1077–1091（人群与PFS中位）；仅规范文字和汇总。",
+      "prior_min_inclusive": 2
+    },
+    "aacr_conference": {
+      "url": "https://aacrjournals.org/cancerres/article/81/4_Supplement/PD13-09/648023/Abstract-PD13-09-Impact-of-neratinib-on-outcomes",
+      "location": "《Cancer Research》81(4 Suppl) PD13-09，Results 与总随机/两亚层臂表；使用后续直开失败前已经取得的出版方公开索引。",
+      "text_total": 621,
+      "text_with_cns": [
+        101,
+        16
+      ],
+      "text_without_cns": [
+        520,
+        74
+      ],
+      "arm_with_known_cns": [
+        51,
+        50
+      ],
+      "arm_without_reported_cns": [
+        256,
+        264
+      ]
+    },
+    "cns_peer": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34028126/",
+      "doi": "10.1002/onco.13830",
+      "location": "Hurvitz 等 The Oncologist 2021;e1327–e1338，正式摘要 Results 独立核 101（16.3%）及两种12月结局；Oxford全文后续访问失败，停止。"
+    },
+    "domestic_positive": {
+      "url": "https://castjournals.cast.org.cn/joweb/zgzllc/CN/1332651545595851040",
+      "doi": "10.12354/j.issn.1000-8179.2025.20250160",
+      "location": "《中国肿瘤临床》公开正刊L704及L1119实际引用[16]；仅用3级事件24.4%作统计口径正控。"
+    }
+  },
+  "analyses": {
+    "overall_pfs": {
+      "central_co_primary_hr": 0.76,
+      "ci": [
+        0.63,
+        0.93
+      ],
+      "stratified_logrank_p": 0.0059,
+      "mean_window_months": 24,
+      "restricted_means": [
+        8.8,
+        6.6
+      ],
+      "medians": [
+        5.6,
+        5.5
+      ]
+    },
+    "overall_cns": {
+      "role": "ITT中本地评估，至CNS疾病干预；死亡为竞争事件",
+      "events": [
+        55,
+        75
+      ],
+      "printed_crude_pct": [
+        17.9,
+        23.9
+      ],
+      "cumulative_pct": [
+        22.8,
+        29.2
+      ],
+      "cumulative_ci": [
+        [
+          15.5,
+          30.9
+        ],
+        [
+          22.5,
+          36.1
+        ]
+      ],
+      "hazard_ratio": 0.78,
+      "hr_ci": [
+        0.6,
+        1.01
+      ],
+      "stratified_gray_p": 0.043
+    },
+    "baseline_cns_peer": {
+      "n": [
+        51,
+        50
+      ],
+      "month": 12,
+      "intervention_pct": [
+        25.5,
+        36
+      ],
+      "progressive_cns_pct": [
+        26.2,
+        41.6
+      ]
+    },
+    "table1_prior": {
+      "two": [
+        215,
+        215
+      ],
+      "three_plus": [
+        92,
+        99
+      ],
+      "prior_setting": "转移性阶段既往抗HER2方案数"
+    },
+    "count_safety_control": {
+      "counts": [
+        74,
+        39
+      ],
+      "pct": [
+        24.4,
+        12.5
+      ],
+      "grade": 3,
+      "context": "原刊实际受治安全分析集"
+    }
+  },
+  "prior_search": {
+    "fixed_commit": "4b8e2d7ee5f1722e2725a2e93cc8fdb2f8d5f2929cca591314f1c574b2e5e999",
+    "fixed_tree_count": 10068,
+    "truncated": false,
+    "exact_paths_terms": [
+      "NALA",
+      "NCT01808573",
+      "neratinib",
+      "PD13-09"
+    ],
+    "exact_paths": [],
+    "checked_old_body_paths": [
+      "reports/round-104/brain-metastases-measurement/report-zh.md",
+      "reports/round-11/breast-her2-provenance/report-zh.md",
+      "reports/round-110/destiny-breast04-06-eligibility/report-zh.md",
+      "reports/round-124/destiny-breast09-phila-provenance/report-zh.md",
+      "reports/round-155/adjuvant-trastuzumab-duration-evidence/report-zh.md",
+      "reports/round-171/her2climb-brain-os-citation-lineage/report-zh.md",
+      "reports/round-193/cleopatra-puffin-endpoint-lineage/report-zh.md",
+      "reports/round-209/tropics02-her2-subgroup-and-orr-lineage/report-zh.md",
+      "reports/round-210/brain-metastasis-radionecrosis-site-and-roc-citation/report-zh.md",
+      "reports/round-213/early-breast-cancer-age-and-her2-attribution/report-zh.md",
+      "reports/round-50/her2-adjuvant-endpoints/report-zh.md"
+    ],
+    "search_terms": [
+      "NALA NCT01808573 10.1200/JCO.20.00147 Blacklight PubPeer Metascience Observatory Retraction Watch",
+      "10.1186/s10020-023-00736-0 22.8 CNS correction",
+      "NALA PD13-09 520 74 correction"
+    ],
+    "scope_result": "正常公开索引中定位JCO勘误仅DoR的P；未见本报告三个具体字段被独立指出，非全库保证。已存在会议和队列论文数值为原始证据。"
+  },
+  "exclusions": [
+    "来源只涉已公开成人群体和文本；图、个体、剂量、方案操作及分子步骤排除。",
+    "国内第三方转引、中位误称候选、无独立可核的中国地域亚组效果不列新发现。",
+    "AACR会议直页、Oxford亚组全文、Springer衍生表页和FDA早期公告入口后受限；对应页与等价不重访，只用此前正常获得或独立正式文档。"
+  ]
+}

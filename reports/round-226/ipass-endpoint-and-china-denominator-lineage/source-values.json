@@ -1,0 +1,173 @@
+{
+  "source": {
+    "li": {
+      "id": "10.2147/OTT.S80635",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4790503/",
+      "journal": "OncoTargets and Therapy 2016;9:1291–1302，四川大学华西医院团队综述（国际期刊）",
+      "where": "Table 1 IPASS [46]；Table 2 Wu [52]；正文 First-line 段；书目[46]/[52]"
+    },
+    "liPub": {
+      "id": "10.2147/OTT.S80635",
+      "url": "https://www.dovepress.com/role-of-gefitinib-in-the-targeted-treatment-of-non-small-cell-lung-can-peer-reviewed-fulltext-article-OTT",
+      "journal": "同文原始出版者页面",
+      "where": "题录、2016-03-09、正文中国亚组；同一综述证据单位"
+    },
+    "yang": {
+      "id": "10.3969/j.issn.1671-5144.2010.01.014",
+      "url": "https://www.jebm.cn/cn/article/pdf/preview/10.3969/j.issn.1671-5144.2010.01.014.pdf#page=2",
+      "journal": "《循证医学》2010;10(1):32–34，杨衿记等",
+      "where": "p32 文献来源所列Mok；p33 §5 研究设计、§7结论、§8评论"
+    },
+    "mok": {
+      "id": "10.1056/NEJMoa0810699; NCT00322452",
+      "url": "https://doi.org/10.1056/NEJMoa0810699",
+      "journal": "Mok等 NEJM 2009首次报告",
+      "where": "此前正规作者Methods入组年龄和戒烟资格；正式直开后遇工具错误"
+    },
+    "pmda": {
+      "id": "PMDA 2.7.3（IPASS）",
+      "url": "https://www.pmda.go.jp/drugs/2011/P201100179/670227000_21400AMY00188_K100_1.pdf",
+      "journal": "日本PMDA公开申报临床有效性文件",
+      "where": "专业用语对轻度既往吸烟者的定义；§2.7.3.1.2.1–1.2.3和1.2.7；表7及前文；表20、22与全组ORR"
+    },
+    "wu": {
+      "id": "10.1111/j.1743-7563.2012.01518.x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22897752/",
+      "journal": "Wu等 Asia-Pacific Journal of Clinical Oncology 2012;8:232–243",
+      "where": "作者摘要Methods/Results；预设中国部分n=372"
+    },
+    "wuA": {
+      "id": "10.1200/jco.2009.27.15_suppl.8041",
+      "url": "https://ascopubs.org/doi/10.1200/jco.2009.27.15_suppl.8041",
+      "journal": "Wu等2009作者正式会刊8041",
+      "where": "Methods明确184/188；中国臂内PFS与对地域交互的区分"
+    },
+    "fuku": {
+      "id": "10.1200/JCO.2010.33.4235",
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.2010.33.4235",
+      "journal": "Fukuoka等2011成熟OS",
+      "where": "Results：954死亡，HR .90 [.79,1.02]，P=.109"
+    },
+    "csco": {
+      "id": "CSCO公开专业解读 oid=5257",
+      "url": "https://www.csco.org.cn/cn/ncontent.aspx?oid=5257",
+      "journal": "中国临床肿瘤学会站点",
+      "where": "IPASS段；全组PFS和首次OS的数值作为年版对照"
+    },
+    "method": {
+      "id": "Casey Handmer, Auditing the scientific literature with language models",
+      "url": "https://science.caseyhandmer.com/playbook/",
+      "journal": "核查方法",
+      "where": "对读、多载体印值与独立复核"
+    }
+  },
+  "ipass": {
+    "id": "NCT00322452",
+    "ageYearsMin": 18,
+    "quitYearsMin": 15,
+    "randomized": [
+      609,
+      608
+    ],
+    "knownStatuses": 437,
+    "positiveStatuses": 261,
+    "ittArmResponders": [
+      262,
+      196
+    ],
+    "ittArmORRTenths": [
+      430,
+      322
+    ],
+    "pfs": {
+      "primary": true,
+      "nonInferiorityMargin": 1.2,
+      "hr": 0.74,
+      "ci": [
+        0.65,
+        0.85
+      ],
+      "medians": [
+        5.7,
+        5.8
+      ],
+      "publishedPBound": 0.001
+    },
+    "overallSurvival": {
+      "primary": false,
+      "early": {
+        "medians": [
+          18.6,
+          17.3
+        ],
+        "hr": 0.91,
+        "ci": [
+          0.76,
+          1.1
+        ]
+      },
+      "mature": {
+        "hr": 0.9,
+        "ci": [
+          0.79,
+          1.02
+        ],
+        "p": 0.109,
+        "observedDeaths": 954
+      }
+    }
+  },
+  "china": {
+    "randomized": [
+      184,
+      188
+    ],
+    "reportedOverallN": 372,
+    "orrTenths": [
+      446,
+      298
+    ],
+    "orrP": 0.004,
+    "pfs": {
+      "medians": [
+        6.8,
+        6.8
+      ],
+      "hr": 0.79,
+      "ci": [
+        0.62,
+        1.01
+      ],
+      "p": 0.065,
+      "countryInteractionP": 0.427
+    }
+  },
+  "liReview": {
+    "chinaNProse": 376,
+    "chinaNTable2": 372,
+    "chinaSubgroupCellsTable2": [
+      39,
+      48,
+      285
+    ],
+    "chinaOrrProseTenths": [
+      446,
+      298
+    ],
+    "chinaOrrTable2Tenths": [
+      466,
+      298
+    ],
+    "table1Statuses": [
+      262,
+      176,
+      780
+    ],
+    "nonInferiorityEndpointProse": "OS"
+  },
+  "jebm": {
+    "designSection": "病例对照",
+    "discussionDesign": "随机对照",
+    "quitYearsMin": 10
+  }
+}
