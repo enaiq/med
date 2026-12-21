@@ -1,0 +1,73 @@
+{
+  "audited_cells": [
+    {
+      "group": "observation",
+      "time": "before",
+      "n": 50,
+      "mean": "25.45",
+      "sd": "2.47",
+      "possible_sum_window": {
+        "lower_inclusive": 1272.25,
+        "upper_exclusive": 1272.75,
+        "compatible_sums": []
+      }
+    },
+    {
+      "group": "observation",
+      "time": "after",
+      "n": 50,
+      "mean": "11.97",
+      "sd": "3.02",
+      "possible_sum_window": {
+        "lower_inclusive": 598.25,
+        "upper_exclusive": 598.75,
+        "compatible_sums": []
+      }
+    },
+    {
+      "group": "control",
+      "time": "before",
+      "n": 50,
+      "mean": "26.82",
+      "sd": "2.23",
+      "possible_sum_window": {
+        "lower_inclusive": 1340.75,
+        "upper_exclusive": 1341.25,
+        "compatible_sums": [
+          1341
+        ]
+      }
+    },
+    {
+      "group": "control",
+      "time": "after",
+      "n": 50,
+      "mean": "19.16",
+      "sd": "4.05",
+      "possible_sum_window": {
+        "lower_inclusive": 957.75,
+        "upper_exclusive": 958.25,
+        "compatible_sums": [
+          958
+        ]
+      }
+    }
+  ],
+  "compatible_common_effective_n_up_to_50": {
+    "observation_both_times": [
+      29,
+      31,
+      33,
+      38
+    ],
+    "all_four_cells": [
+      38
+    ]
+  },
+  "displayed_mean_differences": {
+    "observation_after_minus_before": -13.48,
+    "control_after_minus_before": -7.66,
+    "observation_minus_control_after": -7.19
+  },
+  "normal_endpoint_in_independent_validation": 30
+}
