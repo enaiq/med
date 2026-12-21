@@ -1,0 +1,318 @@
+{
+  "format": "public-adult-clinical-aggregate-provenance-v1",
+  "round": 211,
+  "base_commit": "104430cf0c34f168636881d370ea66e011370762cbb0ad0b7ed1bf830d8be409",
+  "base_path_count": 9474,
+  "sources": {
+    "CN": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10067377/",
+      "doi": "10.3760/cma.j.issn.0253-2727.2023.01.018",
+      "locator": "《中华血液学杂志》2023;44(1):81–86，三、1.（1）、（3）；参考文献［16］和［19］；正式 HTML 及（1）印页82"
+    },
+    "CN82": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10067377/pdf/#page=2",
+      "locator": "印页82开放索引，（1）一线治疗"
+    },
+    "A5": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30266774/",
+      "doi": "10.1182/blood-2018-07-861641",
+      "locator": "Blood 2018;132(25):2639–2642，正式公开摘要，中华［19］实际转引",
+      "access": "首次正常公开索引提供摘要；此后验证，原件及等价停止。ASH 全文提示订购，停止。"
+    },
+    "C5": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8925854/",
+      "locator": "作者会议出版摘要 T031 (0110)，Results L17–21 原始公开文本",
+      "access": "首次正常读到结果段；后来重开触发验证，停同物及等价。"
+    },
+    "E16": {
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/adcetris-h-c-2455-ii-0025-assessment-report-variation_en.pdf#page=30",
+      "locator": "EMA/CHMP/655943/2016 印页29–30，TTNT 相关正文（L1768–1770），首次事件数 Table 9"
+    },
+    "E18": {
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/adcetris-h-c-002455-ii-0048-epar-assessment-report-variation_en.pdf#page=80",
+      "locator": "EMA 正式变更审评印页80 Table 40，AETHERA Ph 3 (HL) 安全集、任一PN SMQ TEAE行"
+    },
+    "A0": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25796459/",
+      "doi": "10.1016/S0140-6736(15)60165-9",
+      "locator": "Lancet 2015;385:1853–1862，Methods/Findings 正式公开摘要"
+    },
+    "F22": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/125388s106lbl.pdf#page=39",
+      "locator": "FDA 2022 标签 §14.1 Table 13，IRF PFS 事件/随机分母"
+    },
+    "B5": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34048680/",
+      "doi": "10.1016/S2352-3026(21)00102-2",
+      "locator": "Lancet Haematol 2021;8(6):e410–e421，当前正式公开摘要 Findings，中华［16］实际转引",
+      "access": "合法公开摘要；Elsevier 同摘要再次读取发生 Internal Error，停止该入口及等价。"
+    },
+    "B0": {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1708984",
+      "doi": "10.1056/NEJMoa1708984",
+      "locator": "NEJM 2018;378:331–344，首次正常公开索引的 Results 摘要；后续直接取文失败并停止"
+    },
+    "BE": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35114159/",
+      "doi": "10.1016/S2352-3026(22)00009-6",
+      "locator": "Lancet Haematol 2022;9(2):e91，勘误公开书目；出版社正文失败已停止；勘误涉及字段待核"
+    },
+    "BJ": {
+      "url": "https://www.bjcancer.org/Hospitals/Journals/ArticleIndex/6591",
+      "locator": "北京大学肿瘤医院《全球肿瘤快讯》，2018-10-17，正文末段 L215–216；较早署明编译，五年第二次端点的传播对照"
+    }
+  },
+  "ec1": {
+    "id": "NCT01712490",
+    "labels": [
+      "A+AVD",
+      "ABVD"
+    ],
+    "randomized": [
+      664,
+      670
+    ],
+    "followup_months": 60.9,
+    "sets": {
+      "ever_pn": {
+        "num": [
+          443,
+          286
+        ],
+        "den": [
+          662,
+          659
+        ],
+        "primary_role": "同试验正式摘要曾发生PN分母/安全集分母，首报发生率独立验证",
+        "sources": [
+          "B5",
+          "B0"
+        ]
+      },
+      "improved_or_resolved": {
+        "num": [
+          375,
+          245
+        ],
+        "den": [
+          443,
+          286
+        ],
+        "sources": [
+          "B5"
+        ]
+      },
+      "ongoing": {
+        "num": [
+          127,
+          59
+        ],
+        "den": [
+          662,
+          659
+        ],
+        "sources": [
+          "B5"
+        ]
+      }
+    },
+    "chinese_incidence_display": [
+      85,
+      86
+    ],
+    "chinese_ongoing_display": [
+      19,
+      9
+    ],
+    "initial_occurrence_display": [
+      67,
+      43
+    ],
+    "five_year_pfs_display": [
+      82.2,
+      75.3
+    ],
+    "primary_erratum_status": "书目存在，原勘误内容待核；仅按可见正式摘要判定比例的统计角色",
+    "cited_cn_reference": 16
+  },
+  "aethera": {
+    "id": "NCT01100502",
+    "labels": [
+      "BV",
+      "安慰剂"
+    ],
+    "randomized": [
+      165,
+      164
+    ],
+    "safety_as_received": [
+      167,
+      160
+    ],
+    "cited_cn_reference": 19,
+    "initial_irf_pfs": {
+      "num": [
+        60,
+        75
+      ],
+      "den": [
+        165,
+        164
+      ],
+      "published_percent": [
+        36,
+        46
+      ],
+      "hr": 0.57,
+      "ci": [
+        0.4,
+        0.81
+      ],
+      "p": 0.0013,
+      "source": [
+        "A0",
+        "F22"
+      ]
+    },
+    "ema2016_first_subsequent_ttnt": {
+      "post_hoc": true,
+      "hr": 0.45,
+      "ci": [
+        0.32,
+        0.64
+      ],
+      "source": "E16",
+      "event": "随机后首次后续 HL 治疗；无此事件者按末次随访删失"
+    },
+    "five_year_second_subsequent_or_death": {
+      "published_percent": [
+        36,
+        46
+      ],
+      "hr": 0.656,
+      "ci": [
+        0.467,
+        0.922
+      ],
+      "sources": [
+        "A5",
+        "C5"
+      ],
+      "event": "至少两次后续 HL 治疗或死亡",
+      "counts_in_this_source": "仅整百分数，不等于初次PFS事件计数"
+    },
+    "five_year_pfs": {
+      "percent": [
+        59,
+        41
+      ],
+      "percent_ci": [
+        [
+          51,
+          66
+        ],
+        [
+          33,
+          49
+        ]
+      ],
+      "hr": 0.521,
+      "ci": [
+        0.379,
+        0.717
+      ],
+      "sources": [
+        "A5",
+        "C5"
+      ]
+    },
+    "broad_pn_safety": {
+      "num": [
+        112
+      ],
+      "den": [
+        167
+      ],
+      "display": [
+        67
+      ],
+      "event": "≥1周围神经病变标准化查询范围内治疗期间出现的不良事件；BV实际受治安全集",
+      "source": "E18"
+    },
+    "sensory_pn_initial": {
+      "num": [
+        94,
+        25
+      ],
+      "den": [
+        167,
+        160
+      ],
+      "display": [
+        56,
+        16
+      ],
+      "event": "周围感觉神经病变亚类，独立于广义PN",
+      "source": "A0"
+    },
+    "cn_pn_modifier": "接受对症治疗后",
+    "five_year_pn_followup": {
+      "affected_improved_or_resolved_percent": 90,
+      "affected_completely_resolved_percent": 73,
+      "sources": [
+        "A5",
+        "C5"
+      ],
+      "distinct_number_layers": true
+    }
+  },
+  "prior": {
+    "repo": [
+      {
+        "path": "reports/round-101/hd21-hodgkin-evidence/report-zh.md",
+        "sha": "2962d4ae72126c95a7be11efad52984e2287ba98901ccfce10391295bbe6fac7",
+        "coverage": "HD21、S1826 及 ECHELON‑1 的 CACA/7 年 PFS、OS 与初报 mPFS；完整正文未见本轮五年 PN 分母或同一篇中文综述问题句。"
+      },
+      {
+        "path": "reports/round-101/hd21-hodgkin-evidence/ctis-cutoff-addendum-zh.md",
+        "sha": "e588a9d4474775502783926857f1a422f295e50585b9e564a04dd1af1e9347f3",
+        "coverage": "HD21 审评截点；排除同一字段。"
+      },
+      {
+        "path": "reports/round-133/orient1-table8-addendum/report-zh.md",
+        "sha": "64096f5a12c9aad9f2c07206ac5ba290a44870cf8972500e7b6d3206b01401a9",
+        "coverage": "ORIENT‑1 表8和其他试验；排除同一字段。"
+      },
+      {
+        "path": "reports/round-163/hodgkin-pet-assignment-lineage/report-zh.md",
+        "sha": "3455ddf7e61c21d646fb65aa490f9fd650f3936734f2b80cc5d7cd9daafa2e28",
+        "coverage": "HD18/HD17 等 PET 分配与估计；排除同一字段。"
+      },
+      {
+        "path": "reports/round-192/keynote204-cpi-endpoint-lineage/report-zh.md",
+        "sha": "b12629189c65b6fdfdb859e21c048e24c1ad614a7a61b6aced904dfeb187b356",
+        "coverage": "KEYNOTE‑204 与挽救队列的 PFS/CPI 与治疗分母；排除同一字段。"
+      },
+      {
+        "path": "reports/round-203/gadolin-fl-population-and-approval-lineage/report-zh.md",
+        "sha": "4da9d6ef67664cd935ee5e7e7ee86301c0fe3b30b9acd70d883b1e0a92055c61",
+        "coverage": "GADOLIN 滤泡淋巴瘤登记/初次行政批准；排除同一字段。"
+      }
+    ],
+    "external_date_utc": "2026-12-21",
+    "identifiers": [
+      "NCT01100502",
+      "NCT01712490",
+      "10.3760/cma.j.issn.0253-2727.2023.01.018",
+      "10.1182/blood-2018-07-861641",
+      "10.1016/S2352-3026(21)00102-2"
+    ],
+    "scope": "期刊更正入口、PubMed、PubPeer、Blacklight、Metascience Observatory、Retraction Watch 的限量公开搜索索引；内库读取近邻正文并核具体字段。",
+    "known": [
+      "正式 ECHELON‑1 五年刊物勘误索引 PMID35114159（范围未取）。",
+      "北肿2018年同一Blood原文传播已经明示第二次；不作为本轮首发端点。",
+      "R101已经涉及该 ECHELON‑1 母试验的 mPFS/七年终点并记既有mPFS质疑；本轮不同发表和统计角色。"
+    ],
+    "new_claim_limit": "所回公开结果未见同一中文句与原始成对分母、同一实际参考条目的完整核对。Blacklight全库下载路径早前已停，本轮没有全库覆盖，不作未发表原创保证。"
+  }
+}
