@@ -1,0 +1,27 @@
+{
+  "date_utc": "2026-12-21",
+  "fixed_repository": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "sha": "41a37eab50afd6b8416a905d6c530657a813d12e6e568728d366e3af233c66fc",
+    "tree_entries": 11188,
+    "truncated": false,
+    "read_report_paths": [
+      "reports/round-238/gastric-plexiform-fibromyxoma-site-and-citation-audit/report-zh.md",
+      "reports/round-241/gastric-inflammatory-fibroid-polyp-citation-and-cohort-audit/report-zh.md",
+      "reports/round-251/gastric-calcifying-fibrous-shadowing-and-reference-audit/report-zh.md",
+      "reports/round-252/adult-duodenal-brunner-bulb-denominator-audit/report-zh.md",
+      "reports/round-253/adult-duodenal-adenocarcinoma-anatomy-phenotype-table-audit/report-zh.md"
+    ],
+    "screened": "pylor|brunner|gastric-.*(fibro|fundic|adenoma|polyp)|foveol|oblong|gastric-adenocar; old cohorts were Brunner, duodenal adenocarcinoma, CFT, IFP and plexiform fibromyxoma."
+  },
+  "search": {
+    "queries": [
+      "\"10.1186/s12876-025-04110-8\" (site:pubpeer.com OR site:retractionwatch.com OR site:evidenceguide.org OR site:metascience-observatory.org) erratum OR correction OR blacklight",
+      "\"10.1186/s12876-025-04110-8\" \"51.2\" (misquoted OR incorrect OR discrepancy OR 修正 OR erratum OR correction OR 高级别 OR 잘못)",
+      "\"10.1186/s12876-025-04110-8\" correction erratum PubPeer Blacklight Evidence Guide \"51.2%\""
+    ],
+    "scope": "ordinary public index, excluding frozen access paths and Blacklight CSV",
+    "finding": "Visible exact-source matches include the Korean study group's dated re-expression of the original rate and the older papers. No matching earlier identification of the 51.2% HGD versus associated-carcinoma distinction in this Hou source chain in the queried result windows. This is not a comprehensive originality guarantee."
+  }
+}
