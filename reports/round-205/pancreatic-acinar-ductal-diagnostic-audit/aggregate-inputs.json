@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "yu_2026": {
+    "doi": "10.1007/s00261-026-05617-8",
+    "patients": {
+      "PACC": 17,
+      "PDAC": 62
+    },
+    "precision_percent_places": 1,
+    "printed_percent": {
+      "sensitivity": "94.1",
+      "specificity": "88.7",
+      "accuracy": "89.9",
+      "PPV": "69.5",
+      "NPV": "98.2"
+    },
+    "reported_model_AUC": "0.968"
+  },
+  "wang_2016": {
+    "doi": "10.2147/OTT.S99562",
+    "groups": {
+      "PACC_abstract_patients": 9,
+      "PACC_results_cases": 14,
+      "PDAC": 34
+    },
+    "PACC_results_age_range_years": [
+      28,
+      78
+    ],
+    "log_ratio_portal_group_summary": {
+      "PACC": {
+        "mean": "-0.076",
+        "sd": "0.102"
+      },
+      "PDAC": {
+        "mean": "0.096",
+        "sd": "0.134"
+      },
+      "printed_P": ">0.05",
+      "printed_test": "independent-samples t-test"
+    },
+    "biliary_y_n": {
+      "PACC": [
+        2,
+        12
+      ],
+      "PDAC": [
+        16,
+        18
+      ],
+      "table_printed_P": "<0.05",
+      "table_test": "Chi-square test with correction",
+      "results_text_test": "Fisher's exact probability test",
+      "results_text_P": "<0.05"
+    },
+    "comparison_control_pancreatic_duct_y_n": {
+      "PACC": [
+        1,
+        13
+      ],
+      "PDAC": [
+        29,
+        5
+      ],
+      "table_and_results_test": "Fisher exact"
+    }
+  },
+  "xu_2024": {
+    "doi": "10.13362/j.jpmed.202401005",
+    "location_of_record": "Journal issue public author abstract",
+    "PACC_images": 5,
+    "PDAC_images": 12,
+    "texture_features_reported": 8,
+    "Z_bounds": [
+      "2.015",
+      "2.530"
+    ],
+    "reported_P": "<0.05"
+  }
+}
