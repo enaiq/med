@@ -266,5 +266,6 @@
 - [第二百六十四轮核查报告与证据索引](reports/round-264/overview-zh.md)
 - [第二百六十五轮核查报告与证据索引](reports/round-265/overview-zh.md)
 - [第二百六十六轮核查报告与证据索引](reports/round-266/overview-zh.md)
+- [第二百六十七轮核查报告与证据索引](reports/round-267/overview-zh.md)
 
 报告以已核实的问题或筛查结果开头；每项附原始出处和仓库内的复核入口。证据边界与说明统一放在各报告末尾。
