@@ -1,0 +1,156 @@
+{
+  "audit": "BELIEF subtype and denominator lineage",
+  "trial": {
+    "name": "BELIEF / CLN-19",
+    "registration": "NCT00865969",
+    "doi": "10.1200/JCO.2014.59.2782",
+    "minimum_age_years": 18
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "正式中文期刊",
+      "title": "治疗复发或难控型外周T细胞淋巴瘤新药——贝林司他",
+      "citation": "医药导报 2016;35(5):551–554",
+      "doi": "10.3870/j.issn.1004-0781.2016.05.034",
+      "url": "https://www.yydbzz.com/article/2016/1004-0781/1004-0781-35-5-551.shtml",
+      "locators": {
+        "section_5": "L79–82；末段含129、120、31、23.4%、45.5%及8.4个月定义",
+        "cited_item_9": "L130；FDA NDA 206256 临床药理与生物药剂审查，2014"
+      }
+    },
+    {
+      "id": "S2",
+      "kind": "作者原刊",
+      "citation": "O’Connor et al. J Clin Oncol. 2015;33(23):2492–2499",
+      "doi": "10.1200/JCO.2014.59.2782",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5087312/",
+      "locators": {
+        "adults": "Patients，L209",
+        "baseline_subtypes": "表1 L214、L235–240",
+        "analysis_set_and_total_ORR": "摘要、疗效表2 L315–320",
+        "AITL_ORR": "结果段 L353，n=22、45.5%",
+        "DOR_versions": "L313–314、L329、表2脚注L345"
+      }
+    },
+    {
+      "id": "S3",
+      "kind": "中文实际所引FDA临床药理与生物药剂审查",
+      "application": "NDA 206256",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/206256Orig1s000ClinPharmR.pdf#page=10",
+      "locator": "PDF页10 §2.2.2 Efficacy Endpoint及表3，IRC总缓解31／120；作为[9]书目身份"
+    },
+    {
+      "id": "S4",
+      "kind": "FDA另件统计审查，独立对读",
+      "application": "NDA 206256",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/206256Orig1s000StatR.pdf#page=15",
+      "locator": "PDF页15 §4 表7 IRC ORR，L382–387 中央病理分型逐行人数；全表列标题与逐行分母相区分"
+    },
+    {
+      "id": "S5",
+      "kind": "2023-11-16 FDA与申请方联合顾问会合册",
+      "application": "NDA 022468、NDA 206256",
+      "locators": {
+        "fda_intro": {
+          "url": "https://www.fda.gov/media/173781/download#page=8",
+          "where": "印8页 §5 INTRODUCTION，The FDA’s Position，L342、L346–347"
+        },
+        "sponsor_tables": {
+          "url": "https://www.fda.gov/media/173781/download#page=22",
+          "where": "§7.21 申请方表3（PROPEL N=109；L714）及表4（BELIEF N=120；L748–759）"
+        },
+        "fda_definition": {
+          "url": "https://www.fda.gov/media/173781/download#page=22",
+          "where": "§7.21 The FDA’s Position，L763–767，IWG 13.6与含死亡的SAP 8.4各自定义"
+        }
+      }
+    }
+  ],
+  "data": {
+    "china": {
+      "oral_subtype_label": "ALK-1阴性间变性大细胞淋巴瘤",
+      "orr_percent_assigned_to_alk_negative": 45.5,
+      "ptcl_nos_percent": 23.4,
+      "all_evaluable": 120,
+      "overall_responders": 31,
+      "death_inclusive_dor_months": 8.4
+    },
+    "n_129_enrolled_n_120_evaluable": {
+      "enrolled": 129,
+      "evaluable": 120,
+      "responded": 31,
+      "orr_percent": 25.8
+    },
+    "fda_ircs_by_central_pathology": {
+      "PTCL_NOS": {
+        "r": 18,
+        "n": 77,
+        "printed_pct": 23.4
+      },
+      "AITL": {
+        "r": 10,
+        "n": 22,
+        "printed_pct": 45.5
+      },
+      "ALK_neg_ALCL": {
+        "r": 2,
+        "n": 13,
+        "printed_pct": 15.4
+      },
+      "ALK_pos_ALCL": {
+        "r": 0,
+        "n": 2,
+        "printed_pct": 0
+      },
+      "Other": {
+        "r": 1,
+        "n": 6
+      }
+    },
+    "odac_fda_introduction": {
+      "PROPEL": 109,
+      "BELIEF": 109
+    },
+    "odac_sponsor_efficacy_tables": {
+      "PROPEL": 109,
+      "BELIEF": 120
+    },
+    "dor_versions": {
+      "iwg": 13.6,
+      "event_includes_death": 8.4,
+      "ci_both": [
+        4.5,
+        29.4
+      ]
+    }
+  },
+  "duplicate_checks": {
+    "branch": "review/med-audits",
+    "fixed_commit": "9f0776bf82760c4e9de09c78e499ef7533998c072e75f6eaf2a56725244547de",
+    "tree_entries": 11304,
+    "truncated": false,
+    "matched_mother_paths": [],
+    "path_naming_checked": [
+      "BELIEF",
+      "belinostat",
+      "00865969"
+    ],
+    "actual_adjacent_reads": [
+      "reports/round-109/alcl-pathology-lineage/report-zh.md",
+      "reports/round-199/cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md",
+      "reports/round-212/echelon2-subgroups-and-regulatory-scope/report-zh.md",
+      "reports/round-241/alcanza-population-threshold-and-denominator-lineage/report-zh.md",
+      "reports/round-241/alcanza-population-threshold-and-denominator-lineage/sources.md",
+      "reports/round-256/mavoric-safety-denominator-and-approval-scope/report-zh.md",
+      "reports/round-65/ctcl-provenance/report-zh.md"
+    ],
+    "external_search": [
+      "10.1200/JCO.2014.59.2782 BELIEF corrigendum erratum correction PubPeer Retraction Watch Blacklight",
+      "10.3870/j.issn.1004-0781.2016.05.034 更正 勘误 PubPeer",
+      "贝林司他 ALK-1阴性间变性大细胞淋巴瘤45.5%",
+      "belinostat 109 patients 173781 FDA correction BELIEF"
+    ],
+    "bounded_outcome": "原刊、统计审查和合册提供正反读数。所列公开查询范围内，未定位针对中文该亚型移位或合册该人数句的既有勘误；Blacklight限公开索引。"
+  }
+}

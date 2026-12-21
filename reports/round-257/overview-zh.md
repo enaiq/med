@@ -1,0 +1,13 @@
+# 第二百五十七轮论文证据核查
+
+## 已核实问题与复验结果
+
+| 专题 | 主要事实 |
+| --- | --- |
+| [成人低级别嗜酸性肾肿瘤](adult-renal-lot-cohort-and-mean-age-audit/report-zh.md) | 同篇原刊结果列19人、均龄66.3岁，讨论列17人、67.5岁；20是肿瘤数。 |
+| [安徽成人 BADS](adult-chinese-bads-aggregation-and-denominator-audit/report-zh.md) | 85人按自身中位数分组，刊48人严格低于中位数，普通样本至多42人；分表检验另有分母差异。 |
+| [BELIEF 亚型与人群](belief-subtype-and-denominator-lineage/report-zh.md) | 中文原刊将45.5%列给ALK阴性ALCL；试验原刊及FDA表列给AITL（10/22）。 |
+
+## 证据边界
+
+各专题页列出原刊、补件、数据存档及复算入口。核查结论适用于报告界定的材料与分析口径，不能据此推断研究者意图。
