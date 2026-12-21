@@ -1,0 +1,57 @@
+{
+  "date_utc": "2026-12-21",
+  "repository": "enaiq/med",
+  "branch": "review/med-audits",
+  "pin": "ab5f55606094787b1ac7971ea009f7f1be989f16a7f0e2c855144d75fbb72174",
+  "recursive_paths": 8917,
+  "truncated": false,
+  "precise_path_checks": [
+    "parathyroid",
+    "hyperparathy",
+    "papillary-thyroid"
+  ],
+  "exact_articles": [
+    "10.1111/cen.13055",
+    "10.3760/cma.j.cn112139-20260531-00236",
+    "10.1007/s12094-024-03787-9"
+  ],
+  "checked_old": [
+    {
+      "path": "reports/round-125/parathyroid-survival-evidence/report-zh.md",
+      "reason": "Prior same-disease audit read in full: Wang Jilin literature pool 234, Tao Zhengzhou 59 and SEER 342, Chen PUMCH nodal/outcomes and consensus. Those exact findings are excluded; none of the three current article DOIs were in the older report."
+    },
+    {
+      "path": "reports/round-125/parathyroid-survival-evidence/sources.json",
+      "reason": "Rechecked previous original article DOIs and source fields; Tao 2021 issue route specifically stopped after access failure."
+    },
+    {
+      "path": "reports/round-159/parathyroid-localization-evidence/report-zh.md",
+      "reason": "Previous parathyroid radioisotope/CT localization, not these malignant recurrence and survival endpoints."
+    }
+  ],
+  "external": [
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "terms": [
+        "cen.13055",
+        "20260531-00236"
+      ],
+      "outcome": "Exact visible-page strings had no matches."
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "terms": [
+        "cen.13055"
+      ],
+      "outcome": "Exact visible-page string not found."
+    },
+    {
+      "patterns": [
+        "exact DOI domain-limited prior-publication checks (PubPeer, Retraction Watch, Evidence Guide)",
+        "10.1111/cen.13055 1.496 correction erratum",
+        "20260531-00236 勘误/更正 4.7%"
+      ],
+      "outcome": "Visible results did not show a prior notice about the audited fields. The search is bounded and does not establish a universal novelty claim."
+    }
+  ]
+}
