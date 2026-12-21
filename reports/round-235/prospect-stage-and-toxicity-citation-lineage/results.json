@@ -1,0 +1,54 @@
+{
+  "stage": {
+    "witness": {
+      "t": 1,
+      "n": "N1"
+    },
+    "witnessAcceptedByPrintedT1to3N1": true,
+    "witnessAcceptedByPrimaryEligibility": false,
+    "controlEchoesPrimaryEligibility": true
+  },
+  "toxicity": {
+    "diffs": [
+      {
+        "window": "neoadjuvant",
+        "diffExperimentMinusControlPercentagePoints": 18.2,
+        "oneDecimalRoundingClosure": [
+          18.1,
+          18.3
+        ]
+      },
+      {
+        "window": "postoperative among those who received any adjuvant therapy",
+        "diffExperimentMinusControlPercentagePoints": -7,
+        "oneDecimalRoundingClosure": [
+          -7.1,
+          -6.9
+        ]
+      }
+    ],
+    "oppositeDirectionsEvenAtOneDecimalLimits": true
+  },
+  "randomization": {
+    "randomizedTotal": 1194,
+    "startedTotal": 1128,
+    "gapByArm": [
+      12,
+      54
+    ],
+    "gapTotal": 66,
+    "printedCountsAreStartedPrimaryPerProtocol": true,
+    "printedCountsAreRandomized": false
+  },
+  "timeToEvent": {
+    "dfsConfidenceUpperMinusNoninferiorityMargin": -0.15,
+    "wholeDeathEstimate": 1.04,
+    "supplementAndTranslationDeathLabelMatchesDfsHR": true,
+    "supplementAndTranslationDeathLabelMatchesOsHR": false,
+    "controlDfsMatches": true
+  },
+  "positiveControls": {
+    "startedGroupSumMatchesWeng": true,
+    "noProtocolCountMatches": true
+  }
+}
