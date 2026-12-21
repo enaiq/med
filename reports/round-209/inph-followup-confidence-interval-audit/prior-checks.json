@@ -1,0 +1,65 @@
+{
+  "checked_utc": "2026-12-21",
+  "reference_repo": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "1b792645df72642ef9639cac3b01ef56d18496fab21fcc77ad965b4bb5442e69",
+    "tree_n": 9392,
+    "truncated": false,
+    "method": "固定树主题检索iNPH、hydrocephalus、shunt等并实读所列近邻；GitHub代码搜索本DOI返回0但incomplete_results=true，仅辅助。",
+    "prior_paths": [
+      {
+        "path": "reports/round-132/inph-roc-orientation/report-zh.md",
+        "sha": "96face9b4171a6b1aeb5277c24ca965ac09edd37803b0f9a35b978affcaa47b5",
+        "scope_difference": "黄文22例/26对照的影像诊断、量表和工作点，另华东医院诊断人群；非重庆44人。",
+        "exact_doi_seen": false
+      },
+      {
+        "path": "reports/round-135/inph-tap-shunt-denominators/report-zh.md",
+        "sha": "dcadf9871b8dc11194f0af2cd9e94e4c322639c39d5816c08cd0636691391df2",
+        "scope_difference": "福建叶32人及方55人，并有欧日对照和文献沿革；正式原件不同，旧稿未覆盖重庆44人、44/31/25及三个端点九对区间。",
+        "exact_doi_seen": false
+      },
+      {
+        "path": "reports/round-177/parkinson-freezing-gait-and-fall-validation/report-zh.md",
+        "sha": "1ee0f928d8739d09c057f693dc70dc7fb7afd21205f4b93bcd89b9dba6dc425b",
+        "scope_difference": "帕金森病冻结步态和首次跌倒；症状主题邻近，疾病与验证时钟独立。",
+        "exact_doi_seen": false
+      },
+      {
+        "path": "reports/round-22/inph-prevalence-census/report-zh.md",
+        "sha": "baf5b3c62f491e1af4695b70eb2687bcf0262a5e370a45109b04ebf4d0838d4d",
+        "scope_difference": "上海 ≥60岁横断患病率、人口外推及共识转述，非西南医院44例治疗后随访。",
+        "exact_doi_seen": false
+      },
+      {
+        "path": "reports/round-57/inph-provenance/report-zh.md",
+        "sha": "a933cc3bf8bd3f391edc66fb64ebf2948671b03ce7afa4d6040af6883899484f",
+        "scope_difference": "孔等37例MRI及另篇组学表；与重庆44人的功能随访不同；本案仅公开临床聚合。",
+        "exact_doi_seen": false
+      }
+    ]
+  },
+  "public_prior_checks": [
+    {
+      "source": "Blacklight公开列表",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "check": "查02895-9，返回页面匹配0。"
+    },
+    {
+      "source": "Metascience Observatory公开Findings",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "check": "查02895-9，返回页面匹配0。"
+    },
+    {
+      "source": "公开可见索引",
+      "domains": [
+        "pubpeer.com",
+        "retractionwatch.com",
+        "evidence.guide"
+      ],
+      "check": "按确切DOI和题名，以及重复区间23.10/64.90与correction/erratum等检索；当次可见范围未定位对同一差异的既有揭示。"
+    }
+  ],
+  "limits": "只审正式原刊的公开年龄、随访分母及临床结局参数；单独表2访问失败及等价路径保持停止，其余不同机构候选未入证。"
+}
