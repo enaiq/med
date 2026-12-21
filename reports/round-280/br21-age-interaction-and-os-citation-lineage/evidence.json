@@ -1,0 +1,184 @@
+{
+  "title": "BR.21：年龄交互、总生存分组与引文身份",
+  "trial": {
+    "id": "NCT00036647",
+    "phase": 3,
+    "arms_AB": [
+      "厄洛替尼",
+      "安慰剂"
+    ],
+    "minimum_age_years": 18
+  },
+  "sources": {
+    "csco": {
+      "url": "https://www.csco.org.cn/cn/ncontent.aspx?oid=6723",
+      "date": "2015-10-23",
+      "vehicle": "中国临床肿瘤学会授权刊载节选",
+      "host_title": "老年晚期肺癌患者靶向药物治疗选择",
+      "journal_source_title": "老年晚期肺癌患者药物治疗的选择",
+      "journal_source_bibliography_url": "https://med.tongji.edu.cn/info/1408/8178.htm",
+      "journal_source_bibliography": "中华肿瘤杂志 2015;37(10):721–724",
+      "location": "L102–106 出版说明；L124–126「2．厄洛替尼」",
+      "same_paragraph_all_trial_control": {
+        "n": 731,
+        "os_median_months_AB": [
+          6.7,
+          4.7
+        ],
+        "reference_marker": 28
+      },
+      "age_comparison": {
+        "named_reference_author": "Wheatley–Price",
+        "named_reference_marker": 30,
+        "as_printed_older_age_operator": ">",
+        "age_cutoff": 70,
+        "as_printed_pfs_p": 0.77,
+        "as_printed_os_p": 0.31,
+        "description": "连在口服厄洛替尼的老年与年轻患者生存相似表述"
+      }
+    },
+    "age": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18467727/",
+      "official_publisher_abstract": "https://ascopubs.org/doi/abs/10.1200/JCO.2007.15.2280",
+      "doi": "10.1200/JCO.2007.15.2280",
+      "bibliography": "Wheatley-Price 等. J Clin Oncol 2008;26(14):2350–2357",
+      "location": "正式摘要 Patients and Methods、Results（首次实际可见）",
+      "older_age_operator": ">=",
+      "younger_age_operator": "<",
+      "age_cutoff": 70,
+      "older_n_AB": [
+        112,
+        51
+      ],
+      "younger_n_AB": [
+        376,
+        192
+      ],
+      "older_n": 163,
+      "younger_n": 568,
+      "interaction_p": {
+        "PFS": 0.77,
+        "OS": 0.31
+      },
+      "test_role": "年龄×随机治疗效应交互"
+    },
+    "nci": {
+      "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+      "vehicle": "NCI PDQ 专业版",
+      "viewed_date_utc": "2026-12-21",
+      "location": "Erlotinib，Evidence L2641–2643；书目 [14] L3021",
+      "n": 731,
+      "prior_pattern_labels": [
+        "既往两种化疗方案",
+        "既往含铂化疗"
+      ],
+      "prior_pattern_percent": [
+        49,
+        93
+      ],
+      "os_medians_as_printed": [
+        6.7,
+        4.7
+      ],
+      "as_printed_os_group_role": "既往治疗特征",
+      "hr": 0.7,
+      "p_as_printed": "<.001",
+      "actual_reference_number": 14,
+      "actual_reference_doi": "10.1056/NEJMoa050753",
+      "reference_pair": {
+        "location": "Erlotinib 证据段 L2640、书目 L3021–3022",
+        "as_printed_trials": 2,
+        "refs": [
+          14,
+          15
+        ],
+        "unique_br21_trials_in_listed_pair": 1,
+        "trial_identifiers": [
+          "NCT00036647",
+          "NCT00036647"
+        ]
+      }
+    },
+    "primary": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16014882/",
+      "doi": "10.1056/NEJMoa050753",
+      "bibliography": "Shepherd 等. N Engl J Med 2005;353:123–132",
+      "location": "作者公开摘要，Methods／Results，母试验两臂与既往特征",
+      "n": 731,
+      "prior_pattern_percent": [
+        49,
+        93
+      ],
+      "os_median_months_AB": [
+        6.7,
+        4.7
+      ],
+      "os_med_group_role": "随机两臂",
+      "os_HR": 0.7
+    },
+    "count_control": {
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530191_4291016F3031_1_02#page=5",
+      "location": "日本 PMDA，§17.1.6 BR.21 表的 OS 中位数组分母",
+      "randomized_AB": [
+        488,
+        243
+      ]
+    },
+    "reg": {
+      "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=297&isClinicalTrial=True",
+      "location": "正式 ANZCTR 的 BR.21 交叉登记和 Eligibility，最低年龄 18 岁",
+      "nct": "NCT00036647",
+      "eligibility_age_min_years": 18
+    },
+    "qol": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2006.05.8073",
+      "doi": "10.1200/JCO.2006.05.8073",
+      "publication_role": "BR.21 生活质量分析",
+      "citation_marker_in_pdq": 15,
+      "mother_trial": "NCT00036647",
+      "location": "Bezjak 等，正式原刊题名及摘要（先得正常所见），NCI 书目 L3022"
+    }
+  },
+  "calculated": {
+    "older": 163,
+    "younger": 568,
+    "randomized_AB": [
+      488,
+      243
+    ],
+    "randomized_total": 731,
+    "os_median_difference_months": 2
+  },
+  "prior_check": {
+    "fixed_tree": "https://github.com/enaiq/med/tree/00a56dadd3fd508f4690b7b3809cccf598f3ae3a7c4bccfd838e25c398fef3e4",
+    "n_paths": 12166,
+    "truncated": false,
+    "checked_reports": [
+      "reports/round-138/nsclc-adjuvant-chemotherapy-provenance/report-zh.md",
+      "reports/round-142/sachi-savannah-met-biomarker-lineage/report-zh.md",
+      "reports/round-206/gemstone302-age-denominator-and-histology-cuts/report-zh.md",
+      "reports/round-208/impower110-treatment-label-and-age-population/report-zh.md",
+      "reports/round-211/squire-control-endpoint-and-approval-audit/report-zh.md",
+      "reports/round-214/paramount-and-jmen-time-origin-audit/report-zh.md",
+      "reports/round-219/checkmate017-comparator-and-os-source-lineage/report-zh.md",
+      "reports/round-223/poseidon-independent-citation-addendum/report-zh.md",
+      "reports/round-226/ipass-endpoint-and-china-denominator-lineage/report-zh.md",
+      "reports/round-245/lux-lung7-pfs-ttf-and-survival-interval-lineage/report-zh.md",
+      "reports/round-247/ifct-0501-overall-survival-time-unit-and-age-lineage/report-zh.md",
+      "reports/round-247/miles-randomization-and-age-citation-lineage/report-zh.md",
+      "reports/round-252/orient11-randomized-count-and-endpoint-lineage/report-zh.md",
+      "reports/round-256/saturn-enrollment-geography-and-asian-subgroup-audit/report-zh.md",
+      "reports/round-258/nej009-hierarchical-os-and-pfs-print-lineage/report-zh.md",
+      "reports/round-266/lux-lung8-safety-count-and-pfs-estimand-lineage/report-zh.md",
+      "reports/round-278/calgb30610-os-attribution-and-qol-timepoint/report-zh.md",
+      "reports/round-279/jmdb-histology-scope-and-citation-lineage/report-zh.md"
+    ],
+    "public_queries": [
+      "\"NCT00036647\" OR \"NEJMoa050753\" (site:pubpeer.com OR site:retractionwatch.com OR site:blacklight.metascience.com OR \"Metascience Observatory\" OR \"Evidence Guide\") correction",
+      "\"OS was 6.7 months among those\" \"4.7\" \"PDQ\" erratum corrected BR.21",
+      "\"Wheatley-Price\" \"老年患者\" \"0.77\" \"0.31\" 厄洛替尼 BR.21 中国医学期刊"
+    ],
+    "age_public_predecessor": "OncLive 2010 的独立报道已经以 ≥70 并把 .77/.31 标为交互，见 https://www.onclive.com/view/reports_clinical_trials_jul2008 。其角色为既刊正确转述。",
+    "access_boundary": "NEJM 首报全文报错，旧版 NLM PDQ 以及年龄原摘的后续入口显示人机验证；停止对应全文、版本或入口及等价，仅用拒前正式获见的摘要/刊载字段、独立公开原件。"
+  }
+}
