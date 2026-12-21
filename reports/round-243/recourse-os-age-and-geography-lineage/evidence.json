@@ -1,0 +1,228 @@
+{
+  "round": 243,
+  "fixed_repository": {
+    "review_commit": "d00c3e09579ef253c55dfaabc37666c7c5e374b41005ae2dc58de3a6f7025628",
+    "tree_entries": 10758,
+    "truncated": false,
+    "read_related_reports": [
+      "R219 TAGS",
+      "R242 CONCUR",
+      "R163 FRESCO and FRESCO-2",
+      "R194 adjuvant colon bevacizumab",
+      "R195 TRIBE and TRIBE2",
+      "R201 MOUNTAINEER",
+      "R205 AVEX",
+      "R209 PACCE"
+    ]
+  },
+  "trial": {
+    "name": "RECOURSE",
+    "nct": "NCT01607957",
+    "protocol": "TPU-TAS-102-301",
+    "adult_ages_actual_per_fda": [
+      [
+        27,
+        82
+      ],
+      [
+        27,
+        82
+      ]
+    ],
+    "arms": [
+      "TAS-102",
+      "placebo"
+    ],
+    "randomized_itt_by_arm": [
+      534,
+      266
+    ],
+    "randomized_total": 800,
+    "endpoint": "overall survival"
+  },
+  "sources": [
+    {
+      "id": "CN_SUBMISSION",
+      "type": "2023 company submission public version hosted by NHSA; statement of submitter",
+      "url": "https://www.nhsa.gov.cn/attach/Ypsn2023/YPSW202300310/YPSW202300310-W1.pdf#page=4",
+      "date": "2023-07-14",
+      "title": "曲氟尿苷替匹嘧啶片：申报材料（公示版）",
+      "locators": [
+        "二、有效性信息 → 试验类型1 → 对主要临床结局指标改善情况; L107",
+        "same document repeated table formatting → 对主要临床结局指标改善情况; L146"
+      ]
+    },
+    {
+      "id": "MAYER",
+      "type": "original published author abstract visible at NLM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25970050/",
+      "doi": "10.1056/NEJMoa1414325",
+      "publication": "NEJM 2015;372:1909–1919",
+      "location": "Abstract Methods and Results (L169–170), NCT01607957 in Conclusions"
+    },
+    {
+      "id": "FDA_OS",
+      "type": "FDA NDA 207981 original Clinical Pharmacology and Biopharmaceutics Review",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/207981Orig1s000ClinPharmR.pdf#page=15",
+      "location": "Clinical efficacy section, Table 4; RECOURSE ITT comparison, stratified log-rank"
+    },
+    {
+      "id": "FDA_BASELINE",
+      "type": "FDA NDA 207981 original Clinical Review",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/207981Orig1s000MedR.pdf#page=47",
+      "location": "Table 12 and preceding text L1291, L1295–1315; participating country/region paragraph L646"
+    },
+    {
+      "id": "CN_PATH",
+      "type": "Chinese institutional specialist-news platform, not original peer-reviewed clinical publication",
+      "url": "https://qhs.chinapathology.cn/Item/5096.aspx",
+      "location": "RECOURSE试验III期 article 5096, Results L105–108"
+    },
+    {
+      "id": "GAO_SAGE",
+      "type": "Chinese authors' peer-reviewed systematic review in an international journal",
+      "url": "https://journals.sagepub.com/doi/10.1177/1533033820943241",
+      "doi": "10.1177/1533033820943241",
+      "publication": "Technology in Cancer Research & Treatment 2020;19",
+      "location": "Table 1 Country, Mayer et al. [18] L87; Table 2 Age (mean), both arm rows L102–103"
+    },
+    {
+      "id": "CSCO_CONTROL",
+      "type": "domestic professional society conference/news communication, positive control",
+      "url": "https://www.csco.org.cn/cn/ncontent.aspx?oid=6611",
+      "location": "RECOURSE 800, 534/266 and median age 63 in same paragraph L109"
+    }
+  ],
+  "fields": {
+    "submission_occurrences": [
+      {
+        "locator": "L107",
+        "os_months": [
+          "7.1",
+          "5.3"
+        ],
+        "hr": "0.76",
+        "ci95": [
+          "0.58",
+          "0.81"
+        ],
+        "p_bound": "<0.001"
+      },
+      {
+        "locator": "L146",
+        "os_months": [
+          "7.1",
+          "5.3"
+        ],
+        "hr": "0.76",
+        "ci95": [
+          "0.58",
+          "0.81"
+        ],
+        "p_bound": "<0.001"
+      }
+    ],
+    "mother_os": {
+      "os_months": [
+        "7.1",
+        "5.3"
+      ],
+      "hr": "0.68",
+      "ci95": [
+        "0.58",
+        "0.81"
+      ],
+      "p_bound": "<0.001"
+    },
+    "fda_os": {
+      "os_months": [
+        "7.1",
+        "5.3"
+      ],
+      "hr": "0.68",
+      "ci95": [
+        "0.58",
+        "0.81"
+      ],
+      "p_bound_two_sided": "<0.0001"
+    },
+    "fda_age": {
+      "n": [
+        534,
+        266
+      ],
+      "median": [
+        63,
+        63
+      ],
+      "mean_display": [
+        62,
+        62
+      ],
+      "sd": [
+        10,
+        11
+      ]
+    },
+    "pathology_age": {
+      "n": [
+        534,
+        266
+      ],
+      "quantity_label": "平均年龄",
+      "printed": "63.0"
+    },
+    "sage_age": {
+      "n": [
+        534,
+        266
+      ],
+      "quantity_label": "Age (mean)",
+      "printed": [
+        63,
+        63
+      ]
+    },
+    "fda_geography": {
+      "printed_strata": {
+        "Region 1 (Japan)": [
+          178,
+          88
+        ],
+        "Region 2 (U.S./Europe)": [
+          356,
+          178
+        ]
+      },
+      "separate_fda_participating_regions": [
+        "Japan",
+        "United States",
+        "Europe",
+        "Australia"
+      ]
+    },
+    "sage_geography": {
+      "actual_citation": "Mayer et al. [18]",
+      "trial": "RECOURSE",
+      "printed_country": "Japan",
+      "n": 800
+    }
+  },
+  "prior_scope": {
+    "terms": [
+      "RECOURSE",
+      "NCT01607957",
+      "10.1056/NEJMoa1414325",
+      "10.1177/1533033820943241",
+      "YPSW202300310",
+      "0.76 7.1 5.3",
+      "平均年龄63.0",
+      "correction",
+      "勘误",
+      "PubPeer",
+      "Academic Audit",
+      "Retraction Watch"
+    ],
+    "coverage": "bounded public index checks; restricted original/equivalent entries and Blacklight CSV excluded"
+  }
+}

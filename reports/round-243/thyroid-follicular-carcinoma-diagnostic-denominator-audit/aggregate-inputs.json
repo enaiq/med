@@ -1,0 +1,176 @@
+{
+  "schema": "R243 public aggregate counts only",
+  "zhang": {
+    "criteria_adults_over_18": true,
+    "total_people": 163,
+    "internal_people": 125,
+    "external_people": 38,
+    "metrics_order": "sensitivity, specificity, accuracy in percentage points (ordinary fixed-set rates)",
+    "internal": {
+      "image_pathology": [
+        27,
+        57
+      ],
+      "person_pathology": [
+        9,
+        17
+      ],
+      "prose_quad": [
+        20,
+        7,
+        54,
+        3
+      ],
+      "prose_FPR": "5.26",
+      "table_rates": [
+        "74.1",
+        "94.7",
+        "88.1"
+      ],
+      "table_AUC": ".938"
+    },
+    "external": {
+      "image_pathology": [
+        29,
+        78
+      ],
+      "person_pathology": [
+        10,
+        28
+      ],
+      "prose_quad": [
+        25,
+        14,
+        64,
+        4
+      ],
+      "prose_FNR": "13.79",
+      "table_rates": [
+        "86.2",
+        "82.1",
+        "83.2"
+      ],
+      "table_AUC": ".913",
+      "baseline_prose_FNR": "24.14",
+      "baseline_table_rates": [
+        "75.9",
+        "80.8",
+        "79.4"
+      ],
+      "person_prose_rates": [
+        "0.900",
+        "0.786",
+        "0.816"
+      ],
+      "person_AUC": ".932"
+    },
+    "quad_order": "TP,FN,TN,FP"
+  },
+  "yang": {
+    "centers": 3,
+    "patients": [
+      179,
+      46
+    ],
+    "nodules": [
+      205,
+      46
+    ],
+    "pathology_column_order": "FTA,FTC",
+    "margin_labels": [
+      "irregular",
+      "regular"
+    ],
+    "margin_pathology": [
+      [
+        10,
+        13
+      ],
+      [
+        195,
+        33
+      ]
+    ],
+    "published_margin_totals": [
+      208,
+      43
+    ],
+    "published_margin_total_percent": [
+      "82.87",
+      "17.13"
+    ],
+    "published_margin_rate_percent": [
+      "6.25",
+      "76.74"
+    ],
+    "published_margin_prose_rate_percent": [
+      "76.74",
+      "6.25"
+    ],
+    "solid": {
+      "counts": [
+        70,
+        41
+      ],
+      "published_total": 111,
+      "published_malignancy_percent": "36.94"
+    },
+    "reference_number": 14,
+    "reference_prose_total": 45,
+    "reference_prose_each_n": 1,
+    "reference_prose_each_percent": "16"
+  },
+  "castellana": {
+    "age_range_years": [
+      12,
+      85
+    ],
+    "subtype_denominators": [
+      30,
+      9,
+      6
+    ],
+    "subtype_order": "minimally invasive, encapsulated angioinvasive, widely invasive",
+    "systems": [
+      "AACE/ACE/AME",
+      "ACR-TIRADS",
+      "ATA",
+      "EU-TIRADS",
+      "TIRADS",
+      "K-TIRADS"
+    ],
+    "subtype_missed": [
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        6,
+        0,
+        1
+      ],
+      [
+        11,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        10,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "published_widely_invasive_sentence_percent": "16"
+  }
+}

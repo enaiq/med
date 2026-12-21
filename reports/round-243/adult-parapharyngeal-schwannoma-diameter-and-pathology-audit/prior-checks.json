@@ -1,0 +1,115 @@
+{
+  "date_utc": "2026-12-21",
+  "repository": {
+    "repository": "enaiq/med",
+    "pinned_commit": "d00c3e09579ef253c55dfaabc37666c7c5e374b41005ae2dc58de3a6f7025628",
+    "recursive_entries": 10758,
+    "truncated": false,
+    "report_files": 1336,
+    "verified_closest_full_reports": [
+      {
+        "path": "reports/round-104/vs-lineage/report-zh.md",
+        "sha": "b87449c02593542b8f96c45ffde0bfff057a2f8862a05569a651c942f6e0a256",
+        "read_body_and_verified": true,
+        "exact_sources_or_topic_match": false
+      },
+      {
+        "path": "reports/round-109/head-neck-postoperative-provenance/report-zh.md",
+        "sha": "bcfa7cfeab863ee209e78140836a20849bdbef02cbfa53458a0542d43e26f0dc",
+        "read_body_and_verified": true,
+        "exact_sources_or_topic_match": false
+      },
+      {
+        "path": "reports/round-130/oral-neck-dissection-evidence/report-zh.md",
+        "sha": "d0eb844edf6fb721104b5fe15311cca89a24f9735b6c3d6f4300984cd5e22a76",
+        "read_body_and_verified": true,
+        "exact_sources_or_topic_match": false
+      },
+      {
+        "path": "reports/round-169/mpnst-recurrence-clock-audit/report-zh.md",
+        "sha": "7480ecde24acb3af2c2df191157ae6a83b22b63cd9e58c1de897a76196a4cac1",
+        "read_body_and_verified": true,
+        "exact_sources_or_topic_match": false
+      },
+      {
+        "path": "reports/round-213/gastric-schwannoma-gist-diagnostic-rate-and-center-audit/report-zh.md",
+        "sha": "2afde22b997256d6a96d7b37a1b07380579f67f8ac05754948917ca01b01a065",
+        "read_body_and_verified": true,
+        "exact_sources_or_topic_match": false
+      },
+      {
+        "path": "reports/round-237/adult-orbital-schwannoma-age-and-denominator-audit/report-zh.md",
+        "sha": "ca97e5d388a7ba5d8c608da46b599af090805ffdac7827ac3350c764619f51b7",
+        "read_body_and_verified": true,
+        "exact_sources_or_topic_match": false
+      },
+      {
+        "path": "reports/round-237/gastric-schwannoma-gist-holdout-and-regression-label-audit/report-zh.md",
+        "sha": "1e4af09f24174ac16130704373b7f789dcdbc1ab7543b3e36ef8606bb5c51ad5",
+        "read_body_and_verified": true,
+        "exact_sources_or_topic_match": false
+      },
+      {
+        "path": "reports/round-242/adult-sinonasal-mucoepidermoid-followup-audit/report-zh.md",
+        "sha": "9e910e72dd9f5da779a477d99edcd22f6ab9219ebc605ee44e120d645e8d13e6",
+        "read_body_and_verified": true,
+        "exact_sources_or_topic_match": false
+      },
+      {
+        "path": "reports/round-40/mpnst-lineage/report-zh.md",
+        "sha": "818914223e3ffa802b357e2c7abc30bc738a416e30a97c19b667ecff816cf5ae",
+        "read_body_and_verified": true,
+        "exact_sources_or_topic_match": false
+      }
+    ]
+  },
+  "prior_disclosure": {
+    "scope": "可见网页文字及搜索索引；记录为本次精确字段的有界核查。",
+    "hits_for_same_audit_in_checked_surfaces": 0,
+    "checks": [
+      {
+        "method": "逐项查找 DOI 后缀",
+        "site": "Blacklight 公共说明文章",
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "keys": [
+          "0300060519862659",
+          "2096-7993.2024.04.007"
+        ],
+        "matches": 0,
+        "scope": "公开 HTML 正文"
+      },
+      {
+        "method": "逐项查找 DOI 后缀",
+        "site": "Metascience Observatory Findings",
+        "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+        "keys": [
+          "0300060519862659",
+          "2096-7993.2024.04.007"
+        ],
+        "matches": 0
+      },
+      {
+        "method": "两篇完整 DOI 与 PubPeer、Retraction Watch、Blacklight、Metascience 域名组合检索；DOI 和题名与更正、勘误、撤稿、corrigendum、erratum、correction、retraction 组合",
+        "result": "可见结果为原始书目、重现原刊摘要或独立背景引用；这两处具体字段的同一核查与相关更正命中为 0。"
+      },
+      {
+        "method": "长庚 DOI 与 18.18% 加 paraganglioma、42.9% 加 schwannoma 组合筛查",
+        "result": "检索命中包括原刊文字与传播性题录；对 1/11 与 2/11 的独立核查可见命中为 0。"
+      }
+    ]
+  },
+  "access_boundary": [
+    {
+      "work": "长庚 SAGE",
+      "disposition": "保留初次正常公开读取的结果、讨论与摘要汇总；后续一次返回 Internal Error 后终止同源及等价读取。"
+    },
+    {
+      "work": "Riffat 系统回顾 DOI 10.1016/j.oraloncology.2014.02.007",
+      "disposition": "出版社入口返回 Internal Error；该文及等价材料未列作证据。"
+    },
+    {
+      "work": "其他候选",
+      "disposition": "病例报告、成人边界不明确的主要队列及不可核原发亚组均排除。仅实际所见正式公开人群字段进入报告。"
+    }
+  ]
+}
