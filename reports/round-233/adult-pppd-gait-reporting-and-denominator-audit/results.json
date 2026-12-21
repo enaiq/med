@@ -1,0 +1,190 @@
+{
+  "caseGroupAgeYears": [
+    18,
+    65
+  ],
+  "groupSizesPrinted": [
+    45,
+    45
+  ],
+  "groupComparison": {
+    "paperTextBound": 0.01,
+    "tableSingleTaskBaseP": 0.014,
+    "tableDualTaskBaseP": 0.002,
+    "pControl": [
+      {
+        "printedT": 2.52,
+        "df": 88,
+        "p": 0.013539718589,
+        "pWindowOverPrintedT": [
+          0.013361694525,
+          0.013719871176
+        ]
+      },
+      {
+        "printedT": 3.2,
+        "df": 88,
+        "p": 0.001911778771,
+        "pWindowOverPrintedT": [
+          0.001882322457,
+          0.001941665166
+        ]
+      }
+    ]
+  },
+  "auc": {
+    "table": 0.79,
+    "text": 0.8,
+    "tableAuc": [
+      0.7895,
+      0.7905
+    ],
+    "textAuc": [
+      0.795,
+      0.805
+    ],
+    "intervalGap": 0.0045,
+    "tableCI": [
+      0.704,
+      0.885
+    ],
+    "textCI": [
+      0.7,
+      0.89
+    ]
+  },
+  "dhi": {
+    "printedMean": 50.87,
+    "meanWindow": [
+      50.865,
+      50.875
+    ],
+    "aggregateWindow": [
+      2288.925,
+      2289.375
+    ],
+    "anyIntegerTotal45": [
+      2289
+    ],
+    "evenTotal45": [],
+    "nearestEvenTotalMeans": [
+      50.844444444444,
+      50.888888888889
+    ],
+    "meanOnlyOtherDenominators": [
+      {
+        "m": 23,
+        "total": 1170
+      },
+      {
+        "m": 30,
+        "total": 1526
+      },
+      {
+        "m": 39,
+        "total": 1984
+      }
+    ]
+  },
+  "denominatorExamples": [
+    {
+      "a": 33,
+      "b": 229,
+      "percent": 14.410480349
+    },
+    {
+      "a": 28,
+      "b": 147,
+      "percent": 19.047619048
+    },
+    {
+      "a": 129,
+      "b": 292,
+      "percent": 44.178082192
+    },
+    {
+      "a": 2006,
+      "b": 9200,
+      "percent": 21.804347826
+    }
+  ],
+  "roc": [
+    {
+      "label": "步长",
+      "printedSpSeJ": [
+        0.844,
+        0.622,
+        0.467
+      ],
+      "tn": 38,
+      "tp": 28,
+      "youden": 0.466666666667
+    },
+    {
+      "label": "步速",
+      "printedSpSeJ": [
+        0.533,
+        0.711,
+        0.244
+      ],
+      "tn": 24,
+      "tp": 32,
+      "youden": 0.244444444444
+    },
+    {
+      "label": "站立相",
+      "printedSpSeJ": [
+        0.844,
+        0.644,
+        0.489
+      ],
+      "tn": 38,
+      "tp": 29,
+      "youden": 0.488888888889
+    },
+    {
+      "label": "双任务步长",
+      "printedSpSeJ": [
+        0.578,
+        0.711,
+        0.289
+      ],
+      "tn": 26,
+      "tp": 32,
+      "youden": 0.288888888889
+    },
+    {
+      "label": "双任务步速",
+      "printedSpSeJ": [
+        0.711,
+        0.711,
+        0.422
+      ],
+      "tn": 32,
+      "tp": 32,
+      "youden": 0.422222222222
+    },
+    {
+      "label": "双任务站立相",
+      "printedSpSeJ": [
+        0.711,
+        0.867,
+        0.578
+      ],
+      "tn": 32,
+      "tp": 39,
+      "youden": 0.577777777778
+    },
+    {
+      "label": "联合拟合",
+      "printedSpSeJ": [
+        0.844,
+        0.844,
+        0.689
+      ],
+      "tn": 38,
+      "tp": 38,
+      "youden": 0.688888888889
+    }
+  ]
+}
