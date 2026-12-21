@@ -1,0 +1,104 @@
+{
+  "checked_on_utc": "2026-12-21",
+  "repository": {
+    "full_name": "enaiq/med",
+    "pin": "6dbbf89edcd2f66799dad1a47dc6affdc5472ee1fa763f667603beca0392d89a",
+    "path_count": 9638,
+    "truncated": false,
+    "title_path_candidate_pattern": "iglon/encephalitis/irbd/adhere/mogad",
+    "same_disease_recurrence_report_path_matches": 0,
+    "read_report_text": [
+      {
+        "path": "reports/round-181/vestibular-migraine-meniere-diagnostic-audit/report-zh.md",
+        "scope_for_exact_dedup": "Vestibular migraine/Ménière diagnostic accuracy, distinct publication",
+        "read_actual_full_text": true,
+        "exact_doi": false,
+        "exact_name": false
+      },
+      {
+        "path": "reports/round-191/mogad-relapse-disability-aggregate-audit/report-zh.md",
+        "scope_for_exact_dedup": "Wang 21-center MOGAD and Sun 91-person functional result, distinct endpoint records",
+        "read_actual_full_text": true,
+        "exact_doi": false,
+        "exact_name": false
+      },
+      {
+        "path": "reports/round-196/autoimmune-encephalitis-prognosis-aggregate-audit/report-zh.md",
+        "scope_for_exact_dedup": "Zhang's five-center AE (NCT02443350) and Fan's Fujian cohort are different published design/endpoint fields; possible individual overlap unassessed",
+        "read_actual_full_text": true,
+        "exact_doi": false,
+        "exact_name": false
+      },
+      {
+        "path": "reports/round-201/irbd-phenoconversion-statistic-and-citation-audit/report-zh.md",
+        "scope_for_exact_dedup": "Cen isolated REM sleep behavior disorder phenoconversion, distinct cohort and endpoints",
+        "read_actual_full_text": true,
+        "exact_doi": false,
+        "exact_name": false
+      },
+      {
+        "path": "reports/round-211/rls-citation-and-anxiety-meta-input-audit/report-zh.md",
+        "scope_for_exact_dedup": "RLS screening and anxiety synthesis, distinct publication",
+        "read_actual_full_text": true,
+        "exact_doi": false,
+        "exact_name": false
+      },
+      {
+        "path": "reports/round-213/cidp-adhere-adult-function-and-sensitivity-denominator-audit/report-zh.md",
+        "scope_for_exact_dedup": "Chinese adult CIDP functional ADHERE trial stages, distinct disease and outcomes",
+        "read_actual_full_text": true,
+        "exact_doi": false,
+        "exact_name": false
+      },
+      {
+        "path": "reports/round-26/rbd-screening-and-guidelines/report-zh.md",
+        "scope_for_exact_dedup": "RBD screening cohorts and Chinese guideline; distinct publication",
+        "read_actual_full_text": true,
+        "exact_doi": false,
+        "exact_name": false
+      }
+    ],
+    "github_code_search": {
+      "query": "\"s13023-026-04441-z\" repo:enaiq/med",
+      "results": 0,
+      "incomplete_results": true,
+      "interpretation": "Ancillary only."
+    }
+  },
+  "outside": [
+    {
+      "interface": "public web index",
+      "queries": [
+        "\"10.1186/s13023-026-04441-z\" corrigendum correction PubPeer Retraction Watch Blacklight Evidence Guide",
+        "site:pubpeer.com \"s13023-026-04441-z\" OR \"Clinical features, outcome and HLA subtypes\"",
+        "site:retractionwatch.com OR site:evidenceguide.org OR site:crossref.org \"s13023-026-04441-z\"",
+        "\"s13023-026-04441-z\" (\"Correction to\" OR corrigendum OR erratum OR retraction OR editorial) Gao Orphanet",
+        "\"s13023-026-04441-z\" \"0.714\" \"0.536\" \"relapse\" error recalculation key Gao"
+      ],
+      "result": "The article and duplicate indexing surfaced; the same event-bound calculation, publicly indexed notice, correction, or independently flagged issue did not surface in the retrieved set."
+    },
+    {
+      "interface": "Blacklight public findings text",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "method": "Exact DOI-suffix text lookup only",
+      "match_count": 0
+    },
+    {
+      "interface": "Metascience Observatory public findings text",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "method": "Exact DOI-suffix text lookup only",
+      "match_count": 0
+    }
+  ],
+  "shelved_preflight": [
+    {
+      "candidate": "Adult primary testicular DLBCL, 47 patients",
+      "disposition": "Exact mother already R196, excluded."
+    },
+    {
+      "candidate": "Separately indexed recent Merkel cell carcinoma clinical paper",
+      "disposition": "CAPTCHA on candidate full-text route; source and equivalents stopped, excluded."
+    }
+  ],
+  "scope": "Bounded public search; independent reproduction of listed aggregate statistics, with no claim of priority across nonpublic or unindexed work."
+}
