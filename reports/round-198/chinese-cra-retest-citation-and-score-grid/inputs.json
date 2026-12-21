@@ -1,0 +1,89 @@
+{
+  "target": {
+    "doi": "10.3390/healthcare11081107",
+    "n": 107,
+    "threshold_quoted_icc": 0.75,
+    "domains": [
+      {
+        "key": "disrupted_schedule",
+        "items": 5,
+        "min": 1.2,
+        "max": 5,
+        "mean": 3.19,
+        "direction": "burden"
+      },
+      {
+        "key": "financial",
+        "items": 3,
+        "min": 1,
+        "max": 4.6,
+        "mean": 2.59,
+        "direction": "burden"
+      },
+      {
+        "key": "family_support_lack",
+        "items": 5,
+        "min": 1,
+        "max": 5,
+        "mean": 2.82,
+        "direction": "burden"
+      },
+      {
+        "key": "health",
+        "items": 4,
+        "min": 1,
+        "max": 4.5,
+        "mean": 2.67,
+        "direction": "burden"
+      },
+      {
+        "key": "self_esteem",
+        "items": 7,
+        "min": 2.43,
+        "max": 4.57,
+        "mean": 3.58,
+        "direction": "reverse"
+      }
+    ],
+    "printed_total_mean": 2.74,
+    "patient_religion_n": [
+      87,
+      20
+    ],
+    "patient_religion_percent": [
+      87.3,
+      18.7
+    ],
+    "ordinary_model": {
+      "F": 4.32,
+      "df1": 3,
+      "df2": 103,
+      "r2": 0.11
+    }
+  },
+  "reference": {
+    "doi": "10.1111/j.1440-1819.2011.02200.x",
+    "recruited_n": 400,
+    "completed_n": 312,
+    "retest_n": 50,
+    "icc": [
+      0.952,
+      0.916,
+      0.626,
+      0.833,
+      0.787
+    ],
+    "test_retest_icc_order": [
+      "disrupted_schedule",
+      "financial",
+      "family_support_lack",
+      "health",
+      "self_esteem"
+    ],
+    "exploratory_n": 156,
+    "confirmatory_n": 156,
+    "old_chi_square": 586.7,
+    "new_chi_square": 408.5,
+    "model_df": 235
+  }
+}
