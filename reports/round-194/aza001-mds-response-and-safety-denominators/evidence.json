@@ -1,0 +1,368 @@
+{
+  "schema": "med-evidence-audit-v1",
+  "fixed_review": {
+    "branch": "review/med-audits",
+    "commit": "697a6ec92d101aa8e7ff630444306fd5bf0dace5f40fd5304838a89aac2042ac",
+    "tree_entries": 8794,
+    "truncated": false
+  },
+  "sources": {
+    "zhao": {
+      "doi": "10.3760/cma.j.issn.0253-2727.2020.10.004",
+      "title": "国产阿扎胞苷治疗较高危骨髓增生异常综合征患者的疗效和安全性分析：多中心、前瞻性、单臂研究",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7656073/",
+      "trial_id_print": "CTR20160080",
+      "issue": "中华血液学杂志 2020;41(10):811–817",
+      "location": "公开正式原文 Methods L202/204/206–207，Results L210、Tables 2–5 L240–296；参考[5] Fenaux 和[10] Du；原位作者不良反应定义和干预内容区别，后者不收入。"
+    },
+    "du": {
+      "doi": "10.1111/ajco.12835",
+      "title": "Efficacy, safety and pharmacokinetics of subcutaneous azacitidine in Chinese patients with higher risk myelodysplastic syndromes",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ajco.12835",
+      "trial": "NCT01599325",
+      "issue": "Asia Pac J Clin Oncol 2018;14(3):270–278",
+      "location": "§2 L313–316，§2.3 L329–330；§3.1 L389–412、L419、Table 2；§3.2 Table 3 L428–444。只公开成年临床汇总。"
+    },
+    "aza": {
+      "doi": "10.1016/S1470-2045(09)70003-8",
+      "title": "Efficacy of azacitidine compared with that of conventional care regimens in the treatment of higher-risk myelodysplastic syndromes",
+      "url": "https://doi.org/10.1016/S1470-2045(09)70003-8",
+      "trial": "NCT00071799",
+      "pmid": 19230772,
+      "location": "2009正式原刊摘要的公开索引；PMC全文遭浏览器验证，停止该全文及等价。正文部分数值以独立EMA、荷兰报告查证，绝不将其标为已读原刊排印。"
+    },
+    "ema": {
+      "id": "EMEA/H/C/000978 Vidaza",
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/vidaza-epar-public-assessment-report_en.pdf",
+      "location": "正式审评 Tables 17–18（相关组级文本在约印32/34页，L1262–1286、1347–1395）；方法、成人随机对照及不同结局归位。"
+    },
+    "drug_label": {
+      "id": "DailyMed azacitidine Study 4",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d38a1247-28c8-a911-e691-a983a2f9a6e3",
+      "location": "正式处方资料 Table 2，AZA组 N=175，分3/4级行 L680–724；对照列仅BSC，而非AZA‑001全CCR。只用同试验AZA臂配对。"
+    },
+    "author_safety": {
+      "id": "AZA‑001另行发表安全分析",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000014/",
+      "location": "试验作者独立发表的汇总 Table 2，AZA‑001 n175，全级与3/4级分开；不给该文章的管理步骤。"
+    },
+    "review_2024": {
+      "doi": "10.3760/cma.j.cn121090-20230926-00136",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn121090-20230926-00136",
+      "title": "真实世界维奈克拉联合去甲基化药物治疗较高危骨髓增生异常综合征疗效及安全性分析",
+      "location": "中华血液学杂志正式公开试读 L77，只有引文编号[4]/[6]与数字可见；全文登录提示L78，原与等效均停；不给未见书目信息。"
+    },
+    "cn19": {
+      "doi": "10.3760/cma.j.issn.0253-2727.2019.02.001",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7342655/",
+      "location": "2019国内诊疗指南（四）去甲基化药物 L329–330。"
+    },
+    "cn26": {
+      "doi": "10.3760/cma.j.cn121090-20251205-00574",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13008562/",
+      "location": "2026国内诊疗指南较高危段 §1、L280，[16]为Du单臂、[17]另项临床；表2总有效率按版本另有独立定义。"
+    },
+    "dutch_prior": {
+      "id": "Zorginstituut Nederland PAK/29056553",
+      "date": "2009-05-29",
+      "url": "https://www.zorginstituutnederland.nl/binaries/zinl/documenten/rapport/2009/05/25/azacitidine-vidaza-bij-myelodysplastisch-syndroom/Azacitidine%2B%28Vidaza%29%2Bbij%2Bmyelodysplastisch%2Bsyndroom.pdf#page=7",
+      "location": "荷兰正式审查 p4 的版本对比 L159–161、Table 2 L166–181 的整批原刊统计。这一差异早已公开。"
+    }
+  },
+  "data": {
+    "zhao": {
+      "fas": 72,
+      "safety_declared": 72,
+      "pps_declared": 46,
+      "own_table2": {
+        "cr_pr_single": 5,
+        "cr_pr_best": 9,
+        "cr_pr_sd_single": 28,
+        "cr_pr_sd_best": 46,
+        "hi_single": 22,
+        "hi_best": 30
+      },
+      "du_col_table2": {
+        "n": 72,
+        "cr": 5,
+        "pr": 4,
+        "cr_pr": 9,
+        "sd": 68,
+        "cr_pr_sd": 51,
+        "hi": 42,
+        "sd_pct": 94,
+        "hi_pct": 58
+      },
+      "own_transfusion": {
+        "rbc": [
+          19,
+          41
+        ],
+        "plt": [
+          7,
+          17
+        ]
+      },
+      "historical_du_transfusion": {
+        "rbc": [
+          21,
+          44
+        ],
+        "plt": [
+          16,
+          25
+        ]
+      },
+      "own_table4": {
+        "printed_n": 72,
+        "rows": [
+          {
+            "label": "中性粒细胞减少",
+            "k": 42,
+            "pct": 55
+          },
+          {
+            "label": "白细胞减少",
+            "k": 36,
+            "pct": 47
+          },
+          {
+            "label": "血小板降低",
+            "k": 46,
+            "pct": 61
+          },
+          {
+            "label": "贫血",
+            "k": 30,
+            "pct": 39
+          }
+        ]
+      },
+      "own_table5": {
+        "attribution": "与药物至少可能相关，与Table 4全AE字段分开",
+        "rows": [
+          {
+            "label": "中性粒细胞减少",
+            "k": 40,
+            "pct": 52.6
+          },
+          {
+            "label": "白细胞减少",
+            "k": 25,
+            "pct": 32.9
+          },
+          {
+            "label": "血小板降低",
+            "k": 23,
+            "pct": 30.3
+          },
+          {
+            "label": "发热",
+            "k": 17,
+            "pct": 22.4
+          },
+          {
+            "label": "淋巴细胞减少",
+            "k": 15,
+            "pct": 19.7
+          }
+        ]
+      },
+      "aza_table4_head": 179,
+      "overall_os_months": {
+        "fas": 16.1,
+        "pps": 16.3
+      }
+    },
+    "du": {
+      "n": 72,
+      "adult_open_single_arm": true,
+      "sponsor_iwg2000": {
+        "cr": 1,
+        "pr": 0,
+        "sd": 68,
+        "cr_pr_sd": 69,
+        "hi": 38
+      },
+      "sponsor_iwg2006": {
+        "cr": 7,
+        "pr": 0,
+        "sd": 62,
+        "cr_pr_sd": 69,
+        "hi": 31
+      },
+      "investigator_iwg2000": {
+        "cr_pct": 7,
+        "pr_pct": 6,
+        "sd_pct": 58,
+        "cr_pr_sd_pct": 71
+      },
+      "ti": {
+        "rbc": [
+          21,
+          44
+        ],
+        "plt": [
+          16,
+          25
+        ],
+        "plt_common_text": "approximately one-third",
+        "baseline_non_dependent": [
+          28,
+          47
+        ]
+      },
+      "aza_table3_head": 175,
+      "median_os_all_months": 22,
+      "median_os_literal_ci": [
+        15.1,
+        "NR"
+      ],
+      "ti_observation_days": 56
+    },
+    "aza": {
+      "randomized_itt": [
+        179,
+        179
+      ],
+      "azacitidine_safety": 175,
+      "investigator": {
+        "cr_pr_list": [
+          51,
+          21
+        ],
+        "cr_pr_sd_list": [
+          126,
+          86
+        ],
+        "cr": [
+          30,
+          14
+        ],
+        "pr": [
+          21,
+          7
+        ],
+        "sd": [
+          75,
+          65
+        ]
+      },
+      "irc": {
+        "cr_pr_list": [
+          12,
+          2
+        ],
+        "cr_pr_sd_list": [
+          163,
+          140
+        ],
+        "sd": [
+          151,
+          138
+        ]
+      },
+      "hi": [
+        [
+          87,
+          177
+        ],
+        [
+          51,
+          178
+        ]
+      ],
+      "os": {
+        "medians": [
+          24.46,
+          15.02
+        ],
+        "hr": 0.58,
+        "ci": [
+          0.43,
+          0.77
+        ],
+        "p": 0.0001
+      },
+      "transformation_or_death": {
+        "ema_medians": [
+          13.02,
+          7.61
+        ],
+        "adj_hr": 0.67,
+        "ci": [
+          0.52,
+          0.87
+        ],
+        "logrank_p": 0.0025
+      },
+      "transformation_alone_ema": {
+        "medians": [
+          20.66,
+          15.44
+        ],
+        "strat_hr": [
+          0.83,
+          0.6,
+          1.15
+        ],
+        "adj_hr": [
+          0.8,
+          0.57,
+          1.11
+        ],
+        "logrank_p": 0.2555
+      },
+      "transformation_alone_primary_via_dutch_report": {
+        "medians": [
+          17.8,
+          11.5
+        ],
+        "hr": 0.5,
+        "ci": [
+          0.35,
+          0.7
+        ]
+      },
+      "safety_3_4": [
+        {
+          "label": "中性粒细胞减少",
+          "k": 107,
+          "pct_cn_du": 91,
+          "pct_dailymed": 61.1
+        },
+        {
+          "label": "血小板降低",
+          "k": 102,
+          "pct_cn_du": 85,
+          "pct_dailymed": 58.3
+        },
+        {
+          "label": "贫血",
+          "k": 24,
+          "pct_cn_du": 57,
+          "pct_dailymed": 13.7
+        }
+      ]
+    },
+    "preview_2024": {
+      "intro_efficacy_percent": 49,
+      "intro_os_months": 24.5,
+      "later_range_months": [
+        10.1,
+        21.1
+      ],
+      "advertised_source_ref_for_first": "[4]",
+      "advertised_source_ref_for_range": "[6]"
+    }
+  },
+  "prior": {
+    "read": [
+      "reports/round-139/luspatercept-mds-evidence-lineage/report-zh.md",
+      "reports/round-139/luspatercept-mds-evidence-lineage/commands-overlapping-markers-addendum/report-zh.md",
+      "reports/round-184/alfa0701-efs-time-and-population-lineage/report-zh.md"
+    ],
+    "notes": "既有R139同疾病较低危不同随机（COMMANDS/MEDALIST），R184为AML另一母；没有纳相同试验与字段。现轮排除独立AML侧案。",
+    "public_prior": "荷兰2009已明确标示向AML转化单项的EMA/刊值差分，作为版本层说明。既有临床报道公布各结果和不同终点；按当前检索公开的确切数值、DOI和关键词，无全网首发保证。"
+  }
+}
