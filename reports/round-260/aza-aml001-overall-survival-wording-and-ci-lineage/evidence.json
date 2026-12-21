@@ -1,0 +1,123 @@
+{
+  "trial": {
+    "name": "AZA-AML-001",
+    "registration": "NCT01074047",
+    "doi": "10.1182/blood-2015-01-621664",
+    "adult_min_age_years": 65,
+    "group_order": [
+      "azacitidine",
+      "conventional care regimens"
+    ],
+    "arm_sizes": [
+      241,
+      247
+    ],
+    "randomized_n": 488
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "人民卫生出版社临床知识库词条；先得公开出版方索引",
+      "publisher": "人民卫生出版社／人卫临床助手",
+      "title_or_subject": "急性白血病相关词条，记录ID 28519",
+      "url": "https://ccdas.pmphai.com/jeesitede/appdisease/toPcDetail?id=28519&knowledgeLibPrefix=disease",
+      "locator": "在可见索引中查‘中位生存期10.4个月’及同句‘中位6.5个月显著延长’；后续直接读取停止",
+      "about": "https://ccdas.pmphai.com/pc/login/goAbout?type=1"
+    },
+    {
+      "id": "S2",
+      "kind": "母试验作者正式出版的已见文本",
+      "citation": "Dombret H et al. Blood. 2015;126(3):291–299",
+      "doi": "10.1182/blood-2015-01-621664",
+      "url": "https://ashpublications.org/blood/article-abstract/126/3/291/34530",
+      "bibliographic_url": "https://pubmed.ncbi.nlm.nih.gov/25987659/",
+      "locators": {
+        "abstract_primary": "Abstract，488，241/247；10.4/6.5，0.85（0.69–1.03），.1009",
+        "abstract_sensitivity": "Abstract，预设后续治疗时删失；12.1/6.9，0.76（0.60–0.96），.0190",
+        "discussion_primary": "Discussion 以‘This randomized trial in older patients (median age, 75 years)’起首的结果回顾，主OS 10.4/6.5，HR 0.85（0.60–1.03），.1009"
+      }
+    },
+    {
+      "id": "S3",
+      "kind": "NICE独立正式技术评估证据章节；公开先得字段",
+      "citation": "TA399 §3 Evidence",
+      "url": "https://www.nice.org.uk/guidance/ta399/chapter/3-evidence",
+      "locator": "AZA-AML-001临床证据，488成人及OS分析按口径分列；与原刊各统计角色分别使用"
+    }
+  ],
+  "published": {
+    "domestic_index": {
+      "median": [
+        "10.4",
+        "6.5"
+      ],
+      "comparison": "显著延长"
+    },
+    "abstract_primary": {
+      "median": [
+        "10.4",
+        "6.5"
+      ],
+      "hr": "0.85",
+      "ci": [
+        "0.69",
+        "1.03"
+      ],
+      "p": "0.1009"
+    },
+    "discussion_primary": {
+      "median": [
+        "10.4",
+        "6.5"
+      ],
+      "hr": "0.85",
+      "ci": [
+        "0.60",
+        "1.03"
+      ],
+      "p": "0.1009"
+    },
+    "abstract_prespecified_sensitivity": {
+      "median": [
+        "12.1",
+        "6.9"
+      ],
+      "hr": "0.76",
+      "ci": [
+        "0.60",
+        "0.96"
+      ],
+      "p": "0.0190",
+      "rule": "后续AML治疗时删失"
+    }
+  },
+  "prior_checks": {
+    "branch": "review/med-audits",
+    "fixed_commit": "a96b0ad671331c9ea042640bbeb6fe0c0138acb19dfb988ae255a5728bb4a6d7",
+    "entries": 11419,
+    "truncated": false,
+    "patterns": [
+      "AZA-AML-001",
+      "NCT01074047",
+      "621664"
+    ],
+    "exact_path_matches": [],
+    "adjacent_full_text_read": [
+      "reports/round-103/cpx351-aml-transplant-evidence/report-zh.md",
+      "reports/round-139/luspatercept-mds-evidence-lineage/commands-overlapping-markers-addendum/report-zh.md",
+      "reports/round-139/luspatercept-mds-evidence-lineage/report-zh.md",
+      "reports/round-184/alfa0701-efs-time-and-population-lineage/report-zh.md",
+      "reports/round-184/alfa0701-efs-time-and-population-lineage/sources.md",
+      "reports/round-194/aza001-mds-response-and-safety-denominators/report-zh.md",
+      "reports/round-236/tower-remission-enrollment-safety-lineage/report-zh.md",
+      "reports/round-254/admiral-crh-response-label-lineage/report-zh.md"
+    ],
+    "neighbor_note": "R194的AZA-001为成人MDS NCT00071799，R184 ALFA-0701、R103 CPX-351、R254 ADMIRAL及其余邻项为其他母试验。",
+    "public_queries": [
+      "AZA-AML-001 NCT01074047 10.4 6.5 clinical statistics",
+      "AZA-AML-001 10.4 6.5 阿扎胞苷 国内",
+      "10.1182/blood-2015-01-621664 0.60 0.69 erratum PubPeer Retraction Watch Blacklight"
+    ],
+    "bounded_outcome": "主／敏感性之别已有NICE和其他公开资料；本回查只提取国内词条的具体用语及同刊两个区间下限。受访问限制的源未经复取。"
+  }
+}
