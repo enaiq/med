@@ -1,0 +1,137 @@
+{
+  "round": 275,
+  "scope": "E2211的已发表组级统计、两处转引标签和实际书目。仅刊面。",
+  "trial": {
+    "name": "ECOG-ACRIN E2211",
+    "registration": "NCT01824875",
+    "doi": "10.1200/JCO.22.01013",
+    "paper": "Kunz et al. J Clin Oncol 2023;41:1359–1369（online 2022-10-19）",
+    "url": "https://ascopubs.org/doi/full/10.1200/JCO.22.01013",
+    "abstract": "https://pubmed.ncbi.nlm.nih.gov/36260828/",
+    "arms_order": [
+      "CAPTEM",
+      "TMZ"
+    ],
+    "phase": 2,
+    "randomized": [
+      72,
+      72
+    ],
+    "protocol_eligible_before_central_review": [
+      68,
+      68
+    ],
+    "primary_analysis": [
+      68,
+      65
+    ],
+    "endpoints": [
+      {
+        "name": "PFS",
+        "label": "预设期中主要检验",
+        "cutoff": "2018-01",
+        "median_months": [
+          22.7,
+          14.4
+        ],
+        "hr": 0.58,
+        "hr_ci95": [
+          0.36,
+          0.93
+        ],
+        "stratified_logrank_p": 0.022,
+        "where": "JCO摘要 Results；正文 Efficacy"
+      },
+      {
+        "name": "PFS",
+        "label": "终末更新",
+        "cutoff": "2021-05",
+        "median_months": [
+          23.2,
+          15.1
+        ],
+        "hr": 0.71,
+        "hr_ci95": [
+          0.46,
+          1.07
+        ],
+        "where": "JCO正文 Efficacy（正常公开行158）"
+      },
+      {
+        "name": "OS",
+        "label": "终末次要终点",
+        "cutoff": "2021-05",
+        "median_months": [
+          58.7,
+          53.8
+        ],
+        "hr": 0.82,
+        "hr_ci95": [
+          0.51,
+          1.33
+        ],
+        "stratified_logrank_p": 0.42,
+        "where": "JCO摘要 Results；正文 Efficacy；2022 ASCO 作者会刊4004"
+      }
+    ]
+  },
+  "references": {
+    "cn": {
+      "url": "https://pdf.hanspub.org/acm2025154_3698103806.pdf#page=8",
+      "reference_url": "https://pdf.hanspub.org/acm2025154_3698103806.pdf#page=16",
+      "doi": "10.12677/acm.2025.1541263",
+      "venue": "《临床医学进展》2025;15(4):2969–2989",
+      "title": "神经内分泌肿瘤的非手术治疗进展",
+      "locators": "印2976页，2.3.1 E2211句（网页转换L247）；书目[75] L542–543",
+      "study_label_phase": 3,
+      "median_pfs": [
+        22.7,
+        14.4
+      ],
+      "ref_no": 75,
+      "ref_doi": "10.1200/JCO.22.01013"
+    },
+    "international": {
+      "url": "https://www.mdpi.com/2077-0383/12/2/717",
+      "doi": "10.3390/jcm12020717",
+      "venue": "Journal of Clinical Medicine 2023;12(2):717",
+      "locators": "E2211段L261–262；参考[24] L424",
+      "os_median_months": [
+        58.7,
+        53.8
+      ],
+      "os_parenthetical_hr": 0.58,
+      "ref_no": 24,
+      "ref_doi": "10.1200/JCO.2022.40.16_suppl.4004",
+      "scope": "同期一段正确将期别写为II；此处只核OS括号。"
+    },
+    "asco2022": {
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.2022.40.16_suppl.4004",
+      "doi": "10.1200/JCO.2022.40.16_suppl.4004",
+      "locator": "作者会刊摘要4004 Results，分列2018-01主要PFS与2021-05终末OS"
+    }
+  },
+  "fixed_repo": {
+    "pin": "5dedfe8637af6220d39423d921a7e29d0178f621e67e4725f0b07d0082ffd0c9",
+    "tree_entries": 11982,
+    "truncated": false,
+    "actual_bodies_read": [
+      "reports/round-126/netter-prrt-evidence/report-zh.md",
+      "reports/round-196/cabinet-net-classification-lineage/report-zh.md",
+      "reports/round-225/radiant-net-comparator-and-endpoint-lineage/report-zh.md",
+      "reports/round-236/pancreatic-net-g1-g2-confusion-percentile-citation-audit/report-zh.md",
+      "reports/round-255/radiant3-enrollment-clock-and-os-citation/report-zh.md",
+      "reports/round-267/gallbladder-neuroendocrine-aggregate-denominator-audit/report-zh.md",
+      "reports/round-273/gastric-neuroendocrine-bilingual-survival-denominator-audit/report-zh.md"
+    ],
+    "note": "既有NETTER、CABINET、RADIANT、局部诊断/不同部位稿和本随机母试验分开。"
+  },
+  "prior": {
+    "queries": [
+      "\"10.12677/acm.2025.1541263\" E2211 correction 勘误 PubPeer Blacklight clinical data phase",
+      "\"ECOG-ACRIN E2211\" \"respectively; HR: 0.58\" 53.8 phase corrections PubPeer OR erratum"
+    ],
+    "status": "原作者及已有指南早已区分各结局；上述索引未检得针对两处指定转引字段的更正，范围不代表完整更正或投诉史。既有Blacklight CSV门保持。"
+  },
+  "boundary": "只比较刊载期别、端点、时点及书目，不推测转引生成机制、作者意图或治疗结论。"
+}
