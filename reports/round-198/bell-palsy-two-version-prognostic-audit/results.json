@@ -1,0 +1,163 @@
+{
+  "version": {
+    "counts": [
+      95,
+      94
+    ],
+    "female": {
+      "online": [
+        52,
+        43
+      ],
+      "issue": [
+        48,
+        46
+      ],
+      "max_possible_common_if_same_categories": 91,
+      "min_online_only_if_same_categories": 4,
+      "min_issue_only_if_same_categories": 3
+    },
+    "over_50": {
+      "online": [
+        49,
+        46
+      ],
+      "issue": [
+        47,
+        47
+      ],
+      "max_possible_common_if_same_categories": 93,
+      "min_online_only_if_same_categories": 2,
+      "min_issue_only_if_same_categories": 1
+    },
+    "issues_age_printed": [
+      [
+        "49.30",
+        "6.96"
+      ],
+      [
+        "49.30",
+        "6.96"
+      ]
+    ],
+    "AUCs_early": [
+      0.88,
+      0.84,
+      0.81
+    ],
+    "AUCs_issue": [
+      0.67,
+      0.68,
+      0.68
+    ],
+    "ORs_early": [
+      3.9,
+      3.02,
+      0.11
+    ],
+    "ORs_issue": [
+      8.295,
+      9.667,
+      9.094
+    ],
+    "Ps_early": [
+      0.018,
+      0.047,
+      0.006
+    ],
+    "Ps_issue": [
+      0.01,
+      0.008,
+      0.032
+    ],
+    "published_issue_HB_OR_reciprocal": 0.10996261271167804
+  },
+  "single_deletion_age_SS": {
+    "max_SS_difference_single_row_deleted": 0.893,
+    "min_SS_difference_if_same_print_and_sample_SD": 35.426425,
+    "min_SS_difference_if_same_print_and_population_SD": 35.287225
+  },
+  "issue_table3_and_binary_score_roc": [
+    {
+      "name": "smoking",
+      "confusion": [
+        10,
+        6,
+        24,
+        54
+      ],
+      "printed_chi": 5.79,
+      "printed_p": 0.016,
+      "abstract_p": ".016",
+      "pearson_chi": 5.789932126696833,
+      "pearson_two_sided": 0.016118211478162947,
+      "fisher_probability_ordered_two_sided": 0.02263365894420587,
+      "auc_if_score_is_only_this_binary_field": 0.6586538461538461,
+      "reported_trait_auc": 0.67
+    },
+    {
+      "name": "hypertension",
+      "confusion": [
+        12,
+        4,
+        30,
+        48
+      ],
+      "printed_chi": 7.171,
+      "printed_p": 0.007,
+      "abstract_p": ".007",
+      "pearson_chi": 7.1711749788672865,
+      "pearson_two_sided": 0.007408423611709236,
+      "fisher_probability_ordered_two_sided": 0.011667868329837225,
+      "auc_if_score_is_only_this_binary_field": 0.6826923076923077,
+      "reported_trait_auc": 0.68
+    },
+    {
+      "name": "diabetes",
+      "confusion": [
+        13,
+        3,
+        33,
+        45
+      ],
+      "printed_chi": 8.057,
+      "printed_p": 0.005,
+      "abstract_p": ".005",
+      "pearson_chi": 8.057248118729097,
+      "pearson_two_sided": 0.00453219699170504,
+      "fisher_probability_ordered_two_sided": 0.005682865491875446,
+      "auc_if_score_is_only_this_binary_field": 0.6947115384615384,
+      "reported_trait_auc": null
+    },
+    {
+      "name": "HB stage III-VI vs II",
+      "confusion": [
+        14,
+        2,
+        41,
+        37
+      ],
+      "printed_chi": 6.675,
+      "printed_p": 0.01,
+      "abstract_p": "<.001",
+      "pearson_chi": 6.675118044348814,
+      "pearson_two_sided": 0.009776803704006687,
+      "fisher_probability_ordered_two_sided": 0.011527984245681796,
+      "auc_if_score_is_only_this_binary_field": 0.6746794871794872,
+      "reported_trait_auc": 0.68
+    }
+  ],
+  "xu_independent_outcome_control": {
+    "n_total": 127,
+    "n_poor": 11,
+    "ordinary_percent_poor": "8.7",
+    "reported_OR": 10.87,
+    "reported_CI": [
+      1.2,
+      98.47
+    ],
+    "reported_p": 0.034,
+    "geometric_center": 10.87032658203055,
+    "ordinary_Wald_p": 0.033829981458975755
+  }
+}
