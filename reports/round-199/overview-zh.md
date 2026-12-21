@@ -8,6 +8,7 @@
 | [原发性肝淋巴瘤](primary-hepatic-lymphoma-citation-and-denominator-audit/report-zh.md) | 国内综述在 NHL 栏中引用的分母与两项刊率不同，并有两处重核原文的引文对应差异。 |
 | [中文家庭韧性与失智照护](chinese-fras-c-tabular-and-mediation-audit/report-zh.md) | 同刊 90 岁及以上组正文 17 人、表 1 为 117 人；家庭韧性均值及中介结果有两套刊值。 |
 | [GOG 281/LOGS 卵巢癌](gog281-logs-comparator-and-study-identity/report-zh.md) | 国内共识将五项混合对照合称化疗组；原研究允许多项既往方案。 |
+| [晚期食管癌随机证据链](escc-second-line-population-and-endpoint-lineage/report-zh.md) | 跨刊表将 KEYNOTE-180 人数列到 KEYNOTE-181，并把 ESCORT 的持续月数列在缓解率栏。 |
 
 ## 证据边界
 
