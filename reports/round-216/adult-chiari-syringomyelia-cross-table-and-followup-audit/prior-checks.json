@@ -1,0 +1,96 @@
+{
+  "checked_on_utc": "2026-12-21",
+  "repo": {
+    "name": "enaiq/med",
+    "pin": "aaa14a3f434fb8586c0676e06f49e1d6fee436112c38a77b102fd1d77ce15307",
+    "path_count": 9679,
+    "truncated": false,
+    "exact_chiari_syringomyelia_paths": 0,
+    "exact_doi_code_search": [
+      {
+        "d": "10.3389/fneur.2023.1274971",
+        "count": 0,
+        "incomplete": true
+      },
+      {
+        "d": "10.3389/fneur.2022.1062239",
+        "count": 0,
+        "incomplete": true
+      }
+    ],
+    "reports_actually_read": [
+      {
+        "path": "reports/round-164/sih-sdh-model-and-denominators/report-zh.md",
+        "chars": 3652,
+        "hu_exact": false,
+        "zhang_exact": false,
+        "distinct_scope": "SIH: Zhejiang 575, PLA 75, Shanghai 31"
+      },
+      {
+        "path": "reports/round-179/cervical-myelopathy-functional-recovery-audit/report-zh.md",
+        "chars": 4732,
+        "hu_exact": false,
+        "zhang_exact": false,
+        "distinct_scope": "degenerative cervical myelopathy functional cohorts Sun 104 and Xi’an 680"
+      },
+      {
+        "path": "reports/round-183/spinal-dural-fistula-functional-outcome-audit/report-zh.md",
+        "chars": 3337,
+        "hu_exact": false,
+        "zhang_exact": false,
+        "distinct_scope": "spinal dural arteriovenous fistula outcome, Zhao 41 and Ge multicenter"
+      },
+      {
+        "path": "reports/round-200/iih-visual-unit-and-misdiagnosis-audit/report-zh.md",
+        "chars": 1741,
+        "hu_exact": false,
+        "zhang_exact": false,
+        "distinct_scope": "idiopathic intracranial hypertension visual denominator, Beijing Tongren"
+      },
+      {
+        "path": "reports/round-204/chronic-subdural-source-and-age-coefficient-audit/report-zh.md",
+        "chars": 1051,
+        "hu_exact": false,
+        "zhang_exact": false,
+        "distinct_scope": "Wuhan prevalence/recurrence model in chronic subdural haematoma, rather than Chiari-associated function"
+      }
+    ]
+  },
+  "external": [
+    {
+      "mode": "public index",
+      "queries": [
+        "\"10.3389/fneur.2023.1274971\" correction erratum PubPeer Retraction Watch OR \"18.126\" \"0.093\"",
+        "\"10.3389/fneur.2022.1062239\" \"22.23\" \"23.52\" correction erratum PubPeer Retraction Watch",
+        "site:pubpeer.com OR site:retractionwatch.com OR site:evidenceguide.org \"1274971\" \"1062239\" Chiari",
+        "\"A long-term follow-up study of adults with Chiari malformation type I combined with syringomyelia\" coefficient 0.093 0.952 correction analysis error follow-up"
+      ],
+      "result": "Publisher records and indexing duplicates surfaced; a prior case matching these reconstructs or a formal correction did not surface in the retrieved set."
+    },
+    {
+      "mode": "exact DOI suffix text lookup",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "term": [
+        "1274971",
+        "fneur.2022.1062239"
+      ],
+      "matches": 0
+    },
+    {
+      "mode": "exact DOI suffix text lookup",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "term": [
+        "1274971",
+        "fneur.2022.1062239"
+      ],
+      "matches": 0
+    }
+  ],
+  "exclusions": [
+    "R164 and R204 already cover different SIH/chronic-subdural-hospital and source questions, not repeated.",
+    "Other SIH preflight cohorts 118 and 26 had age ranges reaching 17 and 14; pooled numbers excluded.",
+    "Peking Union 12-person SIH abstract path hit a CAPTCHA during direct access; it and equivalent access paths were stopped, and no findings were taken from it.",
+    "Recent mixed-age Xuanwu natural history of Chiari-associated syringomyelia (PMID 40675800) did not enter the audit."
+  ],
+  "scope": "Bounded public disclosures lookup. Article indexing itself is separated from an independently documented earlier finding."
+}

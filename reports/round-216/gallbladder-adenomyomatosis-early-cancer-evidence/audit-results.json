@@ -1,0 +1,155 @@
+{
+  "tang": {
+    "CEUS_match_rate": 1.0,
+    "US_match_rate": 0.6666666666666666,
+    "discordances_US_only_vs_CEUS_only": [
+      0,
+      7
+    ],
+    "only_path_ADM_positive_group": 21,
+    "usual_two_sided_exact_McNemar": 0.015625
+  },
+  "wang": {
+    "same_3x2_enhancement_test": {
+      "chi2": 1.4855140774258422,
+      "df": 2,
+      "fisher_freeman_halton_probability_order": 0.5755976606486424,
+      "p": 0.47580030565418885
+    },
+    "same_single_working_point_reconstruction": [
+      {
+        "all_four_candidate_count": 0,
+        "excluding_sensitivity_candidates": [
+          {
+            "TP_FN_TN_FP": [
+              24,
+              3,
+              27,
+              7
+            ],
+            "half_last_digit_compatible": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "scores_in_printed_order": [
+              0.7941176470588235,
+              0.8888888888888888,
+              0.7741935483870968,
+              0.9
+            ],
+            "sensitivity_truncated_to_two_places": 0.88
+          }
+        ],
+        "modality": "CEUS"
+      },
+      {
+        "all_four_candidate_count": 1,
+        "excluding_sensitivity_candidates": [
+          {
+            "TP_FN_TN_FP": [
+              23,
+              4,
+              28,
+              6
+            ],
+            "half_last_digit_compatible": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "scores_in_printed_order": [
+              0.8235294117647058,
+              0.8518518518518519,
+              0.7931034482758621,
+              0.875
+            ],
+            "sensitivity_truncated_to_two_places": 0.85
+          }
+        ],
+        "modality": "enhanced_CT"
+      }
+    ]
+  },
+  "yuan": {
+    "TP_FN_TN_FP": [
+      33,
+      8,
+      28,
+      6
+    ],
+    "accuracy": 0.8133333333333334,
+    "balanced_accuracy_or_binary_auc": 0.8142037302725968,
+    "edition_marker_summary": [
+      {
+        "early_ADM_fraction": [
+          16,
+          21
+        ],
+        "early_GBC_fraction": [
+          4,
+          34
+        ],
+        "later_ADM_fraction": [
+          16,
+          41
+        ],
+        "later_GBC_fraction": [
+          7,
+          34
+        ],
+        "marker": "低增强"
+      },
+      {
+        "early_ADM_fraction": [
+          15,
+          21
+        ],
+        "early_GBC_fraction": [
+          2,
+          34
+        ],
+        "later_ADM_fraction": [
+          23,
+          41
+        ],
+        "later_GBC_fraction": [
+          7,
+          34
+        ],
+        "marker": "壁内无回声区"
+      },
+      {
+        "early_ADM_fraction": [
+          18,
+          21
+        ],
+        "early_GBC_fraction": [
+          6,
+          34
+        ],
+        "later_ADM_fraction": [
+          33,
+          41
+        ],
+        "later_GBC_fraction": [
+          6,
+          34
+        ],
+        "marker": "胆囊壁完整"
+      }
+    ],
+    "j": 0.6284074605451937,
+    "j_fraction": "438/697",
+    "later_quote_CEUS_percent": 56.09756097560975,
+    "location_pearson": {
+      "chi2": 9.412789506046321,
+      "df": 2,
+      "p": 0.009037300621158926
+    },
+    "sensitivity": 0.8048780487804879,
+    "specificity": 0.8235294117647058
+  }
+}

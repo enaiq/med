@@ -1,0 +1,467 @@
+{
+  "cohort": {
+    "year_2023_ordo": "10.3389/fneur.2023.1274971",
+    "nA": 68,
+    "nB": 90,
+    "n": 158,
+    "favourable": 116,
+    "other": 42
+  },
+  "table2": {
+    "baseline_group_A": 45,
+    "baseline_group_B_printed_count": 58,
+    "baseline_group_B_printed_percent": 56.7,
+    "manuscript_p": 0.225,
+    "percent_implied_B_numerators": [
+      51
+    ],
+    "pearson_p_implied_B_numerators": [
+      51
+    ],
+    "printed_count_group_vs_group": {
+      "stat": 0.051205603,
+      "p": 0.820978559
+    },
+    "alternative_count_group_vs_group": {
+      "stat": 1.46922636,
+      "p": 0.225467796
+    },
+    "followup_b_12_percent_if_n90": 13.333333333,
+    "n_candidates_through158_for_numerator12_and_24_1_percent": [],
+    "followup_6_vs_12": {
+      "stat": 0.780410831,
+      "p": 0.377015523
+    }
+  },
+  "discrete_logistic": [
+    {
+      "label": "group-A-vs-B",
+      "investigated_margin": 68,
+      "or_match_count": 1,
+      "all_except_p_match_count": 1,
+      "full": [
+        {
+          "direction_vs_first_label": 1,
+          "ordinary_b": 1.16315081,
+          "se": 0.407102885,
+          "p": 0.004274744,
+          "p_rounds_to_print": true,
+          "or": 3.2,
+          "ci": [
+            1.440865274,
+            7.106840718
+          ],
+          "sign_compatible_with_b": true,
+          "synthetic_aggregate_contingency": [
+            58,
+            10,
+            58,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "label": "sex",
+      "investigated_margin": 44,
+      "or_match_count": 1,
+      "all_except_p_match_count": 1,
+      "full": [
+        {
+          "direction_vs_first_label": 1,
+          "ordinary_b": -0.048790164,
+          "se": 0.399776723,
+          "p": 0.902864541,
+          "p_rounds_to_print": false,
+          "or": 0.952380952,
+          "ci": [
+            0.435030931,
+            2.084976982
+          ],
+          "sign_compatible_with_b": false,
+          "synthetic_aggregate_contingency": [
+            32,
+            12,
+            84,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "label": "paraesthesia-printed-count",
+      "investigated_margin": 103,
+      "or_match_count": 0,
+      "all_except_p_match_count": 0,
+      "full": []
+    },
+    {
+      "label": "paraesthesia-percent-implied",
+      "investigated_margin": 96,
+      "or_match_count": 1,
+      "all_except_p_match_count": 1,
+      "full": [
+        {
+          "direction_vs_first_label": -1,
+          "ordinary_b": 0.203827762,
+          "se": 0.373460912,
+          "p": 0.585216684,
+          "p_rounds_to_print": true,
+          "or": 1.226086957,
+          "ci": [
+            0.589699511,
+            2.54924618
+          ],
+          "sign_compatible_with_b": false,
+          "synthetic_aggregate_contingency": [
+            69,
+            27,
+            47,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "label": "cough-related-headache",
+      "investigated_margin": 50,
+      "or_match_count": 1,
+      "all_except_p_match_count": 1,
+      "full": [
+        {
+          "direction_vs_first_label": -1,
+          "ordinary_b": -0.197168065,
+          "se": 0.394718848,
+          "p": 0.61741648,
+          "p_rounds_to_print": true,
+          "or": 0.821052632,
+          "ci": [
+            0.378778836,
+            1.779738888
+          ],
+          "sign_compatible_with_b": false
+        }
+      ]
+    },
+    {
+      "label": "non-cough-headache",
+      "investigated_margin": 12,
+      "or_match_count": 1,
+      "all_except_p_match_count": 1,
+      "full": [
+        {
+          "direction_vs_first_label": -1,
+          "ordinary_b": -1.457506989,
+          "se": 1.060576798,
+          "p": 0.169361354,
+          "p_rounds_to_print": true,
+          "or": 0.232815965,
+          "ci": [
+            0.029123807,
+            1.861132805
+          ],
+          "sign_compatible_with_b": false
+        }
+      ]
+    },
+    {
+      "label": "motor-dysfunction",
+      "investigated_margin": 46,
+      "or_match_count": 1,
+      "all_except_p_match_count": 1,
+      "full": [
+        {
+          "direction_vs_first_label": -1,
+          "ordinary_b": 0.712949808,
+          "se": 0.380526663,
+          "p": 0.060987371,
+          "p_rounds_to_print": true,
+          "or": 2.04,
+          "ci": [
+            0.967665561,
+            4.300659408
+          ],
+          "sign_compatible_with_b": false
+        }
+      ]
+    }
+  ],
+  "coefficient_interval_compatibility": [
+    {
+      "label": "group-A-vs-B",
+      "b": 1.163,
+      "se": 0.407,
+      "printed_p": 0.004,
+      "printed_or": 3.2,
+      "printed_ci": [
+        1.441,
+        7.107
+      ],
+      "p_from_centers": 0.004270009,
+      "p_box": [
+        0.004206601,
+        0.004334124
+      ],
+      "same_orientation": {
+        "closed_match": true,
+        "interior": true
+      },
+      "reverse_orientation": {
+        "closed_match": false,
+        "interior": false
+      }
+    },
+    {
+      "label": "sex",
+      "b": 0.049,
+      "se": 0.4,
+      "printed_p": 0.093,
+      "printed_or": 0.952,
+      "printed_ci": [
+        0.435,
+        2.085
+      ],
+      "p_from_centers": 0.902503046,
+      "p_box": [
+        0.901390588,
+        0.903612917
+      ],
+      "same_orientation": {
+        "closed_match": false,
+        "interior": false
+      },
+      "reverse_orientation": {
+        "closed_match": true,
+        "interior": true
+      }
+    },
+    {
+      "label": "paraesthesia-percent-implied",
+      "b": -0.204,
+      "se": 0.373,
+      "printed_p": 0.585,
+      "printed_or": 1.226,
+      "printed_ci": [
+        0.59,
+        2.549
+      ],
+      "p_from_centers": 0.584435831,
+      "p_box": [
+        0.583010056,
+        0.585859403
+      ],
+      "same_orientation": {
+        "closed_match": false,
+        "interior": false
+      },
+      "reverse_orientation": {
+        "closed_match": true,
+        "interior": true
+      }
+    },
+    {
+      "label": "cough-related-headache",
+      "b": 0.197,
+      "se": 0.395,
+      "printed_p": 0.617,
+      "printed_or": 0.821,
+      "printed_ci": [
+        0.379,
+        1.78
+      ],
+      "p_from_centers": 0.617966664,
+      "p_box": [
+        0.616628931,
+        0.619302278
+      ],
+      "same_orientation": {
+        "closed_match": false,
+        "interior": false
+      },
+      "reverse_orientation": {
+        "closed_match": true,
+        "interior": true
+      }
+    },
+    {
+      "label": "non-cough-headache",
+      "b": 1.458,
+      "se": 1.061,
+      "printed_p": 0.169,
+      "printed_or": 0.233,
+      "printed_ci": [
+        0.029,
+        1.861
+      ],
+      "p_from_centers": 0.169387265,
+      "p_box": [
+        0.169040108,
+        0.169734629
+      ],
+      "same_orientation": {
+        "closed_match": false,
+        "interior": false
+      },
+      "reverse_orientation": {
+        "closed_match": true,
+        "interior": true
+      }
+    },
+    {
+      "label": "motor-dysfunction",
+      "b": -0.713,
+      "se": 0.381,
+      "printed_p": 0.061,
+      "printed_or": 2.04,
+      "printed_ci": [
+        0.968,
+        4.301
+      ],
+      "p_from_centers": 0.061290895,
+      "p_box": [
+        0.06077013,
+        0.061813971
+      ],
+      "same_orientation": {
+        "closed_match": false,
+        "interior": false
+      },
+      "reverse_orientation": {
+        "closed_match": true,
+        "interior": true
+      }
+    },
+    {
+      "label": "net-flow",
+      "b": 1.758,
+      "se": 4.108,
+      "printed_p": 0.669,
+      "printed_or": 5.799,
+      "printed_ci": [
+        0.002,
+        18.126
+      ],
+      "p_from_centers": 0.66869082,
+      "p_box": [
+        0.66856427,
+        0.668817348
+      ],
+      "same_orientation": {
+        "closed_match": false,
+        "interior": false
+      },
+      "reverse_orientation": {
+        "closed_match": false,
+        "interior": false
+      }
+    },
+    {
+      "label": "age-unadjusted",
+      "b": -0.044,
+      "se": 0.019,
+      "printed_p": 0.018,
+      "printed_or": 0.957,
+      "printed_ci": [
+        0.923,
+        0.993
+      ],
+      "p_from_centers": 0.020569766,
+      "p_box": [
+        0.016154534,
+        0.025696419
+      ],
+      "same_orientation": {
+        "closed_match": true,
+        "interior": true
+      },
+      "reverse_orientation": {
+        "closed_match": false,
+        "interior": false
+      }
+    },
+    {
+      "label": "age-adjusted",
+      "b": -0.052,
+      "se": 0.023,
+      "printed_p": 0.021,
+      "printed_or": 0.949,
+      "printed_ci": [
+        0.907,
+        0.992
+      ],
+      "p_from_centers": 0.023767335,
+      "p_box": [
+        0.019630657,
+        0.028416399
+      ],
+      "same_orientation": {
+        "closed_match": true,
+        "interior": true
+      },
+      "reverse_orientation": {
+        "closed_match": false,
+        "interior": false
+      }
+    },
+    {
+      "label": "cerebellar-signs-adjusted",
+      "b": -1.597,
+      "se": 0.795,
+      "printed_p": 0.044,
+      "printed_or": 0.203,
+      "printed_ci": [
+        0.043,
+        0.961
+      ],
+      "p_from_centers": 0.044557814,
+      "p_box": [
+        0.044357307,
+        0.044758833
+      ],
+      "same_orientation": {
+        "closed_match": true,
+        "interior": true
+      },
+      "reverse_orientation": {
+        "closed_match": false,
+        "interior": false
+      }
+    }
+  ],
+  "net_flow_conditional_wald": {
+    "point_from_center": 5.800824137,
+    "lower_from_centers": 0.00184822,
+    "upper_from_centers": 18206.465340844,
+    "upper_bound_from_full_rounding": [
+      18179.540029399,
+      18233.430530767
+    ],
+    "printed_upper_as_decimal": 18.126
+  },
+  "binary_result_positive_control": {
+    "stat": 8.62779334,
+    "p": 0.003310724
+  },
+  "older_report": {
+    "doi": "10.3389/fneur.2022.1062239",
+    "n1": 81,
+    "n2": 101,
+    "total": 182,
+    "group_means_months": [
+      22.23,
+      23.52
+    ],
+    "printed_overall_mean_months": 24,
+    "pooled_followup_mean_months": 22.945879121,
+    "pooled_followup_box": [
+      22.940879121,
+      22.950879121
+    ],
+    "pooled_ccos_mean": 13.452582418,
+    "pooled_ccos_sample_SD": 1.86683661,
+    "printed_ccos": [
+      13.45,
+      1.87
+    ]
+  }
+}

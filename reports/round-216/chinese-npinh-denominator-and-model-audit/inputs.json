@@ -1,0 +1,175 @@
+{
+  "sources": {
+    "lu": "10.3389/fpsyt.2022.881215",
+    "chen": "10.1111/psyg.12292"
+  },
+  "lu2022": {
+    "groups": [
+      {
+        "id": "community",
+        "n": 157,
+        "reported_age_min": 60,
+        "diagnosis": [
+          90,
+          26,
+          13,
+          3,
+          2,
+          23
+        ],
+        "diagnosisPctTenths": [
+          573,
+          166,
+          83,
+          19,
+          13,
+          146
+        ],
+        "cdr": [
+          36,
+          47,
+          74
+        ],
+        "cdrPctTenths": [
+          229,
+          299,
+          471
+        ]
+      },
+      {
+        "id": "nursing_home",
+        "n": 112,
+        "reported_age_min": 60,
+        "diagnosis": [
+          36,
+          9,
+          5,
+          0,
+          1,
+          62
+        ],
+        "diagnosisPctTenths": [
+          321,
+          80,
+          45,
+          0,
+          9,
+          554
+        ],
+        "cdr": [
+          12,
+          44,
+          56
+        ],
+        "cdrPctTenths": [
+          107,
+          393,
+          500
+        ]
+      }
+    ],
+    "diagnosis_order": [
+      "AD",
+      "VaD",
+      "MD",
+      "DLB",
+      "FTD",
+      "unknown"
+    ],
+    "nursingHomeClinicallySignificantPrintedPctTenths": [
+      251,
+      206,
+      241,
+      393
+    ],
+    "apathy_nursing_home_prevalence": {
+      "printed_count": 44,
+      "printed_pct_tenths": 393
+    },
+    "apathy_nursing_home_clinical_significance_pct_tenths": 393,
+    "threePearsonPositiveControls": [
+      {
+        "id": "at_least_one_clinically_significant_symptom",
+        "c": [
+          139,
+          84
+        ],
+        "printed_chi2": 8.45
+      },
+      {
+        "id": "at_least_one_moderate_to_severe_distress",
+        "c": [
+          125,
+          30
+        ],
+        "printed_chi2": 74.72
+      },
+      {
+        "id": "at_least_one_severe_distress",
+        "c": [
+          110,
+          11
+        ],
+        "printed_chi2": 95.86
+      }
+    ],
+    "anyBPSD": [
+      142,
+      104
+    ],
+    "modelWaldRows": [
+      {
+        "id": "agitation_family_model_2",
+        "odds_ratio": 5.28,
+        "ci_lower": 2.07,
+        "ci_upper": 13.45,
+        "printed_p_upper": 0.0001
+      },
+      {
+        "id": "irritability_family_model_2",
+        "odds_ratio": 6.82,
+        "ci_lower": 2.53,
+        "ci_upper": 18.39,
+        "printed_p_upper": 0.0001
+      },
+      {
+        "id": "AMB_family_model_2",
+        "odds_ratio": 5.91,
+        "ci_lower": 2.26,
+        "ci_upper": 15.43,
+        "printed_p_upper": 0.0001
+      },
+      {
+        "id": "agitation_family_model_1_positive_control",
+        "odds_ratio": 3.45,
+        "ci_lower": 1.98,
+        "ci_upper": 6.01,
+        "printed_p_upper": 0.0001
+      }
+    ],
+    "designCells": [
+      {
+        "careSetting": "community",
+        "informant": "family",
+        "inventory": "NPI"
+      },
+      {
+        "careSetting": "nursing_home",
+        "informant": "formal",
+        "inventory": "NPI-NH"
+      }
+    ]
+  },
+  "chen2018Abstract": {
+    "n_residents": 112,
+    "n_informants": 30,
+    "cdr_pct_tenths": [
+      107,
+      393,
+      500
+    ],
+    "any_symptoms_pct_tenths": 929,
+    "apathy_percent_integer": 57
+  },
+  "convention": "Nearest half-up at printed precision for arithmetic grids. Wald only if the same coefficient and a symmetric 95% log-scale interval."
+}

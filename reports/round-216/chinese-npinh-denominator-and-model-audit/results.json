@@ -1,0 +1,164 @@
+{
+  "diagnosis_partition": [
+    {
+      "group": "community",
+      "n": 157,
+      "reported_diagnosis_count_sum": 157,
+      "excess": 0,
+      "all_cells_match_n_percent": true,
+      "cdr_count_sum": 157
+    },
+    {
+      "group": "nursing_home",
+      "n": 112,
+      "reported_diagnosis_count_sum": 113,
+      "excess": 1,
+      "all_cells_match_n_percent": true,
+      "cdr_count_sum": 112
+    }
+  ],
+  "printed_nursing_home_clinically_significant_proportion_grids": [
+    {
+      "printed_pct": 25.1,
+      "exact_n": 112,
+      "counts": [],
+      "effective_denominators_through_n": []
+    },
+    {
+      "printed_pct": 20.6,
+      "exact_n": 112,
+      "counts": [],
+      "effective_denominators_through_n": [
+        34,
+        63,
+        68,
+        97,
+        102,
+        107
+      ]
+    },
+    {
+      "printed_pct": 24.1,
+      "exact_n": 112,
+      "counts": [
+        27
+      ],
+      "effective_denominators_through_n": [
+        29,
+        54,
+        58,
+        79,
+        83,
+        87,
+        108,
+        112
+      ]
+    },
+    {
+      "printed_pct": 39.3,
+      "exact_n": 112,
+      "counts": [
+        44
+      ],
+      "effective_denominators_through_n": [
+        28,
+        56,
+        61,
+        84,
+        89,
+        107,
+        112
+      ]
+    }
+  ],
+  "first_denominator_compatible_with_25_1_pct": 167,
+  "first_denominator_example_count": [
+    42
+  ],
+  "conditional_simple_Pearson_positive_controls": [
+    {
+      "id": "at_least_one_clinically_significant_symptom",
+      "printed": 8.45,
+      "recomputed": 8.447453781606526
+    },
+    {
+      "id": "at_least_one_moderate_to_severe_distress",
+      "printed": 74.72,
+      "recomputed": 74.71873031922317
+    },
+    {
+      "id": "at_least_one_severe_distress",
+      "printed": 95.86,
+      "recomputed": 95.85735996175885
+    }
+  ],
+  "validated_link_across_article_aggregate_comparison": {
+    "number_of_residents": [
+      112,
+      112
+    ],
+    "all_nursing_home_CDR_proportions_match": true,
+    "any_symptom_2018_candidate_counts": [
+      104
+    ],
+    "any_symptom_2022_printed_count": 104,
+    "apathy_2018_compatible_count_at_n112": [
+      64
+    ],
+    "apathy_2022_prevalence_printed_count": 44,
+    "apathy_2022_clinically_significant_compatible_counts": [
+      44
+    ]
+  },
+  "conditional_log_wald": [
+    {
+      "id": "agitation_family_model_2",
+      "printed_p_upper": 0.0001,
+      "p_from_displayed": 0.0004916113486494134,
+      "p_min_all_independent_input_rounding": 0.0004785847729244351,
+      "p_max_all_independent_input_rounding": 0.0005049512256466777,
+      "conditional_cutoff_compatible": false
+    },
+    {
+      "id": "irritability_family_model_2",
+      "printed_p_upper": 0.0001,
+      "p_from_displayed": 0.00014824600625676625,
+      "p_min_all_independent_input_rounding": 0.0001448476305968472,
+      "p_max_all_independent_input_rounding": 0.0001517165160413045,
+      "conditional_cutoff_compatible": false
+    },
+    {
+      "id": "AMB_family_model_2",
+      "printed_p_upper": 0.0001,
+      "p_from_displayed": 0.0002884472783336093,
+      "p_min_all_independent_input_rounding": 0.0002812581003629496,
+      "p_max_all_independent_input_rounding": 0.0002958006755416729,
+      "conditional_cutoff_compatible": false
+    },
+    {
+      "id": "agitation_family_model_1_positive_control",
+      "printed_p_upper": 0.0001,
+      "p_from_displayed": 0.00001231215576260737,
+      "p_min_all_independent_input_rounding": 0.000011316204041767218,
+      "p_max_all_independent_input_rounding": 0.00001338646877138253,
+      "conditional_cutoff_compatible": true
+    }
+  ],
+  "source_definition_design_indicators": {
+    "rows": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "indicator_columns": "community, family, NPI (versus NPI-NH)",
+    "rank_without_intercept": 1,
+    "rank_with_intercept": 2
+  }
+}
