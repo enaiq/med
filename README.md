@@ -221,5 +221,6 @@
 - [第二百一十九轮核查报告与证据索引](reports/round-219/overview-zh.md)
 - [第二百二十轮核查报告与证据索引](reports/round-220/overview-zh.md)
 - [第二百二十一轮核查报告与证据索引](reports/round-221/overview-zh.md)
+- [第二百二十二轮核查报告与证据索引](reports/round-222/overview-zh.md)
 
 报告以已核实的问题或筛查结果开头；每项附原始出处和仓库内的复核入口。证据边界与说明统一放在各报告末尾。
