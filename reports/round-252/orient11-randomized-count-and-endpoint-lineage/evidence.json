@@ -1,0 +1,206 @@
+{
+  "study": {
+    "name": "ORIENT-11",
+    "registry": "NCT03607539",
+    "scope": "adult, locally advanced or metastatic non-squamous NSCLC, aggregate publication fields",
+    "arm_order": [
+      "sintilimab plus chemotherapy",
+      "placebo plus chemotherapy"
+    ],
+    "trial_primary_doi": "10.1016/j.jtho.2020.07.014"
+  },
+  "sources": {
+    "CN": {
+      "kind": "国内期刊正式落地页；刊字取先前正常公开阅览的同文正式印版",
+      "url": "https://journal.china-pharmacy.com/zh/article/31489319/",
+      "doi": "10.6039/j.issn.1001-0408.2022.15.12",
+      "authors": "高红婷、胡梦雪、贾琳琳、吴方、侯艳红",
+      "pages": "《中国药房》2022;33(15):1854–1859",
+      "locators": [
+        "印页1855，§1.1 首、次段：识别号、基线字段、总数及两类结局; 文本 L56–58",
+        "印页1858，书目 [8]（文本 L238）；[10] 位于同段末安全字样之后，书目为 FDA 产品文件（L241），与人数差异的来源分开"
+      ]
+    },
+    "IASLC": {
+      "kind": "IASLC 机构出版的同期会议报道，非随机试验作者终刊",
+      "url": "https://www.ilcn.org/first-line-sintilimab-plus-platinum-based-chemotherapy-prolongs-pfs-in-advanced-nonsquamous-nsclc/",
+      "locator": "主要PFS、随机人群段；2020年 WCLC"
+    },
+    "A86": {
+      "kind": "Annals of Oncology 作者公开会摘",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2821%2904640-8/fulltext",
+      "locator": "86P；表 Before IPW 两个原随机组，PFS、OS 行；加权比较与本案分开"
+    },
+    "A4": {
+      "kind": "Annals of Oncology 作者公开会摘",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2900129-6/fulltext",
+      "locator": "4MO；Background、Methods、Results，随机人数和最终OS"
+    },
+    "FINAL": {
+      "kind": "作者正式期刊摘要的 NLM 出版题录",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35917647/",
+      "doi": "10.1016/j.lungcan.2022.07.013",
+      "locator": "Lung Cancer 2022;171:56–60，Methods、Results"
+    },
+    "CC": {
+      "kind": "国内期刊公开专家共识",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8105610/",
+      "locator": "《中国非小细胞肺癌免疫检查点抑制剂治疗专家共识（2020年版）》表3，列 mOS 与 mPFS、ORIENT-11 行 L377–379；ORIENT-12 仅同表异试验身份"
+    },
+    "AGE": {
+      "kind": "同母的正式公开人群可及性分析（出版身份另立）",
+      "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.859892/full",
+      "doi": "10.3389/fonc.2022.859892",
+      "locator": "Table 1，ORIENT-11 中位年龄 61（30–75）"
+    }
+  },
+  "findings": {
+    "CN": {
+      "trial_enrolled_wording": "在入组的357例患者中",
+      "printed_enrolled": 357,
+      "baseline_percent_tenths": {
+        "male": 763,
+        "stage_iv": 909
+      },
+      "hr_wording": "死亡风险",
+      "numbers": {
+        "median_pfs_months": [
+          8.9,
+          5
+        ],
+        "hr": 0.482,
+        "ci95": [
+          0.362,
+          0.643
+        ],
+        "p_upper": 0.00001
+      }
+    },
+    "first": {
+      "cutoff": "2019-11-15",
+      "randomized": [
+        266,
+        131
+      ],
+      "primary_endpoint": "progression-free survival",
+      "estimand_components": "progression or death",
+      "numbers": {
+        "median_pfs_months": [
+          8.9,
+          5
+        ],
+        "hr": 0.482,
+        "ci95": [
+          0.362,
+          0.643
+        ],
+        "p_upper": 0.00001
+      },
+      "sources": [
+        "IASLC",
+        "A86",
+        "A4"
+      ]
+    },
+    "author_86P": {
+      "unweighted_pfs_hr": 0.48,
+      "unweighted_os_hr": 0.61,
+      "unweighted_os_ci95": [
+        0.4,
+        0.93
+      ]
+    },
+    "final": {
+      "cutoff": "2021-09-15",
+      "randomized": [
+        266,
+        131
+      ],
+      "endpoint": "overall survival",
+      "median_months": [
+        24.2,
+        16.8
+      ],
+      "hr": 0.65,
+      "ci95": [
+        0.5,
+        0.85
+      ],
+      "events": [
+        151,
+        92
+      ],
+      "sources": [
+        "A4",
+        "FINAL"
+      ]
+    },
+    "domestic_control": {
+      "n": 397,
+      "pfs_hr": 0.482,
+      "os_hr": 0.609,
+      "source": "CC",
+      "citation": 24
+    }
+  },
+  "prior": {
+    "repository": "enaiq/med",
+    "fixed_tree_sha": "bc0964c7ff74330fd049cb0eba208ca9bfeb6e20af3d9b54a3c5551021e207e4",
+    "paths_total": 11106,
+    "truncated": false,
+    "actual_near_reports": [
+      "reports/round-149/innovatv-301-china-extension-lineage/safety-attribution-addendum/report-zh.md",
+      "reports/round-105/keynote-a18-stage-cutoffs/report-zh.md",
+      "reports/round-149/innovatv-301-china-extension-lineage/report-zh.md",
+      "reports/round-251/keynote-b21-dfs-and-citation-roles/report-zh.md",
+      "reports/round-192/cervical-empower-gog240-label-lineage/report-zh.md",
+      "reports/round-153/interlace-cervical-estimand-lineage/report-zh.md",
+      "reports/round-122/npc-adjuvant-arm-provenance/report-zh.md",
+      "reports/round-186/npc-0099-9902-survival-provenance/report-zh.md",
+      "reports/round-38/npc-jupiter-captain-provenance/report-zh.md",
+      "reports/round-230/e1505-fatal-event-attribution-and-interim-lineage/report-zh.md",
+      "reports/round-206/gemstone302-age-denominator-and-histology-cuts/report-zh.md",
+      "reports/round-150/stage-i-nsclc-consensus-table-lineage/report-zh.md",
+      "reports/round-125/laura-safety-os-provenance/report-zh.md",
+      "reports/round-102/pacific-chemoradiation-lineage/report-zh.md",
+      "reports/round-150/stage-i-nsclc-consensus-table-lineage/checkmate-816-77t-confidence-addendum/report-zh.md",
+      "reports/round-223/lung-chest-wall-staging-and-citation-audit/report-zh.md",
+      "reports/round-184/mariposa-brain-history-os-lineage/report-zh.md",
+      "reports/round-46/panseer-scope/report-zh.md",
+      "reports/round-248/lume-lung1-histology-pfs-and-line-of-therapy-audit/report-zh.md",
+      "reports/round-223/poseidon-independent-citation-addendum/report-zh.md",
+      "reports/round-247/miles-randomization-and-age-citation-lineage/report-zh.md",
+      "reports/round-46/framingham-apoe-mci-regression-audit/report-zh.md",
+      "reports/round-46/oral-health-dementia-evidence/report-zh.md",
+      "reports/round-46/gashissdb-metrics-and-splits/REPORT.md",
+      "reports/round-208/impower110-treatment-label-and-age-population/report-zh.md",
+      "reports/round-219/checkmate017-comparator-and-os-source-lineage/report-zh.md",
+      "reports/round-46/gastric-perioperative-enrollment-endpoints/README.md",
+      "reports/round-248/maps-histology-stratification-citation/report-zh.md",
+      "reports/round-46/craniopharyngioma-lineage/report-zh.md"
+    ],
+    "withdrawn_under_duplicate_scope": [
+      {
+        "name": "innovaTV 301",
+        "fixed_prior": "R149 innovaTV-301-China-extension-lineage + safety addendum"
+      },
+      {
+        "name": "CAPTAIN-1st",
+        "fixed_prior": "R38 npc-jupiter-captain-provenance"
+      },
+      {
+        "name": "GEMSTONE-301",
+        "fixed_prior": "R102 pacific-chemoradiation-lineage (point 5)"
+      }
+    ],
+    "public_exact_search": "以 NCT03607539、首篇及终刊 DOI、国内期刊 DOI、357 及刊字查公开索引、定向 PubPeer／Blacklight／Retraction Watch 与期刊勘误；检得早期国内容易区分的正对照，在此有限范围内没有定位到同刊的两字段对照或勘误。范围限公开索引。"
+  },
+  "limits": {
+    "arithmetic": "Unweighted integer numerators, common denominator, nearest 0.1 percentage point. The stage/sex numerators under 397 are inferred compatibility, not patient data or proven subgroup composition.",
+    "excluded": "剂量、实施、图、个体、经济建模结果和安全性推断；各访问错误及等价保持关闭。",
+    "gates": [
+      "FDA ORIENT-11 ODAC backgrounder direct error, document unused",
+      "PMID 32781263 and 34358724 later browser checks; original DOIs and first-analysis proof use already public bibliographic data or independently published works, with source pages closed"
+    ]
+  }
+}
