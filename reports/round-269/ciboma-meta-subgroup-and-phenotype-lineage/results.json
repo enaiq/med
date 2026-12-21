@@ -1,0 +1,88 @@
+{
+  "rows": [
+    {
+      "name": "node-negative DFS",
+      "hr": 0.68,
+      "CI95": [
+        0.5,
+        0.92
+      ],
+      "bodyP": 0.006,
+      "tableP": 0.012,
+      "bodyMinusTableP": -0.006,
+      "approximateSE": 0.1555553,
+      "pFromDisplayedValues": 0.013165424,
+      "outerWaldPWithTwoDecimalRounding": [
+        0.009537176,
+        0.017692714
+      ],
+      "bodyPWindowIntersects": false,
+      "tablePWindowIntersects": true
+    },
+    {
+      "name": "node-positive DFS",
+      "hr": 0.87,
+      "CI95": [
+        0.72,
+        1.05
+      ],
+      "bodyP": 0.248,
+      "tableP": 0.152,
+      "bodyMinusTableP": 0.096,
+      "approximateSE": 0.096250297,
+      "pFromDisplayedValues": 0.147932172,
+      "outerWaldPWithTwoDecimalRounding": [
+        0.119957934,
+        0.178450737
+      ],
+      "bodyPWindowIntersects": false,
+      "tablePWindowIntersects": true
+    }
+  ],
+  "longerDurationDFS": {
+    "body": [
+      0.71,
+      0.6,
+      0.84
+    ],
+    "tableAndAbstract": [
+      0.73,
+      0.62,
+      0.86
+    ],
+    "bodyHRRoundingWindow": [
+      0.705,
+      0.715
+    ],
+    "tableAndAbstractHRRoundingWindow": [
+      0.725,
+      0.735
+    ],
+    "minimumRoundedSeparation": 0.01
+  },
+  "positiveControls": {
+    "samePrintedShortDurationDFS": {
+      "hr": 0.88,
+      "CI95": [
+        0.73,
+        1.01
+      ],
+      "p": 0.073
+    },
+    "trialActualArms": [
+      448,
+      428
+    ],
+    "trialActualTotal": 876,
+    "trialOverallDFS": [
+      0.82,
+      0.63,
+      1.06,
+      0.136
+    ],
+    "trialPhenotypeInteractionP": {
+      "DFS": 0.0694,
+      "OS": 0.0052
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "case": "R269 GEICAM/2003-11–CIBOMA/2004-01",
+  "trial": "NCT00130533",
+  "round": 269,
+  "baseline": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "object": "0707053b61bb460d952381179f22acc1e4027cf8778748f3eacd93dda0a76c08",
+    "recursiveTreeItems": 11759
+  },
+  "sources": [
+    {
+      "role": "formal meta-analysis by a team at First Affiliated Hospital of Chongqing Medical University and First Hospital of Jiaxing",
+      "doi": "10.3389/fonc.2023.1245650",
+      "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2023.1245650/full",
+      "locators": [
+        "Abstract Results; statistical analysis; Table 1; Results / Subgroup analysis; Table 2; Discussion; reference 9"
+      ],
+      "method": "reported two-tailed; generic inverse variance",
+      "published": {
+        "nodeNegative": {
+          "hr": 0.68,
+          "ci95": [
+            0.5,
+            0.92
+          ],
+          "abstractP": 0.006,
+          "resultsP": 0.006,
+          "table2EffectP": 0.012,
+          "table2QP": 0.355,
+          "table2Studies": 5
+        },
+        "nodePositive": {
+          "hr": 0.87,
+          "ci95": [
+            0.72,
+            1.05
+          ],
+          "resultsP": 0.248,
+          "table2EffectP": 0.152,
+          "table2QP": 0.161,
+          "table2Studies": 5
+        },
+        "longerDuration": {
+          "label": "≥6 cycles (publication label)",
+          "results": {
+            "hr": 0.71,
+            "ci95": [
+              0.6,
+              0.84
+            ],
+            "p": "<.001"
+          },
+          "abstractAndTable2": {
+            "hr": 0.73,
+            "ci95": [
+              0.62,
+              0.86
+            ],
+            "abstractP": "<.001",
+            "table2P": "0.000"
+          }
+        },
+        "shorterDurationTextTableAgreement": {
+          "hr": 0.88,
+          "ci95": [
+            0.73,
+            1.01
+          ],
+          "p": 0.073
+        },
+        "cibomaRow": {
+          "year": 2020,
+          "n": [
+            448,
+            428
+          ],
+          "medianFollowupYears": 7.3,
+          "citation": 9
+        }
+      }
+    },
+    {
+      "role": "signed institutional news translation; not a research paper or guideline",
+      "date": "2019-12-17",
+      "url": "https://www.bjcancer.org.cn/Html/News/Articles/11007.html",
+      "locators": [
+        "publication title/date; named JCO DOI; paragraphs on stratification and overall survival analysis"
+      ],
+      "quotedTerm": "HER2阳性",
+      "sourceDoi": "10.1200/JCO.19.00904"
+    },
+    {
+      "role": "original JCO published author abstract, online 2019-12-05, issue 2020-01-20",
+      "doi": "10.1200/JCO.19.00904",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31804894/",
+      "locators": [
+        "Patients and Methods: subtype stratifier; Results: randomised total and follow-up; nominal overall DFS and preplanned interactions"
+      ],
+      "published": {
+        "stratifierLabels": [
+          "CK5/6",
+          "EGFR"
+        ],
+        "rule": "and/or",
+        "randomisedArms": [
+          448,
+          428
+        ],
+        "overallDfs": [
+          0.82,
+          0.63,
+          1.06,
+          0.136
+        ],
+        "phenotypeInteraction": {
+          "dfsP": 0.0694,
+          "osP": 0.0052
+        }
+      }
+    },
+    {
+      "role": "ASCO author interview independently published 2020-01-08",
+      "url": "https://dailynews.ascopubs.org/do/using-adjuvant-capecitabine-tnbc-we-ever-get-right-answer",
+      "locator": "abstract recap and study authorship; EGFR and CK5/6 labels"
+    },
+    {
+      "role": "sponsor registry record; trial identity and actual enrollment only",
+      "url": "https://clinicaltrials.gov/study/NCT00130533",
+      "locator": "Other Study ID Numbers; Enrollment (Actual); Publications",
+      "actualEnrollment": 876,
+      "eligibilityLowerAgeConfirmedByMetaTable": 18
+    },
+    {
+      "role": "Chinese journal meeting review, earlier report and correct marker-label comparator",
+      "doi": "10.13267/j.cnki.syzlzz.2019.05.015",
+      "url": "https://html.rhhz.net/syzlzz/html/138555.htm",
+      "locator": "§1.1 and reference [5]",
+      "citation": {
+        "abstract": "GS2-04",
+        "doi": "10.1158/1538-7445.SABCS18-GS2-04",
+        "year": 2019,
+        "venue": "Cancer Research supplement; 2018 SABCS"
+      },
+      "labels": [
+        "EGFR",
+        "CK5/6"
+      ]
+    }
+  ],
+  "excludedPriorFields": [
+    "R33 SYSUCC-001 10-year and The Breast 2024 misstatement of aggregate CIBOMA benefit",
+    "R33 FOXC1 addendum; same trial, different publication, endpoints and marker"
+  ],
+  "files": [
+    "report-zh.md",
+    "evidence.json",
+    "verify.mjs",
+    "results.json",
+    "run.txt",
+    "prior-check.md"
+  ]
+}
