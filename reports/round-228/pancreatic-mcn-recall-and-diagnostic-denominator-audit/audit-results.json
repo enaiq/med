@@ -1,0 +1,165 @@
+{
+  "nanchang_adult_CA19_9_full_group_controls": [
+    [
+      21,
+      44
+    ],
+    [
+      32,
+      35
+    ]
+  ],
+  "nanchang_adult_LA_allowed_subsets_by_positive_negative_class": [
+    [
+      [
+        34,
+        43
+      ]
+    ],
+    [
+      [
+        9,
+        17
+      ],
+      [
+        18,
+        34
+      ]
+    ]
+  ],
+  "qims_radiologist_report_by_pathological_class": {
+    "IPMN": {
+      "numerator_candidates_at_printed_rates": [
+        [
+          29
+        ],
+        [
+          20
+        ],
+        [
+          2
+        ]
+      ],
+      "pathology_n": 51,
+      "role_order": [
+        "accurate",
+        "ambiguous",
+        "misdiagnosed"
+      ],
+      "stated_ambiguous": 22,
+      "stated_ambiguous_fraction_recomputed_pct": 43.14
+    },
+    "MCN": {
+      "numerator_candidates_at_printed_rates": [
+        [],
+        [
+          33
+        ],
+        []
+      ],
+      "pathology_n": 45,
+      "role_order": [
+        "accurate",
+        "ambiguous",
+        "misdiagnosed"
+      ],
+      "stated_ambiguous": 33,
+      "stated_ambiguous_fraction_recomputed_pct": 73.33
+    },
+    "SCN": {
+      "numerator_candidates_at_printed_rates": [
+        [
+          5
+        ],
+        [
+          33
+        ],
+        [
+          9
+        ]
+      ],
+      "pathology_n": 47,
+      "role_order": [
+        "accurate",
+        "ambiguous",
+        "misdiagnosed"
+      ],
+      "stated_ambiguous": 33,
+      "stated_ambiguous_fraction_recomputed_pct": 70.21
+    }
+  },
+  "qims_table3_development_mcn": {
+    "overall_accuracy": 0.794,
+    "pathology_by_class": [
+      33,
+      35,
+      34
+    ],
+    "precision_recall_F1": [
+      0.784,
+      0.829,
+      0.806
+    ],
+    "precision_recall_F1_as_fractions": [
+      "29/37",
+      "29/35",
+      "29/36"
+    ],
+    "prediction_by_class": [
+      32,
+      37,
+      33
+    ]
+  },
+  "qims_table3_test_mcn_printed_precision_recall_F1": [
+    0.692,
+    0.692,
+    0.692
+  ],
+  "qims_table3_test_mcn_recomputed": {
+    "overall_accuracy": 0.683,
+    "pathology_by_class": [
+      14,
+      10,
+      17
+    ],
+    "precision_recall_F1": [
+      0.692,
+      0.9,
+      0.783
+    ],
+    "precision_recall_F1_as_fractions": [
+      "9/13",
+      "9/10",
+      "18/23"
+    ],
+    "prediction_by_class": [
+      8,
+      13,
+      20
+    ]
+  },
+  "qims_table4_final_test_mcn": {
+    "overall_accuracy": 0.707,
+    "pathology_by_class": [
+      14,
+      10,
+      17
+    ],
+    "precision_recall_F1": [
+      0.667,
+      1.0,
+      0.8
+    ],
+    "precision_recall_F1_as_fractions": [
+      "2/3",
+      "1",
+      "4/5"
+    ],
+    "prediction_by_class": [
+      8,
+      15,
+      18
+    ]
+  }
+}

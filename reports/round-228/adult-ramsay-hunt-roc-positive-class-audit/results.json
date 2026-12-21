@@ -1,0 +1,99 @@
+{
+  "n": 125,
+  "arms": {
+    "improved": 85,
+    "notImproved": 40
+  },
+  "rows": [
+    {
+      "model": "SII",
+      "printedSensitivity": 70,
+      "printedSpecificity": 89.4,
+      "printedAUC": 0.839,
+      "directions": [
+        {
+          "label": "improved",
+          "positive": 85,
+          "negative": 40,
+          "truePositiveIntegers": [],
+          "trueNegativeIntegers": []
+        },
+        {
+          "label": "notImproved",
+          "positive": 40,
+          "negative": 85,
+          "truePositiveIntegers": [
+            28
+          ],
+          "trueNegativeIntegers": [
+            76
+          ]
+        }
+      ],
+      "compatiblePositiveLabel": "notImproved",
+      "matrixUnderCompatibleLabel": [
+        28,
+        12,
+        9,
+        76
+      ],
+      "positiveImprovementHarmonized": {
+        "matrix": [
+          76,
+          9,
+          12,
+          28
+        ],
+        "sePct": 89.41176471,
+        "spPct": 70,
+        "correct": 104,
+        "accuracyPct": 83.2
+      }
+    },
+    {
+      "model": "SII plus BMI",
+      "printedSensitivity": 85.9,
+      "printedSpecificity": 72.5,
+      "printedAUC": 0.84,
+      "directions": [
+        {
+          "label": "improved",
+          "positive": 85,
+          "negative": 40,
+          "truePositiveIntegers": [
+            73
+          ],
+          "trueNegativeIntegers": [
+            29
+          ]
+        },
+        {
+          "label": "notImproved",
+          "positive": 40,
+          "negative": 85,
+          "truePositiveIntegers": [],
+          "trueNegativeIntegers": []
+        }
+      ],
+      "compatiblePositiveLabel": "improved",
+      "matrixUnderCompatibleLabel": [
+        73,
+        12,
+        11,
+        29
+      ],
+      "positiveImprovementHarmonized": {
+        "matrix": [
+          73,
+          12,
+          11,
+          29
+        ],
+        "sePct": 85.88235294,
+        "spPct": 72.5,
+        "correct": 102,
+        "accuracyPct": 81.6
+      }
+    }
+  ]
+}
