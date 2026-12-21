@@ -1,0 +1,202 @@
+{
+  "audit_date": "2026-12-21",
+  "trial_id": "NCT01900743",
+  "fixed_repo": {
+    "commit": "7cbc0b5bbb461fe344472530d32c407e2c256d304771b3060a0ddef59b2f5f98",
+    "entries": 10553,
+    "truncated": false,
+    "read_rounds": [
+      37,
+      87,
+      135,
+      145,
+      146,
+      153,
+      157,
+      166,
+      174,
+      175,
+      179,
+      180,
+      184,
+      185,
+      191,
+      199,
+      202,
+      204,
+      214,
+      224
+    ]
+  },
+  "scope": "Exact adult REGOSARC aggregate rows only. 2016 four cohorts age ≥18 at eligibility; 2019 original author's cohort-five abstract age range 36–76.",
+  "sources": {
+    "chinese_consensus": {
+      "journal": "中华医学杂志",
+      "year": 2026,
+      "doi": "10.3760/cma.j.cn112137-20260222-00507",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn112137-20260222-00507",
+      "location": "公开原HTML L140的REGOSARC第5队列句，来源标注[20]；该段PFS 2.1/1.1，OS 17.8/8.2及显著措辞",
+      "access": "先正常读到正式正文；随后站内[20]链接返回错误，书目目标与等效路停止"
+    },
+    "fifth_early": {
+      "journal": "Journal of Clinical Oncology (2019 ASCO Meeting Abstract)",
+      "doi": "10.1200/JCO.2019.37.15_suppl.11021",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2019.37.15_suppl.11021",
+      "location": "第5队列 Methods、Results；直接公开出版方摘要索引"
+    },
+    "fifth_final": {
+      "journal": "European Journal of Cancer",
+      "year": 2020,
+      "issue_pages": "126:45–55",
+      "doi": "10.1016/j.ejca.2019.12.001",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0959804919308524",
+      "location": "出版社原公开摘要 Results L33–34 和 Section snippets 第5队列正文定位 L49；仅此前直接可见文字"
+    },
+    "first": {
+      "journal": "Lancet Oncology",
+      "year": 2016,
+      "doi": "10.1016/S1470-2045(16)30507-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27751846/",
+      "location": "原作者正式摘要 Methods 与 Findings（2016-01-07 信息界）；最初公开出处索引两载体显示同样 CI"
+    },
+    "penel_review": {
+      "journal": "Frontiers in Oncology",
+      "year": 2020,
+      "doi": "10.3389/fonc.2020.594445",
+      "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2020.594445/full",
+      "location": "Table 3 及正文 REGOSARC L531–538、L715–716，作者署名 L334。第5队列原刊作者 Nicolas Penel 亦是该综述作者之一。"
+    },
+    "chinese_team_nma": {
+      "journal": "Therapeutic Advances in Medical Oncology",
+      "year": 2025,
+      "doi": "10.1177/17588359251378934",
+      "url": "https://journals.sagepub.com/doi/10.1177/17588359251378934",
+      "location": "中国医学科学院肿瘤医院等作者单位；Table 1 L99 REGOSARC 1.2 与[8] L302"
+    },
+    "other_review": {
+      "journal": "Journal of the Egyptian National Cancer Institute",
+      "year": 2026,
+      "doi": "10.1186/s43046-026-00384-5",
+      "url": "https://link.springer.com/article/10.1186/s43046-026-00384-5",
+      "location": "Matar等，Discussion L214；实际参考[37] L278。作者署名单位在约旦，作为海外转引对照。"
+    },
+    "pool_control": {
+      "journal": "Cancer",
+      "year": 2017,
+      "doi": "10.1002/cncr.30661",
+      "url": "https://acsjournals.onlinelibrary.wiley.com/doi/10.1002/cncr.30661",
+      "location": "Berry等原作者分析，Abstract Results：初始非脂肪型合并层，独立于第5队列"
+    }
+  },
+  "adult_first": {
+    "randomized": 182,
+    "cohorts": 4,
+    "eligibility_age_min": 18,
+    "primary_endpoint": "centrally reviewed ITT PFS",
+    "pfs_analysis_cutoff": "2016-01-07",
+    "lms": {
+      "median_months": [
+        3.7,
+        1.8
+      ],
+      "hr": 0.46,
+      "first_abstract_ci95": [
+        0.46,
+        0.8
+      ],
+      "nma_table_ci95": [
+        0.46,
+        0.8
+      ],
+      "penel_review_ci95": [
+        0.26,
+        0.8
+      ],
+      "first_p": 0.0045
+    },
+    "synovial": {
+      "median_months": [
+        5.6,
+        1
+      ],
+      "hr": 0.1,
+      "ci95": [
+        0.03,
+        0.35
+      ]
+    },
+    "pool_same_early_nonadipocytic": {
+      "pfs_months": [
+        4,
+        1
+      ],
+      "pfs_hr": 0.36,
+      "pfs_ci95": [
+        0.25,
+        0.53
+      ]
+    }
+  },
+  "adult_fifth": {
+    "randomized": [
+      18,
+      19
+    ],
+    "early_observed_age_range": [
+      36,
+      76
+    ],
+    "early_os_medians": [
+      18.6,
+      8.2
+    ],
+    "early_os_hr": 0.41,
+    "early_os_ci95": [
+      0.17,
+      0.98
+    ],
+    "early_os_p": 0.04,
+    "final_pfs_medians": [
+      2.1,
+      1.1
+    ],
+    "final_pfs_adjusted_hr": 0.33,
+    "final_pfs_ci95": [
+      0.15,
+      0.74
+    ],
+    "final_pfs_author_p": 0.0007,
+    "final_pfs_consensus_p": 0.0007,
+    "final_pfs_prior_review_p": 0.007,
+    "final_os_medians": [
+      17.8,
+      8.2
+    ],
+    "final_os_adjusted_hr": 0.49,
+    "final_os_ci95": [
+      0.23,
+      1.06
+    ],
+    "final_os_author_abstract_p": 0.007,
+    "final_os_author_abstract_wording": "nearly significant",
+    "final_os_consensus_p": 0.007,
+    "final_os_consensus_wording": "显著",
+    "final_os_penel_review_p": 0.07
+  },
+  "conditional_math": {
+    "ci_level": 0.95,
+    "model": "Normal log-symmetric interval and the same two-sided Wald statistic; fixed inverse-variance illustration only, no inference about publication software or clinical significance",
+    "rounding_halfwidth": 0.005
+  },
+  "scope_and_priors": {
+    "same_specific_fields": "Cren et al. 2020 already published OS P=.07 and LMS lower .26; later Chinese mappings separately located.",
+    "prior_queries": [
+      "REGOSARC NCT01900743 30507-1 PubPeer Academic Audit",
+      "10.1016/j.ejca.2019.12.001 corrigendum erratum Penel 0.07",
+      "10.1177/17588359251378934 REGOSARC correction",
+      "REGOSARC 0.46–0.80 0.26–0.80 discrepancy",
+      "10.1186/s43046-026-00384-5 correction REGOSARC"
+    ],
+    "scope": "此轮公开索引未定位正式勘误内容；Blacklight范围未核，原母评述与新转引区分。"
+  }
+}
