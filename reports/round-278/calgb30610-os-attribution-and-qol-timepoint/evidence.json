@@ -1,0 +1,197 @@
+{
+  "title": "CALGB 30610／RTOG 0538：两份会议报道的组别配对与生活质量时点",
+  "trial": {
+    "id": "NCT00632853",
+    "phase": 3,
+    "aliases": [
+      "CALGB 30610",
+      "RTOG 0538"
+    ],
+    "arms": {
+      "A": "QD",
+      "B": "BID"
+    },
+    "conference": {
+      "year": 2021,
+      "abstract_number": 8505,
+      "doi": "10.1200/JCO.2021.39.15_suppl.8505"
+    },
+    "minimum_age": {
+      "age_years": 18,
+      "source": "https://clinicaltrials.gov/study/NCT00632853?a=114&tab=history",
+      "location": "版本114（2009-05-20）Eligibility，Minimum Age"
+    }
+  },
+  "sources": {
+    "ion": {
+      "url": "https://www.ioncol.com/article/NewsInfo.aspx?id=6587",
+      "date": "2021-07-05",
+      "vehicle": "肿瘤瞭望会议访谈",
+      "location": "L24，摘要号、组名及第2／5年总生存率",
+      "identifies_2021_asco_abstract": 8505,
+      "years": [
+        2,
+        5
+      ],
+      "percent": {
+        "A": [
+          56,
+          34
+        ],
+        "B": [
+          58,
+          29
+        ]
+      }
+    },
+    "ilcn": {
+      "url": "https://www.ilcn.org/high-dose-once-daily-thoracic-radiotherapy-did-not-improve-os-in-limited-stage-sclc/",
+      "date": "2021-06-30",
+      "vehicle": "IASLC/ILCN 会议资讯",
+      "location": "L59 ASCO 摘要号，L61 中位总生存/HR/P，L70 两组固定时点总生存率",
+      "identifies_2021_asco_abstract": 8505,
+      "years": [
+        2,
+        5
+      ],
+      "percent": {
+        "A": [
+          58,
+          29
+        ],
+        "B": [
+          56,
+          34
+        ]
+      },
+      "os_median_months_AB": [
+        30.5,
+        28.5
+      ],
+      "os_hr": 0.94,
+      "os_hr_95ci": [
+        0.75,
+        1.17
+      ],
+      "os_p": 0.591
+    },
+    "medlive": {
+      "url": "https://guide.medlive.cn/guideline/36379",
+      "title": "NCCN临床实践指南：小细胞肺癌（2026.V2）",
+      "vehicle": "指南资讯／中文摘要",
+      "location": "放疗分割方式 → CALGB 30610/RTOG 0538 试验条；首次正常公开索引所见",
+      "qol_description": "常规组生活质量评分更好",
+      "qol_preferred_arm": "A",
+      "os_median_months_AB": [
+        30.5,
+        28.5
+      ],
+      "os_hr": 0.94,
+      "os_hr_95ci": [
+        0.75,
+        1.17
+      ],
+      "os_p": 0.591
+    },
+    "qol": {
+      "url": "https://researchconnect.upstate.edu/en/publications/quality-of-life-outcomes-in-patients-participating-in-the-calgb-3/",
+      "nlm_url": "https://pubmed.ncbi.nlm.nih.gov/39580636/",
+      "doi": "10.1002/cncr.35663",
+      "published_online": "2024-11-24",
+      "journal_issue_year": 2025,
+      "cohort": "CALGB 70702",
+      "participants": 417,
+      "location": "Cancer 作者正式摘要，SUNY Upstate 公开 Methods L45、Results L46",
+      "measure": "FACT-L TOI",
+      "primary_time_weeks": 12,
+      "mean_baseline_change_AB_by_week": {
+        "3": [
+          -2.9,
+          -7.6
+        ],
+        "12": [
+          -7.6,
+          -2.8
+        ]
+      },
+      "role": "子研究人数而非各时点实际评估分母"
+    },
+    "jco": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36623230/",
+      "doi": "10.1200/JCO.22.01359",
+      "published_online": "2023-01-09",
+      "location": "PubMed 作者正式摘要 Methods/Results L266–267",
+      "analysis_population_label": "两组意向治疗分析",
+      "analysis_n_AB": [
+        325,
+        313
+      ],
+      "os_median_months_AB": [
+        30.1,
+        28.5
+      ],
+      "os_hr": 0.94,
+      "os_hr_95ci": [
+        0.76,
+        1.17
+      ],
+      "os_p": 0.594,
+      "os_at_5_years_AB": [
+        32,
+        29
+      ]
+    },
+    "med2023": {
+      "url": "https://www.medsci.cn/article/show_article.do?id=6661e556536e",
+      "date": "2023-01-12",
+      "vehicle": "MedSci 原创资讯",
+      "location": "L171 原刊汇总转述",
+      "os_median_months_AB": [
+        30.1,
+        28.5
+      ],
+      "analysis_n_AB": [
+        325,
+        313
+      ],
+      "os_at_5_years_AB": [
+        32,
+        29
+      ],
+      "os_p": 0.594
+    }
+  },
+  "calculated": {
+    "qol_A_minus_B": {
+      "3": 4.7,
+      "12": -4.8
+    },
+    "analyzed_total": 638,
+    "A_median_conference_minus_full_months": 0.4
+  },
+  "inquiry": {
+    "repo_pin": "https://github.com/enaiq/med/tree/600fee8f14d585f8d0315aa1080bad0475401051d636717f45daa84158ea7b4b",
+    "tree_paths": 12091,
+    "truncated": false,
+    "read_reports": [
+      "reports/round-27/astrum-005-sclc-chain/report-zh.md",
+      "reports/round-49/sclc-proteomics-ici-survival-audit/report-zh.md",
+      "reports/round-64/sclc-cranial-evidence/report-zh.md",
+      "reports/round-108/nsclc-radiogenomics/report-zh.md",
+      "reports/round-111/adriatic-safety-pci/report-zh.md",
+      "reports/round-138/nsclc-adjuvant-chemotherapy-provenance/report-zh.md",
+      "reports/round-140/dellphi-sclc-endpoint-lineage/report-zh.md",
+      "reports/round-182/rtog0617-safety-statistic-lineage/report-zh.md",
+      "reports/round-206/gemstone302-age-denominator-and-histology-cuts/report-zh.md",
+      "reports/round-219/checkmate017-comparator-and-os-source-lineage/report-zh.md",
+      "reports/round-223/poseidon-independent-citation-addendum/report-zh.md",
+      "reports/round-230/e1505-fatal-event-attribution-and-interim-lineage/report-zh.md"
+    ],
+    "public_query_strings": [
+      "\"NCT00632853\" \"CALGB 30610\" (site:pubpeer.com OR site:retractionwatch.com OR site:blacklight.metascience.com OR \"Metascience Observatory\" OR \"Evidence Guide\" OR \"correction\")",
+      "\"CALGB 30610\" \"10.1200/JCO.22.01359\" \"Erratum\" OR \"PubPeer\" OR \"Retraction Watch\""
+    ],
+    "status": "范围限所列公开查询；2021 年两个报道和 2023 年正式刊载均是在先来源。",
+    "access_boundary": "2021 年会摘正文和 2026 年第三臂报告遇访问限制，停止原件与等价路线。医脉通后续页面无正文，保留最初正常取得的正式资讯字样。其他国内候选的预览、空白页或错误均止于所见。"
+  }
+}
