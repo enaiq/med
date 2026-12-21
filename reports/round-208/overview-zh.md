@@ -5,6 +5,9 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [IMpower110药名与年龄统计口径](impower110-treatment-label-and-age-population/report-zh.md) | 老年肺癌共识表2把实验药写为帕博利珠单抗，所引JTO原刊为阿替利珠单抗；两个年龄层比例均对应205人。 |
+| [S-TRAC与ASSURE安全性字段](s-trac-assure-safety-category-audit/report-zh.md) | 34.3%／2.0%是因不良事件减量；ASSURE早期两臂停用率44%／45%，共识按相同组序刊45%／44%。 |
+| [中文版ADQ研究的年龄与中介刊值](chinese-adq-eligibility-and-mediation-audit/report-zh.md) | 313人摘要年龄界为≤20，方法为≥20，正文年龄比例对应106人超过64岁。 |
+| [成人子宫原发淋巴瘤的部位与随访](primary-uterine-lymphoma-site-and-followup-audit/report-zh.md) | 223人的六项部位比例合计101.0%；国内13人队列的31个月在摘要和正文分别标中位与平均。 |
 
 ## 证据边界
 
