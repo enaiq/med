@@ -1,0 +1,61 @@
+{
+  "sources": [
+    "S1"
+  ],
+  "cohort": {
+    "reportedAgeRangeYears": [
+      51,
+      82
+    ],
+    "total": 86,
+    "normalCognition": 70,
+    "mildCognitiveImpairment": 16
+  },
+  "analysisRule": {
+    "nominalAlpha": "0.05",
+    "correlations": [
+      "Pearson",
+      "Spearman"
+    ],
+    "continuousGroupTestsNamed": [
+      "Mann–Whitney U",
+      "t test"
+    ]
+  },
+  "table4": {
+    "labelledGroup": "NC participants",
+    "comparison": "AVLT-N7 与 cCOMS-C6",
+    "cohortSlices": [
+      {
+        "educationYears": "7–12",
+        "n": 49,
+        "r": "0.287"
+      },
+      {
+        "educationYears": ">12",
+        "n": 33,
+        "r": "-1.02"
+      }
+    ],
+    "matchingTable3": {
+      "n": 82,
+      "r": "0.108",
+      "p": "0.333"
+    }
+  },
+  "age": {
+    "prose": "P > 0.05",
+    "table1P": "0.037",
+    "totalMean": "65.27",
+    "normalCognition": {
+      "n": 70,
+      "mean": "66.16",
+      "sd": "8.19"
+    },
+    "mildCognitiveImpairment": {
+      "n": 16,
+      "mean": "61.38",
+      "sd": "7.92"
+    }
+  }
+}
