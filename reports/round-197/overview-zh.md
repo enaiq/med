@@ -8,6 +8,7 @@
 | [痴呆照护者应对与社会支持](chinese-scsq-and-social-support-table-audit/report-zh.md) | 社会支持三个分域均值合计 52.56，刊载总均值 41.16；主观支持均值 34.08，表列最大值 32。 |
 | [甲状旁腺癌复发与随访](parathyroid-recurrence-and-aggregate-reporting-audit/report-zh.md) | 瑞金作者摘要两项复发变量同列 OR 4.992、P=.008，95% 区间不同。 |
 | [TPExtreme 分臂与终点](tpextreme-arm-and-response-lineage/report-zh.md) | 国内转引互换两臂总生存和第 12 周应答；欧盟登记两个应答区块重复刊载。 |
+| [GRIFFIN 随访、分组与高危亚层](griffin-myeloma-risk-and-safety-lineage/report-zh.md) | 中文综述将中位随访 49.6 月列为最长随访；另一综述把随机两臂人数互换。 |
 
 ## 证据边界
 
