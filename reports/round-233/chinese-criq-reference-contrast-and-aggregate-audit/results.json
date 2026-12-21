@@ -1,0 +1,133 @@
+{
+  "inputs_scope": "Published counts and effect labels only; hypothetical complete simple unweighted model; candidate is not a patient record",
+  "clinical": {
+    "all_n": 291,
+    "case_n": 218,
+    "groups": [
+      {
+        "id": "low",
+        "n": 75
+      },
+      {
+        "id": "moderate",
+        "n": 175
+      },
+      {
+        "id": "high",
+        "n": 41
+      }
+    ],
+    "positive_cell_candidate_tables": 2060,
+    "model_I_unique_candidate_events": [
+      65,
+      123,
+      30
+    ],
+    "model_I_unique_candidate_others": [
+      10,
+      52,
+      11
+    ],
+    "prose_label_preserving_candidate_count": 0,
+    "contrasts": [
+      {
+        "direction": "moderate_vs_low",
+        "source": "model I, same label",
+        "observed": {
+          "name": "moderate_vs_low",
+          "OR": "0.364",
+          "CI": [
+            "0.174",
+            "0.763"
+          ],
+          "P": "0.007"
+        },
+        "recomputed": {
+          "or": 0.36390533,
+          "CI": [
+            0.17353626,
+            0.763109
+          ],
+          "ordinary_two_sided_wald_p": 0.00746112
+        },
+        "matching_point_and_CI_endpoints_at_print_precision": 3
+      },
+      {
+        "direction": "high_vs_low",
+        "source": "model I, same label",
+        "observed": {
+          "name": "high_vs_low",
+          "OR": "0.420",
+          "CI": [
+            "0.161",
+            "1.095"
+          ],
+          "P": "0.076"
+        },
+        "recomputed": {
+          "or": 0.41958042,
+          "CI": [
+            0.160745,
+            1.09519882
+          ],
+          "ordinary_two_sided_wald_p": 0.0760304
+        },
+        "matching_point_and_CI_endpoints_at_print_precision": 3
+      },
+      {
+        "direction": "low_vs_high",
+        "source": "prose, labeled moderate vs low",
+        "observed": {
+          "OR": "2.383",
+          "CI": [
+            "0.913",
+            "6.221"
+          ]
+        },
+        "recomputed": {
+          "or": 2.38333333,
+          "CI": [
+            0.91307622,
+            6.2210335
+          ],
+          "ordinary_two_sided_wald_p": 0.0760304
+        },
+        "matching_point_and_CI_endpoints_at_print_precision": 3
+      },
+      {
+        "direction": "moderate_vs_high",
+        "source": "prose, labeled high vs low",
+        "observed": {
+          "OR": "0.867",
+          "CI": [
+            "0.404",
+            "1.860"
+          ]
+        },
+        "recomputed": {
+          "or": 0.86730769,
+          "CI": [
+            0.40434037,
+            1.86036983
+          ],
+          "ordinary_two_sided_wald_p": 0.71464359
+        },
+        "matching_point_and_CI_endpoints_at_print_precision": 3
+      }
+    ],
+    "matching_points_and_CI_endpoints": 12,
+    "prose_last_or_differs_from_summary_0_1_on_matched_model": true
+  },
+  "independent_adaptation": {
+    "table2_record_role_sum": 415,
+    "table2_denominator": 415,
+    "table3_counts_sum": 371,
+    "sum_if_prose_medium_low_used": 386,
+    "table3_medium_low_count": 98,
+    "summed_gender_medium_low": 98,
+    "summed_age_medium_low": 98,
+    "published_percent": "26.4",
+    "table_medium_low_percent": 26.41509434,
+    "prose_medium_low_percent": 30.45822102
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "clinical": {
+    "journal": "海军军医大学学报",
+    "year": 2023,
+    "issue": 8,
+    "title": "认知储备对脑卒中患者认知障碍的预测作用",
+    "ages": [
+      27,
+      92
+    ],
+    "N": 291,
+    "event_total": 218,
+    "other_total": 73,
+    "event_code": 1,
+    "groups": [
+      {
+        "id": "low",
+        "n": 75
+      },
+      {
+        "id": "moderate",
+        "n": 175
+      },
+      {
+        "id": "high",
+        "n": 41
+      }
+    ],
+    "modelI": {
+      "covariates": [],
+      "reference": "low",
+      "rows": [
+        {
+          "name": "moderate_vs_low",
+          "OR": "0.364",
+          "CI": [
+            "0.174",
+            "0.763"
+          ],
+          "P": "0.007"
+        },
+        {
+          "name": "high_vs_low",
+          "OR": "0.420",
+          "CI": [
+            "0.161",
+            "1.095"
+          ],
+          "P": "0.076"
+        }
+      ]
+    },
+    "prose": {
+      "printed_names": [
+        "moderate_vs_low",
+        "high_vs_low"
+      ],
+      "rows": [
+        {
+          "OR": "2.383",
+          "CI": [
+            "0.913",
+            "6.221"
+          ]
+        },
+        {
+          "OR": "0.867",
+          "CI": [
+            "0.404",
+            "1.860"
+          ]
+        }
+      ],
+      "includes_global_p_under": "0.1"
+    }
+  },
+  "cao_nonclinical": {
+    "N": 371,
+    "table3_counts": [
+      4,
+      98,
+      255,
+      10,
+      4
+    ],
+    "medium_low_table": 98,
+    "medium_low_text": 113,
+    "medium_low_percent_printed": "26.4",
+    "gender_medium_low": [
+      36,
+      62
+    ],
+    "age_medium_low": [
+      8,
+      54,
+      36
+    ],
+    "working_activity_record_count": 399,
+    "reported_never_employed_count": 16,
+    "table2_total_denominator": 415
+  }
+}
