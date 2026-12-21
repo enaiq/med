@@ -1,0 +1,82 @@
+{
+  "observed_utc": "2026-12-21",
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "2b50704a3f393fbf200339aee6d3a4be70a4726b2db783751882d5fdee57f3fe",
+    "recursive_tree_entries": 11908,
+    "tree_truncated": false,
+    "actual_report_reads": [
+      {
+        "path": "reports/round-165/laryngeal-nodal-validation-orientation/report-zh.md",
+        "sha": "5c047dbefad21986b001b2d0bdc16b51e1f32328dac6678122ff05fb6f1f343d",
+        "distinction": "喉肿瘤结节验证，吴 .2024.1330276、田 .2025.10.010；部位近邻，疾病与统计层不同。"
+      },
+      {
+        "path": "reports/round-189/laryngeal-cartilage-diagnostic-evidence/report-zh.md",
+        "sha": "8b74677f45b91168d06f44b64a6ad3507d72239d7dd5f92dffae3b4c5b0ed6f0",
+        "distinction": "喉软骨诊断、影像证据与引用，瞿 .2020.05.022；病种和报告量不同。"
+      },
+      {
+        "path": "reports/round-230/adult-laryngeal-acc-grade-clock-citation-audit/report-zh.md",
+        "sha": "df8287c5b29be150c10f6ac6111777e3a703e1a69804c907dad7eef766e0a942",
+        "distinction": "北京同仁原发喉/下咽腺样囊性癌，.026-06449-1；肿瘤级别与生存。"
+      },
+      {
+        "path": "reports/round-231/adult-laryngeal-chondrosarcoma-seer-age-audit/report-zh.md",
+        "sha": "40b402b58f5cc2c0ef47c1713322380bc03a522f3fbdfba3057062e516db4258",
+        "distinction": "Dubal 喉软骨肉瘤，.24618；SEER年龄格点。"
+      },
+      {
+        "path": "reports/round-267/adult-laryngeal-dystonia-age-clock-and-cox-audit/report-zh.md",
+        "sha": "393192d871d7baa4169d8735fc24add4e4def6efca9ba2d2f51a9d58019afa1b",
+        "distinction": "旧厦门徐文 .20220329-00141 为喉肌张力障碍及健康对照而非麻痹；另文 .31146 为成人喉肌张力障碍，主要端点不同。机构近邻不用于推定个体交集。"
+      },
+      {
+        "path": "reports/round-270/adult-hypoglossal-palsy-review-denominator-audit/report-zh.md",
+        "sha": "afff5f8ec225bf1952685c45455d715a3831cdb9728a41860f3b0a3b39ba594a",
+        "distinction": "韩国综述 .2026.1816408 与印度 .10.3823/317 审舌下神经麻痹，按第XII颅神经队列。"
+      },
+      {
+        "path": "reports/round-272/unilateral-vocal-fold-paralysis-etiology-count-audit/report-zh.md",
+        "sha": "4a62117d2df60786c7da18119935a875620a5c510db03a3a898f3804a22a4c70",
+        "distinction": "台湾王 .0145561320965212 为单/双侧病因账本；北京同仁为发声随访；法国 .coa.13792 为单侧不动成人组合。与本轮厦门分神经组的声门闭合表非同一刊物或字段。"
+      }
+    ]
+  },
+  "public_index_queries": [
+    {
+      "q": "\"10.13201/j.issn.2096-7993.2024.05.015\" PubPeer Retraction Watch Blacklight erratum corrigendum retraction Metascience",
+      "observation": "Returned original metadata and unrelated literature; no matching indexed correction or disclosure in returned results."
+    },
+    {
+      "q": "\"喉肌神经源性损伤患者的声带运动特点研究\" 勘误 更正 撤稿 PubPeer 三组 9.09 0.503 0.91",
+      "observation": "Returned the original and unrelated records; no matching correction or indexed report addressing the same print fields."
+    },
+    {
+      "q": "\"10.13201/j.issn.2096-7993.2024.05.015\" site:pubpeer.com",
+      "observation": "No returned record independently describing the same exact discrepancy."
+    },
+    {
+      "q": "\"10.13201/j.issn.2096-7993.2024.05.015\" \"Blacklight\" OR \"Retraction Watch\" OR \"Metascience Observatory\" OR \"Evidence Guide\"",
+      "observation": "No returned record independently describing the same exact discrepancy."
+    },
+    {
+      "q": "\"喉肌神经源性损伤患者的声带运动特点研究\" \"表3\" \"勘误\" OR \"译文错误\" OR \"更正\" OR \"数据错误\" -site:pmc.ncbi.nlm.nih.gov -site:pubmed.ncbi.nlm.nih.gov -site:whuhzzs.com",
+      "observation": "No returned record independently describing the same exact discrepancy."
+    }
+  ],
+  "scope": "Query-level public coverage only; excludes restricted Blacklight CSV, unavailable records, and any claim of comprehensive novelty.",
+  "gates": [
+    {
+      "item": "Xu 2024 exact credited article, PMC author-text carrier PMC11387309",
+      "event": "Normal initially indexed group methods excerpt and independent normal journal HTML abstract/tables were obtained; later PMC find displayed a browser reCAPTCHA.",
+      "decision": "Closed original further full-text lookups and all same-content equivalents; only previously obtained normal abstract/table/group-method fields retained."
+    },
+    {
+      "item": "Liu et al., separate Xiamen 14+14 study, Journal of Voice 10.1016/j.jvoice.2022.04.009, PMID35718699",
+      "event": "Initially indexed abstract/bibliography; subsequent NLM displayed Checking your browser.",
+      "decision": "Entire comparison excluded, no further original/equivalent route; age range and individual overlap not inferred."
+    }
+  ]
+}
