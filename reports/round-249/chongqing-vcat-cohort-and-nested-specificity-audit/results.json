@@ -1,0 +1,152 @@
+{
+  "compared_group_totals": [
+    134,
+    107
+  ],
+  "rate_integer_counts_by_printed_grouping": {
+    "abstract_methods": [
+      {
+        "positive": 85,
+        "negative": 49,
+        "sensitivity": 847,
+        "specificity": 878,
+        "true_positives": [
+          72
+        ],
+        "true_negatives": [
+          43
+        ]
+      },
+      {
+        "positive": 33,
+        "negative": 101,
+        "sensitivity": 909,
+        "specificity": 861,
+        "true_positives": [
+          30
+        ],
+        "true_negatives": [
+          87
+        ]
+      },
+      {
+        "positive": 33,
+        "negative": 52,
+        "sensitivity": 909,
+        "specificity": 750,
+        "true_positives": [
+          30
+        ],
+        "true_negatives": [
+          39
+        ]
+      }
+    ],
+    "table1_and_caption": [
+      {
+        "positive": 56,
+        "negative": 51,
+        "sensitivity": 847,
+        "specificity": 878,
+        "true_positives": [],
+        "true_negatives": []
+      },
+      {
+        "positive": 21,
+        "negative": 86,
+        "sensitivity": 909,
+        "specificity": 861,
+        "true_positives": [],
+        "true_negatives": []
+      },
+      {
+        "positive": 21,
+        "negative": 35,
+        "sensitivity": 909,
+        "specificity": 750,
+        "true_positives": [],
+        "true_negatives": []
+      }
+    ]
+  },
+  "partitions_with_all_six_rates_at_134": [
+    {
+      "healthy": 49,
+      "mci": 52,
+      "dementia": 33
+    }
+  ],
+  "partitions_with_all_six_rates_at_107": [],
+  "mean_group_total_windows": [
+    {
+      "stratum": "healthy",
+      "abstract_methods": {
+        "lower_inclusive": 1179.675,
+        "upper_exclusive": 1180.165,
+        "compatible_sums": [
+          1180
+        ]
+      },
+      "table_header": {
+        "lower_inclusive": 1227.825,
+        "upper_exclusive": 1228.335,
+        "compatible_sums": [
+          1228
+        ]
+      }
+    },
+    {
+      "stratum": "mci",
+      "abstract_methods": {
+        "lower_inclusive": 891.54,
+        "upper_exclusive": 892.06,
+        "compatible_sums": [
+          892
+        ]
+      },
+      "table_header": {
+        "lower_inclusive": 600.075,
+        "upper_exclusive": 600.425,
+        "compatible_sums": []
+      }
+    },
+    {
+      "stratum": "dementia",
+      "abstract_methods": {
+        "lower_inclusive": 349.965,
+        "upper_exclusive": 350.295,
+        "compatible_sums": [
+          350
+        ]
+      },
+      "table_header": {
+        "lower_inclusive": 222.705,
+        "upper_exclusive": 222.915,
+        "compatible_sums": []
+      }
+    }
+  ],
+  "specificity_at_matched_cutoff": {
+    "table_mixed_tn": [
+      87
+    ],
+    "prose_mixed_tn": [
+      95
+    ],
+    "mci_only_tn": [
+      39
+    ],
+    "implied_healthy_tn_table": [
+      48
+    ],
+    "implied_healthy_tn_prose": [
+      56
+    ],
+    "healthy_count": 49
+  },
+  "exact_country_auc_match_by_measure": {
+    "vcat": true,
+    "moca": true,
+    "mmse": true
+  }
+}
