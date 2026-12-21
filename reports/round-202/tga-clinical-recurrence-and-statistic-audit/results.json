@@ -1,0 +1,159 @@
+{
+  "xiamenCongress": {
+    "totalPerGroup": 73,
+    "migrainePrintedP": 0.028,
+    "historyOfHypertensionPrintedP": 0.003,
+    "migraine": {
+      "aggregate": {
+        "groupSizes": [
+          73,
+          73
+        ],
+        "featureCounts": [
+          9,
+          2
+        ]
+      },
+      "pearsonX2": 4.817508417508417,
+      "pearsonP": 0.02817204006748364,
+      "continuityCorrectedP": 0.05992735430371421,
+      "fisherTwoSidedP": 0.05557991338211329
+    },
+    "historyOfHypertension": {
+      "aggregate": {
+        "groupSizes": [
+          73,
+          73
+        ],
+        "featureCounts": [
+          29,
+          13
+        ]
+      },
+      "pearsonX2": 8.556776556776557,
+      "pearsonP": 0.003442384022710576,
+      "continuityCorrectedP": 0.006099721096665456,
+      "fisherTwoSidedP": 0.0057391130216847405
+    },
+    "migrainePairedHypotheses": [
+      {
+        "sharedPositivePairCountHypothesis": 0,
+        "discordantCountHypothesis12": 9,
+        "discordantCountHypothesis21": 2,
+        "twoSidedExactP": 0.0654296875
+      },
+      {
+        "sharedPositivePairCountHypothesis": 1,
+        "discordantCountHypothesis12": 8,
+        "discordantCountHypothesis21": 1,
+        "twoSidedExactP": 0.0390625
+      },
+      {
+        "sharedPositivePairCountHypothesis": 2,
+        "discordantCountHypothesis12": 7,
+        "discordantCountHypothesis21": 0,
+        "twoSidedExactP": 0.015625
+      }
+    ]
+  },
+  "tempisOriginal": {
+    "printedP": {
+      "migraine": 0.02,
+      "hypothyroidism": 0.009,
+      "atrialFibrillation": "<0.001"
+    },
+    "migraine": {
+      "aggregate": {
+        "groupSizes": [
+          90,
+          19
+        ],
+        "featureCounts": [
+          13,
+          0
+        ]
+      },
+      "pearsonX2": 3.116087962962965,
+      "pearsonP": 0.0775226913123288,
+      "continuityCorrectedP": 0.16889991594021903,
+      "fisherTwoSidedP": 0.11899921529413465
+    },
+    "hypothyroidism": {
+      "aggregate": {
+        "groupSizes": [
+          90,
+          19
+        ],
+        "featureCounts": [
+          25,
+          0
+        ]
+      },
+      "pearsonX2": 6.848544973544979,
+      "pearsonP": 0.00887134927309019,
+      "continuityCorrectedP": 0.02051957132622828,
+      "fisherTwoSidedP": 0.005916691602391622
+    },
+    "atrialFibrillation": {
+      "aggregate": {
+        "groupSizes": [
+          90,
+          19
+        ],
+        "featureCounts": [
+          1,
+          4
+        ]
+      },
+      "pearsonX2": 14.253968735942417,
+      "pearsonP": 0.00015972364100291792,
+      "continuityCorrectedP": 0.0015137408601260116,
+      "fisherTwoSidedP": 0.003085451808150101
+    },
+    "age": {
+      "n": [
+        90,
+        19
+      ],
+      "groupAges": [
+        {
+          "mean": 63.3,
+          "sd": 11.2
+        },
+        {
+          "mean": 68.8,
+          "sd": 6.1
+        }
+      ],
+      "overallPrinted": {
+        "mean": 64,
+        "sd": 8
+      },
+      "overallPrintedSdUpper": 8.5,
+      "weightedMean": 64.25871559633028,
+      "meanRangeWithRounding": [
+        64.20871559633028,
+        64.30871559633026
+      ],
+      "pooledSampleSdCenter": 10.67556235841305,
+      "pooledSampleSdLower": 10.620129262737553,
+      "pooledSdLowerEitherConvention": 10.57130082357894
+    },
+    "recurrenceEndpointCounts": {
+      "evaluatedCohort": 109,
+      "recurrentGroup": 19,
+      "recurrentGroupFraction": 0.1743119266055046,
+      "withinRecurrentGroupPriorHistory": 13,
+      "afterIndexDuringFollowUp": 6,
+      "afterIndexFractionAmongRecurrentGroup": 0.3157894736842105
+    }
+  },
+  "domesticJournalControl": {
+    "total": 15,
+    "recurrentReported": 2,
+    "onePersonOneObservationCandidateFemale": 10,
+    "fractionForFemale": 0.6666666666666666,
+    "singleDecimalPercent": 66.7,
+    "integerPercent": 67
+  }
+}

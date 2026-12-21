@@ -1,0 +1,93 @@
+{
+  "checked_on_utc": "2026-12-21",
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "pin": "7981a2efffbbd9ae0303204a40e69edf6f856d5d66264b2f455426f7af200826",
+    "tree_paths": 9122,
+    "truncated": false,
+    "exact_topic_path_expression": "adrenal.*(lymphoma|dlbcl)|(lymphoma|dlbcl).*adrenal|肾上腺.*淋巴瘤",
+    "exact_topic_path_hits": [],
+    "read_report_paths": [
+      "reports/round-13/dlbcl-pdl1-meta-chain/report-zh.md",
+      "reports/round-139/adrenal-oncocytic-lwb-denominator-audit/report-zh.md",
+      "reports/round-173/dlbcl-interim-pet-criteria-evidence/report-zh.md",
+      "reports/round-176/adrenal-metastasis-ct-polarity/report-zh.md",
+      "reports/round-183/adrenal-ganglioneuroma-cohort-and-mode-audit/report-zh.md",
+      "reports/round-192/primary-cardiac-lymphoma-metadata-and-denominators/report-zh.md",
+      "reports/round-196/primary-testicular-dlbcl-survival-and-denominators/report-zh.md",
+      "reports/round-199/cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md",
+      "reports/round-199/primary-hepatic-lymphoma-citation-and-denominator-audit/report-zh.md",
+      "reports/round-200/primary-pulmonary-dlbcl-followup-and-cox-audit/report-zh.md",
+      "reports/round-201/primary-bone-dlbcl-wald-and-pathology-audit/report-zh.md",
+      "reports/round-36/adrenal-incidentaloma-lineage/report-zh.md"
+    ],
+    "result": "按原刊 DOI、机构入组及实际字段复核；肾上腺偶发瘤、皮质嗜酸、转移、节细胞神经瘤及各器官 DLBCL 为不同已做证据。"
+  },
+  "searches": [
+    {
+      "method": "公开精确 DOI 搜索，限制 PubPeer、Retraction Watch、Blacklight、Metascience Observatory 域",
+      "queries": [
+        {
+          "q": "\"10.13201/j.issn.1001-1420.2022.06.010\"",
+          "domains": [
+            "pubpeer.com",
+            "retractionwatch.com",
+            "blacklight.science",
+            "metascienceobservatory.org"
+          ]
+        },
+        {
+          "q": "\"10.3389/fendo.2021.636658\"",
+          "domains": [
+            "pubpeer.com",
+            "retractionwatch.com",
+            "blacklight.science",
+            "metascienceobservatory.org"
+          ]
+        },
+        {
+          "q": "\"10.1007/s00277-019-03740-9\"",
+          "domains": [
+            "pubpeer.com",
+            "retractionwatch.com",
+            "blacklight.science",
+            "metascienceobservatory.org"
+          ]
+        }
+      ],
+      "result": "组合返回空结果"
+    },
+    {
+      "method": "公开正文中查精确 DOI",
+      "queries": [
+        {
+          "ref_id": "https://blacklight.science/posts/papers-report-rng-data/",
+          "pattern": "10.13201/j.issn.1001-1420.2022.06.010"
+        },
+        {
+          "ref_id": "https://blacklight.science/posts/papers-report-rng-data/",
+          "pattern": "10.3389/fendo.2021.636658"
+        },
+        {
+          "ref_id": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+          "pattern": "10.13201/j.issn.1001-1420.2022.06.010"
+        },
+        {
+          "ref_id": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+          "pattern": "10.3389/fendo.2021.636658"
+        }
+      ],
+      "result": "郑州和华西两 DOI 在 Blacklight 公告及 Metascience Observatory Findings 的公开正文没有匹配"
+    },
+    {
+      "method": "公开检索期刊更正、相关报道，未取受阻来源后续版本",
+      "queries": [
+        "\"10.13201/j.issn.1001-1420.2022.06.010\" \"4.489\" OR \"6.152\" OR 勘误 OR 更正",
+        "\"10.3389/fendo.2021.636658\" (\"corrigendum\" OR \"erratum\" OR \"correction\" OR site:pubpeer.com OR site:retractionwatch.com OR site:blacklight.science OR site:metascienceobservatory.org)"
+      ],
+      "result": "结果有一般相关论文和引文，未见针对本轮具体位置的正式更正或在先核查"
+    }
+  ],
+  "boundary": "仅为可见页面的有界检索，不含黑名单完整名册、访问受阻路径或等价资料。"
+}
