@@ -1,0 +1,153 @@
+{
+  "as_of": "2026-12-21T10:19Z",
+  "matrix_order": [
+    "TP",
+    "FN",
+    "FP",
+    "TN"
+  ],
+  "category_order": [
+    "4A",
+    "4B",
+    "4C",
+    "5"
+  ],
+  "studies": {
+    "middle_china": {
+      "source": "LI_2020",
+      "n_people": 51,
+      "ages": [
+        20,
+        84
+      ],
+      "final_pathology": {
+        "benign": 46,
+        "atypical": 8,
+        "malignant": 4
+      },
+      "four_category_total": [
+        39,
+        13,
+        5,
+        1
+      ],
+      "four_category_benign": [
+        36,
+        7,
+        2,
+        1
+      ],
+      "category_4c_strict_malignant": 2,
+      "p_category_printed": ".002",
+      "downgrade": {
+        "all": 4,
+        "benign": 4,
+        "printed_FN": [
+          1,
+          7
+        ],
+        "printed_FP": [
+          2,
+          6
+        ]
+      },
+      "table4_tenths_percent": {
+        "Emean": [
+          826,
+          750
+        ],
+        "SD": [
+          543,
+          833
+        ],
+        "Ratio": [
+          913,
+          500
+        ]
+      }
+    },
+    "korea": {
+      "source": "CHUNG_2016",
+      "n_people": 71,
+      "ages": [
+        21,
+        85
+      ],
+      "final_pathology": {
+        "benign": 61,
+        "atypical": 12,
+        "malignant": 6
+      },
+      "four_category_total": [
+        57,
+        16,
+        5,
+        1
+      ],
+      "four_category_benign": [
+        47,
+        11,
+        2,
+        1
+      ],
+      "category_4c_strict_malignant": 3,
+      "p_category_printed": ".002",
+      "downgrade": {
+        "all": 3,
+        "benign": 3,
+        "printed_FN": [
+          1,
+          5
+        ],
+        "printed_FP": [
+          3,
+          11
+        ]
+      },
+      "table4_tenths_percent": {
+        "Emean": [
+          833,
+          607
+        ]
+      }
+    },
+    "cite_control": {
+      "source": "NODULES_2022",
+      "n": [
+        44,
+        70
+      ],
+      "correct": [
+        34,
+        62
+      ],
+      "cites": "LI_2020"
+    },
+    "pumch": {
+      "source": "PUMCH_IPN_2024",
+      "mother_source": "PUMCH_PARENT_2022",
+      "registration": "NCT04429269",
+      "ages": [
+        35,
+        70
+      ],
+      "parent_people": 2737,
+      "parent_lesions": 2844,
+      "parent_pathology": [
+        1935,
+        909
+      ],
+      "ipn_people": 154,
+      "ipn_lesions": 160,
+      "ipn_pathology": [
+        116,
+        12,
+        32
+      ],
+      "two_modality_detected": [
+        141,
+        73
+      ]
+    }
+  }
+}
