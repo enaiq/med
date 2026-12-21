@@ -1,0 +1,224 @@
+{
+  "audit_date_utc": "2026-12-21",
+  "scope": "Published aggregate clinical endpoints, percentages and arm labels, no participant records",
+  "trial": "MURANO",
+  "registration_id": "NCT02005471",
+  "arm_order": [
+    "VenR",
+    "BR"
+  ],
+  "sources": {
+    "domestic_2020": {
+      "citation": "邹鹤松、易树华、邱录贵，《维奈克拉在慢性淋巴细胞白血病中的耐药机制及治疗策略》，中华血液学杂志 2020;41(9):783–787",
+      "doi": "10.3760/cma.j.issn.0253-2727.2020.09.018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7595867/",
+      "print_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7595867/pdf/#page=1",
+      "locator": "p.783，第二节首个MURANO句；参考文献[10]",
+      "venr_pfs_2y_pct_printed": 83.5,
+      "venr_pfs_3y_pct_printed": 71.4,
+      "actual_reference_doi": "10.1200/JCO.18.01580"
+    },
+    "initial_randomized_report": {
+      "citation": "Seymour et al., N Engl J Med. 2018;378:1107–1120",
+      "doi": "10.1056/NEJMoa1713976",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1713976",
+      "print_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1713976?download=true#page=8",
+      "locator": "Abstract, Results for 24-month PFS; Table 1, p.1114, for any-time PB uMRD",
+      "population": "Randomized groups",
+      "median_followup_months": 23.8,
+      "arm_n": [
+        194,
+        195
+      ],
+      "pfs_2y_pct": [
+        84.9,
+        36.3
+      ],
+      "pfs_hr": 0.17,
+      "pfs_hr_ci95": [
+        0.11,
+        0.25
+      ],
+      "any_time_pb_umrd_n": [
+        162,
+        45
+      ],
+      "any_time_pb_umrd_pct": [
+        83.5,
+        23.1
+      ],
+      "earlier_prespecified_timepoint_pb_umrd_n": [
+        121,
+        26
+      ],
+      "earlier_prespecified_timepoint_pb_umrd_pct": [
+        62.4,
+        13.3
+      ]
+    },
+    "ema_2018": {
+      "citation": "EMA/CHMP, Venclyxto variation assessment report, H-C-4106-II-0008",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/venclyxto-h-c-4106-ii-0008-epar-assessment-report-variation_en.pdf#page=22",
+      "locator": "p.22, study GO28667, PB uMRD any-time row and earlier time-point row",
+      "any_time_pb_umrd_n": [
+        162,
+        45
+      ],
+      "arm_n": [
+        194,
+        195
+      ]
+    },
+    "jco_2019_update": {
+      "citation": "Kater et al., J Clin Oncol. 2019;37(4):269–277; first online 2018-12-03",
+      "doi": "10.1200/JCO.18.01580",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.18.01580",
+      "locator": "Abstract Results; main text Results, Patients and Treatment and Efficacy; Publisher’s Note",
+      "data_cutoff": "2018-05-08",
+      "median_followup_months": 36,
+      "arm_n": [
+        194,
+        195
+      ],
+      "pfs_3y_pct": [
+        71.4,
+        15.2
+      ],
+      "pfs_3y_ci95": [
+        [
+          64.8,
+          78.1
+        ],
+        [
+          9.1,
+          21.4
+        ]
+      ],
+      "pfs_hr": 0.16,
+      "pfs_hr_ci95": [
+        0.12,
+        0.23
+      ],
+      "venr_completed_count": 130,
+      "venr_completed_pct_abstract": 67,
+      "venr_completed_pct_results": 65,
+      "venr_completed_combination_phase_count": 174,
+      "venr_completed_combination_phase_pct": 90,
+      "correction_notice_scope": "Publisher’s Note, appendix Figure A5; 2019-01-10 online correction"
+    },
+    "blood_2025_final": {
+      "citation": "Kater et al., Blood. 2025;145(23):2733–2745",
+      "doi": "10.1182/blood.2024025525",
+      "url": "https://ashpublications.org/blood/article/145/23/2733/535766/The-MURANO-study-final-analysis-and-retreatment",
+      "locator": "Results, Table 1, main study column header and the four GC rows (HTML around lines 191, 194, 220–224); sex rows as positive control",
+      "arm_n": [
+        194,
+        195
+      ],
+      "gc_labels": [
+        "0–2",
+        "3–4",
+        "≥5",
+        "Unknown"
+      ],
+      "gc_counts": [
+        [
+          106,
+          34,
+          14,
+          40
+        ],
+        [
+          114,
+          29,
+          17,
+          35
+        ]
+      ],
+      "gc_pct_printed": [
+        [
+          54.4,
+          17.4,
+          7.2,
+          20.5
+        ],
+        [
+          58.5,
+          14.9,
+          8.7,
+          17.9
+        ]
+      ],
+      "sex_labels": [
+        "Male",
+        "Female"
+      ],
+      "sex_counts": [
+        [
+          136,
+          58
+        ],
+        [
+          151,
+          44
+        ]
+      ],
+      "sex_pct_printed": [
+        [
+          70.1,
+          29.9
+        ],
+        [
+          77.4,
+          22.6
+        ]
+      ]
+    }
+  },
+  "repository_dedup": {
+    "repo": "enaiq/med",
+    "fixed_review_commit": "ee5d6485e95da874cd8ebfc0958e6336dfc43a0be11b42f78ce2e29c151fb832",
+    "paths_in_fixed_tree": 9720,
+    "actual_neighbor_reports": [
+      {
+        "path": "reports/round-01/cll/report-zh.md",
+        "blob": "c3e79faf768520cbfed84d7e194a5668a256b73905de2144fb9bb936ab746da4"
+      },
+      {
+        "path": "reports/round-120/cll14-fish-ttnt/report-zh.md",
+        "blob": "a1879331b50dee6f21c33e4fbb27e9bd3e378cd2bfc8f642ec094f6b51350967"
+      },
+      {
+        "path": "reports/round-156/bruin-cll321-venetoclax-safety-lineage/report-zh.md",
+        "blob": "299457f409bb6449480fb0af49de511ad3c862475307a76a058ed11c1942560d"
+      },
+      {
+        "path": "reports/round-172/alpine-safety-endpoint-lineage/report-zh.md",
+        "blob": "79cafaf760e3d5f1b61181fac2cbade4a3c679f7a70a48104d4f209377e83f7e"
+      },
+      {
+        "path": "reports/round-122/mcl-maintenance-shine-triangle/report-zh.md",
+        "blob": "3254f39f50de6beb8ee377fb34fbbc4573a6f65495cdcc846e908ce6ee798ad1"
+      }
+    ],
+    "exact_probes": [
+      "MURANO",
+      "NCT02005471",
+      "NEJMoa1713976",
+      "JCO.18.01580",
+      "blood.2024025525",
+      "2020.09.018"
+    ]
+  },
+  "public_prior_search": {
+    "scope": "Public-index discovery, around exact DOI/title/field combinations",
+    "queries": [
+      "MURANO 83.5 71.4 2020.09.018 erratum correction",
+      "MURANO 106 (54.4) 34 (17.4) 2024025525 correction",
+      "MURANO 130 65 67 JCO.18.01580 correction",
+      "MURANO NCT02005471 Blacklight Metascience Observatory PubPeer Retraction Watch"
+    ],
+    "known_issue": "JCO Publisher’s Note, Appendix A5",
+    "coverage_limit": "Searchable public metadata, not full indexes or archives"
+  }
+}
