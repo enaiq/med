@@ -1,0 +1,150 @@
+{
+  "schema": "med-aggregate-provenance-v1",
+  "round": 230,
+  "snapshot": {
+    "branch": "review/med-audits",
+    "sha": "e82936b170a8d75ec6765b408f78c22a3a1f34f02376cb4a2fb03eefa2f4847d",
+    "entries": 10225,
+    "truncated": false,
+    "read_nearby": [
+      "R43 PORT-C",
+      "R49 IMpower010/KEYNOTE-091",
+      "R138 adjuvant IALT/JBR.10/LACE",
+      "R150 stage-I consensus",
+      "R157 GBM bevacizumab",
+      "R193 PORT-C/Lung ART",
+      "R194 adjuvant colon bevacizumab",
+      "R229 APACT"
+    ],
+    "exact_parent": "E1505 / NCT00324805 / 10.1016/S1470-2045(17)30691-5"
+  },
+  "sources": {
+    "cn_csco": {
+      "url": "https://www.csco.org.cn/cn/ncontent.aspx?oid=6573",
+      "loc": "[WCLC2015]早期非小细胞肺癌 conference report, first visible 2015-09 lines 104–120. L107 efficacy copy, L112 fatal event label, L113 DSMC wording, L118 Wakelee conference paper, L120 exact OncLive source; Medlive translation credited."
+    },
+    "news_intermediate": {
+      "url": "https://www.onclive.com/view/survival-not-improved-by-adjuvant-bevacizumab-in-nsclc",
+      "loc": "OncLive report, September 9, 2015, L100 fatal-event wording, L102 interim wording; contemporaneous reporting, not the author abstract."
+    },
+    "original_meeting": {
+      "url": "https://dev.iaslc.org/search-speaker?search_speaker=34791",
+      "loc": "IASLC public abstract attached to Heather Wakelee, Results of E1505, Methods L137 and Results L142–144. Slides and presentation excluded."
+    },
+    "cn_jebm": {
+      "url": "https://www.jebm.cn/cn/article/pdf/preview/10.12019/j.issn.1671-5144.2016.01.002.pdf#page=4",
+      "loc": "张一辰等，《2015年改变肺癌临床实践的研究进展》，印页7, §6 E1505, text lines 225/228/232–245; ref [14], PLEN04.03. Formal journal secondary source, separately treats OS and DFS."
+    },
+    "final_article": {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1470204517306915",
+      "doi": "10.1016/S1470-2045(17)30691-5",
+      "loc": "Lancet Oncology 2017 Dec;18(12):1610–1623; Findings, DOI and online first date 2017-11-09. Only initially visible official abstract and research-context excerpts. Later direct PMC and NLM routes had verification barriers; no further attempts or equivalent."
+    },
+    "cn_bjc": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/7306.html",
+      "loc": "北京大学肿瘤医院《全球肿瘤快讯》，2017‑11‑20, L214 2017 online article and L219 randomization; L221 explicitly separates overall fatalities 15/19 from at-least-possible attribution 3/10 when reordered A/B."
+    },
+    "cn_msco": {
+      "url": "https://www.msco.org.mo/oncologynews/56",
+      "loc": "Macau Society of Clinical Oncology, November 2017, E1505 outcome paragraph L30 explicitly distinguishes deaths and attribution. Positive reference only."
+    },
+    "nci_identity": {
+      "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004246.v1.p1",
+      "loc": "Public NCTN metadata page, E1505 & NCT00324805 L4–6. No datasets accessed. ClinicalTrials.gov direct page met verification barrier."
+    },
+    "known_audit": {
+      "url": "https://academicaudit.site/audits/clin-pmc5789803/",
+      "loc": "Academic Audit public case clin-pmc5789803, L46–66, same parent trial. Main HR/CI, sex counts, registration and the safety grades 3–5 pooled count within its checked scope; distinct from this Chinese news transmission chain."
+    }
+  },
+  "data": {
+    "trial": "NCT00324805",
+    "arms": [
+      "A chemotherapy",
+      "B chemotherapy plus bevacizumab"
+    ],
+    "randomized": [
+      749,
+      752
+    ],
+    "early": {
+      "followup_median_months": 41,
+      "information": {
+        "observed_os_events": 412,
+        "planned_os_events": 676,
+        "printed_percent": 60.9,
+        "committee_action": "recommend releasing results based on conditional power; prespecified futility boundary not crossed"
+      },
+      "os": {
+        "hr": 0.99,
+        "ci": [
+          0.81,
+          1.21
+        ],
+        "p": 0.93
+      },
+      "dfs": {
+        "hr": 0.98,
+        "ci": [
+          0.84,
+          1.14
+        ],
+        "p": 0.75
+      },
+      "grade5": {
+        "role": "grade 5 adverse events per arm; no restriction to treatment attribution stated for that result sentence",
+        "counts": [
+          16,
+          19
+        ],
+        "printed_whole_pct": [
+          2,
+          3
+        ]
+      }
+    },
+    "cn_translation": {
+      "fatal_label": "治疗相关死亡率",
+      "pct": [
+        2,
+        3
+      ],
+      "committee_term": "研究应为无混杂因素"
+    },
+    "news_translation_source": {
+      "fatal_label": "treatment-related deaths",
+      "pct": [
+        2,
+        3
+      ],
+      "committee_term": "unblinded"
+    },
+    "later": {
+      "followup_median_months": 50.3,
+      "os": {
+        "hr": 0.99,
+        "ci": [
+          0.82,
+          1.19
+        ],
+        "p": 0.9
+      },
+      "china_positive_control": {
+        "version": "2017 November",
+        "deaths_treatment_period": [
+          15,
+          19
+        ],
+        "at_least_possibly_related": [
+          3,
+          10
+        ]
+      }
+    }
+  },
+  "prior": {
+    "fixed_snapshot_check": "Exact study ID, acronym, paper DOI and adjacent reports.",
+    "already_published": "OncLive 2015 earlier fatal-event attribution phrase; Academic Audit exact parent trial but distinct tests; public-index PubPeer, Blacklight, Retraction Watch and correction queries for exact IDs and thesis wording.",
+    "limits": "No claim of global originality. The WCLC and final paper versions are different releases. The arithmetic denominators in the offline check are explicitly randomized arm size for illustration, not necessarily the source's safety population or event-risk estimand."
+  }
+}
