@@ -1,0 +1,74 @@
+{
+  "groupOrder": [
+    "PD-PA",
+    "PD-NPA",
+    "HC"
+  ],
+  "cohortClosure": {
+    "enrolledTotal": 94,
+    "documentedExclusions": 4,
+    "tableN": [
+      27,
+      37,
+      26
+    ],
+    "tableTotal": 90
+  },
+  "unitWeightedAsTotals": {
+    "table": [
+      [
+        584
+      ],
+      [
+        232
+      ],
+      [
+        107
+      ]
+    ],
+    "earlier": [
+      [],
+      [
+        232
+      ],
+      []
+    ]
+  },
+  "mmseForPdnpa": {
+    "n": 37,
+    "meanPrint": 27.86,
+    "sdPrint": 4.85,
+    "meanPermittedRangeClosed": [
+      27.855,
+      27.865
+    ],
+    "sdLowerPrint": 4.845,
+    "sdUpperIfEligibleAndContinuousConservative": 2.022963138841415,
+    "sdUpperIfEligibleAndInteger": 1.3777061753347675,
+    "minimumGapConservative": 2.8220368611585847
+  },
+  "positiveControls": {
+    "tableMmseAnova": {
+      "F": 1.245698442997621,
+      "df": [
+        2,
+        87
+      ],
+      "p": 0.29282051470029974
+    },
+    "tableSexPearson": {
+      "chi2": 0.15202923060469684,
+      "df": 2,
+      "p": 0.9268026609592888
+    }
+  },
+  "checks": {
+    "cohortRolesClose": true,
+    "sexCountsClose": true,
+    "asTotalsUniqueAtTableN": true,
+    "twoAsCountsExcludedAtEarlierN": true,
+    "printedSdLowerAboveConservativeBound": true,
+    "anovaPRoundsToPrint": true,
+    "sexPearsonPRoundsToPrint": true
+  }
+}
