@@ -1,0 +1,89 @@
+{
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "pin": "dcd1baef8c1d5a878beeee77ae9dc62b7708365c978175bba97e391bf8fc121c",
+    "tree": "6e75076fd7cfa4586872942894b1a1f5fbbec8971a04c2706b102c91358ab986",
+    "recursivePathCount": 12274,
+    "untruncated": true,
+    "actuallyRead": [
+      {
+        "path": "reports/round-162/gbs-prognostic-endpoint-audit/report-zh.md",
+        "sha": "c7a652474cd0bcc127fe7ea80b1cd7db6aafb01679d71261b4536e1bb197bada"
+      },
+      {
+        "path": "reports/round-196/autoimmune-encephalitis-prognosis-aggregate-audit/report-zh.md",
+        "sha": "17a4efe3637abd7417567aa415992178f4f351766c39a9470e1345097f3fa08d"
+      },
+      {
+        "path": "reports/round-211/aethera-neuropathy-and-subsequent-endpoints/report-zh.md",
+        "sha": "f945b731c7ad653bc26b719dde3054195e9e1fce54350642e11030908596c916"
+      },
+      {
+        "path": "reports/round-240/adult-miller-fisher-direction-and-enrollment-audit/report-zh.md",
+        "sha": "a4151af2e113aa14445803562d7fc95829e9f3437e3e7a5d18a4a742643129fd"
+      },
+      {
+        "path": "reports/round-252/adult-isolated-abducens-palsy-recovery-denominator-audit/report-zh.md",
+        "sha": "6e9588ae716745c09f884a963a1095bfc1b5553aa43b17c94ee26c081c3e3c67"
+      },
+      {
+        "path": "reports/round-281/adult-internuclear-ophthalmoplegia-control-denominator-audit/report-zh.md",
+        "sha": "2d6f7bbcfb82055a73d7c0fc35681c19cd7cf6048e6328fc5cfb1bde9edd2491"
+      },
+      {
+        "path": "reports/round-282/adult-ocular-tilt-reaction-exact-test-audit/report-zh.md",
+        "sha": "c5ee4ad67d79557af5978e02da216e16d68afe1f58218276d2ef11b67321a202"
+      },
+      {
+        "path": "reports/round-120/neuroblastoma-screening-denominators/report-zh.md",
+        "sha": "c08cea7b23e9ac48feb752f8b8954495a51840204320a42481538d5d9068c5ba"
+      },
+      {
+        "path": "reports/round-215/adult-antiglon5-relapse-km-aggregate-audit/report-zh.md",
+        "sha": "502b3cd43499492f396071d3bc427558a3820e401ed0a17385ea1b260bc98365"
+      },
+      {
+        "path": "reports/round-220/adult-neurosarcoidosis-prevalence-and-outcome-audit/report-zh.md",
+        "sha": "d7f75659b8cab6f6768ff6acff254e734ea63f79ce74b3220726c07b59e394ac"
+      },
+      {
+        "path": "reports/round-223/adult-cerebellar-ataxia-function-threshold-and-visit-audit/report-zh.md",
+        "sha": "82171fa8b682567dda543bfa62b0ed53012f4194246c0639bdd5fcda6c65edb4"
+      },
+      {
+        "path": "reports/round-226/adult-gfap-astrocytopathy-relapse-aggregate-audit/report-zh.md",
+        "sha": "ff72d8f3b3ab880ae1afd1b213e461347c2713d397803db88795e18d5814367f"
+      },
+      {
+        "path": "reports/round-278/adult-post-stroke-olivary-degeneration-statistical-audit/report-zh.md",
+        "sha": "fd5d961222380df31d737417a3bc24b302b00bd833e52fcca6f3c083c3e6d119"
+      }
+    ],
+    "difference": "R240 Miller Fisher南方母及R162 GBS总母均与本案不同；R215抗IgLON5、R226 GFAP、R223成年小脑性共济失调、R278出血后HOD、R281 INO、R282眼倾斜不覆盖这篇成年OMS。R120神经母细胞瘤筛查是另一人群。"
+  },
+  "publicPriorSearch": {
+    "queries": [
+      "\"10.1001/archneurol.2012.1173\" (correction OR erratum OR corrigendum OR PubPeer OR Blacklight OR Metascience Observatory OR Evidence Guide) Klaas cause of death",
+      "\"Adult-Onset Opsoclonus-Myoclonus Syndrome\" Klaas \"cause of death\" \"correction\" 60 2012 erratum table 3",
+      "\"Adult-Onset Opsoclonus-Myoclonus Syndrome\" \"654\" \"655\" \"2013\" Klaas JAMA correspondence 70(5)",
+      "\"10.1001/archneurol.2012.1173\" \"death\" site:pubpeer.com OR site:evidenceguide.org OR site:retractionwatch.com OR site:metascienceobservatory.org OR site:blacklight.metascienceobservatory.org",
+      "\"Klaas\" \"60\" \"28\" \"opsoclonus\" \"115\" mortality error abstract table 3 erratum"
+    ],
+    "observed": "公开命中包括原刊、作者摘要与关联来函/答复（2013，70卷5期654–655）；所见书目与开放索引未定位这一个死因字段的正式勘误或相同核查。检索有界，未取Blacklight CSV。"
+  },
+  "excluded": [
+    {
+      "id": "10.1007/s10072-020-05029-6",
+      "status": "MFS墨西哥期刊全文明确订阅预览；停全文和等价，不入本报告。"
+    },
+    {
+      "id": "10.1001/jamaneurol.2015.4607",
+      "status": "另一OMS队列的JAMA正文请求Internal Error；停原与等价，不入终件。"
+    },
+    {
+      "id": "10.5935/0004-2749.2022-0024",
+      "status": "青岛成年综述题录提及本源，但不将其个案或未核实的组级转引纳入。"
+    }
+  ]
+}

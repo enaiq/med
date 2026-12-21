@@ -1,0 +1,59 @@
+{
+  "date_utc": "2026-12-21",
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "dcd1baef8c1d5a878beeee77ae9dc62b7708365c978175bba97e391bf8fc121c",
+    "tree": "6e75076fd7cfa4586872942894b1a1f5fbbec8971a04c2706b102c91358ab986",
+    "entries": 12274,
+    "truncated": false
+  },
+  "fixed_path_lookup": {
+    "regex": "pdq[-_]?8|parkinson.?s?.?disease.?questionnaire|ajgg[-_]?767|pdq[-_]?39|0742-5",
+    "hits": []
+  },
+  "actual_read": [
+    {
+      "path": "reports/round-118/xuanwu-pd-mci-scale-provenance/report-zh.md",
+      "sha": "351339421b0256042558ea7acf5cf1d862723d5f617c04becfca1195cfea7991",
+      "disposition": "不同量表、对象或文献谱系"
+    },
+    {
+      "path": "reports/round-177/parkinson-freezing-gait-and-fall-validation/report-zh.md",
+      "sha": "1ee0f928d8739d09c057f693dc70dc7fb7afd21205f4b93bcd89b9dba6dc425b",
+      "disposition": "FOG及PDQ-39，旧门保留"
+    },
+    {
+      "path": "reports/round-268/chinese-pd-crs-roc-rates-and-predictive-values-audit/report-zh.md",
+      "sha": "f499c7afee7ca4d850bb8ab965e464db7196db625588d385fa4d1eb77323724b",
+      "disposition": "不同量表、对象或文献谱系"
+    },
+    {
+      "path": "reports/round-27/parkinson-nonmotor-scales/report-zh.md",
+      "sha": "3adf7d32b28c0b55fb3a71454c3937e9f04f50a4f13377e1fd076cc19a0b3c93",
+      "disposition": "不同量表、对象或文献谱系"
+    },
+    {
+      "path": "reports/round-281/nanjing-c-pas-content-validity-and-citation-audit/report-zh.md",
+      "sha": "8073d73c575cc341cf4a542ee99971602b2900e29f71cb915df4121e989487c8",
+      "disposition": "不同量表、对象或文献谱系"
+    },
+    {
+      "path": "reports/round-282/shanghai-panda-score-grid-and-group-label-audit/report-zh.md",
+      "sha": "ec59919ac9f58c995596a829e6d715c444770ef42cf28a6c2e14e06a6dfc15d5",
+      "disposition": "不同量表、对象或文献谱系"
+    }
+  ],
+  "external_index": {
+    "queries": [
+      "10.12809/ajgg-767 或精确英文题名，限定 PubPeer、Blacklight、Metascience Observatory、Retraction Watch、Evidence Guide、Handmer 的公开索引",
+      "ajgg-767 + 34.69 + 更正/撤稿，限定 PubMed、Crossref、Retraction Watch"
+    ],
+    "result": "本次有界索引查询无匹配；不是全范围原创性证明。Blacklight受限CSV停。"
+  },
+  "boundaries": [
+    "固定R177的冻结步态文章含PDQ-39角色，已停原及等价，未以其作为PDQ-8来源。",
+    "上海Huashan .0742-5 使用从长版抽出的短版分数；该文章独立表6返回Internal Error，同表及等价停止、上海字段未进报告。",
+    "香港 .ajgg-767 后续根席正式PDF出现Internal Error，原入口及等价停；仅在错误前正常取得的印刊文字证据。"
+  ]
+}
