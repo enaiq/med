@@ -9,6 +9,7 @@
 | [成人较高危 MDS 的应答与安全分母](aza001-mds-response-and-safety-denominators/report-zh.md) | 国内表应答类别合计77而刊51，另一安全表四格共同对应76而表头72。 |
 | [肝门胆管癌影像的准确率与血管分母](perihilar-cholangiocarcinoma-vascular-diagnosis/report-zh.md) | 三项准确率超出各自条件率边界；另核肝动脉特异度与阴性预测值。 |
 | [后循环缺血复发的登记统计](posterior-circulation-recurrence-cicas-audit/report-zh.md) | 高脂血症候选计数33同时复得总人数、刊比例和P；独立研究的候选分母另列。 |
+| [失智家庭共同决策的量表统计](chinese-sdm-q-c-discriminant-and-score-grid/report-zh.md) | 判别效度方法与结果的比较方向相反，标准DRS等权量尺与刊四分位点分离。 |
 
 ## 证据边界
 
