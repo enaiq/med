@@ -1,0 +1,111 @@
+{
+  "as_of": "2026-12-21",
+  "chen": {
+    "source": "CHEN_WUHU_2023",
+    "cohort": [
+      126,
+      35
+    ],
+    "age_groups": [
+      [
+        32,
+        82
+      ],
+      [
+        33,
+        76
+      ]
+    ],
+    "training": 112,
+    "test": 49,
+    "n_hospitals": 1,
+    "auc_order": [
+      "SVM",
+      "KNN",
+      "RF",
+      "ET",
+      "XGBoost"
+    ],
+    "training_auc_thousandths": [
+      790,
+      895,
+      978,
+      988,
+      946
+    ],
+    "test_auc_thousandths": [
+      848,
+      892,
+      887,
+      912,
+      867
+    ],
+    "comparator_test_auc_thousandths": 967
+  },
+  "gu": {
+    "source": "GU_HEBEI_2023",
+    "role": "paper-level organ label; age lower bound not established",
+    "group_counts": [
+      29,
+      174
+    ],
+    "group_order": [
+      "GS",
+      "GST"
+    ],
+    "necrosis": [
+      9,
+      105
+    ],
+    "peritumoral_infiltration": [
+      1,
+      6
+    ],
+    "necrosis_reported_OR": 3.382,
+    "necrosis_reported_CI": [
+      1.455,
+      7.859
+    ],
+    "necrosis_reported_P": 0.005,
+    "boundary_column_rate_data": [
+      [
+        "CTU",
+        793,
+        609,
+        402
+      ],
+      [
+        "CTA",
+        897,
+        483,
+        379
+      ],
+      [
+        "CTP",
+        828,
+        661,
+        489
+      ],
+      [
+        "CTAU",
+        862,
+        443,
+        305
+      ],
+      [
+        "CTPU",
+        966,
+        483,
+        448
+      ]
+    ]
+  },
+  "wang": {
+    "source": "WANG_2021",
+    "cohort": [
+      49,
+      139
+    ],
+    "test_auc_thousandths": 967
+  }
+}
