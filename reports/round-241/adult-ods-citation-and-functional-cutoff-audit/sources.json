@@ -1,0 +1,117 @@
+{
+  "subject": "ODS adult clinical categories and published mRS outcome threshold",
+  "sources": [
+    {
+      "id": "wang",
+      "doi": "10.21037/qims-22-1302",
+      "official_url": "https://qims.amegroups.org/article/view/113564/html",
+      "locators": [
+        "Case presentation 行82：年龄、人数、中心和年月",
+        "Discussion 行128：年龄、男比；行131：三分组的国内刊字和历史转引",
+        "References 行168：[13]"
+      ],
+      "fields": {
+        "center": "第四医学中心，中国人民解放军总医院",
+        "study_window": [
+          "2017-01",
+          "2022-07"
+        ],
+        "adult_age_range_years": [
+          30,
+          68
+        ],
+        "total": 8,
+        "sex_aggregate": [
+          5,
+          3
+        ],
+        "male_percentage_printed": 62.5,
+        "clinical_labels_chinese_abstract_order": [
+          "combined pontine and extrapontine",
+          "pontine alone",
+          "extrapontine alone"
+        ],
+        "cited_percentages": [
+          50,
+          30,
+          20
+        ],
+        "own_published_clinical_grouping_print": [
+          2,
+          6
+        ],
+        "reference_id": 13
+      }
+    },
+    {
+      "id": "gocht",
+      "pmid": 3322623,
+      "official_author_abstract": "https://pubmed.ncbi.nlm.nih.gov/3322623/",
+      "locators": [
+        "Clin Neuropathol 1987;6(6):262–270，原摘要行21"
+      ],
+      "fields": {
+        "n": 58,
+        "article_defined_order": [
+          "pontine only",
+          "combined pontine and extrapontine",
+          "extrapontine only"
+        ],
+        "counts": [
+          27,
+          18,
+          13
+        ],
+        "role": "历史原始分类引文；年龄构成未由公开摘要确定"
+      }
+    },
+    {
+      "id": "mayo",
+      "doi": "10.4065/mcp.2011.0239",
+      "official_url": "https://www.mayoclinicproceedings.org/article/S0025619611651951/pdf#page=2",
+      "official_cover_anchor": "https://www.mayoclinicproceedings.org/article/S0025619611651951/pdf#page=1",
+      "locators": [
+        "印页1063，Introduction（历史计数及[4]）和Patients and Methods（51筛查、24纳入）",
+        "印页1064，Statistical Analyses（比较阈值）、Results（年龄范围）",
+        "印页1065，Results及组级结局列头和脚注（表PDF提取行82、87、103）",
+        "语义：只读结果分组字段，未使用图、临床实施、个人记录"
+      ],
+      "fields": {
+        "male_n": 13,
+        "screened": 51,
+        "excluded": 27,
+        "enrolled": 24,
+        "adult_age_range_years": [
+          35,
+          92
+        ],
+        "cohort_window": [
+          "1999-01",
+          "2010-12"
+        ],
+        "method_favorable_rule": "mRS≤2",
+        "method_poor_rule": "mRS>3",
+        "results_discharge_poor_rule": "mRS>2",
+        "discharge_favorable": 10,
+        "discharge_poor": 14,
+        "discharge_deaths_in_poor": 2,
+        "latest_followup_months": {
+          "median": 22,
+          "range": [
+            0,
+            125
+          ]
+        },
+        "last_favorable": 15,
+        "last_mrs3": 4,
+        "last_deaths": 5,
+        "last_table_poor": 9,
+        "gocht_transcribed_counts": [
+          27,
+          18,
+          13
+        ]
+      }
+    }
+  ]
+}

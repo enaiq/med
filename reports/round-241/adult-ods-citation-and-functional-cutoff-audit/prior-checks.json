@@ -1,0 +1,60 @@
+{
+  "checked_date_utc": "2026-12-21",
+  "repository": {
+    "name": "enaiq/med",
+    "branch": "review/med-audits",
+    "fixed_sha": "4502e5ffc2f3bebd3e2cf2e52fc9631a973df6c88f3a928c3af46759c0450eb0",
+    "paths": 10676,
+    "truncated": false,
+    "filter": "osmotic|myelinolysis|pontine",
+    "exact_subject_paths": 0,
+    "opened_neighbours": [
+      {
+        "path": "reports/round-214/pres-lesion-versus-patient-aggregate-audit/report-zh.md",
+        "chars": 1861,
+        "verified_topic": "PRES滨州成人的复查分母与部位计数，非ODS病种",
+        "exact_anchor_lineage": false
+      },
+      {
+        "path": "reports/round-226/adult-gfap-astrocytopathy-relapse-aggregate-audit/report-zh.md",
+        "chars": 1883,
+        "verified_topic": "成年GFAP功能/复发统计，非ODS",
+        "exact_anchor_lineage": false
+      },
+      {
+        "path": "reports/round-235/adult-dcm-joa-and-regression-summary-audit/report-zh.md",
+        "chars": 1450,
+        "verified_topic": "天津DCM成年随访统计和海南回归列，非ODS",
+        "exact_anchor_lineage": false
+      },
+      {
+        "path": "reports/round-217/adult-scd-mri-unit-and-endpoint-citation-audit/report-zh.md",
+        "chars": 1456,
+        "verified_topic": "杜娜SCD临床、患者和跨部位分母及病程与引文，疾病和机构独立",
+        "exact_anchor_lineage": false
+      }
+    ]
+  },
+  "external_queries": [
+    "Gocht Colmant 1987 \"Central pontine and extrapontine myelinolysis\" 58 27 18 13 PubMed",
+    "\"10.21037/qims-22-1302\" \"50%\" \"27\" \"18\" (erratum OR corrigendum OR correction OR PubPeer OR Blacklight)",
+    "\"10.4065/mcp.2011.0239\" \"greater than 3\" \"poor outcome\" (erratum OR correction OR PubPeer OR \"Retraction Watch\")",
+    "(\"10.21037/qims-22-1302\" OR \"10.4065/mcp.2011.0239\") (\"Blacklight\" OR \"Metascience Observatory\" OR \"Evidence Guide\" OR \"Retraction Watch\")"
+  ],
+  "external_summary": "Gocht原始摘要与Mayo引文已披露历史三分组；这部分归其原刊。在公开可见索引未见针对Wang引文排序及Mayo阈值对位这两项的既有勘误或独立复算。限定于所查范围与可访问索引。Blacklight CSV及历史冻结保持。",
+  "excluded": [
+    {
+      "doi": "10.1155/2021/9944632",
+      "reason": "已知撤稿，撤稿通知PMID38550040；原刊数据排除",
+      "notice": "https://pubmed.ncbi.nlm.nih.gov/38550040/"
+    },
+    {
+      "source": "杜等北京博爱康复2011",
+      "reason": "正式PDF路径Internal Error，原及等价停止；成人下界未由先得正式摘要给出，不用其患者数字。"
+    },
+    {
+      "source": "Kallakatta等 PMID20826870 与 Lum等 PMID35717664",
+      "reason": "分别遭浏览器访问障碍，对应原及等价停止。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "date_utc": "2026-12-21",
+  "repository": "enaiq/med",
+  "branch": "review/med-audits",
+  "fixed_commit": "4502e5ffc2f3bebd3e2cf2e52fc9631a973df6c88f3a928c3af46759c0450eb0",
+  "tree_rows": 10676,
+  "tree_truncated": false,
+  "read_adjacent_report_bodies": [
+    "reports/round-208/gastric-gist-leiomyoma-ct-denominator-audit/report-zh.md",
+    "reports/round-213/gastric-schwannoma-gist-diagnostic-rate-and-center-audit/report-zh.md",
+    "reports/round-237/gastric-schwannoma-gist-holdout-and-regression-label-audit/report-zh.md",
+    "reports/round-238/gastric-plexiform-fibromyxoma-site-and-citation-audit/report-zh.md",
+    "reports/round-239/gastric-ectopic-pancreas-citation-and-diagnostic-grid-audit/report-zh.md"
+  ],
+  "adjacent_scope": "Gastric leiomyoma/GIST (R208), gastric schwannoma/GIST (R213, R237), plexiform fibromyxoma (R238), and ectopic pancreas/GIST (R239) have different diagnosis pairings, source cohorts and exact reporting fields. Inflammatory fibroid polyp is not the generic inflamed gastric polyp subtype.",
+  "queries": [
+    "\"10.11569/wcjd.v23.i9.1514\" \"31%\" \"83\" 勘误 更正 学术 PubPeer Blacklight",
+    "\"10.1186/s40001-025-02928-2\" \"largest\" \"143\" correction corrigendum PubPeer Blacklight",
+    "\"10.11569/wcjd.v22.i35.5550\" \"10.11569/wcjd.v23.i9.1514\" 重复 37 31 查重 勘误",
+    "\"10.1186/s40001-025-02928-2\" OR \"10.11569/wcjd.v23.i9.1514\" (site:pubpeer.com OR site:retractionwatch.com OR site:blacklight-study.pages.dev OR site:metascienceobservatory.org OR site:evidenceguide.org)"
+  ],
+  "scope_result": "The original cohort and citations were located; these targeted index queries did not yield a prior published correction or independent statement of the exact compared percentages and cohort-rank difference. Bounded search only.",
+  "excluded": [
+    "Post-discovery NLM PubMed browser challenge on original 2013 abstract; original/equivalent route stopped; retained already seen corresponding official institutional abstract",
+    "Case-level text, patient tables, figures, methods and experimental, microbial or treatment details excluded",
+    "Historical frozen materials including old Blacklight CSV remained excluded"
+  ]
+}

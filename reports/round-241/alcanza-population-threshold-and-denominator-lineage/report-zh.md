@@ -1,0 +1,10 @@
+# ALCANZA 证据核查：病种分母、入组阈值与随机人数
+
+1. **《中国肿瘤临床》2026年共识将全组的两对缓解率写在蕈样肉芽肿（MF）患者名下。** 共识[33]的 ORR4（持续至少4个月的客观缓解率）和 CR（完全缓解率）分别为54.7%／17.2%与12.5%／1.6%；原终刊表1对应全体 MF 与原发性皮肤间变大细胞淋巴瘤合并分析的35／64、11／64与8／64、1／64。按同一人数和普通最近一位舍入，每臂两率同时成立的分母均仅为64；原作者早期会刊的 MF 疗效分析集两臂合计97人。[共识及参考[33]](https://castjournals.cast.org.cn/joweb/zgzllc/CN/1330279981869019476)；[终刊表1](https://doi.org/10.1182/bloodadvances.2021004710)；[作者会刊](https://ashpublications.org/blood/article/128/22/182/91596/Brentuximab-Vedotin-Demonstrates-Significantly)。
+2. **同一共识把 ALCANZA 的 CD30 入组阈值写为≥1%。** 美国监管标签记载达资格的表达记录为≥10%；Kim 等的 MF 亚组论文将最低值低于10%与入组条件分开：这组患者仍同时存在达到≥10%的记录。[共识正文](https://castjournals.cast.org.cn/joweb/zgzllc/CN/1330279981869019476)；[监管标签 Study 4](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f)；[Kim 等原文第415页](https://www.ejcancer.com/article/S0959804921001180/pdf#page=5)。
+3. **《中华血液学杂志》综述写为共纳入128人并随机分组。** FDA 标签与作者会刊记录131人随机，128人为疗效分析集（64＋64）；2024年《白血病·淋巴瘤》共识将试验纳入人数印为131。[国内综述及[22]](https://pmc.ncbi.nlm.nih.gov/articles/PMC10067377/)；[监管标签](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f)；[2024年共识[30]](https://www.gzzoc.org.cn/sites/zoc.live1.sysucloud2.sysu.edu.cn/files/2025-10/zhongguochangjianyuanfaxingpifutxibaolinbaliuzhenliaozhuanjiagongshi2024ban.pdf#page=6)。
+
+同源正控：2024年共识在131人的试验规模旁保留终刊 ORR4 的54.7%／12.5%。早期正式分析的试验组 ORR4 为36／64（56.3%），终刊为35／64（54.7%）；两者各按公布时点保留。2026年共识同段另列中位 PFS 16.1／3.5月；终刊全组表1为16.7／3.5月。缓解率分母结论独立于 PFS 字段。[2024年共识](https://www.gzzoc.org.cn/sites/zoc.live1.sysucloud2.sysu.edu.cn/files/2025-10/zhongguochangjianyuanfaxingpifutxibaolinbaliuzhenliaozhuanjiagongshi2024ban.pdf#page=6)；[监管标签](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f)；[终刊表1](https://doi.org/10.1182/bloodadvances.2021004710)。
+
+### 证据边界
+本核查比较成人试验的出版标签、人数及已汇总统计，不推断编辑成因、研究意图或诊疗结论。终刊有[正式勘误](https://doi.org/10.1182/bloodadvances.2024012976)；可读索引涉及表注与补表，正文入口报错，本文仅用在先正常获得的终刊表1字段。公开先例检索限于所列页面及可读结果。

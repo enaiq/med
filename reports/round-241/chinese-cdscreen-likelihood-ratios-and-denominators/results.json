@@ -1,0 +1,94 @@
+{
+  "ultraBrief": {
+    "n": 359,
+    "compatibleCountsUnderFullEqualPersonGrid": [
+      {
+        "tp": 47,
+        "fn": 2,
+        "fp": 51,
+        "tn": 259
+      }
+    ],
+    "exact": {
+      "se": 0.9591836734693877,
+      "sp": 0.8354838709677419,
+      "ppv": 0.47959183673469385,
+      "npv": 0.9923371647509579
+    },
+    "likelihoodRatio": {
+      "exactFromCandidate": {
+        "positive": 5.8303321328531394,
+        "negative": 0.0488535182412734
+      },
+      "exactConventionalTwoDecimals": {
+        "positive": 5.83,
+        "negative": 0.05
+      },
+      "exactTruncatedTwoDecimals": {
+        "positive": 5.83,
+        "negative": 0.04
+      },
+      "fromDisplayedPercentages": {
+        "positive": 5.812121212121211,
+        "negative": 0.04910179640718568
+      },
+      "displayedPercentagesConventionalTwoDecimals": {
+        "positive": 5.81,
+        "negative": 0.05
+      },
+      "displayedPercentagesTruncated": {
+        "positive": 5.81,
+        "negative": 0.04
+      },
+      "fullWindowLRNeg": [
+        0.04847396768402159,
+        0.04973037747153989
+      ]
+    },
+    "binaryInputROCarea": 0.8973337722185648,
+    "binaryInputAUCdisplayMatches": true
+  },
+  "otherVersion": {
+    "explicitlyEnrolled": 908,
+    "conditioning": "All four metrics same complete equal-weight analysis; Sp and PPV 100.00% force FP=0 for any n≤908",
+    "compatibilityAtFullN": 0,
+    "falseNegativeIntervalAt908": [
+      6.299114372412996,
+      6.369816655450717
+    ],
+    "illustrativePossibleSubsetDenominators": {
+      "halfUp": [
+        428,
+        429,
+        430,
+        431,
+        432,
+        856,
+        857,
+        858,
+        859,
+        860,
+        861,
+        862,
+        863,
+        864
+      ],
+      "halfEven": [
+        428,
+        429,
+        430,
+        431,
+        432,
+        856,
+        857,
+        858,
+        859,
+        860,
+        861,
+        862,
+        863,
+        864
+      ]
+    }
+  }
+}
