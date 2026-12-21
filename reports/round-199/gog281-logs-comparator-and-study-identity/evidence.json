@@ -1,0 +1,198 @@
+{
+  "schema": "enaiq.med.public-aggregate-repro/v1",
+  "audit": "R199 GOG-281 / LOGS: comparator role, actual citation and study identifier",
+  "checked_utc": "2026-12-21",
+  "fixed": {
+    "commit": "e7fcf3b477a0a7e3fe1aed81420707d928e282b6bbc34686760de97ba9f42be2",
+    "tree_count": 8999,
+    "truncated": false,
+    "read": [
+      "R134 merkel-immunotherapy-evidence",
+      "R76 merkel-pathology",
+      "R176 recurrent-glioma-evidence-lineage",
+      "R157 frontline-gbm-bevacizumab-estimand-lineage",
+      "R183 ovarian-serous-subtype-diagnosis-evidence",
+      "R185 ovarian-gog111-ov10-icon3-lineage",
+      "R161 early-ovarian-adjuvant-population-lineage",
+      "R100 ovarian-first-line-parp",
+      "R85 ovarian-second-cytoreduction"
+    ]
+  },
+  "sources": {
+    "chinese": {
+      "title": "低级别浆液性卵巢癌诊治中国专家共识（2024年版）",
+      "journal": "中国癌症防治杂志 2025;17(1):11–20",
+      "doi": "10.3969/j.issn.1674-5671.2025.01.02",
+      "url": "https://www.ddzxhospital.com/library/up_f/file/20250725/202507251042523414.pdf#page=6",
+      "bibliography": "https://www.ddzxhospital.com/library/up_f/file/20250725/202507251042523414.pdf#page=10",
+      "locator": "正式排印印16 §7.2.3 GOG281段与印20 [58]；机构公开存本"
+    },
+    "esmo": {
+      "title": "A randomized phase II/III study to assess the efficacy of trametinib in patients with recurrent or progressive low-grade serous ovarian or peritoneal cancer",
+      "journal": "Annals of Oncology 2019;30(Supplement 5):v897–v898 (LBA61)",
+      "doi": "10.1093/annonc/mdz394.058",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2819%2960418-7/fulltext",
+      "secondary_official_landing": "https://academic.oup.com/annonc/article/30/Supplement_5/mdz394.058/5578173?searchresult=1",
+      "locator": "先获公开正式会刊 LBA61 书目及摘要；OUP其后访问不足，保持停止。同作者会摘与2022期刊不是同一出版物。"
+    },
+    "lancet": {
+      "title": "Trametinib versus standard of care in patients with recurrent low-grade serous ovarian cancer (GOG 281/LOGS)",
+      "journal": "Lancet 2022;399(10324):541–553",
+      "doi": "10.1016/S0140-6736(21)02175-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35123694/",
+      "locator": "NLM正式摘要 Methods/Findings 与先获的出版社公开索引；后续全文验证码后停止"
+    },
+    "future": {
+      "title": "Unmet needs and emerging therapeutics in low-grade serous ovarian carcinoma: from chemoresistance to precision medicine",
+      "journal": "Future Oncology 2025;21:3833–3843",
+      "doi": "10.1080/14796694.2025.2582805",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/14796694.2025.2582805",
+      "locator": "出版社公开索引，GOG-281 段，以 The GOG-281 (NRG-GY004) 开头的句子"
+    },
+    "nrg_gog": {
+      "title": "NRG Oncology GOG-0281 project record",
+      "url": "https://www.nrgoncology.org/Clinical-Trials/Protocol/gog-0281/",
+      "locator": "正式项目页题头及研究题名"
+    },
+    "nrg_gy004": {
+      "title": "NRG Oncology NRG-GY004 project record",
+      "url": "https://www.nrgoncology.org/Clinical-Trials/Protocol/nrg-gy004/",
+      "locator": "正式项目页题头及研究题名"
+    },
+    "gy004": {
+      "title": "Olaparib With or Without Cediranib Versus Platinum-Based Chemotherapy in Recurrent Platinum-Sensitive Ovarian Cancer (NRG-GY004)",
+      "journal": "J Clin Oncol 2022;40(19):2138–2147",
+      "doi": "10.1200/JCO.21.02011",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35290101/",
+      "locator": "正式摘要 Patients and Methods / Results；NCT02446600见期刊报告"
+    },
+    "author": {
+      "title": "Study-author account at the Society of Gynecologic Oncology",
+      "url": "https://www.sgo.org/news/trametinib-versus-standard-of-care-in-patients-with-recurrent-low-grade-serous-ovarian-cancer-gog-281-logs-david-m-gershenson-md/",
+      "locator": "研究作者的 PFS、ORR 和 OS 的公开独立叙述"
+    }
+  },
+  "audit_fields": {
+    "china": {
+      "study_alias": "GOG 281",
+      "comparator_in_readout": "研究者选择的化疗组",
+      "prior_phrase": "既往使用一线含铂方案化疗后进展",
+      "n": 260,
+      "pfs_months": [
+        13,
+        7.2
+      ],
+      "hr": 0.48,
+      "p": "<0.0001",
+      "ref58": {
+        "journal": "Ann Oncol",
+        "year": 2024,
+        "volume": 30
+      }
+    },
+    "lba": {
+      "study_id": "NCT02101788",
+      "n": 260,
+      "comparator": "physician's choice standard of care",
+      "median_pfs_months": [
+        13,
+        7.2
+      ],
+      "hr": [
+        0.48,
+        0.36,
+        0.64
+      ],
+      "p": "<0.0001",
+      "orr_per_arm_percent_one_decimal": [
+        "26.2",
+        "6.2"
+      ],
+      "orr_or_printed": [
+        5.4,
+        2.39,
+        12.21
+      ],
+      "year": 2019,
+      "volume": 30
+    },
+    "original": {
+      "study_id": "NCT02101788",
+      "randomized_arms": [
+        130,
+        130
+      ],
+      "eligibility": {
+        "prior_platinum_at_least": 1,
+        "previous_regimen_limit": "unlimited"
+      },
+      "soc_candidate_labels": {
+        "endocrine": [
+          "来曲唑",
+          "他莫昔芬"
+        ],
+        "cytotoxic": [
+          "脂质体多柔比星",
+          "紫杉醇",
+          "托泊替康"
+        ]
+      },
+      "pfs_events": [
+        101,
+        116
+      ],
+      "pfs_ci_months": [
+        [
+          9.9,
+          15
+        ],
+        [
+          5.6,
+          9.9
+        ]
+      ],
+      "os_version_note": "正式作者公开说明为37.6/29.2月趋势；与PFS为不同终点"
+    },
+    "identity": {
+      "future_parenthetical": "NRG-GY004",
+      "actual": {
+        "code": "GOG-0281",
+        "alias": "GOG 281/LOGS",
+        "nct": "NCT02101788",
+        "phase": "II/III",
+        "randomized_eligible": 260,
+        "randomized_arm_count": 2
+      },
+      "other": {
+        "code": "NRG-GY004",
+        "nct": "NCT02446600",
+        "phase": "III",
+        "randomized_eligible": 565,
+        "randomized_arm_count": 3
+      }
+    }
+  },
+  "prior": {
+    "queries": [
+      "10.3969/j.issn.1674-5671.2025.01.02 更正 勘误",
+      "GOG 281 研究者选择的化疗组 一线 更正",
+      "10.1080/14796694.2025.2582805 NRG-GY004 correction erratum",
+      "10.1016/S0140-6736(21)02175-9 correction PubPeer"
+    ],
+    "public_domains": [
+      "正式出版社/NLM题录/NRG Oncology",
+      "PubPeer",
+      "Retraction Watch",
+      "Blacklight",
+      "ScienceAudit",
+      "Metascience Observatory"
+    ],
+    "result": "当前公开索引见试验原文、既有转引和同时期正式评论；未定位到针对本国内刊和本综述具体标签及著录字段的已发勘误或对应专门核查。"
+  },
+  "boundaries": [
+    "只处理正式公开成人临床汇总。",
+    "中国原句可描述复发背景，不将其解释为断言全组仅有一线治疗史。",
+    "后续会摘入口与母刊全文遇到访问问题，等价入口保持停止，仅采先获正式信息。",
+    "对照整体PFS并不等于化疗子组结果；不推断写作者意图。"
+  ]
+}
