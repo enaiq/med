@@ -1,0 +1,121 @@
+{
+  "binary": {
+    "complement_training_test_proportions": [
+      0.6986301369863014,
+      0.3013698630136986
+    ],
+    "default_reported_classification_matrix_TP_FN_FP_TN": [
+      34,
+      0,
+      4,
+      6
+    ],
+    "default_reported_classification_rates": {
+      "Accuracy": 0.9090909090909091,
+      "PPV": 0.8947368421052632,
+      "Se": 1.0,
+      "Sp": 0.6
+    },
+    "fixed_pool_disjoint_remaining_training": [
+      78,
+      24
+    ],
+    "formal_overlap_lower_bound_if_both_labeled_sets_in_fixed_pool": 44,
+    "separate_conditional_roc_matrix_TP_FN_FP_TN": [
+      31,
+      3,
+      0,
+      10
+    ],
+    "separate_conditional_roc_rates": {
+      "Accuracy": 0.9318181818181818,
+      "PPV": 1.0,
+      "Se": 0.9117647058823529,
+      "Sp": 1.0
+    },
+    "total_reported": 146,
+    "training_plus_test_reported": 190,
+    "training_plus_test_reported_counts": [
+      146,
+      44
+    ]
+  },
+  "citation_mri_specificity": {
+    "ceus_specificity_wu": [
+      80,
+      78,
+      83
+    ],
+    "wu": [
+      90,
+      88,
+      91
+    ],
+    "xie": [
+      90,
+      78,
+      90
+    ]
+  },
+  "ternary": {
+    "approximate_ratio_triplet_exactly_repeated_as_fusion_correct_count_triplet": [
+      43,
+      17,
+      11
+    ],
+    "clinical_closest_macro_when_only_own_diagonal_is_a_constraint": {
+      "margins": [
+        40,
+        13,
+        31
+      ],
+      "value": 0.6663564929693961
+    },
+    "clinical_independent_margin_candidates": 435,
+    "common_possible_reference_margins_before_recall_filter": 105,
+    "working_point_checks": {
+      "clinical": {
+        "accuracy_equals_micro_or_class_size_weighted_recall": 0.6666666666666666,
+        "common_margin_macro_candidates": [],
+        "macro_recall_if_51_19_14": 0.6661015283306305
+      },
+      "fusion": {
+        "accuracy_equals_micro_or_class_size_weighted_recall": 0.8452380952380952,
+        "common_margin_macro_candidates": [
+          [
+            51,
+            19,
+            14
+          ]
+        ],
+        "macro_recall_if_51_19_14": 0.8411961275738365
+      },
+      "radiomics": {
+        "accuracy_equals_micro_or_class_size_weighted_recall": 0.7261904761904762,
+        "common_margin_macro_candidates": [
+          [
+            45,
+            26,
+            13
+          ],
+          [
+            46,
+            25,
+            13
+          ],
+          [
+            48,
+            23,
+            13
+          ],
+          [
+            51,
+            19,
+            14
+          ]
+        ],
+        "macro_recall_if_51_19_14": 0.6752420266352155
+      }
+    }
+  }
+}

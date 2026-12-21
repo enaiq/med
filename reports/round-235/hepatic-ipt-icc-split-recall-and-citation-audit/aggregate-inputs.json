@@ -1,0 +1,138 @@
+{
+  "as_of": "2026-12-21",
+  "wang": {
+    "source": "WANG_2025",
+    "category_order": [
+      "ICC",
+      "IPT"
+    ],
+    "eligibility_age": [
+      18,
+      80
+    ],
+    "overall": [
+      112,
+      34
+    ],
+    "training_labeled": [
+      112,
+      34
+    ],
+    "testing_labeled": [
+      34,
+      10
+    ],
+    "test_report_correct": [
+      34,
+      6
+    ],
+    "roc_se_sp": {
+      "values": [
+        912,
+        100
+      ],
+      "scale": [
+        1000,
+        100
+      ]
+    },
+    "candidate_families_per_feature_set": 14,
+    "feature_sets": 3,
+    "chosen_auc": [
+      0.73,
+      0.91,
+      0.97
+    ]
+  },
+  "xie": {
+    "source": "XIE_2025",
+    "category_order": [
+      "HCC",
+      "ICC",
+      "HIPT"
+    ],
+    "eligibility_age": [
+      18,
+      80
+    ],
+    "overall": [
+      160,
+      80,
+      40
+    ],
+    "training": 196,
+    "testing": 84,
+    "methods_test_approx_ratio": [
+      43,
+      17,
+      11
+    ],
+    "rows": {
+      "radiomics": {
+        "correct": [
+          41,
+          11,
+          9
+        ],
+        "accuracy": 726,
+        "recall": 675
+      },
+      "clinical": {
+        "correct": [
+          35,
+          10,
+          11
+        ],
+        "accuracy": 667,
+        "recall": 667
+      },
+      "fusion": {
+        "correct": [
+          43,
+          17,
+          11
+        ],
+        "accuracy": 845,
+        "recall": 841
+      }
+    }
+  },
+  "citations": {
+    "r19": {
+      "citing": "XIE_2025",
+      "source": "WU_2024",
+      "mri_specificity_xie": [
+        90,
+        78,
+        90
+      ],
+      "mri_specificity_wu": [
+        90,
+        88,
+        91
+      ],
+      "mri_sensitivity_xie_and_wu": [
+        81,
+        79,
+        84
+      ],
+      "ceus_sens_spec_points_xie_and_wu": [
+        88,
+        80
+      ],
+      "ceus_specificity_wu": [
+        80,
+        78,
+        83
+      ]
+    },
+    "r38": {
+      "citing": "XIE_2025",
+      "source": "LIAO_2021",
+      "disease_pair": [
+        "HCC",
+        "HIPT"
+      ]
+    }
+  }
+}
