@@ -1,0 +1,57 @@
+{
+  "cohorts": {
+    "recruited": 271,
+    "excluded": 8,
+    "analyzedFromFlow": 263,
+    "analyzedFromThreeGroups": 263,
+    "printedThreeGroupAnalysis": 263
+  },
+  "totalScoreComparison": {
+    "nonEDS": {
+      "n": 213,
+      "meansMatch": true,
+      "sdDifferenceTableMinusText": 0
+    },
+    "PSR_EDS": {
+      "n": 29,
+      "meansMatch": true,
+      "sdDifferenceTableMinusText": 0
+    },
+    "HSP": {
+      "n": 21,
+      "meansMatch": true,
+      "sdDifferenceTableMinusText": 0.1
+    }
+  },
+  "modelLabels": {
+    "proseLists": [
+      1,
+      2,
+      3
+    ],
+    "tableModel1": "crude"
+  },
+  "crudeModelCheck": {
+    "assumption": "all three published n, one unweighted binary outcome, ordinary crude odds and log-Wald CI",
+    "aggregateMathematicalCandidates": 1,
+    "matchingBothPrintedORsAndAllFourCIEndpoints": 1,
+    "candidateRecomputedORsAndCIs": [
+      {
+        "first": [
+          3.0870647,
+          [
+            1.396,
+            6.826
+          ]
+        ],
+        "second": [
+          4.358209,
+          [
+            1.682,
+            11.295
+          ]
+        ]
+      }
+    ]
+  }
+}
