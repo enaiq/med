@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "study": {
+    "doi": "10.1186/s12880-021-00563-x",
+    "publication": "BMC Medical Imaging 21, article 36 (2021)",
+    "center": "Changhai Hospital, Shanghai",
+    "date_range": "2012-10 to 2018-09",
+    "reference": "operative histopathology",
+    "groups": {
+      "SPN": 57,
+      "hypo_NF_pNET": 22,
+      "total": 79
+    },
+    "nominal_train_validation_ratio": "7:3",
+    "age_minimum_in_aggregate_text": null,
+    "reported_working_points_percent": [
+      {
+        "role": "training",
+        "accuracy": "91.8",
+        "sensitivity": "100.0",
+        "specificity": "77.8"
+      },
+      {
+        "role": "validation",
+        "accuracy": "90.0",
+        "sensitivity": "100.0",
+        "specificity": "71.4"
+      }
+    ],
+    "phase_score_aucs_in_order": [
+      {
+        "phase": "precontrast T1WI",
+        "training": "0.871",
+        "validation": "0.853"
+      },
+      {
+        "phase": "arterial",
+        "training": "0.978",
+        "validation": "0.907"
+      },
+      {
+        "phase": "portal",
+        "training": "0.971",
+        "validation": "0.787"
+      },
+      {
+        "phase": "delayed",
+        "training": "0.996",
+        "validation": "0.773"
+      }
+    ],
+    "role_notes": {
+      "phase_selection": "arterial signature selected with AUC above 0.900 in training and validation",
+      "nomogram_aucs": {
+        "training": "0.965",
+        "validation": "0.920"
+      },
+      "model_validation": "100 least group out cross-validation repetitions for mean AUC",
+      "phase_vs_nomogram_DeLong_P": {
+        "training": "0.52",
+        "validation": "0.47"
+      }
+    },
+    "categorical_positive_control": {
+      "SPN": {
+        "men": 13,
+        "women": 44
+      },
+      "hypo_NF_pNET": {
+        "men": 11,
+        "women": 11
+      },
+      "published_P": "0.0185"
+    }
+  }
+}

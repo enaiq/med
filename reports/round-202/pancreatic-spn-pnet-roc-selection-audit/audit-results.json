@@ -1,0 +1,103 @@
+{
+  "reported_total": 79,
+  "one_rounding_rule": "nearest half-up in tenths of one percent, each group at one threshold",
+  "training_candidate_cells": [
+    {
+      "total": 49,
+      "positive": 31,
+      "negative": 18,
+      "TP": 31,
+      "FN": 0,
+      "TN": 14,
+      "FP": 4
+    },
+    {
+      "total": 73,
+      "positive": 46,
+      "negative": 27,
+      "TP": 46,
+      "FN": 0,
+      "TN": 21,
+      "FP": 6
+    }
+  ],
+  "validation_candidate_cells": [
+    {
+      "total": 20,
+      "positive": 13,
+      "negative": 7,
+      "TP": 13,
+      "FN": 0,
+      "TN": 5,
+      "FP": 2
+    },
+    {
+      "total": 40,
+      "positive": 26,
+      "negative": 14,
+      "TP": 26,
+      "FN": 0,
+      "TN": 10,
+      "FP": 4
+    },
+    {
+      "total": 60,
+      "positive": 39,
+      "negative": 21,
+      "TP": 39,
+      "FN": 0,
+      "TN": 15,
+      "FP": 6
+    }
+  ],
+  "joint_candidates_with_totals_at_most_reported": [
+    {
+      "training": 49,
+      "validation": 20,
+      "positive": 44,
+      "negative": 25,
+      "total": 69
+    }
+  ],
+  "joint_candidates_with_totals_equal_reported": [],
+  "role_checks": [
+    {
+      "positive": "SPN",
+      "negative": "hypo_NF_pNET",
+      "positive_pool": 57,
+      "negative_pool": 22,
+      "candidates_at_most_reported_pool": [],
+      "candidates_with_all_reported_cases": []
+    },
+    {
+      "positive": "hypo_NF_pNET",
+      "negative": "SPN",
+      "positive_pool": 22,
+      "negative_pool": 57,
+      "candidates_at_most_reported_pool": [],
+      "candidates_with_all_reported_cases": []
+    }
+  ],
+  "phase_order": {
+    "training": [
+      "delayed",
+      "arterial",
+      "portal",
+      "precontrast T1WI"
+    ],
+    "validation": [
+      "arterial",
+      "precontrast T1WI",
+      "portal",
+      "delayed"
+    ],
+    "both_above_0_900": [
+      "arterial"
+    ]
+  },
+  "positive_control": {
+    "chi_square_1df": 5.549634502923976,
+    "P_for_1df_chi_square": 0.01848454642619879,
+    "paper_printed": "0.0185"
+  }
+}
