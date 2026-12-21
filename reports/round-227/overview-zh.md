@@ -8,6 +8,7 @@
 | [香港词表学习测验后测统计](hkllt-adult-posttest-anova-and-citation-audit/report-zh.md) | 总分后测刊P=.046；按同一完整三组的普通单时点方差分析，末位宽容复得.004763–.005254。 |
 | [成人CADASIL计数与回归](adult-cadasil-microinfarct-count-and-regression-audit/report-zh.md) | 16为微梗死病灶数，20%为12／60的患者比例；粗四格逐位复得正文比值比和区间。 |
 | [LITESPARK‑005 解读与原引](litespark005-arm-and-citation-lineage/report-zh.md) | 国内具名解读把贝组替凡的三项中期数据归给纳武利尤单抗，并互换相邻两项研究的引文号。 |
+| [成人鼻咽腺样囊性癌汇总](adult-nasopharyngeal-acc-aggregate-audit/report-zh.md) | 中山成人原刊将性别顺序倒置；相邻两句在神经侵犯与初治分组中刊同一PFS三元组。 |
 
 ## 证据边界
 
