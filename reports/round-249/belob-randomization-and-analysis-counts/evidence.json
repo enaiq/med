@@ -1,0 +1,139 @@
+{
+  "trial": {
+    "name": "BELOB",
+    "registration": "NTR1929",
+    "doi": "10.1016/S1470-2045(14)70314-6",
+    "pmid": 25035291,
+    "trial_population": "adult (age ≥18) first recurrence glioblastoma",
+    "phase": "randomized phase 2"
+  },
+  "sources": {
+    "cn2016": {
+      "title": "胶质母细胞瘤分子靶向治疗研究进展",
+      "authors": "李朝晖、韩亮、魏君",
+      "journal": "国际神经病学神经外科学杂志",
+      "issue": "2016;43(6):586–590",
+      "url": "https://html.rhhz.net/GJSJBX/20160623.htm",
+      "locator": "§1.1, L57; reference [8], L91",
+      "phrase": "140例成年复发GBM患者被随机分为",
+      "printed_n": 140,
+      "printed_os9_order": [
+        "bevacizumab",
+        "lomustine",
+        "later combination"
+      ],
+      "printed_os9": [
+        38,
+        43,
+        59
+      ]
+    },
+    "original": {
+      "title": "Single-agent bevacizumab or lomustine versus a combination of bevacizumab plus lomustine in patients with recurrent glioblastoma (BELOB trial): a randomised controlled phase 2 trial",
+      "journal": "Lancet Oncology",
+      "issue": "2014;15(9):943–953",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25035291/",
+      "locator": "Methods NTR1929 and adult condition; Findings L68–71: enrolment, allocated groups, eligible cohorts, 9-month OS estimates and intervals",
+      "kind": "trial authors’ journal abstract, NLM record obtained normally before subsequent full-article access error"
+    },
+    "asco": {
+      "title": "A randomized phase II study of bevacizumab versus bevacizumab plus lomustine versus lomustine single agent in recurrent glioblastoma: The Dutch BELOB study",
+      "journal": "Journal of Clinical Oncology",
+      "issue": "2013;31(15_suppl):2001",
+      "doi": "10.1200/jco.2013.31.15_suppl.2001",
+      "url": "https://ascopubs.org/doi/10.1200/jco.2013.31.15_suppl.2001",
+      "locator": "Results L85; author table with n (L87–95)",
+      "kind": "formally published author conference abstract; counts used for qualification, survival results in the report are from the 2014 journal abstract"
+    },
+    "cn2015": {
+      "title": "复发高级别胶质瘤的治疗",
+      "authors": "魏社鹏、赵继宗",
+      "journal": "国际神经病学神经外科学杂志",
+      "issue": "2015;42(4):396–400",
+      "url": "https://html.rhhz.net/GJSJBX/2015-4-396.htm",
+      "locator": "§3.3.1, L115; reference [15], L153",
+      "printed_n": 153,
+      "role": "positive control for the population label and cited study"
+    }
+  },
+  "aggregate": {
+    "n_enrolled": 153,
+    "n_eligible_conference": 148,
+    "reported_arms": [
+      {
+        "stratum": "bevacizumab",
+        "randomized": 51,
+        "eligible": 50,
+        "os9": 38,
+        "os9_ci95": [
+          25,
+          51
+        ]
+      },
+      {
+        "stratum": "lomustine",
+        "randomized": 47,
+        "eligible": 46,
+        "os9": 43,
+        "os9_ci95": [
+          29,
+          57
+        ]
+      },
+      {
+        "stratum": "later combination",
+        "randomized": 47,
+        "eligible": 44,
+        "os9": 59,
+        "os9_ci95": [
+          43,
+          72
+        ]
+      },
+      {
+        "stratum": "early combination",
+        "randomized": 8,
+        "eligible": 8,
+        "os9": 87,
+        "os9_ci95": [
+          39,
+          98
+        ]
+      }
+    ],
+    "combined": {
+      "eligible": 52,
+      "randomized": 55,
+      "os9": 63,
+      "os9_ci95": [
+        49,
+        75
+      ]
+    }
+  },
+  "prior_check": {
+    "pin": "b1d6a038c59b5d1184f7eccae5fd34f10bf2dde3d994411e028de3e2a3d65098",
+    "total_paths": 10997,
+    "truncated": false,
+    "actually_read": [
+      "reports/round-118/fugen-glioma-endpoint-provenance/report-zh.md",
+      "reports/round-121/lower-grade-glioma-randomized-provenance/report-zh.md",
+      "reports/round-123/glioma-pseudoprogression-roc-audit/report-zh.md",
+      "reports/round-157/frontline-gbm-bevacizumab-estimand-lineage/report-zh.md",
+      "reports/round-17/glioma-treatment-trial-chain/report-zh.md",
+      "reports/round-176/recurrent-glioma-evidence-lineage/report-zh.md",
+      "reports/round-185/glioma-posttreatment-aggregate-evidence/report-zh.md",
+      "reports/round-186/pcnsl-gbm-preop-diagnosis-evidence/report-zh.md",
+      "reports/round-89/gbm-ef14/report-zh.md"
+    ],
+    "nearest": "R176 addresses EORTC 26101 and a distinct Kunming cohort; R157 addresses newly diagnosed glioblastoma; R89 concerns EF-11/EF-14. No matching BELOB field in the read fixed reports.",
+    "date_utc": "2026-12-21",
+    "public_search_queries": [
+      "BELOB + NTR1929 + 70314-6 + 25035291",
+      "BELOB + 140 + 148 + 153 + 洛莫司汀",
+      "70314-6 + BELOB + correction + PubPeer + Blacklight + Retraction Watch"
+    ],
+    "limitations": "bounded indexed public query and fixed corpus; Blacklight CSV unopened",
+    "access_stops": "The original ScienceDirect full-record route returned Internal Error after the author’s abstract had been read normally; no subsequent same-document direct access. Independent Neuro-Oncology O10.05 archive returned a reCAPTCHA wall; neither it nor equivalent views were used for the final claim."
+  }
+}
