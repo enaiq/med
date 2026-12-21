@@ -1,0 +1,76 @@
+{
+  "kwak_formal_table": {
+    "TP_FN_TN_FP": [
+      35,
+      4,
+      1,
+      14
+    ],
+    "rates_Se_Sp_PPV_NPV_pct": [
+      89.743589744,
+      6.666666667,
+      71.428571429,
+      20.0
+    ],
+    "accuracy_pct": 66.666666667,
+    "sensitivity_minus_whole_cohort_accuracy_pp": 23.076923077,
+    "printed_accuracy_pct": 89.7,
+    "quoted_in_later_study_as_accuracy_pct": 89.7
+  },
+  "bai_model_scope_note": {
+    "feature_present_by_class": [
+      24,
+      0
+    ],
+    "feature_absent_by_class": [
+      16,
+      40
+    ],
+    "reported_univariate_logistic_p": 0.993,
+    "unpenalized_single_indicator_logit_coefficient_direction": "tends toward positive infinity for LAMN outcome",
+    "finite_intercept_limit_if_reference_is_feature_absent": -0.916290732
+  },
+  "independent_BMC_adult": {
+    "age_minimum_eligible": 18,
+    "pathology_group_sizes": {
+      "inflammatory": 10,
+      "benign_label_includes_lamn": 17,
+      "mucinous_adenocarcinoma": 4
+    },
+    "cohort_size": 31,
+    "if_inflammatory_positive_and_benign_negative": [],
+    "if_benign_positive_and_inflammatory_negative": [],
+    "if_benign_positive_first_two_rates_only": [
+      {
+        "TP_FN_TN_FP": [
+          12,
+          5,
+          9,
+          1
+        ],
+        "rates_Se_Sp_PPV_NPV_pct": [
+          70.588235294,
+          90.0,
+          92.307692308,
+          64.285714286
+        ]
+      }
+    ],
+    "fixed_total_unique_candidate": {
+      "reference_positive": 21,
+      "reference_negative": 10,
+      "TP_FN_TN_FP": [
+        15,
+        6,
+        9,
+        1
+      ],
+      "rates_Se_Sp_PPV_NPV_pct": [
+        71.428571429,
+        90.0,
+        93.75,
+        60.0
+      ]
+    }
+  }
+}
