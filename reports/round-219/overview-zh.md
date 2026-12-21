@@ -9,6 +9,7 @@
 | [双侧前庭病人群与跌倒分母](bilateral-vestibulopathy-population-and-fall-denominator-audit/report-zh.md) | 同一美国成人表六行的两种单位不相合；安特卫普成人39／69为56.52%，刊60%。 |
 | [CheckMate 017原刊转引](checkmate017-comparator-and-os-source-lineage/report-zh.md) | 中国期刊列对照中位OS 6.5月，所引首报为6.0月；后续另一表上端12.6月对应晚版。 |
 | [TAGS终点与安全分母](tags-endpoint-and-safety-denominator-audit/report-zh.md) | 国内资讯将以月计的中位OS称为率；安全两率按335／168复得80%／58%。 |
+| [中文版PAINAD传承与观察次数](chinese-painad-source-f-and-observation-unit-audit/report-zh.md) | 原版F(1,17)=10.93，普通右尾P≈.004175；两篇国内刊载分别转引10.93与.93。 |
 
 ## 证据边界
 
