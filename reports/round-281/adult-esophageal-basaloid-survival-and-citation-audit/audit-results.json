@@ -1,0 +1,65 @@
+{
+  "cohort": {
+    "screen_minus_exclusions": 142,
+    "stage_count_total": 142,
+    "complete_follow_up_percent_one_place": "78.9"
+  },
+  "five_year_os": {
+    "printed_percent": {
+      "abstract": "31.0",
+      "results": "31.0",
+      "discussion": "31.3"
+    },
+    "discussion_minus_results_percentage_points": "0.3",
+    "gap_between_rounding_intervals_percentage_points": "0.20",
+    "median_survival_months": {
+      "abstract": 32,
+      "results": 32,
+      "discussion": 32
+    }
+  },
+  "conditional_wald": [
+    {
+      "variable": "TNM stage",
+      "printed_p": "<.001",
+      "printed_point_inside_printed_interval": true,
+      "ci_geometric_center": 1.919054976,
+      "geometric_center_rounding_range": [
+        1.9185043,
+        1.919605624
+      ],
+      "point_rounding_range": [
+        2.1615,
+        2.1625
+      ],
+      "rounding_ranges_intersect": false,
+      "p_if_ci_center_and_width": 0.00421452,
+      "p_if_printed_hr_and_ci_width": 0.000711907
+    },
+    {
+      "variable": "Site",
+      "printed_p": ".003",
+      "printed_point_inside_printed_interval": true,
+      "ci_geometric_center": 0.496316431,
+      "geometric_center_rounding_range": [
+        0.495763805,
+        0.496868947
+      ],
+      "point_rounding_range": [
+        0.4965,
+        0.4975
+      ],
+      "rounding_ranges_intersect": true,
+      "p_if_ci_center_and_width": 0.002527374,
+      "p_if_printed_hr_and_ci_width": 0.002577333
+    }
+  ],
+  "literature_table": {
+    "row_count": 8,
+    "count_strictly_above_stated_threshold": 7,
+    "row_ordinal_at_threshold": [
+      1
+    ],
+    "huang_printed_count_matches_author_abstract": true
+  }
+}
