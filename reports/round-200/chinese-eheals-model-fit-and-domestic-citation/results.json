@@ -1,0 +1,197 @@
+{
+  "xu_urban": {
+    "published_text_pct": 50.8,
+    "text_count_over_text_denominator_pct": 40.24390243902439,
+    "published_table_pct": 50.8,
+    "table_registered_count": 573,
+    "table_count_over_known_table_category_total_pct": 50.78534031413613,
+    "table_count_over_total_study_n_pct": 50.69686411149826
+  },
+  "planned_rmsea_threshold": 0.08,
+  "independence_base_df": 28,
+  "models": [
+    {
+      "name": "one_factor",
+      "ordinary_RMSEA": 0.19224947433983833,
+      "RMSEA_from_chi2_display_envelope": [
+        0.1922483396125169,
+        0.1922506090604622
+      ],
+      "ordinary_RMSEA_rounds_to_printed": true,
+      "ordinary_baseline_discrepancy_from_CFI": [
+        4983.000000000002,
+        5647.5333333333365
+      ],
+      "ordinary_baseline_discrepancy_from_TLI": [
+        4743.816000000001,
+        5156.44347826087
+      ],
+      "intersection_using_CFI_and_TLI": [
+        4983.000000000002,
+        5156.44347826087
+      ],
+      "ordinary_TLI_from_reported_CFI_envelope": [
+        0.881,
+        0.895
+      ],
+      "TLI_table_compatible_with_CFI_conditional": true,
+      "estimated_params_from_BIC_minus_AIC": 15.999524347026997,
+      "nearest_parameter_count": 16,
+      "BIC_minus_AIC_holding_parameter_count": 69.64207034111307
+    },
+    {
+      "name": "revised_one_factor",
+      "ordinary_RMSEA": 0.10995047928256924,
+      "RMSEA_from_chi2_display_envelope": [
+        0.10994814505094537,
+        0.10995281346463878
+      ],
+      "ordinary_RMSEA_rounds_to_printed": true,
+      "ordinary_baseline_discrepancy_from_CFI": [
+        3364.4285714285684,
+        4710.599999999995
+      ],
+      "ordinary_baseline_discrepancy_from_TLI": [
+        4309.986928104571,
+        5541.882352941171
+      ],
+      "intersection_using_CFI_and_TLI": [
+        4309.986928104571,
+        4710.599999999995
+      ],
+      "ordinary_TLI_from_reported_CFI_envelope": [
+        0.9423529411764705,
+        0.9588235294117646
+      ],
+      "TLI_table_compatible_with_CFI_conditional": true,
+      "estimated_params_from_BIC_minus_AIC": 19.000009527557776,
+      "nearest_parameter_count": 19,
+      "BIC_minus_AIC_holding_parameter_count": 82.69995853007177
+    },
+    {
+      "name": "two_factor",
+      "ordinary_RMSEA": 0.14652209446509093,
+      "RMSEA_from_chi2_display_envelope": [
+        0.1465205272413918,
+        0.146523661672027
+      ],
+      "ordinary_RMSEA_rounds_to_printed": true,
+      "ordinary_baseline_discrepancy_from_CFI": [
+        4249.54545454545,
+        5194.111111111106
+      ],
+      "ordinary_baseline_discrepancy_from_TLI": [
+        4592.491228070178,
+        5299.255060728749
+      ],
+      "intersection_using_CFI_and_TLI": [
+        4592.491228070178,
+        5194.111111111106
+      ],
+      "ordinary_TLI_from_reported_CFI_envelope": [
+        0.9189473684210525,
+        0.9336842105263157
+      ],
+      "TLI_table_compatible_with_CFI_conditional": true,
+      "estimated_params_from_BIC_minus_AIC": 16.998920253252706,
+      "nearest_parameter_count": 17,
+      "BIC_minus_AIC_holding_parameter_count": 73.99469973743264
+    },
+    {
+      "name": "revised_two_factor",
+      "ordinary_RMSEA": 0.08243795749564513,
+      "RMSEA_from_chi2_display_envelope": [
+        0.0824068194558202,
+        0.08246908377861027
+      ],
+      "ordinary_RMSEA_rounds_to_printed": true,
+      "ordinary_baseline_discrepancy_from_CFI": [
+        4409.999999999996,
+        13249.999999999989
+      ],
+      "ordinary_baseline_discrepancy_from_TLI": [
+        4358.11764705882,
+        7274.509803921563
+      ],
+      "intersection_using_CFI_and_TLI": [
+        4409.999999999996,
+        7274.509803921563
+      ],
+      "ordinary_TLI_from_reported_CFI_envelope": [
+        0.9752941176470588,
+        0.9917647058823529
+      ],
+      "TLI_table_compatible_with_CFI_conditional": true,
+      "estimated_params_from_BIC_minus_AIC": 19.000009527557776,
+      "nearest_parameter_count": 19,
+      "BIC_minus_AIC_holding_parameter_count": 82.69995853007177
+    }
+  ],
+  "ordinary_CFI_baseline_comparison": {
+    "intersection_one_and_revised_one": [
+      4983.000000000002,
+      4710.599999999995
+    ],
+    "elementary_ordinary_CFI_common_baseline_possible": false,
+    "gap_one_and_revised_one": 272.4000000000069
+  },
+  "revised_two_factor_prose_TLI_compatible_with_CFI": false,
+  "exercise_likelihood_control": [
+    {
+      "comparison": "revised_one_factor minus one_factor",
+      "delta_params": 3,
+      "printed_AIC_difference": -302.8000000000002,
+      "ordinary_AIC_difference": -302.8,
+      "printed_BIC_difference": -289.7400000000007,
+      "ordinary_BIC_difference": -289.7421118110413
+    },
+    {
+      "comparison": "two_factor minus one_factor",
+      "delta_params": 1,
+      "printed_AIC_difference": -188.82999999999993,
+      "ordinary_AIC_difference": -188.83,
+      "printed_BIC_difference": -184.48000000000047,
+      "ordinary_BIC_difference": -184.47737060368044
+    },
+    {
+      "comparison": "revised_two_factor minus one_factor",
+      "delta_params": 3,
+      "printed_AIC_difference": -354.3599999999997,
+      "ordinary_AIC_difference": -354.36,
+      "printed_BIC_difference": -341.3000000000002,
+      "ordinary_BIC_difference": -341.3021118110413
+    }
+  ],
+  "ma": {
+    "valid_response_pct": 99.16036943744753,
+    "printed_indirect_pct": 53.14,
+    "printed_direct_pct": 46.86,
+    "direct_share_from_printed_coefficients": {
+      "center": 46.86346863468634,
+      "envelope": [
+        46.59300184162063,
+        47.134935304990755
+      ]
+    },
+    "indirect_share_from_printed_coefficients": {
+      "center": 53.50553505535054,
+      "envelope": [
+        53.222836095764265,
+        53.78927911275415
+      ]
+    },
+    "direct_share_compatible": true,
+    "indirect_share_compatible": false,
+    "indirect_abs_required_by_printed_share_and_total": [
+      0.14373017500000002,
+      0.144288675
+    ],
+    "printed_indirect_abs_range": [
+      0.1445,
+      0.1455
+    ],
+    "one_minus_direct_share_point_pct": 53.13653136531366,
+    "point_total_minus_direct": -0.14400000000000002,
+    "exact_additivity_is_rounding_compatible": true
+  }
+}

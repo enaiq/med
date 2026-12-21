@@ -1,0 +1,144 @@
+{
+  "schema": "enaiq.med.public-aggregate-repro/v1",
+  "audit": "JCOG1008 published eligibility/operator, endpoint, and completion field comparison",
+  "checked_utc": "2026-12-21",
+  "study_id": "jRCTs031180135",
+  "fixed_tree": {
+    "commit": "7c4af538f7ec4011b917a37c5da124816875dafc2a815f4552de8c51a7503275",
+    "tree_count": 9040,
+    "truncated": false,
+    "read": [
+      "R109 head-neck-postoperative-provenance",
+      "R106 keynote-689-evidence-lineage",
+      "R110 hpv-oropharynx-deintensification",
+      "R197 tpextreme-arm-and-response-lineage",
+      "R162 jcog-esophageal-randomization-lineage",
+      "R149 innovatv-301-china-extension-lineage and safety-attribution-addendum"
+    ]
+  },
+  "sources": {
+    "cn": {
+      "title": "2020年肿瘤放射治疗经典研究",
+      "journal": "循证医学 2021;21(1):37–40",
+      "doi": "10.12019/j.issn.1671-5144.2021.01.010",
+      "url": "https://www.jebm.cn/fileXZYX/journal/article/xzyx/html/2021/1671-5144-21-1-37.html",
+      "print": "https://www.jebm.cn/cn/article/pdf/preview/10.12019/j.issn.1671-5144.2021.01.010.pdf#page=1",
+      "loc": "印37 §1首二正文段和结语；HTML 48–49行，实际引文[4]书目第88行"
+    },
+    "early": {
+      "title": "Phase II/III trial ... (JCOG1008)",
+      "journal": "J Clin Oncol 2020;38(15 suppl):6502",
+      "doi": "10.1200/JCO.2020.38.15_suppl.6502",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2020.38.15_suppl.6502",
+      "loc": "本地刊[4]当年正式公开会议摘要 Methods／Results；先获官方公开索引，其后访问限制"
+    },
+    "main": {
+      "title": "Weekly Cisplatin Plus Radiation for Postoperative Head and Neck Cancer (JCOG1008)",
+      "journal": "J Clin Oncol 2022;40(18):1980–1990",
+      "doi": "10.1200/JCO.21.01293",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35230884/",
+      "official": "https://ascopubs.org/doi/10.1200/JCO.21.01293",
+      "loc": "正式NLM摘要；先获官方公开 Methods: Patients／End Points 与 Results 文字，其后访问限制"
+    },
+    "final_2024": {
+      "title": "851MO Final analysis ... (JCOG1008)",
+      "journal": "Annals of Oncology ESMO 2024 abstract 851MO",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2824%2902431-1/fulltext",
+      "loc": "正式会议期刊 Background、Methods、Results"
+    },
+    "final_2026": {
+      "title": "Long-Term Follow-Up of JCOG1008",
+      "journal": "J Clin Oncol 2026",
+      "doi": "10.1200/JCO-25-01708",
+      "url": "https://ascopubs.org/doi/10.1200/JCO-25-01708",
+      "loc": "先获正式公开摘要，后续访问限制及等效路径保持停止"
+    }
+  },
+  "data": {
+    "cn_qualification": "R1切除伴或不伴淋巴结包膜外侵",
+    "jco_published_high_risk_predicate": "trial-positive margin OR ENE",
+    "cn_phase3_primary_label": "5年总生存率",
+    "published_phase3_primary": "overall survival, time-to-event hazard-ratio noninferiority analysis",
+    "criterion_design": {
+      "margin": 1.32,
+      "control_assumed_5y_survival": 0.49
+    },
+    "randomized_n": [
+      132,
+      129
+    ],
+    "early": {
+      "arms": "A,B; HR B vs A",
+      "pct_completion": [
+        "93.2",
+        "86.8"
+      ],
+      "median_followup_years": 2.2,
+      "os_3y_pct": [
+        59.1,
+        71.6
+      ],
+      "rfs_3y_pct": [
+        53,
+        64.5
+      ],
+      "reported_hr": [
+        0.69,
+        0.374,
+        1.273
+      ],
+      "reported_ci_percent": 99.1,
+      "one_sided_p": 0.00272,
+      "one_sided_alpha": 0.00433,
+      "cutoff_from_2022_public_methods": "2019-07-02",
+      "observed_deaths": 76,
+      "target_deaths": 161
+    },
+    "later": {
+      "median_followup_years": 5.6,
+      "os_5y_pct": [
+        58.7,
+        71.2
+      ],
+      "hr95": [
+        0.76,
+        0.52,
+        1.12
+      ],
+      "rfs_5y_pct": [
+        53,
+        64.3
+      ],
+      "rfs_hr95": [
+        0.81,
+        0.57,
+        1.16
+      ],
+      "lrfs_5y_pct": [
+        57.2,
+        68.8
+      ],
+      "lrfs_hr95": [
+        0.79,
+        0.54,
+        1.14
+      ]
+    },
+    "cn_completion_summary": "更好的依从性"
+  },
+  "prior_checks": {
+    "search": [
+      "10.12019/j.issn.1671-5144.2021.01.010 勘误 更正 撤回",
+      "JCOG1008 R1切除伴或不伴 5年总生存率 更正",
+      "10.1200/JCO.21.01293 JCOG1008 erratum correction",
+      "上述 DOI 在 PubPeer、Retraction Watch、Blacklight、ScienceAudit、Metascience Observatory 的公开可检索结果"
+    ],
+    "outcome": "此轮找到已有非劣解释和正常原值转引；在查阅的公开结果范围未定位到本刊具体字句的正式更正或专门核查。"
+  },
+  "boundaries": [
+    "仅发表的成人临床聚合和字段，不重建个体。",
+    "切缘与ENE用试验原字段，仅比较逻辑，不解释病理阈值。",
+    "ASCO正文后续访问限制并保留停止；未纳仅有ENE者真实人数。",
+    "完成率仅为定义内指标，区间/Fisher为条件粗查；不作原研究正式比较、治疗建议或意图判断。"
+  ]
+}
