@@ -1,0 +1,53 @@
+{
+  "checked_on_utc": "2026-12-21",
+  "repository": {
+    "name": "enaiq/med",
+    "pin": "c0e5be9d01a486e608bf2276cec0403ecec7d05a40b7ae997b57df0b8b208835",
+    "recursive_entries": 9993,
+    "truncated": false,
+    "path_search": "Huntington, Huntington PVS, UHDRS, CHDN, Enroll-HD; two exact disease-path reports located.",
+    "read_neighbours": [
+      {
+        "path": "reports/round-49/huntington-lineage/report-zh.md",
+        "distinction": "Clinical molecular archive re-use, different archive cohorts and endpoints; no duration/death denominator or Table 2 age check carried forward."
+      },
+      {
+        "path": "reports/round-105/huntington-pvs-statistical-audit/report-zh.md",
+        "distinction": "Ruijin 7T MRI PVS statistics 25 manifest, 32 premanifest, 49 controls, different anchor DOI 10.1186/s40035-023-00359-9 and endpoint; participant overlap is not inferred."
+      }
+    ]
+  },
+  "public_search": [
+    {
+      "scope": "Publisher records, PubMed, public PubPeer/Retraction Watch indexing",
+      "terms": [
+        "10.14336/AD.2018.0911 PubPeer erratum correction retraction",
+        "10.14336/AD.2018.0911 800 16.2 1106 Huntington correction",
+        "Clinical and Genetic Profiles in Chinese Patients 63.7 60 erratum"
+      ],
+      "result": "The exact source and related articles were indexed. No discovered correction/comment for the three exact fields within this query set."
+    },
+    {
+      "scope": "Blacklight, Metascience Observatory, Evidence Guide (publicly web-indexed portions)",
+      "terms": [
+        "site:blacklight.science OR site:metascienceobservatory.org OR site:evidence.guide 10.14336/AD.2018.0911 OR Clinical and Genetic Profiles in Chinese Patients with Huntington"
+      ],
+      "result": "The Observatory returned an unrelated article's citation list including Li, rather than an identified notice for the targeted fields. No exact-field match surfaced in these search results."
+    }
+  ],
+  "material_left_out": [
+    {
+      "id": "10.13471/j.cnki.j.sun.yat-sen.univ(med.sci).2021.0618",
+      "reason": "Full article trial preview ended; full-text and equivalent paths stopped, no source evidence from it."
+    },
+    {
+      "id": "10.3760/cma.j.cn113694-20221226-00968",
+      "reason": "Full article trial preview ended; full-text and equivalent paths stopped, no source evidence from it."
+    },
+    {
+      "id": "10.3390/jcm12010206",
+      "reason": "Secondary candidate not used: precise diagnostic-delay start definition unpinned and unnecessary to the established core."
+    }
+  ],
+  "scope": "Bounded prior and literature checks; an indexed citation is separated from disclosure of an exact discrepancy."
+}

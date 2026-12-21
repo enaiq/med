@@ -1,0 +1,167 @@
+{
+  "observations": {
+    "chinese": {
+      "observedDeathsInitially": 97,
+      "excludedForDuration": 7,
+      "onsetAgeRange": [
+        21,
+        70
+      ],
+      "meanOnsetAge": 42.9,
+      "meanAgeAtDeath": 56.2,
+      "durationMean": 13.3,
+      "durationMedian": 11
+    },
+    "dutch": {
+      "died": 800,
+      "stillAlive": 306,
+      "lifeTableN": 1106,
+      "lifeTableMedian": 16.2,
+      "meanDurationDied": 15.6,
+      "ageGte20Groups": [
+        [
+          20,
+          34,
+          274,
+          17
+        ],
+        [
+          35,
+          49,
+          510,
+          16.3
+        ],
+        [
+          50,
+          null,
+          257,
+          15.6
+        ]
+      ]
+    },
+    "discussion": {
+      "linkedReferenceNumber": 2,
+      "attributedN": 800,
+      "reproducedMedian": 16.2
+    }
+  },
+  "reference": {
+    "chineseDurationN": 90,
+    "chineseMeansDifference": 13.3,
+    "dutchLifeTableNCheck": 1106,
+    "lifeTableNMinusAttributedN": 306,
+    "distinctPublishedMedianDifferenceOnly": 5.2
+  },
+  "weightedOlderOnsetMeans": {
+    "totalN": 7,
+    "maleMeanUpperUsed": 63.75,
+    "femaleMeanUpperUsed": 60.5,
+    "overallAgeMeanUpper": 63.28571429,
+    "printedOverallAgeMeanLower": 63.65,
+    "minimumGap": 0.36428571
+  },
+  "table2AgeClock": [
+    {
+      "group": "adult_21_59_all",
+      "printedOnsetAge": 41.4,
+      "printedDiagnosisAge": 46.7,
+      "printedDelay": 5.3,
+      "centerDifference": 5.3,
+      "centerMatches": true,
+      "differenceWindow": [
+        5.2,
+        5.4
+      ],
+      "printedDelayWindow": [
+        5.25,
+        5.35
+      ],
+      "minimumGap": 0
+    },
+    {
+      "group": "adult_21_59_male",
+      "printedOnsetAge": 40.7,
+      "printedDiagnosisAge": 46.1,
+      "printedDelay": 5.4,
+      "centerDifference": 5.4,
+      "centerMatches": true,
+      "differenceWindow": [
+        5.3,
+        5.5
+      ],
+      "printedDelayWindow": [
+        5.35,
+        5.45
+      ],
+      "minimumGap": 0
+    },
+    {
+      "group": "adult_21_59_female",
+      "printedOnsetAge": 42,
+      "printedDiagnosisAge": 47.3,
+      "printedDelay": 5.3,
+      "centerDifference": 5.3,
+      "centerMatches": true,
+      "differenceWindow": [
+        5.2,
+        5.4
+      ],
+      "printedDelayWindow": [
+        5.25,
+        5.35
+      ],
+      "minimumGap": 0
+    },
+    {
+      "group": "older_60_plus_all",
+      "printedOnsetAge": 63.7,
+      "printedDiagnosisAge": 69.6,
+      "printedDelay": 5.8,
+      "centerDifference": 5.9,
+      "centerMatches": false,
+      "differenceWindow": [
+        5.8,
+        6
+      ],
+      "printedDelayWindow": [
+        5.75,
+        5.85
+      ],
+      "minimumGap": 0
+    },
+    {
+      "group": "older_60_plus_male",
+      "printedOnsetAge": 63.7,
+      "printedDiagnosisAge": 70.8,
+      "printedDelay": 5.6,
+      "centerDifference": 7.1,
+      "centerMatches": false,
+      "differenceWindow": [
+        7,
+        7.2
+      ],
+      "printedDelayWindow": [
+        5.55,
+        5.65
+      ],
+      "minimumGap": 1.35
+    },
+    {
+      "group": "older_60_plus_female",
+      "printedOnsetAge": 60,
+      "printedDiagnosisAge": 66.5,
+      "printedDelay": 6.5,
+      "centerDifference": 6.5,
+      "centerMatches": true,
+      "differenceWindow": [
+        5.95,
+        7.05
+      ],
+      "printedDelayWindow": [
+        6.45,
+        6.55
+      ],
+      "minimumGap": 0
+    }
+  ]
+}
