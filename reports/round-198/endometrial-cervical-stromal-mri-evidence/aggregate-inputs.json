@@ -1,0 +1,150 @@
+{
+  "scope": "只转录成年人子宫内膜癌术前宫颈间质受累（CSI）的正式公开汇总。四格顺序 TP、FN、TN、FP。各文口径分开。",
+  "liu_2019": {
+    "source_id": "L19",
+    "n": 248,
+    "printed": {
+      "sensitivity_pct": "43.3",
+      "specificity_pct": "96.8",
+      "accuracy_pct": "90.3",
+      "false_negative_pct": "56.7",
+      "false_positive_pct": "3.2",
+      "kappa": "0.87"
+    }
+  },
+  "liu_2024": {
+    "source_id": "L24",
+    "n": 445,
+    "pathology_positive": 107,
+    "pathology_negative": 338,
+    "table2": {
+      "arterial": {
+        "TP": 71,
+        "FN": 36,
+        "TN": 297,
+        "FP": 41
+      },
+      "delayed": {
+        "TP": 74,
+        "FN": 33,
+        "TN": 298,
+        "FP": 40
+      }
+    },
+    "table3": {
+      "arterial": {
+        "sensitivity": {
+          "fraction": [
+            71,
+            107
+          ],
+          "pct": "66.4"
+        },
+        "specificity": {
+          "fraction": [
+            297,
+            338
+          ],
+          "pct": "87.9"
+        },
+        "accuracy": {
+          "fraction": [
+            368,
+            445
+          ],
+          "pct": "82.7"
+        },
+        "ppv": {
+          "fraction": [
+            71,
+            112
+          ],
+          "pct": "63.4"
+        },
+        "npv": {
+          "fraction": [
+            297,
+            333
+          ],
+          "pct": "89.2"
+        }
+      },
+      "delayed": {
+        "sensitivity": {
+          "fraction": [
+            74,
+            107
+          ],
+          "pct": "69.1"
+        },
+        "specificity": {
+          "fraction": [
+            298,
+            338
+          ],
+          "pct": "88.2"
+        },
+        "accuracy": {
+          "fraction": [
+            372,
+            445
+          ],
+          "pct": "83.6"
+        },
+        "ppv": {
+          "fraction": [
+            74,
+            114
+          ],
+          "pct": "64.9"
+        },
+        "npv": {
+          "fraction": [
+            297,
+            333
+          ],
+          "pct": "90.0"
+        }
+      },
+      "test": {
+        "method_named": "McNemar",
+        "sensitivity_p_printed": "1.00",
+        "specificity_p_printed": "1.00"
+      }
+    }
+  },
+  "fujian_csi_positive_control": {
+    "source_id": "F26",
+    "n": 138,
+    "pathology_positive": 12,
+    "pathology_negative": 126,
+    "standalone": {
+      "T2_DWI": {
+        "TP": 10,
+        "FN": 2,
+        "TN": 124,
+        "FP": 2
+      },
+      "T2_DCE": {
+        "TP": 11,
+        "FN": 1,
+        "TN": 124,
+        "FP": 2
+      }
+    },
+    "shared_true_positive": 10,
+    "shared_false_positive": 1,
+    "published_combinations": {
+      "any_positive": {
+        "TP": 11,
+        "FN": 1,
+        "FP": 3
+      },
+      "both_positive": {
+        "TP": 10,
+        "FN": 2,
+        "FP": 1
+      }
+    }
+  }
+}

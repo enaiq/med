@@ -1,0 +1,257 @@
+{
+  "fujian_csi_positive_control": {
+    "any_positive": {
+      "FN": 1,
+      "FP": 3,
+      "TN": 123,
+      "TP": 11
+    },
+    "both_positive": {
+      "FN": 2,
+      "FP": 1,
+      "TN": 125,
+      "TP": 10
+    },
+    "shares_given_directly": {
+      "fp": 1,
+      "tp": 10
+    }
+  },
+  "liu_2019": {
+    "absolute_difference_in_kappa": 0.4014285714,
+    "classifier_accuracy_gain_over_all_negative_pp": 2.4193548387,
+    "compatible_unweighted_same_sample_matrices": 1,
+    "conditional_counts": {
+      "FN": 17,
+      "FP": 7,
+      "TN": 211,
+      "TP": 13
+    },
+    "empirical_prevalence_pct_conditional": 12.0967741935,
+    "expected_pct_from_matrix": {
+      "accuracy": 90.3225806452,
+      "npv": 92.5438596491,
+      "ppv": 65.0,
+      "sensitivity": 43.3333333333,
+      "specificity": 96.7889908257
+    },
+    "false_negative_count_per_pathology_positive": [
+      17,
+      30
+    ],
+    "nondiagnostic_all_negative_reference_pct": 87.9032258065,
+    "pe": 0.8178980229,
+    "po": 0.9032258065,
+    "printed_kappa": "0.87",
+    "unweighted_cohen_kappa": 0.4685714286,
+    "unweighted_cohen_kappa_exact_fraction": "82/175"
+  },
+  "liu_2024": {
+    "five_rate_checks": {
+      "arterial": {
+        "accuracy": {
+          "compatible_with_published_pct_to_displayed_precision": true,
+          "exact_fraction_match": true,
+          "printed_fraction": [
+            368,
+            445
+          ],
+          "printed_pct": "82.7",
+          "published_fraction_value_pct": 82.6966292135,
+          "recomputed_fraction": [
+            368,
+            445
+          ],
+          "recomputed_pct": 82.6966292135
+        },
+        "npv": {
+          "compatible_with_published_pct_to_displayed_precision": true,
+          "exact_fraction_match": true,
+          "printed_fraction": [
+            297,
+            333
+          ],
+          "printed_pct": "89.2",
+          "published_fraction_value_pct": 89.1891891892,
+          "recomputed_fraction": [
+            297,
+            333
+          ],
+          "recomputed_pct": 89.1891891892
+        },
+        "ppv": {
+          "compatible_with_published_pct_to_displayed_precision": true,
+          "exact_fraction_match": true,
+          "printed_fraction": [
+            71,
+            112
+          ],
+          "printed_pct": "63.4",
+          "published_fraction_value_pct": 63.3928571429,
+          "recomputed_fraction": [
+            71,
+            112
+          ],
+          "recomputed_pct": 63.3928571429
+        },
+        "sensitivity": {
+          "compatible_with_published_pct_to_displayed_precision": true,
+          "exact_fraction_match": true,
+          "printed_fraction": [
+            71,
+            107
+          ],
+          "printed_pct": "66.4",
+          "published_fraction_value_pct": 66.3551401869,
+          "recomputed_fraction": [
+            71,
+            107
+          ],
+          "recomputed_pct": 66.3551401869
+        },
+        "specificity": {
+          "compatible_with_published_pct_to_displayed_precision": true,
+          "exact_fraction_match": true,
+          "printed_fraction": [
+            297,
+            338
+          ],
+          "printed_pct": "87.9",
+          "published_fraction_value_pct": 87.8698224852,
+          "recomputed_fraction": [
+            297,
+            338
+          ],
+          "recomputed_pct": 87.8698224852
+        }
+      },
+      "delayed": {
+        "accuracy": {
+          "compatible_with_published_pct_to_displayed_precision": true,
+          "exact_fraction_match": true,
+          "printed_fraction": [
+            372,
+            445
+          ],
+          "printed_pct": "83.6",
+          "published_fraction_value_pct": 83.595505618,
+          "recomputed_fraction": [
+            372,
+            445
+          ],
+          "recomputed_pct": 83.595505618
+        },
+        "npv": {
+          "compatible_with_published_pct_to_displayed_precision": true,
+          "exact_fraction_match": false,
+          "printed_fraction": [
+            297,
+            333
+          ],
+          "printed_pct": "90.0",
+          "published_fraction_value_pct": 89.1891891892,
+          "recomputed_fraction": [
+            298,
+            331
+          ],
+          "recomputed_pct": 90.0302114804
+        },
+        "ppv": {
+          "compatible_with_published_pct_to_displayed_precision": true,
+          "exact_fraction_match": true,
+          "printed_fraction": [
+            74,
+            114
+          ],
+          "printed_pct": "64.9",
+          "published_fraction_value_pct": 64.9122807018,
+          "recomputed_fraction": [
+            74,
+            114
+          ],
+          "recomputed_pct": 64.9122807018
+        },
+        "sensitivity": {
+          "compatible_with_published_pct_to_displayed_precision": false,
+          "exact_fraction_match": true,
+          "printed_fraction": [
+            74,
+            107
+          ],
+          "printed_pct": "69.1",
+          "published_fraction_value_pct": 69.1588785047,
+          "recomputed_fraction": [
+            74,
+            107
+          ],
+          "recomputed_pct": 69.1588785047
+        },
+        "specificity": {
+          "compatible_with_published_pct_to_displayed_precision": true,
+          "exact_fraction_match": true,
+          "printed_fraction": [
+            298,
+            338
+          ],
+          "printed_pct": "88.2",
+          "published_fraction_value_pct": 88.1656804734,
+          "recomputed_fraction": [
+            298,
+            338
+          ],
+          "recomputed_pct": 88.1656804734
+        }
+      }
+    },
+    "paired_sensitivity_test": {
+      "compatible_pairing_tables": 34,
+      "continuity_corrected_chi_square_p_min_max": [
+        0.248213079,
+        0.8097320598
+      ],
+      "discordant_pair_count_min_max": [
+        3,
+        69
+      ],
+      "exact_two_sided_p_min_max": [
+        0.25,
+        0.8099490529
+      ],
+      "shared_correct_possible_inclusive": [
+        38,
+        71
+      ],
+      "uncorrected_chi_square_p_min_max": [
+        0.0832645167,
+        0.7179816667
+      ]
+    },
+    "paired_specificity_test": {
+      "compatible_pairing_tables": 41,
+      "continuity_corrected_chi_square_p_min_max": [
+        1.0,
+        1.0
+      ],
+      "discordant_pair_count_min_max": [
+        1,
+        81
+      ],
+      "exact_two_sided_p_min_max": [
+        1.0,
+        1.0
+      ],
+      "shared_correct_possible_inclusive": [
+        257,
+        297
+      ],
+      "uncorrected_chi_square_p_min_max": [
+        0.3173105079,
+        0.9115282379
+      ]
+    },
+    "printed_mcnemar_p": [
+      "1.00",
+      "1.00"
+    ]
+  }
+}

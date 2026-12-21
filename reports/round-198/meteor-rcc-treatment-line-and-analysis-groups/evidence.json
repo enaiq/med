@@ -1,0 +1,304 @@
+{
+  "schema": "enaiq.med.public-clinical-aggregate-audit/v1",
+  "audit": "R198 METEOR (XL184-308), NCT01865747",
+  "checked_utc": "2026-12-21",
+  "fixed_repository": {
+    "commit": "d343053233125af50dd5e96678337cdf3aaf9033e3be3e6bc0a980284663f2b7",
+    "paths": 8958,
+    "truncated": false,
+    "prior_reports_read": [
+      "R152 papillary-rcc-trial-evidence-lineage",
+      "R188 advanced-rcc-targeted-trial-lineage",
+      "R83 rcc-adjuvant-endpoint-lineage",
+      "R128 checkmate214-renal-evidence",
+      "R26 renotorch-rcc-chain",
+      "R111 papillary-rcc-nomogram-audit",
+      "R136 fh-rcc-pathology-riskset-audit"
+    ]
+  },
+  "arms": [
+    "卡博替尼",
+    "依维莫司"
+  ],
+  "sources": {
+    "consensus": {
+      "title": "肾癌骨转移专家共识（2020版）",
+      "journal": "中华肿瘤杂志 2020;42(7):537–542",
+      "doi": "10.3760/cma.j.cn112152-20200401-00292",
+      "url": "https://master.yiigle.com/uploads/guide_html/%E8%82%BE%E7%99%8C%E9%AA%A8%E8%BD%AC%E7%A7%BB%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86%282020%E7%89%88%29.html",
+      "bibliography": "https://pubmed.ncbi.nlm.nih.gov/32842439/",
+      "locator": "（二）系统性药物治疗，第1项；句起「在METEOR研究中」；[11] Escudier等骨转移亚组",
+      "access": "正式刊载网页的公开索引文字与正式著录；全文入口有一次不可读，停同源取件"
+    },
+    "bone": {
+      "title": "Cabozantinib, a New Standard of Care for Patients With Advanced Renal Cell Carcinoma and Bone Metastases? Subgroup Analysis of the METEOR Trial",
+      "journal": "J Clin Oncol 2018;36(8):765–772",
+      "doi": "10.1200/JCO.2017.74.7352",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2017.74.7352",
+      "bibliography": "https://pubmed.ncbi.nlm.nih.gov/29309249/",
+      "locator": "正式可见摘要 Purpose、Patients and Methods、Results",
+      "access": "先获正式摘要的公开索引；其后全文不可读，未补途径"
+    },
+    "first": {
+      "title": "Cabozantinib versus Everolimus in Advanced Renal-Cell Carcinoma",
+      "journal": "N Engl J Med 2015;373:1814–1823",
+      "doi": "10.1056/NEJMoa1510016",
+      "url": "https://www.nejm.org/doi/full/10.1056/nejmoa1510016",
+      "locator": "Methods—Patients/Study Design；Results—Patients/Efficacy",
+      "access": "正式公开 HTML 文字"
+    },
+    "final": {
+      "title": "Cabozantinib versus everolimus in advanced renal cell carcinoma (METEOR): final results from a randomised, open-label, phase 3 trial",
+      "journal": "Lancet Oncol 2016;17(7):917–927",
+      "doi": "10.1016/S1470-2045(16)30107-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27279544/",
+      "locator": "期刊摘要正式NLM著录，Background/Methods/Findings",
+      "access": "先获正式公开摘要；出版社全文访问失败，未补途径"
+    },
+    "reg": {
+      "title": "FDA statistical review, NDA 208692, Reference ID 3917259",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208692Orig1s000StatR.pdf",
+      "locator": "印11/物理12 §3.2.2；印14–15表4；印16/物理17表5；印25–26/物理26–27 总生存两次中期和表17；印27/物理28表18；印28/物理29表19",
+      "access": "监管原PDF公开200；原生文字排印核对"
+    },
+    "cn_control": {
+      "title": "晚期肾癌的免疫治疗进展与述评",
+      "journal": "肿瘤防治研究 2020",
+      "url": "https://html.rhhz.net/ZLFZYJ/html/8578.2020.19.1519.htm",
+      "locator": "§2.2，第二段第[18]项，接独立CABOSUN[19]；公开正式HTML L94",
+      "access": "正式公开HTML"
+    }
+  },
+  "line_and_subgroup": {
+    "consensus_label": "一线",
+    "required_prior_agents_at_least": 1,
+    "pfs_month_display": [
+      "7.4",
+      "2.7"
+    ],
+    "os_month_display": [
+      "20",
+      "12.1"
+    ],
+    "bone_n": [
+      77,
+      65
+    ],
+    "bone_pfs_months": [
+      7.4,
+      2.7
+    ],
+    "bone_os_months": [
+      20.1,
+      12.1
+    ],
+    "bone_pfs_hr": [
+      0.33,
+      0.21,
+      0.51
+    ],
+    "bone_os_hr": [
+      0.54,
+      0.34,
+      0.84
+    ],
+    "bone_orr_percent": [
+      17,
+      0
+    ],
+    "fda_table5_itt_rows_ecrf_columns_ivrs": {
+      "cabozantinib": [
+        [
+          230,
+          5
+        ],
+        [
+          3,
+          92
+        ]
+      ],
+      "everolimus": [
+        [
+          227,
+          2
+        ],
+        [
+          4,
+          95
+        ]
+      ],
+      "row_and_column_order": [
+        "one prior VEGFR TKI",
+        "two or more prior VEGFR TKIs"
+      ]
+    }
+  },
+  "counts": {
+    "fda_print11_itt_total": 658,
+    "fda_print11_itt_arms": [
+      330,
+      238
+    ],
+    "fda_tables4_5_itt_arms": [
+      330,
+      328
+    ],
+    "mother_itt_arms": [
+      330,
+      328
+    ],
+    "first375_arms": [
+      187,
+      188
+    ],
+    "fda_table17_first_interim": {
+      "censored": [
+        241,
+        215
+      ],
+      "deaths": [
+        89,
+        113
+      ]
+    },
+    "fda_table17_second_interim": {
+      "censored": [
+        190,
+        148
+      ],
+      "deaths": [
+        140,
+        180
+      ]
+    }
+  },
+  "versions": {
+    "cutoff_pfs_and_first_os": "2015-05-22",
+    "cutoff_second_os": "2015-12-31",
+    "nejm_first375_pfs_irc": {
+      "median": [
+        7.4,
+        3.8
+      ],
+      "hr": [
+        0.58,
+        0.45,
+        0.75
+      ],
+      "p": "<0.001"
+    },
+    "nejm_first375_pfs_investigator": {
+      "median": [
+        7.4,
+        5.3
+      ],
+      "hr": [
+        0.6,
+        0.47,
+        0.76
+      ],
+      "p": "<0.001",
+      "role": "supportive"
+    },
+    "nejm_first375_orr_irc": {
+      "responders": [
+        40,
+        9
+      ],
+      "denoms": [
+        187,
+        188
+      ],
+      "pct": [
+        21,
+        5
+      ]
+    },
+    "fda_itt_orr_irc": {
+      "responders": [
+        57,
+        11
+      ],
+      "denoms": [
+        330,
+        328
+      ],
+      "pct": [
+        17,
+        3
+      ]
+    },
+    "fda_itt_orr_investigator": {
+      "responders": [
+        78,
+        14
+      ],
+      "denoms": [
+        330,
+        328
+      ],
+      "pct": [
+        24,
+        4
+      ]
+    },
+    "nejm_first_os": {
+      "deaths": 202,
+      "planned_final_deaths": 408,
+      "hr": [
+        0.67,
+        0.51,
+        0.89
+      ],
+      "p": 0.005,
+      "threshold": 0.0019,
+      "ci_note": "unadjusted"
+    },
+    "fda_second_os": {
+      "deaths": 320,
+      "planned_final_deaths": 408,
+      "threshold": 0.0163,
+      "p_rounded_ivr": 0.0003,
+      "role": "unplanned second interim"
+    },
+    "lancet_second_os": {
+      "median": [
+        21.4,
+        16.5
+      ],
+      "hr": [
+        0.66,
+        0.53,
+        0.83
+      ],
+      "p": 0.00026,
+      "role": "article reports final findings from unplanned second interim"
+    },
+    "lancet_itt_pfs_irc": {
+      "hr": [
+        0.51,
+        0.41,
+        0.62
+      ],
+      "p": "<0.0001"
+    }
+  },
+  "prior_checks": {
+    "phrase_queries": [
+      "肾癌骨转移专家共识 METEOR 一线 错误 更正 勘误 二线",
+      "10.3760/cma.j.cn112152-20200401-00292",
+      "METEOR 238 328 cabozantinib FDA 208692 correction",
+      "10.1200/JCO.2017.74.7352",
+      "10.1056/NEJMoa1510016",
+      "10.1016/S1470-2045(16)30107-3"
+    ],
+    "sources": "出版社与NLM正式题录；PubPeer、Retraction Watch、Blacklight、ScienceAudit、Metascience Observatory的公开网页索引；不等同其完整库",
+    "outcome": "本次可见结果已有正确的既往治疗口径、一般方法解说和原文转引；未定位到上述共识与FDA原格的同项正式勘误或专门核对。部分检索命中其他研究的勘误或二级引文，不能归到本试验。"
+  },
+  "boundaries": [
+    "仅正式、公开人体统计和文字；没有个体记录或原图。",
+    "所列既往数量为VEGFR-TKI类别计数，并非每一种系统治疗总线次。",
+    "后续访问受限的全文和等价入口保持停止；未核候选排除。",
+    "不能从这些并列字段推断底层数据修改、意图、亚组与总体治疗效应差异或临床建议。"
+  ]
+}
