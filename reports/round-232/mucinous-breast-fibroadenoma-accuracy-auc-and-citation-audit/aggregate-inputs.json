@@ -1,0 +1,251 @@
+{
+  "paper2023": {
+    "count_of_pathology_each": [
+      85,
+      85
+    ],
+    "training_n": [
+      60,
+      60
+    ],
+    "test_n": [
+      25,
+      25
+    ],
+    "prose_comparison_test_specificity": [
+      96,
+      84
+    ],
+    "prose_comparison_test_accuracy": [
+      96,
+      80
+    ],
+    "rows": [
+      {
+        "model": "combined",
+        "partition": "train",
+        "p": 60,
+        "n": 60,
+        "tp": 51,
+        "tn": 59,
+        "auc": "0.92",
+        "se": "85.00",
+        "sp": "98.33",
+        "acc": "91.67",
+        "npv": "86.76",
+        "ppv": "98.08",
+        "auc_text": "0.917",
+        "ci": null
+      },
+      {
+        "model": "combined",
+        "partition": "test",
+        "p": 25,
+        "n": 25,
+        "tp": 19,
+        "tn": 24,
+        "auc": "0.86",
+        "se": "76.00",
+        "sp": "96.00",
+        "acc": "86.00",
+        "npv": "80.00",
+        "ppv": "95.00",
+        "auc_text": "0.86",
+        "ci": [
+          "0.733",
+          "0.942"
+        ]
+      },
+      {
+        "model": "clinical_cus",
+        "partition": "train",
+        "p": 60,
+        "n": 60,
+        "tp": 43,
+        "tn": 57,
+        "auc": "0.83",
+        "se": "71.67",
+        "sp": "95.00",
+        "acc": "83.33",
+        "npv": "77.03",
+        "ppv": "93.48",
+        "auc_text": "0.833",
+        "ci": [
+          "0.754",
+          "0.895"
+        ]
+      },
+      {
+        "model": "clinical_cus",
+        "partition": "test",
+        "p": 25,
+        "n": 25,
+        "tp": 13,
+        "tn": 25,
+        "auc": "0.76",
+        "se": "52.00",
+        "sp": "100.00",
+        "acc": "76.00",
+        "npv": "67.57",
+        "ppv": "100.00",
+        "auc_text": "0.76",
+        "ci": [
+          "0.618",
+          "0.869"
+        ]
+      },
+      {
+        "model": "clinical_rad",
+        "partition": "train",
+        "p": 60,
+        "n": 60,
+        "tp": 50,
+        "tn": 55,
+        "auc": "0.88",
+        "se": "83.33",
+        "sp": "91.67",
+        "acc": "87.50",
+        "npv": "84.62",
+        "ppv": "90.91",
+        "auc_text": "0.875",
+        "ci": [
+          "0.802",
+          "0.928"
+        ]
+      },
+      {
+        "model": "clinical_rad",
+        "partition": "test",
+        "p": 25,
+        "n": 25,
+        "tp": 17,
+        "tn": 21,
+        "auc": "0.76",
+        "se": "68.00",
+        "sp": "84.00",
+        "acc": "76.00",
+        "npv": "72.41",
+        "ppv": "80.95",
+        "auc_text": "0.76",
+        "ci": [
+          "0.618",
+          "0.869"
+        ]
+      },
+      {
+        "model": "rad",
+        "partition": "train",
+        "p": 60,
+        "n": 60,
+        "tp": 51,
+        "tn": 43,
+        "auc": "0.78",
+        "se": "85.00",
+        "sp": "71.67",
+        "acc": "78.33",
+        "npv": "82.69",
+        "ppv": "75.00",
+        "auc_text": "0.783",
+        "ci": [
+          "0.699",
+          "0.853"
+        ]
+      },
+      {
+        "model": "rad",
+        "partition": "test",
+        "p": 25,
+        "n": 25,
+        "tp": 18,
+        "tn": 14,
+        "auc": "0.64",
+        "se": "72.00",
+        "sp": "56.00",
+        "acc": "64.00",
+        "npv": "66.67",
+        "ppv": "62.07",
+        "auc_text": "0.64",
+        "ci": [
+          "0.492",
+          "0.771"
+        ]
+      },
+      {
+        "model": "clinical",
+        "partition": "train",
+        "p": 60,
+        "n": 60,
+        "tp": 39,
+        "tn": 60,
+        "auc": "0.83",
+        "se": "65.00",
+        "sp": "100.00",
+        "acc": "82.50",
+        "npv": "74.07",
+        "ppv": "100.00",
+        "auc_text": "0.825",
+        "ci": [
+          "0.745",
+          "0.888"
+        ]
+      },
+      {
+        "model": "clinical",
+        "partition": "test",
+        "p": 25,
+        "n": 25,
+        "tp": 14,
+        "tn": 23,
+        "auc": "0.74",
+        "se": "56.00",
+        "sp": "92.00",
+        "acc": "74.00",
+        "npv": "67.65",
+        "ppv": "87.50",
+        "auc_text": "0.74",
+        "ci": [
+          "0.600",
+          "0.854"
+        ]
+      }
+    ],
+    "abstract_comparisons_w_combined_test": {
+      "clinical_rad": "P > .05",
+      "clinical_cus": "P < .05",
+      "clinical": "P < .05",
+      "rad": "P < .05"
+    }
+  },
+  "paper2024_adult_control": {
+    "ages": {
+      "cancer": [
+        24,
+        92
+      ],
+      "fa": [
+        19,
+        76
+      ]
+    },
+    "rows": [
+      {
+        "comparison": "pure_vs_FA",
+        "p": 65,
+        "n": 128,
+        "auc": "0.86",
+        "se": "86.15",
+        "sp": "73.44",
+        "acc": "77.72"
+      },
+      {
+        "comparison": "mixed_vs_FA",
+        "p": 47,
+        "n": 128,
+        "auc": "0.92",
+        "se": "80.85",
+        "sp": "95.31",
+        "acc": "91.43"
+      }
+    ]
+  }
+}

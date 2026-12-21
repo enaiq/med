@@ -1,0 +1,476 @@
+{
+  "paper_2023": {
+    "work_point_rows": [
+      {
+        "model": "combined",
+        "partition": "train",
+        "counts_TP_FN_TN_FP": [
+          51,
+          9,
+          59,
+          1
+        ],
+        "n": 120,
+        "classified_correct": 110,
+        "computed_point_metrics_pct": {
+          "se": 85.0,
+          "sp": 98.333333333,
+          "acc": 91.666666667,
+          "npv": 86.764705882,
+          "ppv": 98.076923077
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.916666667,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": null,
+        "point_accuracy_exact_binomial_interval": null,
+        "CI_endpoint_matches_at_printed_precision": []
+      },
+      {
+        "model": "combined",
+        "partition": "test",
+        "counts_TP_FN_TN_FP": [
+          19,
+          6,
+          24,
+          1
+        ],
+        "n": 50,
+        "classified_correct": 43,
+        "computed_point_metrics_pct": {
+          "se": 76.0,
+          "sp": 96.0,
+          "acc": 86.0,
+          "npv": 80.0,
+          "ppv": 95.0
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.86,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": [
+          "0.733",
+          "0.942"
+        ],
+        "point_accuracy_exact_binomial_interval": [
+          0.732603998,
+          0.9418083
+        ],
+        "CI_endpoint_matches_at_printed_precision": [
+          true,
+          true
+        ]
+      },
+      {
+        "model": "clinical_cus",
+        "partition": "train",
+        "counts_TP_FN_TN_FP": [
+          43,
+          17,
+          57,
+          3
+        ],
+        "n": 120,
+        "classified_correct": 100,
+        "computed_point_metrics_pct": {
+          "se": 71.666666667,
+          "sp": 95.0,
+          "acc": 83.333333333,
+          "npv": 77.027027027,
+          "ppv": 93.47826087
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.833333333,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": [
+          "0.754",
+          "0.895"
+        ],
+        "point_accuracy_exact_binomial_interval": [
+          0.754399962,
+          0.895121498
+        ],
+        "CI_endpoint_matches_at_printed_precision": [
+          true,
+          true
+        ]
+      },
+      {
+        "model": "clinical_cus",
+        "partition": "test",
+        "counts_TP_FN_TN_FP": [
+          13,
+          12,
+          25,
+          0
+        ],
+        "n": 50,
+        "classified_correct": 38,
+        "computed_point_metrics_pct": {
+          "se": 52.0,
+          "sp": 100.0,
+          "acc": 76.0,
+          "npv": 67.567567568,
+          "ppv": 100.0
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.76,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": [
+          "0.618",
+          "0.869"
+        ],
+        "point_accuracy_exact_binomial_interval": [
+          0.618309252,
+          0.869390084
+        ],
+        "CI_endpoint_matches_at_printed_precision": [
+          true,
+          true
+        ]
+      },
+      {
+        "model": "clinical_rad",
+        "partition": "train",
+        "counts_TP_FN_TN_FP": [
+          50,
+          10,
+          55,
+          5
+        ],
+        "n": 120,
+        "classified_correct": 105,
+        "computed_point_metrics_pct": {
+          "se": 83.333333333,
+          "sp": 91.666666667,
+          "acc": 87.5,
+          "npv": 84.615384615,
+          "ppv": 90.909090909
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.875,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": [
+          "0.802",
+          "0.928"
+        ],
+        "point_accuracy_exact_binomial_interval": [
+          0.80222359,
+          0.928320323
+        ],
+        "CI_endpoint_matches_at_printed_precision": [
+          true,
+          true
+        ]
+      },
+      {
+        "model": "clinical_rad",
+        "partition": "test",
+        "counts_TP_FN_TN_FP": [
+          17,
+          8,
+          21,
+          4
+        ],
+        "n": 50,
+        "classified_correct": 38,
+        "computed_point_metrics_pct": {
+          "se": 68.0,
+          "sp": 84.0,
+          "acc": 76.0,
+          "npv": 72.413793103,
+          "ppv": 80.952380952
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.76,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": [
+          "0.618",
+          "0.869"
+        ],
+        "point_accuracy_exact_binomial_interval": [
+          0.618309252,
+          0.869390084
+        ],
+        "CI_endpoint_matches_at_printed_precision": [
+          true,
+          true
+        ]
+      },
+      {
+        "model": "rad",
+        "partition": "train",
+        "counts_TP_FN_TN_FP": [
+          51,
+          9,
+          43,
+          17
+        ],
+        "n": 120,
+        "classified_correct": 94,
+        "computed_point_metrics_pct": {
+          "se": 85.0,
+          "sp": 71.666666667,
+          "acc": 78.333333333,
+          "npv": 82.692307692,
+          "ppv": 75.0
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.783333333,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": [
+          "0.699",
+          "0.853"
+        ],
+        "point_accuracy_exact_binomial_interval": [
+          0.698871487,
+          0.853318506
+        ],
+        "CI_endpoint_matches_at_printed_precision": [
+          true,
+          true
+        ]
+      },
+      {
+        "model": "rad",
+        "partition": "test",
+        "counts_TP_FN_TN_FP": [
+          18,
+          7,
+          14,
+          11
+        ],
+        "n": 50,
+        "classified_correct": 32,
+        "computed_point_metrics_pct": {
+          "se": 72.0,
+          "sp": 56.0,
+          "acc": 64.0,
+          "npv": 66.666666667,
+          "ppv": 62.068965517
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.64,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": [
+          "0.492",
+          "0.771"
+        ],
+        "point_accuracy_exact_binomial_interval": [
+          0.491931352,
+          0.770842933
+        ],
+        "CI_endpoint_matches_at_printed_precision": [
+          true,
+          true
+        ]
+      },
+      {
+        "model": "clinical",
+        "partition": "train",
+        "counts_TP_FN_TN_FP": [
+          39,
+          21,
+          60,
+          0
+        ],
+        "n": 120,
+        "classified_correct": 99,
+        "computed_point_metrics_pct": {
+          "se": 65.0,
+          "sp": 100.0,
+          "acc": 82.5,
+          "npv": 74.074074074,
+          "ppv": 100.0
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.825,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": [
+          "0.745",
+          "0.888"
+        ],
+        "point_accuracy_exact_binomial_interval": [
+          0.745019972,
+          0.888285657
+        ],
+        "CI_endpoint_matches_at_printed_precision": [
+          true,
+          true
+        ]
+      },
+      {
+        "model": "clinical",
+        "partition": "test",
+        "counts_TP_FN_TN_FP": [
+          14,
+          11,
+          23,
+          2
+        ],
+        "n": 50,
+        "classified_correct": 37,
+        "computed_point_metrics_pct": {
+          "se": 56.0,
+          "sp": 92.0,
+          "acc": 74.0,
+          "npv": 67.647058824,
+          "ppv": 87.5
+        },
+        "point_metrics_match_printed": {
+          "se": true,
+          "sp": true,
+          "acc": true,
+          "npv": true,
+          "ppv": true
+        },
+        "binary_label_AUC": 0.74,
+        "AUC_table_matches_rounding": true,
+        "AUC_prose_matches_rounding": true,
+        "printed_AUC_interval": [
+          "0.600",
+          "0.854"
+        ],
+        "point_accuracy_exact_binomial_interval": [
+          0.596552321,
+          0.853699416
+        ],
+        "CI_endpoint_matches_at_printed_precision": [
+          false,
+          true
+        ]
+      }
+    ],
+    "matched_5_rate_fields": 50,
+    "AUC_matches_2dp_table_and_prose": 10,
+    "matching_CI_endpoints": 17,
+    "total_CI_endpoints": 18,
+    "prose_comparison_specificity_pct": [
+      96,
+      84
+    ],
+    "prose_comparison_accuracy_pct": [
+      96,
+      80
+    ],
+    "table_comparison_specificity": [
+      96.0,
+      84.0
+    ],
+    "table_comparison_accuracy": [
+      86.0,
+      76.0
+    ],
+    "combined_only_specificity_and_npv_pct": [
+      96.0,
+      80.0
+    ],
+    "equal_accuracy_models_minimum_discordance_at_their_own_reported_points": 8
+  },
+  "paper_2024_adult_control": {
+    "ages": {
+      "cancer": [
+        24,
+        92
+      ],
+      "fa": [
+        19,
+        76
+      ]
+    },
+    "diagnostic_rows": [
+      {
+        "comparison": "pure_vs_FA",
+        "TP_FN_TN_FP": [
+          56,
+          9,
+          94,
+          34
+        ],
+        "correct_n": [
+          150,
+          193
+        ],
+        "binary_AUC_from_working_point": 0.797956731,
+        "reported_AUC": "0.86"
+      },
+      {
+        "comparison": "mixed_vs_FA",
+        "TP_FN_TN_FP": [
+          38,
+          9,
+          122,
+          6
+        ],
+        "correct_n": [
+          160,
+          175
+        ],
+        "binary_AUC_from_working_point": 0.880817819,
+        "reported_AUC": "0.92"
+      }
+    ]
+  }
+}
