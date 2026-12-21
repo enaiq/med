@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "shorthand": {
+    "ChRCC": "chromophobe renal cell carcinoma",
+    "RO": "renal oncocytoma",
+    "RLRCNE": "ratio of lesion to renal cortex net enhancement"
+  },
+  "studies": [
+    {
+      "id": "qian-2023",
+      "doi": "10.3760/cma.j.cn371439-20230612-00116",
+      "reference": "postoperative pathology",
+      "patients": {
+        "ChRCC": 32,
+        "RO": 15,
+        "total": 47
+      },
+      "sample_period": "2015-01 to 2022-04",
+      "marker": "D-dimer",
+      "units": "microgram/mL",
+      "median": {
+        "ChRCC": "0.47",
+        "RO": "0.21"
+      },
+      "quartiles": {
+        "ChRCC": [
+          "0.29",
+          "0.77"
+        ],
+        "RO": [
+          "0.19",
+          "0.27"
+        ]
+      },
+      "display_decimals_for_marker": 2,
+      "threshold": "0.78",
+      "published_rates": {
+        "sensitivity": "0.78",
+        "specificity": "1.00",
+        "scale": 1,
+        "decimals": 2
+      },
+      "published_model_auc": {
+        "estimate": "0.90",
+        "interval": [
+          "0.82",
+          "0.99"
+        ]
+      }
+    },
+    {
+      "id": "zhou-2022",
+      "doi": "10.21037/qims-21-734",
+      "group_counts": {
+        "ChRCC": 38,
+        "RO": 32,
+        "angiomyolipoma_without_visible_fat": 43,
+        "total": 113
+      },
+      "pair_total": 70,
+      "reported_marker": "corticomedullary RLRCNE",
+      "text_rule": "RLRCNE < 0.53 is more likely ChRCC than RO",
+      "threshold": "0.53",
+      "published_rates": {
+        "sensitivity": "93.8",
+        "specificity": "78.9",
+        "scale": 100,
+        "decimals": 1
+      },
+      "published_model_auc": {
+        "estimate": "0.888",
+        "interval": [
+          "0.806",
+          "0.969"
+        ]
+      }
+    }
+  ]
+}

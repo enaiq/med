@@ -9,6 +9,7 @@
 | [中文版电子健康素养量表](chinese-eheals-model-fit-and-domestic-citation/report-zh.md) | 修订双因子模型的 TLI 正文为 .96、表为 .98；两种单因子 RMSEA 高于原文阈值。 |
 | [JCOG1008 术后头颈鳞癌](jcog1008-head-neck-risk-and-estimand-lineage/report-zh.md) | 国内评述将 R1 列为必要条件，所引试验允许切缘因素或包膜外侵犯满足高危条件。 |
 | [原发肺弥漫大 B 细胞淋巴瘤](primary-pulmonary-dlbcl-followup-and-cox-audit/report-zh.md) | 同一 880 人的摘要把随访标为 87 月，正文随访为 111 月、总生存中位为 87 月。 |
+| [肾嫌色细胞癌与肾嗜酸细胞腺瘤](renal-oncocytoma-chromophobe-diagnostic-polarity/report-zh.md) | 同一 47 人在原始尺度下的两组中位数，与刊载阈值及诊断率的普通病例分类口径分离。 |
 
 ## 证据边界
 
