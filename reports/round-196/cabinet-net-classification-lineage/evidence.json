@@ -1,0 +1,309 @@
+{
+  "round": 196,
+  "checked_utc": "2026-12-21",
+  "scope": "只核已发表公开成人临床总体、分析集、出版定位和离线复算；研究用药仅作臂名。",
+  "trial": {
+    "name": "CABINET",
+    "NCT": "NCT03375320",
+    "group": "Alliance A021602",
+    "dco_pfs": "2023-08-24",
+    "dco_os_descriptive": "2024-09-04"
+  },
+  "fixed_review": {
+    "repo": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "e11f0d9eb82bb531ac985113571fb81558851137dcfda0d27232e1ee672486c2",
+    "tree_paths": 8876,
+    "truncated": false,
+    "title_matches": 0,
+    "read_bodies": [
+      "R126 NETTER",
+      "R147 PROMID/CLARINET",
+      "R166 COSMIC-311/中国308",
+      "R171 胰腺NET分级",
+      "R192 十二指肠NET",
+      "R146 FIGHT-202/FOENIX-CCA2"
+    ],
+    "exact_fields": [
+      "CABINET",
+      "NCT03375320",
+      "NEJMoa2403991"
+    ],
+    "shared_domestic_DOI": {
+      "doi": "10.19401/j.cnki.1007-3639.2025.01.010",
+      "old_fields": [
+        "R126 引文217 NETTER‑1、18 NETTER‑2及277成熟OS",
+        "R147 引文214 PROMID、216 CLARINET FORTE"
+      ],
+      "new_field": "表15 CABINET［233］，仅正控"
+    }
+  },
+  "numbers": {
+    "columns": [
+      "cabozantinib",
+      "placebo"
+    ],
+    "pNET": {
+      "randomized": [
+        64,
+        31
+      ],
+      "source_verified": [
+        66,
+        33
+      ],
+      "safety_as_randomized": [
+        63,
+        31
+      ],
+      "verified_pNET_within_randomized_pNET": [
+        62,
+        30
+      ],
+      "verified_epNET_within_randomized_pNET": [
+        2,
+        1
+      ]
+    },
+    "epNET": {
+      "randomized": [
+        134,
+        69
+      ],
+      "source_verified": [
+        132,
+        67
+      ],
+      "safety_as_randomized": [
+        132,
+        67
+      ],
+      "verified_epNET_within_randomized_epNET": [
+        130,
+        66
+      ],
+      "verified_pNET_within_randomized_epNET": [
+        4,
+        3
+      ]
+    },
+    "fda_approval_public_text": {
+      "total_attached_to_pNET": 298,
+      "body_pNET": 99,
+      "body_epNET": 199
+    },
+    "fda_review_p14_mixed_head": {
+      "pNET_total": 99,
+      "pNET_treatment": 64,
+      "epNET_total": 199,
+      "epNET_treatment": 134
+    },
+    "fda_review_textual_direction": {
+      "p14_p52": "真实 pNET → 原 epNET 7；真实 epNET → 原 pNET 3",
+      "p74_p118_footnote": "7 pNET … as pNET",
+      "p118_neighboring_text": "真实 pNET → 原 epNET 7；真实 epNET → 原 pNET 3"
+    },
+    "aggregate_expected": {
+      "randomized_total": 298,
+      "corrected_total": 298,
+      "as_randomized_treated_safety_total": 293,
+      "fda_p18_reported_randomized_and_treated": 298,
+      "trial_arms_randomized": [
+        198,
+        100
+      ],
+      "trial_arms_efficacy_corrected": [
+        198,
+        100
+      ],
+      "trial_arms_safety_as_randomized": [
+        195,
+        98
+      ],
+      "category_relocations": 10,
+      "net_gain_pNET": 4,
+      "fda_announcement_nominal_pNET_overcount_if_read_literally": 199,
+      "mixed_implied_placebo": {
+        "pNET": 35,
+        "epNET": 65
+      }
+    },
+    "PFS": {
+      "NEJM_and_CACA": {
+        "pNET_n": 95,
+        "pNET_medians": [
+          13.8,
+          4.4
+        ],
+        "pNET_HR": 0.23,
+        "pNET_CI95": [
+          0.12,
+          0.42
+        ],
+        "epNET_n": 203,
+        "epNET_medians": [
+          8.4,
+          3.9
+        ],
+        "epNET_HR": 0.38,
+        "epNET_CI95": [
+          0.25,
+          0.59
+        ],
+        "p_display": "<.001 (NEJM)"
+      },
+      "EMA_and_ESMO": {
+        "pNET_n": 95,
+        "pNET_medians": [
+          13.8,
+          4.5
+        ],
+        "pNET_HR": 0.23,
+        "pNET_CI95": [
+          0.12,
+          0.42
+        ],
+        "epNET_n": 203,
+        "epNET_medians": [
+          8.5,
+          4
+        ],
+        "epNET_HR": 0.38,
+        "epNET_CI95": [
+          0.25,
+          0.58
+        ],
+        "p_display": "EMA omits P and calls 95% CIs descriptive; ESMO nominal <.0001"
+      },
+      "FDA_corrected": {
+        "pNET_n": 99,
+        "pNET_medians": [
+          13.8,
+          3.3
+        ],
+        "pNET_HR": 0.22,
+        "pNET_CI95": [
+          0.12,
+          0.41
+        ],
+        "epNET_n": 199,
+        "epNET_medians": [
+          8.5,
+          4.2
+        ],
+        "epNET_HR": 0.4,
+        "epNET_CI95": [
+          0.26,
+          0.61
+        ],
+        "p_display": "both <.0001 on US approval page"
+      }
+    },
+    "ORR_epNET_original_BIRC": {
+      "count_treatment": 7,
+      "denominator_treatment": 134,
+      "count_placebo": 0,
+      "denominator_placebo": 69,
+      "reported_RD_pct": 5.2,
+      "reported_CI95_pct": [
+        1.5,
+        9
+      ],
+      "reported_p": 0.0524,
+      "method_CI": "大样本渐近差值区间",
+      "method_p": "分层CMH，表22表注c",
+      "FDA_role": "按SAP为描述性，印115",
+      "expected_unstratified": {
+        "rd": 0.05223880597014925,
+        "ci": [
+          0.014564802455480315,
+          0.0899128094848182
+        ],
+        "p_pooled_score": 0.05334082419338752,
+        "p_fisher": 0.09789820771102757
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "CN",
+      "url": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2025.01.010/",
+      "doi": "10.19401/j.cnki.1007-3639.2025.01.010",
+      "role": "《中国癌症杂志》正式发表 2025 指南，表15 Cabozantinib 的 CABINET 行及引文[233]。先前正常公开原站索引呈现该行"
+    },
+    {
+      "id": "CN2",
+      "url": "http://medintervention.cn:8000/download/642.html",
+      "doi": "10.26939/j.cnki.CN11-9353/R.2025.02.001",
+      "role": "《当代介入医学电子杂志》正式刊载转载版，表15行的公开正式出版索引；与首发同一指南"
+    },
+    {
+      "id": "CMA",
+      "url": "https://csg.cma.org.cn/csg/a/gf0nil",
+      "role": "中华医学会消化病学分会正式官网，北京协和医院作者的2026年书目综述，TOP1正文 L20–27；不是单独随机证据"
+    },
+    {
+      "id": "NEJM",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2403991",
+      "doi": "10.1056/NEJMoa2403991",
+      "role": "正式发表（在线2024-09-16；印2025；392:653–665），首次正常公开出版索引摘要 Methods及Results；直接入口后来不可访问，停止"
+    },
+    {
+      "id": "NCI",
+      "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCT03375320",
+      "role": "NCI独立登记摘要；CABINET登记 NCT03375320"
+    },
+    {
+      "id": "ESMO",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(24)02719-4/fulltext",
+      "role": "2024 ESMO 正式会刊 1141O 表，2023-08-24 锁、原随机分层公开索引"
+    },
+    {
+      "id": "FDAWEB",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-cabozantinib-adults-and-pediatric-patients-12-years-age-and-older-pnet-and-epnet",
+      "role": "FDA 2025-03-26 正式公告，L64–69，首段298与各组数/效应"
+    },
+    {
+      "id": "FDAREV",
+      "url": "https://www.fda.gov/media/186982/download",
+      "role": "FDA NDA 208692-S017 审评，Reference ID 5557678；印14 L509–520（摘要拼列）；印18 L627–648（措辞和更正集）；印45 L1459–1466（原随机及安全）；印52 L1725–1736及印53 L1742–1751（方向和PFS）；印74 L2659–2662、印118 L4149–4167（正文/表注方向）；申请人表18/20 印76 L2690–2700/印79 L2868–2876（四格）；申请人表22 印84–85 L3119、L3127–3129及L3147（差和CMH）；FDA 印112 L3997–4001/印115 L4051–4057；印131 L4656–4657（实际受治）"
+    },
+    {
+      "id": "EMALABEL",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/cabometyx-epar-product-information_en.pdf#page=34",
+      "role": "EMA正式产品资料 §5.1，印34表10、印35表11及脚注；同锁原随机、统计角色"
+    },
+    {
+      "id": "FDAUSPI",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208692s017lbl.pdf",
+      "role": "美国2025年说明书 §14.4，仅用于核分层统计，FDA审评印52明确采用重分类结果"
+    },
+    {
+      "id": "LETTER",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40334170/",
+      "doi": "10.1056/NEJMc2503524",
+      "role": "正式 NLM著录为 Reply / Letter，区别勘误；未采正文"
+    },
+    {
+      "id": "KNOWN",
+      "url": "https://www.hematologyandoncology.net/supplements/modern-approaches-in-neuroendocrine-tumors-nets/",
+      "role": "已公开二级文献解释了3/7错配，本案只作为在先传播线索，FDA自身已报告"
+    },
+    {
+      "id": "METHOD",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "role": "公开发表的跨文献对读及聚合复算方法"
+    }
+  ],
+  "originality": {
+    "separate_existing": "10席重分类由监管早已披露；既有材料复述该分布。定位对象仅为固定版具体FDA句、表注和摘要数字归属，以及同一国内证据传播与监管分析分层。",
+    "queries": [
+      "CABINET 7 pNET patients as pNET FDA 99 199 correction",
+      "CABINET 298 patients pNET correction 186982",
+      "NEJMoa2403991 NCT03375320 PubPeer Blacklight Retraction Watch ScienceAudit Metascience Observatory",
+      "10.19401/j.cnki.1007-3639.2025.01.010 CABINET 勘误 更正",
+      "NEJMc2503524 CABINET letter correction"
+    ],
+    "limits": "没有接触个体资料或临床图；既有受限入口与等价停止，JMCM法定原刊措辞不进入报告。常规公开检索未定位对所列具体印刷字段的公告修订；不承诺未检出的其它在先材料。"
+  }
+}

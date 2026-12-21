@@ -8,6 +8,7 @@
 | [ⅢA–N2 肺癌随机试验的终点与人数](int0139-eortc-sakk-lung-endpoint-lineage/report-zh.md) | 转引将INT0139五年无进展生存写为总生存；另核随机时点、人数及SAKK终点。 |
 | [失能老人家庭照护需求问卷的效度统计](chinese-family-care-needs-cvi-and-partition-audit/report-zh.md) | 正文的内容效度除数与实际引文定义不同；另复算分组年龄与比例口径。 |
 | [自身免疫性脑炎的功能结局分母](autoimmune-encephalitis-prognosis-aggregate-audit/report-zh.md) | 96/113复得 85.0%，同刊图注写85.9%；同登记时间拆分与候选工作点另列。 |
+| [CABINET 的胰腺与胰腺外分析分组](cabinet-net-classification-lineage/report-zh.md) | FDA公告将298总数接胰腺NET，同页分99与199；监管材料可逐臂还原。 |
 
 ## 证据边界
 
