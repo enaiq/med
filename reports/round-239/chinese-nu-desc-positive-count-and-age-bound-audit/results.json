@@ -1,0 +1,84 @@
+{
+  "yang": {
+    "table2PositivePct": 25.333333333333332,
+    "table2TwoRatesCompatibleWithOneDecimalAndTrailingZero": [
+      true,
+      true
+    ],
+    "thresholds": [
+      {
+        "threshold": 1,
+        "referencePos": 64,
+        "referenceNeg": 236,
+        "scalePos": 98,
+        "scaleNeg": 202,
+        "scalePositivePct": 32.666666666666664,
+        "sensitivityPct": 90.625,
+        "specificityPct": 83.05084745762711,
+        "rateMatches": [
+          true,
+          true
+        ],
+        "mcnemarExactTwoSidedP": 3.1028037028590916e-7
+      },
+      {
+        "threshold": 2,
+        "referencePos": 64,
+        "referenceNeg": 236,
+        "scalePos": 61,
+        "scaleNeg": 239,
+        "scalePositivePct": 20.333333333333332,
+        "sensitivityPct": 67.1875,
+        "specificityPct": 92.37288135593221,
+        "rateMatches": [
+          true,
+          true
+        ],
+        "mcnemarExactTwoSidedP": 0.7492586247608418
+      }
+    ],
+    "table2MinusDeclaredThresholdCount": 15,
+    "table2MinusDeclaredThresholdPctPoints": 5,
+    "countBetweenAdjacentRawIntegerThresholds": true,
+    "age": {
+      "tableGroupN": 236,
+      "lowerAge": 65,
+      "meanUpper": 65.45,
+      "plusMinusLower": 8.15,
+      "conservativeSDUpperAtTableN": 6.913031173081747,
+      "conservativeSDUpperAtFullCohortN": 7.794228634059949,
+      "conservativeSEUpper": 0.45,
+      "lowerBoundExceedsAllOrdinaryBounds": true
+    }
+  },
+  "zhou": {
+    "n": 202,
+    "statusCountsSum": 202,
+    "zhouPositiveControls": [
+      {
+        "count": 93,
+        "percentage": 46.039603960396036,
+        "printedPercentage": null,
+        "matches": null
+      },
+      {
+        "count": 27,
+        "percentage": 13.366336633663366,
+        "printedPercentage": 13.4,
+        "matches": true
+      },
+      {
+        "count": 13,
+        "percentage": 6.435643564356436,
+        "printedPercentage": 6.4,
+        "matches": true
+      },
+      {
+        "count": 69,
+        "percentage": 34.15841584158416,
+        "printedPercentage": 34.2,
+        "matches": true
+      }
+    ]
+  }
+}

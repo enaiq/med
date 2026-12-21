@@ -1,0 +1,77 @@
+{
+  "yang": {
+    "n": 300,
+    "ageInclusionMin": 65,
+    "declaredThreshold": 2,
+    "table1ReferenceNegative": {
+      "sexCounts": [
+        96,
+        140
+      ],
+      "mean": 65.4,
+      "plusMinus": 8.2,
+      "decimals": 1
+    },
+    "table2": {
+      "referencePos": 64,
+      "referenceNeg": 236,
+      "scalePos": 76,
+      "scaleNeg": 224,
+      "printedScalePosPct": 25.3,
+      "printedReferencePosPct": 21.3
+    },
+    "table3": {
+      "order": [
+        "tp",
+        "fn",
+        "fp",
+        "tn"
+      ],
+      "thresholds": [
+        {
+          "threshold": 1,
+          "cells": [
+            58,
+            6,
+            40,
+            196
+          ],
+          "printedSensitivityPct": 90.6,
+          "printedSpecificityPct": 83.1
+        },
+        {
+          "threshold": 2,
+          "cells": [
+            43,
+            21,
+            18,
+            218
+          ],
+          "printedSensitivityPct": 67.2,
+          "printedSpecificityPct": 92.4
+        }
+      ]
+    }
+  },
+  "zhou": {
+    "ageInclusionMin": 18,
+    "n": 202,
+    "statusCounts": [
+      93,
+      27,
+      13,
+      69
+    ],
+    "printedPctWithOneDecimal": [
+      null,
+      13.4,
+      6.4,
+      34.2
+    ],
+    "itemCount": 5,
+    "totalScoreRange": [
+      0,
+      10
+    ]
+  }
+}
