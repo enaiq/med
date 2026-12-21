@@ -6,6 +6,7 @@
 | --- | --- |
 | [中文版痴呆态度量表的信度归属](chinese-das-bilingual-reliability-audit/report-zh.md) | 同刊中英文摘要交换正、负向社会舒适度的 α=.704/.752；下游得分率的两个印值可由取整顺序复现。 |
 | [老年转移性结直肠癌计数与试验转引](elderly-crc-avex-and-response-count-audit/report-zh.md) | 赵等76人队列疾病控制及进展的复算为72%／28%；同文把所引Feliu无对照Ⅱ期写作随机试验。 |
+| [老年结直肠淋巴瘤组织编码与验证时钟](elderly-primary-colorectal-lymphoma-validation-clock-and-histology/report-zh.md) | 筛选码9731/3与表中DLBCL分类分离；后期207人按刊载截止最多59个月，正文报告五年 AUC .829。 |
 
 ## 证据边界
 

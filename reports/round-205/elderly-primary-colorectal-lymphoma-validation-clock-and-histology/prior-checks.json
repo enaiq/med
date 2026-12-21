@@ -1,0 +1,69 @@
+{
+  "checked_on_utc": "2026-12-21",
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "pin": "a396d572227a962cb2ec2b01fd420556a77bfb7dbdc8d0fd15f6da39e4fe0f30",
+    "tree_paths": 9227,
+    "truncated": false,
+    "exact_path_filter": "colorectal[-_].*(lymphom|dlbcl)|(lymphom|dlbcl).*colorectal|结直肠.*淋巴瘤",
+    "exact_paths": [],
+    "read_reports": [
+      "reports/round-107/colorectal-serrated-lineage/report-zh.md",
+      "reports/round-129/pulmonary-malt-cohort-evidence/report-zh.md",
+      "reports/round-13/dlbcl-pdl1-meta-chain/report-zh.md",
+      "reports/round-149/splenic-marginal-zone-pod24-lineage/report-zh.md",
+      "reports/round-153/orbital-malt-igg4-validation/report-zh.md",
+      "reports/round-173/dlbcl-interim-pet-criteria-evidence/report-zh.md",
+      "reports/round-188/colorectal-medullary-registry-and-citation-audit/report-zh.md",
+      "reports/round-196/primary-testicular-dlbcl-survival-and-denominators/report-zh.md",
+      "reports/round-198/ocular-adnexal-malt-staging-and-followup-lineage/report-zh.md",
+      "reports/round-199/cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md",
+      "reports/round-199/primary-hepatic-lymphoma-citation-and-denominator-audit/report-zh.md",
+      "reports/round-200/primary-pulmonary-dlbcl-followup-and-cox-audit/report-zh.md",
+      "reports/round-201/primary-bone-dlbcl-wald-and-pathology-audit/report-zh.md",
+      "reports/round-202/primary-adrenal-dlbcl-statistics-and-citation-audit/report-zh.md",
+      "reports/round-203/primary-thyroid-dlbcl-cox-and-denominator-audit/report-zh.md"
+    ],
+    "result": "R13为DLBCL PD-L1荟萃；R149脾边缘区为独立病种；R188结肠髓样癌为不同组织学。已读近邻与本研究 DOI、登记子集及具体字段未重。"
+  },
+  "public_searches": [
+    {
+      "method": "精确 DOI 检索，仅 PubPeer、Retraction Watch、Blacklight、Metascience Observatory 域",
+      "queries": [
+        {
+          "q": "\"10.1515/jtim-2023-0133\"",
+          "domains": [
+            "pubpeer.com",
+            "retractionwatch.com",
+            "blacklight.science",
+            "metascienceobservatory.org"
+          ]
+        }
+      ],
+      "result": "空结果"
+    },
+    {
+      "method": "公告正文 DOI 定点",
+      "queries": [
+        {
+          "ref_id": "https://blacklight.science/posts/papers-report-rng-data/",
+          "pattern": "10.1515/jtim-2023-0133"
+        },
+        {
+          "ref_id": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+          "pattern": "10.1515/jtim-2023-0133"
+        }
+      ],
+      "result": "两处可见文字均无命中"
+    },
+    {
+      "method": "精确 DOI 加异常代码、截止日及 correction/corrigendum/erratum",
+      "queries": [
+        "\"10.1515/jtim-2023-0133\" \"9731/3\" \"December 31, 2018\" correction corrigendum erratum"
+      ],
+      "result": "结果定位到论文文本，所见范围无相同问题的先例或正式更正"
+    }
+  ],
+  "boundary": "公开文字的有界检查，未下载名册、案件个人资料或附加文件。"
+}
