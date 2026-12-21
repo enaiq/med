@@ -1,0 +1,107 @@
+{
+  "weng_2017": {
+    "declared_patients_positive_GLM_and_reference_GST": [
+      13,
+      65
+    ],
+    "rows": [
+      {
+        "parameter": "maximum_diameter",
+        "published_specificity_count_and_denominator": [
+          40,
+          66
+        ],
+        "published_specificity_recomputed_percent": 60.60606060606061,
+        "candidate_true_negatives_given_patient_denominator_65": [],
+        "sensitivity_recomputed_percent": 92.3076923076923
+      },
+      {
+        "parameter": "age",
+        "published_specificity_count_and_denominator": [
+          30,
+          65
+        ],
+        "published_specificity_recomputed_percent": 46.15384615384615,
+        "candidate_true_negatives_given_patient_denominator_65": [
+          30
+        ],
+        "sensitivity_recomputed_percent": 92.3076923076923
+      },
+      {
+        "parameter": "arterial_enhancement_difference",
+        "published_specificity_count_and_denominator": [
+          51,
+          66
+        ],
+        "published_specificity_recomputed_percent": 77.27272727272727,
+        "candidate_true_negatives_given_patient_denominator_65": [],
+        "sensitivity_recomputed_percent": 84.61538461538461
+      },
+      {
+        "parameter": "unenhanced_CT_value",
+        "published_specificity_count_and_denominator": [
+          43,
+          66
+        ],
+        "published_specificity_recomputed_percent": 65.15151515151516,
+        "candidate_true_negatives_given_patient_denominator_65": [],
+        "sensitivity_recomputed_percent": 84.61538461538461
+      }
+    ]
+  },
+  "wang_2026": {
+    "orientation": {
+      "GST_positive": {
+        "counts": [
+          37,
+          13
+        ],
+        "TP_candidates": [],
+        "TN_candidates": [
+          12
+        ]
+      },
+      "GLM_positive": {
+        "counts": [
+          13,
+          37
+        ],
+        "TP_candidates": [],
+        "TN_candidates": []
+      }
+    },
+    "GST_true_positive_candidates_over_possible_denominators_to_37": [
+      [
+        29,
+        34
+      ]
+    ],
+    "GLM_true_negative_candidates_over_possible_denominators_to_13": [
+      [
+        12,
+        13
+      ]
+    ],
+    "adjacent_sensitivity_rates_for_denominator_37": [
+      83.78378378378379,
+      86.48648648648648
+    ],
+    "conditioned_chi2_examples": [
+      {
+        "printed_feature": "粗大肿瘤血管",
+        "printed_chi2": 5.541,
+        "ordinary_df1_P": 0.018575964982480625
+      },
+      {
+        "printed_feature": "溃疡",
+        "printed_chi2": 1.428,
+        "ordinary_df1_P": 0.23209111702620977
+      },
+      {
+        "printed_feature": "坏死",
+        "printed_chi2": 1.667,
+        "ordinary_df1_P": 0.1966608420068054
+      }
+    ]
+  }
+}

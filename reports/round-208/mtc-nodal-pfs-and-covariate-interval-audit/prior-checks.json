@@ -1,0 +1,92 @@
+{
+  "checked_utc": "2026-12-21",
+  "repository_prior": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "1c0dbfe3084f9eb9dd21d593e44472f5cc220d4534d2acdfd5c09a1becb2791c",
+    "n_paths": 9350,
+    "truncated": false,
+    "method": "固定递归树检索甲状腺、MTC、髓样、LIBRETTO与相近病理；逐读所列报告及R128来源文件；默认代码搜索 oyaf250 和 gs-24-397 各0、incomplete_results=true，仅辅助。",
+    "prior_reports": [
+      {
+        "path": "reports/round-144/libretto-mtc-safety-lineage/report-zh.md",
+        "sha": "4ad05e8f1ad705f7997abd3c865fed85524cf04781981366c9f263d6b2d355de",
+        "scope_difference": "LIBRETTO-321/001等试验的安全性与分析集，非普通成人术后单中心PFS。",
+        "exact_anchor_present": false
+      },
+      {
+        "path": "reports/round-187/thyroid-oncocytic-survival-reporting-audit/report-zh.md",
+        "sha": "f3a112ac6d59ff01c3599773dade1a33b36fa60c47784d77fb88321344055dea",
+        "scope_difference": "嗜酸细胞原发甲状腺癌、多项登记模型，并非髓样型。",
+        "exact_anchor_present": false
+      },
+      {
+        "path": "reports/round-197/parathyroid-recurrence-and-aggregate-reporting-audit/report-zh.md",
+        "sha": "cf7ff4b84f1c103b3d3e664fdbf775a86b4f27e6e962f45f90ceb7119d2c34e2",
+        "scope_difference": "原发甲状旁腺癌，非甲状腺髓样癌。",
+        "exact_anchor_present": false
+      },
+      {
+        "path": "reports/round-203/primary-thyroid-dlbcl-cox-and-denominator-audit/report-zh.md",
+        "sha": "54125363f672918ff6621c8b2ed9fcbab281860bba933b94dd079859b9d82165",
+        "scope_difference": "原发甲状腺弥漫大B细胞淋巴瘤，与髓样型不同。",
+        "exact_anchor_present": false
+      },
+      {
+        "path": "reports/round-206/niftp-tirads-and-citation-audit/report-zh.md",
+        "sha": "7e256d6d907e8c14ab33dabef099c3cc3c57022814fd05994f52ce1d28fa3f71",
+        "scope_difference": "非侵袭性甲状腺滤泡性肿瘤及TI-RADS，并非髓样型。",
+        "exact_anchor_present": false
+      },
+      {
+        "path": "reports/round-128/mtc-calcitonin-screening-evidence/report-zh.md",
+        "sha": "ef497ebc0a8db5e0fe2511a5827b601670c42d194be8cd1c2b5379521a4c270e",
+        "scope_difference": "指南和殷2018筛查/12例分母，另引Hou六中心149例的术前检测史及确诊病例生存；非两院本轮所指的分析字段。",
+        "exact_anchor_present": false
+      },
+      {
+        "path": "reports/round-55/mtc-srfs-tnxb-audit/REPORT.md",
+        "sha": "e2428f216a54274bab90dbad1f64ffa9e6c88fc22727fe1b74520aa336859d08",
+        "scope_difference": "五中心102例的MTC组学分型、TNXB事件/时长；非浙江省肿瘤医院121人临床匹配研究，字段不同。",
+        "exact_anchor_present": false
+      },
+      {
+        "path": "reports/round-64/mtc-provenance/report-zh.md",
+        "sha": "37ebf1d084af69d7cd48f002d1069af031ec755c3fcd5adb10675426ea0d8c35",
+        "scope_difference": "国家癌症中心140例病理分级/PFS和华西58例MTC+84其他病理的选择性诊断ROC（10.12182/20230160513）；本轮华西另为2011–2021年128例成人MTC队列及DFS/侧区节点，两篇同院的患者交集无法由公开汇总确认。",
+        "exact_anchor_present": false
+      }
+    ]
+  },
+  "bounded_public": [
+    {
+      "source": "Blacklight公开项目页",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "queries": [
+        "oyaf250",
+        "gs-24-397"
+      ],
+      "result": "两次页面内各0匹配。"
+    },
+    {
+      "source": "Metascience Observatory公开Findings页",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "queries": [
+        "oyaf250",
+        "gs-24-397"
+      ],
+      "result": "两次页面内各0匹配。"
+    },
+    {
+      "source": "公开可见网络索引",
+      "domains": [
+        "pubpeer.com",
+        "retractionwatch.com",
+        "evidence.guide"
+      ],
+      "query": "两个确切DOI或文章标识，辅以勘误及N1a两点、华西2.734–5.584字段",
+      "result": "本次返回的可见材料主要为正式原刊或其索引；未定位相同字段的既有揭示。"
+    }
+  ],
+  "scope": "本轮限成人临床公开汇总。浙肿OUP后来不可访问；中华医学会 10.3760/cma.j.cn112137-20250807-02000 受试读限制。对应及等价路径均已停止。中华医学会候选不作为证据；浙肿仅使用限制前确已正常获取的聚合文字。仅按检查可见范围作原创排重。"
+}

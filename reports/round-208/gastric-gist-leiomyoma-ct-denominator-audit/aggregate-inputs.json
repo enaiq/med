@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "terms": {
+    "GST_and_GIST": "gastric stromal tumor / gastric gastrointestinal stromal tumor",
+    "GLM": "gastric leiomyoma"
+  },
+  "weng_2017": {
+    "doi": "10.3760/cma.j.issn.0253-3766.2017.02.013",
+    "declared_patient_count": {
+      "GST": 65,
+      "GLM": 13
+    },
+    "positive_class_in_Chinese_abstract": "GLM",
+    "precision_percent_places": 1,
+    "rows": [
+      {
+        "id": "maximum_diameter",
+        "Se": {
+          "count": 12,
+          "denominator": 13,
+          "percent": "92.3"
+        },
+        "Sp": {
+          "count": 40,
+          "denominator": 66,
+          "percent": "60.6"
+        },
+        "AUC": "0.707"
+      },
+      {
+        "id": "age",
+        "Se": {
+          "count": 12,
+          "denominator": 13,
+          "percent": "92.3"
+        },
+        "Sp": {
+          "count": 30,
+          "denominator": 65,
+          "percent": "46.2"
+        },
+        "AUC": "0.773"
+      },
+      {
+        "id": "arterial_enhancement_difference",
+        "Se": {
+          "count": 11,
+          "denominator": 13,
+          "percent": "84.6"
+        },
+        "Sp": {
+          "count": 51,
+          "denominator": 66,
+          "percent": "77.3"
+        },
+        "AUC": "0.774"
+      },
+      {
+        "id": "unenhanced_CT_value",
+        "Se": {
+          "count": 11,
+          "denominator": 13,
+          "percent": "84.6"
+        },
+        "Sp": {
+          "count": 43,
+          "denominator": 66,
+          "percent": "65.2"
+        },
+        "AUC": "0.731"
+      }
+    ]
+  },
+  "wang_2026": {
+    "doi": "10.3969/j.issn.1672-8270.2026.04.009",
+    "declared_patient_count": {
+      "GST": 37,
+      "GLM": 13
+    },
+    "cohort_period": "2019-10 to 2024-12",
+    "precision_percent_places": 1,
+    "printed": {
+      "Se": "85.3",
+      "Sp": "92.3",
+      "AUC": "0.913"
+    },
+    "chi2_examples": {
+      "topic_labels": [
+        "粗大肿瘤血管",
+        "溃疡",
+        "坏死"
+      ],
+      "values": [
+        5.541,
+        1.428,
+        1.667
+      ],
+      "statement": "P<0.05"
+    }
+  }
+}
