@@ -1,0 +1,356 @@
+{
+  "round": 206,
+  "trial": "GEMSTONE-302",
+  "registration": "NCT03789604",
+  "baseline_ref": "f088491577aac745012ece8db53bed1641a0b9a165ae9b51a4da07ab58ea2163",
+  "baseline_tree_count": 9268,
+  "baseline_tree_truncated": false,
+  "arm_order": [
+    "舒格利单抗＋化疗",
+    "安慰剂＋化疗"
+  ],
+  "trial_flow": {
+    "screened": 846,
+    "ineligible": 367,
+    "randomized": 479,
+    "randomized_by_arm": [
+      320,
+      159
+    ],
+    "sources": [
+      "lancet2022",
+      "lancet2025"
+    ]
+  },
+  "aging_consensus": {
+    "name": "Chinese Expert Consensus on Immune Checkpoint Inhibitor Therapy for Elderly Patients with Advanced Non-small Cell Lung Cancer (2025 Edition)",
+    "formal_publication_date": "2026-03-11",
+    "table": 1,
+    "ge65_n": 186,
+    "ge65_printed_pct": "22.0",
+    "os_hr": "0.68",
+    "os_ci": [
+      "0.46",
+      "1.01"
+    ],
+    "pfs_hr": "0.53",
+    "pfs_ci": [
+      "0.38",
+      "0.75"
+    ],
+    "reference_29": "10.1038/s43018-023-00578-z",
+    "source": "wiley"
+  },
+  "ema_age_baseline": {
+    "itt": [
+      320,
+      159
+    ],
+    "ge65_by_arm": [
+      118,
+      68
+    ],
+    "ge65_total": 186,
+    "ge65_pct": "38.8",
+    "lt65_by_arm": [
+      202,
+      91
+    ],
+    "lt65_total": 293,
+    "source": "ema17"
+  },
+  "chinese_brain_guideline": {
+    "name": "肺癌脑转移中国治疗指南（2026版）",
+    "doi": "10.3760/cma.j.cn112152-20250610-00267",
+    "body_locator": "中华肿瘤杂志 48(1):44–78，印页65，GEMSTONE-302段；正式寄存 PDF 第22页；检索文本L852",
+    "body_claim_fields": [
+      "鳞状NSCLC",
+      "非鳞状NSCLC",
+      "中位PFS",
+      "中位OS",
+      "均可以显著延长"
+    ],
+    "references": {
+      "215": "10.1016/S1470-2045(21)00650-1",
+      "216": "10.1038/s43018-023-00578-z"
+    },
+    "positive_control_reported_brain_subset": {
+      "n_by_arm": [
+        50,
+        17
+      ],
+      "pfs_months": [
+        "8.9",
+        "4.5"
+      ],
+      "pfs_hr": "0.29",
+      "pfs_ci": [
+        "0.15",
+        "0.56"
+      ],
+      "os_months": [
+        "22.1",
+        "9.0"
+      ],
+      "os_hr": "0.45",
+      "os_ci": [
+        "0.23",
+        "0.88"
+      ]
+    }
+  },
+  "histology_os_interim": {
+    "cutoff": "2021-11-22",
+    "squamous": {
+      "n_by_arm": [
+        129,
+        63
+      ],
+      "medians_months": [
+        "23.3",
+        "12.2"
+      ],
+      "hr": "0.56",
+      "ci": [
+        "0.38",
+        "0.82"
+      ]
+    },
+    "nonsquamous": {
+      "n_by_arm": [
+        191,
+        96
+      ],
+      "medians_months": [
+        "26.9",
+        "19.8"
+      ],
+      "hr": "0.72",
+      "ci": [
+        "0.51",
+        "1.01"
+      ]
+    },
+    "itt": {
+      "hr": "0.65",
+      "ci": [
+        "0.50",
+        "0.84"
+      ],
+      "medians_months": [
+        "25.4",
+        "16.9"
+      ]
+    },
+    "sources": [
+      "nature2023",
+      "asco2022",
+      "cstone2022",
+      "cco2022"
+    ]
+  },
+  "histology_pfs_final": {
+    "cutoff": "2021-03-15",
+    "squamous": {
+      "hr": "0.34",
+      "ci": [
+        "0.24",
+        "0.48"
+      ]
+    },
+    "nonsquamous": {
+      "hr": "0.59",
+      "ci": [
+        "0.45",
+        "0.79"
+      ]
+    },
+    "itt": {
+      "hr": "0.48",
+      "ci": [
+        "0.39",
+        "0.60"
+      ],
+      "medians_months": [
+        "9.0",
+        "4.9"
+      ]
+    },
+    "sources": [
+      "lancet2022",
+      "cstone2022"
+    ]
+  },
+  "histology_os_later": {
+    "cutoff": "2023-05-15",
+    "analysis_label": "约四年随访，事后延伸",
+    "squamous": {
+      "n": 192,
+      "hr": "0.61",
+      "ci": [
+        "0.43",
+        "0.87"
+      ]
+    },
+    "nonsquamous": {
+      "n": 287,
+      "hr": "0.72",
+      "ci": [
+        "0.53",
+        "0.98"
+      ]
+    },
+    "itt": {
+      "hr": "0.68",
+      "ci": [
+        "0.54",
+        "0.85"
+      ],
+      "medians_months": [
+        "25.2",
+        "16.9"
+      ]
+    },
+    "sources": [
+      "esmo2024",
+      "lancet2025"
+    ]
+  },
+  "sources": {
+    "wiley": {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/agm2.70067",
+      "locator": "正式HTML L282–288（上线）；表1 L387–395、参考[29]"
+    },
+    "ema17": {
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/cejemly-epar-public-assessment-report_en.pdf#page=78",
+      "locator": "EMA/380155/2024，印页78，Table 17，L3216–3227"
+    },
+    "guideline": {
+      "url": "https://io.ctdm.org.cn/upload/ueditor/file/20260227/1772159602805038441.pdf#page=22",
+      "locator": "中华肿瘤杂志2026 48(1):44–78，印页65、公开文字；实际引文[215–216]见印页77（PDF第34页）"
+    },
+    "guideline_refs": {
+      "url": "https://io.ctdm.org.cn/upload/ueditor/file/20260227/1772159602805038441.pdf#page=34",
+      "locator": "两条出版著录，分别为2022 PFS报告与2023 OS期中报告"
+    },
+    "lancet2022": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35038432/",
+      "doi": "10.1016/S1470-2045(21)00650-1",
+      "locator": "正式摘要 Findings：846初筛，367不合入选，随机479；2021-03-15 PFS正式分析"
+    },
+    "nature2023": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37322367/",
+      "doi": "10.1038/s43018-023-00578-z",
+      "locator": "此前正常开放的正式摘要 / 出版社摘要索引：2021-11-22 OS期中分析，ITT 25.4/16.9, HR .65 [.50,.84]；之后详情失败已停止，不以这里单独证明非鳞亚组"
+    },
+    "lancet2025": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40523368/",
+      "doi": "10.1016/S1470-2045(25)00198-6",
+      "locator": "此前正常开放正式摘要 Findings：同流转，截点2023-05-15，约四年后相同ITT；后续出版社详情访问停止"
+    },
+    "asco2022": {
+      "url": "https://www.asco.org/abstracts-presentations/208290",
+      "doi": "10.1200/JCO.2022.40.16_suppl.9027",
+      "locator": "2022正式#9027作者会摘；同截止亚组精确栏目由申办方正式HTML结果表复核"
+    },
+    "cstone2022": {
+      "url": "https://www.cstonepharma.com/en/html/news/2792.html",
+      "locator": "申办方2022-06-07发布；结果表 L127–135，OS 2021-11-22，同表星号组织学PFS结果截止2021-03-15；非监管决定"
+    },
+    "cco2022": {
+      "url": "https://cco.amegroups.org/article/view/104638/html",
+      "doi": "10.21037/cco-22-103",
+      "locator": "Chinese Clinical Oncology 2022 表1 L119–124与正文 L137–139；作为更早公开的亚组精度对照"
+    },
+    "esmo2024": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2824%2902893-X/fulltext",
+      "locator": "官方ESMO Ann Oncol 2024摘要1318P，Results及公开索引结果表；根席随后直接入口失败后停止，仅用失败前已读正式索引"
+    },
+    "cameL_prior": {
+      "url": "https://jitc.bmj.com/content/12/11/e009240",
+      "doi": "10.1136/jitc-2024-009240",
+      "locator": "CameL作者论文Discussion，根席此前独立读到非鳞OS的1.01；执行席后续BMJ入口失败后停止。是更早公开了区间边界的先例，不是本轮新发现"
+    },
+    "correction": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38182915/",
+      "doi": "10.1038/s43018-023-00719-4",
+      "locator": "Nature Cancer 5(1):209，正式Author Correction书目；直出版方正文失败后停止，正式勘误范围未核"
+    }
+  },
+  "prior_check": {
+    "fixed_reports": [
+      {
+        "path": "reports/round-102/pacific-chemoradiation-lineage/report-zh.md",
+        "sha": "4468d8c1a995d2ee19e6c89c868e8f2bc3ea80f269ae2b0c7a300ffeb546380d",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-170/r-alps-stage-comparator-lineage/report-zh.md",
+        "sha": "3397ca89f603ec0aca5aa0bb66d876afbb1151c9a4a878efd3e342d17a8a97c5",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-172/lung-bone-metastasis-imaging-evidence/report-zh.md",
+        "sha": "9fd5f5f9b46e66b673f11811bca241955efaedc5a7d17721921fa86fd7019028",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-184/mariposa-brain-history-os-lineage/report-zh.md",
+        "sha": "3c0b35a4a272d3c7543219c5157c1750ee16cdcb4be889dcfadc1b49ef4fb718",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-188/lunar-nsclc-endpoint-population-lineage/report-zh.md",
+        "sha": "0523fed67504ba37bf65ff3ed1de615c6cc8cdcaad91eadcdec0b6c13e56bcee",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-193/portc-lungart-population-and-endpoint-lineage/report-zh.md",
+        "sha": "4cddaf4c8034efa4481513fde385541132c24dd325b85949758f3bd4e6572dc0",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-196/int0139-eortc-sakk-lung-endpoint-lineage/report-zh.md",
+        "sha": "bb5a090f290f6bc0f8b0e58a78e9cda3b687c0a9d2cd093eb1012b9504e8d5f9",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-150/stage-i-nsclc-consensus-table-lineage/report-zh.md",
+        "sha": "2b7e527165eab79f02bc78ca482c01139e14a679e0154f340a990f5a4b8d0843",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-138/nsclc-adjuvant-chemotherapy-provenance/report-zh.md",
+        "sha": "087b19a812c67f2443257f358f365c6384b3d78a1618a6749fb2066f0ed09d62",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-104/brain-metastases-measurement/report-zh.md",
+        "sha": "4d4ae7ac210820a86ddae842b587b66683ffc88ceb5cd348892740827d54b6ec",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-111/adriatic-safety-pci/report-zh.md",
+        "sha": "0565dba155d505c954e7568adc6e0761ac0ba2fd135e8e38997ede1a94645b67",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-160/codebreak-krystal-safety-response-lineage/report-zh.md",
+        "sha": "61410c05f18adb8b6840bc33131f7260f10fdaed7c33d1c3037d9ee8e1bac53c",
+        "matched_fields": 0
+      },
+      {
+        "path": "reports/round-27/astrum-005-sclc-chain/report-zh.md",
+        "sha": "ee885e804cbb6e09bf43eccb88efb764d1c17e3a92359dcc9b30ad7d16318039",
+        "matched_fields": 0
+      }
+    ],
+    "open_index_queries": [
+      "\"10.1002/agm2.70067\" \"186\" \"22.0\" correction OR erratum OR 勘误 OR PubPeer OR Blacklight",
+      "\"GEMSTONE-302\" \"186\" \"22.0%\" \"38.8%\" correction OR erratum OR PubPeer",
+      "\"10.1002/agm2.70067\" OR \"10.3760/cma.j.cn112152-20250610-00267\" OR \"NCT03789604\" site:pubpeer.com OR site:blacklight.science OR site:metascienceobservatory.org OR site:retractionwatch.com",
+      "\"GEMSTONE-302\" \"s43018-023-00578-z\" \"correction\" \"journal\" cutoff corrigendum Zhou 2023 2025 00650 00198"
+    ],
+    "result": "已知正式Nature更正书目，以及2022 Chinese Clinical Oncology 和2024 CameL文中已先披露期中非鳞区间；未在本次初查中找到针对中国两份具体文本字段的独立正式更正。"
+  }
+}
