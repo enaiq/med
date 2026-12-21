@@ -1,0 +1,200 @@
+{
+  "scope": "same set, unweighted integer four-cell condition",
+  "published_pathology_denominators": [
+    171,
+    100
+  ],
+  "four_comparisons": [
+    {
+      "label": "囊变坏死",
+      "four_cells": {
+        "TP": 106,
+        "FN": 65,
+        "FP": 12,
+        "TN": 88
+      },
+      "exact_to_eight_decimals": {
+        "pearson": "64.13997249",
+        "sensitivity_percent": "61.98830409",
+        "specificity_percent": "88.00000000",
+        "ppv_percent": "89.83050847"
+      },
+      "printed": {
+        "sensitivity": "62.0",
+        "specificity": "88.0",
+        "ppv": "89.3",
+        "chi_square": "72.183"
+      },
+      "rounded": {
+        "chi_square": "64.140",
+        "sensitivity": "62.0",
+        "specificity": "88.0",
+        "ppv": "89.8"
+      },
+      "matches": {
+        "chi_square": false,
+        "sensitivity": true,
+        "specificity": true,
+        "ppv": false
+      },
+      "sensitivity_numerator_candidates_at_171": [
+        106
+      ],
+      "when_fixed_TP_PPV_denominator_candidates": []
+    },
+    {
+      "label": "环形强化",
+      "four_cells": {
+        "TP": 113,
+        "FN": 58,
+        "FP": 25,
+        "TN": 75
+      },
+      "exact_to_eight_decimals": {
+        "pearson": "42.61231319",
+        "sensitivity_percent": "66.08187135",
+        "specificity_percent": "75.00000000",
+        "ppv_percent": "81.88405797"
+      },
+      "printed": {
+        "sensitivity": "66.1",
+        "specificity": "75.0",
+        "ppv": "81.9",
+        "chi_square": "42.612"
+      },
+      "rounded": {
+        "chi_square": "42.612",
+        "sensitivity": "66.1",
+        "specificity": "75.0",
+        "ppv": "81.9"
+      },
+      "matches": {
+        "chi_square": true,
+        "sensitivity": true,
+        "specificity": true,
+        "ppv": true
+      },
+      "sensitivity_numerator_candidates_at_171": [
+        113
+      ],
+      "when_fixed_TP_PPV_denominator_candidates": [
+        138
+      ]
+    },
+    {
+      "label": "远端主胰管正常",
+      "four_cells": {
+        "TP": 89,
+        "FN": 82,
+        "FP": 12,
+        "TN": 88
+      },
+      "exact_to_eight_decimals": {
+        "pearson": "43.28429903",
+        "sensitivity_percent": "52.04678363",
+        "specificity_percent": "88.00000000",
+        "ppv_percent": "88.11881188"
+      },
+      "printed": {
+        "sensitivity": "51.7",
+        "specificity": "88.0",
+        "ppv": "88.1",
+        "chi_square": "43.284"
+      },
+      "rounded": {
+        "chi_square": "43.284",
+        "sensitivity": "52.0",
+        "specificity": "88.0",
+        "ppv": "88.1"
+      },
+      "matches": {
+        "chi_square": true,
+        "sensitivity": false,
+        "specificity": true,
+        "ppv": true
+      },
+      "sensitivity_numerator_candidates_at_171": [],
+      "when_fixed_TP_PPV_denominator_candidates": [
+        101
+      ]
+    },
+    {
+      "label": "远端胰腺实质正常",
+      "four_cells": {
+        "TP": 120,
+        "FN": 51,
+        "FP": 29,
+        "TN": 71
+      },
+      "exact_to_eight_decimals": {
+        "pearson": "43.22109545",
+        "sensitivity_percent": "70.17543860",
+        "specificity_percent": "71.00000000",
+        "ppv_percent": "80.53691275"
+      },
+      "printed": {
+        "sensitivity": "70.3",
+        "specificity": "71.0",
+        "ppv": "80.5",
+        "chi_square": "43.221"
+      },
+      "rounded": {
+        "chi_square": "43.221",
+        "sensitivity": "70.2",
+        "specificity": "71.0",
+        "ppv": "80.5"
+      },
+      "matches": {
+        "chi_square": true,
+        "sensitivity": false,
+        "specificity": true,
+        "ppv": true
+      },
+      "sensitivity_numerator_candidates_at_171": [],
+      "when_fixed_TP_PPV_denominator_candidates": [
+        149
+      ]
+    }
+  ],
+  "first_ppv_neighbors_at_fixed_tp_106": {
+    "d118": "89.83050847",
+    "d119": "89.07563025"
+  },
+  "third_percent_neighbors_at_fixed_n_171": {
+    "n88": "51.5",
+    "n89": "52.0"
+  },
+  "fourth_percent_neighbors_at_fixed_n_171": {
+    "n120": "70.2",
+    "n121": "70.8"
+  },
+  "adult_source_context_separate_roles": {
+    "older_publication": {
+      "id": "b",
+      "pasc_people": 80,
+      "age_years": [
+        28,
+        81
+      ],
+      "enrollment_month": [
+        "2003-12",
+        "2011-10"
+      ],
+      "downstream_id": "d",
+      "downstream_reference_no": 11
+    },
+    "later_publication": {
+      "id": "c",
+      "pasc_people": 123,
+      "pasc_age_years": [
+        36,
+        84
+      ],
+      "pdac_people": 387,
+      "pdac_age_years": [
+        28,
+        86
+      ]
+    }
+  }
+}
