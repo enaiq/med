@@ -6,6 +6,7 @@
 | --- | --- |
 | [原发皮肤 T 细胞淋巴瘤](cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md) | Ⅲ期死亡区间若按普通等权 Cox Wald 口径，至少需 22 个事件；原摘要列蕈样肉芽肿 10 例死亡。 |
 | [原发性肝淋巴瘤](primary-hepatic-lymphoma-citation-and-denominator-audit/report-zh.md) | 国内综述在 NHL 栏中引用的分母与两项刊率不同，并有两处重核原文的引文对应差异。 |
+| [中文家庭韧性与失智照护](chinese-fras-c-tabular-and-mediation-audit/report-zh.md) | 同刊 90 岁及以上组正文 17 人、表 1 为 117 人；家庭韧性均值及中介结果有两套刊值。 |
 
 ## 证据边界
 
