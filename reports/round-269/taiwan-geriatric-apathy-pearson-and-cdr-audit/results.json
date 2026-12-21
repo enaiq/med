@@ -1,0 +1,79 @@
+{
+  "groupCountCheck": {
+    "sum": 296,
+    "printed": 296
+  },
+  "method": "Pearson product-moment correlation (§2.4)",
+  "positiveControlAgreement": 2,
+  "correlations": [
+    {
+      "target": "ADLs",
+      "printedAbstract": "-1.19",
+      "printedBody": "-0.119",
+      "pAbstract": "<.05",
+      "pBody": "<.05",
+      "abstractRoundingBin": [
+        -1.1949999999999998,
+        -1.185
+      ],
+      "bodyRoundingBin": [
+        -0.1195,
+        -0.1185
+      ],
+      "roundedBinGap": 1.0655000000000001,
+      "abstractHasPearsonCompatibleValue": false,
+      "bodyHasPearsonCompatibleValue": true,
+      "abstractDistanceToPearsonDomain": 0.18500000000000005
+    },
+    {
+      "target": "AES",
+      "printedAbstract": "0.639",
+      "printedBody": "0.639",
+      "pAbstract": "<.001",
+      "pBody": "<.001",
+      "abstractRoundingBin": [
+        0.6385000000000001,
+        0.6395
+      ],
+      "bodyRoundingBin": [
+        0.6385000000000001,
+        0.6395
+      ],
+      "roundedBinGap": 0,
+      "abstractHasPearsonCompatibleValue": true,
+      "bodyHasPearsonCompatibleValue": true,
+      "abstractDistanceToPearsonDomain": 0
+    },
+    {
+      "target": "GDS-15",
+      "printedAbstract": "0.166",
+      "printedBody": "0.166",
+      "pAbstract": "<.01",
+      "pBody": "<.01",
+      "abstractRoundingBin": [
+        0.1655,
+        0.1665
+      ],
+      "bodyRoundingBin": [
+        0.1655,
+        0.1665
+      ],
+      "roundedBinGap": 0,
+      "abstractHasPearsonCompatibleValue": true,
+      "bodyHasPearsonCompatibleValue": true,
+      "abstractDistanceToPearsonDomain": 0
+    }
+  ],
+  "cdr": {
+    "rule": 2,
+    "printedMean": "0.72",
+    "printedSD": "0.48",
+    "printedADN": 66,
+    "meanBin": [
+      0.715,
+      0.725
+    ],
+    "conditionalGap": 1.275,
+    "premise": "Same scale and same eligibility rule apply to values averaged in the AD column."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "fixed": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "0707053b61bb460d952381179f22acc1e4027cf8778748f3eacd93dda0a76c08",
+    "recursiveEntries": 11759,
+    "truncated": false,
+    "genericPathMatches": [
+      "reports/round-98/admet2-apathy-adherence",
+      "reports/round-98/admet2-apathy-adherence/inputs.json",
+      "reports/round-98/admet2-apathy-adherence/report-zh.md",
+      "reports/round-98/admet2-apathy-adherence/results.json",
+      "reports/round-98/admet2-apathy-adherence/source-check.json",
+      "reports/round-98/admet2-apathy-adherence/sources.json",
+      "reports/round-98/admet2-apathy-adherence/verify.py",
+      "reports/round-98/admet2-apathy-adherence/verify_sources.py"
+    ],
+    "exactPrimaryDOIOrPMIDPathHits": 0,
+    "neighborsRead": [
+      {
+        "path": "reports/round-27/parkinson-nonmotor-scales/report-zh.md",
+        "sha": "3adf7d32b28c0b55fb3a71454c3937e9f04f50a4f13377e1fd076cc19a0b3c93",
+        "reason": "同一大陆综述只核 MDS-NMS 表项；本案 GAS 原始验证不同。"
+      },
+      {
+        "path": "reports/round-98/admet2-apathy-adherence/report-zh.md",
+        "sha": "16e216507a045ba4356028e3dc5ad9b2489eb8cd71967d878acaca40ff74bcf4",
+        "reason": "ADMET 2 抗淡漠试验的 NPI 结局和依从性，非 GAS 验证。"
+      },
+      {
+        "path": "reports/round-126/npi-q-adni-score-and-validation/report-zh.md",
+        "sha": "d3eb71cd4c245cb286cae47c4b33bcb26508ae52ca565a8081e9cf6cb1cbb43a",
+        "reason": "原 NPI-Q 题的 Kaufer、ADNI、伍/马及两共识；整母退出。"
+      },
+      {
+        "path": "reports/round-216/chinese-npinh-denominator-and-model-audit/report-zh.md",
+        "sha": "54efb8a6e14645e9ec54a118262f225ab1e97d8d3fa0f686b3f9a0b3c975eec1",
+        "reason": "机构 NPI-NH 的广州应用，另一测量工具及研究。"
+      },
+      {
+        "path": "reports/round-268/chinese-pd-crs-roc-rates-and-predictive-values-audit/report-zh.md",
+        "sha": "f499c7afee7ca4d850bb8ab965e464db7196db625588d385fa4d1eb77323724b",
+        "reason": "PD-CRS 三地队列、ROC 和引文，非本研究。"
+      }
+    ]
+  },
+  "publicQueries": [
+    "\"10.1016/j.ajp.2024.103924\" corrigendum OR erratum OR retraction OR \"expression of concern\"",
+    "site:pubpeer.com \"103924\" \"Geriatric Apathy Scale\"",
+    "\"10.1016/j.ajp.2024.103924\" (\"Blacklight\" OR \"Metascience Observatory\" OR \"Retraction Watch\" OR \"Casey Handmer\")",
+    "\"10.1016/j.ajp.2024.103924\" (\"46.281\" OR \"0.119\" OR \"below two\") \"error\" OR 勘误"
+  ],
+  "scope": "Exact public prior/correction searches plus fixed repository. They yielded no identified report of the same Pearson/CDR fields. Some statistical-number results were other papers that merely cited this study. A full absence or global first report does not follow. R126 NPI-Q originals and prior restricted equivalents remain excluded."
+}

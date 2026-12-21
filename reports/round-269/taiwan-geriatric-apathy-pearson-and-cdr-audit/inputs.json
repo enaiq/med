@@ -1,0 +1,43 @@
+{
+  "series": {
+    "total": 296,
+    "PD": 113,
+    "AD": 66,
+    "HC": 117,
+    "communityHCLowerAge": 50,
+    "clinicalLowerAgeExplicitInParagraph": false
+  },
+  "correlations": {
+    "specifiedMethod": "Pearson product-moment correlation (§2.4)",
+    "targets": [
+      {
+        "label": "ADLs",
+        "abstract": "-1.19",
+        "mainText": "-0.119",
+        "abstractThreshold": "<.05",
+        "bodyThreshold": "<.05"
+      },
+      {
+        "label": "AES",
+        "abstract": "0.639",
+        "mainText": "0.639",
+        "abstractThreshold": "<.001",
+        "bodyThreshold": "<.001"
+      },
+      {
+        "label": "GDS-15",
+        "abstract": "0.166",
+        "mainText": "0.166",
+        "abstractThreshold": "<.01",
+        "bodyThreshold": "<.01"
+      }
+    ]
+  },
+  "screening": {
+    "excludedBelow": 2,
+    "metric": "CDR",
+    "ADTableHeaderN": 66,
+    "printedMean": "0.72",
+    "printedSD": "0.48"
+  }
+}
