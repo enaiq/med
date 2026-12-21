@@ -1,0 +1,171 @@
+{
+  "trial": {
+    "name": "QUAZAR AML-001",
+    "registration": "NCT01757535",
+    "primary_doi": "10.1056/NEJMoa2004444",
+    "minimum_age_years": 55,
+    "group_order": [
+      "CC-486",
+      "placebo"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "德州学院生命科学学院机构转载，署生物谷",
+      "url": "https://dzuswx.dzu.edu.cn/info/1081/4137.htm",
+      "locators": {
+        "printed_mixed_label": "L101，同一句的RFS及括注PFS；10.2/4.8，P=.0001",
+        "same_page_control": "L111，明确中位RFS 10.2/4.8，P=.0001"
+      }
+    },
+    {
+      "id": "S2",
+      "kind": "转载原署来源及在先传播",
+      "urls": [
+        "https://www.bioon.com/article/6788124.html",
+        "https://news.bioon.com/article/738ce052798f.html"
+      ],
+      "locator": "两则生物谷报道均公开索引同一RFS句／PFS括注，2020早于2021学院转载"
+    },
+    {
+      "id": "S3",
+      "kind": "iHemato《血液时讯》学术资讯译介",
+      "title": "Blood丨结合典型病例，看如何在AML患者中使用维持治疗（一）",
+      "date": "2024-11-08",
+      "url": "https://www.ihemato.com/Detail?id=234",
+      "locator": "L104，238/234两组称实际接受，以及中位随访55.5个月下5年26.5%/20.1%显著更高；页末明确引Blood正式DOI"
+    },
+    {
+      "id": "S4",
+      "kind": "所引正式综述，限正常先得出版字段",
+      "citation": "Roboz GJ, Canaani J. Blood 2025;145(12):1273–1281",
+      "doi": "10.1182/blood.2024024010",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0006497124026624",
+      "locator": "Oral azacitidine段，两组 `were treated` 以及55.5月随访的5-year survival `remained significantly better`"
+    },
+    {
+      "id": "S5",
+      "kind": "试验作者主报正式摘要",
+      "citation": "Wei et al. N Engl J Med. 2020;383:2526–2537",
+      "doi": "10.1056/NEJMoa2004444",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33369355/",
+      "locator": "Methods及Results，年龄55岁以上，随机238/234，OS和RFS各自组级数值"
+    },
+    {
+      "id": "S6",
+      "kind": "同母试验作者安全性分析",
+      "citation": "Management of adverse events in patients with acute myeloid leukemia in remission receiving oral azacitidine: experience from the phase 3 randomized QUAZAR AML-001 trial, PMID 34454540",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34454540/",
+      "locator": "Abstract Results，469人实际接受，236/233明确"
+    },
+    {
+      "id": "S7",
+      "kind": "同一试验作者正式更新",
+      "doi": "10.1002/ajh.26847",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajh.26847",
+      "locator": "Results L392–396；2022年3月截点、中位随访55.5个月、3和5年各差及95%区间"
+    },
+    {
+      "id": "S8",
+      "kind": "试验作者正式会议首报",
+      "url": "https://ashpublications.org/blood/article/134/Supplement_2/LBA-3/428840/The-QUAZAR-AML-001-Maintenance-Trial-Results-of-a",
+      "locator": "Results，随机238/234，中位RFS 10.2/4.8，确切P=.0001"
+    }
+  ],
+  "printed": {
+    "randomized": [
+      238,
+      234
+    ],
+    "safety_treated": [
+      236,
+      233
+    ],
+    "translated_as_treated": [
+      238,
+      234
+    ],
+    "main_OS": {
+      "medians": [
+        "24.7",
+        "14.8"
+      ],
+      "origin": "randomization"
+    },
+    "trial_RFS": {
+      "medians": [
+        "10.2",
+        "4.8"
+      ],
+      "p_exact_early": "0.0001"
+    },
+    "college_body_with_mixed_label": {
+      "body_label": "RFS",
+      "parenthetical_label": "PFS",
+      "medians": [
+        "10.2",
+        "4.8"
+      ],
+      "p": "0.0001"
+    },
+    "college_same_page_control": {
+      "label": "RFS",
+      "medians": [
+        "10.2",
+        "4.8"
+      ],
+      "p": "0.0001"
+    },
+    "follow_up": {
+      "median_months": "55.5",
+      "year3": {
+        "rates": [
+          "37.4",
+          "27.9"
+        ],
+        "difference_pp": "9.5",
+        "ci": [
+          "0.9",
+          "18.1"
+        ]
+      },
+      "year5": {
+        "rates": [
+          "26.5",
+          "20.1"
+        ],
+        "difference_pp": "6.3",
+        "ci": [
+          "-2.1",
+          "14.7"
+        ]
+      }
+    }
+  },
+  "prior_checks": {
+    "branch": "review/med-audits",
+    "fixed_commit": "cffb60685a16ade87ea8e2f505c4671494dd514eb232b70922ea0d03786b9db4",
+    "entries": 11460,
+    "truncated": false,
+    "identity_patterns": [
+      "QUAZAR",
+      "01757535",
+      "NEJMoa2004444",
+      "CC-486"
+    ],
+    "same_mother_paths": [],
+    "actual_adjacent_reads": [
+      "reports/round-103/cpx351-aml-transplant-evidence/report-zh.md",
+      "reports/round-139/luspatercept-mds-evidence-lineage/commands-overlapping-markers-addendum/report-zh.md",
+      "reports/round-139/luspatercept-mds-evidence-lineage/report-zh.md",
+      "reports/round-184/alfa0701-efs-time-and-population-lineage/report-zh.md",
+      "reports/round-184/alfa0701-efs-time-and-population-lineage/sources.md",
+      "reports/round-194/aza001-mds-response-and-safety-denominators/report-zh.md",
+      "reports/round-236/tower-remission-enrollment-safety-lineage/report-zh.md",
+      "reports/round-254/admiral-crh-response-label-lineage/report-zh.md",
+      "reports/round-260/aza-aml001-overall-survival-wording-and-ci-lineage/report-zh.md"
+    ],
+    "scope": "R260为不同成人初诊AML母试验；R194为MDS母试验；其余相邻为不同试验。所引Blood措辞和生物谷早版已传播，新增为本轮逐字段对照。公开查询包含母名、DOI、5年数、PFS标签和PubPeer/Blacklight/勘误关键词，公开查询限于各列关键词。"
+  }
+}
