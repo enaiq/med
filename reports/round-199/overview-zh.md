@@ -9,6 +9,7 @@
 | [中文家庭韧性与失智照护](chinese-fras-c-tabular-and-mediation-audit/report-zh.md) | 同刊 90 岁及以上组正文 17 人、表 1 为 117 人；家庭韧性均值及中介结果有两套刊值。 |
 | [GOG 281/LOGS 卵巢癌](gog281-logs-comparator-and-study-identity/report-zh.md) | 国内共识将五项混合对照合称化疗组；原研究允许多项既往方案。 |
 | [晚期食管癌随机证据链](escc-second-line-population-and-endpoint-lineage/report-zh.md) | 跨刊表将 KEYNOTE-180 人数列到 KEYNOTE-181，并把 ESCORT 的持续月数列在缓解率栏。 |
+| [腹膜后脂肪肉瘤术前分型](retroperitoneal-liposarcoma-imaging-subtype-evidence/report-zh.md) | 摘要并列 77 例与 90.59%，后者对应 77/85；同 85 人同五档下无权 κ 的条件下界为 .8365。 |
 
 ## 证据边界
 
