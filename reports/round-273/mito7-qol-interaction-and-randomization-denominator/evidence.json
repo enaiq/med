@@ -1,0 +1,130 @@
+{
+  "round": 273,
+  "scope": "既有公开刊面的端点、组别和统计分母；排除临床实施及既冻母试验",
+  "trial": {
+    "id": "NCT00660842",
+    "alias": "MITO-7 / ENGOT-OV-10",
+    "author_report": "Pignata et al., Lancet Oncol 2014;15(4):396–405",
+    "doi": "10.1016/S1470-2045(14)70049-X",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24582486/",
+    "trial_group_public_record": "https://gcigtrials.org/clinical-trial/mito7/",
+    "co_primary_endpoints": [
+      "PFS",
+      "FACT-O/TOI生活质量评分"
+    ],
+    "groups": [
+      "周疗组",
+      "标准组"
+    ],
+    "enrolled": 822,
+    "withdrew_immediately_after_randomisation": 12,
+    "modified_itt": {
+      "total": 810,
+      "by_group": [
+        406,
+        404
+      ]
+    },
+    "pfs": {
+      "median_followup_months": 22.3,
+      "medians_months": [
+        18.3,
+        17.3
+      ],
+      "hr": 0.96,
+      "ci95": [
+        0.8,
+        1.16
+      ],
+      "p": 0.66
+    },
+    "quality_of_life": {
+      "published_p_threshold": 0.0001,
+      "operation": "less than",
+      "primary_statistical_term": "treatment-by-time interaction",
+      "questionnaire_baseline_availability_by_group": [
+        308,
+        301
+      ],
+      "rounded_coverage_percent_reported": 75,
+      "which_denominator": "北肿报道的基线问卷可用人数；不代作各访视或原作者模型总人数"
+    }
+  },
+  "sources": {
+    "journal": {
+      "url": "https://www.cogonline.com/info/132313226120034893",
+      "venue": "《中国癌症杂志》2019;29(11):910–920",
+      "title": "中国紫杉类药物剂量密集化疗方案临床应用专家共识",
+      "carrier": "COG官网门前公开索引",
+      "locator": "卵巢癌部分，MITO-7[33]同段的生活质量句",
+      "relevant_terms": [
+        "对所有患者生活质量量表评分分析",
+        "P<0.000 1"
+      ],
+      "citation_slot": 33,
+      "reference_status": "发布页可见编号；此件未独立取得书目行，只用明确试验名称和同期字段配对。"
+    },
+    "hospital": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/761.html",
+      "venue": "北京大学肿瘤医院《全球肿瘤快讯》",
+      "published": "2014-04-02",
+      "locator": "正文可见行69–75，以生活质量段L74、分母段L71为主",
+      "relevant_terms": [
+        "75%的患者完成了基线生活质量问卷",
+        "对所有生活质量量表评分",
+        "P <0.0001"
+      ],
+      "n_base": [
+        308,
+        301
+      ]
+    },
+    "consensus": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2819%2932076-9/fulltext",
+      "doi": "10.1093/annonc/mdx011",
+      "venue": "Karam et al., Annals of Oncology 2017;28:711–717",
+      "locator": "印刷p713，MITO-7句",
+      "relevant_words": "included 810 patients … were randomly assigned",
+      "used_as": "另一国际共识的转引角色；810确为作者mITT，并非新造总数。"
+    },
+    "independent_review": {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10145141/1/Ngoi_et_al-2022.pdf#page=20",
+      "venue": "Ngoi et al., Cochrane系统综述作者公开稿",
+      "locator": "PDF第20页列出的 Quality of Life 数据",
+      "qol_participant_count_reported": 609,
+      "used_as": "独立对读，与北肿基线汇总相符，不指定试验每次比较的模型分母"
+    }
+  },
+  "fixed_repo": {
+    "pin": "2b50704a3f393fbf200339aee6d3a4be70a4726b2db783751882d5fdee57f3fe",
+    "tree_entries": 11908,
+    "truncated": false,
+    "actual_bodies_checked": [
+      "reports/round-121/icon7-gog0218-evidence/report-zh.md",
+      "reports/round-136/ovarian-neoadjuvant-resection-evidence/report-zh.md",
+      "reports/round-151/rosella-ovarian-primary-endpoint-lineage/report-zh.md",
+      "reports/round-161/early-ovarian-adjuvant-population-lineage/report-zh.md",
+      "reports/round-185/ovarian-gog111-ov10-icon3-lineage/report-zh.md",
+      "reports/round-191/aurelia-eligibility-cohort-and-ci-lineage/report-zh.md",
+      "reports/round-235/icon8-geography-and-response-lineage/report-zh.md",
+      "reports/round-237/oceans-comparator-and-endpoint-lineage/report-zh.md",
+      "reports/round-268/javelin-ovarian200-orr-range-and-primary-endpoints/report-zh.md",
+      "reports/round-269/corail-reference-doi-identity-lineage/report-zh.md",
+      "reports/round-270/calypso-overall-and-subgroup-p-value-lineage/report-zh.md"
+    ],
+    "closest": "R235为ICON8 NCT01654146；其余为独立试验，不重列旧字段。"
+  },
+  "prior": {
+    "public_queries": [
+      "\"MITO-7\" \"对所有患者生活质量量表评分\" \"组别\" 勘误 PubPeer Blacklight",
+      "\"MITO-7\" \"对所有生活质量量表评分\" \"treatment-by-time\" 更正 \"北肿\" OR \"2019\"",
+      "\"MITO-7 included 810 patients\" \"822\" correction PubPeer Annals 2017 trial"
+    ],
+    "note": "已有综述明确报道生活质量资料规模；本次只对指定转引句。所查公开索引不是完整的投诉或勘误史。"
+  },
+  "limitations": [
+    "COG共识、2014原刊全文、2017国际共识正文及Cochrane的PMC次入点后续报错或遇门；此件只依赖各自门前可见文字、已取得的作者摘要与公开出版索引。门后原及等价停止。",
+    "ASCO会议入口和临床登记结果正文亦因报错或未返回记录停止；二者不作关键证据。",
+    "对所有患者只按中文表面范围加以比较；未检查原始问卷与各访视实际分析人数，不判断作者意图。"
+  ]
+}
