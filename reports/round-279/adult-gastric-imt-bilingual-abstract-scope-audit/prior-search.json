@@ -1,0 +1,73 @@
+{
+  "round": 279,
+  "checked_utc": "2026-12-21T21:34:33.442Z",
+  "repository": {
+    "name": "enaiq/med",
+    "branch": "review/med-audits",
+    "fixed_tree": "d06c96360a66141901293f31a4aab280100842b3f8a3fb9fa85711b78bb11462",
+    "entries": 12132,
+    "truncated": false,
+    "actually_read": [
+      {
+        "path": "reports/round-161/gastric-glomus-statistical-lineage/report-zh.md",
+        "title": "胃原发血管球瘤：长短径统计上界、病理分母与引文层级"
+      },
+      {
+        "path": "reports/round-208/gastric-gist-leiomyoma-ct-denominator-audit/report-zh.md",
+        "title": "胃间质瘤与胃平滑肌瘤：术前CT鉴别的病例分母和工作点"
+      },
+      {
+        "path": "reports/round-213/gastric-schwannoma-gist-diagnostic-rate-and-center-audit/report-zh.md",
+        "title": "胃神经鞘瘤与胃间质瘤术前鉴别：五项诊断率、入组中心和验证标签"
+      },
+      {
+        "path": "reports/round-237/gastric-schwannoma-gist-holdout-and-regression-label-audit/report-zh.md",
+        "title": "胃神经鞘瘤与胃间质瘤：同院测试的角色及回归器官标签"
+      },
+      {
+        "path": "reports/round-238/gastric-plexiform-fibromyxoma-site-and-citation-audit/report-zh.md",
+        "title": "胃丛状纤维黏液瘤：部位汇总分母与重复参考"
+      },
+      {
+        "path": "reports/round-239/gastric-ectopic-pancreas-citation-and-diagnostic-grid-audit/report-zh.md",
+        "title": "胃异位胰腺与胃间质瘤：引文对象、外验计数和AUC口径"
+      },
+      {
+        "path": "reports/round-241/gastric-inflammatory-fibroid-polyp-citation-and-cohort-audit/report-zh.md",
+        "title": "胃炎性纤维性息肉：部位人数转作百分比及队列规模声明"
+      },
+      {
+        "path": "reports/round-251/gastric-calcifying-fibrous-shadowing-and-reference-audit/report-zh.md",
+        "title": "胃钙化性纤维性肿瘤：可判声影计数与儿童对照率的刊载差异"
+      },
+      {
+        "path": "reports/round-257/adult-gastritis-cystica-profunda-pathology-and-eus-denominators/report-zh.md",
+        "title": "深在性囊性胃炎：病理分类百分比与超声子组分母"
+      },
+      {
+        "path": "reports/round-277/gastric-papillary-printed-category-and-stratum-audit/report-zh.md",
+        "title": "胃乳头状腺癌相关原刊：七分类比例与中间层人数"
+      }
+    ]
+  },
+  "external": {
+    "queries": [
+      "\"胃炎性肌纤维母细胞瘤\" 临床 病理 成组 成年",
+      "\"gastric inflammatory myofibroblastic tumor\" China adult retrospective \"cases\"",
+      "\"10.1016/j.prp.2009.09.002\" \"11-3275/R.20111115.1502.002\" duplicate OR 重复 OR 勘误 OR \"in 1 case\"",
+      "\"10.1016/j.prp.2009.09.002\" OR \"20111115.1502.002\" (PubPeer, Retraction Watch, Blacklight site, Casey audit site, Metascience Observatory indexes)",
+      "Exact Chinese title plus 勘误 OR 撤稿 OR 更正 (original journal and NLM indexes)"
+    ],
+    "result": "Exact indexed searches did not return a prior item identifying this bilingual wording issue; separate original articles and bibliographic listings were used only for source identification. No Blacklight CSV access."
+  },
+  "exclusions": [
+    "R241 inflammatory fibroid polyp, R251 calcifying fibrous tumor, R208/213/237 GIST comparisons, R238 plexiform fibromyxoma, R239 ectopic pancreas, R257 GCP and R161 glomus documents differ by organ-defined diagnosis and source. R258 remained frozen.",
+    "2019 and 2021 mixed-age gastric IMT papers have different published collection/diagnosis windows and were excluded from findings.",
+    "No single-case evidence, figures, lab procedure, clinical implementation or molecular-mechanism investigation; editorial scope only."
+  ],
+  "access_stops": [
+    "PMID30076671 deeper browser gate; original and equivalents closed.",
+    "EJSO 10.1016/j.ejso.2026.111817 deeper publisher Internal Error; original and equivalents closed.",
+    "All earlier freezes and access stops continue."
+  ]
+}
