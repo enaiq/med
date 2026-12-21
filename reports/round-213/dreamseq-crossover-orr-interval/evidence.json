@@ -1,0 +1,234 @@
+{
+  "schema": "public-adult-clinical-aggregate-provenance-v1",
+  "round": 213,
+  "base_commit": "e0fad692e969132ad94da85e769fc50315d3931ea3c56d2b26cc908165b11f5a",
+  "base_path_count": 9556,
+  "trial": "DREAMseq / ECOG-ACRIN EA6134 / NCT02224781",
+  "sources": {
+    "F25": {
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.2025.43.16_suppl.9506",
+      "doi": "10.1200/JCO.2025.43.16_suppl.9506",
+      "locator": "J Clin Oncol 43(16_suppl), 9506 (2025)，Secondary Endpoint 表 ORR 与 Median DOR 行；2024‑07‑23 截点",
+      "access": "先正常获得正式摘要HTML及公开印页索引；会议门户后来 Internal Error，停止原件与等价。"
+    },
+    "F25T": {
+      "url": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.2025.43.16_suppl.9506#page=1",
+      "locator": "同一出版物先行公开印页文字索引的 ORR/DOR 表；与 HTML 同一原件"
+    },
+    "F23": {
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.22.01763",
+      "doi": "10.1200/JCO.22.01763",
+      "locator": "J Clin Oncol 41(2):186–197，首次正常公开摘要及公开结果索引；卷期2023、2022线上首发。",
+      "access": "JCO 之后遇 cookie 门，停该原件及等价。此前正常公开摘要和结果索引有效。"
+    },
+    "F21": {
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.2021.39.36_suppl.356154",
+      "doi": "10.1200/JCO.2021.39.36_suppl.356154",
+      "locator": "2021 正式会议摘要，首265人（133/132）和观察年龄范围25–85"
+    },
+    "GROUP": {
+      "url": "https://ecog-acrin.org/clinical-trials/ea6134-skin-cancer-melanoma/",
+      "locator": "ECOG-ACRIN 成人 EA6134/DREAMseq 试验，核成人资格与两阶段"
+    },
+    "CN": {
+      "url": "https://yypf-china.com/Periodical/DownPdf?articleID=1849#page=6",
+      "doi": "10.14009/j.issn.1672-2124.2026.01.001",
+      "locator": "《中国医院用药评价与分析》2026;26(1):1–14，《鼻腔鼻窦黏膜黑色素瘤诊疗专家共识（2025年版）》，印页6 有关治疗顺序段 L293；［128］参考文献 L605"
+    },
+    "BJ": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/16070.html",
+      "locator": "北京大学肿瘤医院《全球肿瘤快讯》，结果段的265/73和有记录进展者52%，公开传播正对照"
+    },
+    "CN25": {
+      "url": "https://www-search.liangyihui.net/doc/148936",
+      "locator": "2025 国内会议传播结果段 L120，后期58月、30/52和68.3%/54.1%，既有传播对照"
+    }
+  },
+  "adult_population": {
+    "trial_group_explicit_adult_source": "GROUP",
+    "first_conference_range_years": [
+      25,
+      85
+    ],
+    "range_for_first_265_only": true,
+    "authors_publication": "F21"
+  },
+  "conference_2025": {
+    "source": "F25",
+    "print_control": "F25T",
+    "cutoff": "2024-07-23",
+    "median_followup_months": 58,
+    "table_head_initial_groups": [
+      135,
+      132
+    ],
+    "stage_two_actual": [
+      30,
+      52
+    ],
+    "orr_cells": [
+      {
+        "arm": "A",
+        "n_in_orr_row": 132,
+        "orr_percent": "51.5",
+        "ci_percent": [
+          "42.7",
+          "60.3"
+        ],
+        "dor_n_adjacent": 68
+      },
+      {
+        "arm": "B",
+        "n_in_orr_row": 131,
+        "orr_percent": "51.1",
+        "ci_percent": [
+          "42.3",
+          "60.0"
+        ],
+        "dor_n_adjacent": 67
+      },
+      {
+        "arm": "C",
+        "n_in_orr_row": 30,
+        "orr_percent": "70",
+        "ci_percent": [
+          "37.4",
+          "74.5"
+        ],
+        "dor_n_adjacent": 17
+      },
+      {
+        "arm": "D",
+        "n_in_orr_row": 52,
+        "orr_percent": "46.2",
+        "ci_percent": [
+          "32.2",
+          "60.5"
+        ],
+        "dor_n_adjacent": 20
+      }
+    ],
+    "two_year_os_percent": [
+      68.3,
+      54.1
+    ],
+    "five_year_os_percent": [
+      63.3,
+      33.9
+    ],
+    "initial_arm_pfs_medians_months": [
+      26.7,
+      8.5
+    ],
+    "assessed_ORR_denominator_boundary": "使用 ORR 格内刊载 n；摘要未给各臂临床可评规则，假设 n 为未加权二项分母。DOR n 来自另一结局，非 ORR 应答人数。"
+  },
+  "first_2023": {
+    "source": "F23",
+    "cutoff": "2021-07-16",
+    "median_followup_months": 27.7,
+    "stage_one_randomized": [
+      133,
+      132
+    ],
+    "stage_two_actual": [
+      27,
+      46
+    ],
+    "crossover_among_documented_progression_percent": 52,
+    "two_year_os_percent": [
+      71.8,
+      51.5
+    ],
+    "two_year_os_ci": [
+      [
+        62.5,
+        79.1
+      ],
+      [
+        41.7,
+        60.4
+      ]
+    ],
+    "two_year_os_logrank_p": 0.01
+  },
+  "china_consensus": {
+    "source": "CN",
+    "direct_reference_number": 128,
+    "actual_reference": "F23",
+    "phrase": "疾病进展时，患者则交换到对照组",
+    "first_two_year_os_percent": [
+      71.8,
+      51.5
+    ],
+    "role": "短句为流程概括，不能推为全体实际交叉。"
+  },
+  "reproducibility": {
+    "method": "95%双侧 Clopper–Pearson；区间至一位小数，点按原印位数；从0到n枚举。",
+    "A/B/D": "点与区间唯一交集为68/132、67/131、24/52",
+    "C": "70%对应21/30，区间50.6%–85.3%；刊区间候选17/30，点56.7%；集合不交。"
+  },
+  "prior": {
+    "fixed": [
+      {
+        "path": "reports/round-103/cutaneous-melanoma-endpoint-lineage/report-zh.md",
+        "blob": "c6132fa5b47bb3a674bf56b0a1f100bb8235acce1a4948e1a61fc852176f009c",
+        "exact_DREAMseq_NCT_or_DOI": false
+      },
+      {
+        "path": "reports/round-123/vaginal-melanoma-evidence/report-zh.md",
+        "blob": "f3c83b2b8d5bfd7b08d440d1170ecd253f87ee1694d2ed5d85e3ba31640f58da",
+        "exact_DREAMseq_NCT_or_DOI": false
+      },
+      {
+        "path": "reports/round-127/sinonasal-melanoma-systemic-evidence/report-zh.md",
+        "blob": "c2d2967030fa1f5db41d518e631c5a1b830f186e44d22228de4a5aab1355a217",
+        "exact_DREAMseq_NCT_or_DOI": false
+      },
+      {
+        "path": "reports/round-154/lifileucel-melanoma-evidence-lineage/report-zh.md",
+        "blob": "9728cf712c1ba4baf4ab097f4fd9ddd94e5dfd329230cea77466b61802fa3f79",
+        "exact_DREAMseq_NCT_or_DOI": false
+      },
+      {
+        "path": "reports/round-162/melanoma-adjuvant-approval-endpoints/report-zh.md",
+        "blob": "8b430a794fe1ddba14f4af16219ac58dd1d2d5f61ccf18e171f2b8bce61fa70e",
+        "exact_DREAMseq_NCT_or_DOI": false
+      },
+      {
+        "path": "reports/round-44/mucosal-melanoma-trial-identity/README.md",
+        "blob": "bd8ad9f94c436124ca2c7bccee1e9661a42aa7318f8d97048668c2b5d8b0d228",
+        "exact_DREAMseq_NCT_or_DOI": false
+      },
+      {
+        "path": "reports/round-48/melanoma-immunotherapy-provenance/REPORT.md",
+        "blob": "dc9c8c1fdaf25df574f66fdce7a0a8036e82d1922c85e62dd59fa907bbe62485",
+        "exact_DREAMseq_NCT_or_DOI": false
+      },
+      {
+        "path": "reports/round-113/nadina-s1801-evidence-lineage/report-zh.md",
+        "blob": "926cfdc7875c9a992a2aae1d9c10120d85a2d863c14cbcac0dde40235fc2f8da",
+        "exact_DREAMseq_NCT_or_DOI": false
+      },
+      {
+        "path": "reports/round-165/uveal-tebentafusp-control-lineage/report-zh.md",
+        "blob": "1aa29b5efa6156c6497a8060d68f904e71d9b06f6381a370eee5fb7992a4e9b8",
+        "exact_DREAMseq_NCT_or_DOI": false
+      }
+    ],
+    "cutoff_utc": "2026-12-21",
+    "external_queries": [
+      "NCT02224781",
+      "10.1200/JCO.22.01763",
+      "10.1200/JCO.2025.43.16_suppl.9506",
+      "37.4 / 74.5 / 70% / DREAMseq",
+      "10.14009/j.issn.1672-2124.2026.01.001 [128]"
+    ],
+    "scope": "期刊更正、PubPeer、Blacklight、Metascience Observatory、Retraction Watch 可检索公开索引；旧 Blacklight 全库下载保持停止。",
+    "known": [
+      "R127 同一国内共识［147］已查 RELATIVITY‑047；本轮只同刊［128］及不同母 DREAMseq。",
+      "KEYNOTE‑002 不用于成年全组。",
+      "北肿早版与国内2025会议转载已有交叉人数及相应截点数值。"
+    ],
+    "result": "可见索引有原会摘及其数值转载，未见四臂成组复算或对应勘误；非全库原创保证。"
+  }
+}
