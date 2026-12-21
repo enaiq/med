@@ -1,0 +1,122 @@
+{
+  "single_predictor": [
+    {
+      "candidate_count": 1,
+      "positive_negative_by_grade_0_3": [
+        [
+          4,
+          74
+        ],
+        [
+          8,
+          27
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "held_out_CI_P_checks": [
+        {
+          "grade": 1,
+          "OR_fraction": "148/27",
+          "OR": 5.481481481481482,
+          "CI": [
+            1.526241050532905,
+            19.6866931480668
+          ],
+          "double_sided_Wald_P": 0.009104581912615546
+        },
+        {
+          "grade": 2,
+          "OR_fraction": "481/24",
+          "OR": 20.041666666666668,
+          "CI": [
+            5.595281578134396,
+            71.78698644004685
+          ],
+          "double_sided_Wald_P": 4.122577926142856e-06
+        },
+        {
+          "grade": 3,
+          "OR_fraction": "148/5",
+          "OR": 29.6,
+          "CI": [
+            6.581055584889328,
+            133.1336574654891
+          ],
+          "double_sided_Wald_P": 1.0051009050403565e-05
+        }
+      ],
+      "held_out_empirical_auc_check": {
+        "contributions": [
+          "148",
+          "700",
+          "1391",
+          "924"
+        ],
+        "pair_score": 3163,
+        "cross_pairs": 3894,
+        "auc": 0.8122752953261427
+      }
+    }
+  ],
+  "adjusted_conditional_wald_checks": [
+    {
+      "model": 2,
+      "term": "biopsy group 4+5 versus group 1",
+      "CI_geometric_center": 8.413937009509876,
+      "point_display_interval": [
+        8.4125,
+        8.4135
+      ],
+      "center_display_range": [
+        8.41265669987787,
+        8.415217154060851
+      ],
+      "center_compatible_after_rounding": true,
+      "P_from_OR_and_CI_width": 0.008774826001571673,
+      "P_range_allowing_print_precision": [
+        0.008766504447605643,
+        0.008783154939458115
+      ]
+    },
+    {
+      "model": 4,
+      "term": "biopsy group 2+3 versus group 1",
+      "CI_geometric_center": 5.121879537825934,
+      "point_display_interval": [
+        5.120500000000001,
+        5.1215
+      ],
+      "center_display_range": [
+        5.120511961708517,
+        5.123246797686014
+      ],
+      "center_compatible_after_rounding": true,
+      "P_from_OR_and_CI_width": 0.05436906114069701,
+      "P_range_allowing_print_precision": [
+        0.05431596624231462,
+        0.05442220293210857
+      ]
+    },
+    {
+      "model": 5,
+      "term": "biopsy group 4+5 versus group 1",
+      "CI_geometric_center": 8.096434770934673,
+      "point_display_interval": [
+        14.689499999999999,
+        14.6905
+      ],
+      "center_display_range": [
+        8.095368444363727,
+        8.097500987959187
+      ],
+      "center_compatible_after_rounding": false
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "wang": {
+    "id": "wang-2024",
+    "doi": "10.13201/j.issn.1001-1420.2024.04.007",
+    "counts": {
+      "patients": 151,
+      "pathology_EPE": 33,
+      "pathology_without_EPE": 118
+    },
+    "model1": {
+      "title": "EPE grade only; grade 0 reference",
+      "auc": "0.812",
+      "odds_ratio_decimals": 3,
+      "confidence_level": "0.95",
+      "grade_rows": [
+        {
+          "grade": 1,
+          "odds_ratio": "5.481",
+          "interval": [
+            "1.526",
+            "19.687"
+          ],
+          "P": "0.009"
+        },
+        {
+          "grade": 2,
+          "odds_ratio": "20.042",
+          "interval": [
+            "5.595",
+            "71.787"
+          ],
+          "P": "<0.001"
+        },
+        {
+          "grade": 3,
+          "odds_ratio": "29.600",
+          "interval": [
+            "6.581",
+            "133.134"
+          ],
+          "P": "<0.001"
+        }
+      ]
+    },
+    "adjusted_rows": [
+      {
+        "model": 2,
+        "title": "PSA + biopsy pathology group",
+        "term": "biopsy group 4+5 versus group 1",
+        "odds_ratio": "8.413",
+        "interval": [
+          "1.711",
+          "41.376"
+        ],
+        "P": "<0.001"
+      },
+      {
+        "model": 4,
+        "title": "EPE grade + biopsy pathology group",
+        "term": "biopsy group 2+3 versus group 1",
+        "odds_ratio": "5.121",
+        "interval": [
+          "0.970",
+          "27.045"
+        ],
+        "P": "0.045"
+      },
+      {
+        "model": 5,
+        "title": "EPE grade + PSA + biopsy pathology group",
+        "term": "biopsy group 4+5 versus group 1",
+        "odds_ratio": "14.690",
+        "interval": [
+          "2.016",
+          "32.516"
+        ],
+        "P": "0.032"
+      }
+    ]
+  },
+  "traced_references": [
+    {
+      "id": "liu-2023",
+      "doi": "10.3760/cma.j.cn112137-20221215-02656",
+      "reference_in_wang": 1,
+      "population": {
+        "patients": 168,
+        "pathology_EPE": 62
+      },
+      "AUCS_in_printed_order": {
+        "ESUR": "0.836",
+        "EPE_grade": "0.834",
+        "mEPE": "0.785"
+      }
+    },
+    {
+      "id": "mehralivand-2019",
+      "doi": "10.1148/radiol.2018181278",
+      "reference_in_wang": 6,
+      "population": {
+        "patients": 553,
+        "pathology_EPE": 125
+      },
+      "role": "grades proposed and assessed in original prospective series"
+    }
+  ]
+}

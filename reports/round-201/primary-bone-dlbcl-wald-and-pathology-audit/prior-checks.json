@@ -1,0 +1,55 @@
+{
+  "checked_on_utc": "2026-12-21",
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "pin": "9e7138ca230027005bd90551f6a9d22de17e4d744bafa090260a04b10e59486e",
+    "tree_paths": 9081,
+    "truncated": false,
+    "exact_topic_path_expression": "primary[-_]bone.*(lymphom|dlbcl)|(lymphom|dlbcl).*bone|骨.*淋巴瘤",
+    "exact_hit_paths": [],
+    "read_near_neighbor_reports": [
+      "reports/round-129/pulmonary-malt-cohort-evidence/report-zh.md",
+      "reports/round-145/chest-wall-chondrosarcoma-survival-budget/report-zh.md",
+      "reports/round-166/bone-angiosarcoma-registry-audit/report-zh.md",
+      "reports/round-173/dlbcl-interim-pet-criteria-evidence/report-zh.md",
+      "reports/round-192/primary-cardiac-lymphoma-metadata-and-denominators/report-zh.md",
+      "reports/round-196/primary-testicular-dlbcl-survival-and-denominators/report-zh.md",
+      "reports/round-199/cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md",
+      "reports/round-199/primary-hepatic-lymphoma-citation-and-denominator-audit/report-zh.md",
+      "reports/round-200/primary-pulmonary-dlbcl-followup-and-cox-audit/report-zh.md",
+      "reports/round-97/lc25000-lineage/report-zh.md"
+    ],
+    "comparison": "按实际发表题名、DOI、机构母群、统计表位置比对。R145为胸壁软骨肉瘤，R166为原发骨血管肉瘤，R200为肺原发DLBCL；已读的相关淋巴审计不是徐州表2或北京这条病理分类。"
+  },
+  "searches": [
+    {
+      "method": "公开检索，按 DOI 联合 PubPeer、Retraction Watch、Blacklight、Metascience Observatory 域",
+      "queries": [
+        "\"10.13201/j.issn.1004-2806.2023.01.010\" (site:pubpeer.com OR site:retractionwatch.com OR site:blacklight.science OR site:metascienceobservatory.org)",
+        "\"10.19746/j.cnki.issn.1009-2137.2022.01.020\" (site:pubpeer.com OR site:retractionwatch.com OR site:blacklight.science OR site:metascienceobservatory.org)"
+      ],
+      "result": "该组合搜索返回空"
+    },
+    {
+      "method": "公开检索，原刊精确 DOI + 字段、原题名 + correction/corrigendum/erratum、北京中文题名 + 更正/勘误",
+      "queries": [
+        "\"10.13201/j.issn.1004-2806.2023.01.010\" \"0.887\"",
+        "\"Clinical features and prognosis of 12 patients with primary bone lymphoma\" correction corrigendum erratum retraction PubPeer",
+        "\"初治原发性骨淋巴瘤患者的临床特征和长期预后分析\" 更正 勘误 病理 21 20"
+      ],
+      "result": "定位到论文和周边书目，检查结果中未见相同字段的正式更正或先例"
+    },
+    {
+      "method": "Blacklight 公开正文检索精确 DOI",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "result": "两 DOI 公开正文文字零命中"
+    },
+    {
+      "method": "Metascience Observatory Findings 公开正文检索精确 DOI",
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "result": "徐州 DOI 公开正文文字零命中"
+    }
+  ],
+  "boundary": "公开可见文字及索引的有界查重；未获取名册、个体资料、附表或受阻材料。"
+}
