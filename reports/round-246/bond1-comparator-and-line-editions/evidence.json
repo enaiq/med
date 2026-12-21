@@ -1,0 +1,178 @@
+{
+  "round": 246,
+  "fixed_repository": {
+    "review_commit": "5c19a09d2577937b0c84cbbe0ad47dbd9cb90e0c291e69c440dd7399da4a86d6",
+    "tree_entries": 10881,
+    "truncated": false,
+    "read_related_reports": [
+      "R7 cetuximab beta",
+      "R190 FIRE-3/CALGB 80405",
+      "R195 TRIBE/TRIBE2",
+      "R209 BOND-2/PACCE",
+      "R242 CONCUR",
+      "R245 TERRA"
+    ],
+    "retired_candidate": "E1305, separate, no package"
+  },
+  "study": {
+    "name": "BOND-1",
+    "doi": "10.1056/NEJMoa033025",
+    "pmid": 15269313,
+    "adult_actual_age_range": [
+      26,
+      84
+    ],
+    "n_total": 329,
+    "phase_label_scope": "not used as a finding",
+    "arm_order": [
+      "cetuximab plus irinotecan",
+      "cetuximab alone"
+    ]
+  },
+  "sources": [
+    {
+      "id": "CN_SYZL",
+      "type": "domestic journal review",
+      "title": "晚期结直肠癌靶向治疗的现状及进展",
+      "authors": [
+        "董茜",
+        "王琪玮",
+        "张敬东"
+      ],
+      "url": "https://html.rhhz.net/syzlzz/html/138482.htm",
+      "doi": "10.13267/j.cnki.syzlzz.2019.02.001",
+      "publication": "实用肿瘤杂志 2019;34(2):99–105",
+      "location": "三线靶向治疗 section L90–91; actual reference [34] in L142",
+      "actual_reference": "NEJM_BOND1"
+    },
+    {
+      "id": "CN_WCJD_PRINT",
+      "type": "publisher's original issue PDF, print rendering",
+      "title": "表皮生长因子受体靶向治疗结直肠癌的临床进展",
+      "authors": [
+        "王玉",
+        "方明治",
+        "金黑鹰"
+      ],
+      "url": "https://storage.wjgnet.com/ejournals-1009-3079/WCJDv18i17.pdf#page=73",
+      "doi": "10.11569/wcjd.v18.i17.1804",
+      "publication": "世界华人消化杂志 2010;18(17):1804–1809",
+      "location": "issue PDF p.73, section 1.2.2 L2761; print reference [18] L2815–2819"
+    },
+    {
+      "id": "CN_WCJD_HTML",
+      "type": "official publisher HTML of the same review",
+      "url": "https://www.wjgnet.com/1009-3079/full/v18/i17/1804.htm",
+      "doi": "10.11569/wcjd.v18.i17.1804",
+      "location": "section 1.2.2 L175, contemporaneous drug names and 218/111 preserve identity"
+    },
+    {
+      "id": "NEJM_BOND1",
+      "type": "original published randomized trial, official NLM author abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15269313/",
+      "doi": "10.1056/NEJMoa033025",
+      "publication": "N Engl J Med 2004;351(4):337–345",
+      "location": "Abstract Methods and Results L60–63"
+    },
+    {
+      "id": "FDA_2004",
+      "type": "official FDA historical 2004 print label",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/bla/2004/125084_ERBITUX_PRNTLBL.PDF#page=5",
+      "location": "Clinical Studies text and Table 1/2 L54–87; used here for actual adult age range and randomized arm role"
+    }
+  ],
+  "fields": {
+    "cn_syzl": {
+      "literal_comparator": "化疗",
+      "actual_source_reference": "NEJM_BOND1",
+      "orr_pct": [
+        "22.9",
+        "10.8"
+      ],
+      "orr_p": "0.007",
+      "ttp_months": [
+        "4.1",
+        "1.5"
+      ],
+      "ttp_p_bound": "0.01",
+      "os_months": [
+        "8.6",
+        "6.9"
+      ],
+      "os_p": "0.48"
+    },
+    "cn_wcjd_print": {
+      "section_title_line": "二线",
+      "body_line": "一线",
+      "n": [
+        218,
+        111
+      ],
+      "print_reference": "[18] Cunningham et al. in NEJM"
+    },
+    "cn_wcjd_html": {
+      "section_title_line": "二线",
+      "body_line": "二线",
+      "n": [
+        218,
+        111
+      ]
+    },
+    "original": {
+      "arm_order": [
+        "cetuximab plus irinotecan",
+        "cetuximab alone"
+      ],
+      "n": [
+        218,
+        111
+      ],
+      "total": 329,
+      "reported_population": "disease progressed during or after previous irinotecan-based regimen",
+      "orr_pct": [
+        "22.9",
+        "10.8"
+      ],
+      "orr_p": "0.007",
+      "ttp_months": [
+        "4.1",
+        "1.5"
+      ],
+      "ttp_p_bound": "0.001",
+      "os_months": [
+        "8.6",
+        "6.9"
+      ],
+      "os_p": "0.48"
+    },
+    "fda_2004": {
+      "arm_order": [
+        "cetuximab plus irinotecan",
+        "cetuximab alone"
+      ],
+      "age_range": [
+        26,
+        84
+      ],
+      "n": [
+        218,
+        111
+      ]
+    }
+  },
+  "prior_search": {
+    "terms": [
+      "BOND-1",
+      "10.1056/NEJMoa033025",
+      "10.13267/j.cnki.syzlzz.2019.02.001",
+      "10.11569/wcjd.v18.i17.1804",
+      "较化疗 22.9 10.8",
+      "BOND-1 一线 二线",
+      "勘误",
+      "PubPeer",
+      "Retraction Watch",
+      "Academic Audit"
+    ],
+    "scope": "bounded public index; no new access to frozen or restricted equivalents"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "note": "字串保留刊印精度；组级文字与文献出处见 source-links.json。",
+  "changhai_2024": {
+    "source_id": "a",
+    "pathologic_groups": {
+      "ITPN": 28,
+      "IPMN": 68
+    },
+    "both_with_invasive_ductal_carcinoma": true,
+    "groups_mean_age": [
+      "57.2",
+      "63.6"
+    ],
+    "time_window": [
+      "2015-01-26",
+      "2023-10-31"
+    ],
+    "result_label": "HR",
+    "method": "multivariable binary logistic regression",
+    "labelled_estimates": [
+      {
+        "variable": "年龄",
+        "point": "1.11",
+        "ci": [
+          "1.02",
+          "1.21"
+        ]
+      },
+      {
+        "variable": "主胰管双色征",
+        "point": "5.54",
+        "ci": [
+          "1.22",
+          "25.17"
+        ]
+      },
+      {
+        "variable": "无囊性病变",
+        "point": "10.13",
+        "ci": [
+          "1.52",
+          "62.78"
+        ]
+      }
+    ],
+    "same_abstract_ROC": {
+      "sensitivity_percent": "88.2",
+      "specificity_percent": "78.6",
+      "auc": "0.87",
+      "interval": [
+        "0.79",
+        "0.95"
+      ],
+      "positive_class_explicit": false
+    },
+    "comparison_control_counts_in_publication_order": [
+      {
+        "positive_ITPN": 23,
+        "positive_IPMN": 19,
+        "printed_chi_square": "23.68"
+      },
+      {
+        "positive_ITPN": 19,
+        "positive_IPMN": 6,
+        "printed_chi_square": "35.89"
+      },
+      {
+        "positive_ITPN": 20,
+        "positive_IPMN": 32,
+        "printed_chi_square": "4.74"
+      },
+      {
+        "positive_ITPN": 7,
+        "positive_IPMN": 41,
+        "printed_chi_square": "9.88"
+      },
+      {
+        "positive_ITPN": 3,
+        "positive_IPMN": 28,
+        "printed_chi_square": "7.08"
+      }
+    ]
+  },
+  "changhai_2021": {
+    "source_id": "b",
+    "total_ITPN": 9,
+    "invasive_ITPN": 9,
+    "age_range_years": [
+      43,
+      65
+    ],
+    "time_window_month_precision": [
+      "2011-01",
+      "2020-01"
+    ],
+    "design": "ITPN only"
+  },
+  "histopathology_review": {
+    "source_id": "p",
+    "patients": 128,
+    "lesions": 131,
+    "patients_with_local_relapse_counted_in_lesion_field": 3,
+    "age_range_years": [
+      34,
+      85
+    ],
+    "documented_sex_n": 126,
+    "results_counts": {
+      "male": 70,
+      "female": 56
+    },
+    "results_printed_percent": {
+      "male": "55.5",
+      "female": "44.5"
+    },
+    "table1_printed_percent": {
+      "male": "55.5",
+      "female": "45.5"
+    },
+    "downstream_reference_id": "s",
+    "downstream_reference_number": 9
+  }
+}

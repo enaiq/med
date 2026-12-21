@@ -1,0 +1,196 @@
+{
+  "changhai_roc": {
+    "conditions": [
+      "full published cohorts",
+      "one equally weighted decision per patient",
+      "same ROC working point",
+      "normal one-decimal rounding"
+    ],
+    "class_labels": [
+      {
+        "positive": "ITPN",
+        "negative": "IPMN",
+        "TP_candidates": [],
+        "TN_candidates": [],
+        "four_cell_solutions": []
+      },
+      {
+        "positive": "IPMN",
+        "negative": "ITPN",
+        "TP_candidates": [
+          60
+        ],
+        "TN_candidates": [
+          22
+        ],
+        "four_cell_solutions": [
+          {
+            "TP": 60,
+            "FN": 8,
+            "TN": 22,
+            "FP": 6,
+            "sensitivity": {
+              "count": 60,
+              "denominator": 68,
+              "percent": "88.235294118"
+            },
+            "specificity": {
+              "count": 22,
+              "denominator": 28,
+              "percent": "78.571428571"
+            },
+            "accuracy": {
+              "count": 82,
+              "denominator": 96,
+              "percent": "85.416666667"
+            },
+            "complete_relabeling_sensitivity": {
+              "count": 22,
+              "denominator": 28,
+              "percent": "78.571428571"
+            },
+            "complete_relabeling_specificity": {
+              "count": 60,
+              "denominator": 68,
+              "percent": "88.235294118"
+            }
+          }
+        ]
+      }
+    ],
+    "possible_subgroup_count_fractions_within_margins_if_ITPN_positive": {
+      "sensitivity": [
+        [
+          15,
+          17
+        ]
+      ],
+      "specificity": [
+        [
+          11,
+          14
+        ],
+        [
+          22,
+          28
+        ],
+        [
+          33,
+          42
+        ],
+        [
+          44,
+          56
+        ]
+      ]
+    }
+  },
+  "changhai_independent_binary_comparison_controls": [
+    {
+      "counts": [
+        23,
+        19
+      ],
+      "printed": "23.68",
+      "pearson_chi_square": "23.676670668",
+      "yates_chi_square": "21.525410164",
+      "rounded_match": "Pearson"
+    },
+    {
+      "counts": [
+        19,
+        6
+      ],
+      "printed": "35.89",
+      "pearson_chi_square": "35.887115635",
+      "yates_chi_square": "32.887470707",
+      "rounded_match": "Pearson"
+    },
+    {
+      "counts": [
+        20,
+        32
+      ],
+      "printed": "4.74",
+      "pearson_chi_square": "4.744432039",
+      "yates_chi_square": "3.813598167",
+      "rounded_match": "Pearson"
+    },
+    {
+      "counts": [
+        7,
+        41
+      ],
+      "printed": "9.88",
+      "pearson_chi_square": "9.882352941",
+      "yates_chi_square": "8.521008403",
+      "rounded_match": "Pearson"
+    },
+    {
+      "counts": [
+        3,
+        28
+      ],
+      "printed": "7.08",
+      "pearson_chi_square": "8.417540714",
+      "yates_chi_square": "7.081944242",
+      "rounded_match": "Yates"
+    }
+  ],
+  "published_regression_labels": {
+    "by_method_ordinary_binary_logistic": "exponentiated coefficient is OR",
+    "label_printed_in_results": "HR",
+    "labelled_estimates": [
+      {
+        "variable": "年龄",
+        "point": "1.11",
+        "ci": [
+          "1.02",
+          "1.21"
+        ]
+      },
+      {
+        "variable": "主胰管双色征",
+        "point": "5.54",
+        "ci": [
+          "1.22",
+          "25.17"
+        ]
+      },
+      {
+        "variable": "无囊性病变",
+        "point": "10.13",
+        "ci": [
+          "1.52",
+          "62.78"
+        ]
+      }
+    ]
+  },
+  "histopathology_review": {
+    "table_sex_total_percent": "101.0",
+    "text_sex_total_percent": "100.0",
+    "table_minus_text_female_percentage_points": "1.0",
+    "count_sum": 126,
+    "male": {
+      "count": 70,
+      "denominator": 126,
+      "percent": "55.555555556"
+    },
+    "female": {
+      "count": 56,
+      "denominator": 126,
+      "percent": "44.444444444"
+    },
+    "one_decimal_raw": {
+      "male": "55.6",
+      "female": "44.4"
+    },
+    "distinct_units": {
+      "lesions": 131,
+      "people": 128,
+      "sex_recorded_people": 126,
+      "local_relapse_people_reported_in_lesion_total": 3
+    }
+  }
+}
