@@ -1,0 +1,7 @@
+# 出处和出版定位
+
+- 薛学义、许宁、柯志滨，《寡转移膀胱癌手术治疗现状与争议》，《临床泌尿外科杂志》2019;34(10):826–829,834，DOI 10.13201/j.issn.1001-1420.2019.10.017。[杂志出版者正式文章落地](https://lcmw.whuhzzs.com/article/doi/10.13201/j.issn.1001-1420.2019.10.017)。第827页第2节末段（以“另一项临床随机试验”定位）是正式印页的公开索引文字；只链接文章落地。正文［19］对应落地书目 L112（Bellmunt，JCO 2012;30(10):1107–1113）。
+- 国家卫生健康委，[《膀胱癌诊疗指南（2022 年版）》正式公开文件，第64页第（3）项](https://www.nhc.gov.cn/yzygj/c100068/202204/0c1f7d3aca0545abbeb02030ce255930/files/1732863054293_85916.pdf#page=64)，规范第64页“PCG 方案”段首（正式索引 L1058–1060）给出中位无进展生存时间 8.3/7.6 月和同一比较的 OS 15.8/12.7 月、客观缓解率 55.5%/43.6%。这里只作出版单位对照，处置文字排除。
+- Xie et al., [*Therapeutic Advances in Medical Oncology*, 2025，正式表1](https://journals.sagepub.com/doi/10.1177/17588359251357527)，DOI 10.1177/17588359251357527。作者所属华西医院见 L881；表1列头 L115–119 明定 mPFS, months，并在 EORTC 30987/Bellmunt (2012) 两组行给出相同月数；只是引用侧的对照。
+- Bellmunt et al., *J Clin Oncol.* 2012;30(10):1107–1113，DOI 10.1200/JCO.2011.38.6979（PMID 22370319）；只保正常先得的作者公开摘要身份、组级 626 及端点，受阻后原全文及等价路径停止。[EORTC 30987 官方记录](https://www.eortc.org/research_field/clinical-detail/30987/) L13–46 核试验与 NCT00022191；[EORTC同期结果](https://www.eortc.org/blog/2012/05/16/new-approaches-needed-to-improve-survival-in-urothelial-cancer/) L21–25 核随机两臂、整体与膀胱原发层范围及邻数；[SWOG关联试验页](https://www.swog.org/clinical-trials/30987) Eligibility Criteria 限成年。
+- 已有 JCO 勘误公开题录 DOI 10.1200/JCO.2018.78.0759，正式正文初次访问受门后及等价来源均止；本次不判断改动项目。至少一个两位小数的原作者／EORTC 公开报告用于 PFS P 值相容性对照。
