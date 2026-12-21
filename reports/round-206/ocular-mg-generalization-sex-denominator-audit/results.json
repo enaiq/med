@@ -1,0 +1,98 @@
+{
+  "input": {
+    "table1": {
+      "allN": 69,
+      "allMale": 37,
+      "allFemale": 32,
+      "persistMale": 18,
+      "persistFemale": 8,
+      "generalizedMale": 19,
+      "generalizedFemale": 24,
+      "printedP": 0.043
+    },
+    "table2": {
+      "ocularOnsetN": 51,
+      "printedMale": 31,
+      "printedFemale": 32,
+      "printedMalePercent": 53.6,
+      "printedFemalePercent": 46.4,
+      "persistMale": 18,
+      "persistFemale": 8,
+      "convertedMale": 13,
+      "convertedFemale": 12,
+      "printedP": 0.208
+    }
+  },
+  "table2Sex": {
+    "countBased": {
+      "total": 51,
+      "male": 31,
+      "female": 20,
+      "malePercent": 60.78431372549019,
+      "femalePercent": 39.21568627450981
+    },
+    "reportedTotal": 63,
+    "matchingWholeCohortPercentages": {
+      "total": 69,
+      "male": 37,
+      "female": 32,
+      "malePercent1": 53.6,
+      "femalePercent1": 46.4
+    },
+    "countUsingPrintedNPercent": {
+      "maleNumeratorLow": 27.3105,
+      "maleNumeratorHigh": 27.3615,
+      "femaleNumeratorLow": 23.6385,
+      "femaleNumeratorHigh": 23.6895
+    },
+    "same51Candidates": {
+      "male": [],
+      "female": []
+    }
+  },
+  "table1Direction": {
+    "malePercentByFinalGroup": [
+      69.2,
+      44.2
+    ],
+    "femalePercentByFinalGroup": [
+      30.8,
+      55.8
+    ],
+    "pearson": {
+      "chiSquare": 4.086689551805831,
+      "pTwoSided": 0.043222218754373265
+    }
+  },
+  "table2SexComparisonPositiveControl": {
+    "chiSquare": 1.587454094292804,
+    "pTwoSided": 0.20769025013690623
+  },
+  "cohortFlow": {
+    "enrolled": 69,
+    "pureOcularAtOnset": 51,
+    "pureOcularAtOnsetPercent": 73.91304347826087,
+    "observedConvertedN": 25,
+    "ocularOnsetObservedConversionPercent": 49.01960784313726,
+    "timeline": [
+      {
+        "months": 6,
+        "observedByTime": 12,
+        "amongObservedConvertedPct": 48,
+        "amongAllOcularOnsetsPct": 23.529411764705884
+      },
+      {
+        "months": 24,
+        "observedByTime": 18,
+        "amongObservedConvertedPct": 72,
+        "amongAllOcularOnsetsPct": 35.294117647058826
+      },
+      {
+        "months": 48,
+        "observedByTime": 23,
+        "amongObservedConvertedPct": 92,
+        "amongAllOcularOnsetsPct": 45.09803921568628
+      }
+    ]
+  }
+}
