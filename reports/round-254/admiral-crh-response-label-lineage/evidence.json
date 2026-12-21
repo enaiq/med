@@ -1,0 +1,155 @@
+{
+  "subject": {
+    "name": "ADMIRAL",
+    "registry": "NCT02421939",
+    "population": "Adults with relapsed or refractory FLT3-mutated AML",
+    "arm_order": [
+      "gilteritinib group",
+      "salvage chemotherapy group"
+    ],
+    "randomized": [
+      247,
+      124
+    ]
+  },
+  "sources": {
+    "DL": {
+      "url": "https://link.springer.com/article/10.1007/s10238-026-02182-8",
+      "doi": "10.1007/s10238-026-02182-8",
+      "journal": "Clinical and Experimental Medicine 26, 267 (2026)",
+      "role": "大连医科大学附属第二医院团队；国际期刊；只核讨论段的外部成人试验",
+      "locators": [
+        "Discussion L138，ADMIRAL及参考[32]",
+        "书目L202［32］Perl 等 NEJM 2019;381(18):1728–40；L229–235作者机构"
+      ]
+    },
+    "NEJM": {
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1902688",
+      "doi": "10.1056/NEJMoa1902688",
+      "pmid": "31665578",
+      "role": "正式同试验作者初报",
+      "locators": [
+        "Table 2 Antileukemic Responses (Intention-to-Treat Population)，电子印版 PDF 第9页的公开索引",
+        "Results，371名、随机组和完全／部分恢复分类"
+      ]
+    },
+    "CH": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11886698/",
+      "role": "《中华血液学杂志》2024;45(12) 国内正式期刊正控；只核讨论段的成人随机试验转引",
+      "locator": "印1132页，讨论 ADMIRAL 段；正式原刊印版及公开检索摘在门前取得"
+    },
+    "JP": {
+      "url": "https://www.jstct.or.jp/uploads/files/guideline/03_01_aml04.pdf#page=13",
+      "role": "日本造血细胞移植学会正式指南第4版；既有同标签先例",
+      "locator": "PDF第13页，ADMIRAL 371 与 34%（CR + CRi）"
+    }
+  },
+  "fields": {
+    "downstream": {
+      "cited_reference_number": 32,
+      "citation_identity": "10.1056/NEJMoa1902688",
+      "response_label": "CR/CRi",
+      "printed_percent": [
+        34,
+        15.3
+      ],
+      "median_os_months": [
+        9.3,
+        5.6
+      ]
+    },
+    "table_2": {
+      "arms": [
+        247,
+        124
+      ],
+      "median_os_months": [
+        9.3,
+        5.6
+      ],
+      "rows": {
+        "CR": {
+          "counts": [
+            52,
+            13
+          ],
+          "pct": [
+            21.1,
+            10.5
+          ]
+        },
+        "CRh": {
+          "counts": [
+            32,
+            6
+          ],
+          "pct": [
+            13,
+            4.8
+          ]
+        },
+        "CR/CRh": {
+          "counts": [
+            84,
+            19
+          ],
+          "pct": [
+            34,
+            15.3
+          ]
+        },
+        "CRi": {
+          "counts": [
+            63,
+            14
+          ],
+          "pct": [
+            25.5,
+            11.3
+          ]
+        }
+      }
+    },
+    "domestic_control": {
+      "role": "CR or CR with partial hematologic recovery",
+      "percent": [
+        34,
+        15.3
+      ],
+      "different_composite_cr_percent": [
+        54.3,
+        21.8
+      ]
+    },
+    "previous_label": {
+      "source": "JP",
+      "first_arm_printed_percent": 34,
+      "role_label": "CR + CRi"
+    }
+  },
+  "prior": {
+    "repository": "enaiq/med",
+    "fixed_tree_sha": "41a37eab50afd6b8416a905d6c530657a813d12e6e568728d366e3af233c66fc",
+    "paths_total": 11188,
+    "truncated": false,
+    "read_prior_reports": [
+      "reports/round-233/chinese-criq-reference-contrast-and-aggregate-audit/report-zh.md",
+      "reports/round-214/fat-poor-renal-aml-diagnostic-rate-and-unit-audit/report-zh.md",
+      "reports/round-194/aza001-mds-response-and-safety-denominators/report-zh.md",
+      "reports/round-184/esophageal-superficial-invasion-depth-evidence/report-zh.md",
+      "reports/round-156/bruin-cll321-venetoclax-safety-lineage/report-zh.md",
+      "reports/round-159/esophageal-classic-crt-estimand-lineage/report-zh.md",
+      "reports/round-139/luspatercept-mds-evidence-lineage/commands-overlapping-markers-addendum/report-zh.md",
+      "reports/round-184/alfa0701-efs-time-and-population-lineage/report-zh.md",
+      "reports/round-139/luspatercept-mds-evidence-lineage/report-zh.md",
+      "reports/round-104/mdspacer-spatial-calibration/report-zh.md",
+      "reports/round-103/cpx351-aml-transplant-evidence/report-zh.md",
+      "reports/round-159/e1910-all-os-analysis-lineage/report-zh.md"
+    ],
+    "external": "以 NCT02421939、10.1056/NEJMoa1902688、10.1007/s10238-026-02182-8、CR/CRi 与具体百分比做公开索引与勘误检索，检得日本指南及其他早期二次转述使用相似分类名；本件不申称更早的全网首报，只核所列原刊段与其实际书目。"
+  },
+  "access": {
+    "held_closed": "《中华血液学杂志》2021《我如何治疗老年急性髓系白血病》全文提示订阅，整件及等价不再访问、未纳。2024国内正控后续 reCAPTCHA，只保门前正常公示的印页和明字。",
+    "scope": "只成人公开试验数和出版标签；略过治疗、剂量、方法、实验、图、个体与机制；CRi单项和不同组合分别呈现，不把未刊组合作母刊项。"
+  }
+}

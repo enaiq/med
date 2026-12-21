@@ -1,0 +1,66 @@
+{
+  "source": "S1",
+  "cohort": {
+    "n": 187,
+    "ageRangeYears": [
+      60,
+      94
+    ],
+    "maleN": 84,
+    "femaleN": 103,
+    "role": "healthy Cantonese-speaking older adults, Hong Kong"
+  },
+  "table1": {
+    "age": {
+      "menMean": "76.18",
+      "womenMean": "77.22",
+      "totalMean": "76.95"
+    },
+    "education": {
+      "menMean": "5.39",
+      "womenMean": "3.42",
+      "totalMean": "4.03"
+    },
+    "ageBinTotals": [
+      24,
+      46,
+      41,
+      48,
+      28
+    ],
+    "educationBinTotals": [
+      66,
+      34,
+      46,
+      18,
+      12,
+      11
+    ]
+  },
+  "table3": {
+    "section": "Word List Memory (J4)",
+    "method": "stepwise multiple linear regression",
+    "pLegend": {
+      "*": "<0.05",
+      "***": "<0.0001"
+    },
+    "regressors": {
+      "age": {
+        "B": "-2.72",
+        "SE": "1.29",
+        "beta": "-0.24*"
+      },
+      "education": {
+        "B": "4.81",
+        "SE": "1.28",
+        "beta": "0.44***"
+      },
+      "gender": {
+        "B": "2.86",
+        "SE": "1.27",
+        "beta": "0.25*"
+      }
+    }
+  },
+  "decimalHalfUnit": 0.005
+}
