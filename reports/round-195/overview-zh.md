@@ -8,6 +8,7 @@
 | [女性原发尿道透明细胞癌的公开分母](female-urethral-clear-cell-denominator-lineage/report-zh.md) | 引述五年33%来自18名女性原发尿道癌总体，透明细胞专病亚组需另列。 |
 | [卵巢癌 GOG‑252 与 GOG‑172 的试验口径](gog252-gog172-endpoint-population-lineage/report-zh.md) | 国内解读将亚组PFS写为无复发生存；同试验评论混列全体与亚组中位数。 |
 | [TRIBE／TRIBE2 的二线终点与引文](tribe-tribe2-pfs-lineage/report-zh.md) | 国内共识将6.2／5.6月与P=.048并列，作者稿相同中位数对应P=.116。 |
+| [卵巢透明细胞癌的生存与外验统计](occc-prognostic-concordance-and-followup-audit/report-zh.md) | 北京原刊复发后统计的前值低于区间左端，哈尔滨外验 C 指数及合肥分母另核。 |
 
 ## 证据边界
 
