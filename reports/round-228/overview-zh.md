@@ -9,6 +9,7 @@
 | [成人Ramsay Hunt功能分层](adult-ramsay-hunt-roc-positive-class-audit/report-zh.md) | 杭州两行ROC在同一125人、等权单工作点下须分别使用相反正类方向才能复得刊印率。 |
 | [SOPHIA CHINA 桥接期别](sophia-china-phase-and-denominator-lineage/report-zh.md) | 中国团队论文把独立中国Ⅱ期桥接写成Ⅲ期；另一圆桌的72.4%由两臂合计分母复得。 |
 | [VELOUR 与结直肠癌荟萃引文](velour-aflibercept-meta-source-denominators/report-zh.md) | 国内讨论把VELOUR的1226人与结局归给16人Ⅰ期文献；另两条正式引用的组数与表列不同。 |
+| [VaDAS‑cog量程与基线分母](chinese-vadas-cog-range-and-baseline-denominator-audit/report-zh.md) | 广西表1中17／30应为56.7%，刊28%；两篇成人原刊分别列0–115和0–90的量程。 |
 
 ## 证据边界
 
