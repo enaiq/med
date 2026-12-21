@@ -1,0 +1,278 @@
+{
+  "round": 208,
+  "trial": "IMpower110",
+  "registration": "NCT02409342",
+  "fixed_baseline": {
+    "ref": "1c0dbfe3084f9eb9dd21d593e44472f5cc220d4534d2acdfd5c09a1becb2791c",
+    "paths": 9350,
+    "truncated": false
+  },
+  "trial_comparison": [
+    "Atezolizumab",
+    "platinum-based chemotherapy"
+  ],
+  "chinese_table2": {
+    "doi": "10.1002/agm2.70067",
+    "year_in_title": 2025,
+    "published_online": "2026-03-11",
+    "arm_printed": "Pembrolizumab",
+    "comparator_printed": "Platinum-based chemotherapy",
+    "older_count_printed": [
+      80,
+      23
+    ],
+    "older_pct_tenths": [
+      390,
+      112
+    ],
+    "median_and_range": [
+      63,
+      33,
+      79
+    ],
+    "os_hr_ci_printed": [
+      [
+        "0.78",
+        "0.45",
+        "1.36"
+      ],
+      [
+        "1.03",
+        "0.31",
+        "3.48"
+      ]
+    ],
+    "direct_reference_46": "10.1016/j.jtho.2021.06.019"
+  },
+  "chinese_control": {
+    "doi": "10.3779/j.issn.1009-3419.2026.101.05",
+    "title": "免疫衰老背景下老年晚期NSCLC患者对PD-1/PD-L1抑制剂反应的异质性及干预策略",
+    "arm_printed": "Atezolizumab",
+    "literal": "Atezo vs Platinum chemo",
+    "older_count": [
+      80,
+      23
+    ],
+    "os_hr_ci": [
+      [
+        "0.78",
+        "0.45",
+        "1.36"
+      ],
+      [
+        "1.03",
+        "0.31",
+        "3.48"
+      ]
+    ],
+    "direct_reference_30": "10.1016/j.jtho.2021.06.019"
+  },
+  "analysis_sets": {
+    "randomized_by_arm": [
+      285,
+      287
+    ],
+    "not_in_wt_set": 18,
+    "any_wt_n": [
+      277,
+      277
+    ],
+    "high_or_intermediate_wt_n": [
+      166,
+      162
+    ],
+    "high_wt_n": [
+      107,
+      98
+    ],
+    "relation": "受试者检测分层逐级包含，并非独立样本相加"
+  },
+  "jto_high_age": {
+    "lt65": [
+      59,
+      43
+    ],
+    "65_74": [
+      33,
+      47
+    ],
+    "ge75": [
+      15,
+      8
+    ]
+  },
+  "has_high_age": {
+    "experimental": {
+      "n": 107,
+      "median_and_range": [
+        63,
+        33,
+        79
+      ]
+    },
+    "comparator": {
+      "n": 98,
+      "median_and_range": [
+        66,
+        33,
+        87
+      ]
+    },
+    "both_arms": {
+      "n": 205,
+      "median_and_range": [
+        65,
+        33,
+        87
+      ]
+    }
+  },
+  "high_expression_os_versions": {
+    "first": {
+      "cutoff": "2018-09-10",
+      "n": 205,
+      "medians_months": [
+        "20.2",
+        "13.1"
+      ],
+      "hr": "0.59",
+      "ci": [
+        "0.40",
+        "0.89"
+      ],
+      "p": "0.0106",
+      "role": "期中分层OS"
+    },
+    "update": {
+      "cutoff": "2020-02-04",
+      "n": 205,
+      "medians_months": [
+        "20.2",
+        "14.7"
+      ],
+      "hr": "0.76",
+      "ci": [
+        "0.54",
+        "1.09"
+      ],
+      "role": "同高表达组追加随访的探索性整体OS"
+    }
+  },
+  "jto_hierarchy": {
+    "cutoff": "2020-02-04",
+    "intermediate_or_high_os_hr": "0.87",
+    "intermediate_or_high_os_ci": [
+      "0.66",
+      "1.14"
+    ],
+    "intermediate_or_high_os_p": "0.3091",
+    "any_wt_os_hr": "0.85",
+    "any_wt_os_ci": [
+      "0.69",
+      "1.04"
+    ],
+    "any_wt_os_role": "预设层级比较止于高/中表达，此处作为描述性估计"
+  },
+  "sources": {
+    "chinese": {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/agm2.70067",
+      "locator": "中国老年共识正式HTML表2 L424–429、引文[46] L650；共识版次2025、2026-03-11上线"
+    },
+    "primary_jto": {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1556086421022863",
+      "doi": "10.1016/j.jtho.2021.06.019",
+      "locator": "所引原刊标题／摘要及 Results Table 1 L99–112、Overall Survival L145–157；分臂 age 和整体高表达205的更新统计"
+    },
+    "primary_nejm": {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1917346",
+      "doi": "10.1056/NEJMoa1917346",
+      "locator": "先前正常开放的正式题名与摘要索引，随后官网详情Internal Error后已停止该同源路线"
+    },
+    "has": {
+      "url": "https://www.has-sante.fr/jcms/p_3300211/fr/tecentriq-pic-ei-avisdef-ct19346#page=17",
+      "locator": "法国HAS正式评估 PDF 第17页，表1 L642–648；高表达临床分析对象两臂及合列年龄数字"
+    },
+    "fda": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761347s008lbl.pdf#page=58",
+      "locator": "FDA正式标签Table28，既往期中分析版本臂别和N；仅组别及数字，不提使用"
+    },
+    "domestic_control": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13168003/",
+      "locator": "《中国肺癌杂志》正式全文表1 L196–199及引文[30] L254；同组人数和OS区间，实验臂写为Atezo"
+    },
+    "control_catalog": {
+      "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120260601155030",
+      "locator": "中国科技期刊开放平台正式著录，2026 29(3):190–199 DOI落地"
+    },
+    "public_prior_age": {
+      "url": "https://www.mdpi.com/2077-0383/12/5/1833",
+      "locator": "2023 J Clin Med 正式综述表1/文字曾分列两个年龄亚组和已发表两版数字，作为已公开区间的在先定位，不用于推断原刊内部分析"
+    },
+    "previous_open_changelog": {
+      "url": "https://onco.cc/newsletter/2026-11-17/",
+      "locator": "公开编校记录此前已对其自站条目的早/晚整体HR补写，作为公开先例而不作为临床主源"
+    }
+  },
+  "prior": {
+    "fixed_reports": [
+      {
+        "path": "reports/round-206/gemstone302-age-denominator-and-histology-cuts/report-zh.md",
+        "sha": "7c33f5487a4d6475a380e6919091bce6c2e16b242671ef16b6befa25ccded2c7",
+        "direct_mother_hits": 0,
+        "same_chinese_paper_scope": "原R206只有表1 GEMSTONE-302；此次聚焦表2 IMpower110。"
+      },
+      {
+        "path": "reports/round-184/mariposa-brain-history-os-lineage/report-zh.md",
+        "sha": "3c0b35a4a272d3c7543219c5157c1750ee16cdcb4be889dcfadc1b49ef4fb718",
+        "direct_mother_hits": 0
+      },
+      {
+        "path": "reports/round-188/lunar-nsclc-endpoint-population-lineage/report-zh.md",
+        "sha": "0523fed67504ba37bf65ff3ed1de615c6cc8cdcaad91eadcdec0b6c13e56bcee",
+        "direct_mother_hits": 0
+      },
+      {
+        "path": "reports/round-170/r-alps-stage-comparator-lineage/report-zh.md",
+        "sha": "3397ca89f603ec0aca5aa0bb66d876afbb1151c9a4a878efd3e342d17a8a97c5",
+        "direct_mother_hits": 0
+      },
+      {
+        "path": "reports/round-102/pacific-chemoradiation-lineage/report-zh.md",
+        "sha": "4468d8c1a995d2ee19e6c89c868e8f2bc3ea80f269ae2b0c7a300ffeb546380d",
+        "direct_mother_hits": 0
+      },
+      {
+        "path": "reports/round-160/codebreak-krystal-safety-response-lineage/report-zh.md",
+        "sha": "61410c05f18adb8b6840bc33131f7260f10fdaed7c33d1c3037d9ee8e1bac53c",
+        "direct_mother_hits": 0
+      },
+      {
+        "path": "reports/round-138/nsclc-adjuvant-chemotherapy-provenance/report-zh.md",
+        "sha": "087b19a812c67f2443257f358f365c6384b3d78a1618a6749fb2066f0ed09d62",
+        "direct_mother_hits": 0
+      },
+      {
+        "path": "reports/round-150/stage-i-nsclc-consensus-table-lineage/report-zh.md",
+        "sha": "2b7e527165eab79f02bc78ca482c01139e14a679e0154f340a990f5a4b8d0843",
+        "direct_mother_hits": 0
+      },
+      {
+        "path": "reports/round-27/astrum-005-sclc-chain/report-zh.md",
+        "sha": "ee885e804cbb6e09bf43eccb88efb764d1c17e3a92359dcc9b30ad7d16318039",
+        "direct_mother_hits": 0
+      },
+      {
+        "path": "reports/round-193/portc-lungart-population-and-endpoint-lineage/report-zh.md",
+        "sha": "4cddaf4c8034efa4481513fde385541132c24dd325b85949758f3bd4e6572dc0",
+        "direct_mother_hits": 0
+      }
+    ],
+    "queries": [
+      "\"10.1002/agm2.70067\" \"IMpower110\" \"Pembrolizumab\" \"correction\" OR \"erratum\" OR \"勘误\"",
+      "\"10.1002/agm2.70067\" OR \"NCT02409342\" OR \"10.1016/j.jtho.2021.06.019\" site:pubpeer.com OR site:blacklight.science OR site:metascienceobservatory.org OR site:retractionwatch.com",
+      "\"10.1016/j.jtho.2021.06.019\" \"Erratum\" OR \"corrigendum\" OR \"correction\" IMpower110",
+      "\"NEJMoa1917346\" \"erratum\" OR \"correction\" Atezolizumab IMpower110"
+    ],
+    "result": "已发现临床证据和较早年龄亚组的公开正确转引，整体的早、晚HR区别已有传播。所见索引未提供对Wiley原共识该表药名的独立专门更正，范围仅限所核可公开结果。"
+  }
+}
