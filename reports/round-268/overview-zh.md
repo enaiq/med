@@ -9,6 +9,7 @@
 | [中文 PD‑CRS](chinese-pd-crs-roc-rates-and-predictive-values-audit/report-zh.md) | 两项特异度在所列组人数内无等权整数解；九行预测值与50%阳性比例换算相容。 |
 | [获得性动眼神经麻痹](adult-oculomotor-nerve-palsy-regression-audit/report-zh.md) | 圣保罗成人表2三项点估计低于同列区间；美国成年孤立组有两项普通双侧 Wald 条件差异。 |
 | [CALGB 89803](calgb89803-reciprocal-citations-and-conference-denominators/report-zh.md) | 国内表1互挂 CALGB 与 ACCORD 原文；会摘及国内编译同印143/482为36%，复算29.7%。 |
+| [肾原发平滑肌肉瘤](renal-leiomyosarcoma-selection-and-css-audit/report-zh.md) | 四类排除合计等于97,135与最终75,541之差；癌症特异性生存的事件称谓与表列对象分记。 |
 
 ## 证据边界
 
