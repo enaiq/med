@@ -1,0 +1,204 @@
+{
+  "schema": "med-aggregate-provenance-v1",
+  "round": 231,
+  "snapshot": {
+    "branch": "review/med-audits",
+    "commit": "54522b2ff8b17cfbe9a2033831a67418fc2426bccbae78e375a089ce58c9dc7e",
+    "entries": 10266,
+    "truncated": false,
+    "checked_rounds": [
+      49,
+      67,
+      120,
+      137,
+      156,
+      158,
+      183,
+      194,
+      195,
+      218,
+      226
+    ],
+    "exact_parent": "FOxTROT / ISRCTN87163246 / NCT00647530 / 10.1200/JCO.22.00046",
+    "neighbor_distinctions": [
+      "DYNAMIC and FIND: postoperative biomarker studies",
+      "RELARC and image-staging: surgical or diagnostic cohorts",
+      "MOSAIC, NSABP C-07, ATOMIC and colorectal bevacizumab: different main trials",
+      "TRIBE/TRIBE2: late disease"
+    ]
+  },
+  "sources": {
+    "china_jas": {
+      "url": "https://www.fbwk.net/CN/article/downloadArticleFile.do?attachType=PDF&id=713#page=2",
+      "loc": "《腹部外科》2023;36(2), PDF p.2, FOxTROT paragraph, text extraction L33; references [9]–[12] visible L61–64. The document was read before a later access error; no reopening or equivalent."
+    },
+    "pilot": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3488188/",
+      "doi": "10.1016/S1470-2045(12)70348-0",
+      "loc": "Lancet Oncology 2012;13:1152–1160. Methods L96–114; baseline table L131; Results L172–174. Main randomized 99/51, nested 90, 46 allocated to panitumumab in all 150; early scope includes pre- or postoperative groups among eligible."
+    },
+    "sponsor_amendment": {
+      "url": "https://www.birmingham.ac.uk/research/bctu/trials/coloproctology/foxtrot",
+      "loc": "Birmingham Clinical Trials Unit FOxTROT, protocol v6.0 update L204–209 and removal of Arm D; policy implemented summer 2011, v6.0 dated 2012-07-09."
+    },
+    "mature": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10022855/",
+      "doi": "10.1200/JCO.22.00046",
+      "loc": "Morton et al. 2023;41(8):1541–1552. Methods L168, Clinical Outcomes L214, Statistical Methods L219; Efficacy L259; Panitumumab L270–271; Discussion L286–289. Normal original article text obtained before later CAPTCHA."
+    },
+    "asco_2019": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2019.37.15_suppl.3504",
+      "loc": "Author conference 3504, Methods: nested randomization optional in the novel arm; formally distinct 2019 conference results."
+    },
+    "esmo_2019": {
+      "url": "https://doi.org/10.1093/annonc/mdz246.001",
+      "loc": "ESMO 2019 author abstract 523O, actually [10] in domestic review, residual/recurrent endpoint, 98/699 and 62/354, HR .77/P .11."
+    },
+    "asco_2020": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2020.38.15_suppl.4013",
+      "loc": "Author ASCO 4013, domestic [11], Methods/Results, expanded cohort and nested antibody comparison; nominal main 15.6%/19.5%, rate ratio .76, P=.07."
+    },
+    "csco": {
+      "url": "https://www.csco.org.cn/cn/ncontent.aspx?oid=6979",
+      "loc": "CSCO official website, 2016 colon guideline interpretation, L108 labels trial NCT00647530, the 150-person pilot and component names; actual [1] L121 is Lancet Oncology 2012 pilot. Not a guideline's original printed text."
+    },
+    "register": {
+      "url": "https://www.isrctn.com/ISRCTN87163246",
+      "loc": "ISRCTN public sponsor-submitted identity, trial name and other IDs. No participant data."
+    },
+    "known_nested_correction": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41073245/",
+      "doi": "10.1016/j.annonc.2025.09.005",
+      "loc": "Bibliographic notice only, for a separately published 2025 embedded phase II subgroup report; not relied on for 2012 or mature 2023 findings."
+    }
+  },
+  "trial": {
+    "registry": [
+      "ISRCTN87163246",
+      "NCT00647530"
+    ],
+    "arm_order": [
+      "preoperative allocation",
+      "postoperative-only allocation"
+    ],
+    "pilot": {
+      "published": 2012,
+      "n": [
+        99,
+        51
+      ],
+      "nested_n": 90,
+      "nested_allocated_panitumumab_total": 46,
+      "nested_scope": "eligible subset in both early parent allocations",
+      "regimen_id": "OxMdG",
+      "component_contrast": {
+        "pilot": "oxaliplatin",
+        "csco": "capecitabine"
+      },
+      "named_milestones": {
+        "original_policy_removed": "summer 2011",
+        "protocol_v6": "2012-07-09"
+      }
+    },
+    "mature": {
+      "published": 2023,
+      "n": [
+        699,
+        354
+      ],
+      "primary_label": "residual or recurrent disease within two years from random assignment",
+      "events": [
+        118,
+        76
+      ],
+      "printed_pct": [
+        16.9,
+        21.5
+      ],
+      "logrank_rate_ratio": 0.72,
+      "ci": [
+        0.54,
+        0.98
+      ],
+      "p": 0.037,
+      "dfs_alternate_estimate": {
+        "rate_ratio": 0.69,
+        "ci": [
+          0.52,
+          0.93
+        ],
+        "p": 0.014
+      },
+      "disease_free_at_two_years": {
+        "numerators": [
+          577,
+          272
+        ],
+        "printed_pct": [
+          82.5,
+          76.8
+        ],
+        "p": 0.027
+      },
+      "noncancer_deaths_within_two_years_total": 10,
+      "nested_public_comparison_arms": [
+        137,
+        133
+      ],
+      "nested_within": "preoperative treatment population in amended design"
+    },
+    "domestic_2023": {
+      "ref_pilot": 9,
+      "preop_printed_label": "OxMdG + 帕尼单抗",
+      "postop_printed_scope": "with or without panitumumab in the old literature string",
+      "ref_mature": 12,
+      "primary_label": "2年复发率",
+      "p": 0.037,
+      "printed_pct_order_control_first": [
+        21.5,
+        16.9
+      ]
+    },
+    "editions": [
+      {
+        "meeting": "ESMO 2019 523O",
+        "events": [
+          98,
+          62
+        ],
+        "denominators": [
+          699,
+          354
+        ],
+        "ratio_label": "HR",
+        "ratio": 0.77,
+        "p": 0.11
+      },
+      {
+        "meeting": "ASCO 2020 4013",
+        "events": [
+          109,
+          69
+        ],
+        "denominators": [
+          698,
+          354
+        ],
+        "ratio_label": "RR",
+        "ratio": 0.76,
+        "p": 0.07
+      }
+    ]
+  },
+  "prior": {
+    "searched": [
+      "FOxTROT",
+      "10.1200/JCO.22.00046",
+      "ISRCTN87163246",
+      "10.1016/S1470-2045(12)70348-0",
+      "腹部外科 帕尼单抗 21.5 16.9"
+    ],
+    "online_scope": "public indexed scholarly and correction records, PubPeer, Blacklight, Academic Audit, and Retraction Watch; prior protocol amendment and 2025 nested report corrigendum bibliographic record",
+    "limits": "No claims of global originality. Recognize original mature paper's shorthand recurrence in some sentences and keep the precise outcome. Raw tests are not the prespecified event-time model."
+  }
+}
