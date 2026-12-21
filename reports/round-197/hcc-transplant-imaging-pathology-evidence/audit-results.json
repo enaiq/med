@@ -1,0 +1,226 @@
+{
+  "cohort_flow": {
+    "cross_article_conditional_subtraction_only": 115,
+    "lesions_2022_published_retained": 115,
+    "lesions_2022_published_subtraction": 105,
+    "lesions_2023_reported_aggregate_sum": 251,
+    "people_2022_published_retained": 34,
+    "people_2022_published_subtraction": 34,
+    "retained_lesion_discrepancy_2022": 10
+  },
+  "lr_4_5_pooled_gee_sensitivity_pct_verbatim_values_2023": {
+    "all_hcc_on_histopathology": {
+      "CECT": "32.2",
+      "EOB-MRI": "65.9"
+    },
+    "matched_imaging_and_histopathology": {
+      "CECT": "75.3",
+      "EOB-MRI": "86.7"
+    }
+  },
+  "lr_4_5_sensitivity_2022": [
+    {
+      "change_pp": 27.92924591,
+      "conditional_hcc_nesting_unique_pair": [
+        "70/103",
+        "70/73"
+      ],
+      "missing_hcc_from_imaging_visible_denominator_conditional": 30,
+      "modality": "EOB-MRI",
+      "printed_pct": [
+        "68.0",
+        "95.9"
+      ],
+      "reader": "R1",
+      "recomputed_pct": [
+        67.96116505,
+        95.89041096
+      ],
+      "total_visible_all_histology_classes_printed": 78
+    },
+    {
+      "change_pp": 22.57281553,
+      "conditional_hcc_nesting_unique_pair": [
+        "54/103",
+        "54/72"
+      ],
+      "missing_hcc_from_imaging_visible_denominator_conditional": 31,
+      "modality": "EOB-MRI",
+      "printed_pct": [
+        "52.4",
+        "75.0"
+      ],
+      "reader": "R2",
+      "recomputed_pct": [
+        52.42718447,
+        75.0
+      ],
+      "total_visible_all_histology_classes_printed": 80
+    },
+    {
+      "change_pp": 45.12251503,
+      "conditional_hcc_nesting_unique_pair": [
+        "32/103",
+        "32/42"
+      ],
+      "missing_hcc_from_imaging_visible_denominator_conditional": 61,
+      "modality": "CECT",
+      "printed_pct": [
+        "31.1",
+        "76.2"
+      ],
+      "reader": "R1",
+      "recomputed_pct": [
+        31.06796117,
+        76.19047619
+      ],
+      "total_visible_all_histology_classes_printed": 46
+    },
+    {
+      "change_pp": 39.85692386,
+      "conditional_hcc_nesting_unique_pair": [
+        "24/103",
+        "24/38"
+      ],
+      "missing_hcc_from_imaging_visible_denominator_conditional": 65,
+      "modality": "CECT",
+      "printed_pct": [
+        "23.3",
+        "63.2"
+      ],
+      "reader": "R2",
+      "recomputed_pct": [
+        23.30097087,
+        63.15789474
+      ],
+      "total_visible_all_histology_classes_printed": 42
+    }
+  ],
+  "pathology_categories_2022": {
+    "abstract_label_minus_results_malignant_non_hcc": 9,
+    "abstract_labeled_non_hcc_malignancy": 12,
+    "results_all_malignant": 106,
+    "results_benign": 9,
+    "results_non_hcc_malignancy": 3,
+    "results_non_hcc_total": 12,
+    "total_from_abstract_labels": 115,
+    "total_from_results_categories": 115
+  },
+  "simulated_milan_eligibility_2022": [
+    {
+      "assumed_common_person_count": 34,
+      "compatible_correct_counts_at_range_endpoints": [
+        28,
+        32
+      ],
+      "modality": "EOB-MRI",
+      "printed_pct": [
+        "82.4",
+        "94.1"
+      ],
+      "reader": "R1"
+    },
+    {
+      "assumed_common_person_count": 34,
+      "compatible_correct_counts_at_range_endpoints": [
+        25,
+        27
+      ],
+      "modality": "CECT",
+      "printed_pct": [
+        "73.5",
+        "79.4"
+      ],
+      "reader": "R1"
+    },
+    {
+      "assumed_common_person_count": 34,
+      "compatible_correct_counts_at_range_endpoints": [
+        28,
+        29
+      ],
+      "modality": "EOB-MRI",
+      "printed_pct": [
+        "82.4",
+        "85.3"
+      ],
+      "reader": "R2"
+    },
+    {
+      "assumed_common_person_count": 34,
+      "compatible_correct_counts_at_range_endpoints": [
+        27,
+        28
+      ],
+      "modality": "CECT",
+      "printed_pct": [
+        "79.4",
+        "82.4"
+      ],
+      "reader": "R2"
+    }
+  ],
+  "simulated_milan_eligibility_2023": {
+    "baseline_all_eligible_correct_pct": 88.33333333,
+    "bounds_at_abstract_range_endpoints": [
+      {
+        "assumed_common_person_count": 60,
+        "compatible_correct_counts_at_range_endpoints": [
+          54,
+          55
+        ],
+        "compatible_correct_not_eligible_by_milan_ranges_at_accuracy_endpoints": {
+          "54": [
+            1,
+            7
+          ],
+          "55": [
+            2,
+            7
+          ]
+        },
+        "modality": "EOB-MRI",
+        "printed_pct": [
+          "90",
+          "91.7"
+        ]
+      },
+      {
+        "assumed_common_person_count": 60,
+        "compatible_correct_counts_at_range_endpoints": [
+          54,
+          57
+        ],
+        "compatible_correct_not_eligible_by_milan_ranges_at_accuracy_endpoints": {
+          "54": [
+            1,
+            7
+          ],
+          "57": [
+            4,
+            7
+          ]
+        },
+        "modality": "CECT",
+        "printed_pct": [
+          "90",
+          "95"
+        ]
+      }
+    ],
+    "case_reference_eligible": 53,
+    "case_reference_not_eligible": 7,
+    "roles_observed_in_results": [
+      {
+        "comparison": "LI-RADS vs OPTN within modality",
+        "modality": "EOB-MRI",
+        "p": ".156"
+      },
+      {
+        "comparison": "LI-RADS vs OPTN within modality",
+        "modality": "CECT",
+        "p": ".158"
+      }
+    ]
+  }
+}

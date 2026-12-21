@@ -1,0 +1,124 @@
+{
+  "scope": "Published adult aggregate counts and percentages; 2022 and 2023 article roles remain distinct.",
+  "published_2022": {
+    "source_id": "O22",
+    "enrolled_people": 101,
+    "transplanted_people": 60,
+    "transplanted_lesions": 241,
+    "excluded_people": 26,
+    "excluded_lesions": 136,
+    "retained_people": 34,
+    "retained_lesions": 115,
+    "abstract_categories": {
+      "hcc": 103,
+      "stated_non_hcc_malignancy": 12
+    },
+    "results_categories": {
+      "hcc": 103,
+      "other_malignant": 3,
+      "benign": 9
+    },
+    "sensitivity_by_reader": [
+      {
+        "modality": "EOB-MRI",
+        "reader": "R1",
+        "all_pathology_pct": "68.0",
+        "matched_pct": "95.9",
+        "all_visible_lesion_types_in_results": 78
+      },
+      {
+        "modality": "EOB-MRI",
+        "reader": "R2",
+        "all_pathology_pct": "52.4",
+        "matched_pct": "75.0",
+        "all_visible_lesion_types_in_results": 80
+      },
+      {
+        "modality": "CECT",
+        "reader": "R1",
+        "all_pathology_pct": "31.1",
+        "matched_pct": "76.2",
+        "all_visible_lesion_types_in_results": 46
+      },
+      {
+        "modality": "CECT",
+        "reader": "R2",
+        "all_pathology_pct": "23.3",
+        "matched_pct": "63.2",
+        "all_visible_lesion_types_in_results": 42
+      }
+    ],
+    "simulated_milan_accuracy_ranges_pct": [
+      {
+        "modality": "EOB-MRI",
+        "reader": "R1",
+        "low": "82.4",
+        "high": "94.1"
+      },
+      {
+        "modality": "CECT",
+        "reader": "R1",
+        "low": "73.5",
+        "high": "79.4"
+      },
+      {
+        "modality": "EOB-MRI",
+        "reader": "R2",
+        "low": "82.4",
+        "high": "85.3"
+      },
+      {
+        "modality": "CECT",
+        "reader": "R2",
+        "low": "79.4",
+        "high": "82.4"
+      }
+    ]
+  },
+  "published_2023": {
+    "source_id": "J23",
+    "enrolled_people": 101,
+    "transplanted_people": 60,
+    "untreated_lesions": 117,
+    "treated_observations": 134,
+    "untreated_hcc": 104,
+    "viable_hcc_in_treated_observations": 42,
+    "eligible_by_pathology_milan": 53,
+    "case_accuracy_abstract": [
+      {
+        "modality": "EOB-MRI",
+        "low": "90",
+        "high": "91.7",
+        "p": ".156"
+      },
+      {
+        "modality": "CECT",
+        "low": "90",
+        "high": "95",
+        "p": ".158"
+      }
+    ],
+    "case_accuracy_results_p_roles": [
+      {
+        "modality": "EOB-MRI",
+        "p": ".156",
+        "comparison": "LI-RADS vs OPTN within modality"
+      },
+      {
+        "modality": "CECT",
+        "p": ".158",
+        "comparison": "LI-RADS vs OPTN within modality"
+      }
+    ],
+    "gee_pooled_lr_4_5_sensitivity_pct": {
+      "matched_imaging_and_histopathology": {
+        "EOB-MRI": "86.7",
+        "CECT": "75.3"
+      },
+      "all_hcc_on_histopathology": {
+        "EOB-MRI": "65.9",
+        "CECT": "32.2"
+      }
+    }
+  }
+}
