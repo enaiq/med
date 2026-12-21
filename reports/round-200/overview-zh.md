@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [特发性颅内高压视觉结局](iih-visual-unit-and-misdiagnosis-audit/report-zh.md) | 全组 178 人中的 30 例被刊作 36.59%；非肥胖 82 人的初诊眼数印为 184。 |
+| [早期乳癌 CALGB 9741 与 E1199](c9741-e1199-adjuvant-reference-lineage/report-zh.md) | 国内转引将 ER 分层改写为 HR 分层，并将共同参照的两组结果写成直接优劣。 |
 
 ## 证据边界
 
