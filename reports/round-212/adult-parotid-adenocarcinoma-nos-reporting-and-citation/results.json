@@ -1,0 +1,158 @@
+{
+  "cohort": {
+    "n": 446,
+    "age_inclusion_min": 18,
+    "years": [
+      2004,
+      2016
+    ],
+    "site_printed": "C07.9",
+    "morphology_printed": "8140/3"
+  },
+  "prose_to_table_1_and_table_3": {
+    "radiotherapy_reported_in_text_pct_and_numerator": [
+      91.7,
+      319
+    ],
+    "radiotherapy_pct_from_319_of_446": 71.52,
+    "radiotherapy_table_1_pct": 71.5,
+    "integer_numerators_compatible_with_91_70_pct_at_n446": [
+      409
+    ],
+    "surgery_count_and_table_pct": [
+      409,
+      91.7
+    ],
+    "surgery_pct_from_409_of_446": 91.7,
+    "radiotherapy_and_other_before_matching": [
+      319,
+      127
+    ],
+    "same_groups_after_matching": [
+      97,
+      97
+    ],
+    "positive_nodal_status_control_from_227_of_446_pct": 50.9
+  },
+  "table_1_percentage_audit": {
+    "tested_cells": 35,
+    "ordinary_match": 31,
+    "all_13_block_counts_sum_to_n446": true,
+    "four_last_category_closure_residuals": [
+      {
+        "category_block": "race",
+        "snapshot_line": 352,
+        "count": 31,
+        "printed_pct": 6.9,
+        "ordinary_rounding_pct": 7.0,
+        "is_last_cell": true,
+        "closure_residual_after_prior_prints": 6.9,
+        "matches_closure_residual": true
+      },
+      {
+        "category_block": "grade",
+        "snapshot_line": 363,
+        "count": 78,
+        "printed_pct": 17.4,
+        "ordinary_rounding_pct": 17.5,
+        "is_last_cell": true,
+        "closure_residual_after_prior_prints": 17.4,
+        "matches_closure_residual": true
+      },
+      {
+        "category_block": "N",
+        "snapshot_line": 373,
+        "count": 6,
+        "printed_pct": 1.4,
+        "ordinary_rounding_pct": 1.3,
+        "is_last_cell": true,
+        "closure_residual_after_prior_prints": 1.4,
+        "matches_closure_residual": true
+      },
+      {
+        "category_block": "stage",
+        "snapshot_line": 381,
+        "count": 238,
+        "printed_pct": 53.3,
+        "ordinary_rounding_pct": 53.4,
+        "is_last_cell": true,
+        "closure_residual_after_prior_prints": 53.3,
+        "matches_closure_residual": true
+      }
+    ]
+  },
+  "table_2_Cox_reporting_audit": {
+    "clinical_non_intervention_triplets_checked": 24,
+    "center_symmetry_possible_count": 23,
+    "OS_M1_and_CSS_same_row": {
+      "OS": {
+        "endpoint": "OS",
+        "category_row": "M1",
+        "printed_p": ".004",
+        "printed_hr": 1.99,
+        "printed_ci": [
+          1.238,
+          3.119
+        ],
+        "center_from_printed_endpoints": 1.9650246817788322,
+        "possible_center_from_rounding": [
+          1.9644703484654586,
+          1.9655789859479065
+        ],
+        "printed_point_rounding_interval": [
+          1.9895,
+          1.9905
+        ],
+        "possible_log_wald_symmetry": false,
+        "ordinary_95ci_width_implied_se": 0.23572251088585727,
+        "ordinary_95ci_width_implied_two_sided_p_using_printed_point": 0.0035086659384825276,
+        "ordinary_95ci_width_point_p_rounding_envelope_if_center_tested_separately": [
+          0.003476721512015905,
+          0.0035408457096637682
+        ]
+      },
+      "CSS": {
+        "endpoint": "CSS",
+        "category_row": "M1",
+        "printed_p": ".002",
+        "printed_hr": 2.172,
+        "printed_ci": [
+          1.328,
+          3.552
+        ],
+        "center_from_printed_endpoints": 2.1718784496375485,
+        "possible_center_from_rounding": [
+          2.171316708819789,
+          2.1724401602806003
+        ],
+        "printed_point_rounding_interval": [
+          2.1715,
+          2.1725000000000003
+        ],
+        "possible_log_wald_symmetry": true,
+        "ordinary_95ci_width_implied_se": 0.2509833807753767,
+        "ordinary_95ci_width_implied_two_sided_p_using_printed_point": 0.0019986199598801455,
+        "ordinary_95ci_width_point_p_rounding_envelope_if_center_tested_separately": [
+          0.001981572200645842,
+          0.0020157881292371923
+        ]
+      }
+    },
+    "OS_M1_min_gap_in_hr_units": 0.02392101405209357,
+    "prose_OS_M_factor_p": "<0.001",
+    "table_OS_M1_p": ".004",
+    "prose_and_table_CSS_M_p": ".002"
+  },
+  "citation_fingerprint": {
+    "effect_labels": [
+      "OS C-index",
+      "CSS C-index"
+    ],
+    "values_in_original_and_later_citation": [
+      0.747,
+      0.78
+    ],
+    "original_scope": "adult parotid gland adenocarcinoma NOS",
+    "later_discussion_phrase": "salivary gland adenocarcinoma patients"
+  }
+}

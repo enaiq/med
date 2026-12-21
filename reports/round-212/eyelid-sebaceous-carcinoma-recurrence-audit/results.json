@@ -1,0 +1,257 @@
+{
+  "source": "10.1002/cam4.6126",
+  "comparison_Cox": {
+    "rows": [
+      {
+        "field": "nodal_metastasis_at_initial_diagnosis",
+        "prose_claimed_univariate": [
+          2.26,
+          1.021,
+          5.007
+        ],
+        "table_univariate": [
+          13.877,
+          6.83,
+          28.195
+        ],
+        "table_multivariable": [
+          2.26,
+          1.021,
+          5.007
+        ]
+      },
+      {
+        "field": "Ki67_public_clinical_column",
+        "prose_claimed_univariate": [
+          1.036,
+          1.02,
+          1.052
+        ],
+        "table_univariate": [
+          1.056,
+          1.042,
+          1.071
+        ],
+        "table_multivariable": [
+          1.036,
+          1.02,
+          1.052
+        ]
+      },
+      {
+        "field": "histological_differentiation",
+        "prose_claimed_univariate": [
+          2.274,
+          1.063,
+          4.865
+        ],
+        "table_univariate": [
+          7.878,
+          4.486,
+          13.832
+        ],
+        "table_multivariable": [
+          2.274,
+          1.063,
+          4.865
+        ]
+      },
+      {
+        "field": "orbital_involvement",
+        "prose_claimed_univariate": [
+          4.764,
+          1.436,
+          15.803
+        ],
+        "table_univariate": [
+          2.84,
+          0.883,
+          9.135
+        ],
+        "table_multivariable": [
+          4.764,
+          1.436,
+          15.803
+        ]
+      },
+      {
+        "field": "conjunctival_pagetoid_infiltration",
+        "prose_claimed_univariate": [
+          2.1,
+          1.058,
+          4.167
+        ],
+        "table_univariate": [
+          8.532,
+          4.842,
+          15.034
+        ],
+        "table_multivariable": [
+          2.1,
+          1.058,
+          4.167
+        ]
+      }
+    ],
+    "matching_triplet_fields_of_15": {
+      "multivariable": 15,
+      "univariate": 0
+    },
+    "infiltration_intervals": {
+      "abstract": {
+        "printed_hr": 2.1,
+        "printed_interval": [
+          1.0058,
+          4.167
+        ],
+        "geometric_centre": 2.0472343784,
+        "se_if_symmetric_log_wald": 0.36260538461,
+        "p_using_point_and_width_if_ordinary_two_sided_wald": 0.040743693559
+      },
+      "prose_and_multivariable_table": {
+        "printed_hr": 2.1,
+        "printed_interval": [
+          1.058,
+          4.167
+        ],
+        "geometric_centre": 2.0996871195,
+        "se_if_symmetric_log_wald": 0.34969796403,
+        "p_using_point_and_width_if_ordinary_two_sided_wald": 0.033866981843
+      },
+      "table_multivariable_p": 0.034
+    }
+  },
+  "discrimination_interval": {
+    "internal_auc_result_text": [
+      0.851,
+      0.731,
+      0.917
+    ],
+    "internal_auc_table4": [
+      0.851,
+      0.731,
+      0.971
+    ],
+    "internal_auc_upper_difference": 0.054,
+    "upper_difference_lower_bound_allow_each_three_decimal_rounding": 0.053,
+    "ci_arithmetic_centres": {
+      "text": 0.824,
+      "table": 0.851
+    }
+  },
+  "recurrence": {
+    "n": 304,
+    "events": 52,
+    "raw_recurrence_percent": 17.105263158,
+    "minimum_raw_percent_if_same_52_with_any_n_at_most_391": 13.299232737,
+    "one_year_RFS_percent": 88.3,
+    "one_year_RFS_complement_percent": 11.7,
+    "discussion_percent": 11.7,
+    "full_count_one_decimal_11_7_possible_numerators": [],
+    "mortality_control_percent": 0.98684210526
+  },
+  "fixed_workpoint_thresholds_if_unweighted_binary": {
+    "train": {
+      "n": 216,
+      "sensitivity_milli": 941,
+      "specificity_milli": 890,
+      "answers": [
+        {
+          "pos": 34,
+          "neg": 182,
+          "tp": 32,
+          "fn": 2,
+          "tn": 162,
+          "fp": 20
+        }
+      ]
+    },
+    "internal": {
+      "n": 88,
+      "sensitivity_milli": 722,
+      "specificity_milli": 886,
+      "answers": [
+        {
+          "pos": 18,
+          "neg": 70,
+          "tp": 13,
+          "fn": 5,
+          "tn": 62,
+          "fp": 8
+        }
+      ]
+    },
+    "external": {
+      "n": 87,
+      "sensitivity_milli": 806,
+      "specificity_milli": 893,
+      "answers": [
+        {
+          "pos": 31,
+          "neg": 56,
+          "tp": 25,
+          "fn": 6,
+          "tn": 50,
+          "fp": 6
+        }
+      ]
+    },
+    "TNM_full_primary": {
+      "n": 304,
+      "sensitivity_milli": 538,
+      "specificity_milli": 488,
+      "answers": [
+        {
+          "pos": 13,
+          "neg": 291,
+          "tp": 7,
+          "fn": 6,
+          "tn": 142,
+          "fp": 149
+        },
+        {
+          "pos": 52,
+          "neg": 252,
+          "tp": 28,
+          "fn": 24,
+          "tn": 123,
+          "fp": 129
+        },
+        {
+          "pos": 91,
+          "neg": 213,
+          "tp": 49,
+          "fn": 42,
+          "tn": 104,
+          "fp": 109
+        },
+        {
+          "pos": 93,
+          "neg": 211,
+          "tp": 50,
+          "fn": 43,
+          "tn": 103,
+          "fp": 108
+        },
+        {
+          "pos": 132,
+          "neg": 172,
+          "tp": 71,
+          "fn": 61,
+          "tn": 84,
+          "fp": 88
+        }
+      ]
+    },
+    "TNM_conditioning_on_documented_52": [
+      {
+        "pos": 52,
+        "neg": 252,
+        "tp": 28,
+        "fn": 24,
+        "tn": 123,
+        "fp": 129
+      }
+    ]
+  }
+}
