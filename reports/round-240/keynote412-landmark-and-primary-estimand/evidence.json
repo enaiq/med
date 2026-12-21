@@ -1,0 +1,125 @@
+{
+  "audit_date": "2026-12-21",
+  "trial_id": "NCT03040999",
+  "fixed_repo": {
+    "commit": "05d749dd0feef2ada795ddecce371450bcdfc734eed01444ba82985bb593ead5",
+    "entries": 10635,
+    "truncated": false,
+    "closest_read": [
+      "R76喉保留",
+      "R106 KEYNOTE-689切除围手术期",
+      "R109头颈术后",
+      "R200 JCOG1008",
+      "R207 Bonner等头颈试验",
+      "R211精确邻件",
+      "R227鼻咽成人近邻"
+    ]
+  },
+  "sources": {
+    "domestic": {
+      "journal": "中国癌症杂志",
+      "bibliography": "2023;33(1):81–94",
+      "author": "许婷婷等",
+      "title": "抗EGFR单抗治疗局部晚期头颈部鳞状细胞癌临床共识（2023年版）",
+      "doi": "10.19401/j.cnki.1007-3639.2023.01.010",
+      "url": "https://www.china-oncology.com/fileup/1007-3639/PDF/1676258300288-1817453369.pdf#page=9",
+      "locator": "期刊PDF第9页，§7.1内KEYNOTE-412句 L777–786；书目[77] L1220起实指2022 LBA5"
+    },
+    "congress": {
+      "journal": "Annals of Oncology",
+      "year": 2022,
+      "identifier": "ESMO LBA5",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534(22)03907-2/fulltext",
+      "locator": "正式作者会议摘要的Methods、Results及Table（24 mo rates 与 HR/P 分行；OS gate脚注）"
+    },
+    "paper": {
+      "journal": "Lancet Oncology",
+      "bibliography": "2024;25(5):572–587",
+      "doi": "10.1016/S1470-2045(24)00100-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38561010/",
+      "locator": "公开正式作者摘要Methods/Findings/Interpretation，P=.043、预设显著性阈值P≤.024"
+    },
+    "extended": {
+      "journal": "Journal of Clinical Oncology",
+      "identifier": "ASCO 6013",
+      "year": 2025,
+      "doi": "10.1200/JCO.2025.43.16_suppl.6013",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2025.43.16_suppl.6013",
+      "locator": "正式作者会摘Methods/Results，成人纳入；长随访全体与CPS≥1分层分别刊列"
+    }
+  },
+  "first_analysis": {
+    "cutoff": "2022-05-31",
+    "median_followup_months": "47.7",
+    "randomized": [
+      402,
+      402
+    ],
+    "endpoint": "从随机开始计的无事件生存时间（EFS）",
+    "efs_median_months": [
+      null,
+      "46.6"
+    ],
+    "efs_hr": "0.83",
+    "efs_ci95": [
+      "0.68",
+      "1.03"
+    ],
+    "efs_meeting_p": "0.0429",
+    "efs_journal_display_p": "0.043",
+    "threshold_journal_display": "0.024",
+    "efs_24_month_rate_pct": [
+      "63.2",
+      "56.2"
+    ],
+    "efs_24_month_rate_ci95_pct": [
+      [
+        "58.2",
+        "67.8"
+      ],
+      [
+        "51.1",
+        "61.0"
+      ]
+    ],
+    "os_formal_testing_gate": "only if there was a significant difference in EFS, per LBA5 table note",
+    "os_hr": "0.90",
+    "os_ci95": [
+      "0.71",
+      "1.15"
+    ]
+  },
+  "long_analysis": {
+    "median_followup_months": "74.4",
+    "all_randomized_efs_hr": "0.79",
+    "all_randomized_efs_ci95": [
+      "0.65",
+      "0.96"
+    ],
+    "cps_ge_1_n": [
+      339,
+      346
+    ],
+    "cps_ge_1_efs_hr": "0.80",
+    "cps_ge_1_efs_ci95": [
+      "0.64",
+      "0.98"
+    ],
+    "cutoff": "2024-08-21"
+  },
+  "domestic_phrase_position": "2年无事件生存率（主要终点）",
+  "prior": {
+    "query_phrases": [
+      "NCT03040999 KEYNOTE-412 primary 24-month EFS",
+      "10.19401/j.cnki.1007-3639.2023.01.010 KEYNOTE-412 2年无事件生存率 勘误",
+      "KEYNOTE-412 0.043 0.024 prespecified statistical threshold correction"
+    ],
+    "note": "主要检验未达预设阈值早已公开；本次针对特定中文句括注及其所引原表分行，公开索引覆盖有界。 此次检索未定位针对该具体括注的正式更正。",
+    "domain_bounded_public_indexes": [
+      "pubpeer.com",
+      "academicaudit.site",
+      "retractionwatch.com",
+      "metascience-observatory.org"
+    ]
+  }
+}

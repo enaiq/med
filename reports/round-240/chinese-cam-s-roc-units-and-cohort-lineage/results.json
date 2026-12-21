@@ -1,0 +1,102 @@
+{
+  "patientRefMarginal": [
+    31,
+    94
+  ],
+  "versions": [
+    {
+      "name": "short",
+      "printedSensitivity": 0.98,
+      "printedSpecificity": 0.994,
+      "fromPrintedPersonHits": 1,
+      "printedPersonDenominator": 31,
+      "patientLevelNumeratorGridSizes": [
+        0,
+        0
+      ],
+      "minimumReferenceDenominators": [
+        49,
+        154
+      ],
+      "halfpointAndInclusiveIdentical": true,
+      "thresholdBoundaryDifference": [
+        3
+      ]
+    },
+    {
+      "name": "long",
+      "printedSensitivity": 0.922,
+      "printedSpecificity": 0.89,
+      "fromPrintedPersonHits": 0.90625,
+      "printedPersonDenominator": 32,
+      "patientLevelNumeratorGridSizes": [
+        0,
+        0
+      ],
+      "minimumReferenceDenominators": [
+        51,
+        73
+      ],
+      "halfpointAndInclusiveIdentical": true,
+      "thresholdBoundaryDifference": [
+        4
+      ]
+    }
+  ],
+  "repeatedAndPatient": [
+    {
+      "total": 125,
+      "mode": "halfUp",
+      "possibleCount": 0,
+      "minPositiveDenominator": null
+    },
+    {
+      "total": 125,
+      "mode": "halfEven",
+      "possibleCount": 0,
+      "minPositiveDenominator": null
+    },
+    {
+      "total": 750,
+      "mode": "halfUp",
+      "possibleCount": 8,
+      "minPositiveDenominator": 51
+    },
+    {
+      "total": 750,
+      "mode": "halfEven",
+      "possibleCount": 8,
+      "minPositiveDenominator": 51
+    },
+    {
+      "total": 875,
+      "mode": "halfUp",
+      "possibleCount": 23,
+      "minPositiveDenominator": 51
+    },
+    {
+      "total": 875,
+      "mode": "halfEven",
+      "possibleCount": 23,
+      "minPositiveDenominator": 51
+    }
+  ],
+  "cohortLineageAndControls": {
+    "sharedEthics": true,
+    "sharedStart": true,
+    "latterEndAfterFormerDays": 24,
+    "validationFlowChecks": [
+      true,
+      true
+    ],
+    "postoperativePlusPreoperativeMatches": true,
+    "citedFlowChecks": [
+      true,
+      true
+    ],
+    "validationPodPct": 24.8,
+    "citedPodPct": 30.76923076923077,
+    "citedPostoperativeParticipants": 143,
+    "citedPostoperativeAssessmentTotal": 849
+  }
+}
