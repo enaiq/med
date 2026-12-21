@@ -5,6 +5,7 @@
 | 专题 | 主要事实 |
 | --- | --- |
 | [原发皮肤 T 细胞淋巴瘤](cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md) | Ⅲ期死亡区间若按普通等权 Cox Wald 口径，至少需 22 个事件；原摘要列蕈样肉芽肿 10 例死亡。 |
+| [原发性肝淋巴瘤](primary-hepatic-lymphoma-citation-and-denominator-audit/report-zh.md) | 国内综述在 NHL 栏中引用的分母与两项刊率不同，并有两处重核原文的引文对应差异。 |
 
 ## 证据边界
 
