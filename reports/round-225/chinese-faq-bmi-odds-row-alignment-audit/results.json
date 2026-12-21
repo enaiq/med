@@ -1,0 +1,154 @@
+{
+  "guangzhou": {
+    "BMI_count_totals": {
+      "independent": 69,
+      "dependent": 32
+    },
+    "BMI_omnibus": {
+      "df": 3,
+      "likelihood_ratio": {
+        "stat": 1.411096682422,
+        "p": 0.702935681084
+      },
+      "pearson": {
+        "stat": 1.263738894785,
+        "p": 0.737761106032
+      },
+      "lr_matches_print": true
+    },
+    "shifted": [
+      {
+        "computed_label": "normal_weight",
+        "reference": "underweight",
+        "values": [
+          0.925714285714,
+          0.269987639825,
+          3.174022852794,
+          0.902280868776
+        ],
+        "rounded_3dp": [
+          0.926,
+          0.27,
+          3.174,
+          0.902
+        ],
+        "publication_label_for_match": "underweight",
+        "same_previous_row": true,
+        "same_labeled_row": false
+      },
+      {
+        "computed_label": "overweight",
+        "reference": "underweight",
+        "values": [
+          0.757894736842,
+          0.192545222725,
+          2.983218300629,
+          0.691718178203
+        ],
+        "rounded_3dp": [
+          0.758,
+          0.193,
+          2.983,
+          0.692
+        ],
+        "publication_label_for_match": "normal_weight",
+        "same_previous_row": true,
+        "same_labeled_row": false
+      },
+      {
+        "computed_label": "obesity",
+        "reference": "underweight",
+        "values": [
+          0.3,
+          0.027692846738,
+          3.249936738191,
+          0.321976996832
+        ],
+        "rounded_3dp": [
+          0.3,
+          0.028,
+          3.25,
+          0.322
+        ],
+        "publication_label_for_match": "overweight",
+        "same_previous_row": true,
+        "same_labeled_row": false
+      }
+    ],
+    "match_count": 12,
+    "controls": [
+      {
+        "label": "female_vs_male",
+        "computed": [
+          1.093,
+          0.44,
+          2.719,
+          0.848
+        ],
+        "printed": [
+          1.093,
+          0.44,
+          2.719,
+          0.848
+        ],
+        "all_match": true
+      },
+      {
+        "label": "first_admission_yes_vs_no",
+        "computed": [
+          0.362,
+          0.157,
+          0.836,
+          0.017
+        ],
+        "printed": [
+          0.362,
+          0.157,
+          0.836,
+          0.017
+        ],
+        "all_match": true
+      }
+    ],
+    "all_ordered_pair_crude_ORs_3dp": [
+      0.3,
+      0.324,
+      0.396,
+      0.758,
+      0.819,
+      0.926,
+      1.08,
+      1.221,
+      1.319,
+      2.526,
+      3.086,
+      3.333
+    ],
+    "obesity_OR_matches_a_direct_pair_at_3dp": false,
+    "obesity_log_SE_bounds": {
+      "from_printed_CI_maximum": 0.039980487056,
+      "from_any_crude_category_pair_minimum": 0.42775111279
+    },
+    "obesity_tiny_interval_separate": true,
+    "ssrs_published_output": null
+  },
+  "shandong": {
+    "prevalence_pct": 8.740894901145,
+    "prevalence_matches": true,
+    "sensitivity_one_stage_possible_numerators": 0,
+    "number_matching_specificity_accuracy_lr": 1,
+    "candidates": [
+      {
+        "tp": 79,
+        "tn": 659,
+        "sensitivity_percent": 94.047619047619,
+        "sensitivity_direct_1dp": 94,
+        "sensitivity_stage_2dp": 94.05,
+        "sensitivity_stage_2_then_1dp": 94.1,
+        "specificity_percent": 75.142531356899,
+        "accuracy": 0.767950052029,
+        "lr_positive": 3.783475316732
+      }
+    ]
+  }
+}
