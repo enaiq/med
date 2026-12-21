@@ -1,0 +1,182 @@
+{
+  "schema": "adult clinical aggregate publication audit",
+  "trial": {
+    "name": "MAVORIC",
+    "registration": "NCT01728805",
+    "primary_doi": "10.1016/S1470-2045(18)30379-6",
+    "adult_threshold": "18 years; 20 in Japan",
+    "order": [
+      "mogamulizumab",
+      "vorinostat"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "role": "医院机构资讯",
+      "title": "Mogamulizumab试治皮肤T细胞淋巴瘤有效",
+      "publisher": "北京大学肿瘤医院《全球肿瘤快讯》",
+      "date": "2018-08-17",
+      "url": "https://www.bjcancer.org/Hospitals/Journals/ArticleIndex/6430",
+      "locators": {
+        "direct_attribution": "L211，Kim等与Lancet Oncol 2018-08-09在线版",
+        "randomized_treated_wording": "L216，“均有186例患者接受治疗”及同句“2例在治疗前退出”",
+        "sepsis": "L218，伏立诺他组“脓毒症(3例，3%)”",
+        "control_cells_and_pfs": "L215、L218"
+      }
+    },
+    {
+      "id": "S2",
+      "role": "作者正式原刊摘要",
+      "citation": "Kim YH et al. Lancet Oncol. 2018;19(9):1192–1204",
+      "doi": "10.1016/S1470-2045(18)30379-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30100375/",
+      "locators": {
+        "adult_and_safety_definition": "Methods，Eligibility及安全分析人群；L314、L316",
+        "counts": "Findings L317，随机人数及退出／安全分析总数",
+        "safety": "Findings L318–319，两个安全分母与任意原因严重不良事件",
+        "positive_control_pfs": "Findings L318，研究者评估全随机人群"
+      }
+    },
+    {
+      "id": "S3",
+      "role": "中国正式期刊专家共识",
+      "title": "原发性皮肤淋巴瘤诊疗中国专家共识（2026年版）",
+      "citation": "中国肿瘤临床 2026;53(11):541–556",
+      "doi": "10.12354/j.issn.1000-8179.2026.20260308",
+      "url": "https://castjournals.cast.org.cn/joweb/zgzllc/CN/1330279981869019476",
+      "locators": {
+        "sentence": "L644，“莫格利珠单抗”段末，FDA/NMPA合写范围",
+        "citation": "L95–97实际参考文献[34]为Kim等；L644 [34] 位于试验描述句，并非批准句的书目标号"
+      }
+    },
+    {
+      "id": "S4",
+      "role": "中国国家卫生健康委官方2025年版出版资料",
+      "title": "新型抗肿瘤药物临床应用指导原则（2025年版）",
+      "url": "https://www.nhc.gov.cn/yzygj/c100067/202601/460c2377aa294b55baacd339b8b19eb8/files/%E6%96%B0%E5%9E%8B%E6%8A%97%E8%82%BF%E7%98%A4%E8%8D%AF%E7%89%A9%E4%B8%B4%E5%BA%8A%E5%BA%94%E7%94%A8%E6%8C%87%E5%AF%BC%E5%8E%9F%E5%88%99%EF%BC%882025%E5%B9%B4%E7%89%88%EF%BC%89.pdf#page=327",
+      "locator": "PDF页327，五十、莫格利珠单抗，“适应证”首句",
+      "historical_scope": "既往接受过系统性治疗的复发或难治性Sézary综合征或晚期（III/IV）蕈样肉芽肿成年患者"
+    },
+    {
+      "id": "S5",
+      "role": "美国FDA原批准文件",
+      "title": "FDA Approval Package, BLA 761051Orig1s000",
+      "approval_date": "2018-08-08",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/761051Orig1s000Approv.pdf#page=1",
+      "locator": "封面，Approval Date及Indication",
+      "historical_scope": "既往至少接受一次系统治疗后的复发或难治MF或SS成年患者"
+    },
+    {
+      "id": "S6",
+      "role": "正式勘误题录",
+      "citation": "Lancet Oncol. 2018 Nov;19(11):e581. PMID 30507485",
+      "doi": "10.1016/S1470-2045(18)30772-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30507485/",
+      "locator": "勘误题名及题录；具体事项未核"
+    }
+  ],
+  "printed": {
+    "author": {
+      "randomized": [
+        186,
+        186
+      ],
+      "pre_treatment_withdrawal": [
+        2,
+        0
+      ],
+      "randomized_total": 372,
+      "safety": [
+        184,
+        186
+      ],
+      "safety_total": 370,
+      "grade_3_4_any_cause": {
+        "counts": [
+          75,
+          76
+        ],
+        "percent_print": [
+          41,
+          41
+        ]
+      },
+      "vorinostat_serious_any_cause": {
+        "sepsis": {
+          "n": 5,
+          "percent_print": 3
+        },
+        "cellulitis": {
+          "n": 6,
+          "percent_print": 3
+        },
+        "pulmonary_embolism": {
+          "n": 6,
+          "percent_print": 3
+        }
+      },
+      "investigator_assessed_itt_pfs": {
+        "medians_months": [
+          7.7,
+          3.1
+        ],
+        "hr": 0.53
+      }
+    },
+    "hospital": {
+      "called_treated": [
+        186,
+        186
+      ],
+      "pre_treatment_withdrawal_active": 2,
+      "grade_3_4_percent": [
+        41,
+        41
+      ],
+      "vorinostat_serious_sepsis": {
+        "n": 3,
+        "percent_print": 3
+      },
+      "vorinostat_adjacent_each": {
+        "n": 6,
+        "percent_print": 3
+      },
+      "pfs_medians_months": [
+        7.7,
+        3.1
+      ],
+      "pfs_hr": 0.53
+    }
+  },
+  "independent_prior_check": {
+    "branch": "review/med-audits",
+    "fixed_commit": "e689b51aa9dcf80ccd90dc2a70f85852160bc2818843c085d72e2db30ec8643a",
+    "recursive_tree_entries": 11270,
+    "truncated": false,
+    "path_patterns": [
+      "MAVORIC",
+      "01728805",
+      "mogamulizumab"
+    ],
+    "exact_path_matches": 0,
+    "read_actual": [
+      "reports/round-199/cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md",
+      "reports/round-101/hd21-hodgkin-evidence/report-zh.md",
+      "reports/round-241/alcanza-population-threshold-and-denominator-lineage/sources.md",
+      "reports/round-241/alcanza-population-threshold-and-denominator-lineage/report-zh.md",
+      "reports/round-192/keynote204-cpi-endpoint-lineage/report-zh.md",
+      "reports/round-65/ctcl-provenance/report-zh.md",
+      "reports/round-211/aethera-neuropathy-and-subsequent-endpoints/report-zh.md"
+    ],
+    "note": "R241引用同版共识的相邻ALCANZA段[33]，本包限MAVORIC以及同段后置审批语句；R65、R199为不同数据源。",
+    "public_search_terms": [
+      "MAVORIC NCT01728805",
+      "10.1016/S1470-2045(18)30379-6 correction erratum",
+      "MAVORIC vorinostat sepsis 3 5",
+      "MAVORIC 186 184 Kim 皮肤 T 细胞",
+      "MAVORIC PubPeer Blacklight Retraction Watch"
+    ],
+    "public_search_outcome": "查得试验和2018正式勘误题录，另有总组数或终点传播；在本次公开查询范围内未定位同时核对北肿该两句及共识审批措辞的既有报告。"
+  }
+}
