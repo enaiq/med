@@ -1,0 +1,37 @@
+{
+  "invariant": "Under the printed AJCC v8 pathologic adenocarcinoma stage and same-participant assumptions, stages I and II are a subset of N0 union (T1 intersection N1).",
+  "all_printed_stage_counts_sum_to_column_n": true,
+  "all_selected_margins_add_across_unmatched_subgroups": true,
+  "rows": {
+    "all": {
+      "I_plus_II_printed": 26,
+      "I_plus_II_conditional_upper": 10,
+      "I_plus_II_printed_minus_upper": 16,
+      "II_alone_printed": 24,
+      "II_alone_conditional_upper": 10,
+      "II_conditional_upper_if_stage_I_is_fixed": 8
+    },
+    "EGJ": {
+      "I_plus_II_printed": 22,
+      "I_plus_II_conditional_upper": 5,
+      "I_plus_II_printed_minus_upper": 17,
+      "II_alone_printed": 21,
+      "II_alone_conditional_upper": 5,
+      "II_conditional_upper_if_stage_I_is_fixed": 4
+    },
+    "other_esophagus": {
+      "I_plus_II_printed": 4,
+      "I_plus_II_conditional_upper": 5,
+      "I_plus_II_printed_minus_upper": -1,
+      "II_alone_printed": 3,
+      "II_alone_conditional_upper": 5,
+      "II_conditional_upper_if_stage_I_is_fixed": 4
+    }
+  },
+  "age_lower_bound_only_other_esophagus": {
+    "n": 28,
+    "mean_conservative_low_years": 64.95,
+    "population_SD_conservative_high_years": 7.75,
+    "age_conservative_low_years": 24.67981872
+  }
+}
