@@ -1,0 +1,275 @@
+{
+  "case_type": "independent domestic citation addendum; original mother covered in R102 for disease stage and primary endpoint roles",
+  "mother": "POSEIDON",
+  "trial_id": "NCT03164616",
+  "baseline": "4b8ae148b6243e52f01ea5149a080bfca72fa4b8ad5d1ca7d156c133ee22bcf1",
+  "git_tree_entries": 9952,
+  "sources": {
+    "zh1": {
+      "url": "https://www.china-oncology.com/en/article/doi/10.19401/j.cnki.1007-3639.2023.03.004/",
+      "doi": "10.19401/j.cnki.1007-3639.2023.03.004",
+      "locator": "《中国癌症杂志》2023，正式原刊公开文字索引的POSEIDON [35] 同段及参考文献HTML L240；中文直接全文后来报错，及等价停止"
+    },
+    "zh2": {
+      "url": "https://files.sciengine.com/pdfs/1000-8578/AB5752280A844986899E5B78E901DE5D.pdf#page=5",
+      "doi": "10.3971/j.issn.1000-8578.2024.24.0090",
+      "locator": "王婧怡、钟雨玲、郭麟《肿瘤防治研究》2024;51(6)，印413页表3 L187–200；正文L154及[46] L327、[47] L329"
+    },
+    "orig": {
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.22.00975",
+      "doi": "10.1200/JCO.22.00975",
+      "locator": "Johnson等JCO 41(6):1213–1227，2022-11-03上线；Methods L120、L132–134，Results L148–177；ORR L177"
+    },
+    "origAbstract": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36327426/",
+      "locator": "JCO正式摘要，随机设计及两比较的事前层级，同一论文书目"
+    },
+    "four": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2903939-4/fulltext",
+      "locator": "Annals of Oncology 2022;33:S1424–S1425，ESMO LBA59，Results与主表L228–231"
+    },
+    "five": {
+      "url": "https://www.esmoiotech.org/article/S2590018823003799/pdf#page=1",
+      "locator": "Immuno-Oncol Technol 2023;20:100693，ESMO IO LBA3，Results、ITT表L42–45"
+    },
+    "ema": {
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/imjudo-h-c-006016-ii-0001-epar-assessment-report-variation_en.pdf#page=74",
+      "locator": "EMA IMJUDO注册变更公开审查报告，表38 L3712–3755，BICR基线可测量分析；组人数整表见L2878–2881、L4450–4451"
+    },
+    "fda": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761270Orig1s000MultidisciplineR.pdf#page=121",
+      "locator": "FDA综合审评，明确p分层对象、首要和关键次要比较；FDA对 confirmed ORR 事后分析的评述L5245–5249"
+    },
+    "bj": {
+      "url": "https://www.bjcancer.org/Html/News/Articles/14135.html",
+      "locator": "北大肿瘤医院《全球肿瘤快讯》2021，L71–78按WCLC PL02.01正确保留两比较及Tremelimumab"
+    },
+    "old": {
+      "url": "https://github.com/enaiq/med/blob/4b8ae148b6243e52f01ea5149a080bfca72fa4b8ad5d1ca7d156c133ee22bcf1/reports/round-102/pacific-chemoradiation-lineage/report-zh.md",
+      "locator": "本仓R102第4点：已核同一母试验是转移性IV期，旧中文载体误列进可切除围术期pCR举例；双主要终点已列"
+    }
+  },
+  "arms": [
+    {
+      "key": "T+D+CT",
+      "n": 338
+    },
+    {
+      "key": "D+CT",
+      "n": 338
+    },
+    {
+      "key": "CT",
+      "n": 337
+    }
+  ],
+  "chinese1": {
+    "as_printed": "替雷利珠单抗（T）",
+    "reference": "[35] LBA59",
+    "os_itt_hr": 0.75,
+    "cited_arm_T": "tremelimumab"
+  },
+  "chinese2": {
+    "row_label": "ORR (%)",
+    "printed_pair": [
+      38.8,
+      24.4
+    ],
+    "pair_order": [
+      "T+D+CT",
+      "CT"
+    ],
+    "printed_primary_endpoint_slot": "PFS",
+    "interpreted_printed_reference": [
+      46,
+      47
+    ]
+  },
+  "endpoint_roles": {
+    "primary_comparison": "D+CT vs CT",
+    "primary_endpoints": [
+      "PFS",
+      "OS"
+    ],
+    "key_alpha_controlled_secondary_comparison": "T+D+CT vs CT",
+    "key_alpha_controlled_secondary_endpoints": [
+      "PFS",
+      "OS"
+    ]
+  },
+  "orr": {
+    "cutoff": "2019-07-24",
+    "assessment": "BICR baseline measurable disease",
+    "n": [
+      335,
+      332
+    ],
+    "arm_itt_n": [
+      338,
+      337
+    ],
+    "predefined_unconfirmed": {
+      "counts": [
+        155,
+        111
+      ],
+      "printed": [
+        46.3,
+        33.4
+      ]
+    },
+    "post_hoc_confirmed": {
+      "counts": [
+        130,
+        81
+      ],
+      "printed": [
+        38.8,
+        24.4
+      ]
+    }
+  },
+  "os": [
+    {
+      "cutoff": "2021-03-12",
+      "source": "orig",
+      "median": [
+        14,
+        11.7
+      ],
+      "hr": 0.77,
+      "ci": [
+        0.65,
+        0.92
+      ],
+      "p": 0.003,
+      "role": "final OS at initial publication"
+    },
+    {
+      "cutoff": "2022-03-11",
+      "source": "four",
+      "median": [
+        14,
+        11.7
+      ],
+      "hr": 0.75,
+      "ci": [
+        0.63,
+        0.88
+      ],
+      "role": "exploratory OS update near four years"
+    },
+    {
+      "cutoff": "2023-08-24",
+      "source": "five",
+      "median": [
+        14,
+        11.6
+      ],
+      "hr": 0.76,
+      "ci": [
+        0.64,
+        0.89
+      ],
+      "role": "prespecified follow-up near five years"
+    }
+  ],
+  "old_review": [
+    {
+      "path": "reports/round-150/stage-i-nsclc-consensus-table-lineage/checkmate-816-77t-confidence-addendum/report-zh.md",
+      "sha": "8d06c75bcf523d66bae30cc7510734d768ae00557ecd580244198d81011af8fe",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-150/stage-i-nsclc-consensus-table-lineage/report-zh.md",
+      "sha": "2b7e527165eab79f02bc78ca482c01139e14a679e0154f340a990f5a4b8d0843",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-170/r-alps-stage-comparator-lineage/report-zh.md",
+      "sha": "3397ca89f603ec0aca5aa0bb66d876afbb1151c9a4a878efd3e342d17a8a97c5",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-184/mariposa-brain-history-os-lineage/report-zh.md",
+      "sha": "3c0b35a4a272d3c7543219c5157c1750ee16cdcb4be889dcfadc1b49ef4fb718",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-188/lunar-nsclc-endpoint-population-lineage/report-zh.md",
+      "sha": "0523fed67504ba37bf65ff3ed1de615c6cc8cdcaad91eadcdec0b6c13e56bcee",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-192/cervical-empower-gog240-label-lineage/report-zh.md",
+      "sha": "9fb6843894c7439e7790cef28b5aaa6b3be881ff482e46c081727f760cb39f43",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-193/portc-lungart-population-and-endpoint-lineage/report-zh.md",
+      "sha": "4cddaf4c8034efa4481513fde385541132c24dd325b85949758f3bd4e6572dc0",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-196/int0139-eortc-sakk-lung-endpoint-lineage/report-zh.md",
+      "sha": "bb5a090f290f6bc0f8b0e58a78e9cda3b687c0a9d2cd093eb1012b9504e8d5f9",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-206/gemstone302-age-denominator-and-histology-cuts/report-zh.md",
+      "sha": "7c33f5487a4d6475a380e6919091bce6c2e16b242671ef16b6befa25ccded2c7",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-208/impower110-treatment-label-and-age-population/report-zh.md",
+      "sha": "4d8b312dd79e79fe86ab9cd34868fb020eb9aa119004a2a56de4d1728d8c2ae3",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-219/checkmate017-comparator-and-os-source-lineage/report-zh.md",
+      "sha": "d667619204ca6732fd0c34786c143f0e6def1d1f03bb0e176cd276eaa46a0708",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-102/pacific-chemoradiation-lineage/report-zh.md",
+      "sha": "4468d8c1a995d2ee19e6c89c868e8f2bc3ea80f269ae2b0c7a300ffeb546380d",
+      "content_check": "exact mother already present (R102): stage and primary roles only; no current two Chinese citation fields"
+    },
+    {
+      "path": "reports/round-104/brain-metastases-measurement/report-zh.md",
+      "sha": "4d4ae7ac210820a86ddae842b587b66683ffc88ceb5cd348892740827d54b6ec",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-111/adriatic-safety-pci/report-zh.md",
+      "sha": "0565dba155d505c954e7568adc6e0761ac0ba2fd135e8e38997ede1a94645b67",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-138/nsclc-adjuvant-chemotherapy-provenance/report-zh.md",
+      "sha": "087b19a812c67f2443257f358f365c6384b3d78a1618a6749fb2066f0ed09d62",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-169/himalaya-arm-survivor-lineage/report-zh.md",
+      "sha": "235f7f960d478481673064bd5d891704190767770c86be423ae4c3f5232c801d",
+      "content_check": "no exact mother or current source field among searched lines"
+    },
+    {
+      "path": "reports/round-174/checkmate9dw-endpoint-population-lineage/report-zh.md",
+      "sha": "b5f0e48c80d14665466d93a8005542242d42e6394ec9932d4a03598b0a48c799",
+      "content_check": "no exact mother or current source field among searched lines"
+    }
+  ],
+  "public_search": {
+    "date": "2026-12-21 UTC",
+    "queries": [
+      "POSEIDON 替雷利珠单抗 0.75",
+      "10.19401/j.cnki.1007-3639.2023.03.004 POSEIDON 勘误 更正",
+      "10.3971/j.issn.1000-8578.2024.24.0090 POSEIDON erratum corrigendum",
+      "POSEIDON and DOI keys on公开 PubPeer/Blacklight/Retraction Watch/Metascience Observatory indices",
+      "trial identity and initial/updated versions: NCT03164616 / 10.1200/JCO.22.00975 / LBA59 / LBA3"
+    ],
+    "known_prior": "R102 stage/design; primary study, two meetings and 2021 Beijing Cancer published correct drug; precise local-source discrepancies are the bounded check."
+  }
+}

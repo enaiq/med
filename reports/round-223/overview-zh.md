@@ -6,6 +6,7 @@
 | --- | --- |
 | [CLOCC 终点与随机组](clocc-endpoint-and-allocated-arm-audit/report-zh.md) | 国内一篇把无进展生存列为无病生存；另一篇把可选切除写进联合组名称。 |
 | [香港中文版 DEX 统计与出处](chinese-dex-regression-units-and-source-audit/report-zh.md) | 成人原刊表3列出标准误−0.35；另核两列的单位条件和真实书目。 |
+| [POSEIDON 独立国内引文补证](poseidon-independent-citation-addendum/report-zh.md) | 一篇国内原刊将比较臂T写作替雷利珠单抗，所引为tremelimumab；另一刊的ORR为事后确认口径。 |
 
 ## 证据边界
 
