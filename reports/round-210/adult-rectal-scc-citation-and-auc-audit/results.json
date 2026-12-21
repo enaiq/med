@@ -1,0 +1,155 @@
+{
+  "auc_rows": [
+    {
+      "absolute_point_midpoint_distance": 0.0005,
+      "interval_midpoint": 0.7925,
+      "lower": 0.755,
+      "minimum_absolute_midpoint_gap_with_rounding": 0.0,
+      "minimum_absolute_two_side_distance_gap_with_rounding": 0.0,
+      "model": "XGBoost",
+      "point": 0.792,
+      "point_to_lower": 0.037,
+      "split": "training",
+      "upper": 0.83,
+      "upper_to_point": 0.038
+    },
+    {
+      "absolute_point_midpoint_distance": 0.0005,
+      "interval_midpoint": 0.7925,
+      "lower": 0.754,
+      "minimum_absolute_midpoint_gap_with_rounding": 0.0,
+      "minimum_absolute_two_side_distance_gap_with_rounding": 0.0,
+      "model": "random_forest",
+      "point": 0.792,
+      "point_to_lower": 0.038,
+      "split": "training",
+      "upper": 0.831,
+      "upper_to_point": 0.039
+    },
+    {
+      "absolute_point_midpoint_distance": 0.0,
+      "interval_midpoint": 0.757,
+      "lower": 0.717,
+      "minimum_absolute_midpoint_gap_with_rounding": 0.0,
+      "minimum_absolute_two_side_distance_gap_with_rounding": 0.0,
+      "model": "SVM",
+      "point": 0.757,
+      "point_to_lower": 0.04,
+      "split": "training",
+      "upper": 0.797,
+      "upper_to_point": 0.04
+    },
+    {
+      "absolute_point_midpoint_distance": 0.0005,
+      "interval_midpoint": 0.7265,
+      "lower": 0.685,
+      "minimum_absolute_midpoint_gap_with_rounding": 0.0,
+      "minimum_absolute_two_side_distance_gap_with_rounding": 0.0,
+      "model": "KNN",
+      "point": 0.727,
+      "point_to_lower": 0.042,
+      "split": "training",
+      "upper": 0.768,
+      "upper_to_point": 0.041
+    },
+    {
+      "absolute_point_midpoint_distance": 0.0,
+      "interval_midpoint": 0.758,
+      "lower": 0.696,
+      "minimum_absolute_midpoint_gap_with_rounding": 0.0,
+      "minimum_absolute_two_side_distance_gap_with_rounding": 0.0,
+      "model": "XGBoost",
+      "point": 0.758,
+      "point_to_lower": 0.062,
+      "split": "validation",
+      "upper": 0.82,
+      "upper_to_point": 0.062
+    },
+    {
+      "absolute_point_midpoint_distance": 0.0005,
+      "interval_midpoint": 0.7495,
+      "lower": 0.688,
+      "minimum_absolute_midpoint_gap_with_rounding": 0.0,
+      "minimum_absolute_two_side_distance_gap_with_rounding": 0.0,
+      "model": "random_forest",
+      "point": 0.75,
+      "point_to_lower": 0.062,
+      "split": "validation",
+      "upper": 0.811,
+      "upper_to_point": 0.061
+    },
+    {
+      "absolute_point_midpoint_distance": 0.001,
+      "interval_midpoint": 0.706,
+      "lower": 0.64,
+      "minimum_absolute_midpoint_gap_with_rounding": 0.0,
+      "minimum_absolute_two_side_distance_gap_with_rounding": 0.0,
+      "model": "SVM",
+      "point": 0.707,
+      "point_to_lower": 0.067,
+      "split": "validation",
+      "upper": 0.772,
+      "upper_to_point": 0.065
+    },
+    {
+      "absolute_point_midpoint_distance": 0.0455,
+      "interval_midpoint": 0.7625,
+      "lower": 0.652,
+      "minimum_absolute_midpoint_gap_with_rounding": 0.0445,
+      "minimum_absolute_two_side_distance_gap_with_rounding": 0.089,
+      "model": "KNN",
+      "point": 0.717,
+      "point_to_lower": 0.065,
+      "split": "validation",
+      "upper": 0.873,
+      "upper_to_point": 0.156
+    }
+  ],
+  "constituency_labels_for_48_9_percent": [
+    {
+      "disease_label": "rectal SCC",
+      "percent": 48.9,
+      "source": "Huang and Lin 2025, Discussion [16]"
+    },
+    {
+      "disease_label": "rectal SCC",
+      "percent": 48.9,
+      "source": "Astaras et al. 2021, Outcomes [4]"
+    },
+    {
+      "diagnostic_window_reported_by_this_citation": [
+        1991,
+        2000
+      ],
+      "disease_label": "colorectal SCC",
+      "percent": 48.9,
+      "source": "Shi et al. 2018, Discussion [7]"
+    }
+  ],
+  "maximum_point_display_by_split": {
+    "training": [
+      "XGBoost",
+      "random_forest"
+    ],
+    "validation": [
+      "XGBoost"
+    ]
+  },
+  "published_wuhan_study": {
+    "analyzed": 833,
+    "lower_age_years": 20,
+    "own_published_five_year_survival_percent": 63.01,
+    "published_topography_token": "C20.9",
+    "same_sentence_morphology_tokens": [
+      "8052",
+      "8070-8076",
+      "8083",
+      "8084"
+    ],
+    "screened": 2322,
+    "training": 584,
+    "training_percent": 70.108043217,
+    "validation": 249,
+    "validation_percent": 29.891956783
+  }
+}

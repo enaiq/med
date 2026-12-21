@@ -1,0 +1,166 @@
+{
+  "location_table": {
+    "total_people_and_target_lesions": 56,
+    "sum_counts": 56,
+    "sum_reference_negatives": 29,
+    "sum_reference_positives": 27,
+    "sum_printed_total_pct": 140.1,
+    "sum_full_cohort_individually_rounded_pct": 99.9,
+    "common_denominator_for_inconsistent_totals": [
+      27
+    ],
+    "rows": [
+      {
+        "site": "枕叶",
+        "total_n": 11,
+        "printed_total_pct": "19.6",
+        "arms_counts_close": true,
+        "within_rn_matches_29": true,
+        "within_recurrence_matches_27": true,
+        "full_cohort_pct_nearest": "19.6",
+        "recurrence_denominator_pct_nearest": "40.7",
+        "all_total_denominator_matches_up_to_56": [
+          56
+        ]
+      },
+      {
+        "site": "顶叶",
+        "total_n": 12,
+        "printed_total_pct": "21.4",
+        "arms_counts_close": true,
+        "within_rn_matches_29": true,
+        "within_recurrence_matches_27": true,
+        "full_cohort_pct_nearest": "21.4",
+        "recurrence_denominator_pct_nearest": "44.4",
+        "all_total_denominator_matches_up_to_56": [
+          56
+        ]
+      },
+      {
+        "site": "额叶",
+        "total_n": 12,
+        "printed_total_pct": "21.4",
+        "arms_counts_close": true,
+        "within_rn_matches_29": true,
+        "within_recurrence_matches_27": true,
+        "full_cohort_pct_nearest": "21.4",
+        "recurrence_denominator_pct_nearest": "44.4",
+        "all_total_denominator_matches_up_to_56": [
+          56
+        ]
+      },
+      {
+        "site": "颞叶",
+        "total_n": 5,
+        "printed_total_pct": "18.5",
+        "arms_counts_close": true,
+        "within_rn_matches_29": true,
+        "within_recurrence_matches_27": true,
+        "full_cohort_pct_nearest": "8.9",
+        "recurrence_denominator_pct_nearest": "18.5",
+        "all_total_denominator_matches_up_to_56": [
+          27
+        ]
+      },
+      {
+        "site": "小脑",
+        "total_n": 10,
+        "printed_total_pct": "37.0",
+        "arms_counts_close": true,
+        "within_rn_matches_29": true,
+        "within_recurrence_matches_27": true,
+        "full_cohort_pct_nearest": "17.9",
+        "recurrence_denominator_pct_nearest": "37.0",
+        "all_total_denominator_matches_up_to_56": [
+          27
+        ]
+      },
+      {
+        "site": "脑干",
+        "total_n": 2,
+        "printed_total_pct": "7.4",
+        "arms_counts_close": true,
+        "within_rn_matches_29": true,
+        "within_recurrence_matches_27": true,
+        "full_cohort_pct_nearest": "3.6",
+        "recurrence_denominator_pct_nearest": "7.4",
+        "all_total_denominator_matches_up_to_56": [
+          27
+        ]
+      },
+      {
+        "site": "基底节",
+        "total_n": 4,
+        "printed_total_pct": "14.8",
+        "arms_counts_close": true,
+        "within_rn_matches_29": true,
+        "within_recurrence_matches_27": true,
+        "full_cohort_pct_nearest": "7.1",
+        "recurrence_denominator_pct_nearest": "14.8",
+        "all_total_denominator_matches_up_to_56": [
+          27
+        ]
+      }
+    ]
+  },
+  "reference_roles": {
+    "histology": 13,
+    "other_clinical_imaging": 43
+  },
+  "wang_work_points": [
+    {
+      "model": "T1差值",
+      "matches_all_printed_fields_with_allowed_display_modes": [
+        {
+          "tp": 22,
+          "fn": 5,
+          "tn": 28,
+          "fp": 1,
+          "sensitivity_pct": 81.48148148148148,
+          "specificity_pct": 96.55172413793103,
+          "accuracy_pct": 89.28571428571429,
+          "positive_likelihood_ratio": 23.62962962962963,
+          "sensitivity_display_modes": [
+            "nearest_half_up"
+          ],
+          "specificity_display_modes": [
+            "truncated"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "相对脑血容量 rCBV",
+      "matches_all_printed_fields_with_allowed_display_modes": [
+        {
+          "tp": 23,
+          "fn": 4,
+          "tn": 28,
+          "fp": 1,
+          "sensitivity_pct": 85.18518518518519,
+          "specificity_pct": 96.55172413793103,
+          "accuracy_pct": 91.07142857142857,
+          "positive_likelihood_ratio": 24.703703703703702,
+          "sensitivity_display_modes": [
+            "truncated"
+          ],
+          "specificity_display_modes": [
+            "truncated"
+          ]
+        }
+      ]
+    }
+  ],
+  "hypothetical_sawlani_citation_using_only_wang_denominators": [
+    {
+      "tp": 26,
+      "fn": 1,
+      "tn": 25,
+      "fp": 4,
+      "sensitivity_pct": 96.29629629629629,
+      "specificity_pct": 86.20689655172414,
+      "accuracy_pct": 91.07142857142857,
+      "positive_likelihood_ratio": 6.981481481481482
+    }
+  ]
+}
