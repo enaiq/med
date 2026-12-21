@@ -1,0 +1,75 @@
+{
+  "n": {
+    "bvFTD": 22,
+    "AD": 26,
+    "controls": 30
+  },
+  "aucPrecision": 3,
+  "bvFTD_vs_controls": {
+    "abstract": 0.989,
+    "results": 0.989,
+    "table": 0.986,
+    "ci": [
+      0.905,
+      1
+    ],
+    "cutoff": 21.4
+  },
+  "bvFTD_vs_AD": {
+    "abstract": 0.899,
+    "results": 0.899,
+    "table": 0.899,
+    "ci": [
+      0.777,
+      0.967
+    ],
+    "cutoff": 18.9
+  },
+  "diagnosticRows": [
+    {
+      "label": "mini-SEA / controls",
+      "negative": "controls",
+      "sensitivity": 0.955,
+      "specificity": 0.933
+    },
+    {
+      "label": "mini-SEA / AD",
+      "negative": "AD",
+      "sensitivity": 0.818,
+      "specificity": 0.962
+    },
+    {
+      "label": "FPT / controls",
+      "negative": "controls",
+      "sensitivity": 0.864,
+      "specificity": 0.9
+    },
+    {
+      "label": "FPT / AD",
+      "negative": "AD",
+      "sensitivity": 0.864,
+      "specificity": 0.846
+    },
+    {
+      "label": "FERT / controls",
+      "negative": "controls",
+      "sensitivity": 0.909,
+      "specificity": 0.9
+    },
+    {
+      "label": "FERT / AD",
+      "negative": "AD",
+      "sensitivity": 0.773,
+      "specificity": 0.692
+    }
+  ],
+  "rankComparisons": {
+    "absoluteZ": {
+      "bvFTD_vs_AD": 3.737,
+      "bvFTD_vs_controls": 6.85,
+      "AD_vs_controls": 3.136
+    },
+    "overallH": 46.94,
+    "precision": 3
+  }
+}
