@@ -1,0 +1,169 @@
+{
+  "ji": {
+    "enrolment_age_source": "aged over 18 years",
+    "allocated_after_pooling": true,
+    "train": {
+      "ptma": 43,
+      "lp": 97
+    },
+    "validation": {
+      "ptma": 18,
+      "lp": 41
+    },
+    "sites": [
+      {
+        "site": 1,
+        "train_ptma": 38,
+        "train_lp": 19,
+        "validation_ptma": 17,
+        "validation_lp": 7
+      },
+      {
+        "site": 2,
+        "train_ptma": 5,
+        "train_lp": 16,
+        "validation_ptma": 1,
+        "validation_lp": 10
+      },
+      {
+        "site": 3,
+        "train_ptma": 0,
+        "train_lp": 62,
+        "validation_ptma": 0,
+        "validation_lp": 24
+      }
+    ],
+    "metrics_table3": [
+      {
+        "model": "clinical",
+        "split": "train",
+        "accuracy": "73.57",
+        "sensitivity": "90.70",
+        "specificity": "65.98",
+        "auc": "0.85"
+      },
+      {
+        "model": "clinical",
+        "split": "validation",
+        "accuracy": "64.41",
+        "sensitivity": "72.22",
+        "specificity": "60.98",
+        "auc": "0.78"
+      },
+      {
+        "model": "radiomics",
+        "split": "train",
+        "accuracy": "84.29",
+        "sensitivity": "83.72",
+        "specificity": "84.54",
+        "auc": "0.90"
+      },
+      {
+        "model": "radiomics",
+        "split": "validation",
+        "accuracy": "77.97",
+        "sensitivity": "88.89",
+        "specificity": "73.17",
+        "auc": "0.88"
+      },
+      {
+        "model": "nomogram",
+        "split": "train",
+        "accuracy": "87.86",
+        "sensitivity": "90.70",
+        "specificity": "86.60",
+        "auc": "0.94"
+      },
+      {
+        "model": "nomogram",
+        "split": "validation",
+        "accuracy": "77.97",
+        "sensitivity": "59.26",
+        "specificity": "93.75",
+        "auc": "0.91",
+        "auc_interval": [
+          "0.84",
+          "0.99"
+        ]
+      }
+    ]
+  },
+  "xiang": {
+    "pneumonic_type_adenocarcinoma_n": 71,
+    "inflammatory_n": 70,
+    "mucinous_pathology_n": 2,
+    "age_range_adenocarcinoma": [
+      43,
+      83
+    ],
+    "age_range_inflammatory": [
+      37,
+      86
+    ],
+    "global_diagnostic_metrics": {
+      "accuracy": "95.7",
+      "sensitivity": "97.2",
+      "specificity": "94.3",
+      "auc": "0.989"
+    },
+    "same_or_body_p": "<0.001",
+    "wald_rows": [
+      {
+        "feature": "呼吸道症状",
+        "b": -2.15,
+        "se": 1.054,
+        "table_wald": 4.16,
+        "table_p": "0.041",
+        "or": "0.117"
+      },
+      {
+        "feature": "不规则支气管征",
+        "b": 2.769,
+        "se": 0.958,
+        "table_wald": 8.347,
+        "table_p": "0.004",
+        "or": "15.946"
+      },
+      {
+        "feature": "磨玻璃成分",
+        "b": 2.515,
+        "se": 1.029,
+        "table_wald": 5.979,
+        "table_p": "0.014",
+        "or": "12.369"
+      },
+      {
+        "feature": "坏死",
+        "b": -2.55,
+        "se": 0.968,
+        "table_wald": 6.937,
+        "table_p": "0.008",
+        "or": "0.078"
+      },
+      {
+        "feature": "邻近支气管壁增厚",
+        "b": -4.086,
+        "se": 1.819,
+        "table_wald": 5.048,
+        "table_p": "0.025",
+        "or": "0.017"
+      },
+      {
+        "feature": "胸膜牵拉",
+        "b": 2.396,
+        "se": 0.96,
+        "table_wald": 6.231,
+        "table_p": "0.013",
+        "or": "10.982"
+      },
+      {
+        "feature": "邻近胸膜增厚",
+        "b": -2.605,
+        "se": 0.981,
+        "table_wald": 7.05,
+        "table_p": "0.008",
+        "or": "0.074"
+      }
+    ]
+  }
+}

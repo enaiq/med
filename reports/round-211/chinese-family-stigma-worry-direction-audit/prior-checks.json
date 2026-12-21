@@ -1,0 +1,85 @@
+{
+  "checked_at_utc": "2026-12-21T04:31:02Z",
+  "repository": {
+    "name": "enaiq/med",
+    "review_branch": "review/med-audits",
+    "fixed_commit": "104430cf0c34f168636881d370ea66e011370762cbb0ad0b7ed1bf830d8be409",
+    "tree_count": 9474,
+    "tree_truncated": false,
+    "exact_path_query": "15333175221112143|35836409|10581137|1f32594|20921880|family.stigma|fs.?ads|jans\\.44\\.723|1930480|痴呆担忧|失智担忧",
+    "exact_path_hits": [],
+    "full_neighbor_reports_checked": [
+      "reports/round-102/isupport-caregiver-trial-and-citations/report-zh.md",
+      "reports/round-105/reach-ii-caregiver-outcomes/report-zh.md",
+      "reports/round-190/chinese-cags-population-scale-lineage/report-zh.md",
+      "reports/round-191/chinese-pac-scale-and-logistic-audit/report-zh.md",
+      "reports/round-192/chinese-fcti-mediation-and-slope-audit/report-zh.md",
+      "reports/round-193/chinese-efcd-cohort-and-version-audit/report-zh.md",
+      "reports/round-194/chinese-sdm-q-c-discriminant-and-score-grid/report-zh.md",
+      "reports/round-195/chinese-carerqol-factor-priority-and-score-range/report-zh.md",
+      "reports/round-196/chinese-family-care-needs-cvi-and-partition-audit/report-zh.md",
+      "reports/round-197/chinese-scsq-and-social-support-table-audit/report-zh.md",
+      "reports/round-198/chinese-cra-retest-citation-and-score-grid/report-zh.md",
+      "reports/round-199/chinese-fras-c-tabular-and-mediation-audit/report-zh.md",
+      "reports/round-200/chinese-eheals-model-fit-and-domestic-citation/report-zh.md",
+      "reports/round-201/chinese-fads-profile-entropy-and-score-audit/report-zh.md",
+      "reports/round-202/chinese-ass-correlation-and-mediation-audit/report-zh.md",
+      "reports/round-203/chinese-dkas-fit-and-sample-flow-audit/report-zh.md",
+      "reports/round-204/dkat2-standardized-coefficient-audit/report-zh.md",
+      "reports/round-205/chinese-das-bilingual-reliability-audit/report-zh.md",
+      "reports/round-206/chinese-pcat-reliability-and-retest-audit/report-zh.md",
+      "reports/round-207/chinese-scids-test-and-regression-audit/report-zh.md",
+      "reports/round-208/chinese-adq-eligibility-and-mediation-audit/report-zh.md",
+      "reports/round-209/chinese-adcq-binary-domain-and-correlation-audit/report-zh.md",
+      "reports/round-210/chinese-pcqs-icc-and-score-origin-audit/report-zh.md",
+      "reports/round-175/chinese-adlq-version-and-falls-tabulation/report-zh.md",
+      "reports/round-179/chinese-qualidem-domain-alpha-bounds/report-zh.md",
+      "reports/round-180/chinese-qualid-direction-and-expert-grid/report-zh.md",
+      "reports/round-181/chinese-paic15-rater-label-and-kappa/report-zh.md",
+      "reports/round-182/chinese-cmai-content-validity-and-version-chain/report-zh.md",
+      "reports/round-183/chinese-behave-ad-integer-total-and-citations/report-zh.md",
+      "reports/round-184/chinese-abs-bartlett-kmo-evidence/report-zh.md",
+      "reports/round-185/chinese-rmbpc-paired-prevalence-and-evidence-chain/report-zh.md",
+      "reports/round-186/chinese-cafu-fit-and-alpha-lineage/report-zh.md",
+      "reports/round-187/chinese-cgq-mediation-model-fit/report-zh.md",
+      "reports/round-188/chinese-csms-thresholds-and-factor-audit/report-zh.md",
+      "reports/round-189/chinese-cps-cfa-and-sample-lineage/report-zh.md"
+    ]
+  },
+  "boundaries": [
+    "R202 专查另一22项 ASS 的共同加性相关及中介表；其 Chang 原文背景提及 FS‑ADS，属于已知量表对照，非本案刘氏问卷、表1/2/4或下游表3。",
+    "R201 是 FADS 患病恐惧工具，R205 是20项 DAS，R203 DKAS、R208 ADQ、R209 ADCQ、R210 PCQ‑S为其他构念或版本。"
+  ],
+  "public_index_checks": [
+    {
+      "targets": "刘原刊及 Werner 原验精确 DOI",
+      "queries": [
+        "\"10.1177/15333175221112143\" PubPeer correction corrigendum erratum retraction",
+        "\"10.1097/WAD.0b013e3181f32594\" PubPeer Blacklight correction corrigendum erratum",
+        "\"15333175221112143\" correction OR erratum OR corrigendum OR errata OR Retraction（SAGE/PubMed/Crossref域）"
+      ],
+      "finding": "可见原文、PubMed书目和正常引用；返回记录未见针对该刊表1/2或表4方向的勘误、撤稿或同项讨论。"
+    },
+    {
+      "targets": "Blacklight / Metascience Observatory / PubPeer / Retraction Watch / Evidence Guide 的公开可索引信息",
+      "queries": [
+        "\"10.1177/15333175221112143\" Blacklight Metascience Observatory Retraction Watch",
+        "\"15333175221112143\" OR \"The Influence of Dementia Beliefs and Knowledge\"（PubPeer域）",
+        "\"15333175221112143\" OR \"FS-ADS\"（常用公开域关键词检索）",
+        "\"10.1177/15333175221112143\" \"5.53\" \"lower\" error PSM",
+        "\"15333175221112143\" \"5.53\" \"1.76\" matched direction inconsistencies"
+      ],
+      "finding": "返回公开索引中未见同一具体复算；不等于访问私有、非索引或全量数据库，不构成首次发现声明。"
+    },
+    {
+      "targets": "正式可见下游使用",
+      "queries": [
+        "\"10.5630/jans.44.723\" \"Liu\" dementia worry China 21112143",
+        "\"15333175221112143\" \"dementia worry\" citations rural China dementia Chinese",
+        "阿尔茨海默病 家庭污名 量表 Werner 国内"
+      ],
+      "finding": "确认F表3/条目[59]及J引言/书目直接引用；两个具体位置分别作为知识/素养与文化背景依据。"
+    }
+  ],
+  "excluded": "DPSS 的 Taylor & Francis 页面标 Get Access；该正文及等价未取。非正式稿、已冻结和受限来源不入包。"
+}

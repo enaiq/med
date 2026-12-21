@@ -1,0 +1,235 @@
+{
+  "ji_table_3_integer_audit": [
+    {
+      "model": "clinical",
+      "split": "train",
+      "ordinary_matches_nominal": [
+        {
+          "tp": 39,
+          "fn": 4,
+          "tn": 64,
+          "fp": 33,
+          "positive_denominator": 43,
+          "negative_denominator": 97
+        }
+      ]
+    },
+    {
+      "model": "clinical",
+      "split": "validation",
+      "ordinary_matches_nominal": [
+        {
+          "tp": 13,
+          "fn": 5,
+          "tn": 25,
+          "fp": 16,
+          "positive_denominator": 18,
+          "negative_denominator": 41
+        }
+      ]
+    },
+    {
+      "model": "radiomics",
+      "split": "train",
+      "ordinary_matches_nominal": [
+        {
+          "tp": 36,
+          "fn": 7,
+          "tn": 82,
+          "fp": 15,
+          "positive_denominator": 43,
+          "negative_denominator": 97
+        }
+      ]
+    },
+    {
+      "model": "radiomics",
+      "split": "validation",
+      "ordinary_matches_nominal": [
+        {
+          "tp": 16,
+          "fn": 2,
+          "tn": 30,
+          "fp": 11,
+          "positive_denominator": 18,
+          "negative_denominator": 41
+        }
+      ]
+    },
+    {
+      "model": "nomogram",
+      "split": "train",
+      "ordinary_matches_nominal": [
+        {
+          "tp": 39,
+          "fn": 4,
+          "tn": 84,
+          "fp": 13,
+          "positive_denominator": 43,
+          "negative_denominator": 97
+        }
+      ]
+    },
+    {
+      "model": "nomogram",
+      "split": "validation",
+      "ordinary_matches_nominal": [],
+      "ordinary_matches_with_classes_swapped": [],
+      "all_splits_with_same_total": [
+        {
+          "tp": 16,
+          "fn": 11,
+          "tn": 30,
+          "fp": 2,
+          "positive_denominator": 27,
+          "negative_denominator": 32
+        }
+      ],
+      "sensitivity_first_compatible_fraction": {
+        "numerator": 16,
+        "denominator": 27
+      },
+      "sensitivity_fit_after_restricting_positive_subgroup": []
+    }
+  ],
+  "ji_site_proxy": {
+    "site_prevalence_from_training": {
+      "1": "2/3",
+      "2": "5/21",
+      "3": "0"
+    },
+    "train": {
+      "wins": 3274,
+      "ties": 802,
+      "losses": 95,
+      "pairs": 4171,
+      "auc_exact": "3675/4171",
+      "auc": 0.8810836729801007
+    },
+    "validation": {
+      "wins": 602,
+      "ties": 129,
+      "losses": 7,
+      "pairs": 738,
+      "auc_exact": "1333/1476",
+      "auc": 0.9031165311653117
+    }
+  },
+  "xiang_wald": [
+    {
+      "feature": "呼吸道症状",
+      "printed_or": "0.117",
+      "printed_table_p": "0.041",
+      "wald_from_rounded_b_se": 4.160980668205336,
+      "p_from_rounded_b_se": 0.041365447644647516,
+      "p_from_table_wald": 0.04138940400914931,
+      "p_from_table_wald_displayed": "0.041",
+      "verified_p_precision": true,
+      "p_range_allowing_3_decimal_b_se": [
+        0.041221917573564096,
+        0.04150926402809195
+      ],
+      "p_rounding_window_intersects": true
+    },
+    {
+      "feature": "不规则支气管征",
+      "printed_or": "15.946",
+      "printed_table_p": "0.004",
+      "wald_from_rounded_b_se": 8.354392850449573,
+      "p_from_rounded_b_se": 0.003847560082557931,
+      "p_from_table_wald": 0.0038632467347396787,
+      "p_from_table_wald_displayed": "0.004",
+      "verified_p_precision": true,
+      "p_range_allowing_3_decimal_b_se": [
+        0.0038227654853870145,
+        0.003872474603854087
+      ],
+      "p_rounding_window_intersects": true
+    },
+    {
+      "feature": "磨玻璃成分",
+      "printed_or": "12.369",
+      "printed_table_p": "0.014",
+      "wald_from_rounded_b_se": 5.9737250446478765,
+      "p_from_rounded_b_se": 0.014520575525927141,
+      "p_from_table_wald": 0.014477208470705882,
+      "p_from_table_wald_displayed": "0.014",
+      "verified_p_precision": true,
+      "p_range_allowing_3_decimal_b_se": [
+        0.014453321596021008,
+        0.014588039513643085
+      ],
+      "p_rounding_window_intersects": true
+    },
+    {
+      "feature": "坏死",
+      "printed_or": "0.078",
+      "printed_table_p": "0.008",
+      "wald_from_rounded_b_se": 6.939523427361519,
+      "p_from_rounded_b_se": 0.008431157354238843,
+      "p_from_table_wald": 0.008443060210405019,
+      "p_from_table_wald_displayed": "0.008",
+      "verified_p_precision": true,
+      "p_range_allowing_3_decimal_b_se": [
+        0.00838463014429943,
+        0.00847786693961507
+      ],
+      "p_rounding_window_intersects": true
+    },
+    {
+      "feature": "邻近支气管壁增厚",
+      "printed_or": "0.017",
+      "printed_table_p": "0.025",
+      "wald_from_rounded_b_se": 5.045815034691234,
+      "p_from_rounded_b_se": 0.024685491813511314,
+      "p_from_table_wald": 0.024654380386728493,
+      "p_from_table_wald_displayed": "0.025",
+      "verified_p_precision": true,
+      "p_range_allowing_3_decimal_b_se": [
+        0.02462841446502224,
+        0.024742652251355586
+      ],
+      "p_rounding_window_intersects": true
+    },
+    {
+      "feature": "胸膜牵拉",
+      "printed_or": "10.982",
+      "printed_table_p": "0.013",
+      "wald_from_rounded_b_se": 6.229184027777777,
+      "p_from_rounded_b_se": 0.012566162821774701,
+      "p_from_table_wald": 0.01255328255774444,
+      "p_from_table_wald_displayed": "0.013",
+      "verified_p_precision": true,
+      "p_range_allowing_3_decimal_b_se": [
+        0.012501778737533527,
+        0.012630772813913895
+      ],
+      "p_rounding_window_intersects": true
+    },
+    {
+      "feature": "邻近胸膜增厚",
+      "printed_or": "0.074",
+      "printed_table_p": "0.008",
+      "wald_from_rounded_b_se": 7.051433921366306,
+      "p_from_rounded_b_se": 0.007920182423300828,
+      "p_from_table_wald": 0.007926525135988025,
+      "p_from_table_wald_displayed": "0.008",
+      "verified_p_precision": true,
+      "p_range_allowing_3_decimal_b_se": [
+        0.00787651780730617,
+        0.007964018894539423
+      ],
+      "p_rounding_window_intersects": true
+    }
+  ],
+  "xiang_diagnostic_control": [
+    {
+      "tp": 69,
+      "fn": 2,
+      "tn": 66,
+      "fp": 4,
+      "positive_denominator": 71,
+      "negative_denominator": 70
+    }
+  ]
+}

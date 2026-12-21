@@ -1,0 +1,259 @@
+{
+  "matched": [
+    {
+      "method": "一对一",
+      "axis": "beliefs",
+      "printedDifference": 5.7,
+      "differenceRoundingEnvelope": [
+        5.69,
+        5.71
+      ],
+      "reportedATT": 5.7,
+      "jointRoundingPossible": true,
+      "allUnderlyingDifferencesPositive": true
+    },
+    {
+      "method": "一对一",
+      "axis": "knowledge",
+      "printedDifference": 2.8,
+      "differenceRoundingEnvelope": [
+        2.79,
+        2.81
+      ],
+      "reportedATT": 2.8,
+      "jointRoundingPossible": true,
+      "allUnderlyingDifferencesPositive": true
+    },
+    {
+      "method": "k近邻",
+      "axis": "beliefs",
+      "printedDifference": 5.53,
+      "differenceRoundingEnvelope": [
+        5.52,
+        5.54
+      ],
+      "reportedATT": 5.53,
+      "jointRoundingPossible": true,
+      "allUnderlyingDifferencesPositive": true
+    },
+    {
+      "method": "k近邻",
+      "axis": "knowledge",
+      "printedDifference": 1.75,
+      "differenceRoundingEnvelope": [
+        1.74,
+        1.76
+      ],
+      "reportedATT": 1.76,
+      "jointRoundingPossible": true,
+      "allUnderlyingDifferencesPositive": true
+    },
+    {
+      "method": "核匹配",
+      "axis": "beliefs",
+      "printedDifference": 5.92,
+      "differenceRoundingEnvelope": [
+        5.91,
+        5.93
+      ],
+      "reportedATT": 5.92,
+      "jointRoundingPossible": true,
+      "allUnderlyingDifferencesPositive": true
+    },
+    {
+      "method": "核匹配",
+      "axis": "knowledge",
+      "printedDifference": 2.53,
+      "differenceRoundingEnvelope": [
+        2.52,
+        2.54
+      ],
+      "reportedATT": 2.53,
+      "jointRoundingPossible": true,
+      "allUnderlyingDifferencesPositive": true
+    },
+    {
+      "method": "局部线性",
+      "axis": "beliefs",
+      "printedDifference": 5.98,
+      "differenceRoundingEnvelope": [
+        5.97,
+        5.99
+      ],
+      "reportedATT": 5.98,
+      "jointRoundingPossible": true,
+      "allUnderlyingDifferencesPositive": true
+    },
+    {
+      "method": "局部线性",
+      "axis": "knowledge",
+      "printedDifference": 2.19,
+      "differenceRoundingEnvelope": [
+        2.18,
+        2.2
+      ],
+      "reportedATT": 2.19,
+      "jointRoundingPossible": true,
+      "allUnderlyingDifferencesPositive": true
+    }
+  ],
+  "conditional": {
+    "localLinearKnowledgePrintedStars": 1,
+    "localLinearKnowledgeRoundedTUpper": 1.915,
+    "ordinaryTwoSidedPInfimum": 0.0554925,
+    "nearestKnowledgePrintedStars": 0
+  },
+  "se": [
+    {
+      "model": 1,
+      "name": "中专或高中学历",
+      "negativeSignedValueUnderSELabel": true,
+      "ordinaryAbsTUpperIfLiteralSE": null
+    },
+    {
+      "model": 1,
+      "name": "已婚",
+      "negativeSignedValueUnderSELabel": true,
+      "ordinaryAbsTUpperIfLiteralSE": null
+    },
+    {
+      "model": 2,
+      "name": "痴呆信念",
+      "negativeSignedValueUnderSELabel": false,
+      "ordinaryAbsTUpperIfLiteralSE": 0.05554081
+    },
+    {
+      "model": 3,
+      "name": "痴呆知识",
+      "negativeSignedValueUnderSELabel": false,
+      "ordinaryAbsTUpperIfLiteralSE": 0.1707804
+    }
+  ],
+  "demographics": [
+    {
+      "name": "婚姻",
+      "observedCountSum": 577,
+      "rows": [
+        {
+          "name": "已婚",
+          "n": 530,
+          "pct": "93.31",
+          "ordinaryShareAtCountSum": 91.85,
+          "agreesAtCountSum": false,
+          "compatibleDenominatorsWithinFullSample": [
+            568
+          ]
+        },
+        {
+          "name": "未婚",
+          "n": 47,
+          "pct": "6.69",
+          "ordinaryShareAtCountSum": 8.15,
+          "agreesAtCountSum": false,
+          "compatibleDenominatorsWithinFullSample": []
+        }
+      ]
+    },
+    {
+      "name": "年龄组",
+      "observedCountSum": 569,
+      "rows": [
+        {
+          "name": "<45",
+          "n": 312,
+          "pct": "54.83",
+          "ordinaryShareAtCountSum": 54.83,
+          "agreesAtCountSum": true,
+          "compatibleDenominatorsWithinFullSample": [
+            569
+          ]
+        },
+        {
+          "name": "45–64",
+          "n": 248,
+          "pct": "43.59",
+          "ordinaryShareAtCountSum": 43.59,
+          "agreesAtCountSum": true,
+          "compatibleDenominatorsWithinFullSample": [
+            569
+          ]
+        },
+        {
+          "name": "≥65",
+          "n": 9,
+          "pct": "1.58",
+          "ordinaryShareAtCountSum": 1.58,
+          "agreesAtCountSum": true,
+          "compatibleDenominatorsWithinFullSample": [
+            568,
+            569,
+            570,
+            571
+          ]
+        }
+      ]
+    },
+    {
+      "name": "性别",
+      "observedCountSum": 577,
+      "rows": [
+        {
+          "name": "男性",
+          "n": 389,
+          "pct": "67.42",
+          "ordinaryShareAtCountSum": 67.42,
+          "agreesAtCountSum": true,
+          "compatibleDenominatorsWithinFullSample": [
+            577
+          ]
+        },
+        {
+          "name": "女性",
+          "n": 188,
+          "pct": "32.58",
+          "ordinaryShareAtCountSum": 32.58,
+          "agreesAtCountSum": true,
+          "compatibleDenominatorsWithinFullSample": [
+            577
+          ]
+        }
+      ]
+    },
+    {
+      "name": "教育组",
+      "observedCountSum": 577,
+      "rows": [
+        {
+          "name": "<12年级",
+          "n": 402,
+          "pct": "69.67",
+          "ordinaryShareAtCountSum": 69.67,
+          "agreesAtCountSum": true,
+          "compatibleDenominatorsWithinFullSample": [
+            577
+          ]
+        },
+        {
+          "name": "高中或中专",
+          "n": 139,
+          "pct": "24.09",
+          "ordinaryShareAtCountSum": 24.09,
+          "agreesAtCountSum": true,
+          "compatibleDenominatorsWithinFullSample": [
+            577
+          ]
+        },
+        {
+          "name": "大学及以上",
+          "n": 36,
+          "pct": "6.24",
+          "ordinaryShareAtCountSum": 6.24,
+          "agreesAtCountSum": true,
+          "compatibleDenominatorsWithinFullSample": [
+            577
+          ]
+        }
+      ]
+    }
+  ]
+}

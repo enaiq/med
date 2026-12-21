@@ -1,0 +1,202 @@
+{
+  "study": {
+    "year": 2022,
+    "n": 577,
+    "adultMinimumYears": 18,
+    "region": "中国陕西农村",
+    "sampleYear": 2014,
+    "worryRange": [
+      9,
+      45
+    ],
+    "worryDirection": "higher_is_more_worry",
+    "beliefLocalItems": 10,
+    "itemsAttributedToFamilyStigma": 7,
+    "wernerOriginalItems": 62,
+    "wernerOriginalN": 185,
+    "psmHighCode": 1,
+    "psmLowCode": 0
+  },
+  "psmNote": {
+    "ordinaryTwoSidedThreshold": 0.05,
+    "printedTPrecision": 2
+  },
+  "psmRows": [
+    {
+      "name": "一对一",
+      "beliefs": {
+        "treated": "28.52",
+        "control": "22.82",
+        "att": "5.70",
+        "se": "1.67",
+        "t": "3.41",
+        "stars": 2
+      },
+      "knowledge": {
+        "treated": "23.81",
+        "control": "21.01",
+        "att": "2.80",
+        "se": "1.14",
+        "t": "2.45",
+        "stars": 1
+      }
+    },
+    {
+      "name": "k近邻",
+      "beliefs": {
+        "treated": "28.52",
+        "control": "22.99",
+        "att": "5.53",
+        "se": "1.47",
+        "t": "3.75",
+        "stars": 2
+      },
+      "knowledge": {
+        "treated": "23.81",
+        "control": "22.06",
+        "att": "1.76",
+        "se": "0.93",
+        "t": "1.89",
+        "stars": 0
+      }
+    },
+    {
+      "name": "核匹配",
+      "beliefs": {
+        "treated": "28.52",
+        "control": "22.60",
+        "att": "5.92",
+        "se": "1.35",
+        "t": "4.39",
+        "stars": 3
+      },
+      "knowledge": {
+        "treated": "23.81",
+        "control": "21.28",
+        "att": "2.53",
+        "se": "0.86",
+        "t": "2.93",
+        "stars": 2
+      }
+    },
+    {
+      "name": "局部线性",
+      "beliefs": {
+        "treated": "28.52",
+        "control": "22.54",
+        "att": "5.98",
+        "se": "1.67",
+        "t": "3.58",
+        "stars": 3
+      },
+      "knowledge": {
+        "treated": "23.81",
+        "control": "21.62",
+        "att": "2.19",
+        "se": "1.14",
+        "t": "1.91",
+        "stars": 1
+      }
+    }
+  ],
+  "labelledSE": [
+    {
+      "model": 1,
+      "name": "中专或高中学历",
+      "b": "-1.242",
+      "parenthesis": "-1.47"
+    },
+    {
+      "model": 1,
+      "name": "已婚",
+      "b": "-3.275",
+      "parenthesis": "-2.12"
+    },
+    {
+      "model": 2,
+      "name": "痴呆信念",
+      "b": "0.418",
+      "parenthesis": "7.54",
+      "stars": 3
+    },
+    {
+      "model": 3,
+      "name": "痴呆知识",
+      "b": "0.470",
+      "parenthesis": "2.76",
+      "stars": 2
+    }
+  ],
+  "demographics": [
+    {
+      "name": "婚姻",
+      "rows": [
+        {
+          "name": "已婚",
+          "n": 530,
+          "pct": "93.31"
+        },
+        {
+          "name": "未婚",
+          "n": 47,
+          "pct": "6.69"
+        }
+      ]
+    },
+    {
+      "name": "年龄组",
+      "rows": [
+        {
+          "name": "<45",
+          "n": 312,
+          "pct": "54.83"
+        },
+        {
+          "name": "45–64",
+          "n": 248,
+          "pct": "43.59"
+        },
+        {
+          "name": "≥65",
+          "n": 9,
+          "pct": "1.58"
+        }
+      ]
+    },
+    {
+      "name": "性别",
+      "rows": [
+        {
+          "name": "男性",
+          "n": 389,
+          "pct": "67.42"
+        },
+        {
+          "name": "女性",
+          "n": 188,
+          "pct": "32.58"
+        }
+      ]
+    },
+    {
+      "name": "教育组",
+      "rows": [
+        {
+          "name": "<12年级",
+          "n": 402,
+          "pct": "69.67"
+        },
+        {
+          "name": "高中或中专",
+          "n": 139,
+          "pct": "24.09"
+        },
+        {
+          "name": "大学及以上",
+          "n": 36,
+          "pct": "6.24"
+        }
+      ]
+    }
+  ]
+}
