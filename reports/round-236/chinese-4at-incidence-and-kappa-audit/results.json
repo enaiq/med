@@ -1,0 +1,149 @@
+{
+  "cheng": {
+    "incidence": {
+      "pearson_chi2": 4.480519481,
+      "pearson_p": 0.034283299,
+      "yates_chi2": 3.629220779,
+      "yates_p": 0.056773392,
+      "fisher_two_sided_p": 0.055516137
+    },
+    "visible_printed_pair_p_if_chi2_1df": 0.043625441,
+    "incidence_percent_printed_as_expected": [
+      27.5,
+      13
+    ],
+    "age": {
+      "n": [
+        69,
+        69
+      ],
+      "printed_t": 0.957,
+      "printed_p": 0.34,
+      "ordinary_independent_t_if_SD": 7.951151626,
+      "independent_t_broad_window_if_SD": [
+        7.274174143,
+        8.677958153
+      ],
+      "conditional_t_if_two_group_SEs": 0.957206172,
+      "conditional_two_sided_p_equal_variance_reference_df": 0.340161687
+    },
+    "sex_positive_control": {
+      "pearson_chi2": 0.117948718,
+      "pearson_p": 0.731270008,
+      "yates_chi2": 0.029487179,
+      "yates_p": 0.863658987,
+      "fisher_two_sided_p": 0.863748269
+    }
+  },
+  "liu": {
+    "same_binary_threshold_and_comparison_conditional_bounds": [
+      {
+        "tool": "4AT",
+        "conservative_kappa_upper_all_prevalences": 0.783460403,
+        "printed_kappa_rounding_window": [
+          0.835,
+          0.845
+        ],
+        "only_if_equal_weight_complete_single_prediction_count_window_CV": [
+          104.489,
+          104.607
+        ]
+      },
+      {
+        "tool": "Nu-DESC",
+        "conservative_kappa_upper_all_prevalences": 0.721270868,
+        "printed_kappa_rounding_window": [
+          0.745,
+          0.755
+        ],
+        "only_if_equal_weight_complete_single_prediction_count_window_CV": [
+          97.527,
+          97.645
+        ]
+      }
+    ],
+    "conditional_grids": [
+      {
+        "rule": "half-up",
+        "4AT": {
+          "compatible_aggregate_2x2_tables": 24,
+          "kappa_max": 0.765515133
+        },
+        "Nu_DESC": {
+          "compatible_aggregate_2x2_tables": 29,
+          "kappa_max": 0.708514967
+        },
+        "same_reference_positive_counts": [
+          19,
+          44,
+          45,
+          55,
+          56,
+          70,
+          81,
+          82,
+          92
+        ],
+        "same_reference_kappa_max": [
+          0.765515133,
+          0.700507614
+        ]
+      },
+      {
+        "rule": "half-even",
+        "4AT": {
+          "compatible_aggregate_2x2_tables": 25,
+          "kappa_max": 0.767105263
+        },
+        "Nu_DESC": {
+          "compatible_aggregate_2x2_tables": 29,
+          "kappa_max": 0.708514967
+        },
+        "same_reference_positive_counts": [
+          19,
+          38,
+          44,
+          45,
+          55,
+          56,
+          70,
+          81,
+          82,
+          92
+        ],
+        "same_reference_kappa_max": [
+          0.767105263,
+          0.700507614
+        ]
+      },
+      {
+        "rule": "closed",
+        "4AT": {
+          "compatible_aggregate_2x2_tables": 25,
+          "kappa_max": 0.767105263
+        },
+        "Nu_DESC": {
+          "compatible_aggregate_2x2_tables": 29,
+          "kappa_max": 0.708514967
+        },
+        "same_reference_positive_counts": [
+          19,
+          38,
+          44,
+          45,
+          55,
+          56,
+          70,
+          81,
+          82,
+          92
+        ],
+        "same_reference_kappa_max": [
+          0.767105263,
+          0.700507614
+        ]
+      }
+    ],
+    "two_sided_normal_p_for_auc_z": 0.001281906
+  }
+}
