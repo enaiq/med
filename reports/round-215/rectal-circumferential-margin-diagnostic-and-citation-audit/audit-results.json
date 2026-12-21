@@ -1,0 +1,170 @@
+{
+  "jiang": {
+    "TP_FN_TN_FP": [
+      4,
+      1,
+      47,
+      1
+    ],
+    "difference_percentage_points": 60.0,
+    "literal_print_sensitivity_fraction_percent": 20.0,
+    "statistics_percent_except_kappa": {
+      "accuracy": 96.226415094,
+      "kappa": 0.7791666666666667,
+      "npv": 97.916666667,
+      "ppv": 80.0,
+      "sensitivity": 80.0,
+      "specificity": 97.916666667
+    }
+  },
+  "ma": {
+    "comparisons": {
+      "conventional_false_positive_rate": {
+        "fisher_two_sided_probability_order": 0.000949758058056567,
+        "pearson_chi2": 11.177161660728967,
+        "pearson_p": 0.0008281035770256577,
+        "row_order_first_then_second_location_event_nonevent": [
+          21,
+          79,
+          4,
+          85
+        ],
+        "yates_p": 0.001759054468515973
+      },
+      "full_strata_mrCRM_positive": {
+        "fisher_two_sided_probability_order": 0.0067280912986564965,
+        "pearson_chi2": 7.572374114153504,
+        "pearson_p": 0.005926966327107078,
+        "row_order_first_then_second_location_event_nonevent": [
+          24,
+          83,
+          8,
+          88
+        ],
+        "yates_p": 0.01050030292843416
+      },
+      "full_strata_mrCRM_positive_table1_three_locations": {
+        "pearson_chi2": 7.572374114153504,
+        "pearson_df": 2,
+        "pearson_p": 0.022681922053718696,
+        "rows_n_and_MRI_positive": [
+          {
+            "MRI_positive": 24,
+            "location": "前壁",
+            "n": 107
+          },
+          {
+            "MRI_positive": 7,
+            "location": "侧壁",
+            "n": 84
+          },
+          {
+            "MRI_positive": 1,
+            "location": "后壁",
+            "n": 12
+          }
+        ]
+      },
+      "full_strata_pCRM_positive": {
+        "fisher_two_sided_probability_order": 1.0,
+        "pearson_chi2": 0.044282551632629515,
+        "pearson_p": 0.8333288041122838,
+        "row_order_first_then_second_location_event_nonevent": [
+          7,
+          100,
+          7,
+          89
+        ],
+        "yates_p": 1.0
+      },
+      "reported_false_pos_fraction": {
+        "fisher_two_sided_probability_order": 0.04688732970156775,
+        "pearson_chi2": 4.937142857142857,
+        "pearson_p": 0.02628545207496003,
+        "row_order_first_then_second_location_event_nonevent": [
+          21,
+          3,
+          4,
+          4
+        ],
+        "yates_p": 0.08395281829312773
+      }
+    },
+    "overall_TP_FN_TN_FP": [
+      7,
+      7,
+      164,
+      25
+    ],
+    "overall_statistics_percent_except_kappa": {
+      "accuracy": 84.236453202,
+      "kappa": 0.23051409618573798,
+      "npv": 95.906432749,
+      "ppv": 21.875,
+      "sensitivity": 50.0,
+      "specificity": 86.772486772
+    },
+    "strata": [
+      {
+        "MRI_positive": 24,
+        "false_positive_per_MRI_positive_percent": 87.5,
+        "false_positive_per_path_negative_percent": 21.0,
+        "location": "前壁",
+        "matrix_TP_FN_TN_FP": [
+          3,
+          4,
+          79,
+          21
+        ],
+        "n": 107,
+        "path_negative": 100,
+        "path_positive": 7
+      },
+      {
+        "MRI_positive": 8,
+        "false_positive_per_MRI_positive_percent": 50.0,
+        "false_positive_per_path_negative_percent": 4.494382022,
+        "location": "侧/后壁",
+        "matrix_TP_FN_TN_FP": [
+          4,
+          3,
+          85,
+          4
+        ],
+        "n": 96,
+        "path_negative": 89,
+        "path_positive": 7
+      }
+    ]
+  },
+  "mercury": {
+    "clear_positive_statistics": {
+      "accuracy": 87.990196078,
+      "kappa": 0.49682875264270615,
+      "npv": 54.237288136,
+      "ppv": 93.696275072,
+      "sensitivity": 92.372881356,
+      "specificity": 59.259259259
+    },
+    "if_clear_positive_TP_FN_TN_FP": [
+      327,
+      27,
+      32,
+      22
+    ],
+    "if_involved_positive_TP_FN_TN_FP": [
+      32,
+      22,
+      327,
+      27
+    ],
+    "involved_positive_statistics": {
+      "accuracy": 87.990196078,
+      "kappa": 0.49682875264270615,
+      "npv": 93.696275072,
+      "ppv": 54.237288136,
+      "sensitivity": 59.259259259,
+      "specificity": 92.372881356
+    }
+  }
+}
