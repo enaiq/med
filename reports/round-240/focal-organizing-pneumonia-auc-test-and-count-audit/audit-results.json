@@ -1,0 +1,147 @@
+{
+  "cao_paired_reported_role": {
+    "published_model_auc": {
+      "clinical": 0.709,
+      "imaging": 0.714,
+      "combined": 0.932
+    },
+    "printed_p_bound": 0.01,
+    "normal_z_threshold_two_sided_and_one_sided": [
+      2.5758293035489,
+      2.3263478740408408
+    ],
+    "normal_p_at_reported_z": [
+      {
+        "comparison": "combined_minus_imaging",
+        "z_printed": 0.676,
+        "p_normal_two_sided": 0.49904064505707135,
+        "p_normal_upper_tail": 0.24952032252853568
+      },
+      {
+        "comparison": "combined_minus_clinical",
+        "z_printed": 6.495,
+        "p_normal_two_sided": 8.303341098566219e-11,
+        "p_normal_upper_tail": 4.1516705492831094e-11
+      }
+    ]
+  },
+  "tang_adult_pearson_df1": {
+    "source_cavitation_sum_pct_hundredths": 10600,
+    "correct_cavitation_pct_hundredths": [
+      6167,
+      3833
+    ],
+    "first_integer_fraction_with_printed_cavitation_pct": [
+      90,
+      133
+    ],
+    "column_n": 60,
+    "conditional_comparisons": [
+      {
+        "field": "cavitation",
+        "study_groups_a_b": [
+          [
+            37,
+            23
+          ],
+          [
+            16,
+            44
+          ]
+        ],
+        "chi2_recomputed": 14.902844269219939,
+        "p_df1": 0.00011319219463857439,
+        "chi2_printed": 14.903,
+        "p_printed": 0
+      },
+      {
+        "field": "sex_male",
+        "study_groups_a_b": [
+          [
+            32,
+            28
+          ],
+          [
+            35,
+            25
+          ]
+        ],
+        "chi2_recomputed": 0.3041396789636722,
+        "p_df1": 0.5812987774761235,
+        "chi2_printed": 0.301,
+        "p_printed": 0.581
+      },
+      {
+        "field": "pleural_indentation",
+        "study_groups_a_b": [
+          [
+            33,
+            27
+          ],
+          [
+            30,
+            30
+          ]
+        ],
+        "chi2_recomputed": 0.3007518796992481,
+        "p_df1": 0.5834114432796204,
+        "chi2_printed": 0.301,
+        "p_printed": 0.583
+      },
+      {
+        "field": "pleural_traction",
+        "study_groups_a_b": [
+          [
+            25,
+            35
+          ],
+          [
+            28,
+            32
+          ]
+        ],
+        "chi2_recomputed": 0.3041396789636722,
+        "p_df1": 0.5812987774761235,
+        "chi2_printed": 0.304,
+        "p_printed": 0.581
+      },
+      {
+        "field": "lobulation",
+        "study_groups_a_b": [
+          [
+            47,
+            13
+          ],
+          [
+            52,
+            8
+          ]
+        ],
+        "chi2_recomputed": 1.443001443001443,
+        "p_df1": 0.22965425863748196,
+        "chi2_printed": 1.443,
+        "p_printed": 0.21
+      }
+    ]
+  },
+  "liu_standard_integer_control": {
+    "train": {
+      "n_positive": 41,
+      "tp": 35,
+      "n_negative": 103,
+      "tn": 86,
+      "correct": 121
+    },
+    "test": {
+      "n_positive": 19,
+      "tp": 18,
+      "n_negative": 17,
+      "tn": 12,
+      "correct": 30
+    },
+    "candidate_total": [
+      60,
+      120
+    ]
+  }
+}
