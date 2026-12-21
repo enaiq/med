@@ -1,0 +1,103 @@
+{
+  "article": {
+    "doi": "10.3390/ijerph17166009",
+    "year": 2020,
+    "caregiverEligibilityMinimumYears": 20,
+    "patientsReportedAgeRange": [
+      52,
+      99
+    ],
+    "pairs": 100,
+    "dbdItems": 28,
+    "dbdMaximum": 84
+  },
+  "groupOrder": [
+    "资源未使用",
+    "资源使用"
+  ],
+  "groupTotals": [
+    40,
+    60
+  ],
+  "livingCounts": {
+    "withPatient": [
+      30,
+      29
+    ],
+    "apartFromPatient": [
+      10,
+      31
+    ]
+  },
+  "outcomes": {
+    "caregiverAge": {
+      "groupMeans": [
+        57.25,
+        52.35
+      ],
+      "groupSd": [
+        13.36,
+        12.99
+      ],
+      "allMean": 54.3,
+      "allSd": 12.7
+    },
+    "DBDTotal": {
+      "groupMeans": [
+        24.63,
+        30.85
+      ],
+      "groupSd": [
+        12.1,
+        12.1
+      ],
+      "allMean": 28.4,
+      "allSd": 12.4
+    }
+  },
+  "regression": {
+    "bpsd": {
+      "b": 0.044,
+      "se": 0.018,
+      "wald": 5.8,
+      "df": 1,
+      "or": 1.045,
+      "p": 0.016,
+      "abstractCI": [
+        1.001,
+        1.083
+      ],
+      "mainTextCI": [
+        1.008,
+        1.083
+      ],
+      "tableCI": [
+        1.008,
+        1.083
+      ]
+    },
+    "living": {
+      "b": 1.258,
+      "se": 0.465,
+      "wald": 7.316,
+      "df": 1,
+      "or": 3.519,
+      "p": 0.007,
+      "tableCI": [
+        1.414,
+        8.759
+      ],
+      "tableReference": "apartFromPatient",
+      "textReference": "withPatient"
+    }
+  },
+  "lineage": {
+    "baumgartenOriginalCohortCounts": [
+      50,
+      46
+    ],
+    "tangCitedYear": 1991,
+    "changAlpha": 0.91,
+    "distinctTangDbdInventoryFinalItems": 48
+  }
+}
