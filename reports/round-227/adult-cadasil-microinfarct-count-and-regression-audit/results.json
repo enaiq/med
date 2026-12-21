@@ -1,0 +1,78 @@
+{
+  "countRoles": {
+    "nTotal": 60,
+    "nPatients": 12,
+    "lesionFree": 48,
+    "lesionCount": 16,
+    "oneLesionN": 8,
+    "multipleLesionN": 4,
+    "patientPercent": 20,
+    "lesionsPer100Patients": 26.6666666667,
+    "lesionsInMultipleLesionSubgroup": 8
+  },
+  "agePooling": {
+    "means": [
+      55.08,
+      51.6
+    ],
+    "sds": [
+      11.82,
+      11.81
+    ],
+    "pooledMean": 52.296,
+    "pooledSD": 11.7951964799,
+    "printedMean": 52.3,
+    "printedSD": 11.8
+  },
+  "pfo": {
+    "cells": [
+      5,
+      7,
+      2,
+      46
+    ],
+    "oddsRatio": 16.4285714286,
+    "seLogOR": 0.9298366917,
+    "logWald95CI": [
+      2.6553475551,
+      101.6431761121
+    ],
+    "printedTriple": [
+      16.429,
+      2.655,
+      101.643
+    ],
+    "reproducedTriple": [
+      16.429,
+      2.655,
+      101.643
+    ],
+    "table2CrudeTests": {
+      "pearsonChi": 13.0997304582,
+      "pearsonP": 0.0002953383,
+      "yatesChi": 9.7136118598,
+      "yatesP": 0.0018290818,
+      "fisherTwoSided": 0.0024300963
+    }
+  },
+  "neighbouringClinicalControl": {
+    "variables": [
+      "atrial fibrillation",
+      "mRS greater than 1"
+    ],
+    "cells": [
+      1,
+      11,
+      2,
+      46
+    ],
+    "printedP": 0.554,
+    "expected": {
+      "pearsonChi": 0.350877193,
+      "pearsonP": 0.553616992,
+      "yatesChi": 0,
+      "yatesP": 1,
+      "fisherTwoSided": 0.4945645821
+    }
+  }
+}
