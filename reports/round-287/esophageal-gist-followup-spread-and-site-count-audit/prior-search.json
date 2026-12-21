@@ -1,0 +1,101 @@
+{
+  "fixed_repository": {
+    "owner_repo": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "882c4a57a4c89663db6ae5d90ec2e5c2a209e3a8e7d88cfc0c71f4c95b8cf539",
+    "tree": "3a490d3a22827593261496fecb8736fa2d463864e22b206fd780af3894b29d01",
+    "entries": 12432,
+    "recursive_tree_complete": true,
+    "actual_prior_reports_read": [
+      {
+        "path": "reports/round-113/duodenal-gist-survival-clock/report-zh.md",
+        "blob_sha": "de5f0fdba443338391ef969a8e3bf14e4a5cfdbd3520aaf3983a19b33e704dbb",
+        "scope_checked": "365人及匹配层的十二指肠GIST；不同器官和汇总字段。"
+      },
+      {
+        "path": "reports/round-124/gist-pathology-risk-rules/report-zh.md",
+        "blob_sha": "da848aa8a024e19d43191706f1801c3d60e2183b971a60773bbb1075d19e4cdd",
+        "scope_checked": "两版GIST病理规则与部位类别、风险表对读；未用食管临床群随访。"
+      },
+      {
+        "path": "reports/round-143/gist-late-line-table-lineage/report-zh.md",
+        "blob_sha": "93321438364e0f1460d6413749c3ecd6f47a229b449c822e5005247f7e520f1c",
+        "scope_checked": "晚期GIST跨试验疗效表与来源；不是食管原发群。"
+      },
+      {
+        "path": "reports/round-150/gist-highrisk-summary-bounds/report-zh.md",
+        "blob_sha": "83c195eaf854035d6b0347430f6a6d70e4de8120b82517d59c835cc2d816b562",
+        "scope_checked": "高危GIST列线图及总体汇总，非Xu或Wang食管原发队列。"
+      },
+      {
+        "path": "reports/round-208/gastric-gist-leiomyoma-ct-denominator-audit/report-zh.md",
+        "blob_sha": "02435a80b180c9c1d86b78daba0e8b1729ed6a42cdd75c83ca2508acd793e6c9",
+        "scope_checked": "胃GIST与胃平滑肌瘤诊断率。"
+      },
+      {
+        "path": "reports/round-213/gastric-schwannoma-gist-diagnostic-rate-and-center-audit/report-zh.md",
+        "blob_sha": "2afde22b997256d6a96d7b37a1b07380579f67f8ac05754948917ca01b01a065",
+        "scope_checked": "胃神经鞘瘤与胃GIST病理鉴别和中心标签。"
+      },
+      {
+        "path": "reports/round-237/gastric-schwannoma-gist-holdout-and-regression-label-audit/report-zh.md",
+        "blob_sha": "1e4af09f24174ac16130704373b7f789dcdbc1ab7543b3e36ef8606bb5c51ad5",
+        "scope_checked": "皖南胃神经鞘瘤与胃GIST分类、同院留出集。"
+      },
+      {
+        "path": "reports/round-260/esophageal-granular-cell-age-and-lesion-unit-audit/report-zh.md",
+        "blob_sha": "61481ddac259150daef6b5bcebe10382e9deb2b38c52bd0c17e40b20a82eb37e",
+        "scope_checked": "复旦和南京的食管颗粒细胞瘤，病理实体和统计字段不同。"
+      },
+      {
+        "path": "reports/round-28/gist-pathology/report-zh.md",
+        "blob_sha": "d9ef26b60789979bca6c301205027e05336a9dc85dd2a94fd11b0aa17837095b",
+        "scope_checked": "瑞金等GIST病理分型及分子发表统计，未纳该旧分析输入。"
+      },
+      {
+        "path": "reports/round-286/esophageal-adenocarcinoma-ajcc8-stage-bound-audit/report-zh.md",
+        "blob_sha": "8779d672c8053a6bb2b9cbe85f8ad8092ead8343d44951453874a4db6a6df425",
+        "scope_checked": "华西食管原发纯腺癌（AJCC分期），病理实体和来源不同。"
+      }
+    ],
+    "excluded_frozen": "R100 GIST trial and R261 esophageal leiomyoma entire frozen scopes; R257 EORTC 62024 outside this strict cohort."
+  },
+  "checked_utc_date": "2026-12-21",
+  "public_queries": [
+    [
+      "\"10.3748/wjg.v31.i10.102393\" site:pubpeer.com",
+      "No indexed hit returned."
+    ],
+    [
+      "\"10.3748/wjg.v31.i10.102393\" site:blacklight.science",
+      "No indexed hit returned; no CSV access."
+    ],
+    [
+      "\"10.3748/wjg.v31.i10.102393\" \"64.69\" \"erratum\" OR \"correction\" OR \"retraction\"",
+      "No correction of these follow-up labels verified within results."
+    ],
+    [
+      "\"10.1089/lap.2019.0792\" PubPeer OR correction OR retraction esophageal GIST tumor site",
+      "No earlier discussion of this count subtotal verified in these results."
+    ]
+  ],
+  "access_exclusions": [
+    [
+      "Xu v31.i10.102393",
+      "Later precise body extraction returned Internal Error. Only pre-error official aggregate lines are used; original deeper and equivalent paths stopped."
+    ],
+    [
+      "Feng PMC4718258",
+      "Browser challenge; original and equivalent routes stopped."
+    ],
+    [
+      "20206541 / 38846174",
+      "Browser challenge; original and equivalent routes stopped."
+    ],
+    [
+      "40316748",
+      "Empty official page in this route; equivalent routes stopped."
+    ]
+  ],
+  "limitations": "Bounded exact DOI and query index checks; no claim of global novelty."
+}
