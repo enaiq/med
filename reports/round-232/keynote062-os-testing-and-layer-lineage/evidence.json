@@ -1,0 +1,198 @@
+{
+  "schema": "med-aggregate-provenance-v1",
+  "round": 232,
+  "fixed": {
+    "branch": "review/med-audits",
+    "commit": "a50e51b68eed775bfd4d1f297a07f454b16792ff37dd85968c7557dfe19385f6",
+    "entries": 10307,
+    "truncated": false,
+    "checked_rounds": [
+      11,
+      46,
+      130,
+      136,
+      149,
+      154,
+      158,
+      165,
+      177,
+      183,
+      210,
+      216
+    ],
+    "distinct_trials": "RATIONALE-305, ATTRACTION-4, RAINBOW, DESTINY-Gastric04 and perioperative/diagnostic cohorts. No exact mother or DOI in the nearby read documents."
+  },
+  "sources": {
+    "cn2020": {
+      "url": "https://html.rhhz.net/ZLFZYJ/html/8578.2020.20.0252.htm",
+      "doi": "10.3971/j.issn.1000-8578.2020.20.0252",
+      "loc": "王鑫、徐惠绵，《肿瘤防治研究》2020;47(12):905–908，KEYNOTE-062 段 L82，文献 [23] L116."
+    },
+    "cn2025": {
+      "url": "https://pdf.hanspub.org/acm_8104506.pdf#page=7",
+      "doi": "10.12677/acm.2025.1572035",
+      "loc": "杨葱葱、王建忠，《临床医学进展》2025;15(7):641–653，印页647 §5，在线解析 L183–184; 引文 [76] L364."
+    },
+    "cited_news": {
+      "url": "https://www.ascopost.com/News/60099",
+      "loc": "URL printed in China 2020 article's ref [23]; currently redirected to publication homepage; bibliographic identity only. Stopped that source path and equivalents."
+    },
+    "primary": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32880601/",
+      "doi": "10.1001/jamaoncol.2020.3370",
+      "loc": "Shitara et al., JAMA Oncology 2020;6(10):1571–1580. Original public Results; reports 763 randomized, noninferiority confidence 99.2%, CPS ≥10 numbers and explicitly outside formal testing. Initial public index used; PMC details verification wall stopped."
+    },
+    "asco": {
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2019.37.18_suppl.LBA4007",
+      "loc": "Author conference LBA4007, initial official published index with Methods/Results and comparing-arm table; later direct link failed, same source and equivalents stopped."
+    },
+    "annals": {
+      "url": "https://academic.oup.com/annonc/article/30/Supplement_4/mdz183.001/5526640",
+      "doi": "10.1093/annonc/mdz183.001",
+      "loc": "Author congress abstract LBA‑002. Initial official public Results clearly state the CPS≥10 monotherapy comparison was not tested per analysis plan; subsequent opening failed and stopped."
+    },
+    "annals_further": {
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2819%2960395-9/fulltext",
+      "loc": "Another 2019 official author meeting paper, initial official public Results explicitly distinguish planned testing and cutoff 2019-03-26. Subsequent direct source error stopped."
+    },
+    "prior_chinese_report": {
+      "url": "https://www-search.liangyihui.net/doc/50154",
+      "loc": "2019 Chinese professional news coverage, earlier public reuse of '显著优于' with 17.4/10.8; prior transmission, not clinical primary evidence."
+    }
+  },
+  "trial": {
+    "trial_id": "NCT02494583",
+    "arm_order": [
+      "P monotherapy",
+      "P+C",
+      "C chemotherapy comparator"
+    ],
+    "n_cps_ge_1": [
+      256,
+      257,
+      250
+    ],
+    "n_cps_ge_10": [
+      92,
+      99,
+      90
+    ],
+    "final_cutoff": "2019-03-26",
+    "formal_pfs_primary_combo_population": "CPS>=1",
+    "os_median_months_cps_ge_1": [
+      10.6,
+      12.5,
+      11.1
+    ],
+    "os_median_months_cps_ge_10": [
+      17.4,
+      12.3,
+      10.8
+    ],
+    "mono_os": [
+      {
+        "pop": "CPS>=1",
+        "months": [
+          10.6,
+          11.1
+        ],
+        "hr": 0.91,
+        "ci": [
+          0.69,
+          1.18
+        ],
+        "confidence": 0.992,
+        "analysis": "prespecified noninferiority",
+        "ni_hr_margin": 1.2
+      },
+      {
+        "pop": "CPS>=10",
+        "months": [
+          17.4,
+          10.8
+        ],
+        "hr": 0.69,
+        "ci": [
+          0.49,
+          0.97
+        ],
+        "confidence": 0.95,
+        "analysis": "descriptive; not formally tested"
+      }
+    ],
+    "combo_os": [
+      {
+        "pop": "CPS>=1",
+        "months": [
+          12.5,
+          11.1
+        ],
+        "hr": 0.85,
+        "ci": [
+          0.7,
+          1.03
+        ],
+        "p_2019": 0.046,
+        "p_2020": 0.05
+      },
+      {
+        "pop": "CPS>=10",
+        "months": [
+          12.3,
+          10.8
+        ],
+        "hr": 0.85,
+        "ci": [
+          0.62,
+          1.17
+        ],
+        "p_2019": 0.158,
+        "p_2020": 0.16
+      }
+    ],
+    "combo_primary_pfs": {
+      "pop": "CPS>=1",
+      "months": [
+        6.9,
+        6.4
+      ],
+      "hr": 0.84,
+      "ci": [
+        0.7,
+        1.02
+      ],
+      "p_2019": 0.039,
+      "p_2020": 0.04,
+      "analysis": "formal superiority not reached"
+    },
+    "cn2020": {
+      "ref": 23,
+      "label": "显著优于",
+      "months": [
+        17.4,
+        10.8
+      ],
+      "pop": "CPS>=10"
+    },
+    "cn2025": {
+      "ref": 76,
+      "label": "显著延长",
+      "months": [
+        17.4,
+        10.6
+      ],
+      "pop": "CPS>=10"
+    }
+  },
+  "external_check": {
+    "searched_for": [
+      "KEYNOTE-062",
+      "NCT02494583",
+      "10.1001/jamaoncol.2020.3370",
+      "10.3971/j.issn.1000-8578.2020.20.0252",
+      "10.12677/acm.2025.1572035",
+      "KEYNOTE-062 17.4 10.6"
+    ],
+    "scope": "public indexed correction and citation records, PubPeer, Blacklight, Retraction Watch and Academic Audit by exact titles and identifiers; early positive clinical-language coverage already acknowledged as prior transmission."
+  }
+}

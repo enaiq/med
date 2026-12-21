@@ -1,0 +1,206 @@
+{
+  "definitions": {
+    "normal": {
+      "PM": "prospective",
+      "RM": "retrospective"
+    },
+    "corroborating_fields": [
+      "methods",
+      "table1",
+      "table2",
+      "table4"
+    ],
+    "reversed_footnote": {
+      "PM": "retrospective",
+      "RM": "prospective"
+    },
+    "number_of_reversed_labels": 2,
+    "table6_step2_addition": "PRMQ-PM",
+    "B": "0.050",
+    "standardized_beta": "0.574",
+    "Delta_R2": "0.058"
+  },
+  "sample": {
+    "clinical_minimum_age": 45,
+    "clinical_n": 140,
+    "source_2011": {
+      "reference_index": 37,
+      "N": 269,
+      "ages": [
+        19,
+        95
+      ],
+      "item_count": 11,
+      "role": "Taiwan adult norms / latent structure"
+    },
+    "nonoverlapping_CDR_counts": [
+      21,
+      59,
+      60
+    ],
+    "reported_probable_AD_n": 90
+  },
+  "scale_additivity_positive_control": [
+    {
+      "CDR": "0",
+      "n": 21,
+      "PM_group_sum_candidates": [
+        207
+      ],
+      "RM_group_sum_candidates": [
+        212
+      ],
+      "TOTAL_group_sum_candidates": [
+        419
+      ],
+      "PM_RM_combined_candidate_count": 1,
+      "item_mean_from_printed_subscale_mean": {
+        "PM": 1.972,
+        "RM": 1.68333333
+      }
+    },
+    {
+      "CDR": "0.5",
+      "n": 59,
+      "PM_group_sum_candidates": [
+        976
+      ],
+      "RM_group_sum_candidates": [
+        1021
+      ],
+      "TOTAL_group_sum_candidates": [
+        1997
+      ],
+      "PM_RM_combined_candidate_count": 1,
+      "item_mean_from_printed_subscale_mean": {
+        "PM": 3.308,
+        "RM": 2.885
+      }
+    },
+    {
+      "CDR": "1",
+      "n": 60,
+      "PM_group_sum_candidates": [
+        1286
+      ],
+      "RM_group_sum_candidates": [
+        1501
+      ],
+      "TOTAL_group_sum_candidates": [
+        2787
+      ],
+      "PM_RM_combined_candidate_count": 1,
+      "item_mean_from_printed_subscale_mean": {
+        "PM": 4.286,
+        "RM": 4.17
+      }
+    }
+  ],
+  "integer_ROC_scenarios_not_actual_classification": [
+    {
+      "name": "CDR_0.5_and_1_v_CDR_0",
+      "positive": 119,
+      "negative": 21,
+      "integer": {
+        "PM": {
+          "TP_count_candidates": [
+            103,
+            104
+          ],
+          "TN_count_candidates": [
+            19
+          ]
+        },
+        "RM": {
+          "TP_count_candidates": [
+            99
+          ],
+          "TN_count_candidates": [
+            19
+          ]
+        },
+        "TOTAL": {
+          "TP_count_candidates": [
+            111
+          ],
+          "TN_count_candidates": []
+        }
+      },
+      "all_six_rates_compatible": false
+    },
+    {
+      "name": "CDR_1_v_CDR_0_and_0.5",
+      "positive": 60,
+      "negative": 80,
+      "integer": {
+        "PM": {
+          "TP_count_candidates": [
+            52
+          ],
+          "TN_count_candidates": [
+            72
+          ]
+        },
+        "RM": {
+          "TP_count_candidates": [
+            50
+          ],
+          "TN_count_candidates": [
+            72
+          ]
+        },
+        "TOTAL": {
+          "TP_count_candidates": [
+            56
+          ],
+          "TN_count_candidates": [
+            67
+          ]
+        }
+      },
+      "all_six_rates_compatible": true
+    },
+    {
+      "name": "probable_AD_count_v_all_remaining",
+      "positive": 90,
+      "negative": 50,
+      "integer": {
+        "PM": {
+          "TP_count_candidates": [
+            78
+          ],
+          "TN_count_candidates": [
+            45
+          ]
+        },
+        "RM": {
+          "TP_count_candidates": [
+            75
+          ],
+          "TN_count_candidates": [
+            45
+          ]
+        },
+        "TOTAL": {
+          "TP_count_candidates": [
+            84
+          ],
+          "TN_count_candidates": [
+            42
+          ]
+        }
+      },
+      "all_six_rates_compatible": true
+    }
+  ],
+  "nearest_integer_specificity_21": [
+    {
+      "count": 17,
+      "percent": 80.95238095
+    },
+    {
+      "count": 18,
+      "percent": 85.71428571
+    }
+  ]
+}
