@@ -8,6 +8,7 @@
 | [早期乳癌 CALGB 9741 与 E1199](c9741-e1199-adjuvant-reference-lineage/report-zh.md) | 国内转引将 ER 分层改写为 HR 分层，并将共同参照的两组结果写成直接优劣。 |
 | [中文版电子健康素养量表](chinese-eheals-model-fit-and-domestic-citation/report-zh.md) | 修订双因子模型的 TLI 正文为 .96、表为 .98；两种单因子 RMSEA 高于原文阈值。 |
 | [JCOG1008 术后头颈鳞癌](jcog1008-head-neck-risk-and-estimand-lineage/report-zh.md) | 国内评述将 R1 列为必要条件，所引试验允许切缘因素或包膜外侵犯满足高危条件。 |
+| [原发肺弥漫大 B 细胞淋巴瘤](primary-pulmonary-dlbcl-followup-and-cox-audit/report-zh.md) | 同一 880 人的摘要把随访标为 87 月，正文随访为 111 月、总生存中位为 87 月。 |
 
 ## 证据边界
 
