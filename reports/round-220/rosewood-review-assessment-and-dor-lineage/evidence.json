@@ -1,0 +1,245 @@
+{
+  "audit_date_utc": "2026-12-21",
+  "scope": "Adult published ROSEWOOD aggregate statistical fields and citation roles; no operation or patient-level data",
+  "trial": "ROSEWOOD",
+  "trial_registration": "NCT03332017",
+  "arm_order": [
+    "ZO",
+    "O"
+  ],
+  "sources": {
+    "china_consensus": {
+      "publication": "老年滤泡性淋巴瘤诊断与治疗中国专家共识（2024年版），中华血液学杂志 45(9):801–808",
+      "doi": "10.3760/cma.j.cn121090-20240701-00243",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11518910/pdf/#page=5",
+      "text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11518910/",
+      "locator": "Print p.805, paragraph starting ROSEWOOD研究［51］; bibliography [51], Zinzani et al. 2023 JCO",
+      "actual_reference_51": "10.1200/JCO.23.00775",
+      "assessment_phrase": "在总人群中ZO组ICR评估的安全性方面",
+      "zo_any_grade_atrial_fibrillation_pct": 3,
+      "zo_any_grade_hypertension_pct": 3,
+      "zo_grade_at_least_3_neutropenia_pct": 24,
+      "zo_grade_at_least_3_anemia_pct": 5
+    },
+    "primary_jco": {
+      "publication": "Zinzani et al. J Clin Oncol. 2023;41(33):5107–5117",
+      "doi": "10.1200/JCO.23.00775",
+      "url": "https://ascopubs.org/doi/abs/10.1200/JCO.23.00775",
+      "locator": "Author abstract, Methods and Results",
+      "statistical_roles": {
+        "ICR": "primary ORR",
+        "DoR": "secondary",
+        "PFS": "secondary",
+        "OS": "secondary",
+        "safety": "secondary"
+      },
+      "randomized_n": [
+        145,
+        72
+      ],
+      "median_study_followup_months": 20.2,
+      "orr_icr_rounded_pct": [
+        69,
+        46
+      ],
+      "cr_rounded_pct": [
+        39,
+        19
+      ],
+      "dor_18mo_rounded_pct": [
+        69,
+        42
+      ],
+      "median_pfs_months": [
+        28,
+        10.4
+      ]
+    },
+    "early_asco": {
+      "publication": "ASCO abstract 7510 (2022), separate earlier data release",
+      "doi": "10.1200/JCO.2022.40.16_suppl.7510",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2022.40.16_suppl.7510",
+      "locator": "Formal abstract Results",
+      "data_cutoff": "2021-10-08",
+      "randomized_n": [
+        145,
+        72
+      ],
+      "median_study_followup_months": 12.5,
+      "orr_icr_pct": [
+        68.3,
+        45.8
+      ],
+      "dor_18mo_pct": [
+        70.9,
+        54.6
+      ],
+      "median_pfs_months": [
+        27.4,
+        11.2
+      ]
+    },
+    "domestic_industry_text": {
+      "publication": "科创中国平台承载行业汇总，非研究论文",
+      "url": "https://www.kczg.org.cn/zt530activity/newsDetail?id=6337029",
+      "locator": "HTML L209–211, ROSEWOOD paragraph, results sentence",
+      "initial_or_response_phrase_pct": [
+        69,
+        46
+      ],
+      "zo_dor_phrase_pct": 69,
+      "zo_dor_phrase_months": 18,
+      "observed_phrase": "高达69%患者DoR达到18个月"
+    },
+    "fda_2024": {
+      "publication": "FDA public approval notice, 2024-03-07",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zanubrutinib-relapsed-or-refractory-follicular-lymphoma",
+      "locator": "ROSEWOOD efficacy paragraph; two independently reviewed efficacy endpoints and separately described AEs",
+      "randomized_n_total": 217,
+      "zo_dor_18mo_est_pct": 69,
+      "zo_dor_18mo_ci95": [
+        58,
+        78
+      ],
+      "median_dor_followup_months": 19
+    },
+    "fda_label": {
+      "publication": "FDA label as published by DailyMed, §14.5 Table 25",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902",
+      "locator": "L1509–1534 overall response counts, DoR footnote and text below Table 25",
+      "randomized_n": [
+        145,
+        72
+      ],
+      "orr_icr_count": [
+        100,
+        33
+      ],
+      "orr_icr_rounded_pct": [
+        69,
+        46
+      ],
+      "dor_18mo_pct": [
+        69,
+        42
+      ],
+      "dor_18mo_ci95": [
+        [
+          58,
+          78
+        ],
+        [
+          23,
+          60
+        ]
+      ],
+      "estimator": "Kaplan–Meier",
+      "median_dor_followup_months": 19,
+      "regulatory_reviewer_acronym": "IRC",
+      "estimand": "duration of response among responders"
+    },
+    "final_2026": {
+      "publication": "Zinzani et al., Advances in Therapy, 2026, Final Analysis of the Phase 2 ROSEWOOD Study",
+      "doi": "10.1007/s11523-026-01268-3",
+      "url": "https://link.springer.com/article/10.1007/s11523-026-01268-3",
+      "nih_reprint_html": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844747/",
+      "locator": "Methods Assessments and Endpoints and Statistical Analysis; Results, DoR, PFS, OS and TTNT (NLM HTML L164)",
+      "data_cutoff": "2024-12-31",
+      "median_study_followup_months": 34.6,
+      "randomized_n": [
+        145,
+        72
+      ],
+      "safety_set_type": "treated",
+      "orr_icr_pct": [
+        70.3,
+        44.4
+      ],
+      "orr_investigator_pct": [
+        68.3,
+        43.1
+      ],
+      "median_dor": {
+        "point_units": "months",
+        "ci_suffix_as_printed": "%",
+        "ICR": {
+          "median": [
+            32.9,
+            14
+          ],
+          "lower": [
+            19.6,
+            9.2
+          ],
+          "upper": [
+            43.1,
+            26.5
+          ],
+          "rate_at_36_months_pct": [
+            47.2,
+            20.3
+          ]
+        },
+        "INV": {
+          "median": [
+            26.8,
+            8.8
+          ],
+          "lower": [
+            19.3,
+            4.3
+          ],
+          "upper": [
+            36.1,
+            28.2
+          ],
+          "rate_at_36_months_pct": [
+            40.5,
+            26.1
+          ]
+        }
+      }
+    }
+  },
+  "repository_dedup": {
+    "repo": "enaiq/med",
+    "fixed_commit": "cac58ea1005d700c81730ae2b49e974dd2207c710a38e91de2835c580b45e6f4",
+    "path_count": 9836,
+    "actual_related_reports": {
+      "reports/round-118/prima-relevance-endpoints/report-zh.md": "9c2b56150b07e4d5369e4ba2f8e2b2e8e89785d0d929ee3dcc1e307e337c3dba",
+      "reports/round-122/mcl-maintenance-shine-triangle/report-zh.md": "3254f39f50de6beb8ee377fb34fbbc4573a6f65495cdcc846e908ce6ee798ad1",
+      "reports/round-180/relapsed-myeloma-response-count-lineage/report-zh.md": "f1fbf9eb837fe5a72f35c4cf659c551928e85292605956a7d98adb28e2bc3635",
+      "reports/round-203/gadolin-fl-population-and-approval-lineage/report-zh.md": "4da9d6ef67664cd935ee5e7e7ee86301c0fe3b30b9acd70d883b1e0a92055c61",
+      "reports/round-205/augment-age-response-and-fl-estimand-lineage/report-zh.md": "bc0886677db87d566cd39bac9a4d5f82a148d140ee2820270218f3ac509bd04b",
+      "reports/round-96/flipi-gallium-provenance/report-zh.md": "7e6b6a25fb566b87aa46c45c25a19d642570a055747eee01136f6fd95a67ec99",
+      "reports/round-01/cll/report-zh.md": "c3e79faf768520cbfed84d7e194a5668a256b73905de2144fb9bb936ab746da4",
+      "reports/round-120/cll14-fish-ttnt/report-zh.md": "a1879331b50dee6f21c33e4fbb27e9bd3e378cd2bfc8f642ec094f6b51350967",
+      "reports/round-156/bruin-cll321-venetoclax-safety-lineage/report-zh.md": "299457f409bb6449480fb0af49de511ad3c862475307a76a058ed11c1942560d",
+      "reports/round-172/alpine-safety-endpoint-lineage/report-zh.md": "79cafaf760e3d5f1b61181fac2cbade4a3c679f7a70a48104d4f209377e83f7e",
+      "reports/round-190/polycythemia-cytopv-response-lineage/report-zh.md": "983988bcfa6e10c18ca4eee1b87de13f247ea335291ead77e3b93b53c16a7eac",
+      "reports/round-205/elderly-crc-avex-and-response-count-audit/report-zh.md": "6ae72e5bf4ef6f5b52be5ecb4edc1b910d4e5437756c92ba39e82a47a02cebbc",
+      "reports/round-180/low-burden-fl-randomization-lineage/report-zh.md": "00818c9ff99a43e1cd368c85b7126d76baed43f27cba300a3c17ef1abb4f4eaa"
+    },
+    "exact_probes": [
+      "ROSEWOOD",
+      "NCT03332017",
+      "JCO.23.00775",
+      "s11523-026-01268-3"
+    ],
+    "previously_covered_candidates": [
+      "R118 PRIMA",
+      "R180 RESORT"
+    ]
+  },
+  "prior_external": {
+    "scope": "Public index search, exact DOI, wording and reported quantities",
+    "queries": [
+      "10.1007/s11523-026-01268-3 Correction 19.6 ROSEWOOD PubPeer Retraction Watch",
+      "老年滤泡性淋巴瘤诊断与治疗中国专家共识 ICR评估的安全性 ROSEWOOD 勘误",
+      "ROSEWOOD 69%患者DoR达到18个月 应答者 Blacklight Metascience Observatory",
+      "NCT03332017 ROSEWOOD study corrections or duplicate reports"
+    ],
+    "known_earlier_disclosure": "18-month estimated DoR already publicly posted by FDA and original JCO; this report compares labels. Chinese industry narrative has circulated.",
+    "scope_limit": "Not a comprehensive query of repositories or private lists"
+  }
+}
