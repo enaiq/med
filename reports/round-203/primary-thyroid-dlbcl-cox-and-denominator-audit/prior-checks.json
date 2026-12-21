@@ -1,0 +1,97 @@
+{
+  "checked_on_utc": "2026-12-21",
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "pin": "138114637bff168e1ed4dd521d67bd2b591c48a7e97f598c001e886db55b0958",
+    "tree_paths": 9163,
+    "truncated": false,
+    "topic_path_expression": "thyroid.*(dlbcl|lymphom)|(dlbcl|lymphom).*thyroid|甲状腺.*淋巴瘤",
+    "exact_path_hits": [],
+    "near_neighbors_read": [
+      "reports/round-105/thyroid-radioiodine-evidence/report-zh.md",
+      "reports/round-13/dlbcl-pdl1-meta-chain/report-zh.md",
+      "reports/round-136/thyroid-fna-tg-diagnostic-lineage/report-zh.md",
+      "reports/round-148/ctirads-thyroid-diagnostic-coherence/report-zh.md",
+      "reports/round-148/thyroid-hyalinizing-trabecular-evidence/report-zh.md",
+      "reports/round-16/thyroid-active-surveillance/report-zh.md",
+      "reports/round-173/dlbcl-interim-pet-criteria-evidence/report-zh.md",
+      "reports/round-187/thyroid-oncocytic-survival-reporting-audit/report-zh.md",
+      "reports/round-192/primary-cardiac-lymphoma-metadata-and-denominators/report-zh.md",
+      "reports/round-196/primary-testicular-dlbcl-survival-and-denominators/report-zh.md",
+      "reports/round-199/cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md",
+      "reports/round-199/primary-hepatic-lymphoma-citation-and-denominator-audit/report-zh.md",
+      "reports/round-200/primary-pulmonary-dlbcl-followup-and-cox-audit/report-zh.md",
+      "reports/round-201/primary-bone-dlbcl-wald-and-pathology-audit/report-zh.md",
+      "reports/round-202/primary-adrenal-dlbcl-statistics-and-citation-audit/report-zh.md",
+      "reports/round-26/cancer-stage-diagnosis/report-zh.md",
+      "reports/round-26/hccdb-cohort-and-sorafenib-audit/report-zh.md",
+      "reports/round-26/renotorch-rcc-chain/report-zh.md",
+      "reports/round-32/direction-thyroid-chain/report-zh.md",
+      "reports/round-54/thyroid-nodule-predictive-values-audit/report-zh.md",
+      "reports/round-62/thyroid-overdiagnosis/report-zh.md"
+    ],
+    "result": "已读近邻中，原甲状腺稿为上皮病理、诊断或试验；淋巴瘤近邻为其他器官、不同检测、全病种原始研究或元分析。两 DOI 与本轮表位置无旧案命中。"
+  },
+  "searches": [
+    {
+      "method": "公开精确 DOI 查询，仅 PubPeer、Retraction Watch、Blacklight、Metascience Observatory 域",
+      "queries": [
+        {
+          "q": "\"10.3389/fendo.2020.00542\"",
+          "domains": [
+            "pubpeer.com",
+            "retractionwatch.com",
+            "blacklight.science",
+            "metascienceobservatory.org"
+          ]
+        },
+        {
+          "q": "\"10.3969/j.issn.1674-8115.2024.01.007\"",
+          "domains": [
+            "pubpeer.com",
+            "retractionwatch.com",
+            "blacklight.science",
+            "metascienceobservatory.org"
+          ]
+        }
+      ],
+      "result": "返回空结果"
+    },
+    {
+      "method": "Blacklight 公告和 Metascience Observatory Findings 网页正文查询两个 DOI",
+      "queries": [
+        {
+          "ref_id": "https://blacklight.science/posts/papers-report-rng-data/",
+          "pattern": "10.3389/fendo.2020.00542"
+        },
+        {
+          "ref_id": "https://blacklight.science/posts/papers-report-rng-data/",
+          "pattern": "10.3969/j.issn.1674-8115.2024.01.007"
+        },
+        {
+          "ref_id": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+          "pattern": "10.3389/fendo.2020.00542"
+        },
+        {
+          "ref_id": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+          "pattern": "10.3969/j.issn.1674-8115.2024.01.007"
+        }
+      ],
+      "result": "四个公开文字查询均为零命中"
+    },
+    {
+      "method": "两 DOI 加 correction/erratum 或勘误、更正、字段进行公开检索",
+      "queries": [
+        {
+          "q": "\"10.3389/fendo.2020.00542\" correction corrigendum erratum retraction thyroid"
+        },
+        {
+          "q": "\"10.3969/j.issn.1674-8115.2024.01.007\" 更正 勘误 9.6 女"
+        }
+      ],
+      "result": "结果有原文、目录、普通引文；检查范围未见对应两格问题的在先披露或正式勘误"
+    }
+  ],
+  "boundary": "公开页面及索引有界检索，未取受限入口、等价版本或完整名册。"
+}
