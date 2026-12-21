@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "scope": "Formally published adult human clinical aggregate counts and rounded operating-point statistics. No individual data, images, procedures or network acquisition.",
+  "gao_2024": {
+    "doi": "10.1186/s12880-024-01367-5",
+    "full_total": 178,
+    "pathology_low": 100,
+    "pathology_high": 78,
+    "described_training_n": 125,
+    "described_validation_n": 53,
+    "validation_n_in_two_printed_captions": 93,
+    "metric_order": [
+      "sensitivity",
+      "specificity",
+      "accuracy"
+    ],
+    "training_results": {
+      "clinical": [
+        "0.615",
+        "0.980",
+        "0.855"
+      ],
+      "radiomic": [
+        "0.923",
+        "0.880",
+        "0.895"
+      ],
+      "combined": [
+        "0.962",
+        "0.900",
+        "0.921"
+      ]
+    },
+    "validation_results": {
+      "clinical": [
+        "0.607",
+        "0.945",
+        "0.765"
+      ],
+      "radiomic": [
+        "0.884",
+        "0.870",
+        "0.882"
+      ],
+      "combined": [
+        "0.923",
+        "0.871",
+        "0.892"
+      ]
+    },
+    "validation_abstract_combined": [
+      "0.923",
+      "0.897",
+      "0.892"
+    ],
+    "combined_auc_training": "0.974",
+    "combined_auc_validation": "0.960",
+    "validate_min_denominator_scan_limit": 300
+  },
+  "zhang_nantong_2024": {
+    "doi": "10.3969/j.issn.1005-8982.2024.07.014",
+    "n": 204,
+    "low_thymoma": 98,
+    "high_thymoma": 62,
+    "thymic_carcinoma": 44,
+    "diagnostic_rows_in_order": [
+      "maximum enhancement CT",
+      "maximum difference CT",
+      "ADC",
+      "combination"
+    ],
+    "carcinoma": {
+      "sensitivity_pct": [
+        "68.19",
+        "72.73",
+        "77.27",
+        "81.82"
+      ],
+      "specificity_pct": [
+        "71.25",
+        "77.50",
+        "76.25",
+        "92.50"
+      ],
+      "combination_specificity_CI_printed_CN": [
+        "0.838",
+        "0.96.9"
+      ],
+      "combination_specificity_CI_printed_EN": [
+        "0.838",
+        "0.969"
+      ]
+    },
+    "high_vs_low": {
+      "sensitivity_pct": [
+        "67.74",
+        "70.97",
+        "74.19",
+        "83.87"
+      ],
+      "specificity_pct": [
+        "79.59",
+        "73.47",
+        "71.43",
+        "85.71"
+      ]
+    }
+  },
+  "zhang_anhui_2023": {
+    "doi": "10.19405/j.cnki.issn1000-1492.2023.02.025",
+    "n": 81,
+    "low": 62,
+    "high": 19,
+    "maximum_CT": {
+      "sensitivity_pct": "68.4",
+      "specificity_pct": "96.8",
+      "AUC": "0.884"
+    },
+    "difference_CT": {
+      "sensitivity_pct": "89.5",
+      "specificity_pct": "72.6",
+      "AUC": "0.833"
+    }
+  },
+  "zhao_nanfang_2024": {
+    "doi": "10.12122/j.issn.1674-4500.2024.08.10",
+    "n": 221,
+    "low": 105,
+    "high_includes_thymic_carcinoma": 116,
+    "training_counts_low_high": [
+      74,
+      85
+    ],
+    "validation_counts_low_high": [
+      31,
+      31
+    ],
+    "methods": [
+      "logistic",
+      "random_forest",
+      "tree",
+      "SVM"
+    ],
+    "training_AUC": [
+      "0.793",
+      "0.854",
+      "0.761",
+      "0.816"
+    ],
+    "validation_AUC": [
+      "0.819",
+      "0.742",
+      "0.710",
+      "0.811"
+    ]
+  },
+  "wang_huang_review_2025": {
+    "doi": "10.1186/s12885-025-13909-3",
+    "gao_reference": 39,
+    "reported_Gao_validation_auc": "0.960"
+  }
+}
