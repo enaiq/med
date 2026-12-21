@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "abbreviations": {
+    "PA": "pleomorphic adenoma",
+    "BCA": "basal cell adenoma",
+    "WT": "Warthin tumor / adenolymphoma"
+  },
+  "han_2025": {
+    "journal_record_id": "1160050650907337429",
+    "scope": "preoperative histogram study comparing two postoperative pathological diagnoses",
+    "eligible_patients": {
+      "PA": 55,
+      "BCA": 35
+    },
+    "period": "2017-01 to 2023-12",
+    "working_point": {
+      "marker_label": "arterial-phase 90th percentile (publisher abstract)",
+      "sensitivity_percent": "90.50",
+      "specificity_percent": "84.00"
+    },
+    "AUC": "0.876"
+  },
+  "shen_2018": {
+    "doi": "10.3969/j.issn.1674-4500.2018.01.06",
+    "pathology_groups": {
+      "PA": 16,
+      "WT": 10,
+      "BCA": 4
+    },
+    "total": 30,
+    "analysis_scope": "three-group imaging-feature comparison; bilingual abstract reports P<0.05"
+  },
+  "li_2025": {
+    "article_record_id": "385383026",
+    "institution": "Xinxiang First People's Hospital",
+    "diagnostic_labels_reported": {
+      "PA": 190,
+      "BCA": 66
+    },
+    "split": {
+      "training": 179,
+      "validation": 77
+    },
+    "AUC_of_combined_model": {
+      "training": "0.907",
+      "validation": "0.916"
+    }
+  }
+}

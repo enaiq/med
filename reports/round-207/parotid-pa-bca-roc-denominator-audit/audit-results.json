@@ -1,0 +1,143 @@
+{
+  "han_2025": {
+    "orientation_full_and_possible_subpools": {
+      "PA": {
+        "full_sample_denominators": [
+          55,
+          35
+        ],
+        "compatible_print_2dp_counts": [
+          [],
+          []
+        ],
+        "compatible_print_1dp_counts": [
+          [],
+          []
+        ],
+        "nearest_integer_rates": [
+          {
+            "numerator": 50,
+            "denominator": 55,
+            "percent": 90.9090909090909
+          },
+          {
+            "numerator": 29,
+            "denominator": 35,
+            "percent": 82.85714285714286
+          }
+        ],
+        "conditional_1dp_subpool_positive_and_negative_denominators": [
+          [
+            21,
+            25
+          ],
+          [
+            42,
+            25
+          ]
+        ]
+      },
+      "BCA": {
+        "full_sample_denominators": [
+          35,
+          55
+        ],
+        "compatible_print_2dp_counts": [
+          [],
+          []
+        ],
+        "compatible_print_1dp_counts": [
+          [],
+          []
+        ],
+        "nearest_integer_rates": [
+          {
+            "numerator": 32,
+            "denominator": 35,
+            "percent": 91.42857142857143
+          },
+          {
+            "numerator": 46,
+            "denominator": 55,
+            "percent": 83.63636363636364
+          }
+        ],
+        "conditional_1dp_subpool_positive_and_negative_denominators": [
+          [
+            21,
+            25
+          ],
+          [
+            21,
+            50
+          ]
+        ]
+      }
+    },
+    "sensitivity_print_window_2dp": [
+      "18099/20000",
+      "18101/20000"
+    ],
+    "minimum_sensitivity_counts_2dp": {
+      "numerator": 162,
+      "denominator": 179
+    },
+    "sensitivity_2dp_with_denominator_no_larger_than_90": [],
+    "specificity_2dp_with_denominator_no_larger_than_55": [
+      [
+        21,
+        25
+      ],
+      [
+        42,
+        50
+      ]
+    ],
+    "sensitivity_and_specificity_1dp_candidates_no_larger_than_55": [
+      [
+        [
+          19,
+          21
+        ],
+        [
+          38,
+          42
+        ]
+      ],
+      [
+        [
+          21,
+          25
+        ],
+        [
+          42,
+          50
+        ]
+      ]
+    ],
+    "empirical_auc_rank_score_candidates_given_n_pair": {
+      "pair_count": 1925,
+      "scores_half_pairs": [
+        1685.5,
+        1686.0,
+        1686.5,
+        1687.0
+      ],
+      "rank_auc_values": [
+        0.8755844155844156,
+        0.8758441558441559,
+        0.876103896103896,
+        0.8763636363636363
+      ]
+    }
+  },
+  "descriptive_study_control_pathology_total": 30,
+  "MRI_split_labels_control": {
+    "diagnostic_group_count": 256,
+    "split_count": 256,
+    "AUC_labels": {
+      "training": "0.907",
+      "validation": "0.916"
+    }
+  }
+}
