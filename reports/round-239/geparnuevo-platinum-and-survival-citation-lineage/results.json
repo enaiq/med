@@ -1,0 +1,64 @@
+{
+  "identity": {
+    "target": "GeparNuevo",
+    "nct": "NCT02685059",
+    "adultReportedAgeRange": [
+      23,
+      76
+    ],
+    "randomized": 174
+  },
+  "trialLabels": {
+    "platinumInDomesticTable": true,
+    "platinumInAuthorPrimaryReport": false,
+    "reference58IsPrimaryReport": true,
+    "reference58IsLaterSurvivalVersion": false,
+    "primaryEndpoint": "pCR",
+    "secondaryEndpoints": [
+      "iDFS",
+      "DDFS",
+      "OS"
+    ],
+    "tablePCRMatchesPrimary": true,
+    "tableSurvivalPairAndPMatchHospital_iDFS": true
+  },
+  "survivalTriplets": {
+    "endpointOrder": [
+      "iDFS",
+      "DDFS",
+      "OS"
+    ],
+    "cma2025DistinctTriplets": 1,
+    "hospital2022DistinctTriplets": 3,
+    "author2021DistinctTriplets": 3,
+    "perEndpoint": [
+      {
+        "label": "iDFS",
+        "threeYearRateDifferencePercentagePoints": 8.4,
+        "cnAndHospitalRatesSame": true,
+        "cnAndHospitalSameHR": true,
+        "cnAndHospitalSameCI": true,
+        "cnAndHospitalSameP": false,
+        "authorEarlyHR": 0.54
+      },
+      {
+        "label": "DDFS",
+        "threeYearRateDifferencePercentagePoints": 13.3,
+        "cnAndHospitalRatesSame": true,
+        "cnAndHospitalSameHR": false,
+        "cnAndHospitalSameCI": false,
+        "cnAndHospitalSameP": false,
+        "authorEarlyHR": 0.37
+      },
+      {
+        "label": "OS",
+        "threeYearRateDifferencePercentagePoints": 11.7,
+        "cnAndHospitalRatesSame": true,
+        "cnAndHospitalSameHR": false,
+        "cnAndHospitalSameCI": false,
+        "cnAndHospitalSameP": false,
+        "authorEarlyHR": 0.26
+      }
+    ]
+  }
+}
