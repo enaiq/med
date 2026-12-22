@@ -1,0 +1,158 @@
+{
+  "audit": "KEYNOTE-119 printed cutoff in article prose and table",
+  "baseline": {
+    "commit": "67fc307c2b223983d00f024e3ee295da9007bc4bbefded2e9bd0b3c6c4898749",
+    "tree": "91f6af4ce21cb27910c3dbe57ec34293ac6e3ecacc54eb0fca94c97d25651950",
+    "entries": 12507,
+    "truncated": false,
+    "near_reports_read": [
+      {
+        "path": "reports/round-141/ascent-tnbc-endpoint-lineage/report-zh.md",
+        "sha": "941ca313bd29e8f76c51759e9b76874971e912c617dc1c546f5700bd07101088",
+        "body_read": true,
+        "exact_mother_terms": []
+      },
+      {
+        "path": "reports/round-141/ascent-tnbc-endpoint-lineage/sacituzumab-meta-estimand-addendum/report-zh.md",
+        "sha": "695db4d209adebfe39c78a51511f955e6b6a1d32dd5d036c24c1917cce858fda",
+        "body_read": true,
+        "exact_mother_terms": []
+      },
+      {
+        "path": "reports/round-222/impassion130-os-hierarchy-and-safety-lineage/report-zh.md",
+        "sha": "944fd45126e8f5ce66f0a7e7a52e984050ba7b176a32404f2ee2c74806b7cb3a",
+        "body_read": true,
+        "exact_mother_terms": []
+      },
+      {
+        "path": "reports/round-239/geparnuevo-platinum-and-survival-citation-lineage/report-zh.md",
+        "sha": "4c7beb6bfc7386090b5d6f54dcb66005ba7dd3b1def91721edb3184177be54ce",
+        "body_read": true,
+        "exact_mother_terms": []
+      },
+      {
+        "path": "reports/round-240/brightness-enrollment-and-evidence-level-lineage/report-zh.md",
+        "sha": "525e6155c6f2c03db3f333b1dcbe28671319d38fd5db482164a8d20a2d4b7eb3",
+        "body_read": true,
+        "exact_mother_terms": []
+      },
+      {
+        "path": "reports/round-28/torchlight-tnbc-chain/report-zh.md",
+        "sha": "d72e6d3599b1f5b265a5f6ef3c8a81a14d5d70e6a173a41c6a923104d34cd63a",
+        "body_read": true,
+        "exact_mother_terms": []
+      },
+      {
+        "path": "reports/round-44/lar-tnbc-wgcna-denominator-and-scope-audit/report-zh.md",
+        "sha": "72b49d3e24cc39b4505d5f51ce20451d0874880bf61e6625a9b316c6c24b4703",
+        "body_read": true,
+        "exact_mother_terms": []
+      }
+    ]
+  },
+  "trial": {
+    "nct": "NCT02555657",
+    "minimum_age_years": 18,
+    "design_label": "randomised, open-label, phase 3",
+    "group_order": [
+      "pembrolizumab",
+      "investigator-choice chemotherapy"
+    ],
+    "n_randomized_by_arm": [
+      312,
+      310
+    ],
+    "n_randomized": 622,
+    "formal_primary_os_roles": [
+      "CPS >= 10",
+      "CPS >= 1",
+      "all participants"
+    ],
+    "formal_all_population_superiority_gate": "CPS >= 1 superiority"
+  },
+  "check": {
+    "within_publication": {
+      "narrative_symbol": ">",
+      "table_symbol": ">=",
+      "threshold": 20,
+      "n_table_by_arm": [
+        57,
+        52
+      ],
+      "median_pfs_table_months": [
+        3.4,
+        2.4
+      ],
+      "median_os_table_months": [
+        14.9,
+        12.5
+      ]
+    },
+    "author_meeting_abstract": {
+      "exploratory_symbol": ">=",
+      "threshold": 20,
+      "endpoint_in_exploratory_text": "OS",
+      "median_os_months": [
+        14.9,
+        12.5
+      ],
+      "hr": 0.58,
+      "ci95": [
+        0.38,
+        0.88
+      ],
+      "results_cutoff": "2019-04-11"
+    }
+  },
+  "sources": [
+    {
+      "id": "CN-JOURNAL",
+      "author": "Yuehua Liang, Xiaoran Liu, Kun Li, Huiping Li",
+      "title": "Current situation of programmed cell death protein 1/programmed cell death ligand 1 inhibitors in advanced triple-negative breast cancer",
+      "journal": "Chinese Journal of Cancer Research",
+      "year": 2022,
+      "pages": "34(2):117–130",
+      "doi": "10.21147/j.issn.1000-9604.2022.02.07",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9086576/",
+      "locators": {
+        "narrative": "Single-agent wording at end of PD-1 inhibitors + chemotherapy paragraph, searchable CPS>20",
+        "table": "Table 2, print p.125, four KEYNOTE-119 rows ending in PD-L1+ (CPS≥20)",
+        "citation": "Table 2 reference (26); Winer et al., formal Lancet Oncology report"
+      },
+      "role": "domestic review audited; published wording and table, not a clinical dataset"
+    },
+    {
+      "id": "AUTHOR-LBA21",
+      "author": "Javier Cortes et al., trial-author conference abstract",
+      "journal": "Annals of Oncology",
+      "year": 2019,
+      "pages": "30(Suppl 5):v859–v860",
+      "doi": "10.1093/annonc/mdz394.010",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2819%2960370-4/fulltext",
+      "locators": {
+        "table": "LBA21, arm labels and all-randomized n",
+        "methods": "primary OS populations and superiority gate",
+        "results": "11 Apr 2019 cutoff, exploratory CPS ≥20 OS. The primary/secondary results table does not list a ≥20 PFS row."
+      },
+      "role": "primary trial-author abstract; exploratory OS context distinct from the domestic PFS editorial label"
+    },
+    {
+      "id": "AUTHOR-FINAL",
+      "author": "Eric P Winer et al.",
+      "journal": "Lancet Oncology",
+      "year": 2021,
+      "pages": "22(4):499–511",
+      "doi": "10.1016/S1470-2045(20)30754-3",
+      "pmid": 33676601,
+      "role": "formal report identified in the cited bibliography; earlier visible publisher-indexed Methods and Findings confirm adults, identities and randomization counts; no full text used"
+    }
+  ],
+  "prior_check": {
+    "queries": [
+      "NCT02555657 KEYNOTE-119 correction erratum PubPeer Blacklight 30754-3",
+      "KEYNOTE-119 3.4 2.4 CPS>20 Liang difference error published"
+    ],
+    "result": "No discussion of the specific two inequalities was identified in the returned public results. Earlier reporting of the ≥20 exploratory estimate is credited to the trial authors. This is a bounded index check; no comprehensive novelty claim."
+  },
+  "scope": "Public adult aggregate publishing fields only. The count at the exact boundary of 20, participant classification, effect on estimates and intent are outside the evidence. Figure images and individual records were not used."
+}
