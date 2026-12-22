@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "round": 309,
+  "trial": {
+    "label": "KEYNOTE-756",
+    "id": "NCT03725059",
+    "registry": "https://clinicaltrials.gov/study/NCT03725059",
+    "registryLocator": "Ages Eligible, L1391",
+    "minimumAge": 18
+  },
+  "sources": {
+    "bulletin": {
+      "name": "北肿《全球肿瘤快讯》",
+      "url": "https://www.bjcancer.org/Html/News/Articles/17843.html",
+      "type": "国内机构会讯",
+      "locator": "L69和L71 综述ESMO同场及试验名；L82 为首次中期评估，8.5%后紧接括号P；L117 编译署名",
+      "printedP": 0.005,
+      "rates": [
+        24.3,
+        15.6
+      ],
+      "reportedDifferencePP": 8.5,
+      "medianFollowUpMonths": 33.2
+    },
+    "article": {
+      "author": "Cardoso 等",
+      "url": "https://www.nature.com/articles/s41591-024-03415-7",
+      "journal": "Nature Medicine",
+      "doi": "10.1038/s41591-024-03415-7",
+      "issue": "31:442–448",
+      "online": "2025-01-21",
+      "locators": {
+        "testedStatistic": "Efficacy, L55–56: 同句观察值、下一句预设显著性标准",
+        "subgroups": "Efficacy, L59: 三个相应含端点亚组、组级人数"
+      },
+      "testedP": 0.00005,
+      "prespecifiedCriterion": 0.005,
+      "randomizedArms": [
+        635,
+        643
+      ],
+      "cohortTotal": 1278,
+      "rates": [
+        24.3,
+        15.6
+      ],
+      "reportedDifferencePP": 8.5,
+      "differenceCI": [
+        4.2,
+        12.8
+      ],
+      "subgroups": [
+        {
+          "slot": "甲",
+          "operator": ">=",
+          "n": 971
+        },
+        {
+          "slot": "乙",
+          "operator": ">=",
+          "n": 512
+        },
+        {
+          "slot": "丙",
+          "operator": ">=",
+          "n": 254
+        }
+      ]
+    },
+    "authorConference": {
+      "year": 2023,
+      "id": "LBA21",
+      "url": "https://www.annalsofoncology.org/article/S0923753423041558/pdf#page=1",
+      "locator": "Annals of Oncology 作者会摘正式PDF，L67；本次期中分析结果，数据截止2023-05-25",
+      "testedP": 0.00005,
+      "rates": [
+        24.3,
+        15.6
+      ],
+      "reportedDifferencePP": 8.5
+    },
+    "chinesePeer": {
+      "year": 2025,
+      "name": "《中国癌症杂志》",
+      "doi": "10.19401/j.cnki.1007-3639.2025.02.006",
+      "pdf": "https://www.china-oncology.com/fileup/1007-3639/PDF/1742381065222-729640604.pdf#page=3",
+      "referencePage": "https://www.china-oncology.com/zh/article/doi/10.19401/j.cnki.1007-3639.2025.02.006/",
+      "locators": {
+        "body": "印页197 L49，［6］、总体P及三个门槛操作符",
+        "bibliography": "正式刊网页 L130［6］指 Cardoso 等 Nature Medicine 2025，同题首报"
+      },
+      "correctOverallP": 0.00005,
+      "citedReferenceNumber": 6,
+      "subgroups": [
+        {
+          "slot": "甲",
+          "operator": ">",
+          "n": 971
+        },
+        {
+          "slot": "乙",
+          "operator": ">",
+          "n": 512
+        },
+        {
+          "slot": "丙",
+          "operator": ">",
+          "n": 254
+        }
+      ]
+    }
+  },
+  "dedup": {
+    "repository": "enaiq/med",
+    "reviewBranch": "review/med-audits",
+    "commit": "719d5d446f1c11c2bdf917f9f6aa04d41a290d073af78e343f7519d4aef3e134",
+    "fixedTree": "c7c8b6d390a452a669f69d641a3ee3fde55203b14e1ee6c09b51381e85ce9d42",
+    "treeEntries": 13195,
+    "actualNotes": [
+      {
+        "round": 28,
+        "file": "report-zh.md",
+        "sha": "d72e6d3599b1f5b265a5f6ef3c8a81a14d5d70e6a173a41c6a923104d34cd63a"
+      },
+      {
+        "round": 239,
+        "file": "report-zh.md",
+        "sha": "4c7beb6bfc7386090b5d6f54dcb66005ba7dd3b1def91721edb3184177be54ce"
+      },
+      {
+        "round": 240,
+        "file": "report-zh.md",
+        "sha": "525e6155c6f2c03db3f333b1dcbe28671319d38fd5db482164a8d20a2d4b7eb3"
+      },
+      {
+        "round": 289,
+        "file": "report-zh.md",
+        "sha": "a2453b4b090306db752efaaed3cf313289b87b6b21aa2d00ac3299c7fb54ce9f"
+      },
+      {
+        "round": 292,
+        "file": "report-zh.md",
+        "sha": "6970e999939aab1c45ddda69254b37ce2d465752048c522ea4ec6f019e3884c0"
+      },
+      {
+        "round": 307,
+        "file": "report-zh.md",
+        "sha": "f6280b4497091745b1ef66847db542c7ef51fa9dc05ed21b40fd86b6184c2067"
+      },
+      {
+        "round": 308,
+        "file": "report-zh.md",
+        "sha": "72f1c24a73d3000b9632221de0f30a65668c1c2b27564cd0b878d1dc217d16ff"
+      },
+      {
+        "round": 173,
+        "file": "report-zh.md",
+        "sha": "8edcb26c6a3b869cba752ee15071fb025e6c04b8b21d76e4d400b2d199fcbf30"
+      },
+      {
+        "round": 273,
+        "file": "report-zh.md",
+        "sha": "ee6a625bd570a565c56f3a239a4eef393775e0e754960adb0706b1b6beecc3b1"
+      }
+    ],
+    "boundedPublicSearch": [
+      "KEYNOTE-756 0.005 0.00005 乳腺 更正",
+      "KEYNOTE-756 2025.02.006 亚组 界值",
+      "KEYNOTE-756 s41591-024-03415-7 correction PubPeer Blacklight"
+    ]
+  },
+  "limits": "仅比较已公开成人随机人群及刊载字段。亚组界值以甲乙丙代称，只比包含等于端点的规则与组级人数，不估计边界人数，不解释亚组疗效、机制或实施，不推断转写过程或研究者意图。"
+}
