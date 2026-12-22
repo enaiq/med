@@ -1,0 +1,51 @@
+{
+  "repo": "enaiq/med",
+  "ref": "review/med-audits",
+  "commit": "f921d826bc87e95a0268f2b7055b60ad1c661655d831ab3c178a13bf362362ef",
+  "tree": "eee29aabaa09975452782f6fb9d04d2995c69f077696d8ee31062f03a843a366",
+  "validation": {
+    "n": 13270,
+    "previous": 13255,
+    "added_child_nodes": 14,
+    "added_tree_entry": 1,
+    "reports_tree": "a5a3ab9e7042e8b9b25ebf241a7e3579e9c137bf76cb9ca620f1fc407c2e76b6",
+    "new_child_tree": "0b61447a1d16a556d14795a3204a26ca110362a618efdae8f5bcc4ea32e34619"
+  },
+  "real_prior_reads": [
+    {
+      "path": "reports/round-108/fl-histology-lineage/report-zh.md",
+      "blob": "69c0f86a6d0f0bc562c2dde6befd189d905bef5011fcc24050e58600ce48654e",
+      "comparison": "既有1845人多中心谱系的 Zha .01139-6、林 .2022.06.003 与吕骨髓183 .00222。另逐字核旧 sources、prior-checks；本次是天津医大肿瘤医院926/后续18的另刊字段，不推定病例独立。"
+    },
+    {
+      "path": "reports/round-274/gadolin-fatal-event-and-follicular-denominator-audit/report-zh.md",
+      "blob": "2e26559304f7eb3b33dc0fa6fb413e4567cee15814980ddd183b918f227202fa",
+      "comparison": "GADOLIN 的随机分析人群及出版引用标签，分轨。"
+    },
+    {
+      "path": "reports/round-290/adult-duodenal-follicular-lymphoma-citation-range-and-label-audit/report-zh.md",
+      "blob": "496a7e45f3e7844539ac71b5e0cf0d21e20da457a86ba8b176e6ef5b88d97d75",
+      "comparison": "十二指肠型成人FL文献随访范围和词汇，分轨。"
+    }
+  ],
+  "external": [
+    {
+      "query": "\"10.3389/fonc.2022.863021\" corrigendum OR erratum OR correction OR \"55%\" \"40–70\"",
+      "result": "正式原著、书目与转引。未见同一条件界限或针对相同字段的更正。"
+    },
+    {
+      "query": "\"10.3389/fonc.2022.863021\" \"24-90\" \"18–90\"",
+      "result": "原著及书目索引；查证取原刊正文和表1。"
+    },
+    {
+      "queries": [
+        "site:pubpeer.com \"10.3389/fonc.2022.863021\"",
+        "site:blacklight.science \"10.3389/fonc.2022.863021\"",
+        "site:metascienceobservatory.org \"10.3389/fonc.2022.863021\"",
+        "site:retractionwatch.com \"10.3389/fonc.2022.863021\""
+      ],
+      "result": "四条限定公开索引本次无命中；不等于站点完整内容。"
+    }
+  ],
+  "access_boundary": "Parallel 搜索首报重连，此路与等价停止；采用独立正常公共搜索而未恢复该连接。历史门与冻结维持。"
+}

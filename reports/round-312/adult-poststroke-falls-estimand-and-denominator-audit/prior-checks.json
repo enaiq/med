@@ -1,0 +1,61 @@
+{
+  "as_of_utc": "2026-12-22",
+  "base": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "f921d826bc87e95a0268f2b7055b60ad1c661655d831ab3c178a13bf362362ef",
+    "tree": "eee29aabaa09975452782f6fb9d04d2995c69f077696d8ee31062f03a843a366",
+    "planner_checked_entries": 13270
+  },
+  "fixed_reports_read": [
+    {
+      "path": "reports/round-219/bilateral-vestibulopathy-population-and-fall-denominator-audit/report-zh.md",
+      "read_sha": "e450f245b26481bf4b7b6c78d15d6386da7e44fe332702dba669d25ae60f4d1b",
+      "scope": "安特卫普前庭病69人与美国前庭群，病种、队列不同"
+    },
+    {
+      "path": "reports/round-257/adult-neurogenic-orthostatic-hypotension-function-citation-audit/report-zh.md",
+      "read_sha": "77dab4a461dcb211ee2cb6777e95062a6d022cce98f1f5a06ce71289828c791a",
+      "scope": "帕金森、多系统萎缩体位性低血压及成人问卷"
+    },
+    {
+      "path": "reports/round-293/post-stroke-dystonia-denominator-and-publication-match-audit/report-zh.md",
+      "read_sha": "f147a0ad20ed6399ca1b5da56b88fe01a83c6fdd7e9d15e30f0b23fc32b6dc8a",
+      "scope": "巴基斯坦2015–2016卒中肌张力障碍"
+    },
+    {
+      "path": "reports/round-304/ischemic-stroke-end-count-and-confidence-interval-audit/report-zh.md",
+      "read_sha": "a5b16914311067cb68d1503acb9d11025c48dfb2083bb22fd8ec18edb886b122",
+      "scope": "有同名深圳医院，但为2016–19单院624名缺血卒中、72小时早期功能恶化；本轮是另一招募框及跌倒筛选624，时间部分相交不代表人员独立或相同"
+    },
+    {
+      "path": "reports/round-308/poststroke-sleep-breathing-count-and-odds-citation-audit/report-zh.md",
+      "read_sha": "a2d7a0fd635013c2b71d950d557121ca4328960d1778fbb523091f174e715929",
+      "scope": "广州卒中后睡眠及正式共识的OR措辞，不同队列"
+    },
+    {
+      "path": "reports/round-309/adult-poststroke-depression-paired-family-function-audit/report-zh.md",
+      "read_sha": "7d1cb33bf61f189b492594d516bcf32008b7ce9e7d5ea2fbae89fe1d826a4a2d",
+      "scope": "南京2020年124配对六个月抑郁症状"
+    },
+    {
+      "path": "reports/round-310/adult-poststroke-apathy-denominator-and-test-audit/report-zh.md",
+      "read_sha": "ba1b7d3d37082bd9073e1db2040f587c98b9048ecdbf521f7b2c51b0b52fd357",
+      "scope": "上海244例非致残性缺血性事件早期淡漠"
+    },
+    {
+      "path": "reports/round-311/adult-poststroke-delirium-validation-arithmetic-audit/report-zh.md",
+      "read_sha": "316df1b0516e7bd0388e0b2093ffbd667f2d0c427893c06f49e8e8aaf6b89590",
+      "scope": "天津2023–24单中心卒中后谵妄627人"
+    }
+  ],
+  "queries": [
+    "\"10.1097/MD.0000000000045661\" (PubPeer OR Retraction Watch OR Blacklight OR Evidence Guide OR Metascience Observatory OR correction OR erratum)",
+    "\"10.2147/CIA.S486252\" \"24.4%\" (correction OR corrigendum OR erratum OR PubPeer OR Blacklight OR Metascience Observatory OR Evidence Guide)",
+    "\"ChiCTR-2000034067\" \"624\" \"741\" Longshi registry (critique OR correction OR PubPeer OR audit OR erratum)",
+    "\"因素\" \"跌倒\" \"龙氏\" \"7430\" \"624\" \"2.66\" 勘误",
+    "\"7430\" \"Longshi\" ChiCTR-2000034067 falls patients 624 paper registry stroke China DOI"
+  ],
+  "bounded_result": "所见为原稿、同登记发表、引用和相关项目题录；没有发现逐项核对这两个刊面比率的勘误或既有报告。结果限公开关键词索引；Blacklight CSV保持关闭。2023年同机构 Longshi 869人论文的公开摘要未提供与本轮样本同一的判据，因此只识别为相关研究、不合并。",
+  "stops": "《中国康复理论与实践》2024候选同刊页面首次访问报错，停止原与等价；另一中国团队 Clinical Interventions in Aging 候选随后访问报错，停止原与等价，只用此前合法可见作者摘要的三字段。历次访问及整包冻结保持。"
+}
