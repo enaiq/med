@@ -1,0 +1,141 @@
+{
+  "trial": {
+    "name": "NSABP B‑27",
+    "registration_id": "NCT00002707",
+    "registration_identity_status": "门前题录显示对应同一试验；登记正文直访仅网页框架，登记细节未纳。",
+    "source_reports_by_year": [
+      {
+        "year": 2003,
+        "doi": "10.1200/JCO.2003.12.005",
+        "role": "正式题录：初步反应报告"
+      },
+      {
+        "year": 2004,
+        "issue": "Breast Cancer Res Treat 88:S16",
+        "role": "Bear 2005文献[5]著录的B‑27作者会摘，只用书目身份"
+      },
+      {
+        "year": 2005,
+        "doi": "10.1186/bcr1221",
+        "role": "Bear同母正式会刊完整公开正文：本次对位的五年RFS"
+      },
+      {
+        "year": 2006,
+        "doi": "10.1200/JCO.2005.04.1665",
+        "role": "正式题录：后续生存报告；未用于顺序对照"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "cn1",
+      "page": "meeting.dxy.cn/48/article/i3911-p1.html",
+      "url": "https://meeting.dxy.cn/48/article/i3911-p1.html",
+      "title": "刘健教授：PET-CT预测乳腺癌新辅助化疗效果的临床研究新进展",
+      "carrier": "丁香园第十届全国临床肿瘤学大会暨2007年CSCO学术年会专题，会议信息",
+      "date": "2007-09-22",
+      "locators": "L40发布信息；L59 NSABP B‑27[3]段：A/B/C、2,411、B对A/DFS/OS、后接RFS括号；L79署丁香园通讯员。"
+    },
+    {
+      "id": "cn2",
+      "url": "https://meeting.dxy.cn/48/article/i3911-p2.html",
+      "carrier": "同一会讯第二页",
+      "locators": "L75“参考文献(略)”"
+    },
+    {
+      "id": "bear2005",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4231901/",
+      "title": "Primary chemotherapy for operable breast cancer: the NSABP experience",
+      "carrier": "Bear, Breast Cancer Research 2005;7(Suppl 1):S17，正式会刊",
+      "doi": "10.1186/bcr1221",
+      "locators": "L34书目；L73–75两个试验及B‑27三个组；L81句明定B‑27的II比I、DFS/RFS与P；L94其自身[5]的2004会摘书目"
+    }
+  ],
+  "aligned_indicators": {
+    "randomized_total": {
+      "portal": 2411,
+      "author": 2411
+    },
+    "arm_correspondence": {
+      "A": "I",
+      "B": "II",
+      "C": "III"
+    },
+    "portal_dfs_comparison": "B/A",
+    "author_dfs_comparison": "II/I",
+    "five_year_dfs": {
+      "portal": [
+        72,
+        67
+      ],
+      "author": [
+        72,
+        67
+      ]
+    },
+    "portal_rfs_written_comparison": "B相较A",
+    "author_rfs_comparison": "II/I",
+    "five_year_rfs": {
+      "portal_printed_sequence": [
+        69,
+        74
+      ],
+      "author_ii_i": [
+        74,
+        69
+      ],
+      "p_portal": 0.03,
+      "p_author": 0.03,
+      "hr_author": 0.81
+    }
+  },
+  "check_context": {
+    "checked_date_utc": "2026-12-22",
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "fixed_commit": "b57b5bb8001b43a7ee50f20dcea4cc85330e368df5898438eda32d8168166be3",
+    "fixed_tree": "523e59e4108554c7d2cf5f60b8129651f0a0c3e7b39a720bfe1c1b85b5ae5656",
+    "fixed_entries": 13697,
+    "fixed_actual_reports": [
+      {
+        "path": "reports/round-200/c9741-e1199-adjuvant-reference-lineage/report-zh.md",
+        "sha": "0ca1934207b77f26758486ccf935915b4338b50b3c95bb689f318cf9eec080d0",
+        "mother": "C9741及E1199为异母"
+      },
+      {
+        "path": "reports/round-315/geparsixto-pcr-interval-and-numerator-audit/report-zh.md",
+        "sha": "a4dbfba12d1baecc2b06fb7f7b8dd87a425ab4e019e9389bd668fac5fe7f2cca",
+        "mother": "GeparSixto"
+      },
+      {
+        "path": "reports/round-240/brightness-enrollment-and-evidence-level-lineage/report-zh.md",
+        "sha": "525e6155c6f2c03db3f333b1dcbe28671319d38fd5db482164a8d20a2d4b7eb3",
+        "mother": "BrighTNess"
+      },
+      {
+        "path": "reports/round-292/impassion031-blinding-label-lineage/report-zh.md",
+        "sha": "6970e999939aab1c45ddda69254b37ce2d465752048c522ea4ec6f019e3884c0",
+        "mother": "IMpassion031"
+      },
+      {
+        "path": "reports/round-312/kristine-pcr-and-idfs-citation-audit/report-zh.md",
+        "sha": "3f192d8795b7150562153699bafbc84a240fa20ec9c366ab9ab0a39df9e1b64e",
+        "mother": "KRISTINE"
+      },
+      {
+        "path": "reports/round-326/overview-zh.md",
+        "sha": "122f714cdc29e198edf8bc680a637c92a989702ab24980e5b0b57b6299563483",
+        "mother": "B‑38范围已关闭；概览只用于相邻档案核对。"
+      }
+    ],
+    "related_trial": "Bear同一文章亦述B‑18；本文只用该作者文明确标为B‑27的聚合数字。",
+    "public_queries": [
+      "\"NSABP B-27\" \"69%对74%\" \"0.03\" 组序 勘误",
+      "\"10.1186/bcr1221\" \"NCT00002707\" PubPeer Blacklight \"Retraction Watch\" correction",
+      "\"NSABP B-27\" \"10.1186/bcr1221\" (site:pubpeer.com OR site:retractionwatch.com OR site:metascienceobservatory.org)",
+      "\"i3911-p1\" \"B-27\" 核查 更正 组序"
+    ],
+    "public_observation": "找到国内同一会讯的其他入口，合计一个载体；作者早已刊载逐组数。本次有限检索未定位专门校勘该会讯括号组序的公开记录，未取得Blacklight全量目录。"
+  },
+  "limitations": "只验证同试验、同组级字段以及报道行内的顺序变化。括号可能另用对照组在前；没有逐值标签，不能把这一顺序差断言为作者原文、实际估计、临床结论或动机的改变。会讯参考文献略去，不能核正文[3]的实际书目。2003、2006正式报告的NLM直访触发浏览验证，原及等价均停。"
+}
