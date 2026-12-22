@@ -1,0 +1,50 @@
+{
+  "date_utc": "2026-12-22",
+  "repository": "enaiq/med",
+  "review_commit": "171d539bf76b10879b988ac00c99613c041e3e8f93f36407e559ddb83b10c12e",
+  "tree": "046ffce8862c81782d4664a5458b9a78f4cfe800b6e1dc403107078c6a069025",
+  "reports_tree": "a1bfc5f36db0dc2cd166f499024421dca54fad70bc31f5f9b7b7e2b4e7218125",
+  "tree_verification": "固定顶层及reports树正常读取；新增R323子树b3d793921ca6cd144798e3172adb6bf2acdb706444aa37626e2cdfbf52f72622未截断7条，与父入口合计8，13616→13624。",
+  "fixed_reports_read": [
+    {
+      "path": "reports/round-200/primary-pulmonary-dlbcl-followup-and-cox-audit/report-zh.md",
+      "blob": "56a9c699bbdd0de1ed8b1907cef156dde48dadea588018c4541ee68a5a9e6cc1",
+      "compared": "已核主报、来源及查重说明：Liu 10.21037/tcr-2025-34 为SEER成人880；Hu 10.1177/15330338221075529 为南昌50含DLBCL12。二者旧原及等价不续；新的江苏16不同地点、DOI、组数，均值加权为本次材料。"
+    },
+    {
+      "path": "reports/round-129/pulmonary-malt-cohort-evidence/report-zh.md",
+      "blob": "f023c4ff433ccd31431246dc41334ffda63f7a37ed4094599518f9c6346246b9",
+      "compared": "已实读：Joffe、上海32、北京20、天坛19、上海86及南昌85均各有原文和来源角色，与江苏16不同。"
+    },
+    {
+      "path": "reports/round-315/adult-pulmonary-malt-age-and-death-label-audit/report-zh.md",
+      "blob": "d1aa401a5aa13945567c05858bf285037376b1579180e1a6aaa7b68a4024f6ca",
+      "compared": "实读湘雅二院成年肺MALT14 10.1186/s12957-024-03500-8，不同原刊。"
+    },
+    {
+      "path": "reports/round-97/lc25000-lineage/report-zh.md",
+      "blob": "6beae587752908b6bcad1471793ad2334911a8680353d8eff79429344eeac6af",
+      "compared": "实读旧肺癌图块发表谱系，疾病与组级出处分轨。本次排除图像。"
+    },
+    {
+      "path": "reports/round-288/adult-primary-gastric-dlbcl-model-reporting-audit/report-zh.md",
+      "blob": "9e28248eea503d68eb29cd5c312b2283b8d5179fd15a9855a54b33f4bc12e10b",
+      "compared": "实读南方医院成人胃原发137及模型话语，原发部位和文献不同。"
+    }
+  ],
+  "public_queries": [
+    {
+      "query": "\"10.21037/tcr.2020.02.16\" (site:pubpeer.com OR site:blacklight.science OR site:metascienceobservatory.org OR site:science.caseyhandmer.com OR site:evidence.guide)",
+      "result": "限公开索引回传，本次加权字段未见可核的重复披露。"
+    },
+    {
+      "query": "\"10.21037/tcr.2020.02.16\" (corrigendum OR erratum OR correction OR retraction OR site:retractionwatch.com)",
+      "result": "找到原刊及题录，未见针对两团体均值权重的正式更正。"
+    },
+    {
+      "query": "\"A retrospective study on the clinical characteristics and radiological features of primary pulmonary lymphoma\" \"51.38\" \"55.13\" correction Xie",
+      "result": "回传原刊相应字段；未见两值同一复算的其他原始记录。"
+    }
+  ],
+  "limit": "固定库及公开关键词的范围有限，不作全网首次或未标记主张。"
+}

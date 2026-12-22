@@ -1,0 +1,76 @@
+{
+  "splitTotal": 508,
+  "derivationRatePct": 40.6162464986,
+  "validationRatePct": 40.3973509934,
+  "auc": [
+    {
+      "model": "RF",
+      "upperTextEqual": false,
+      "upperMatchesIfTable3ValueReadAsPercent": true
+    },
+    {
+      "model": "XGBoost",
+      "upperTextEqual": false,
+      "upperMatchesIfTable3ValueReadAsPercent": true
+    },
+    {
+      "model": "ANN",
+      "upperTextEqual": true,
+      "upperMatchesIfTable3ValueReadAsPercent": false
+    }
+  ],
+  "likelihoodRatios": [
+    {
+      "model": "CART",
+      "LRplusRange": [
+        9.2352941176,
+        10.6
+      ],
+      "LRminusRange": [
+        0.2216216216,
+        0.2349726776
+      ],
+      "printedLRplus": "4.33",
+      "printedLRminus": ".10",
+      "LRplusWindowOverlaps": false,
+      "LRminusWindowOverlaps": false
+    },
+    {
+      "model": "SVM",
+      "LRplusRange": [
+        19.8888888889,
+        25.8571428571
+      ],
+      "LRminusRange": [
+        0.0984455959,
+        0.109947644
+      ],
+      "printedLRplus": "9.85",
+      "printedLRminus": ".04",
+      "LRplusWindowOverlaps": false,
+      "LRminusWindowOverlaps": false
+    },
+    {
+      "model": "XGBoost",
+      "LRplusRange": [
+        10.5294117647,
+        12.0666666667
+      ],
+      "LRminusRange": [
+        0.1027027027,
+        0.1147540984
+      ],
+      "printedLRplus": "11.67",
+      "printedLRminus": ".11",
+      "LRplusWindowOverlaps": true,
+      "LRminusWindowOverlaps": true,
+      "control": {
+        "se": 0.9,
+        "sp": 0.9229,
+        "LRplus": 11.673151751,
+        "LRminus": 0.1083541012,
+        "displayMatches": true
+      }
+    }
+  ]
+}

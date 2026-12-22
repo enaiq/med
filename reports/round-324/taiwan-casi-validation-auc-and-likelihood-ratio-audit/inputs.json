@@ -1,0 +1,79 @@
+{
+  "doi": "10.1111/ene.70246",
+  "cohortTotals": {
+    "overall": 508,
+    "derivation": 357,
+    "validation": 151,
+    "casiStudyOutcomeDerivation": 145,
+    "casiStudyOutcomeValidation": 61
+  },
+  "aucs": [
+    {
+      "model": "RF",
+      "section34": {
+        "estimate": ".95",
+        "lower": ".91",
+        "upper": "1.00"
+      },
+      "table3": {
+        "estimate": ".95",
+        "lower": ".91",
+        "upper": "100"
+      }
+    },
+    {
+      "model": "XGBoost",
+      "section34": {
+        "estimate": ".95",
+        "lower": ".91",
+        "upper": "1.00"
+      },
+      "table3": {
+        "estimate": ".95",
+        "lower": ".91",
+        "upper": "100"
+      }
+    },
+    {
+      "model": "ANN",
+      "section34": {
+        "estimate": ".95",
+        "lower": ".91",
+        "upper": ".99"
+      },
+      "table3": {
+        "estimate": ".95",
+        "lower": ".91",
+        "upper": ".99"
+      }
+    }
+  ],
+  "table3": [
+    {
+      "name": "CART",
+      "se": ".79",
+      "sp": ".92",
+      "lrPos": "4.33",
+      "lrNeg": ".10"
+    },
+    {
+      "name": "SVM",
+      "se": ".90",
+      "sp": ".96",
+      "lrPos": "9.85",
+      "lrNeg": ".04"
+    },
+    {
+      "name": "XGBoost",
+      "se": ".90",
+      "sp": ".92",
+      "lrPos": "11.67",
+      "lrNeg": ".11",
+      "mathematicalControl": [
+        0.9,
+        0.9229
+      ]
+    }
+  ],
+  "condition": "A common unweighted validation cohort, a common classification point, paired rates, and ordinary nearest hundredth visible precision."
+}
