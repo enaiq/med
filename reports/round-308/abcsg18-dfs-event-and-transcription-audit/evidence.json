@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "round": 308,
+  "mother": {
+    "id": "NCT00556374",
+    "name": "ABCSG-18",
+    "publishedPopulation": "绝经后成人组级发表",
+    "armOrder": [
+      "试验组",
+      "对照组"
+    ]
+  },
+  "sources": {
+    "author2019": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30795951/",
+      "doi": "10.1016/S1470-2045(18)30862-3",
+      "journal": "Lancet Oncology",
+      "issue": "2019;20(3):339–351",
+      "online": "2019-02-19",
+      "locator": "正式作者摘要 L266–268；Methods 的 DFS 次要结局、Findings 事件人数、8年区间及多重性",
+      "targetRole": "DFS 次要结局",
+      "analysisDescriptor": "without controlling for multiplicity",
+      "eventIndicator": "disease-free survival events",
+      "events": [
+        240,
+        287
+      ],
+      "countsByArm": [
+        1711,
+        1709
+      ],
+      "reportedPercentages": [
+        14,
+        16.8
+      ],
+      "hr": 0.82,
+      "hr95ci": [
+        0.69,
+        0.98
+      ],
+      "coxP": 0.026,
+      "dfs8": {
+        "experimental": {
+          "rate": 80.6,
+          "ci": [
+            78.1,
+            83.1
+          ]
+        },
+        "control": {
+          "rate": 77.5,
+          "ci": [
+            74.8,
+            80.2
+          ]
+        }
+      }
+    },
+    "author2015": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26040499/",
+      "doi": "10.1016/S0140-6736(15)60995-3",
+      "year": 2015,
+      "locator": "正式作者摘要 Methods",
+      "primaryRole": "首次临床骨折的时间",
+      "use": "只作为母试验首报端点正控"
+    },
+    "cma": {
+      "url": "https://csobmr.cma.org.cn/ncontent.aspx?oid=531",
+      "type": "中华医学会骨质疏松和骨矿盐疾病学分会第六十七期 Enews",
+      "identityLocator": "L56–61 正式英文题名和书目",
+      "findingsLocator": "L64 结果",
+      "textLabel": "无病生存有",
+      "eventsAsPrinted": [
+        240,
+        287
+      ],
+      "countsByArm": [
+        1711,
+        1709
+      ],
+      "reportedPercentages": [
+        14,
+        16.8
+      ],
+      "analysisDescriptor": "无样本多样性控制",
+      "hr": 0.82,
+      "hr95ci": [
+        0.69,
+        0.98
+      ],
+      "coxP": 0.026,
+      "dfs8": {
+        "experimental": {
+          "rate": 80.6,
+          "ci": [
+            78.1,
+            83.2
+          ]
+        },
+        "control": {
+          "rate": 77.5,
+          "ci": [
+            74.8,
+            80.2
+          ]
+        }
+      },
+      "access": "先正常取得完整目标段落，后续原页工具出错，原页及等价停止"
+    },
+    "domesticPeer": {
+      "url": "https://www.china-oncology.com/fileup/1007-3639/PDF/1648875981956-42850031.pdf#page=10",
+      "doi": "10.19401/j.cnki.1007-3639.2022.03.011",
+      "year": 2022,
+      "journal": "《中国癌症杂志》",
+      "article": "早期乳腺癌女性患者的骨健康管理中国专家共识（2022年版）",
+      "locator": "印第283页表4 L335–342；L445 参考文献［58］同题 Lancet Oncol 2019;20(3):339–351",
+      "reference": 58,
+      "citedIssue": "2019;20(3):339–351",
+      "experimentalDfs8UpperCI": 83.1,
+      "multiplicityWording": "未控制多重性"
+    }
+  },
+  "dedup": {
+    "repo": "enaiq/med",
+    "reviewBranch": "review/med-audits",
+    "commit": "92b83703cf323736ae9cc14ae4b0f3f6870b1b22158d2f751966498c8f35a6bf",
+    "tree": "b0fdb58b8cd5add00c4977cfe6860d195782e0189384df6c40de69e17fa329c8",
+    "entryCount": 13168,
+    "readNeighbors": [
+      {
+        "path": "reports/round-306/abcs-g16-salsa-enrollment-and-prior-population/report-zh.md",
+        "sha": "c1d934a0a67537ca72ab7a0d7ec8f9cd787343c4dffe98392a3d6d0f2003267e"
+      },
+      {
+        "path": "reports/round-307/sole-dfs-label-and-itt-counts/report-zh.md",
+        "sha": "f6280b4497091745b1ef66847db542c7ef51fa9dc05ed21b40fd86b6184c2067"
+      },
+      {
+        "path": "reports/round-254/ma17r-prior-exposure-and-dfs-component-audit/report-zh.md",
+        "sha": "319d4a765885d302f3620b372c01dc1b2f5bd77e40feec82009dc2a6b6ffc187"
+      },
+      {
+        "path": "reports/round-173/natalee-lock-exposure-subgroup-lineage/report-zh.md",
+        "sha": "8edcb26c6a3b869cba752ee15071fb025e6c04b8b21d76e4d400b2d199fcbf30"
+      },
+      {
+        "path": "reports/round-116/21-gene-tailorx-rxponder-evidence/report-zh.md",
+        "sha": "be47db6545eb98b7e0ba487c85cbd6e0bbbdb7abc665fd3c9f57af2423643a65"
+      },
+      {
+        "path": "reports/round-155/adjuvant-trastuzumab-duration-evidence/report-zh.md",
+        "sha": "21e4f522a730cf1c22fa80d940c610c60cf2dccb3e81a73c3728ca54961d79e7"
+      },
+      {
+        "path": "reports/round-50/her2-adjuvant-endpoints/report-zh.md",
+        "sha": "d32d8a2681c6a335a9347b0c77efab21750045596927896fe0e13c8ecda3d736"
+      }
+    ],
+    "externalScope": "同一正式原刊的 DOI、注册号、确切数字和正控，及若干公开期刊勘误／PubPeer／Blacklight索引关键词。各阶段原文与先前书目、转载角色分列，不作全面或首次断言。",
+    "priorQueries": [
+      "ABCSG-18 30862-3 correction erratum corrigendum PubPeer Blacklight",
+      "ABCSG-18 240 287 80.6 83.1 without multiplicity control",
+      "ABCSG-18 89.2 87.3 0.82 2022 中国癌症杂志"
+    ]
+  },
+  "limits": "只核对公开成人组级刊载和标签；名义 P 值、已刊区间和复合事件数各有统计角色。仅使用正常获取的原作者摘要、正式期刊和分会既得段落，不访问受阻页的等价入口，不推断意图或临床效果。"
+}

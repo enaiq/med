@@ -1,0 +1,55 @@
+{
+  "repository": "enaiq/med",
+  "ref": "review/med-audits",
+  "commit": "92b83703cf323736ae9cc14ae4b0f3f6870b1b22158d2f751966498c8f35a6bf",
+  "tree": "b0fdb58b8cd5add00c4977cfe6860d195782e0189384df6c40de69e17fa329c8",
+  "validation": {
+    "total": 13168,
+    "prior": 13134,
+    "new_round_relative_paths": 33,
+    "new_round_tree_entry": 1,
+    "reports_tree": "026b1edea1886fcd623b30d069dd0e9a846b0182cbbabc3a75c9a8f6a1ef7327",
+    "round307_tree": "d21beda727346c842f8e4e5cc78d8559b48e6989bdc20fc87d811eb694e94c34"
+  },
+  "verified_old_reports": [
+    {
+      "path": "reports/round-202/primary-adrenal-dlbcl-statistics-and-citation-audit/report-zh.md",
+      "blob": "6bc54e5cca39fe0d35df41bbd53afa535d612389cf411824591a5408002672f6",
+      "difference": "郑州 DOI .2022.06.010 的表、华西 DOI .636658 及所引 Li SEER 数据，分别与解放军总医院/厦门原刊及徐州刊不同；亦读同目录来源记录和先例。"
+    },
+    {
+      "path": "reports/round-222/adrenal-metastasis-diagnostic-rate-and-validation-audit/report-zh.md",
+      "blob": "b419036204893674ca594db9103d4166161851e1831ad30a98da0b019964bdc1",
+      "difference": "肾上腺转移的诊断模型，患者和字段均另列。"
+    },
+    {
+      "path": "reports/round-307/adult-primary-hepatic-dlbcl-cox-table-audit/report-zh.md",
+      "blob": "6ca73ad8e66f345eb22fd0946cb66ca423a6a865ad3945387cbdd5b4c018a9f2",
+      "difference": "原发肝淋巴瘤的 Cox 表，部位及字段与本次不同。"
+    }
+  ],
+  "external_prior_searches": [
+    {
+      "queries": [
+        "\"10.3389/fendo.2021.778984\" (\"corrigendum\" OR \"erratum\" OR \"correction\" OR \"6/23\")",
+        "\"Primary Adrenal Lymphoma: Two Case Series From China\" \"6/23\" \"23%\" error"
+      ],
+      "result": "所查索引结果返回该刊及普通引文，未见同字段专门勘误。"
+    },
+    {
+      "queries": [
+        "site:pubpeer.com \"10.3389/fendo.2021.778984\"",
+        "site:blacklight.science \"10.3389/fendo.2021.778984\"",
+        "site:metascienceobservatory.org \"10.3389/fendo.2021.778984\"",
+        "site:retractionwatch.com \"10.3389/fendo.2021.778984\""
+      ],
+      "result": "限定公开索引结果为空；未访问数据下载或受限别版。"
+    }
+  ],
+  "excluded_access_status": [
+    "PMC12435253 首次公开深件出现浏览器验证；整篇及等价关闭。",
+    "上海交大2019 DOI 10.3969/j.issn.1674-8115.2019.09.015 及2025;45(9):1194 分别在正式入口工具报错；等价关闭。",
+    "PMID29802470 正式正文入口首次返回零行；原及等价关闭。",
+    "R202中既有停线与其他历史冻结维持。"
+  ]
+}
