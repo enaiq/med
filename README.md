@@ -299,5 +299,6 @@
 - [第二百九十七轮核查报告与证据索引](reports/round-297/overview-zh.md)
 - [第二百九十八轮核查报告与证据索引](reports/round-298/overview-zh.md)
 - [第二百九十九轮核查报告与证据索引](reports/round-299/overview-zh.md)
+- [第三百轮核查报告与证据索引](reports/round-300/overview-zh.md)
 
 报告以已核实的问题或筛查结果开头；每项附原始出处和仓库内的复核入口。证据边界与说明统一放在各报告末尾。

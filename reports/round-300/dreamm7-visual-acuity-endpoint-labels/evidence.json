@@ -1,0 +1,151 @@
+{
+  "schema": "public-adult-clinical-publication-label-audit-v1",
+  "round": 300,
+  "repository_comparison": {
+    "repository": "enaiq/med",
+    "commit": "787cae669006fda78c9d1dcb7743991f91eadf5f130a5f7be20d000c6833d2fc",
+    "complete_tree": "01172b2bbdb53b93b1106153c90e5757e7d624e206db955114723dc7af95b4c7",
+    "complete_path_count": 12932,
+    "read_at_commit": [
+      {
+        "path": "reports/round-39/mm-lepus-castor-provenance/report-zh.md",
+        "sha": "af9e6e0245a20c5acb600920f185d23d1805c5c3243222e943726b4baa4522c2"
+      },
+      {
+        "path": "reports/round-97/mm-mrd-endpoint-lineage/report-zh.md",
+        "sha": "4187775fee41ec92fd47671c4500ed64f86cd4c45c5081f72d92b7715d018673"
+      },
+      {
+        "path": "reports/round-180/relapsed-myeloma-response-count-lineage/report-zh.md",
+        "sha": "f1fbf9eb837fe5a72f35c4cf659c551928e85292605956a7d98adb28e2bc3635"
+      },
+      {
+        "path": "reports/round-262/aspire-renal-orr-and-os-denominator-lineage/report-zh.md",
+        "sha": "c7aa029de519130be430ef2c07949243fb5d1193dec8863da38ed5d1d8d03325"
+      },
+      {
+        "path": "reports/round-298/candor-twelve-month-mrd-cr-label/report-zh.md",
+        "sha": "169a0c5aa1e474e9f8ee6edc086bcad511f7b191409df32629728393414a08bd"
+      },
+      {
+        "path": "reports/round-299/apollo-phase-in-enterprise-disclosure/report-zh.md",
+        "sha": "848913bdd5f12d2fce2513320b0e24477f354730fad4e3afab9939575eae380c"
+      },
+      {
+        "path": "reports/round-180/relapsed-myeloma-response-count-lineage/evidence.json",
+        "sha": "8128b62bfb439281e295f2ebc017dca29857a95a1b8aaa13d2a949db9ed1effb"
+      },
+      {
+        "path": "reports/round-151/early-myeloma-transplant-evidence-lineage/report-zh.md",
+        "sha": "8f8b00db1a5e211e6634ed64b2eea031a3fefd2b14f84c6dc5da4ac3173c245d"
+      },
+      {
+        "path": "reports/round-197/griffin-myeloma-risk-and-safety-lineage/report-zh.md",
+        "sha": "b5f2bdbc7cf59e8e2c0d7b29c79df9991e9d98ebba2b763522793417b080cdd1"
+      }
+    ],
+    "excluded_same_mother": {
+      "trial": "POLLUX",
+      "citation": "reports/round-97/mm-mrd-endpoint-lineage/report-zh.md",
+      "fields": "POLLUX TTNT/PFS and later guideline arm labels"
+    },
+    "closest_distinct_mother": {
+      "trial": "DREAMM-8",
+      "citations": [
+        "reports/round-180/relapsed-myeloma-response-count-lineage/report-zh.md",
+        "reports/round-180/relapsed-myeloma-response-count-lineage/evidence.json"
+      ],
+      "distinct_registry": "NCT04484623"
+    }
+  },
+  "sources": {
+    "cn": {
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn115356-20260720-00141",
+      "doi": "10.3760/cma.j.cn115356-20260720-00141",
+      "issuer": "中国临床肿瘤学会骨髓瘤专家委员会",
+      "carrier": "白血病·淋巴瘤",
+      "year": 2026,
+      "volume_issue_pages": "35(7):396–403",
+      "location": "§4.1 专家组意见，原刊 HTML L171–176；前段同组 82/242 L142",
+      "bibliography_scope": "首次下降句正文标[6]，只保存正文标记"
+    }
+  },
+  "compare": {
+    "uk": {
+      "url": "https://www.medicines.org.uk/emc/product/100788/smpc",
+      "carrier": "emc published UK Summary of Product Characteristics",
+      "location": "DREAMM-7 Table 7, L623–631, footnotes b/d/e L641–646",
+      "cutoff": "2023-10-02",
+      "arm": "BVd",
+      "first_decline_analysis_group": 82,
+      "first_improvement_n": 80,
+      "first_improvement_percent_printed": 98,
+      "baseline_standard_recovery_n": 77,
+      "baseline_standard_recovery_percent_printed": 94,
+      "endpoint_label_a": "Improvement of first event",
+      "endpoint_label_b": "Resolution of first event"
+    },
+    "first_party_2024": {
+      "url": "https://www.gsk.com/media/11251/getting-ahead-of-oncology-presentation.pdf#page=25",
+      "carrier": "GSK corporate public trial results presentation, not independent regulatory adjudication",
+      "date_as_marked": "2024-06-17",
+      "location": "PDF p.25, slide ‘DREAMM-7: changes in BCVA’, first-event counts and footnotes",
+      "first_decline_analysis_group": 82,
+      "first_improvement_n": 80,
+      "baseline_standard_recovery_n": 77
+    },
+    "original": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38828933/",
+      "doi": "10.1056/NEJMoa2405090",
+      "citation": "N Engl J Med 2024;391:393–407",
+      "location": "Abstract, Results and registration",
+      "groups_randomized": [
+        243,
+        251
+      ]
+    },
+    "extended": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40680754/",
+      "citation": "Lancet Oncol 2025;26:1067–1080",
+      "location": "Abstract, Methods and Findings",
+      "age_minimum_years": 18,
+      "groups_randomized": [
+        243,
+        251
+      ],
+      "groups_in_safety_population": [
+        242,
+        246
+      ]
+    },
+    "registry": {
+      "url": "https://clinicaltrials.gov/study/NCT04246047",
+      "registry_id": "NCT04246047",
+      "carrier": "ClinicalTrials.gov public registry",
+      "location": "Study Overview"
+    }
+  },
+  "china_statement": {
+    "summary_wording": "逆转率",
+    "summary_percent": 98,
+    "same_section_focused_count": [
+      80,
+      82
+    ],
+    "same_section_explicit_focus": "适用其限定的一类下降，首次事件后达到改善标准",
+    "earlier_case_count": [
+      82,
+      242
+    ]
+  },
+  "prior_check": {
+    "focus_queries": [
+      "10.3760/cma.j.cn115356-20260720-00141 勘误 PubPeer Blacklight",
+      "玛贝兰妥单抗相关眼部不良事件临床管理指导原则 逆转率 更正 勘误 讨论",
+      "NEJMoa2405090 DREAMM-7 PubPeer correction visual acuity"
+    ],
+    "already_public_scope": "2024 sponsor table already distinguished improvement from baseline recovery; current comparison documents 2026 Chinese wording and its qualifying paragraph.",
+    "bounded": "Search results and listed historical controls only; no Blacklight bulk export."
+  },
+  "scope": "Adult clinical aggregate publications; publication terminology and denominator arithmetic only."
+}
