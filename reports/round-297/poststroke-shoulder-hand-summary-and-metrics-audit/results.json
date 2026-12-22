@@ -1,0 +1,76 @@
+{
+  "published": {
+    "shanghai": {
+      "adultAgeLower": 18,
+      "totalN": 36,
+      "proseSex": {
+        "male": 19,
+        "female": 13
+      },
+      "proseAgeMean": 59.23,
+      "table2": {
+        "occurring": {
+          "male": 12,
+          "female": 7,
+          "ageMean": 75.26
+        },
+        "nonOccurring": {
+          "male": 11,
+          "female": 6,
+          "ageMean": 73.35
+        }
+      },
+      "testCaption": {
+        "accuracy": 0.875,
+        "sensitivity": 0.8,
+        "specificity": 0.5,
+        "precision": 0.57142857
+      },
+      "separateOobAccuracyPercent": 72.73
+    },
+    "haimen": {
+      "abstractShsN": 31,
+      "abstractShsPercent": 34.1,
+      "shsStrengthGrades": [
+        14,
+        13,
+        43
+      ],
+      "nonShsStrengthGrades": [
+        15,
+        21,
+        24
+      ],
+      "shsToneCategories": [
+        13,
+        3,
+        4,
+        11
+      ]
+    }
+  },
+  "recomputed": {
+    "proseSexTotal": 32,
+    "tableSubgroupTotals": [
+      19,
+      17
+    ],
+    "tableMale": 23,
+    "tableFemale": 13,
+    "tableSexTotal": 36,
+    "conditionalCompleteAgeWeightedMean": 74.35805556,
+    "minOfGroupAgeBoundsAtTwoDecimals": 73.345,
+    "maxOfProseAgeAtTwoDecimals": 59.235,
+    "commonMatrixAccuracyRange": [
+      0.5,
+      0.8
+    ],
+    "commonMatrixAccuracyUpperWithRounding": 0.85,
+    "captionAccuracyLowerWithRounding": 0.8745,
+    "haimenStrengthGradeTotal": 70,
+    "haimenToneCategoryTotal": 31,
+    "haimenComparisonGradeTotal": 60,
+    "haimenConditionalPooledN": 91,
+    "haimenConditionalShsPercent": 34.06593407
+  }
+}
