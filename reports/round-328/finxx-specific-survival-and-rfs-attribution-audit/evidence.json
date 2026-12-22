@@ -1,0 +1,170 @@
+{
+  "study": {
+    "id": "NCT00114816",
+    "acronym": "FinXX",
+    "version": {
+      "author": "Joensuu等",
+      "journal": "Journal of Clinical Oncology",
+      "year": 2012,
+      "volume_issue_pages": "30(1):11–18",
+      "doi": "10.1200/JCO.2011.35.4639",
+      "pmid": "22105826",
+      "median_followup_months": 59
+    },
+    "randomized_groups": [
+      753,
+      747
+    ],
+    "randomized_total": 1500
+  },
+  "sources": [
+    {
+      "key": "cn",
+      "type": "中文医学资料网站的《乳腺肿瘤学》网载章节，刊载体裁与同行期刊区分",
+      "title": "乳腺癌含紫杉类方案辅助化疗的循证医学临床研究",
+      "url": "https://file.tsu.tw/edu/14086.html",
+      "locator": "L302节名FinXX；L310组数；L312主要结局；L315明确为59个月版本、两组RFS及所比较淋巴结亚组。",
+      "acquisition": "公开正文正常取得"
+    },
+    {
+      "key": "author2012",
+      "type": "正式期刊发表的原作者摘要，NLM收录",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22105826/",
+      "locator": "L28 DOI；L63两组人数和主要RFS；L64结果版本；L65作者将指定三元组直接附在breast cancer-specific survival之后，并另述探索性亚组RFS。",
+      "acquisition": "公开摘要正常取得；后来出版社正文报错而停原件及等价"
+    },
+    {
+      "key": "ontario",
+      "type": "Ontario Health／Cancer Care Ontario证据表，二次来源",
+      "url": "https://www.cancercareontario.ca/sites/ccocancercare/files/guidelines/full/pebc1-21f_0.pdf#page=77",
+      "locator": "PDF页77的Joensuu 2012 [39] FinXX；索引文本L3352–3360。L3360在乳腺癌特异生存与探索性分层RFS分别列项。",
+      "acquisition": "公开PDF表文字正常取得"
+    }
+  ],
+  "aligned_statistics": {
+    "shared_main_rfs_for_identity": {
+      "cn": {
+        "median_followup_months": 59,
+        "events": [
+          96,
+          118
+        ],
+        "qualified_events_total": 214,
+        "five_year_rates_percent": [
+          86.6,
+          84.1
+        ],
+        "hr": 0.79,
+        "ci": [
+          0.6,
+          1.04
+        ],
+        "p": 0.087
+      },
+      "author2012": {
+        "median_followup_months": 59,
+        "events": [
+          96,
+          118
+        ],
+        "qualified_events_total": 214,
+        "five_year_rates_percent": [
+          86.6,
+          84.1
+        ],
+        "hr": 0.79,
+        "ci": [
+          0.6,
+          1.04
+        ],
+        "p": 0.087
+      }
+    },
+    "contested_triplet": {
+      "cn": {
+        "endpoint": "淋巴结转移亚组RFS",
+        "hr": 0.64,
+        "ci": [
+          0.44,
+          0.95
+        ],
+        "p": 0.027
+      },
+      "author2012": {
+        "endpoint": "乳腺癌特异生存",
+        "hr": 0.64,
+        "ci": [
+          0.44,
+          0.95
+        ],
+        "p": 0.027
+      },
+      "ontario": {
+        "endpoint": "乳腺癌特异生存",
+        "hr": 0.64,
+        "ci": [
+          0.44,
+          0.95
+        ],
+        "p": 0.027,
+        "subgroup_rfs_role": "独立列项"
+      }
+    }
+  },
+  "repository_deduplication": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "fd46244013cfc448723de4ed73ba38cba6b49a5651538792a90952927aee8ed5",
+    "tree": "768e971f6cde4b42a4b8183ca25e80a0b4282e744c83f063af956a853df33619",
+    "entries": 13723,
+    "actual_docs": [
+      {
+        "path": "reports/round-206/breast-9735-pacs01-trial-citation-audit/report-zh.md",
+        "sha": "0cf931c998277a353c9ec803b6e47884d1b0848e716f151700b67dd72142a0cd",
+        "role": "原分工9735/PACS 01属旧项已退出"
+      },
+      {
+        "path": "reports/round-206/breast-9735-pacs01-trial-citation-audit/sources.md",
+        "sha": "416abca87012965daf1a1f8418fe5c1d104964020acc1acf06ff380d3b45d382",
+        "role": "原分工所用旧刊源及访问限制"
+      },
+      {
+        "path": "reports/round-316/finher-analysis-arm-counts-audit/report-zh.md",
+        "sha": "68633b5aa24697b8debf222d2a59fa456d4ec9c3031ac294bf223f329296c44a",
+        "role": "不同FinHer"
+      },
+      {
+        "path": "reports/round-327/nsabp-b27-rfs-group-order-audit/report-zh.md",
+        "sha": "631ed4f948b73006dc075038e4dc28fde5f5d88ec1ce6fed2b95c7591a1e68cd",
+        "role": "NSABP B‑27不同"
+      },
+      {
+        "path": "reports/round-322/nsabp-b42-online-publication-date-audit/report-zh.md",
+        "sha": "b9ef466fe0804551fc94804334a4b9c7a66a490168081af701427b9127ecf4fc",
+        "role": "NSABP B‑42不同"
+      },
+      {
+        "path": "reports/round-240/brightness-enrollment-and-evidence-level-lineage/report-zh.md",
+        "sha": "525e6155c6f2c03db3f333b1dcbe28671319d38fd5db482164a8d20a2d4b7eb3",
+        "role": "BrighTNess不同"
+      },
+      {
+        "path": "reports/round-325/beatrice-safety-threshold-and-idfs-label-audit/report-zh.md",
+        "sha": "71d266e1298aa4530d03f7da8608c1d2cb427214ccef139607877abfb97bb637",
+        "role": "BEATRICE不同"
+      }
+    ],
+    "subject_title_index": "固定树FinXX字面模式未命中。"
+  },
+  "public_prior": {
+    "checked_on_utc": "2026-12-22",
+    "literal_queries": [
+      "\"FinXX\" \"0.44～0.95\" \"P = 0.027\" RFS 勘误 终点",
+      "\"14086\" \"FinXX\" \"0.027\" 核查 更正",
+      "\"NCT00114816\" \"10.1200/JCO.2011.35.4639\" PubPeer Blacklight \"Retraction Watch\"",
+      "\"Joensuu\" \"FinXX\" \"35.4639\" (site:pubpeer.com OR site:retractionwatch.com OR site:metascienceobservatory.org)"
+    ],
+    "observation": "同样数字的原刊、中文章及二次证据在先；有限公开索引未定位对该中文段的本项逐字段校对。Blacklight全量库未验。"
+  },
+  "limits": "只核同一版发表的统计三元组及端点标签。中文章节没有逐句可验的引文编号，版次凭试验名、调查中位时长及多个公开数字对位。安省表是二次来源；不认定所述淋巴结亚组实际区间或P，不推作者意图或临床结论。2012完整原刊报错、另版终末稿显示浏览验证，各原及等价保持停止。"
+}
