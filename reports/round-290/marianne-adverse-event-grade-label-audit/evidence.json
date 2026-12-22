@@ -1,0 +1,171 @@
+{
+  "audit": "MARIANNE grade-3 wording vs grade-3-and-higher aggregate",
+  "fixed_repo": {
+    "commit": "590671f44204ee94b85f933259061c48fac47b2fb651acea6c9684972bb4073d",
+    "tree": "cf78f8474863a5c90d31fe5b5ae19eb3be30bd2cdd72e138d834052ebca95483",
+    "entries": 12548,
+    "truncated": false,
+    "near_reports_read": [
+      {
+        "path": "reports/round-110/destiny-breast04-06-eligibility/report-zh.md",
+        "sha": "b2b90568aa53de9b6e201f3572a496e1834e5779f449cc03173d95b7b5151f6d",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-124/destiny-breast09-phila-provenance/report-zh.md",
+        "sha": "cab74a84621e1920689e2d32ee94e360de608d60811bc033949e604dbc194794",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-164/trophy-tropics-urothelial-evidence-lineage/report-zh.md",
+        "sha": "19d8c06905baf4d09dbc9022f5279775db232fc605dbaaeaa04b49b2579242fd",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-183/destiny-gastric04-population-endpoints/report-zh.md",
+        "sha": "529daeb3550e774c514c6090a54c243e9bd6ec5ba2dd1df1161aab1f288de0d5",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-193/cleopatra-puffin-endpoint-lineage/report-zh.md",
+        "sha": "d1ca387ece4ec776a3c9734267a8725979ec685353a1c99976ce3fed5810527d",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-209/tropics02-her2-subgroup-and-orr-lineage/report-zh.md",
+        "sha": "0d3fe28c77b36d85f0ad39e6fd10909f20cbedf3d312bd96cc9fc507d9797b82",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-228/sophia-china-phase-and-denominator-lineage/report-zh.md",
+        "sha": "4cea5d40237ae673ea20865a6552b5e6bbb0e12ec986c679a60d119ebcc10971",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-229/aphinity-baseline-tumor-size-and-first-events-addendum/report-zh.md",
+        "sha": "a54a58a87cb379c0e7063c892d3690027542ffab389e105d7da012cd8142a1d7",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-263/peruse-prior-endocrine-eligibility-lineage/report-zh.md",
+        "sha": "93433c1a714a2d7fe809dfb3a10b658cf441d8058cd56aea879da65c36f8bb21",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-285/jacob-china-classification-integer-denominator-audit/report-zh.md",
+        "sha": "3ab30a9b49e902b3e3ab93869300f75891903365d84efff4d7d09b4b28525138",
+        "exact_mother_matches": 0
+      },
+      {
+        "path": "reports/round-286/th3resa-pfs-confidence-interval-and-label-audit/report-zh.md",
+        "sha": "9b4ae3c4e2041ac2c68b40c08d70c4f6d9ced591420e33589b7675d6a892c4aa",
+        "exact_mother_matches": 0
+      }
+    ]
+  },
+  "trial": {
+    "nct": "NCT01120184",
+    "phase": "III",
+    "group_order": [
+      "trastuzumab plus taxane",
+      "T-DM1 plus placebo",
+      "T-DM1 plus pertuzumab"
+    ],
+    "randomized_counts": [
+      365,
+      367,
+      363
+    ],
+    "total_randomized": 1095
+  },
+  "check": {
+    "domestic": {
+      "source": "HANS-2021",
+      "as_printed_label": "3级不良事件发生率",
+      "relation": "=",
+      "boundary_grade": 3,
+      "percentage_tenths_by_arm": [
+        541,
+        454,
+        462
+      ],
+      "pfs_median_months_by_arm": [
+        13.7,
+        14.1,
+        15.2
+      ],
+      "reference": "[5]"
+    },
+    "direct_primary": {
+      "source": "JCO-2017",
+      "as_printed_label": "grade ≥ 3 adverse events",
+      "relation": ">=",
+      "boundary_grade": 3,
+      "percentage_tenths_by_arm": [
+        541,
+        454,
+        462
+      ],
+      "pfs_median_months_by_arm": [
+        13.7,
+        14.1,
+        15.2
+      ],
+      "doi": "10.1200/JCO.2016.67.4887"
+    }
+  },
+  "sources": [
+    {
+      "id": "HANS-2021",
+      "authors": "刘根利、杨雪、李玲、袁胜利",
+      "title": "T-DM1在实体瘤研究中的进展及安全性评估",
+      "journal": "临床医学进展",
+      "year": 2021,
+      "volume_issue_pages": "11(6):2663–2669",
+      "doi": "10.12677/acm.2021.116385",
+      "url": "https://pdf.hanspub.org/acm20210600000_82036095.pdf#page=3",
+      "location": "p.2665, §2.1, MARIANNE paragraph, immediately following the PFS comparison; Chinese publication labels exact grade 3",
+      "reference_location": {
+        "url": "https://pdf.hanspub.org/acm20210600000_82036095.pdf#page=5",
+        "printed_page": 2667,
+        "number": 5,
+        "doi": "10.1200/JCO.2016.67.4887"
+      }
+    },
+    {
+      "id": "JCO-2017",
+      "authors": "Edith A Perez et al.",
+      "journal": "Journal of Clinical Oncology",
+      "year": 2017,
+      "volume_issue_pages": "35(2):141–148",
+      "doi": "10.1200/JCO.2016.67.4887",
+      "pmid": 28056202,
+      "url": "https://doi.org/10.1200/JCO.2016.67.4887",
+      "location": "Initially public publisher abstract, Methods and Results: arm order, independent-review primary PFS; Results lists the three grade ≥3 percentages and the same median PFS sequence.",
+      "access_scope": "Abstract fields were obtained before the access gate; full text and equivalent routes were excluded after the gate."
+    },
+    {
+      "id": "JCO-2017-1003",
+      "authors": "Edith A Perez et al.",
+      "journal": "Journal of Clinical Oncology",
+      "year": 2017,
+      "volume_issue_pages": "35(15 suppl):1003",
+      "doi": "10.1200/JCO.2017.35.15_suppl.1003",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2017.35.15_suppl.1003",
+      "location": "Background; official trial-author abstract confirming registration number and randomized arm labels and counts only; distinct follow-up publication"
+    },
+    {
+      "id": "PT-REGISTRY",
+      "title": "Portugal Clinical Trials: MARIANNE",
+      "url": "https://www.portugalclinicaltrials.com/en/clinical-studies/trial-detail/?id=NCT01120184",
+      "location": "Eligibility identifies adult participants ≥18; no intervention details used"
+    }
+  ],
+  "prior_check": {
+    "scope": "Public search results for exact review DOI with MARIANNE, grade 3, correction/erratum, PubPeer and Blacklight",
+    "query": "10.12677/acm.2021.116385 MARIANNE 3级 correction erratum PubPeer Blacklight",
+    "outcome": "No public prior notice about this particular Chinese grade label was identified in the search returns. The source rates and original ≥3 definition are credited to the trial authors.",
+    "novelty_limit": "Bounded only."
+  },
+  "limitations": "No exact grade-3 rate or grade mix is inferred. No event-level details, person-level data or figures are used."
+}
