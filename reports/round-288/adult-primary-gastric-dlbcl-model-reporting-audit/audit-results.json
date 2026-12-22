@@ -1,0 +1,61 @@
+{
+  "analysis_n": 137,
+  "table1_same_column": {
+    "younger": {
+      "published": "77.54",
+      "recalculated_6_places": "77.450980",
+      "nearest_two_decimals": "77.45",
+      "matches": false
+    },
+    "older": {
+      "published": "68.57",
+      "recalculated_6_places": "68.571429",
+      "nearest_two_decimals": "68.57",
+      "matches": true
+    },
+    "overall": {
+      "published": "75.18",
+      "recalculated_6_places": "75.182482",
+      "nearest_two_decimals": "75.18",
+      "matches": true
+    }
+  },
+  "inclusion_logic": [
+    {
+      "cox_criterion_met": false,
+      "importance_criterion_met": false,
+      "either_rule_selects": false,
+      "both_rule_selects": false
+    },
+    {
+      "cox_criterion_met": false,
+      "importance_criterion_met": true,
+      "either_rule_selects": true,
+      "both_rule_selects": false
+    },
+    {
+      "cox_criterion_met": true,
+      "importance_criterion_met": false,
+      "either_rule_selects": true,
+      "both_rule_selects": false
+    },
+    {
+      "cox_criterion_met": true,
+      "importance_criterion_met": true,
+      "either_rule_selects": true,
+      "both_rule_selects": true
+    }
+  ],
+  "published_model_values": {
+    "FLAMB": {
+      "concordance": "0.653",
+      "group_logrank_p": "0.0263"
+    },
+    "IPI": {
+      "concordance": "0.637",
+      "group_logrank_p": "0.0311"
+    }
+  },
+  "concordance_absolute_difference": "0.016",
+  "logrank_role": "Separate within-model survival group comparison; not a direct two-concordance difference test."
+}
