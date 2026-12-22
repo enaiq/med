@@ -1,0 +1,85 @@
+{
+  "as_of_utc": "2026-12-22",
+  "base": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "377590bbcf9e8f7143d7df074a1c6bade2ddbf08682b205030276c8329fd754d",
+    "tree": "3df1b47e00eba803c038192f8dfa6c549c110017df2ac32a6b6a37ddaf6bc794",
+    "planner_checked_entries": 13304
+  },
+  "fixed_reports_read": [
+    {
+      "path": "reports/round-219/bilateral-vestibulopathy-population-and-fall-denominator-audit/report-zh.md",
+      "read_sha": "e450f245b26481bf4b7b6c78d15d6386da7e44fe332702dba669d25ae60f4d1b",
+      "scope": "比利时前庭病成年组与美国前庭总体，非卒中步速"
+    },
+    {
+      "path": "reports/round-233/adult-pppd-gait-reporting-and-denominator-audit/report-zh.md",
+      "read_sha": "19d3c549a30756391175eb397cfdef0c2f09496436d6e6c3e9c9257de4b9f4de",
+      "scope": "西安持续姿势知觉性头晕双任务步态，非卒中"
+    },
+    {
+      "path": "reports/round-295/adult-post-stroke-rls-confidence-limit-and-control-denominator-audit/report-zh.md",
+      "read_sha": "3c5de6ae9276c9c763b1a88c2bc60f5492e1686430ef30fc6c07c857c56d4a2e",
+      "scope": "邵逸夫成人卒中不宁腿与原发对照"
+    },
+    {
+      "path": "reports/round-295/hong-kong-mini-bestest-model-accuracy-and-lr-audit/report-zh.md",
+      "read_sha": "30b7e1732276178942b75b632ae6e611997abef53c84b30aa74252a5453d18fe",
+      "scope": "香港110名成人既往重复跌倒的平衡量表，非本纵向队列"
+    },
+    {
+      "path": "reports/round-297/beijing-sppb-cognition-reference-and-age-ci-audit/report-zh.md",
+      "read_sha": "e0d3eb64c8d7a96394ebd4b0534f9c34245fce74c008e67a24025b8d9621dcdf",
+      "scope": "北京老年人躯体/认知SPPB框，研究非本卒中登记"
+    },
+    {
+      "path": "reports/round-297/poststroke-shoulder-hand-summary-and-metrics-audit/report-zh.md",
+      "read_sha": "30aa0cf64aef1831670da307fd86ce3ef10df77030f501a820b7763edf3ef6aa",
+      "scope": "上海36名成人肩手综合征诊断分类，另终点"
+    },
+    {
+      "path": "reports/round-302/chinese-stroke-promis-cf-model-fit-and-profile-citation-audit/report-zh.md",
+      "read_sha": "f83d9ad4943259b94ea0a090b7e52769fd6aa7d78c781482436038a9048db50e",
+      "scope": "三院779成人认知模型，另时间、母框"
+    },
+    {
+      "path": "reports/round-302/poststroke-spatial-neglect-guideline-citation-role-audit/report-zh.md",
+      "read_sha": "0571e146e9ad367f0f9b32a3b8f1c743c348e70e6fac33a6d3d06360fb8437c9",
+      "scope": "中国卒中后忽略指南直接引文，非本步速队列"
+    },
+    {
+      "path": "reports/round-304/ischemic-stroke-end-count-and-confidence-interval-audit/report-zh.md",
+      "read_sha": "a5b16914311067cb68d1503acb9d11025c48dfb2083bb22fd8ec18edb886b122",
+      "scope": "深圳/河南成人早期神经功能恶化，不是本ICONS步速比较"
+    },
+    {
+      "path": "reports/round-304/nanjing-c-casp-bilingual-icc-label-audit/report-zh.md",
+      "read_sha": "07390dd5edd2e518390ae3a11f1ccc6e87333a8317559a4ae6bab75404f76e6a",
+      "scope": "南京中文CASP量表验证及ICC词，非本步速"
+    },
+    {
+      "path": "reports/round-308/poststroke-sleep-breathing-count-and-odds-citation-audit/report-zh.md",
+      "read_sha": "a2d7a0fd635013c2b71d950d557121ca4328960d1778fbb523091f174e715929",
+      "scope": "广州单院睡眠呼吸障碍及共识；非ICONS"
+    },
+    {
+      "path": "reports/round-310/adult-poststroke-apathy-denominator-and-test-audit/report-zh.md",
+      "read_sha": "ba1b7d3d37082bd9073e1db2040f587c98b9048ecdbf521f7b2c51b0b52fd357",
+      "scope": "上海244轻型卒中/TIA成年淡漠，时间、中心和结局均异"
+    },
+    {
+      "path": "reports/round-312/adult-poststroke-falls-estimand-and-denominator-audit/report-zh.md",
+      "read_sha": "cd3c300ba3102b0ec494254d10e3bd824ff2e46c03843e20e0e8806ab58631fa",
+      "scope": "深圳登记的成人跌倒损伤母框，非CNSR-III；海南摘要的跌倒比例"
+    }
+  ],
+  "searches": [
+    "\"10.1002/acn3.52222\" (correction OR corrigendum OR erratum OR retraction OR PubPeer OR Blacklight OR Metascience Observatory OR \"Evidence Guide\")",
+    "\"10.1002/acn3.52222\" gait \"3.37\" \"3.77\" subtract sign 0.0009 correction",
+    "China stroke gait speed 10 meter adult Chinese correlation study gait speed table normative valid cross-sectional stroke comfortable fast speed Chinese rehabilitation"
+  ],
+  "screened": "Zhao等同领域中国CNSR-III步速与生活质量论文（https://pmc.ncbi.nlm.nih.gov/articles/PMC11031874/）标同一总登记；不是本文的相同结局表，未当成独立来源或重复验证，也未判断人员交集。国内博爱单中心连续步行刊文作筛选，组级刊位不同，不纳本报告。",
+  "bounded_result": "正式原刊和同稿题录可见，所见索引未发现针对同三项的勘误或已发比对。仅为公开关键词检索结果，非逐库穷尽或首次认定，Blacklight CSV维持关闭。",
+  "stopped": "《中国康复理论与实践》2003两文及2010备选原件第一次正文请求报错，原及等价关闭；其他历史限制与整包冻结续。"
+}

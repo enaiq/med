@@ -1,0 +1,109 @@
+{
+  "case": "ATEMPT / TBCRC 033",
+  "registration": "NCT01853748",
+  "age_scope": "只对读出版文字和公开总组百分比；登记直页仅显示通用框架，未确定年龄字段",
+  "endpoint": "临床相关毒性（CRT）",
+  "group_order": [
+    "研究臂",
+    "对照臂"
+  ],
+  "sou": {
+    "north": {
+      "type": "北京大学肿瘤医院《全球肿瘤快讯》机构会讯",
+      "date": "2019-12-20",
+      "url": "https://www.bjcancer.org/Hospitals/Journals/ArticleIndex/7934",
+      "locator": "L207题名、L209日期、L211开篇、L216正文、L220结尾",
+      "opening_reduction_pct": 40,
+      "closing_reduction_pct": 40,
+      "body": {
+        "rates_pct": [
+          25,
+          36
+        ],
+        "p_between_groups": 0.03,
+        "p_relative_reduction_threshold": 0.95,
+        "threshold_pct": 40,
+        "operator": "<"
+      }
+    },
+    "meeting": {
+      "type": "2019 SABCS 同母作者会摘，Cancer Research 2020;80(4 Suppl):GS1-05",
+      "url": "https://aacrjournals.org/cancerres/article/80/4_Supplement/GS1-05/646053/Abstract-GS1-05-TBCRC-033-A-randomized-phase-II",
+      "locator": "公开原刊索引 Results（直接页随后错误，原及等价保持关闭）；TBCRC 033、GS1-05",
+      "rates_pct": [
+        25,
+        36
+      ],
+      "p_between_groups": 0.03,
+      "p_relative_reduction_threshold": 0.95,
+      "threshold_pct": 40,
+      "operator": "<"
+    },
+    "later": {
+      "type": "同母完整论文的正式作者摘要",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34077270/",
+      "doi": "10.1200/JCO.20.03398",
+      "publication": "2021;39(21):2375–2385",
+      "locator": "正常取得的 L80–81 Results / Conclusion；后来 ASCO 全文跳浏览器要求，原与等价停止",
+      "rates_pct": [
+        46,
+        47
+      ],
+      "p_between_groups": 0.83
+    }
+  },
+  "prior": {
+    "fixed": {
+      "commit": "377590bbcf9e8f7143d7df074a1c6bade2ddbf08682b205030276c8329fd754d",
+      "tree": "3df1b47e00eba803c038192f8dfa6c549c110017df2ac32a6b6a37ddaf6bc794",
+      "paths": 13304,
+      "exact_named_path_screen": "ATEMPT 未命名命中",
+      "exported_read": [
+        {
+          "path": "reports/round-263/peruse-prior-endocrine-eligibility-lineage/report-zh.md",
+          "sha": "93433c1a714a2d7fe809dfb3a10b658cf441d8058cd56aea879da65c36f8bb21",
+          "mother": "PERUSE（原分工同母，退出）"
+        },
+        {
+          "path": "reports/round-312/kristine-pcr-and-idfs-citation-audit/report-zh.md",
+          "sha": "3f192d8795b7150562153699bafbc84a240fa20ec9c366ab9ab0a39df9e1b64e",
+          "mother": "KRISTINE"
+        },
+        {
+          "path": "reports/round-310/impassion050-assignment-and-attribution/report-zh.md",
+          "sha": "01d2cb0706fe7646b4ee5dddb0314a29badf7d578e586abf0fde75bdd5fd07b1",
+          "mother": "IMpassion050"
+        },
+        {
+          "path": "reports/round-193/cleopatra-puffin-endpoint-lineage/report-zh.md",
+          "sha": "d1ca387ece4ec776a3c9734267a8725979ec685353a1c99976ce3fed5810527d",
+          "mother": "CLEOPATRA／PUFFIN"
+        },
+        {
+          "path": "reports/round-50/her2-adjuvant-endpoints/report-zh.md",
+          "sha": "d32d8a2681c6a335a9347b0c77efab21750045596927896fe0e13c8ecda3d736",
+          "mother": "KATHERINE／APHINITY"
+        },
+        {
+          "path": "reports/round-290/marianne-adverse-event-grade-label-audit/report-zh.md",
+          "sha": "d031dc3c64d9e89e1fd479442d557b66c3f8ea83f3b7522db9f74984a0c3b2ef",
+          "mother": "MARIANNE"
+        },
+        {
+          "path": "reports/round-286/th3resa-pfs-confidence-interval-and-label-audit/report-zh.md",
+          "sha": "9b4ae3c4e2041ac2c68b40c08d70c4f6d9ced591420e33589b7675d6a892c4aa",
+          "mother": "TH3RESA"
+        }
+      ]
+    },
+    "public_index": {
+      "date": "2026-12-22",
+      "terms": [
+        "ATEMPT / TBCRC 033 / NCT01853748 / 7934",
+        "GS1-05 / 10.1200/JCO.20.03398 / 40% 相对降低 / PubPeer / Blacklight / 勘误"
+      ],
+      "already_public": "低于40%的解释见作者会摘，本次对照限定为国内会讯同页文字；公开检索覆盖有限。"
+    }
+  },
+  "scope": "仅已刊临床试验的总体表述、版本及普通复算。舍入区间不重建检验和原始数据。"
+}

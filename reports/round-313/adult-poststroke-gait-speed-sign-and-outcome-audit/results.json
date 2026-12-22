@@ -1,0 +1,131 @@
+{
+  "cohortPublished": {
+    "n": 1542,
+    "ischemic": 1387,
+    "tia": 155
+  },
+  "table4": {
+    "n": 1542,
+    "directions": [
+      {
+        "name": "总组",
+        "discharge": 1.02,
+        "month3": 1.08,
+        "month3MinusDischarge": 0.06,
+        "dischargeMinusMonth3": -0.06,
+        "roundingWidthForDifference": 0.01,
+        "month3MinusDischargeConservativeBounds": [
+          0.05,
+          0.07
+        ]
+      },
+      {
+        "name": "年龄层甲",
+        "discharge": 1.08,
+        "month3": 1.15,
+        "month3MinusDischarge": 0.07,
+        "dischargeMinusMonth3": -0.07,
+        "roundingWidthForDifference": 0.01,
+        "month3MinusDischargeConservativeBounds": [
+          0.06,
+          0.08
+        ]
+      },
+      {
+        "name": "年龄层乙",
+        "discharge": 0.96,
+        "month3": 1.02,
+        "month3MinusDischarge": 0.06,
+        "dischargeMinusMonth3": -0.06,
+        "roundingWidthForDifference": 0.01,
+        "month3MinusDischargeConservativeBounds": [
+          0.05,
+          0.07
+        ]
+      },
+      {
+        "name": "女性",
+        "discharge": 0.92,
+        "month3": 1,
+        "month3MinusDischarge": 0.08,
+        "dischargeMinusMonth3": -0.08,
+        "roundingWidthForDifference": 0.01,
+        "month3MinusDischargeConservativeBounds": [
+          0.07,
+          0.09
+        ]
+      },
+      {
+        "name": "男性",
+        "discharge": 1.05,
+        "month3": 1.11,
+        "month3MinusDischarge": 0.06,
+        "dischargeMinusMonth3": -0.06,
+        "roundingWidthForDifference": 0.01,
+        "month3MinusDischargeConservativeBounds": [
+          0.05,
+          0.07
+        ]
+      },
+      {
+        "name": "严重度层甲",
+        "discharge": 1.04,
+        "month3": 1.09,
+        "discussionPrinted": 0.05,
+        "month3MinusDischarge": 0.05,
+        "dischargeMinusMonth3": -0.05,
+        "roundingWidthForDifference": 0.01,
+        "month3MinusDischargeConservativeBounds": [
+          0.04,
+          0.06
+        ]
+      },
+      {
+        "name": "严重度层乙",
+        "discharge": 0.99,
+        "month3": 1.07,
+        "discussionPrinted": 0.08,
+        "month3MinusDischarge": 0.08,
+        "dischargeMinusMonth3": -0.08,
+        "roundingWidthForDifference": 0.01,
+        "month3MinusDischargeConservativeBounds": [
+          0.07,
+          0.09
+        ]
+      }
+    ]
+  },
+  "composite": {
+    "timeWindow": "3 months to 1 year",
+    "table3": {
+      "count": 50,
+      "pct": 3.37
+    },
+    "discussionPct": 3.77,
+    "differencePercentagePoints": 0.4,
+    "separateFromOnsetToOneYearTable2": {
+      "count": 110,
+      "pct": 7.13
+    }
+  },
+  "conditionalLogWald": {
+    "table2": {
+      "adjustedHR": 0.92,
+      "low": 0.87,
+      "high": 0.98,
+      "printedP": 0.0009
+    },
+    "rounding": {
+      "pointLower": 0.915,
+      "pointUpper": 0.925,
+      "ciLowUpper": 0.875,
+      "ciHighLower": 0.975,
+      "printedPUpper": 0.00095
+    },
+    "z975": 1.959963984540054,
+    "SE_lower_bound": 0.027606013553,
+    "absZ_upper_bound": 3.21782112933,
+    "twoSidedP_lower_bound": 0.001291683429,
+    "twoSidedP_usingPrintedValues": 0.006046142305
+  }
+}
