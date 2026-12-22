@@ -1,0 +1,88 @@
+{
+  "doi": "10.1007/s00277-025-06692-5",
+  "published_design": {
+    "adult_minimum_years": 18,
+    "registry": "United States SEER",
+    "diagnosis_year_window": [
+      2000,
+      2020
+    ],
+    "all": 968,
+    "training": 678,
+    "validation": 290
+  },
+  "table_1_age_bins": [
+    {
+      "label": "18–49",
+      "all": 110,
+      "training": 78,
+      "validation": 32
+    },
+    {
+      "label": "50–59",
+      "all": 147,
+      "training": 110,
+      "validation": 37
+    },
+    {
+      "label": "60–69",
+      "all": 193,
+      "training": 130,
+      "validation": 63
+    },
+    {
+      "label": "70–79",
+      "all": 227,
+      "training": 154,
+      "validation": 73
+    },
+    {
+      "label": "≥80",
+      "all": 291,
+      "training": 206,
+      "validation": 85
+    }
+  ],
+  "printed_age_contrasts": {
+    "narrative": {
+      "index_age": "≥80",
+      "reference_age": "<60",
+      "OS": {
+        "hr": "15.14",
+        "ci": [
+          "8.77",
+          "26.15"
+        ]
+      },
+      "DSS": {
+        "hr": "8",
+        "ci": [
+          "3.82",
+          "16.80"
+        ]
+      }
+    },
+    "table_2": {
+      "index_age": "≥80",
+      "reference_age": "18–49",
+      "OS": {
+        "hr": "15.14",
+        "ci": [
+          "8.77",
+          "26.15"
+        ]
+      },
+      "DSS": {
+        "hr": "8",
+        "ci": [
+          "3.82",
+          "16.80"
+        ]
+      },
+      "adjacent_50_59": {
+        "OS_hr": "1.71",
+        "DSS_hr": "1.63"
+      }
+    }
+  }
+}

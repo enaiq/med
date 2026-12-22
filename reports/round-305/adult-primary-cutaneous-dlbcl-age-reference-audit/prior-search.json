@@ -1,0 +1,58 @@
+{
+  "utc": "2026-12-22T04:16:33.808Z",
+  "baseline": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "21bd1ff685dc37c3051650f8439ef0e702ad278654cb2f5b84c8cb37373bd1be",
+    "tree": "79f03c1168868279e55c88c95fd171c1de62ccbcf92a1bfea380883e5b9ecbac",
+    "reports_tree": "18156a0b5a4f96818822bb5b4183f67dce9227eb8e523be68843ed31ad927004",
+    "previous_verified_entries": 13033,
+    "verified_entries": 13067,
+    "delta_root": "bdca5eab8604b7ba471464e972c3b9f477f953a03d21c4081519ba06dbba0080",
+    "delta_descendants": 33
+  },
+  "verified_neighbors": [
+    {
+      "path": "reports/round-13/dlbcl-pdl1-meta-chain/report-zh.md",
+      "blob": "cee90c1f5509e286452e248dd00173b8b9d444493e13cc07a9ae1350642e180e",
+      "scope": "DLBCL PD-L1 meta, different population, sources and scale."
+    },
+    {
+      "path": "reports/round-203/primary-thyroid-dlbcl-cox-and-denominator-audit/report-zh.md",
+      "blob": "54125363f672918ff6621c8b2ed9fcbab281860bba933b94dd079859b9d82165",
+      "scope": "甲状腺原发DLBCL，机构数据与部位不同。"
+    },
+    {
+      "path": "reports/round-299/adult-primary-bone-dlbcl-denominator-and-validation-audit/report-zh.md",
+      "blob": "e9dce8bd694e19779d84c0c96c4e57dee727b5cf1b0f36a9b6a90e3f2a4994bf",
+      "scope": "青大作者美国SEER原发骨DLBCL，原发部位、病例窗、分层字段各异。"
+    },
+    {
+      "path": "reports/round-302/primary-cervical-lymphoma-seer-stage-denominator-audit/report-zh.md",
+      "blob": "92b49ce8535a45940ee4719c06a36f6c82b9fdedff8ffd9deb79db82a220a653",
+      "scope": "中国作者美国SEER宫颈全型原发淋巴瘤，比对不同登记选组与分期字段。"
+    },
+    {
+      "path": "reports/round-304/primary-mediastinal-dlbcl-stage-and-metric-audit/report-zh.md",
+      "blob": "8cbc269fee4c6c2b8346fc919ccf51a07e6d2bfc7b2787fc415138da3b3c84b4",
+      "scope": "南京院内及北京CAMS PMBCL文章，纵隔和诊断率不同。"
+    },
+    {
+      "path": "reports/round-103/cutaneous-melanoma-endpoint-lineage/report-zh.md",
+      "blob": "c6132fa5b47bb3a674bf56b0a1f100bb8235acce1a4948e1a61fc852176f009c",
+      "scope": "皮肤黑色素瘤围手术期证据，疾病及来源不同。"
+    },
+    {
+      "path": "reports/round-199/cutaneous-tcell-lymphoma-cox-event-bound-audit/report-zh.md",
+      "blob": "67203e161cabdc1f41ffc00eb406b2d3f9db273a5ad76b5dfb4ad3c49fbb75ef",
+      "scope": "北京大学第三医院成年原发皮肤T细胞淋巴瘤80，原刊 .20250073，与B细胞类型、资料源和对照字段不同。"
+    }
+  ],
+  "queries": [
+    "\"10.1007/s00277-025-06692-5\" site:pubpeer.com",
+    "\"10.1007/s00277-025-06692-5\" \"correction\" OR \"corrigendum\" OR \"erratum\" OR Blacklight OR \"Metascience Observatory\" OR \"Retraction Watch\"",
+    "\"10.1007/s00277-025-06692-5\" \"18-49\" \"15.14\" \"reference\" correction Zhou"
+  ],
+  "index_scope": "固定完整目录按疾病别名配合实读旧稿；公开索引返回原刊与一般有关记录，未匹配此次 ≥80 两终点的参照组标签对照。检索为定向、有限范围。",
+  "material_boundary": "只使用正式出版者同一期正文和表格，未用图像或人级数据。国内11人出版的原件初次深查遇访问验证，原及等价停，未纳入数字。旧冻结维持。"
+}
