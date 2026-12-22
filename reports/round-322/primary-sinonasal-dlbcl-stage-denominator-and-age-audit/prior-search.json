@@ -1,0 +1,54 @@
+{
+  "date_utc": "2026-12-22",
+  "repository": "enaiq/med",
+  "review_commit": "d894ba53aac937338abae93607120d8518bc665de3989fa324d569b45488c39e",
+  "tree": "e2d582758c6baa107d5c2a1f57c9d211c2b4edc61c1aee65096af629a503426f",
+  "reports_tree": "06c408a8bb0a9c3f8b4f36ee5880566d19ec3650df73cb5efdab13bdc60fcbc3",
+  "tree_verification": "固定顶层及reports正常读取；新增R321子树3ea3ee09b66d07a18a37f7f2c51c507c1ff7bba96d9ddbbb1e7771820a53b6c6是未截断的33项，父入口一项，13554→13588。",
+  "fixed_reports_reviewed": [
+    {
+      "path": "reports/round-321/adult-primary-tonsillar-dlbcl-denominator-and-citation-audit/report-zh.md",
+      "blob": "c0cd9c261b21e0f80d1352704eb1bf4e30a836be3aa0352a2802a9f9b82ba918",
+      "comparison": "已核原档仅新华医院署名的美国SEER 711成人扁桃体组与其北京友谊会诊80的实际引文；本次不续这一原档。"
+    },
+    {
+      "path": "reports/round-127/sinonasal-melanoma-systemic-evidence/report-zh.md",
+      "blob": "c2d2967030fa1f5db41d518e631c5a1b830f186e44d22228de4a5aab1355a217",
+      "comparison": "已实读标题与审计队列角色；鼻腔鼻窦黏膜黑色素瘤共识的原刊，病理体系与本次DLBCL不同。"
+    },
+    {
+      "path": "reports/round-13/dlbcl-pdl1-meta-chain/report-zh.md",
+      "blob": "cee90c1f5509e286452e248dd00173b8b9d444493e13cc07a9ae1350642e180e",
+      "comparison": "既读Hu等的204人泛DLBCL样本及后续荟萃，医院和字段不同。"
+    },
+    {
+      "path": "reports/round-288/adult-primary-gastric-dlbcl-model-reporting-audit/report-zh.md",
+      "blob": "9e28248eea503d68eb29cd5c312b2283b8d5179fd15a9855a54b33f4bc12e10b",
+      "comparison": "既读南方胃原发137，部位和入组机构不同。"
+    },
+    {
+      "path": "reports/round-304/primary-mediastinal-dlbcl-stage-and-metric-audit/report-zh.md",
+      "blob": "8cbc269fee4c6c2b8346fc919ccf51a07e6d2bfc7b2787fc415138da3b3c84b4",
+      "comparison": "既读南京纵隔原发69和其他的比较文章，以各自部位和统计对象区分。"
+    }
+  ],
+  "public_query_scope": [
+    {
+      "query": "\"10.21037/tcr-2026-1-0107\" (site:pubpeer.com OR site:blacklight.science OR site:science.caseyhandmer.com OR site:evidence.guide)",
+      "finding": "该批未见可直接对应本次分母复算的条目。"
+    },
+    {
+      "query": "\"10.21037/tcr-2026-1-0107\" (corrigendum OR erratum OR correction OR retraction OR site:retractionwatch.com)",
+      "finding": "公开搜索可见引用原刊的别篇；未见直接针对该比较的正式更正。"
+    },
+    {
+      "query": "\"10.1002/cncr.26452\" (site:pubpeer.com OR site:blacklight.science OR site:science.caseyhandmer.com OR site:evidence.guide OR erratum OR corrigendum OR retraction)",
+      "finding": "可见已刊文献链路，未见正式更正或实际列出同刊48、58岁的公开质疑。"
+    },
+    {
+      "query": "\"Clinical behavior and treatment outcome of primary nasal diffuse large\" \"median age\" \"48\" \"58\" erratum Lu",
+      "finding": "回到Wiley正规正文；别处无本次两版位的直接核校结果。"
+    }
+  ],
+  "limit": "仅经公开关键词、刊源和固定近邻定向核对；不能排除站内或未索引先例。"
+}
