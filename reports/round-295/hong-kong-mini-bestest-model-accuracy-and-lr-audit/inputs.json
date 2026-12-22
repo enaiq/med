@@ -1,0 +1,68 @@
+{
+  "source": "jrm-full",
+  "enrollment": {
+    "age_min": 40,
+    "age_max": 85,
+    "completed_n": 110,
+    "recurrent_fall_n": 24,
+    "other_n": 86,
+    "locator": "Subjects；Results首段及表I列头"
+  },
+  "model3_prose": {
+    "sensitivity_dp3": 625,
+    "specificity_dp3": 953,
+    "accuracy_pct_dp1": 864,
+    "locator": "表IV前的Results段落"
+  },
+  "table4": {
+    "models": [
+      {
+        "model": 1,
+        "neg2loglik_dp3": 83166,
+        "reported_df": 6,
+        "sensitivity_dp3": 375,
+        "specificity_dp3": 942,
+        "accuracy_pct_dp1": 818
+      },
+      {
+        "model": 2,
+        "neg2loglik_dp3": 78195,
+        "reported_df": 9,
+        "sensitivity_dp3": 542,
+        "specificity_dp3": 907,
+        "accuracy_pct_dp1": 827
+      },
+      {
+        "model": 3,
+        "neg2loglik_dp3": 71416,
+        "reported_df": 10,
+        "sensitivity_dp3": 625,
+        "specificity_dp3": 953,
+        "accuracy_pct_dp1": 882
+      }
+    ],
+    "likelihood_ratio": [
+      {
+        "smaller": 1,
+        "larger": 2,
+        "diff_dp3": 742,
+        "critical_chi_square_dp2": 782,
+        "p_display": "0.033"
+      },
+      {
+        "smaller": 2,
+        "larger": 3,
+        "diff_dp3": 14758,
+        "critical_chi_square_dp2": 384,
+        "p_display": "<0.001"
+      },
+      {
+        "smaller": 1,
+        "larger": 3,
+        "diff_dp3": 23500,
+        "critical_chi_square_dp2": 949,
+        "p_display": "<0.001"
+      }
+    ]
+  }
+}
