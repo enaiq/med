@@ -1,0 +1,55 @@
+{
+  "as_of_utc": "2026-12-22T03:31:13.203Z",
+  "fixed_repository": {
+    "repository": "enaiq/med",
+    "branch": "review/med-audits",
+    "commit": "d8fad5cffdd40b9e694fe7cab0d80e269550ce2fbfe4dc202b07be3a89e0f7c5",
+    "tree": "3088ff98d913a668268f4c6f0e6107d55703c62a139078f044a146d028c6f437",
+    "reports_tree": "ebf4de1a911e79f5ccab5a96252a520c022bdd913cff040c179978579feedf74",
+    "total_verified_entries": 12992,
+    "previous_verified_entries": 12973,
+    "delta": "reports/round-301",
+    "delta_tree": "0286867f13c28ede8d19a2a9d21fc50368e907de781b58648d408e5b9d634014",
+    "delta_descendants": 18
+  },
+  "actual_neighbors": [
+    {
+      "path": "reports/round-206/primary-cervical-lymphoma-citation-and-cox-labels/report-zh.md",
+      "blob": "cf48c2f123ab5eeb5c4e58bb3c0fed4ba45101c8939c94f55df2d32c88c2ceea",
+      "reason": "Gao 等 10.1186/s12885-023-10548-4 的成年编集 177（烟台8和已刊169）、DLBCL 113；既查 Nasioudis 引文、模型比值、年龄界，和 Fan 的美国登记表1分期字段不同。原母退。"
+    },
+    {
+      "path": "reports/round-198/endometrial-cervical-stromal-mri-evidence/report-zh.md",
+      "blob": "1dd0eb3c4604352ed21be2156e1ae0ae5e5cfbed8354967786f486319b23e82b",
+      "reason": "子宫内膜癌的宫颈间质受累，影像/病理一致性"
+    },
+    {
+      "path": "reports/round-204/cervical-nodal-imaging-denominator-audit/report-zh.md",
+      "blob": "e0f8d776cd2bde639341b3a0cc3c4929f5d2e3963e66b04a0fd8e1206b854f89",
+      "reason": "上皮性宫颈癌术前结点，诊断率"
+    },
+    {
+      "path": "reports/round-220/cervical-parametrial-reference-axis-and-denominator-audit/report-zh.md",
+      "blob": "8830f7386159e2b412a36a1aed21dc878c1db2c34f646ac268741339a63d5c8c",
+      "reason": "成人宫颈癌宫旁病理参照轴"
+    },
+    {
+      "path": "reports/round-288/adult-primary-gastric-dlbcl-model-reporting-audit/report-zh.md",
+      "blob": "9e28248eea503d68eb29cd5c312b2283b8d5179fd15a9855a54b33f4bc12e10b",
+      "reason": "南方胃原发 DLBCL，另部位和院队列"
+    },
+    {
+      "path": "reports/round-299/adult-primary-bone-dlbcl-denominator-and-validation-audit/report-zh.md",
+      "blob": "e9dce8bd694e19779d84c0c96c4e57dee727b5cf1b0f36a9b6a90e3f2a4994bf",
+      "reason": "青大作者美国登记的原发骨 DLBCL，另原发部位和发表队列"
+    }
+  ],
+  "queries": [
+    "\"10.1097/MD.0000000000038528\" site:pubpeer.com",
+    "\"e38528\" \"primary cervical lymphoma\" site:retractionwatch.com",
+    "\"e38528\" \"cervical lymphoma\" \"Blacklight\" OR \"Metascience Observatory\"",
+    "\"e38528\" \"Development and validation of nomograms\" \"corrigendum\" OR \"erratum\" OR \"correction\" -site:pmc.ncbi.nlm.nih.gov -site:pubmed.ncbi.nlm.nih.gov"
+  ],
+  "bounded_outcome": "命中 AMEDEO 文献索引以及通常的原刊/引用记录。所查结果未见复核该四行计数和两套比率的已刊更正或公开评论；未获得全库覆盖。",
+  "access": "Fan 作者原文在首次正常公开回包取得整表定位，后续根席见浏览器核验提示，原入口及等价停止。深圳 Weng 10.1007/s00428-022-03436-y 原著深链需浏览器核验；上海 10.1200/JCO.2019.37.15_suppl.e17025 深链工具错误；原及等价停止，均不作为证据。"
+}
