@@ -1,0 +1,239 @@
+{
+  "audit": "MONALEESA-7 row includes PFS from an independent China phase II cohort",
+  "fixed": {
+    "commit": "139be89a9775257d6423734730d73f7d23b0d19711b6f6aff50669232bd63488",
+    "tree": "f3f5355e353522090a034347d6c0a3af16856a5c8916d99ab029f0405dba2fa2",
+    "entries": 12664,
+    "truncated": false,
+    "near_reports_read": [
+      {
+        "path": "reports/round-115/bolero-evidence-lineage/report-zh.md",
+        "sha": "8835e0221a6c803c48745605aa3d0db3eb6d3749e4fd116f1533226a06c90f68",
+        "read": true,
+        "scope": "The read report's focus is distinct from MONALEESA-7 and the China bridging cohort."
+      },
+      {
+        "path": "reports/round-126/dcis-endocrine-randomized-lineage/report-zh.md",
+        "sha": "ad704585ea66193c06a9c3835869be761f8e725cdb82db446ab26b25cb2dbe67",
+        "read": true,
+        "scope": "The read report's focus is distinct from MONALEESA-7 and the China bridging cohort."
+      },
+      {
+        "path": "reports/round-143/early-breast-bone-health-evidence/report-zh.md",
+        "sha": "33a1d9a3986f1ada9d924771fa1691933804215a1f06371506d22ef31dada34c",
+        "read": true,
+        "scope": "The read report's focus is distinct from MONALEESA-7 and the China bridging cohort."
+      },
+      {
+        "path": "reports/round-173/natalee-lock-exposure-subgroup-lineage/report-zh.md",
+        "sha": "8edcb26c6a3b869cba752ee15071fb025e6c04b8b21d76e4d400b2d199fcbf30",
+        "read": true,
+        "scope": "The read report's focus is distinct from MONALEESA-7 and the China bridging cohort."
+      },
+      {
+        "path": "reports/round-204/fact-prior-endocrine-label-audit/report-zh.md",
+        "sha": "1203a2a08e50d4f6b9e7c9704fc962a4256605b4351f68379d6469e2137f214d",
+        "read": true,
+        "scope": "The read report's focus is distinct from MONALEESA-7 and the China bridging cohort."
+      },
+      {
+        "path": "reports/round-213/early-breast-cancer-age-and-her2-attribution/report-zh.md",
+        "sha": "d04b0e49418d0549e832d1da26c85ecef99a2442eebdef71420c28c9a1c96862",
+        "read": true,
+        "scope": "The read report's focus is distinct from MONALEESA-7 and the China bridging cohort."
+      },
+      {
+        "path": "reports/round-287/paloma3-os-significance-and-nominal-p-lineage/report-zh.md",
+        "sha": "e68c1a54da47b093d57bdeee4a0afc96f9b93da0751de25876c38133b1d6ef4a",
+        "read": true,
+        "scope": "The read report's focus is distinct from MONALEESA-7 and the China bridging cohort."
+      },
+      {
+        "path": "reports/round-288/monarch2-overall-survival-estimand-lineage/report-zh.md",
+        "sha": "690bf1934881bd73111dd2913b10bc14913ceadf8a966d3b8052ad06e5e4eb27",
+        "read": true,
+        "scope": "The read report's focus is distinct from MONALEESA-7 and the China bridging cohort."
+      },
+      {
+        "path": "reports/round-291/monaleesa2-pfs-confidence-interval-lineage/report-zh.md",
+        "sha": "36f49d986ac4c0f1bbfe8c96a7076746d5ac660714a0416887459ceccf11bc04",
+        "read": true,
+        "scope": "Same article, prior finding for the distinct MONALEESA-2 row only."
+      }
+    ]
+  },
+  "cohorts": {
+    "global": {
+      "id": "NCT02278120",
+      "phase": 3,
+      "eligibility_age_years": [
+        18,
+        59
+      ],
+      "randomized_by_arm": [
+        335,
+        337
+      ],
+      "randomized_total": 672
+    },
+    "china_premenopausal": {
+      "id": "NCT03671330",
+      "phase": 2,
+      "group": "China trial premenopausal cohort",
+      "randomized_by_arm": [
+        79,
+        77
+      ],
+      "randomized_total": 156
+    }
+  },
+  "arm_order": [
+    "ribociclib plus shared background endocrine therapy",
+    "placebo plus shared background endocrine therapy"
+  ],
+  "fields": {
+    "domestic": {
+      "row_name": "MONALEESA-7",
+      "row_n": 672,
+      "actual_refs": [
+        21,
+        22
+      ],
+      "pfs": {
+        "medians_tenths": [
+          276,
+          147
+        ],
+        "hr_thousandths": 672,
+        "ci95_thousandths": [
+          448,
+          1009
+        ]
+      },
+      "os": {
+        "medians_tenths": [
+          587,
+          480
+        ],
+        "hr_hundredths": 76
+      }
+    },
+    "china_author_21MO": {
+      "pfs": {
+        "medians_tenths": [
+          276,
+          147
+        ],
+        "hr_thousandths": 672,
+        "ci95_thousandths": [
+          448,
+          1009
+        ]
+      },
+      "group": "premenopausal",
+      "year": 2022
+    },
+    "china_author_formal": {
+      "pfs": {
+        "medians_tenths": [
+          276,
+          147
+        ],
+        "hr_hundredths": 67,
+        "ci95_hundredths": [
+          45,
+          101
+        ]
+      },
+      "year": 2024
+    },
+    "global_primary_pfs": {
+      "pfs": {
+        "medians_tenths": [
+          238,
+          130
+        ],
+        "hr_hundredths": 55,
+        "ci95_hundredths": [
+          44,
+          69
+        ]
+      },
+      "year": 2018
+    },
+    "global_extended_os": {
+      "os": {
+        "medians_tenths": [
+          587,
+          480
+        ],
+        "hr_hundredths": 76
+      },
+      "follow_up_median_months": 53.5,
+      "issue_year": 2022,
+      "role": "Published extended/exploratory OS update, compared on medians and point estimate only."
+    }
+  },
+  "sources": [
+    {
+      "id": "CN-REVIEW",
+      "authors": "梁旭、宋国红",
+      "title": "2023年激素受体阳性/HER-2阴性乳腺癌治疗的研究进展",
+      "journal": "中华乳腺病杂志（电子版）",
+      "year": 2024,
+      "volume_issue_pages": "18(2):71–77",
+      "doi": "10.3877/cma.j.issn.1674-0807.2024.02.003",
+      "url": "https://zhrxbzz.cma-cmc.com.cn/CN/10.3877/cma.j.issn.1674-0807.2024.02.003",
+      "locators": [
+        "表1 MONALEESA‑7 确切行［21,22］（网页 L104）",
+        "实际参考［21］邵等 2022 中国Ⅱ期公开会议摘要（L195–198）",
+        "实际参考［22］Lu 等 2022 Clin Cancer Res 28(5):851–859（L199–200）"
+      ]
+    },
+    {
+      "id": "CHINA-21MO",
+      "authors": "Zhimin Shao, Qiang Liu, Zhongsheng Tong et al.",
+      "journal": "Annals of Oncology",
+      "year": 2022,
+      "abstract": "ESMO Asia 21MO, Primary results of a China bridging, phase II randomized study",
+      "url": "https://www.annalsofoncology.org/article/S0923-7534%2822%2904221-1/fulltext",
+      "locator": "Previously normally visible original conference abstract, Results, the preM PFS row with 27.6 vs 14.7 and HR 0.672, 95% CI 0.448–1.009.",
+      "access_note": "Only previously visible abstract fields are used; later direct text request returned an error and equivalent pathways stopped."
+    },
+    {
+      "id": "CHINA-FULL",
+      "authors": "Zhimin Shao, Zhongsheng Tong, Qiang Liu et al.",
+      "journal": "Cancer Medicine",
+      "year": 2024,
+      "pages": "13:e7408",
+      "doi": "10.1002/cam4.7408",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/cam4.7408",
+      "locator": "Methods and Results (registration NCT03671330; 79/77 premenopausal); Discussion explicitly distinguishes the China cohort (N=156) from global MONALEESA-7 (N=672)."
+    },
+    {
+      "id": "GLOBAL-PFS",
+      "authors": "Debu Tripathy et al.",
+      "journal": "Lancet Oncology",
+      "year": 2018,
+      "pages": "19(7):904–915",
+      "doi": "10.1016/S1470-2045(18)30292-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29804902/",
+      "locator": "Abstract Methods and Findings; MONALEESA-7 NCT02278120, phase III and adult age criterion, randomized counts and PFS."
+    },
+    {
+      "id": "GLOBAL-OS",
+      "authors": "Yen-Shen Lu et al.",
+      "journal": "Clinical Cancer Research",
+      "year": 2022,
+      "pages": "28(5):851–859",
+      "doi": "10.1158/1078-0432.CCR-21-3032",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34965945/",
+      "locator": "Abstract Methods and Results, extended 53.5-month follow-up, 672 ITT, OS medians 58.7 vs 48.0 and HR .76, compared only on these three fields."
+    }
+  ],
+  "public_prior_screen": {
+    "query": "MONALEESA-7 27.6 14.7 2024.02.003 erratum cross-trial PubPeer Blacklight",
+    "result": "The conference result and separate author report pre-exist and are credited. This limited search does not establish universal priority for comparing the specific review row."
+  },
+  "limitations": "The row may have intentionally juxtaposed more than one publication. The audit does not infer editorial intent, study errors, individual cohort overlap, or clinical effects."
+}
