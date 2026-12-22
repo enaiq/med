@@ -1,0 +1,33 @@
+{
+  "primary": {
+    "title": "Frailty trajectories from hospitalization to 12 months after discharge in older stroke survivors and their associations with intrinsic capacity: implications for geriatric nursing",
+    "authors": "Xin-Xin Tang et al.",
+    "journal": "BMC Geriatrics",
+    "doi": "10.1186/s12877-026-08415-5",
+    "year": 2026,
+    "volume": 26,
+    "article": 1561,
+    "url": "https://link.springer.com/article/10.1186/s12877-026-08415-5",
+    "locations": [
+      {
+        "where": "Study design and participants；Abstract；Participant characteristics（刊文约L54–59、L98–105、L154–155）",
+        "role": "南京医科大学第一附属医院；2024-04~12；成人年龄≥60；314入组、293完成随访纳入轨迹分析。"
+      },
+      {
+        "where": "Statistical analysis（约L140–149）与 Identification of frailty trajectory classes（约L175–176）",
+        "role": "Fried frailty phenotype 总分的三类轨迹；197/60/36和刊载类别比例。"
+      },
+      {
+        "where": "Factors associated with the identified frailty trajectories（约L183–186）",
+        "role": "多项Logistic模型；截距与完整模型的−2对数似然430.037和336.152，似然比93.885，三种命名的伪R²精确刊载值。"
+      }
+    ]
+  },
+  "formulas": {
+    "scope": "普通未调整、同一似然归一化且同样本的命名恒等式。C0和C1为截距与完整模型的负二倍对数似然；D=C0−C1；N为有效样本数；nj为互斥类别人数。",
+    "cox_snell": "1-exp(-D/N)",
+    "nagelkerke": "Cox-Snell/(1-exp(-C0/N))",
+    "mcfadden": "D/C0",
+    "multinomial_intercept_kernel": "-2*sum(nj*log(nj/N))"
+  }
+}
