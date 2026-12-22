@@ -1,0 +1,7 @@
+# 排重：GETUG‑AFU 15
+
+- 固定 `63c38416fdc1d438122b0a79397e71c724572997452cc732cce6d9f71dac812d`、树 `c607a4f7ee14e7765d23769770de977f26e886f07b621fd812fc18a27c57dcb8`（上一轮13490与新增小树34，合13524）。
+- 实读 R42 CACA/STAMPEDE（`d06fabc1dd3dae3fa9c9bd9f81503a25184a1d1f9ce588cb19df88b6df272773`）：CHAARTED、STAMPEDE 等另一试验/指南字段。R69 ProtecT（`81180cfacf3d384b046981cb09b87748b325873eb292312f0abe20934b169f04`）为另一研究。
+- 实读 R182 SPARTAN（`72e8079a6c200e5e42def523341e68c1cbd8c18b7ad550a7ee31aaca5af9b077`）、R186 CARD（`2f0e1de1c43bf0f77af89478542717862def0a3b094c6ba2fddf2545ed72c081`）、R315 EORTC 22961（`9f79f414c4f28c7f500263a99d262d0a08bcac4f1f9ecbade1e5a1b766c2d379`）：试验及刊位不同。
+- 开放检索组合含 GETUG‑AFU 15、NCT00104715、摘要 140、两 DOI、CSCO 5904、50／82.9 与区间及勘误词。2015 作者会摘和 CSCO 中文/同页英语均已有同区间，此处做出版对位，检索覆盖有限。
+- ASCO 直达 cookieAbsent 后原与等价停止。依据仅为美国临床肿瘤学会门前可见的正式会议篇目、CSCO 同页英中与独立的2013作者正式摘要。
