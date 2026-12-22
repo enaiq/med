@@ -1,0 +1,55 @@
+{
+  "fixed_repository": "enaiq/med",
+  "fixed_ref": "review/med-audits",
+  "commit": "61f23a92f47095a923647546483877829a4cefbb1fcb335db9545ff86bfa0113",
+  "tree": "2664d853f7d1b0022399a696e399aefdc11aa2c6087ce083248dbab35e1c8e86",
+  "tree_validation": {
+    "reports_tree": "e224809cc20bc7bcc3012eda65e16b250d0185d300eca646ee2ba21ecfdedb40",
+    "passed_prior_total": 13108,
+    "read_new_round": "a83d33ac56eb6c89e6903321a5684828db7f94951796ea0b27078235b646388f",
+    "new_round_descendants": 25,
+    "total": 13134,
+    "verified_method": "可靠基线加新子树；逐层 SHA 与截断标志核对"
+  },
+  "nearby_report_reads": [
+    {
+      "path": "reports/round-199/primary-hepatic-lymphoma-citation-and-denominator-audit/report-zh.md",
+      "blob": "1fb164241f02f860a50adb02e5a4cef133fefbde00fd818c49cfa8ac45ca41f6",
+      "overlap_scope": "同疾病主题；季等 .2020.06.0691 文献汇编、Page 引用及 Annunziata 书目为旧审对象，四川2016原刊表2为本次核对部位。实读旧 sources 和 prior-checks。"
+    },
+    {
+      "path": "reports/round-202/primary-adrenal-dlbcl-statistics-and-citation-audit/report-zh.md",
+      "blob": "6bc54e5cca39fe0d35df41bbd53afa535d612389cf411824591a5408002672f6",
+      "overlap_scope": "原发肾上腺"
+    },
+    {
+      "path": "reports/round-205/elderly-primary-colorectal-lymphoma-validation-clock-and-histology/report-zh.md",
+      "blob": "03f5ce76f7cfb5222dd6094d4490652726bcfcf36df704a369b61626964990e3",
+      "overlap_scope": "结直肠淋巴瘤"
+    },
+    {
+      "path": "reports/round-288/adult-primary-gastric-dlbcl-model-reporting-audit/report-zh.md",
+      "blob": "9e28248eea503d68eb29cd5c312b2283b8d5179fd15a9855a54b33f4bc12e10b",
+      "overlap_scope": "原发胃DLBCL"
+    }
+  ],
+  "external_checks": [
+    {
+      "queries": [
+        "\"ijcep0012251\" \"primary hepatic lymphoma\" correction erratum PubPeer Retraction Watch",
+        "\"An analysis on clinicopathological features and prognostic factors of primary hepatic lymphoma\" \"7.561\" Wald"
+      ],
+      "result": "可见结果指向该卷期、其统计表和正式论文；所查列表未见专门的同字段勘误。"
+    },
+    {
+      "queries": [
+        "site:pubpeer.com \"IJCEP0012251\"",
+        "site:blacklight.science \"IJCEP0012251\"",
+        "site:metascienceobservatory.org \"IJCEP0012251\"",
+        "site:retractionwatch.com \"IJCEP0012251\""
+      ],
+      "result": "本次限定索引请求为空；只反映此次查询，未使用数据下载或私下记录。"
+    }
+  ],
+  "frozen": "R199 已记录的受限原件及所有历史同源等价停止；未以相邻论文借补本次主证。"
+}
