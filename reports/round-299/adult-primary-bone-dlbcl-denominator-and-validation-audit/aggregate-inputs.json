@@ -1,0 +1,66 @@
+{
+  "cohort": {
+    "registry": "United States SEER18",
+    "year_range": [
+      2000,
+      2018
+    ],
+    "inclusion_min_age_years": 18,
+    "broad_adult_primary_bone_lymphoma_n": 3112,
+    "analysis_primary_bone_dlbcl_n": 1603
+  },
+  "counts_table3": {
+    "column_order": [
+      "all",
+      "training",
+      "validation"
+    ],
+    "column_denominators": [
+      1603,
+      802,
+      801
+    ],
+    "race_categories": {
+      "white": [
+        1411,
+        702,
+        709
+      ],
+      "black": [
+        108,
+        53,
+        55
+      ],
+      "other": [
+        84,
+        47,
+        37
+      ]
+    },
+    "white_printed_percentage": [
+      "88.0",
+      "87.5",
+      "88.5"
+    ],
+    "male_total": 859
+  },
+  "prose_baseline": {
+    "white_printed_percentage": "88.8",
+    "male_printed_percentage": "53.6"
+  },
+  "nomogram": {
+    "same_registry_random_split_as_stated": true,
+    "results_label": "both internal and external validations",
+    "other_database_validation_as_stated_by_limitations": false,
+    "reported_c_index": {
+      "training": {
+        "OS": "0.784",
+        "DSS": "0.785"
+      },
+      "validation": {
+        "OS": "0.759",
+        "DSS": "0.752"
+      }
+    }
+  }
+}
