@@ -1,0 +1,89 @@
+{
+  "checked_utc": "2026-12-22",
+  "repository": {
+    "name": "enaiq/med",
+    "ref": "review/med-audits",
+    "commit": "ac182a76769d51b38d8add476d6532b35c0a7de3a9ae899c9e23d6aae33805d6",
+    "tree": "c4cd6ecc802aec497ce35442bdfb9c92c9a70f9848df207124f91f4ac0bb9c4d",
+    "count": 13222,
+    "method": "Immutable root, previous-to-current shallow reports delta and full added round-309 subtree; actual exact neighboring leaves read and checked against verified small trees.",
+    "neighbors": [
+      {
+        "path": "reports/round-79/upper-tract-urothelial/report-zh.md",
+        "actual_sha": "8eb0512cd81249299ea00676d7e90872a9e21b426eb61718d7e9c56242457797",
+        "scope": "重庆199人等原论文证据；不同刊源和分析字段"
+      },
+      {
+        "path": "reports/round-182/utuc-postoperative-risk-and-calibration/report-zh.md",
+        "actual_sha": "d41f727202a43f363ba22b28c92eae20f9be8becc10c584305c4838d98cf9270",
+        "scope": "术后预测及外院校准；田等2022.02.009等不同发表与分析字段"
+      },
+      {
+        "path": "reports/round-221/utuc-ct-muscle-invasion-ci-and-denominator-audit/report-zh.md",
+        "actual_sha": "39696f436e292640fec0c3bdef4b77cf4865a4bb181e2577a44888ab2b7a813f",
+        "scope": "含华西的163人两中心pT1–pT2影像分层"
+      },
+      {
+        "path": "reports/round-292/utuc-age-median-and-period-denominator-audit/report-zh.md",
+        "actual_sha": "dff99db8d48ee812b82819b5b358120a032aa6370fa2ba2a5b80f67f2d3ac22c",
+        "scope": "北大一院2,561人年龄和时间段分母"
+      },
+      {
+        "path": "reports/round-293/utuc-site-outcome-percent-and-citation-audit/report-zh.md",
+        "actual_sha": "3475bdbd83f5566e40ca08be050a8541956ddc858a95ffa03884c6250329b312",
+        "scope": "台湾476与香港CROES738的解剖部位分层"
+      },
+      {
+        "path": "reports/round-294/utuc-pt3-nodal-column-denominator-audit/report-zh.md",
+        "actual_sha": "76d597e7f631476d1cf910b1d24c542c224599f1bdca30a8aabbbd5f05ba3dd0",
+        "scope": "高雄长庚302人pT3和N0列"
+      },
+      {
+        "path": "reports/round-295/utuc-anatomic-stage-and-endpoint-label-audit/report-zh.md",
+        "actual_sha": "47f772a817315cc9f092230821f94a4a81226bd62f67336ab07b9fa6d7038249",
+        "scope": "台湾协作库1,436人体部、分期和终点"
+      },
+      {
+        "path": "reports/round-286/upper-tract-squamous-differentiation-landmark-unit-audit/report-zh.md",
+        "actual_sha": "c5ba744dda4af5428d5fcfca9011dfc87e31742f04c05adb14daf02c88a4e690",
+        "scope": "天津上尿路伴鳞分化的时间单位"
+      },
+      {
+        "path": "reports/round-287/upper-tract-variant-progression-denominator-audit/report-zh.md",
+        "actual_sha": "a876dbf1c702525325dfa64b13687e7c3a4139949565230e0247b66ae3162201",
+        "scope": "组织变型的进展分母"
+      },
+      {
+        "path": "reports/round-309/overview-zh.md",
+        "actual_sha": "a677d6d750f94476e42f271cfa39df74fe26e153719f594bacceba2aa0834385",
+        "scope": "R309固定位无双侧专件；上一轮同题筛查登记北京友谊106，与本轮机构和选取条件区分"
+      }
+    ]
+  },
+  "public_sources": [
+    {
+      "kind": "official journal / corrections",
+      "query": [
+        "exact DOI + correction/corrigendum/erratum/retraction; Frontiers domain",
+        "official journal body find for exact corrigendum title"
+      ],
+      "result": "Original primary paper matched; no linked correction relevant to these two fields was identified in the inspected output. A generic EBSCO catalogue snippet label did not identify an article-specific correction."
+    },
+    {
+      "kind": "PubPeer / Retraction Watch / Evidence Guide",
+      "query": "exact DOI and article title with table fields; direct domain-limited queries",
+      "result": "No matching notice about the two checked fields in the returned public results."
+    },
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "mode": "public page DOI exact find only",
+      "result": "No matching text reported on the rendered public page."
+    },
+    {
+      "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+      "mode": "public page DOI exact find only",
+      "result": "No matching text reported on the rendered public page."
+    }
+  ],
+  "scope": "Bounded to fixed repository material and returned public index pages. Distinct institutional and publication descriptions do not establish patient-level independence."
+}
