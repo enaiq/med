@@ -1,0 +1,149 @@
+{
+  "audit": "IMpassion031 inconsistent trial blinding label within one domestic publication",
+  "fixed_repo": {
+    "commit": "0480e7b441d67f947dbbeb1951c1c9432a708dbb69178bd62478672da67214aa",
+    "tree": "4f26e11b423c93a643a8676d7947bbc9645445d86d3e9c80494e4249e2af4079",
+    "entries": 12623,
+    "truncated": false,
+    "prior_reports": [
+      {
+        "path": "reports/round-141/ascent-tnbc-endpoint-lineage/report-zh.md",
+        "sha": "941ca313bd29e8f76c51759e9b76874971e912c617dc1c546f5700bd07101088",
+        "read": true,
+        "overlap": "Separate trial or cohort, no exact subject identified."
+      },
+      {
+        "path": "reports/round-141/ascent-tnbc-endpoint-lineage/sacituzumab-meta-estimand-addendum/report-zh.md",
+        "sha": "695db4d209adebfe39c78a51511f955e6b6a1d32dd5d036c24c1917cce858fda",
+        "read": true,
+        "overlap": "Separate trial or cohort, no exact subject identified."
+      },
+      {
+        "path": "reports/round-222/impassion130-os-hierarchy-and-safety-lineage/report-zh.md",
+        "sha": "944fd45126e8f5ce66f0a7e7a52e984050ba7b176a32404f2ee2c74806b7cb3a",
+        "read": true,
+        "overlap": "Same 2021 commentary, previously audited only a named late-stage IMpassion130 OS statement linked to [4]."
+      },
+      {
+        "path": "reports/round-239/geparnuevo-platinum-and-survival-citation-lineage/report-zh.md",
+        "sha": "4c7beb6bfc7386090b5d6f54dcb66005ba7dd3b1def91721edb3184177be54ce",
+        "read": true,
+        "overlap": "Same domestic 2024 background consensus where cited, prior reports concern GeparNuevo or BrighTNess; not counted here."
+      },
+      {
+        "path": "reports/round-240/brightness-enrollment-and-evidence-level-lineage/report-zh.md",
+        "sha": "525e6155c6f2c03db3f333b1dcbe28671319d38fd5db482164a8d20a2d4b7eb3",
+        "read": true,
+        "overlap": "Same domestic 2024 background consensus where cited, prior reports concern GeparNuevo or BrighTNess; not counted here."
+      },
+      {
+        "path": "reports/round-28/torchlight-tnbc-chain/report-zh.md",
+        "sha": "d72e6d3599b1f5b265a5f6ef3c8a81a14d5d70e6a173a41c6a923104d34cd63a",
+        "read": true,
+        "overlap": "Separate trial or cohort, no exact subject identified."
+      },
+      {
+        "path": "reports/round-289/keynote119-cps-threshold-publication-audit/report-zh.md",
+        "sha": "a2453b4b090306db752efaaed3cf313289b87b6b21aa2d00ac3299c7fb54ce9f",
+        "read": true,
+        "overlap": "Separate trial or cohort, no exact subject identified."
+      },
+      {
+        "path": "reports/round-44/lar-tnbc-wgcna-denominator-and-scope-audit/report-zh.md",
+        "sha": "72b49d3e24cc39b4505d5f51ce20451d0874880bf61e6625a9b316c6c24b4703",
+        "read": true,
+        "overlap": "Separate trial or cohort, no exact subject identified."
+      }
+    ]
+  },
+  "trial": {
+    "nct": "NCT03197935",
+    "age_criterion_years_min": 18,
+    "phase": 3,
+    "randomized_by_arm": [
+      165,
+      168
+    ],
+    "randomized_total": 333,
+    "arm_order": [
+      "atezolizumab plus shared chemotherapy",
+      "placebo plus shared chemotherapy"
+    ]
+  },
+  "check": {
+    "china_design": {
+      "section": 5,
+      "printed_trial": "IMpassion031",
+      "registration": "NCT03197935",
+      "as_printed": "开放性临床试验",
+      "blinding_label": "open-label",
+      "randomized_by_arm": [
+        165,
+        168
+      ]
+    },
+    "china_comment": {
+      "section": 7,
+      "printed_trial": "IMpassion031",
+      "as_printed": "随机、双盲的Ⅲ期临床研究",
+      "blinding_label": "double-blind",
+      "randomized_total": 333,
+      "citation": 7
+    },
+    "author_primary": {
+      "paper_title_blinding_label": "double-blind",
+      "abstract_blinding_label": "double-blind",
+      "randomized_by_arm": [
+        165,
+        168
+      ],
+      "randomized_total": 333,
+      "ref_doi": "10.1016/S0140-6736(20)31953-X"
+    },
+    "author_3MO": {
+      "initial_blinding_label": "double-blind",
+      "later_state_label": "investigators unblinded",
+      "roles_only": true
+    }
+  },
+  "sources": [
+    {
+      "id": "JEBM-2021",
+      "author": "林雨翔等",
+      "title": "IMpassion031研究：重燃早期三阴性乳腺癌新辅助免疫治疗的希望之火",
+      "journal": "循证医学",
+      "year": 2021,
+      "pages": "21(2):79–82",
+      "doi": "10.12019/j.issn.1671-5144.2021.02.004",
+      "url": "https://www.jebm.cn/fileXZYX/journal/article/xzyx/html/2021/1671-5144-21-2-79.html",
+      "locator": "§5 研究设计，网页原刊 L56–64；§7 评论，L106；参考文献[7] L125，实际书目为 Lancet 2020;396(10257):1090–1100。"
+    },
+    {
+      "id": "LANCET-2020",
+      "author": "Elizabeth A Mittendorf et al.",
+      "journal": "Lancet",
+      "year": 2020,
+      "pages": "396(10257):1090–1100",
+      "doi": "10.1016/S0140-6736(20)31953-X",
+      "pmid": 32966830,
+      "url": "https://doi.org/10.1016/S0140-6736(20)31953-X",
+      "locator": "Title and published abstract, Methods and Findings, the double-blind description plus 165 and 168 randomized.",
+      "access_scope": "Initial publicly visible author abstract only; no use of full-text pathways after the access error."
+    },
+    {
+      "id": "ANN-ONCOL-2020-3MO",
+      "publication": "Annals of Oncology, 2020 conference abstract 3MO",
+      "url": "https://www.annalsofoncology.org/article/S0923753420425153/pdf#page=1",
+      "locator": "Background and Methods: double-blind randomized phase III and adult minimum age; a later investigator-unblinding stage is described separately.",
+      "role": "Independent author conference publication; scope and terminology only"
+    }
+  ],
+  "novelty_check": {
+    "queries": [
+      "IMpassion031 2020 Lancet publication correct trial 031 site:pubpeer.com erratum 31953-X Blacklight",
+      "IMpassion031 开放性临床试验 双盲 循证医学 .2021.02.004 勘误 PubPeer Blacklight"
+    ],
+    "outcome": "Returned sources identify the published terms and the previously reported trial design; no discussion of this specific difference between sections 5 and 7 was identified in the returned items. The search coverage is bounded."
+  },
+  "scope": "Only public adult trial-level labels and randomized totals, not timing procedures, actual conduct, author intent, or advice. Nothing patient-level or image-based."
+}
