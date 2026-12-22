@@ -1,0 +1,40 @@
+{
+  "date_utc": "2026-12-22",
+  "repository": "enaiq/med",
+  "review_commit": "0c62860f875065505e8d6b1b36bfcf701df2e11c8c323a654d20b04038d521ed",
+  "tree": "99ca5e4df7d1a4d97e983f00cdcd1d5048cc8f9318fc9713e4cc69b7190253bd",
+  "reports_tree": "037d113f9717eee5cfb7502e70b64d829d9b6ba91e614ca9a2923a564ba58cdb",
+  "fix_check": "固定顶层、reports与R325子树c51ecedf0aab909a986e22b71781b591d5feb51d1ea8b5f65b2eb5f098b364a1真实读取。新增19子项与父入口合20，13654→13674。",
+  "prior_reports_read": [
+    {
+      "path": "reports/round-153/orbital-malt-igg4-validation/report-zh.md",
+      "blob": "6de5855af102de0d2e20dfd4095fb55aeae0bf0a3170418be9055faaa67c05cb",
+      "compared": "眼眶MALT的临床验证范围；病种与眼内原发不同。"
+    },
+    {
+      "path": "reports/round-198/ocular-adnexal-malt-staging-and-followup-lineage/report-zh.md",
+      "blob": "80012d675c49de26c04591f20bc091346a1470d2e9ae7c0cd3eab018fb17cd0f",
+      "compared": "天津眼附属器74和北京同仁眼附属器166，独立出版标识及部位，未续旧母。"
+    },
+    {
+      "path": "reports/round-317/adult-orbital-malt-mean-age-and-citation-audit/report-zh.md",
+      "blob": "d98d58b7c46a2776bfc74ebc997e663bd3b7df7f7264e06dc89248802275b210",
+      "compared": "中山眼科成人眼眶MALT71及转引生存终点；不同发表和疾病部位。"
+    }
+  ],
+  "public_queries": [
+    {
+      "query": "\"10.1007/s00277-025-06414-x\" (site:pubpeer.com OR site:blacklight.science OR site:metascienceobservatory.org OR site:science.caseyhandmer.com OR site:evidence.guide)",
+      "finding": "有限公开返回未确定同号日期对读的在先报告。"
+    },
+    {
+      "query": "\"10.1007/s00277-025-06414-x\" (erratum OR correction OR corrigendum OR retraction OR site:retractionwatch.com)",
+      "finding": "检到另题眼内淋巴瘤流行病学论文的更正，该更正的书目列入了本次原刊；不是日期核查目标原刊的更正。"
+    },
+    {
+      "query": "\"NCT03746223\" \"October 2018\" \"November 2018\" registration correction vitreoretinal",
+      "finding": "定向公开返回未确定同一比较的已刊更正。"
+    }
+  ],
+  "scope": "限准许的原刊刊面和第一条同号公开登记，其他候选和门后材料排除。查重有限，不推首次。"
+}
