@@ -1,0 +1,68 @@
+{
+  "checked_utc": "2026-12-22",
+  "repository": {
+    "repository": "enaiq/med",
+    "ref": "review/med-audits",
+    "base_commit": "1e08249fbe827f8436f8ac15e217bbe7ba76930ee31292edc2dcbc12c0929194",
+    "tree": "50979ee1b3a5b23f6911dec24757250373c293afe2756c7d13ea532e224e0f4a",
+    "complete_baseline_entries": 13365,
+    "checked_prior": [
+      {
+        "path": "reports/round-129/pulmonary-malt-cohort-evidence/report-zh.md",
+        "sha": "f023c4ff433ccd31431246dc41334ffda63f7a37ed4094599518f9c6346246b9",
+        "distinction": "同病种旧包；实际旧稿为国内综述/Joffe、上海32、北京20、天坛19，上海86与南昌85为正控。湘雅14及本轮两字段不在报告。"
+      },
+      {
+        "path": "reports/round-129/pulmonary-malt-cohort-evidence/sources.json",
+        "sha": "5b0195c57a87e31ec0bc6e43f5c32ddeb2c639ddd0f99fef6b911e2b3aededf5",
+        "distinction": "已读来源清单；未列湘雅 DOI。"
+      },
+      {
+        "path": "reports/round-129/pulmonary-malt-cohort-evidence/prior-checks.json",
+        "sha": "9830d8f6638b2521c97d0e24c50db2ea9127b3ecc97db4704dc98995c5cb583c",
+        "distinction": "已读旧查重索引；未列湘雅 DOI；旧目录只按文本复核。"
+      },
+      {
+        "path": "reports/round-129/pulmonary-malt-cohort-evidence/registered-scope.md",
+        "sha": "f19b5a5e74652d223d2d287caa69008ef0b0df4d892f431867ba84637b62154e",
+        "distinction": "实际旧复核范围与本轮湘雅诊断年龄、死亡归因有别。"
+      },
+      {
+        "path": "reports/round-259/gastric-malt-abstract-denominator-and-survival-audit/report-zh.md",
+        "sha": "45ba3be36e45dd316dfa7cc316a7728d09c6ba5e7c791e10aecded832fd65089",
+        "distinction": "瑞金胃MALT及胃外对照、组织部位及院别不同。"
+      },
+      {
+        "path": "reports/round-295/colorectal-malt-lymphoma-ten-year-os-reporting-audit/report-zh.md",
+        "sha": "48b82c1f3ff1cebfa83a1181d372557344e6cc0c21dbc5444a657bdcb4eb5ae3",
+        "distinction": "梅奥结直肠MALT及彰化结直肠混合组织学。"
+      },
+      {
+        "path": "reports/round-314/nlphl-citation-denominator-and-endpoint-label-audit/report-zh.md",
+        "sha": "8055be7d0a43f2faca788258964c54bca3f89395397a5df8b64908cc9f1c7818",
+        "distinction": "天津NLPHL，病理组不同。"
+      },
+      {
+        "path": "reports/round-97/lc25000-lineage/report-zh.md",
+        "sha": "6beae587752908b6bcad1471793ad2334911a8680353d8eff79429344eeac6af",
+        "distinction": "肺上皮癌的公开基准，研究单位不同。"
+      }
+    ]
+  },
+  "public_prior": {
+    "provider": "公开网页索引，精确 DOI、原文词组及指定站域",
+    "queries": [
+      "\"10.1186/s12957-024-03500-8\" (site:pubpeer.com OR site:blacklight.science OR site:science.caseyhandmer.com)",
+      "\"10.1186/s12957-024-03500-8\" (correction OR corrigendum OR erratum OR retraction) \"Liao\" pulmonary MALT",
+      "\"QiuLing Liao\" pulmonary MALT \"younger than 60\" median age \"causes unspecified\" critique",
+      "\"10.1186/s12957-024-03500-8\" (site:retractionwatch.com OR site:evidenceguide.com OR site:medrxiv.org OR site:github.com)"
+    ],
+    "returned_primary_source_and_relevant_citation": [
+      "https://link.springer.com/article/10.1186/s12957-024-03500-8",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11344348/",
+      "https://jeit.ac.cn/en/article/doi/10.11999/JEIT250874?viewType=HTML"
+    ],
+    "same_fields_discussed_in_returned_prior_checks": 0,
+    "scope": "只记录已返回公开索引；命中正式文章、同篇归档、一般索引及对文章的书目引文。没有把来源本身或普通引用计作已发表核查，不代表穷尽讨论或更正。"
+  }
+}
